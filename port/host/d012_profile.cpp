@@ -509,15 +509,18 @@ const GameProfile &game() {
         // nothing: a key or pad button may be on one of them and a move at
         // once (issue 40).
         .extras_beside_combos = input::kExtraL2 | input::kExtraR2,
-        .extras_beside_combos_note = "L2 or R2 can share a button or key with a move: in a fight it makes the move, "
-                                     "everywhere else it is L2 or R2.",
+        // A D-pad direction too: a fight then does not see the direction
+        // (d012_combo_moves.hpp), which would turn the camera with the move.
+        .dpad_beside_combos = true,
+        .extras_beside_combos_note = "L2, R2 or a D-pad direction can share a button or key with a move: in a fight "
+                                     "it makes the move, everywhere else it is L2, R2 or the D-pad.",
         // With a disc mod the game gets R2 as PPSSPP's Dev-kit R2, which
         // Emendatus reads in a fight (docs/port/disc-mods.md): R2 then has
         // its button to itself.
         .patched_game_extras = input::kExtraR2,
         .patched_extra_label = &modded_extra_label,
-        .patched_extras_beside_combos_note = "L2 can share a button or key with a move: in a fight it makes the move, "
-                                             "everywhere else it is L2.",
+        .patched_extras_beside_combos_note = "L2 or a D-pad direction can share a button or key with a move: in a "
+                                             "fight it makes the move, everywhere else it is L2 or the D-pad.",
 
         .register_extra_hle = &d012::register_extra_hle,
         .patch_loaded_image = &d012::patch_loaded_image,

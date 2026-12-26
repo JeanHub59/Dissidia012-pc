@@ -5,7 +5,8 @@
 > name buttons). The plan this follows was approved on 10 December. 13 December: a picture of the pad and of the
 > keyboard and mouse on each page (patch 0151, [Pictures](#pictures)). 19 December: a button can be on L2 or R2 and
 > on a move at once (patch 0159, [L2 and R2 beside the moves](#l2-and-r2-beside-the-moves)). 22 December: Paradigm Shift, L and R
-> together on one button (patch 0164).
+> together on one button (patch 0164). 27 December: a D-pad direction can be a move's button too (patch 0170,
+> [The D-pad beside the moves](#the-d-pad-beside-the-moves)).
 
 Players could rebind every key on the keyboard but none of the gamepad's buttons: the gamepad had only Confirm
 button (cross and circle trade places), Swap shoulders and triggers, Trigger point and Right stick, and the port
@@ -32,8 +33,8 @@ One row per control, in this order:
 
 A key can be on Confirm (menus only) or Back (menus only) and on another control at once (see
 [keyboard-controls.md](keyboard-controls.md#confirm-and-back-in-the-menus-alone)), but a pad button cannot: choosing
-one for either row takes it from the control it was on, as for every other row. The one pair that shares a pad
-button is L2 or R2 with one of the seven moves ([below](#l2-and-r2-beside-the-moves)).
+one for either row takes it from the control it was on, as for every other row. The pairs that share a pad button
+are L2 or R2, or a D-pad direction, with one of the seven moves ([below](#l2-and-r2-beside-the-moves)).
 
 The extra buttons are listed only when the game reads them (`GameProfile::extra_buttons`; Dissidia 012 reads L2, R2
 and R3, so L3 has no row but is free for any other), with the profile's labels (`GameProfile::extra_labels`, new). The moves
@@ -59,11 +60,11 @@ Choose a row ("Press a button on the gamepad"), then press the pad button for it
   a back paddle becomes a second × or a dodge. A button only an extra the game does not read had counts as free.
 - A button another control has **swaps** with the row's first button: put × on B and ○ goes to A, in one step. So
   every PSP control always has a button, and the game can always be confirmed and paused.
-- A row with no button (one of the moves) cannot take a PSP control's only button: the row says "The only
-  button of SELECT" for three seconds. It can take an extra button or a move's, which is then left with none.
+- A row with no button (one of the moves) cannot take a PSP control's only button: the row says "Give SELECT
+  another button first" for three seconds. It can take an extra button or a move's, which is then left with none.
 - The row's own button: removed if the row has two, otherwise nothing changes. Esc on the keyboard or a mouse click
   also leaves the row as it was.
-- L2 or R2 and a move take no button from each other: the button is added and stays where it was
+- L2, R2 or a D-pad direction and a move take no button from each other: the button is added and stays where it was
   ([below](#l2-and-r2-beside-the-moves)).
 
 A trigger counts once it passes Trigger point, unless it was already held when the row was chosen. The press that
@@ -96,7 +97,7 @@ nothing in the menus (patch 0148, [keyboard-controls.md](keyboard-controls.md)).
 - A shared button pressed again on one of its rows leaves that row, even as its only button, so the share is undone
   from either side.
 - A shared button is not the row's to give in a trade: a move whose only button is shared cannot take △'s only
-  button ("The only button of △"), as a move with no button cannot. A move that also has a button of its own trades
+  button ("Give △ another button first"), as a move with no button cannot. A move that also has a button of its own trades
   that one.
 - R3 (the camera's recentre, which works in a fight) and Confirm (menus only) and Back (menus only) (which work in
   the menus, as L2 and R2 do) share no pad button.
@@ -119,8 +120,50 @@ lists no L2 or R2 rows, and then nothing is shared.
 
 How: the profile names the extra buttons that may share (`extras_beside_combos`); `portablekit::binding_sharing()`
 adds them, from bit 16, to the combos that share their keys (`sharing_combos()`), and the menu and `settings.ini` pass
-that to the binding rules. `input::extra_beside_combo` is the pad's rule; the keyboard's `may_share` takes it in
+that to the binding rules. `input::beside_combo` (`extra_beside_combo` until patch 0170) is the pad's rule; the keyboard's `may_share` takes it in
 beside the sharing combos'. The pad's read already pressed every control a held button is on (`read_pad`).
+
+## The D-pad beside the moves
+
+> 27 December 2026. PortableKit patch 0170 (`GameProfile::dpad_beside_combos`, `input::kSharingDpad`,
+> `input::PadInput::beside_combos`, `hle_extension::beside_combo_buttons`, interface version 11) and the port's
+> `d012_combo_moves.*`, `d012_input.cpp`, `d012_comm_battle.cpp` and `d012_profile.cpp`.
+
+A player on Discord wanted the summon on D-pad right and got "The only button of D-pad right": a move had nothing to
+give back for it. Now any of the seven moves (dodge, dash, EX Mode, summon, Brave assist, HP assist and Paradigm
+Shift) can be on any of the four directions, by the rules L2 and R2 have: Summon and D-pad right are both on the
+button, another move takes it from Summon alone, a PSP control takes it from both, and pressed again on Summon it
+leaves Summon. The D-pad's row never loses its only button.
+
+- **In a fight** the button is the move and nothing else. The D-pad turns the camera there (left and right) and
+  brings it closer or further (up and down), so without this the summon would also swing the camera. The other
+  directions still move it, and so does the right stick.
+- **Everywhere else** it is the D-pad: the menus, the pause, the loading screen, the world map, the results and a
+  replay's viewer.
+- An **EX Burst**, whose aim and prompts may take a direction, gets both: the direction, and the move as the buttons
+  it stands for (Summon's is R + ○, which a burst takes as ○), as from any other button the move is on.
+- A direction that another button or key holds as well (D-pad right on a paddle too, the keyboard's arrow, the touch
+  controls, Right stick > D-pad) is still the D-pad's.
+- A button held as the fight pauses stays the move's until it is let go, so it does not move the pause's cursor.
+
+With the game's own option that moves the fighter with the D-pad, a direction on a move no longer walks that way.
+
+How: L2 and R2 need nothing more, as the game never sees them. The D-pad it reads itself, so PortableKit's read of
+the pad and the keyboard also reports the directions held only by a button or key that a move has too, and the port
+takes those out of the button word where it reads the pad, for both players (`combo_moves::fight_buttons`). That is
+before the game, the input record and an online battle's other copy get it, so a replay and both copies hold what the
+fight saw, and neither the replay's nor the link's format changes. A fight is what the shared menu keys take for one
+(phases 2 to 4, flow 0, the pause list closed) with no EX Burst running (`*0x08A405E0`, `+0x278`) and no replay
+playing (mode 9). `D012_TRACE_COMBO_MOVES=1` logs each change ("player 1: D-pad 0x20 left to the moves").
+
+**Checked** (27 December, Windows, a scripted pad): PortableKit's input tests put every move on every direction, on the
+pad and on the keyboard, and the port's tests cover what a fight and a pause get. In Training: D-pad right held on
+Summon left the camera where it was while D-pad left turned it; dodge, dash, Brave assist, EX Mode and Paradigm Shift
+were made from the D-pad; held into the pause it did not move the cursor, and pressed again it changed the pause's
+rows; the menus from the title to the fight took the shared directions; an EX Burst got the direction. The page added,
+moved and saved the buttons, and refused START with the new words. Summon and HP assist reached the game as R + ○ and
+L + □, but neither was seen to come out: no summon was equipped, and L + □ on its own buttons did nothing there
+either. Not run: a saved replay, an online battle, player 2's pad, the world map, a disc mod, Linux, Android, macOS.
 
 ## Confirm button and Swap shoulders and triggers
 

@@ -47,6 +47,15 @@
 // else. Not table A against table B: a fighter's own code asks for table A's
 // circle too (battle 0x08B36C04), so while they fight nothing is hidden.
 //
+// A D-pad direction may be on a move's key or pad button too
+// (GameProfile::dpad_beside_combos): the summon on D-pad right. The menus see
+// only the D-pad, as a move presses nothing there; a fight would see both, the
+// summon and the camera turned by the D-pad. So while they fight, the
+// directions held only that way (hle_extension::beside_combo_buttons()) are
+// taken out of the button word where the port reads it, before the game, the
+// input record or an online battle's other copy gets it (fight_buttons()):
+// replays and both copies then hold what the fight saw.
+//
 // MIT licence; see port/README.md.
 #pragma once
 
@@ -60,6 +69,9 @@
 
 namespace portablekit {
 class HleRegistrar;
+}
+namespace psprecomp {
+class GuestMemory;
 }
 
 namespace d012::combo_moves {
@@ -225,6 +237,28 @@ inline constexpr std::uint32_t kTableABits = 0x000FFFFFu;
 // (shift_button).
 [[nodiscard]] bool answers(Guest *g, gaddr pad, std::uint32_t field, std::uint32_t lo, std::uint32_t hi,
                            std::uint32_t from);
+
+inline constexpr std::uint32_t kDpad = 0x00F0u;
+
+// The button word less the D-pad directions a move's key or button holds:
+// `beside`, those held only that way (hle_extension::beside_combo_buttons()),
+// `fighting` whether the moves act now. A direction taken out stays out until
+// it is let go (`taken`, kept between reads), so a fight paused with the
+// summon's button still down does not move the pause's cursor.
+[[nodiscard]] constexpr std::uint32_t without_moves_dpad(std::uint32_t buttons, std::uint32_t beside, bool fighting,
+                                                         std::uint32_t &taken) {
+    const std::uint32_t shared = buttons & beside & kDpad;
+    taken = fighting ? shared : taken & shared;
+    return buttons & ~taken;
+}
+
+// The same for a player's pad as it is read (0 player 1's, 1 player 2's),
+// told from the game's memory: a fight as hidden() knows one, and neither an
+// EX Burst, whose aim and prompts may take the D-pad, nor a replay, whose
+// viewer does.
+[[nodiscard]] std::uint32_t fight_buttons(Guest *g, int player, std::uint32_t buttons, std::uint32_t beside);
+[[nodiscard]] std::uint32_t fight_buttons(psprecomp::GuestMemory &memory, int player, std::uint32_t buttons,
+                                          std::uint32_t beside);
 
 // Whether the keys press their own bits (no D012_COMBOS_AS_BUTTONS).
 [[nodiscard]] bool on();

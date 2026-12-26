@@ -38,6 +38,7 @@
 #include "d012_comm_battle.hpp"
 
 #include "d012_camera.hpp"
+#include "d012_combo_moves.hpp"
 #include "d012_decomp_harness.hpp"
 #include "d012_decomp_pad.hpp"
 #include "d012_net.hpp"
@@ -372,7 +373,7 @@ input::Pad sample_mine(Guest *g, int player) {
     const ext::SecondPad now = ext::first_pad_now();
     input::Pad mine;
     mine.connected = now.connected;
-    mine.buttons = now.buttons;
+    mine.buttons = combo_moves::fight_buttons(g, 0, now.buttons, now.beside_combos);
     mine.extra = now.extra;
     mine.lx = now.analog_x;
     mine.ly = now.analog_y;
@@ -624,7 +625,7 @@ void run_handler(Guest *g, const decomp::CallState &in, GuestRegs &out) {
     const ext::SecondPad now = ext::first_pad_now();
     input::Pad mine;
     mine.connected = now.connected;
-    mine.buttons = now.buttons;
+    mine.buttons = combo_moves::fight_buttons(g, 0, now.buttons, now.beside_combos);
     mine.extra = now.extra;
     mine.lx = now.analog_x;
     mine.ly = now.analog_y;

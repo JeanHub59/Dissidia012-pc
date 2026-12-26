@@ -3852,6 +3852,23 @@ void test_combo_moves() {
            "shared key: table B's bits (a fight's) are never hidden");
     expect(hidden_bits(table_a, 0x309u, 0x1u, true) == 0x1u,
            "shared key: a row of several buttons goes with any of them");
+
+    // The summon on D-pad right (dpad_beside_combos): a fight sees the summon alone, a menu the D-pad too.
+    const std::uint32_t right = 0x20u, up = 0x10u, summon = kMoves[3].own_bit;
+    std::uint32_t taken = 0u;
+    expect(without_moves_dpad(right | summon, right, false, taken) == (right | summon) && taken == 0u,
+           "D-pad beside a move: a menu gets the direction");
+    expect(without_moves_dpad(right | up | summon, right, true, taken) == (up | summon) && taken == right,
+           "D-pad beside a move: a fight gets the move and the other directions");
+    expect(without_moves_dpad(right | summon, right, false, taken) == summon && taken == right,
+           "D-pad beside a move: held into the pause, it stays out");
+    expect(without_moves_dpad(0u, 0u, false, taken) == 0u && taken == 0u &&
+               without_moves_dpad(right | summon, right, false, taken) == (right | summon),
+           "D-pad beside a move: let go and pressed again, the pause gets it");
+    expect(without_moves_dpad(right | summon, 0u, true, taken) == (right | summon) && taken == 0u,
+           "D-pad beside a move: a direction another button holds too is the D-pad's");
+    expect(without_moves_dpad(right | kCross, right | kCross, true, taken) == kCross,
+           "D-pad beside a move: only the D-pad is ever taken out");
 }
 
 void test_replay_track() {

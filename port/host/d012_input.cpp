@@ -33,6 +33,7 @@
 
 #include "d012_input.hpp"
 
+#include "d012_combo_moves.hpp"
 #include "d012_rollback.hpp"
 #include "snapshot.hpp"
 #include "d012_net.hpp"
@@ -212,11 +213,11 @@ Pad live_player1(psprecomp::GuestMemory &memory, std::uint32_t buffer, std::uint
     return p;
 }
 
-Pad live_player2() {
+Pad live_player2(psprecomp::GuestMemory &memory) {
     const ext::SecondPad pad = ext::second_pad();
     Pad p;
     p.connected = pad.connected;
-    p.buttons = pad.buttons;
+    p.buttons = combo_moves::fight_buttons(memory, 1, pad.buttons, pad.beside_combos);
     p.extra = pad.extra;
     p.lx = pad.analog_x;
     p.ly = pad.analog_y;
@@ -490,11 +491,21 @@ void install(portablekit::HleRegistrar &hle) {
         previous(rt, ctx);
         State &s = state();
         psprecomp::GuestMemory &memory = rt.memory();
+        // In a fight, a D-pad direction on a move's key or button is only the move.
+        if (buffer != 0u) {
+            const std::uint32_t last = memory.load32(buffer + (count - 1u) * 16u + 4u);
+            const std::uint32_t taken =
+                last & ~combo_moves::fight_buttons(memory, 0, last, ext::beside_combo_buttons());
+            for (std::uint32_t i = 0; taken != 0u && i < count; ++i) {
+                const std::uint32_t at = buffer + i * 16u + 4u;
+                memory.store32(at, memory.load32(at) & ~taken);
+            }
+        }
         Frame f;
         f.read = s.reads++;
         if (net::active()) {
             net::Local mine;
-            mine.pad = s.second_pad ? live_player2() : live_player1(memory, buffer, count);
+            mine.pad = s.second_pad ? live_player2(memory) : live_player1(memory, buffer, count);
             if (s.dialog.status == status::kVisible) mine.dialog = s.dialog.clicked;
             s.dialog.clicked = 0u;
 #if defined(PORTABLEKIT_HAS_RENDERER)
@@ -511,7 +522,7 @@ void install(portablekit::HleRegistrar &hle) {
             }
         } else {
             f.player1 = live_player1(memory, buffer, count);
-            f.player2 = live_player2();
+            f.player2 = live_player2(memory);
             if (s.dialog.status == status::kVisible) f.dialog = s.dialog.clicked;
             s.dialog.clicked = 0u;
 #if defined(PORTABLEKIT_HAS_RENDERER)

@@ -181,6 +181,15 @@ skill pages L2 or R2. With a disc mod on, only L2 shares: R2 needs a key of its 
 why it holds are in [gamepad-buttons.md](gamepad-buttons.md#l2-and-r2-beside-the-moves), where it began, for the
 pad's triggers.
 
+## The D-pad beside the moves
+
+> 27 December 2026, PortableKit patch 0170.
+
+A key, or a notch of the wheel, on a D-pad direction can be a move's too, by the same rules: in a fight it makes the
+move and does not turn the camera, everywhere else it is the D-pad
+([gamepad-buttons.md](gamepad-buttons.md#the-d-pad-beside-the-moves)). So the wheel can dodge in a fight and still
+move through the lists.
+
 ## The mouse wheel
 
 **Wheel Up** and **Wheel Down** can be bound to any control. Each notch is one short press: the control is held for

@@ -16,6 +16,7 @@
 #include <algorithm>
 #include <cstdlib>
 #include <iostream>
+#include <stdexcept>
 
 namespace d012::combo_moves {
 namespace {
@@ -39,6 +40,9 @@ constexpr gaddr kBattleCode = 0x08B2F2E4u;
 constexpr gaddr kFlow = 0x08B0CF20u;
 // FIELD +0x230 + 0x10: the pause list's state, 0 while it is closed (d012_training.cpp).
 constexpr std::uint32_t kPauseListState = 0x240u;
+// -> the EX Burst object, and its word that is 0 but while one runs (d012_split_view.cpp).
+constexpr gaddr kBurstObject = 0x08A405E0u;
+constexpr std::uint32_t kBurstRunning = 0x278u;
 
 bool in_ram(Guest *g, gaddr address, std::uint32_t length) {
     const std::uint32_t offset = (address & 0x1FFFFFFFu) - GUEST_RAM_BASE;
@@ -74,7 +78,38 @@ bool fighting(Guest *g) {
     return in_ram(g, flow, 12u) && g_ld32(g, flow + 8u) == 0u && g_ld32(g, field + kPauseListState) == 0u;
 }
 
+// A fight whose fighters the pads move: no EX Burst running, no replay played.
+bool moves_act(Guest *g) {
+    if (!fighting(g) || g_ld32s(g, g_ld32(g, G_BATTLE) + FIELD_MODE) == FIELD_MODE_REPLAY) return false;
+    const gaddr burst = g_ld32(g, kBurstObject);
+    return !in_ram(g, burst, kBurstRunning + 4u) || g_ld32(g, burst + kBurstRunning) == 0u;
+}
+
 } // namespace
+
+std::uint32_t fight_buttons(Guest *g, int player, std::uint32_t buttons, std::uint32_t beside) {
+    static std::uint32_t taken[2]{};
+    std::uint32_t &mine = taken[player == 0 ? 0 : 1];
+    const std::uint32_t before = mine;
+    const std::uint32_t out =
+        without_moves_dpad(buttons, beside, (buttons & beside & kDpad) != 0u && moves_act(g), mine);
+    // D012_TRACE_COMBO_MOVES=1: each change of what is taken out.
+    static const bool trace = std::getenv("D012_TRACE_COMBO_MOVES") != nullptr;
+    if (trace && mine != before)
+        std::cout << "[move] player " << player + 1 << ": D-pad 0x" << std::hex << mine << std::dec
+                  << " left to the moves" << std::endl;
+    return out;
+}
+
+std::uint32_t fight_buttons(psprecomp::GuestMemory &memory, int player, std::uint32_t buttons, std::uint32_t beside) {
+    Guest g{};
+    g.ram_size = memory.size();
+    g.ram = memory.raw_pointer(GUEST_RAM_BASE, g.ram_size);
+    g.fault = [](Guest *, const char *what, gaddr address) {
+        throw std::runtime_error(std::string("combo moves: ") + what + " " + psprecomp::hex32(address));
+    };
+    return fight_buttons(&g, player, buttons, beside);
+}
 
 bool on() {
     // PortableKit's switch: with it the keys press their two buttons.
