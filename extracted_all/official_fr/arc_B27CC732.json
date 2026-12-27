@@ -1,0 +1,116 @@
+{
+  "type": "arc",
+  "hash": "B27CC732",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "So you've come, Cecil.",
+          "fr": "Alors, tu es venu, Cecil."
+        },
+        {
+          "id": 1,
+          "en": "Why tell me the secret of the crystal?",
+          "fr": "Pourquoi tenais-tu à me dire le secret du\ncristal ?"
+        },
+        {
+          "id": 2,
+          "en": "And why have you come all this way?",
+          "fr": "Et pourquoi as-tu fait tout ce chemin ?"
+        },
+        {
+          "id": 3,
+          "en": "Most likely for the same reason.\nA brother cares for his kin.",
+          "fr": "Probablement pour la même raison.\nL'amour fraternel."
+        },
+        {
+          "id": 4,
+          "en": "Cecil...I am here to gauge\nwhether or not you are worthy",
+          "fr": "Cecil... Je suis ici pour estimer\nsi oui ou non tu es digne"
+        },
+        {
+          "id": 5,
+          "en": "of obtaining the crystal.",
+          "fr": "d'obtenir le cristal."
+        },
+        {
+          "id": 6,
+          "en": "Worthy?",
+          "fr": "Digne ?"
+        },
+        {
+          "id": 7,
+          "en": "Indeed. That is why―",
+          "fr": "En effet. C'est la raison..."
+        },
+        {
+          "id": 8,
+          "en": "Two lost souls, wandering in the dark.\nOr is this what they mean by brotherly love?",
+          "fr": "Deux âmes perdues errant dans le noir.\nC'est ça l'amour fraternel ?"
+        },
+        {
+          "id": 9,
+          "en": "I did not expect you to be bound yet\nto the other side, Golbez.",
+          "fr": "Je ne pensais pas que tu serais déjà\nrallié à l'autre camp, Golbez."
+        },
+        {
+          "id": 10,
+          "en": "You are a fool and a coward,\nlonging for the light!",
+          "fr": "Tu es un imbécile doublé d'un lâche,\navide de lumière."
+        },
+        {
+          "id": 11,
+          "en": "It's none of your concern.",
+          "fr": "Ce que je suis ne te regarde pas."
+        },
+        {
+          "id": 12,
+          "en": "On the contrary, feeble mortal.",
+          "fr": "Au contraire misérable mortel."
+        },
+        {
+          "id": 13,
+          "en": "For it is I who shall punish those who betray us!",
+          "fr": "Car c'est moi qui punis ceux\nqui nous trahissent !"
+        },
+        {
+          "id": 14,
+          "en": "I won't let you lay a finger on him!",
+          "fr": "Je ne te laisserai pas l'approcher !"
+        },
+        {
+          "id": 15,
+          "en": "Cecil!",
+          "fr": "Cecil !"
+        },
+        {
+          "id": 16,
+          "en": "I don't know if you'll deem me worthy. But...",
+          "fr": "Je ne sais pas si tu vas trouver\nque j'ai de la valeur, mais..."
+        },
+        {
+          "id": 17,
+          "en": "at least I can show you my strength!",
+          "fr": "Je vais te montrer ce que j'ai dans le ventre !"
+        },
+        {
+          "id": 18,
+          "en": "So you would willingly defend a traitor?",
+          "fr": "Ainsi, tu défendrais un traître en\npleine connaissance de cause ?"
+        },
+        {
+          "id": 19,
+          "en": "What fools you are, the both of you.",
+          "fr": "Vous êtes deux imbéciles..."
+        },
+        {
+          "id": 20,
+          "en": "You and your ignorance shall return to the Void!",
+          "fr": "Vous et votre ignorance allez\nretourner dans le Void !"
+        }
+      ]
+    }
+  ]
+}

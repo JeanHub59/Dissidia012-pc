@@ -1,0 +1,61 @@
+{
+  "type": "arc",
+  "hash": "EEFBCC72",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Hey, Bartz. Wanna have a race?",
+          "fr": "Eh Bartz. Tu veux faire la course ?"
+        },
+        {
+          "id": 1,
+          "en": "A race?",
+          "fr": "La course ?"
+        },
+        {
+          "id": 2,
+          "en": "Yeah. Whoever finds his crystal first wins.\nWhat do you think?",
+          "fr": "Oui. Celui qui trouve le cristal le premier\ngagne. Ça te dit ?"
+        },
+        {
+          "id": 3,
+          "en": "So it's a treasure hunt.\nThis is gonna be easy.",
+          "fr": "Donc c'est une chasse au trésor.\nÇa va être du gâteau."
+        },
+        {
+          "id": 4,
+          "en": "Hey, don't forget. You're talking\nto a professional thief here.",
+          "fr": "Eh, n'oublie pas que tu t'adresses à un\nvéritable voleur."
+        },
+        {
+          "id": 5,
+          "en": "Then I'm going to be just like\nthe thief and steal victory!",
+          "fr": "Alors, je vais imiter monsieur le voleur et\nremporter la victoire !"
+        },
+        {
+          "id": 6,
+          "en": "The treasure...is this way!",
+          "fr": "Le trésor est... par là !"
+        },
+        {
+          "id": 7,
+          "en": "The treasure...is this way!",
+          "fr": "Le trésor est... par là !"
+        },
+        {
+          "id": 8,
+          "en": "Go, go, go!",
+          "fr": "Allez, allez, allez !"
+        },
+        {
+          "id": 9,
+          "en": "Is that supposed to be me?",
+          "fr": "C'est supposé être moi, ça ?"
+        }
+      ]
+    }
+  ]
+}

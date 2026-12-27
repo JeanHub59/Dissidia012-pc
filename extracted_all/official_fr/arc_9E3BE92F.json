@@ -1,0 +1,116 @@
+{
+  "type": "arc",
+  "hash": "9E3BE92F",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Okay! All clear over here!",
+          "fr": "OK ! La voie est libre !"
+        },
+        {
+          "id": 1,
+          "en": "Huh? Firion!",
+          "fr": "Hein ? Firion ?"
+        },
+        {
+          "id": 2,
+          "en": "Yoohoo!",
+          "fr": "Ohé !"
+        },
+        {
+          "id": 3,
+          "en": "Rosebud! Where are you?",
+          "fr": "Ma petite rose !"
+        },
+        {
+          "id": 4,
+          "en": "Is he lost?",
+          "fr": "Il s'est perdu ?"
+        },
+        {
+          "id": 5,
+          "en": "Well, well, well.\nIf it isn't Jecht's little boy.",
+          "fr": "Tiens, tiens, tiens. Mais c'est mon fiston."
+        },
+        {
+          "id": 6,
+          "en": "Dad!",
+          "fr": "Papa !"
+        },
+        {
+          "id": 7,
+          "en": "What's wrong? I'm standing right here.\nCome and get me.",
+          "fr": "Qu'est-ce qu'il y a ? Je suis là.\nViens me chercher."
+        },
+        {
+          "id": 8,
+          "en": "Or are you so scared that\nyou can't even move?",
+          "fr": "À moins que tu aies tellement peur\nque tu ne puisses pas bouger..."
+        },
+        {
+          "id": 9,
+          "en": "I'm not scared!",
+          "fr": "Quoi, tu crois vraiment que j'ai peur ?"
+        },
+        {
+          "id": 10,
+          "en": "Silence.",
+          "fr": "Silence."
+        },
+        {
+          "id": 11,
+          "en": "What is it now, Your Majesty?",
+          "fr": "Qu'y a-t-il ?"
+        },
+        {
+          "id": 12,
+          "en": "Your son stands before you\ndriven by a fierce hatred.",
+          "fr": "Votre fils se tient devant vous, rongé\npar la haine."
+        },
+        {
+          "id": 13,
+          "en": "This does not aid us in our endeavors.",
+          "fr": "Cela n'aide pas beaucoup nos affaires."
+        },
+        {
+          "id": 14,
+          "en": "What a hassle.",
+          "fr": "Bon. Quelle plaie !"
+        },
+        {
+          "id": 15,
+          "en": "What are you guys babbling about!?",
+          "fr": "De quoi parlez-vous ?"
+        },
+        {
+          "id": 16,
+          "en": "He says we can't fight today.\nLet's save it for later.",
+          "fr": "Il dit qu'on ne peut pas se battre\naujourd'hui. Ce n'est que partie remise."
+        },
+        {
+          "id": 17,
+          "en": "Wait a minute!\nDon't bail out on me!",
+          "fr": "Minute !\nReste ici !"
+        },
+        {
+          "id": 18,
+          "en": "Do you hate your father?",
+          "fr": "Détestes-tu ton père ?"
+        },
+        {
+          "id": 19,
+          "en": "Outta the way!",
+          "fr": "Dégage !"
+        },
+        {
+          "id": 20,
+          "en": "I suggest you direct that\naggression towards me.",
+          "fr": "Tu devrais diriger toute ton animosité\nenvers lui sur moi."
+        }
+      ]
+    }
+  ]
+}

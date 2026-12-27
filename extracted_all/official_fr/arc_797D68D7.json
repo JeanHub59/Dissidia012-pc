@@ -1,0 +1,71 @@
+{
+  "type": "arc",
+  "hash": "797D68D7",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "What is it that drives you?",
+          "fr": "Qu'est-ce qui te motive ?"
+        },
+        {
+          "id": 1,
+          "en": "Only myself.",
+          "fr": "Simplement moi-même."
+        },
+        {
+          "id": 2,
+          "en": "You don't exist anywhere.",
+          "fr": "Tu n'existes même pas."
+        },
+        {
+          "id": 3,
+          "en": "Enough!",
+          "fr": "Assez !"
+        },
+        {
+          "id": 4,
+          "en": "Looking for a reason to fight,\nwandering around for an answer...",
+          "fr": "Chercher une raison pour me battre,\nune réponse à mes questions..."
+        },
+        {
+          "id": 5,
+          "en": "They're all my decisions.",
+          "fr": "Ce sont mes choix..."
+        },
+        {
+          "id": 6,
+          "en": "I'm not tied to you anymore!",
+          "fr": "Je ne dépends plus de toi !"
+        },
+        {
+          "id": 7,
+          "en": "Yet my shadow is burned into your heart.",
+          "fr": "Pourtant, mon ombre se consume dans\nton cœur."
+        },
+        {
+          "id": 8,
+          "en": "We'll meet again, Cloud.",
+          "fr": "Nous nous retrouverons, Cloud."
+        },
+        {
+          "id": 9,
+          "en": "I'll keep coming back―\nas long as you are who you are.",
+          "fr": "Je reviendrai toujours, tant que tu seras\nce que tu es."
+        },
+        {
+          "id": 10,
+          "en": "No thanks.",
+          "fr": "Ce n'est pas la peine."
+        },
+        {
+          "id": 11,
+          "en": "The one I really want to meet is...",
+          "fr": "J'ai d'ailleurs quelqu'un d'autre à voir..."
+        }
+      ]
+    }
+  ]
+}

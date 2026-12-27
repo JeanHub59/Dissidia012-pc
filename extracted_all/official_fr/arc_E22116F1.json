@@ -1,0 +1,51 @@
+{
+  "type": "arc",
+  "hash": "E22116F1",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Time waits for no one.",
+          "fr": "Le temps n'attend personne."
+        },
+        {
+          "id": 1,
+          "en": "You can grab it, but it flies as\nsoon as you loosen your grip.",
+          "fr": "Tu peux l'attraper, mais il s'échappe\ndès que tu relâches prise."
+        },
+        {
+          "id": 2,
+          "en": "To condense and to bind―\nthis is all I desire!",
+          "fr": "Comprimer et lier ; c'est tout ce que\nje désire !"
+        },
+        {
+          "id": 3,
+          "en": "No one can take away our time.",
+          "fr": "Personne n'a le droit de nous enlever\nnotre temps."
+        },
+        {
+          "id": 4,
+          "en": "But all is destined to fade, merely\nto be swept away by each moment!",
+          "fr": "Tout est voué à s'évanouir, à être chassé\npar chaque moment qui passe."
+        },
+        {
+          "id": 5,
+          "en": "I couldn't stand a day without a past or future.",
+          "fr": "Je ne supporterais pas de vivre sans passé ni futur."
+        },
+        {
+          "id": 6,
+          "en": "I need to live each moment―",
+          "fr": "J'ai besoin de vivre chaque moment,"
+        },
+        {
+          "id": 7,
+          "en": "to keep fighting here and now.",
+          "fr": "pour continuer à me battre ici et maintenant."
+        }
+      ]
+    }
+  ]
+}

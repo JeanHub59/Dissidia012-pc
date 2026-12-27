@@ -1,0 +1,46 @@
+{
+  "type": "arc",
+  "hash": "D8ABD682",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Just give it up already.\nI wanna know where Bartz is!",
+          "fr": "Crache le morceau.\nJe veux savoir où est Bartz !"
+        },
+        {
+          "id": 1,
+          "en": "I'm afraid the mouse is...",
+          "fr": "J'ai bien peur que la souris ne soit..."
+        },
+        {
+          "id": 2,
+          "en": "SMACK",
+          "fr": "PAF !"
+        },
+        {
+          "id": 3,
+          "en": "...dab in the middle\nof enemy territory.",
+          "fr": "... au beau milieu du territoire ennemi."
+        },
+        {
+          "id": 4,
+          "en": "Go look for him if you want, but\nyou'll just be wasting your time!",
+          "fr": "Va le chercher si tu veux,\nmais tu perds ton temps !"
+        },
+        {
+          "id": 5,
+          "en": "Bartz...",
+          "fr": "Bartz..."
+        },
+        {
+          "id": 6,
+          "en": "I'm coming to find you!",
+          "fr": "J'arrive !"
+        }
+      ]
+    }
+  ]
+}

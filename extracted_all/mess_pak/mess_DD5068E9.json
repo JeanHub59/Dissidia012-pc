@@ -1,0 +1,265 @@
+{
+  "hash": "0xDD5068E9",
+  "type": "mess",
+  "subtable_count": 2,
+  "total_strings": 49,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 36,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Normal Mode",
+          "fr": "Mode Normal"
+        },
+        {
+          "id": 1,
+          "en": "Hard Mode",
+          "fr": "Mode Difficile"
+        },
+        {
+          "id": 2,
+          "en": "Time Attack",
+          "fr": "Contre-la-montre"
+        },
+        {
+          "id": 3,
+          "en": "Defeat a lineup of 5 opponents.\nRewards await you if you can last 'til the end.",
+          "fr": "Vainquez une série de 5 adversaires.\nDes récompenses vous attendent au bout."
+        },
+        {
+          "id": 4,
+          "en": "Defeat a lineup of 8 opponents.\nOpponents are fiercer than in Normal Mode.",
+          "fr": "Vainquez une série de 8 adversaires.\nLes ennemis sont plus coriaces qu'en Mode Normal."
+        },
+        {
+          "id": 5,
+          "en": "Select a character to use to defeat 10 opponents\nin timed matches. The quicker you win, the better\nthe rewards.",
+          "fr": "Choisissez un personnage pour battre 10 ennemis\nau chronomètre. Plus vous gagnez vite, meilleures\nsont les récompenses."
+        },
+        {
+          "id": 6,
+          "en": "Applies the \"Official Rules\" preset rule to all modes.",
+          "fr": "Applique les « Règles officielles » à tous les modes."
+        },
+        {
+          "id": 7,
+          "en": "A mode for experienced DISSIDIA players.\nTry out the improved battle system!!",
+          "fr": "Un mode pour les joueurs expérimentés de DISSIDIA.\nEssayez le système de combat amélioré !!"
+        },
+        {
+          "id": 8,
+          "en": "A mode for experienced DISSIDIA players.\nSuggested for those you have mastered Normal mode.",
+          "fr": "Un mode pour les joueurs expérimentés de DISSIDIA.\nConseillé après avoir maîtrisé le Mode Normal."
+        },
+        {
+          "id": 9,
+          "en": "Trial Mode",
+          "fr": "Mode Essai"
+        },
+        {
+          "id": 10,
+          "en": "A mode for new players to DISSIDIA or\nthose who haven't played in a while.\nTest your skills here first!",
+          "fr": "Un mode pour les nouveaux joueurs de DISSIDIA\nou ceux qui reprennent le jeu.\nTestez vos talents ici en premier !"
+        },
+        {
+          "id": 11,
+          "en": "Action-style",
+          "fr": "Style Action"
+        },
+        {
+          "id": 12,
+          "en": "RPG Mode",
+          "fr": "Mode RPG"
+        },
+        {
+          "id": 13,
+          "en": "Select control type.",
+          "fr": "Choisissez le type de commandes."
+        },
+        {
+          "id": 14,
+          "en": "Quick",
+          "fr": "Rapide"
+        },
+        {
+          "id": 15,
+          "en": "Standard",
+          "fr": "Standard"
+        },
+        {
+          "id": 16,
+          "en": "Defeat a lineup of 3 opponents.\nAll settings are chosen at random.\nRewards await you if you can last 'til the end.",
+          "fr": "Vainquez une série de 3 adversaires.\nTous les paramètres sont aléatoires.\nDes récompenses vous attendent au bout."
+        },
+        {
+          "id": 17,
+          "en": "Defeat a random lineup of 5 opponents.\nPlayable character can be selected.\nDifferent rewards await based on difficulty.",
+          "fr": "Vainquez une série aléatoire de 5 ennemis.\nPersonnage jouable au choix.\nLes récompenses varient selon la difficulté."
+        },
+        {
+          "id": 18,
+          "en": "Custom",
+          "fr": "Personnalisé"
+        },
+        {
+          "id": 19,
+          "en": "Preset",
+          "fr": "Prédéfini"
+        },
+        {
+          "id": 20,
+          "en": "Select a difficulty setting.",
+          "fr": "Choisissez la difficulté."
+        },
+        {
+          "id": 21,
+          "en": "Easy",
+          "fr": "Facile"
+        },
+        {
+          "id": 22,
+          "en": "Normal",
+          "fr": "Normal"
+        },
+        {
+          "id": 23,
+          "en": "Hard",
+          "fr": "Difficile"
+        },
+        {
+          "id": 24,
+          "en": "Select a course.",
+          "fr": "Choisissez un parcours."
+        },
+        {
+          "id": 25,
+          "en": "Iron Course (Lv 20 or below)",
+          "fr": "Parcours Fer (Niv. 20 ou moins)"
+        },
+        {
+          "id": 26,
+          "en": "Mythril Course (Lv 50 or below)",
+          "fr": "Parcours Mithril (Niv. 50 ou moins)"
+        },
+        {
+          "id": 27,
+          "en": "Crystal Course (No restrictions)",
+          "fr": "Parcours Cristal (Sans restriction)"
+        },
+        {
+          "id": 28,
+          "en": "Select preset level.",
+          "fr": "Choisissez le niveau prédéfini."
+        },
+        {
+          "id": 29,
+          "en": "Lv 20",
+          "fr": "Niv. 20"
+        },
+        {
+          "id": 30,
+          "en": "Lv 50",
+          "fr": "Niv. 50"
+        },
+        {
+          "id": 31,
+          "en": "Lv 100",
+          "fr": "Niv. 100"
+        },
+        {
+          "id": 32,
+          "en": "Commence battle?",
+          "fr": "Lancer le combat ?"
+        },
+        {
+          "id": 33,
+          "en": "Lv 20 (Iron Course)",
+          "fr": "Niv. 20 (Parcours Fer)"
+        },
+        {
+          "id": 34,
+          "en": "Lv 50 (Mythril Course)",
+          "fr": "Niv. 50 (Parcours Mithril)"
+        },
+        {
+          "id": 35,
+          "en": "Lv 100 (Crystal Course)",
+          "fr": "Niv. 100 (Parcours Cristal)"
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "count": 13,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Arcade Mode",
+          "fr": "Mode Arcade"
+        },
+        {
+          "id": 1,
+          "en": "◆What Is Arcade Mode?",
+          "fr": "◆Qu'est-ce que le Mode Arcade ?"
+        },
+        {
+          "id": 2,
+          "en": "◆Custom & Preset Characters",
+          "fr": "◆Persos personnalisés et prédéfinis"
+        },
+        {
+          "id": 3,
+          "en": "◆Rewards",
+          "fr": "◆Récompenses"
+        },
+        {
+          "id": 4,
+          "en": "◆Time Attack",
+          "fr": "◆Contre-la-montre"
+        },
+        {
+          "id": 5,
+          "en": "Hoots mon! This your first time trying out <U+0010>膁<U+FF01>Arcade\nMode<U+001B>? I'll be filling you in, so pay attention!\n\nArcade Mode is a mode where you <U+0010>脁<U+FF81>fight through\nconsecutive battles to win a prize!<U+001B>\n\n<U+0010>脁<U+FF81>We've prepared some pre-customized characters for\nyou here<U+001B> so you can jump straight to the fisticuffs!",
+          "fr": "Ohé l'ami ! Première fois en <U+0010>膁<U+FF01>Mode Arcade<U+001B> ?\nÉcoute bien ce que je vais t'expliquer !\n\nEn Mode Arcade, tu <U+0010>脁<U+FF81>enchaînes les duels pour\nremporter un prix !<U+001B>\n\n<U+0010>脁<U+FF81>Des combattants déjà configurés sont prêts<U+001B>\npour que tu puisses te battre sans attendre !"
+        },
+        {
+          "id": 6,
+          "en": "There're two modes for you to play from first. There's\n<U+0010>脁<U+FF81>Quick Mode<U+001B>, where yae use a randomly selected\ncharacter, and <U+0010>脁<U+FF81>Standard Mode<U+001B>, where yae can choose\na character of yer liking. Meeting certain\nconditions'll unlock <U+0010>脁<U+FF81>Time Attack Mode<U+001B>, where you have\nto beat a number of foes in a specified time.\n\nEach option has courses of differing difficulty,\nso don't be shy if you have weak characters.",
+          "fr": "Deux modes s'offrent d'abord à toi : le <U+0010>脁<U+FF81>Mode\nRapide<U+001B>, avec un héros tiré au hasard, et le <U+0010>脁<U+FF81>Mode\nStandard<U+001B>, où tu choisis ton favori. Remplis\ncertaines conditions pour débloquer le <U+0010>脁<U+FF81>Contre-la-\nmontre<U+001B> et vaincre tes rivaux dans le temps imparti.\n\nChaque mode propose plusieurs difficultés."
+        },
+        {
+          "id": 7,
+          "en": "As for Arcade Mode, <U+0010>脁<U+FF81>\"Official Rules,\"\na type of preset rules, are used<U+001B> to make\nthings funner.\n\nSimply put, these rules <U+0010>脁<U+FF81>prohibit ye from\nusing breakable accessories or strong summons<U+001B>.\n\nCheck out the Original Rules bit in the <U+0010>膁<U+FF01>Data\nConfig<U+001B> if yer interested in the details.",
+          "fr": "En Mode Arcade, les <U+0010>脁<U+FF81>« Règles officielles »\ns'appliquent<U+001B> pour pimenter les duels.\n\nEn bref, ces règles <U+0010>脁<U+FF81>interdisent les accessoires\nfragiles et les invocations puissantes<U+001B>.\n\nConsulte les Règles originales dans <U+0010>膁<U+FF01>Config.\ndonnées<U+001B> si tu veux tous les détails."
+        },
+        {
+          "id": 8,
+          "en": "Now for Standard and Time Attack Mode, you can\nchoose to use either <U+0010>膁<U+FF01>Preset<U+001B> or <U+0010>膁<U+FF01>Custom<U+001B> characters.\n\n<U+0010>膁<U+FF01>Preset<U+001B> refers to <U+0010>脁<U+FF81>characters that have undergone\ncustomization to meet yer needs<U+001B> while <U+0010>膁<U+FF01>Custom<U+001B> is where\n<U+0010>脁<U+FF81>you use characters that you've customized yerself<U+001B>.",
+          "fr": "En Modes Standard et Contre-la-montre, tu peux\njouer en <U+0010>膁<U+FF01>Prédéfini<U+001B> ou en <U+0010>膁<U+FF01>Personnalisé<U+001B>.\n\n<U+0010>膁<U+FF01>Prédéfini<U+001B> désigne <U+0010>脁<U+FF81>des héros déjà équipés selon\ntes besoins<U+001B>, tandis que <U+0010>膁<U+FF01>Personnalisé<U+001B> utilise\n<U+0010>脁<U+FF81>les combattants que tu as préparés toi-même<U+001B>."
+        },
+        {
+          "id": 9,
+          "en": "At first only Lv 20 characters are selectable in\nPreset, but you can use the <U+0010>膁<U+FF01>PP Catalog<U+001B> <U+0010>脁<U+FF81>to\nunlock higher level characters!<U+001B>\n\nWhat's that? Ye can't select a warrior of Chaos?\nThen go back to the <U+0010>膁<U+FF01>PP Catalog<U+001B> lad! Unlocking a\ncharacter there'll allow ye to use them in\nArcade Mode.",
+          "fr": "Au départ, seuls les héros niv. 20 sont dispo\nen Prédéfini, mais le <U+0010>膁<U+FF01>Catalogue PP<U+001B> permet de\n<U+0010>脁<U+FF81>débloquer des niveaux supérieurs !<U+001B>\n\nComment ? Tu ne peux pas choisir un guerrier de\nChaos ? File au <U+0010>膁<U+FF01>Catalogue PP<U+001B>, gamin ! Débloque-le\nlà-bas pour l'utiliser en Mode Arcade."
+        },
+        {
+          "id": 10,
+          "en": "You get EXP and items after battle, aye?\n\nBut Arcade Mode's different! You'll <U+0010>脁<U+FF81>nae get any EXP or\nitems no matter how much you fight!<U+001B>\n\nStill, it's not a waste of time. <U+0010>脁<U+FF81>You'll get a prize for\nyour efforts, though it's nae in coin<U+001B>...",
+          "fr": "D'habitude, on gagne de l'EXP et des objets en\nfin de combat, pas vrai ?\n\nMais pas en Mode Arcade ! Tu <U+0010>脁<U+FF81>ne gagneras ni EXP\nni butin, peu importe tes victoires !<U+001B>\n\nCe n'est pas perdu pour autant : <U+0010>脁<U+FF81>tu recevras un\nprix pour tes efforts, mais pas en gils<U+001B>..."
+        },
+        {
+          "id": 11,
+          "en": "First, there's <U+0010>脁<U+FF81>equipment to make gaining EXP\nand AP a snap<U+001B>.\n\nThen, there're <U+0010>脁<U+FF81>items that can be sold in the shop\nfor gil<U+001B>. You may be lucky and get a trade accessory.\n\nTry out Arcade Mode as a way to help yae\nstrengthen your characters!",
+          "fr": "D'abord, de l'<U+0010>脁<U+FF81>équipement facilitant le gain\nd'EXP et de PC<U+001B>.\n\nEnsuite, des <U+0010>脁<U+FF81>objets revendables en boutique<U+001B>, et\navec de la chance, un accessoire d'échange.\n\nSers-toi du Mode Arcade pour renforcer tes héros !"
+        },
+        {
+          "id": 12,
+          "en": "Unlike the other modes, Time Attack keeps track of\nthe <U+0010>膁<U+FF01>time to beat an opponent<U+001B>. <U+0010>脁<U+FF81>The better the\ntime, the better your prize!<U+001B> Remember, losing is\nno option since <U+0010>脁<U+FF81>retries are counted towards your\noverall time, too<U+001B>!\n\nOch aye, the <U+0010>脁<U+FF81>battle order disnae change in this mode!<U+001B>\nThat means if ye practice, you can make some good\nrecords!",
+          "fr": "Contrairement aux autres modes, le Contre-la-\nmontre mesure ton <U+0010>膁<U+FF01>temps de victoire<U+001B>. <U+0010>脁<U+FF81>Plus tu es\nrapide, meilleur est ton prix !<U+001B> Interdiction de\nperdre, car <U+0010>脁<U+FF81>chaque essai s'ajoute au chrono<U+001B> !\n\nEt l'<U+0010>脁<U+FF81>ordre des combats ne change jamais<U+001B> : avec de\nl'entraînement, tu battras tous les records !"
+        }
+      ]
+    }
+  ]
+}

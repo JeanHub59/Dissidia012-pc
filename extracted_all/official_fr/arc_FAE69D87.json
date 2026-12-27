@@ -1,0 +1,111 @@
+{
+  "type": "arc",
+  "hash": "FAE69D87",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "What are you doing?",
+          "fr": "Que fais-tu ?"
+        },
+        {
+          "id": 1,
+          "en": "It's the wild rose...",
+          "fr": "C'est la rose sauvage..."
+        },
+        {
+          "id": 2,
+          "en": "(Oh yeah. That's right...)",
+          "fr": "(C'est bien cela."
+        },
+        {
+          "id": 3,
+          "en": "(The enemy stole it from me that time...)",
+          "fr": "L'ennemi me l'a volée cette fois-là...)"
+        },
+        {
+          "id": 4,
+          "en": "So, tell me all about the wild rose!",
+          "fr": "Alors, parle-moi de la rose, veux-tu."
+        },
+        {
+          "id": 5,
+          "en": "Break time's over.\nWe should get going soon.",
+          "fr": "La pause est terminée.\nIl faut que l'on parte bientôt."
+        },
+        {
+          "id": 6,
+          "en": "Heh. All right, then.",
+          "fr": "Ah bon, très bien."
+        },
+        {
+          "id": 7,
+          "en": "Once I deal with my old man\nand find my crystal,",
+          "fr": "Une fois que j'aurais mis les choses au \npoint avec mon père et trouvé le cristal,"
+        },
+        {
+          "id": 8,
+          "en": "I'll make you tell me.",
+          "fr": "je te délierai la langue."
+        },
+        {
+          "id": 9,
+          "en": "You're so nosy, Tidus.",
+          "fr": "Tu es vraiment curieux, Tidus."
+        },
+        {
+          "id": 10,
+          "en": "Firion, what's your goal in life?",
+          "fr": "Firion, c'est quoi ton but dans la vie ?"
+        },
+        {
+          "id": 11,
+          "en": "What do you mean?",
+          "fr": "Qu'est-ce que tu veux dire par là ?"
+        },
+        {
+          "id": 12,
+          "en": "You know, to become\nthe world's best swordsman!",
+          "fr": "Ben, tu sais, comme devenir la meilleure\nlame du monde !"
+        },
+        {
+          "id": 13,
+          "en": "Or, there's a guy you just have to beat!",
+          "fr": "À moins que ton but, ce soit juste de faire la\npeau à un gars !"
+        },
+        {
+          "id": 14,
+          "en": "Like Cloud and Cecil, a goal to strive for\nas you go down your own path.",
+          "fr": "Comme Cloud et Cecil, un but à atteindre\ntout en poursuivant ta route."
+        },
+        {
+          "id": 15,
+          "en": "You gotta have one to make it through\nwhat we're facing.",
+          "fr": "Il t'en faut un qui te fasse avancer malgré\nce que nous devons affronter."
+        },
+        {
+          "id": 16,
+          "en": "Right now, all I can think of is\nto end the conflict, no matter what it takes.",
+          "fr": "Tout ce à quoi je pense à présent, c'est\nmettre un terme au conflit, coûte que coûte."
+        },
+        {
+          "id": 17,
+          "en": "Ahhh, you're so uptight!",
+          "fr": "Ouah, c'est fou ce que tu es coincé !"
+        },
+        {
+          "id": 18,
+          "en": "Something wrong with that?",
+          "fr": "Ça te pose un problème ?"
+        },
+        {
+          "id": 19,
+          "en": "In times like these,\nyou just gotta let yourself go!",
+          "fr": "Par les temps qui courent, il faut se laisser\naller !"
+        }
+      ]
+    }
+  ]
+}

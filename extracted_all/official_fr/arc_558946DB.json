@@ -1,0 +1,131 @@
+{
+  "type": "arc",
+  "hash": "558946DB",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Cloud.",
+          "fr": "Cloud."
+        },
+        {
+          "id": 1,
+          "en": "Did Firion give you his answer?",
+          "fr": "Est-ce que Firion t'a donné sa réponse ?"
+        },
+        {
+          "id": 2,
+          "en": "Yeah.",
+          "fr": "Oui."
+        },
+        {
+          "id": 3,
+          "en": "He says he has a dream.",
+          "fr": "Il dit qu'il a un rêve."
+        },
+        {
+          "id": 4,
+          "en": "And that he'll keep fighting\nuntil he can make it come true.",
+          "fr": "Et qu'il continuera à se battre\njusqu'à ce qu'il le réalise."
+        },
+        {
+          "id": 5,
+          "en": "Sounds like Firion, sure enough.",
+          "fr": "C'est bien Firion, ça."
+        },
+        {
+          "id": 6,
+          "en": "He told you?",
+          "fr": "Il t'en a parlé ?"
+        },
+        {
+          "id": 7,
+          "en": "Yes, although he was embarrassed at first.",
+          "fr": "Je crois qu'il était un peu gêné. Ça n'a\npas été facile de lui tirer les vers du nez."
+        },
+        {
+          "id": 8,
+          "en": "He says he wants to create a world\nwhere wild roses grow in perpetual peace.",
+          "fr": "Il veut créer un monde où les roses\npoussent librement et pour l'éternité."
+        },
+        {
+          "id": 9,
+          "en": "Sounds so...childlike.",
+          "fr": "C'est vraiment... puéril."
+        },
+        {
+          "id": 10,
+          "en": "Honest men have honest dreams.",
+          "fr": "Les gens sincères ont des\nrêves sincères."
+        },
+        {
+          "id": 11,
+          "en": "Maybe he wished it on a star.",
+          "fr": "Il a peut-être fait le vœu que ce rêve\ndevienne réalité."
+        },
+        {
+          "id": 12,
+          "en": "What about you, Cecil?",
+          "fr": "Et toi, Cecil ?"
+        },
+        {
+          "id": 13,
+          "en": "I don't think I can give you the\nkind of answer you're looking for.",
+          "fr": "Je ne pense pas pouvoir te donner\nla réponse que tu espères."
+        },
+        {
+          "id": 14,
+          "en": "But perhaps there is someone\nsomewhere with an answer.",
+          "fr": "Mais peut-être que quelqu'un,\nquelque part, connaît la réponse."
+        },
+        {
+          "id": 15,
+          "en": "Why not go and look for it?",
+          "fr": "Et si tu allais la chercher ?"
+        },
+        {
+          "id": 16,
+          "en": "But I...",
+          "fr": "Mais je..."
+        },
+        {
+          "id": 17,
+          "en": "You should go, Cloud.",
+          "fr": "Tu devrais y aller, Cloud."
+        },
+        {
+          "id": 18,
+          "en": "You too?",
+          "fr": "Les gars..."
+        },
+        {
+          "id": 19,
+          "en": "We're rootin' for ya!",
+          "fr": "On est avec toi !"
+        },
+        {
+          "id": 20,
+          "en": "You really don't mind?",
+          "fr": "Ça ne vous dérange pas ?"
+        },
+        {
+          "id": 21,
+          "en": "Just one thing:",
+          "fr": "Juste une chose..."
+        },
+        {
+          "id": 22,
+          "en": "When you find your answer,\nyou come and tell us what it is.",
+          "fr": "Une fois que tu auras trouvé ta réponse,\nreviens nous dire ce que c'est."
+        },
+        {
+          "id": 23,
+          "en": "Got it. That's a promise.",
+          "fr": "OK. J'en fais le serment."
+        }
+      ]
+    }
+  ]
+}

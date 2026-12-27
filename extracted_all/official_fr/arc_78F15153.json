@@ -1,0 +1,86 @@
+{
+  "type": "arc",
+  "hash": "78F15153",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Good to see you, Cloud.",
+          "fr": "Content de te voir, Cloud."
+        },
+        {
+          "id": 1,
+          "en": "Sephiroth!",
+          "fr": "Sephiroth !"
+        },
+        {
+          "id": 2,
+          "en": "Why won't you take up your sword?",
+          "fr": "Pourquoi ne dégaines-tu pas\nton arme ?"
+        },
+        {
+          "id": 3,
+          "en": "Fighting you...would be meaningless.",
+          "fr": "Me battre contre toi n'aurait aucun\nsens."
+        },
+        {
+          "id": 4,
+          "en": "I'm tired of taking part in pointless battles.",
+          "fr": "J'en ai assez de combattre sans but."
+        },
+        {
+          "id": 5,
+          "en": "Then if you had a reason,\nyou would fight anyone?",
+          "fr": "Donc si tu avais une raison,\ntu combattrais n'importe qui ?"
+        },
+        {
+          "id": 6,
+          "en": "No! All I want is to believe\nin why I fight.",
+          "fr": "Non ! Tout ce que je veux c'est\ncroire en ce pourquoi je me bats."
+        },
+        {
+          "id": 7,
+          "en": "Nothing but a puppet.",
+          "fr": "Quelle marionnette !"
+        },
+        {
+          "id": 8,
+          "en": "What?",
+          "fr": "Pardon ?"
+        },
+        {
+          "id": 9,
+          "en": "Then let me give you a reason.",
+          "fr": "Je vais t'en donner une raison."
+        },
+        {
+          "id": 10,
+          "en": "A dream is easy to nip in the bud.",
+          "fr": "Il est facile d'étouffer un rêve dans l'œuf."
+        },
+        {
+          "id": 11,
+          "en": "How pitiful. To live life hanging on\nto something this fragile...",
+          "fr": "C'est misérable. Passer sa vie\naccroché à une chose aussi fragile."
+        },
+        {
+          "id": 12,
+          "en": "It's Firion's wild rose!",
+          "fr": "La rose de Firion... !"
+        },
+        {
+          "id": 13,
+          "en": "No...\nWhat have you done to them!?",
+          "fr": "Non...\nQue leur as-tu fait ?!"
+        },
+        {
+          "id": 14,
+          "en": "So now you have your reason.\nCome after me.",
+          "fr": "Maintenant, tu as une raison.\nViens me chercher."
+        }
+      ]
+    }
+  ]
+}

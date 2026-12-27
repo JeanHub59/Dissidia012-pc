@@ -1,0 +1,4387 @@
+{
+  "hash": "0x4E442D40",
+  "type": "mess",
+  "subtable_count": 9,
+  "total_strings": 865,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 164,
+      "entries": [
+        {
+          "id": 0,
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "id": 1,
+          "en": "<U+001E>Ⰱ<U+001E>ⴁChange categories",
+          "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger de catégorie"
+        },
+        {
+          "id": 2,
+          "en": "<U+001E>老Close",
+          "fr": "<U+001E>老Fermer"
+        },
+        {
+          "id": 3,
+          "en": "<U+0013>%",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "<U+0013>",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Use PP to obtain this item?",
+          "fr": "Dépenser des PP pour obtenir cet article ?"
+        },
+        {
+          "id": 6,
+          "en": "<U+0010>膁<U+FF01>New items<U+001B> added to the PP Catalog!",
+          "fr": "<U+0010>膁<U+FF01>Nouveaux articles<U+001B> ajoutés au Catalogue PP !"
+        },
+        {
+          "id": 7,
+          "en": "You can now play as <U+0010>膁<U+FF01><U+0013><U+001B>!",
+          "fr": "Vous pouvez désormais incarner <U+0010>膁<U+FF01><U+0013><U+001B> !"
+        },
+        {
+          "id": 8,
+          "en": "<U+0013> help",
+          "fr": "Aide <U+0013>"
+        },
+        {
+          "id": 9,
+          "en": "<U+0013> help",
+          "fr": "Aide <U+0013>"
+        },
+        {
+          "id": 10,
+          "en": "<U+0013> help",
+          "fr": "Aide <U+0013>"
+        },
+        {
+          "id": 11,
+          "en": "<U+0013> help",
+          "fr": "Aide <U+0013>"
+        },
+        {
+          "id": 12,
+          "en": "<U+0013> help",
+          "fr": "Aide <U+0013>"
+        },
+        {
+          "id": 13,
+          "en": "<U+0013> help",
+          "fr": "Aide <U+0013>"
+        },
+        {
+          "id": 14,
+          "en": "<U+0013> help",
+          "fr": "Aide <U+0013>"
+        },
+        {
+          "id": 15,
+          "en": "<U+0013> help",
+          "fr": "Aide <U+0013>"
+        },
+        {
+          "id": 16,
+          "en": "<U+0013> help",
+          "fr": "Aide <U+0013>"
+        },
+        {
+          "id": 17,
+          "en": "<U+0013> help",
+          "fr": "Aide <U+0013>"
+        },
+        {
+          "id": 18,
+          "en": "<U+0013> help",
+          "fr": "Aide <U+0013>"
+        },
+        {
+          "id": 19,
+          "en": "<U+0013> help",
+          "fr": "Aide <U+0013>"
+        },
+        {
+          "id": 20,
+          "en": "――",
+          "fr": ""
+        },
+        {
+          "id": 21,
+          "en": "<U+0013>",
+          "fr": ""
+        },
+        {
+          "id": 22,
+          "en": "Alt 1 - <U+0013>",
+          "fr": "Tenue alt. 1 - <U+0013>"
+        },
+        {
+          "id": 23,
+          "en": "Boost Level Up",
+          "fr": "Niveau boost +"
+        },
+        {
+          "id": 24,
+          "en": "EXP Icon Boost Lv <U+0013>",
+          "fr": "Bonus icône EXP Niv. <U+0013>"
+        },
+        {
+          "id": 25,
+          "en": "PP Icon Boost Lv <U+0013>",
+          "fr": "Bonus icône PP Niv. <U+0013>"
+        },
+        {
+          "id": 26,
+          "en": "Gil Icon Boost Lv <U+0013>",
+          "fr": "Bonus icône Gils Niv. <U+0013>"
+        },
+        {
+          "id": 27,
+          "en": "AP Icon Boost Lv <U+0013>",
+          "fr": "Bonus icône PC Niv. <U+0013>"
+        },
+        {
+          "id": 28,
+          "en": "Icon Likelihood Lv <U+0013>",
+          "fr": "Apparition d'icônes Niv. <U+0013>"
+        },
+        {
+          "id": 29,
+          "en": "Voice - <U+0013>",
+          "fr": "Voix - <U+0013>"
+        },
+        {
+          "id": 30,
+          "en": "Encounter Voice - <U+0013>",
+          "fr": "Voix rencontre - <U+0013>"
+        },
+        {
+          "id": 31,
+          "en": "Secret Voice - <U+0013>",
+          "fr": "Voix secrète - <U+0013>"
+        },
+        {
+          "id": 32,
+          "en": "Unlock all Cutscenes",
+          "fr": "Débloquer toutes les cinématiques"
+        },
+        {
+          "id": 33,
+          "en": "Stage - <U+0013>",
+          "fr": "Arène - <U+0013>"
+        },
+        {
+          "id": 34,
+          "en": "Ruleset - <U+0013>",
+          "fr": "Règles - <U+0013>"
+        },
+        {
+          "id": 35,
+          "en": "Chaos (CPU)",
+          "fr": "Chaos (IA)"
+        },
+        {
+          "id": 36,
+          "en": "Story Mode - Skill Slots Lv <U+0013>",
+          "fr": "Histoire - Empl. compétences Niv. <U+0013>"
+        },
+        {
+          "id": 37,
+          "en": "Story Mode - Initial DP Bonus <U+0013>",
+          "fr": "Histoire - Bonus PD initiaux <U+0013>"
+        },
+        {
+          "id": 38,
+          "en": "Colosseum - <U+0013> Unlocked",
+          "fr": "Colisée - <U+0013> débloqué"
+        },
+        {
+          "id": 39,
+          "en": "Arcade Mode - <U+0013> Unlocked",
+          "fr": "Mode Arcade - <U+0013> débloqué"
+        },
+        {
+          "id": 40,
+          "en": "CPU Level Cap + <U+0013>",
+          "fr": "Niveau max. IA + <U+0013>"
+        },
+        {
+          "id": 41,
+          "en": "[FFI] Set of 4",
+          "fr": "[FFI] Lot de 4"
+        },
+        {
+          "id": 42,
+          "en": "[FFI] Set of 4",
+          "fr": "[FFI] Lot de 4"
+        },
+        {
+          "id": 43,
+          "en": "[FFI] Set of 4",
+          "fr": "[FFI] Lot de 4"
+        },
+        {
+          "id": 44,
+          "en": "[FFI] Set of 4",
+          "fr": "[FFI] Lot de 4"
+        },
+        {
+          "id": 45,
+          "en": "[FFII] Set of 5",
+          "fr": "[FFII] Lot de 5"
+        },
+        {
+          "id": 46,
+          "en": "[FFII] Set of 5",
+          "fr": "[FFII] Lot de 5"
+        },
+        {
+          "id": 47,
+          "en": "[FFII] Set of 4",
+          "fr": "[FFII] Lot de 4"
+        },
+        {
+          "id": 48,
+          "en": "[FFII] Set of 4",
+          "fr": "[FFII] Lot de 4"
+        },
+        {
+          "id": 49,
+          "en": "[FFIII] Set of 4",
+          "fr": "[FFIII] Lot de 4"
+        },
+        {
+          "id": 50,
+          "en": "[FFIII] Set of 4",
+          "fr": "[FFIII] Lot de 4"
+        },
+        {
+          "id": 51,
+          "en": "[FFIII] Set of 4",
+          "fr": "[FFIII] Lot de 4"
+        },
+        {
+          "id": 52,
+          "en": "[FFIII] Set of 4",
+          "fr": "[FFIII] Lot de 4"
+        },
+        {
+          "id": 53,
+          "en": "[FFIII] Set of 3",
+          "fr": "[FFIII] Lot de 3"
+        },
+        {
+          "id": 54,
+          "en": "[FFIII] Set of 3",
+          "fr": "[FFIII] Lot de 3"
+        },
+        {
+          "id": 55,
+          "en": "[FFIV] Set of 2",
+          "fr": "[FFIV] Lot de 2"
+        },
+        {
+          "id": 56,
+          "en": "[FFIV] Set of 4",
+          "fr": "[FFIV] Lot de 4"
+        },
+        {
+          "id": 57,
+          "en": "[FFIV] Set of 4",
+          "fr": "[FFIV] Lot de 4"
+        },
+        {
+          "id": 58,
+          "en": "[FFIV] Set of 2",
+          "fr": "[FFIV] Lot de 2"
+        },
+        {
+          "id": 59,
+          "en": "[FFIV] Set of 4",
+          "fr": "[FFIV] Lot de 4"
+        },
+        {
+          "id": 60,
+          "en": "[FFIV] Set of 4",
+          "fr": "[FFIV] Lot de 4"
+        },
+        {
+          "id": 61,
+          "en": "[FFIV] Set of 4",
+          "fr": "[FFIV] Lot de 4"
+        },
+        {
+          "id": 62,
+          "en": "[FFIV] Set of 3",
+          "fr": "[FFIV] Lot de 3"
+        },
+        {
+          "id": 63,
+          "en": "[FFIV] Set of 3",
+          "fr": "[FFIV] Lot de 3"
+        },
+        {
+          "id": 64,
+          "en": "[FFV] Set of 3",
+          "fr": "[FFV] Lot de 3"
+        },
+        {
+          "id": 65,
+          "en": "[FFV] Set of 4",
+          "fr": "[FFV] Lot de 4"
+        },
+        {
+          "id": 66,
+          "en": "[FFV] Set of 3",
+          "fr": "[FFV] Lot de 3"
+        },
+        {
+          "id": 67,
+          "en": "[FFV] Set of 4",
+          "fr": "[FFV] Lot de 4"
+        },
+        {
+          "id": 68,
+          "en": "[FFV] Set of 4",
+          "fr": "[FFV] Lot de 4"
+        },
+        {
+          "id": 69,
+          "en": "[FFV] Set of 3",
+          "fr": "[FFV] Lot de 3"
+        },
+        {
+          "id": 70,
+          "en": "[FFV] Set of 3",
+          "fr": "[FFV] Lot de 3"
+        },
+        {
+          "id": 71,
+          "en": "[FFV] Set of 4",
+          "fr": "[FFV] Lot de 4"
+        },
+        {
+          "id": 72,
+          "en": "[FFVI] Set of 4",
+          "fr": "[FFVI] Lot de 4"
+        },
+        {
+          "id": 73,
+          "en": "[FFVI] Set of 4",
+          "fr": "[FFVI] Lot de 4"
+        },
+        {
+          "id": 74,
+          "en": "[FFVI] Set of 4",
+          "fr": "[FFVI] Lot de 4"
+        },
+        {
+          "id": 75,
+          "en": "[FFVI] Set of 4",
+          "fr": "[FFVI] Lot de 4"
+        },
+        {
+          "id": 76,
+          "en": "[FFVI] Set of 4",
+          "fr": "[FFVI] Lot de 4"
+        },
+        {
+          "id": 77,
+          "en": "[FFVI] Set of 4",
+          "fr": "[FFVI] Lot de 4"
+        },
+        {
+          "id": 78,
+          "en": "[FFVI] Set of 4",
+          "fr": "[FFVI] Lot de 4"
+        },
+        {
+          "id": 79,
+          "en": "[FFVI] Set of 4",
+          "fr": "[FFVI] Lot de 4"
+        },
+        {
+          "id": 80,
+          "en": "[FFVI] Set of 4",
+          "fr": "[FFVI] Lot de 4"
+        },
+        {
+          "id": 81,
+          "en": "[FFVII] Set of 2",
+          "fr": "[FFVII] Lot de 2"
+        },
+        {
+          "id": 82,
+          "en": "[FFVII] Set of 4",
+          "fr": "[FFVII] Lot de 4"
+        },
+        {
+          "id": 83,
+          "en": "[FFVIII] Set of 4",
+          "fr": "[FFVIII] Lot de 4"
+        },
+        {
+          "id": 84,
+          "en": "[FFVIII] Set of 3",
+          "fr": "[FFVIII] Lot de 3"
+        },
+        {
+          "id": 85,
+          "en": "[FFIX] Set of 4",
+          "fr": "[FFIX] Lot de 4"
+        },
+        {
+          "id": 86,
+          "en": "[FFIX] Set of 3",
+          "fr": "[FFIX] Lot de 3"
+        },
+        {
+          "id": 87,
+          "en": "[FFX] Set of 2",
+          "fr": "[FFX] Lot de 2"
+        },
+        {
+          "id": 88,
+          "en": "[FFX] Set of 3",
+          "fr": "[FFX] Lot de 3"
+        },
+        {
+          "id": 89,
+          "en": "[FFXI] Set of 4",
+          "fr": "[FFXI] Lot de 4"
+        },
+        {
+          "id": 90,
+          "en": "[FFXI] Set of 4",
+          "fr": "[FFXI] Lot de 4"
+        },
+        {
+          "id": 91,
+          "en": "[FFXII] Set of 3",
+          "fr": "[FFXII] Lot de 3"
+        },
+        {
+          "id": 92,
+          "en": "[FFXII] Set of 3",
+          "fr": "[FFXII] Lot de 3"
+        },
+        {
+          "id": 93,
+          "en": "[FFXII] Set of 3",
+          "fr": "[FFXII] Lot de 3"
+        },
+        {
+          "id": 94,
+          "en": "Shop - Trade Accessories Added",
+          "fr": "Boutique - Accessoires d'échange ajoutés"
+        },
+        {
+          "id": 95,
+          "en": "Shop - Pretty Princess Series Added",
+          "fr": "Boutique - Série Princesse ajoutée"
+        },
+        {
+          "id": 96,
+          "en": "Shop - Genji Series Added",
+          "fr": "Boutique - Série Genji ajoutée"
+        },
+        {
+          "id": 97,
+          "en": "Shop - Diamond Ring Added",
+          "fr": "Boutique - Bague diamant ajoutée"
+        },
+        {
+          "id": 98,
+          "en": "Shop - Airship Course Added",
+          "fr": "Boutique - Parcours Aéronef ajouté"
+        },
+        {
+          "id": 99,
+          "en": "Shop - Falcon Course Added",
+          "fr": "Boutique - Parcours Faucon ajouté"
+        },
+        {
+          "id": 100,
+          "en": "Shop - Invincible Course Added",
+          "fr": "Boutique - Parcours Invincible ajouté"
+        },
+        {
+          "id": 101,
+          "en": "Shop - Lunar Whale Course Added",
+          "fr": "Boutique - Parcours Baleine Lunaire ajouté"
+        },
+        {
+          "id": 102,
+          "en": "Shop - Series 8 Added",
+          "fr": "Boutique - Série 8 ajoutée"
+        },
+        {
+          "id": 103,
+          "en": "Shop - Series 9 Added",
+          "fr": "Boutique - Série 9 ajoutée"
+        },
+        {
+          "id": 104,
+          "en": "Item Drop Rate Up",
+          "fr": "Taux de butin +"
+        },
+        {
+          "id": 105,
+          "en": "Item Drop Rate Up (10 pack)",
+          "fr": "Taux de butin + (lot de 10)"
+        },
+        {
+          "id": 106,
+          "en": "Battlegen Rate Up",
+          "fr": "Taux Génération +"
+        },
+        {
+          "id": 107,
+          "en": "Battlegen Rate Up (10 pack)",
+          "fr": "Taux Génération + (lot de 10)"
+        },
+        {
+          "id": 108,
+          "en": "Friend Reward Boost Lv <U+0013>",
+          "fr": "Bonus récompense d'ami Niv. <U+0013>"
+        },
+        {
+          "id": 109,
+          "en": "Play Plan - Black Chocobo Course",
+          "fr": "Plan de jeu - Parcours Chocobo noir"
+        },
+        {
+          "id": 110,
+          "en": "Play Plan - Fat Chocobo Course",
+          "fr": "Plan de jeu - Parcours Gros Chocobo"
+        },
+        {
+          "id": 111,
+          "en": "BGM - <U+0013>",
+          "fr": "Musique - <U+0013>"
+        },
+        {
+          "id": 112,
+          "en": "Online Match - Gain AP After Loss",
+          "fr": "Match en ligne - Gain de PC après défaite"
+        },
+        {
+          "id": 113,
+          "en": "Online Match - Gain Gil After Loss",
+          "fr": "Match en ligne - Gain de gils après défaite"
+        },
+        {
+          "id": 114,
+          "en": "Online Match - Gain Item After Loss",
+          "fr": "Match en ligne - Gain d'objet après défaite"
+        },
+        {
+          "id": 115,
+          "en": "Online Match - Gain Accessories After Loss",
+          "fr": "Match en ligne - Gain d'accessoires après défaite"
+        },
+        {
+          "id": 116,
+          "en": "Online Match - Battlegen OK",
+          "fr": "Match en ligne - Génération OK"
+        },
+        {
+          "id": 117,
+          "en": "Ghost Match - Battlegen OK",
+          "fr": "Combat fantôme - Génération OK"
+        },
+        {
+          "id": 118,
+          "en": "Trade Component Drop OK",
+          "fr": "Butin de composants d'échange OK"
+        },
+        {
+          "id": 119,
+          "en": "Cosmos",
+          "fr": "Cosmos"
+        },
+        {
+          "id": 120,
+          "en": "Alt 2 - <U+0013>",
+          "fr": "Tenue alt. 2 - <U+0013>"
+        },
+        {
+          "id": 121,
+          "en": "Preset - Lv 50",
+          "fr": "Prédéfini - Niv. 50"
+        },
+        {
+          "id": 122,
+          "en": "Preset - Lv 100",
+          "fr": "Prédéfini - Niv. 100"
+        },
+        {
+          "id": 127,
+          "en": "Nostalgic Foes",
+          "fr": "Ennemis nostalgiques"
+        },
+        {
+          "id": 128,
+          "en": "Memorable Enemies - 1",
+          "fr": "Ennemis mémorables - 1"
+        },
+        {
+          "id": 129,
+          "en": "Memorable Enemies - 2",
+          "fr": "Ennemis mémorables - 2"
+        },
+        {
+          "id": 130,
+          "en": "Esper Collection",
+          "fr": "Collection de Chimères"
+        },
+        {
+          "id": 131,
+          "en": "Airships - Set of 3",
+          "fr": "Aéronefs - Lot de 3"
+        },
+        {
+          "id": 132,
+          "en": "[FFXIII] Set",
+          "fr": "Lot [FFXIII]"
+        },
+        {
+          "id": 133,
+          "en": "[FFXIV] Set",
+          "fr": "Lot [FFXIV]"
+        },
+        {
+          "id": 134,
+          "en": "[Avatar] Warrior of Light",
+          "fr": "[Avatar] Guerrier de la Lumière"
+        },
+        {
+          "id": 135,
+          "en": "[Avatar] Firion",
+          "fr": "[Avatar] Firion"
+        },
+        {
+          "id": 136,
+          "en": "[Avatar] Onion Knight",
+          "fr": "[Avatar] Chevalier Oignon"
+        },
+        {
+          "id": 137,
+          "en": "[Avatar] Cecil",
+          "fr": "[Avatar] Cécil"
+        },
+        {
+          "id": 138,
+          "en": "[Avatar] Kain",
+          "fr": "[Avatar] Kaïn"
+        },
+        {
+          "id": 139,
+          "en": "[Avatar] Bartz",
+          "fr": "[Avatar] Bartz"
+        },
+        {
+          "id": 140,
+          "en": "[Avatar] Terra",
+          "fr": "[Avatar] Terra"
+        },
+        {
+          "id": 141,
+          "en": "[Avatar] Cloud",
+          "fr": "[Avatar] Cloud"
+        },
+        {
+          "id": 142,
+          "en": "[Avatar] Tifa",
+          "fr": "[Avatar] Tifa"
+        },
+        {
+          "id": 143,
+          "en": "[Avatar] Squall",
+          "fr": "[Avatar] Squall"
+        },
+        {
+          "id": 144,
+          "en": "[Avatar] Laguna",
+          "fr": "[Avatar] Laguna"
+        },
+        {
+          "id": 145,
+          "en": "[Avatar] Zidane",
+          "fr": "[Avatar] Djidane"
+        },
+        {
+          "id": 146,
+          "en": "[Avatar] Tidus",
+          "fr": "[Avatar] Tidus"
+        },
+        {
+          "id": 147,
+          "en": "[Avatar] Yuna",
+          "fr": "[Avatar] Yuna"
+        },
+        {
+          "id": 148,
+          "en": "[Avatar] Shantotto",
+          "fr": "[Avatar] Shantotto"
+        },
+        {
+          "id": 149,
+          "en": "[Avatar] Prishe",
+          "fr": "[Avatar] Prishe"
+        },
+        {
+          "id": 150,
+          "en": "[Avatar] Vaan",
+          "fr": "[Avatar] Vaan"
+        },
+        {
+          "id": 151,
+          "en": "[Avatar] Lightning",
+          "fr": "[Avatar] Lightning"
+        },
+        {
+          "id": 153,
+          "en": "Master Destroyer",
+          "fr": "Maître destructeur"
+        },
+        {
+          "id": 154,
+          "en": "Avenger",
+          "fr": "Vengeur"
+        },
+        {
+          "id": 155,
+          "en": "Walker of the Path Less Taken",
+          "fr": "Marcheur des sentiers oubliés"
+        },
+        {
+          "id": 156,
+          "en": "Great General",
+          "fr": "Grand général"
+        },
+        {
+          "id": 157,
+          "en": "Troubled Hero",
+          "fr": "Héros tourmenté"
+        },
+        {
+          "id": 158,
+          "en": "Wayfarer",
+          "fr": "Vagabond"
+        },
+        {
+          "id": 159,
+          "en": "EX Core Collector",
+          "fr": "Collectionneur de EX Cores"
+        },
+        {
+          "id": 160,
+          "en": "Medal King",
+          "fr": "Roi des médailles"
+        },
+        {
+          "id": 161,
+          "en": "Cultivator",
+          "fr": "Cultivateur"
+        },
+        {
+          "id": 162,
+          "en": "God of Destruction",
+          "fr": "Dieu de la destruction"
+        },
+        {
+          "id": 163,
+          "en": "Technician",
+          "fr": "Technicien"
+        },
+        {
+          "id": 164,
+          "en": "Esper Lord",
+          "fr": "Seigneur des Chimères"
+        },
+        {
+          "id": 165,
+          "en": "Connoisseur",
+          "fr": "Connaisseur"
+        },
+        {
+          "id": 166,
+          "en": "El Dorado",
+          "fr": "El Dorado"
+        },
+        {
+          "id": 167,
+          "en": "Gillionaire",
+          "fr": "Gillionnaire"
+        },
+        {
+          "id": 168,
+          "en": "Main Scenario: An Untold Tale [Unlocked]",
+          "fr": "Scénario principal : Récit inédit [Débloqué]"
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "count": 75,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Old Chaos Shrine (Ω)",
+          "fr": "Ancien Sanctuaire du Chaos (Ω)"
+        },
+        {
+          "id": 1,
+          "en": "Pandaemonium (Ω)",
+          "fr": "Pandaemonium (Ω)"
+        },
+        {
+          "id": 2,
+          "en": "World of Darkness (Ω)",
+          "fr": "Monde des Ténèbres (Ω)"
+        },
+        {
+          "id": 3,
+          "en": "Lunar Subterrane (Ω)",
+          "fr": "Souterrain Lunaire (Ω)"
+        },
+        {
+          "id": 4,
+          "en": "The Rift (Ω)",
+          "fr": "La Faille (Ω)"
+        },
+        {
+          "id": 5,
+          "en": "Kefka's Tower (Ω)",
+          "fr": "Tour de Kefka (Ω)"
+        },
+        {
+          "id": 6,
+          "en": "Planet's Core (Ω)",
+          "fr": "Cœur de la Planète (Ω)"
+        },
+        {
+          "id": 7,
+          "en": "Ultimecia's Castle (Ω)",
+          "fr": "Château d'Ultimecia (Ω)"
+        },
+        {
+          "id": 8,
+          "en": "Crystal World (Ω)",
+          "fr": "Monde de Cristal (Ω)"
+        },
+        {
+          "id": 9,
+          "en": "Dream's End (Ω)",
+          "fr": "Fin du Rêve (Ω)"
+        },
+        {
+          "id": 10,
+          "en": "Edge of Madness (Ω)",
+          "fr": "Confins de la Folie (Ω)"
+        },
+        {
+          "id": 11,
+          "en": "Order's Sanctuary (Ω)",
+          "fr": "Sanctuaire de l'Ordre (Ω)"
+        },
+        {
+          "id": 12,
+          "en": "Old Chaos Shrine",
+          "fr": "Ancien Sanctuaire du Chaos"
+        },
+        {
+          "id": 13,
+          "en": "Pandaemonium",
+          "fr": "Pandaemonium"
+        },
+        {
+          "id": 14,
+          "en": "World of Darkness",
+          "fr": "Monde des Ténèbres"
+        },
+        {
+          "id": 15,
+          "en": "Lunar Subterrane",
+          "fr": "Souterrain Lunaire"
+        },
+        {
+          "id": 16,
+          "en": "The Rift",
+          "fr": "La Faille"
+        },
+        {
+          "id": 17,
+          "en": "Kefka's Tower",
+          "fr": "Tour de Kefka"
+        },
+        {
+          "id": 18,
+          "en": "Planet's Core",
+          "fr": "Cœur de la Planète"
+        },
+        {
+          "id": 19,
+          "en": "Ultimecia's Castle",
+          "fr": "Château d'Ultimecia"
+        },
+        {
+          "id": 20,
+          "en": "Crystal World",
+          "fr": "Monde de Cristal"
+        },
+        {
+          "id": 21,
+          "en": "Dream's End",
+          "fr": "Fin du Rêve"
+        },
+        {
+          "id": 22,
+          "en": "Edge of Madness",
+          "fr": "Confins de la Folie"
+        },
+        {
+          "id": 23,
+          "en": "Order's Sanctuary",
+          "fr": "Sanctuaire de l'Ordre"
+        },
+        {
+          "id": 24,
+          "en": "Empyreal Paradox (Ω)",
+          "fr": "Paradoxe Empyréen (Ω)"
+        },
+        {
+          "id": 25,
+          "en": "Sky Fortress Bahamut (Ω)",
+          "fr": "Forteresse volante Bahamut (Ω)"
+        },
+        {
+          "id": 26,
+          "en": "Orphan's Cradle (Ω)",
+          "fr": "Berceau d'Orphan (Ω)"
+        },
+        {
+          "id": 27,
+          "en": "Empyreal Paradox",
+          "fr": "Paradoxe Empyréen"
+        },
+        {
+          "id": 28,
+          "en": "Sky Fortress Bahamut",
+          "fr": "Forteresse volante Bahamut"
+        },
+        {
+          "id": 29,
+          "en": "Orphan's Cradle",
+          "fr": "Berceau d'Orphan"
+        },
+        {
+          "id": 30,
+          "en": "Pandaemonium - Top Floor",
+          "fr": "Pandaemonium - Dernier étage"
+        },
+        {
+          "id": 31,
+          "en": "Crystal Tower",
+          "fr": "Tour de Cristal"
+        },
+        {
+          "id": 32,
+          "en": "Phantom Train",
+          "fr": "Train Fantôme"
+        },
+        {
+          "id": 33,
+          "en": "M.S. Prima Vista",
+          "fr": "Prima Vista"
+        },
+        {
+          "id": 34,
+          "en": "Old Chaos Shrine (Ω)",
+          "fr": "Ancien Sanctuaire du Chaos (Ω)"
+        },
+        {
+          "id": 35,
+          "en": "Pandaemonium (Ω)",
+          "fr": "Pandaemonium (Ω)"
+        },
+        {
+          "id": 36,
+          "en": "World of Darkness (Ω)",
+          "fr": "Monde des Ténèbres (Ω)"
+        },
+        {
+          "id": 37,
+          "en": "Lunar Subterrane (Ω)",
+          "fr": "Souterrain Lunaire (Ω)"
+        },
+        {
+          "id": 38,
+          "en": "The Rift (Ω)",
+          "fr": "La Faille (Ω)"
+        },
+        {
+          "id": 39,
+          "en": "Kefka's Tower (Ω)",
+          "fr": "Tour de Kefka (Ω)"
+        },
+        {
+          "id": 40,
+          "en": "Planet's Core (Ω)",
+          "fr": "Cœur de la Planète (Ω)"
+        },
+        {
+          "id": 41,
+          "en": "Ultimecia's Castle (Ω)",
+          "fr": "Château d'Ultimecia (Ω)"
+        },
+        {
+          "id": 42,
+          "en": "Crystal World (Ω)",
+          "fr": "Monde de Cristal (Ω)"
+        },
+        {
+          "id": 43,
+          "en": "Dream's End (Ω)",
+          "fr": "Fin du Rêve (Ω)"
+        },
+        {
+          "id": 44,
+          "en": "Empyreal Paradox (Ω)",
+          "fr": "Paradoxe Empyréen (Ω)"
+        },
+        {
+          "id": 45,
+          "en": "Sky Fortress Bahamut (Ω)",
+          "fr": "Forteresse volante Bahamut (Ω)"
+        },
+        {
+          "id": 46,
+          "en": "Orphan's Cradle (Ω)",
+          "fr": "Berceau d'Orphan (Ω)"
+        },
+        {
+          "id": 47,
+          "en": "Edge of Madness (Ω)",
+          "fr": "Confins de la Folie (Ω)"
+        },
+        {
+          "id": 48,
+          "en": "Order's Sanctuary (Ω)",
+          "fr": "Sanctuaire de l'Ordre (Ω)"
+        },
+        {
+          "id": 49,
+          "en": "Old Chaos Shrine",
+          "fr": "Ancien Sanctuaire du Chaos"
+        },
+        {
+          "id": 50,
+          "en": "Pandaemonium",
+          "fr": "Pandaemonium"
+        },
+        {
+          "id": 51,
+          "en": "World of Darkness",
+          "fr": "Monde des Ténèbres"
+        },
+        {
+          "id": 52,
+          "en": "Lunar Subterrane",
+          "fr": "Souterrain Lunaire"
+        },
+        {
+          "id": 53,
+          "en": "The Rift",
+          "fr": "La Faille"
+        },
+        {
+          "id": 54,
+          "en": "Kefka's Tower",
+          "fr": "Tour de Kefka"
+        },
+        {
+          "id": 55,
+          "en": "Planet's Core",
+          "fr": "Cœur de la Planète"
+        },
+        {
+          "id": 56,
+          "en": "Ultimecia's Castle",
+          "fr": "Château d'Ultimecia"
+        },
+        {
+          "id": 57,
+          "en": "Crystal World",
+          "fr": "Monde de Cristal"
+        },
+        {
+          "id": 58,
+          "en": "Dream's End",
+          "fr": "Fin du Rêve"
+        },
+        {
+          "id": 59,
+          "en": "Empyreal Paradox",
+          "fr": "Paradoxe Empyréen"
+        },
+        {
+          "id": 60,
+          "en": "Sky Fortress Bahamut",
+          "fr": "Forteresse volante Bahamut"
+        },
+        {
+          "id": 61,
+          "en": "Orphan's Cradle",
+          "fr": "Berceau d'Orphan"
+        },
+        {
+          "id": 62,
+          "en": "Edge of Madness",
+          "fr": "Confins de la Folie"
+        },
+        {
+          "id": 63,
+          "en": "Order's Sanctuary",
+          "fr": "Sanctuaire de l'Ordre"
+        },
+        {
+          "id": 64,
+          "en": "Phantom Train",
+          "fr": "Train Fantôme"
+        },
+        {
+          "id": 65,
+          "en": "M.S. Prima Vista",
+          "fr": "Prima Vista"
+        },
+        {
+          "id": 66,
+          "en": "Crystal Tower",
+          "fr": "Tour de Cristal"
+        },
+        {
+          "id": 67,
+          "en": "Pandaemonium - Top Floor",
+          "fr": "Pandaemonium - Dernier étage"
+        },
+        {
+          "id": 68,
+          "en": "Cornelia Plains",
+          "fr": "Plaines de Cornélia"
+        },
+        {
+          "id": 69,
+          "en": "Ancient Volcano Ring - Gulg",
+          "fr": "Cercle du Mont Gulg"
+        },
+        {
+          "id": 70,
+          "en": "Elven Snowfields",
+          "fr": "Plaines enneigées des Elfes"
+        },
+        {
+          "id": 71,
+          "en": "Melmond Fens",
+          "fr": "Marais de Melmond"
+        },
+        {
+          "id": 72,
+          "en": "Mirage Sandsea",
+          "fr": "Mer de sable des mirages"
+        },
+        {
+          "id": 73,
+          "en": "Bahamut Isles",
+          "fr": "Îles Bahamut"
+        },
+        {
+          "id": 74,
+          "en": "Land of Discord",
+          "fr": "Terre de la Discorde"
+        }
+      ]
+    },
+    {
+      "sub_index": 2,
+      "count": 63,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Warrior of Light",
+          "fr": "Guerrier de la Lumière"
+        },
+        {
+          "id": 1,
+          "en": "Garland",
+          "fr": "Garland"
+        },
+        {
+          "id": 2,
+          "en": "Firion",
+          "fr": "Firion"
+        },
+        {
+          "id": 3,
+          "en": "The Emperor",
+          "fr": "L'Empereur"
+        },
+        {
+          "id": 4,
+          "en": "Onion Knight",
+          "fr": "Chevalier Oignon"
+        },
+        {
+          "id": 5,
+          "en": "Cloud of Darkness",
+          "fr": "Nuage des Ténèbres"
+        },
+        {
+          "id": 6,
+          "en": "Cecil",
+          "fr": "Cécil"
+        },
+        {
+          "id": 7,
+          "en": "Golbez",
+          "fr": "Golbez"
+        },
+        {
+          "id": 8,
+          "en": "Bartz",
+          "fr": "Bartz"
+        },
+        {
+          "id": 9,
+          "en": "Exdeath",
+          "fr": "Exdeath"
+        },
+        {
+          "id": 10,
+          "en": "Terra",
+          "fr": "Terra"
+        },
+        {
+          "id": 11,
+          "en": "Kefka",
+          "fr": "Kefka"
+        },
+        {
+          "id": 12,
+          "en": "Cloud",
+          "fr": "Cloud"
+        },
+        {
+          "id": 13,
+          "en": "Sephiroth",
+          "fr": "Séphiroth"
+        },
+        {
+          "id": 14,
+          "en": "Squall",
+          "fr": "Squall"
+        },
+        {
+          "id": 15,
+          "en": "Ultimecia",
+          "fr": "Ultimecia"
+        },
+        {
+          "id": 16,
+          "en": "Zidane",
+          "fr": "Djidane"
+        },
+        {
+          "id": 17,
+          "en": "Kuja",
+          "fr": "Kuja"
+        },
+        {
+          "id": 18,
+          "en": "Tidus",
+          "fr": "Tidus"
+        },
+        {
+          "id": 19,
+          "en": "Jecht",
+          "fr": "Jecht"
+        },
+        {
+          "id": 20,
+          "en": "Chaos",
+          "fr": "Chaos"
+        },
+        {
+          "id": 21,
+          "en": "Shantotto",
+          "fr": "Shantotto"
+        },
+        {
+          "id": 22,
+          "en": "Gabranth",
+          "fr": "Gabranth"
+        },
+        {
+          "id": 23,
+          "en": "False Hero",
+          "fr": "Faux héros"
+        },
+        {
+          "id": 24,
+          "en": "Imitation Liegeman",
+          "fr": "Vassal factice"
+        },
+        {
+          "id": 25,
+          "en": "Counterfeit Youth",
+          "fr": "Jouvenceau contrefait"
+        },
+        {
+          "id": 26,
+          "en": "Delusory Knight",
+          "fr": "Chevalier illusoire"
+        },
+        {
+          "id": 27,
+          "en": "Fallacious Wanderer",
+          "fr": "Vagabond trompeur"
+        },
+        {
+          "id": 28,
+          "en": "Phantasmal Girl",
+          "fr": "Fille chimérique"
+        },
+        {
+          "id": 29,
+          "en": "Imaginary Soldier",
+          "fr": "Soldat imaginaire"
+        },
+        {
+          "id": 30,
+          "en": "Transient Lion",
+          "fr": "Lion éphémère"
+        },
+        {
+          "id": 31,
+          "en": "Capricious Thief",
+          "fr": "Voleur capricieux"
+        },
+        {
+          "id": 32,
+          "en": "Ephemeral Vision",
+          "fr": "Vision fugace"
+        },
+        {
+          "id": 33,
+          "en": "Lady of Antiquity",
+          "fr": "Dame de l'Antiquité"
+        },
+        {
+          "id": 34,
+          "en": "False Stalwart",
+          "fr": "Faux paladin"
+        },
+        {
+          "id": 35,
+          "en": "Imitation Despot",
+          "fr": "Despote factice"
+        },
+        {
+          "id": 36,
+          "en": "Counterfeit Wraith",
+          "fr": "Spectre contrefait"
+        },
+        {
+          "id": 37,
+          "en": "Delusory Warlock",
+          "fr": "Sorcier illusoire"
+        },
+        {
+          "id": 38,
+          "en": "Fallacious Tree",
+          "fr": "Arbre trompeur"
+        },
+        {
+          "id": 39,
+          "en": "Phantasmal Harlequin",
+          "fr": "Arlequin chimérique"
+        },
+        {
+          "id": 40,
+          "en": "Imaginary Champion",
+          "fr": "Champion imaginaire"
+        },
+        {
+          "id": 41,
+          "en": "Transient Witch",
+          "fr": "Sorcière éphémère"
+        },
+        {
+          "id": 42,
+          "en": "Capricious Reaper",
+          "fr": "Faucheur capricieux"
+        },
+        {
+          "id": 43,
+          "en": "Ephemeral Phantom",
+          "fr": "Fantôme fugace"
+        },
+        {
+          "id": 44,
+          "en": "Warrior of Antiquity",
+          "fr": "Guerrier de l'Antiquité"
+        },
+        {
+          "id": 45,
+          "en": "Kain",
+          "fr": "Kaïn"
+        },
+        {
+          "id": 46,
+          "en": "Tifa",
+          "fr": "Tifa"
+        },
+        {
+          "id": 47,
+          "en": "Laguna",
+          "fr": "Laguna"
+        },
+        {
+          "id": 48,
+          "en": "Yuna",
+          "fr": "Yuna"
+        },
+        {
+          "id": 49,
+          "en": "Vaan",
+          "fr": "Vaan"
+        },
+        {
+          "id": 50,
+          "en": "Lightning",
+          "fr": "Lightning"
+        },
+        {
+          "id": 51,
+          "en": "Prishe",
+          "fr": "Prishe"
+        },
+        {
+          "id": 52,
+          "en": "Gilgamesh",
+          "fr": "Gilgamesh"
+        },
+        {
+          "id": 53,
+          "en": "Cosmos",
+          "fr": "Cosmos"
+        },
+        {
+          "id": 54,
+          "en": "Delusory Dragoon",
+          "fr": "Chevalier dragon illusoire"
+        },
+        {
+          "id": 55,
+          "en": "Imaginary Brawler",
+          "fr": "Combattante imaginaire"
+        },
+        {
+          "id": 56,
+          "en": "Transient Gunner",
+          "fr": "Tireur éphémère"
+        },
+        {
+          "id": 57,
+          "en": "Ephemeral Summoner",
+          "fr": "Invokeuse fugace"
+        },
+        {
+          "id": 58,
+          "en": "Idle Sky Pirate",
+          "fr": "Pirate du ciel oisif"
+        },
+        {
+          "id": 59,
+          "en": "Fleeting Flash",
+          "fr": "Éclair fugitif"
+        },
+        {
+          "id": 60,
+          "en": "Horror of Antiquity",
+          "fr": "Horreur de l'Antiquité"
+        },
+        {
+          "id": 61,
+          "en": "Fallacious Giant",
+          "fr": "Géant trompeur"
+        },
+        {
+          "id": 62,
+          "en": "Feral Chaos",
+          "fr": "Chaos Sauvage"
+        }
+      ]
+    },
+    {
+      "sub_index": 3,
+      "count": 111,
+      "entries": [
+        {
+          "id": 0,
+          "en": "――",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Unlocks <U+0013> as a playable character.",
+          "fr": "Débloque <U+0013> comme personnage jouable."
+        },
+        {
+          "id": 3,
+          "en": "Unlocks voice data for <U+0013>.\n<U+0010>ā<U+FF81>Playable in the Jukebox.<U+001B>",
+          "fr": "Débloque les voix de <U+0013>.\n<U+0010>ā<U+FF81>Écoutable dans le Juke-box.<U+001B>"
+        },
+        {
+          "id": 4,
+          "en": "Unlocks encounter voice data for <U+0013>.\n<U+0010>ā<U+FF81>Playable in the Jukebox.<U+001B>",
+          "fr": "Débloque les voix de rencontre de <U+0013>.\n<U+0010>ā<U+FF81>Écoutable dans le Juke-box.<U+001B>"
+        },
+        {
+          "id": 5,
+          "en": "Unlocks secret voice data for <U+0013>.\n<U+0010>ā<U+FF81>Playable in the Jukebox.<U+001B>",
+          "fr": "Débloque les voix secrètes de <U+0013>.\n<U+0010>ā<U+FF81>Écoutable dans le Juke-box.<U+001B>"
+        },
+        {
+          "id": 6,
+          "en": "Unlocks all cutscenes in the game.\n<U+0010>ā<U+FF81>Playable in the Theater.<U+001B>",
+          "fr": "Débloque toutes les cinématiques du jeu.\n<U+0010>ā<U+FF81>Visionnable dans la Cinémathèque.<U+001B>"
+        },
+        {
+          "id": 7,
+          "en": "Adds <U+0013> to available\nstages in Battle Setup.",
+          "fr": "Ajoute <U+0013> aux arènes disponibles\nlors de la configuration d'un combat."
+        },
+        {
+          "id": 8,
+          "en": "Adds <U+0013> to available\nrulesets in Battle Setup.",
+          "fr": "Ajoute <U+0013> aux règles disponibles\nlors de la configuration d'un combat."
+        },
+        {
+          "id": 9,
+          "en": "Adds Chaos as a computer opponent.\n<U+0010>ā<U+FF81>Chaos can be selected in Original Quests.<U+001B>",
+          "fr": "Ajoute Chaos comme adversaire IA.\n<U+0010>ā<U+FF81>Sélectionnable dans les quêtes originales.<U+001B>"
+        },
+        {
+          "id": 10,
+          "en": "Increases available skill slots in Story Mode by one.",
+          "fr": "Augmente d'un emplacement les compétences en Mode Histoire."
+        },
+        {
+          "id": 11,
+          "en": "Help for level bonuses.",
+          "fr": "Aide sur les bonus de niveau."
+        },
+        {
+          "id": 12,
+          "en": "Adds <U+0013> to available courses\nin the Labyrinth.",
+          "fr": "Ajoute <U+0013> aux parcours disponibles\ndans le Labyrinthe."
+        },
+        {
+          "id": 13,
+          "en": "Adds \"Time Attack\" to Arcade Mode.",
+          "fr": "Ajoute le mode « Contre-la-montre » au Mode Arcade."
+        },
+        {
+          "id": 14,
+          "en": "Unlocks the ability to increase the maximum\ncomputer opponent level to the player's level + <U+0013>.\n<U+0010>ā<U+FF81>Note: Base CPU level cannot exceed 100.<U+001B>",
+          "fr": "Permet d'augmenter le niveau max. de l'IA\nau niveau du joueur + <U+0013>.\n<U+0010>ā<U+FF81>Note : le niveau de base de l'IA ne dépasse pas 100.<U+001B>"
+        },
+        {
+          "id": 15,
+          "en": "Increases the bonus to EXP when the\nappropriate icon appears on the calendar.",
+          "fr": "Augmente le bonus d'EXP lorsque l'icône\ncorrespondante apparaît sur le calendrier."
+        },
+        {
+          "id": 16,
+          "en": "Increases the bonus to PP when the\nappropriate icon appears on the calendar.",
+          "fr": "Augmente le bonus de PP lorsque l'icône\ncorrespondante apparaît sur le calendrier."
+        },
+        {
+          "id": 17,
+          "en": "Increases the bonus to gil when the\nappropriate icon appears on the calendar.",
+          "fr": "Augmente le bonus de gils lorsque l'icône\ncorrespondante apparaît sur le calendrier."
+        },
+        {
+          "id": 18,
+          "en": "Increases the bonus to AP when the\nappropriate icon appears on the calendar.",
+          "fr": "Augmente le bonus de PC lorsque l'icône\ncorrespondante apparaît sur le calendrier."
+        },
+        {
+          "id": 19,
+          "en": "Calendar bonus icons occur more often.",
+          "fr": "Les icônes bonus du calendrier apparaissent plus souvent."
+        },
+        {
+          "id": 21,
+          "en": "Makes new items available at the shop.",
+          "fr": "Ajoute de nouveaux articles à la boutique."
+        },
+        {
+          "id": 22,
+          "en": "Increases drop rate of items. (1 use)\n(Multiple purchases OK - Expires after battle)",
+          "fr": "Augmente le taux de butin. (1 utilisation)\n(Achat multiple OK - Expire après le combat)"
+        },
+        {
+          "id": 23,
+          "en": "Increases drop rate of items. (10 uses)\n(Multiple purchases OK - Expires after battle)",
+          "fr": "Augmente le taux de butin. (10 utilisations)\n(Achat multiple OK - Expire après le combat)"
+        },
+        {
+          "id": 24,
+          "en": "Increases chance of Battlegen. (1 use)\n(Multiple purchases OK - Expires after battle)",
+          "fr": "Augmente les chances de Génération. (1 utilisation)\n(Achat multiple OK - Expire après le combat)"
+        },
+        {
+          "id": 25,
+          "en": "Increases chance of Battlegen. (10 uses)\n(Multiple purchases OK - Expires after battle)",
+          "fr": "Augmente les chances de Génération. (10 utilisations)\n(Achat multiple OK - Expire après le combat)"
+        },
+        {
+          "id": 26,
+          "en": "Increases drop rate of items. (1 use)\n(Multiple purchases OK - Expires after battle)\n<U+0010>Ɓ<U+FF01>Current Stock: <U+0013><U+001B>",
+          "fr": "Augmente le taux de butin. (1 utilisation)\n(Achat multiple OK - Expire après le combat)\n<U+0010>Ɓ<U+FF01>En stock : <U+0013><U+001B>"
+        },
+        {
+          "id": 27,
+          "en": "Increases drop rate of items. (10 uses)\n(Multiple purchases OK - Expires after battle)\n<U+0010>Ɓ<U+FF01>Current Stock: <U+0013><U+001B>",
+          "fr": "Augmente le taux de butin. (10 utilisations)\n(Achat multiple OK - Expire après le combat)\n<U+0010>Ɓ<U+FF01>En stock : <U+0013><U+001B>"
+        },
+        {
+          "id": 28,
+          "en": "Increases chance of Battlegen. (1 use)\n(Multiple purchases OK - Expires after battle)\n<U+0010>Ɓ<U+FF01>Current Stock: <U+0013><U+001B>",
+          "fr": "Augmente les chances de Génération. (1 utilisation)\n(Achat multiple OK - Expire après le combat)\n<U+0010>Ɓ<U+FF01>En stock : <U+0013><U+001B>"
+        },
+        {
+          "id": 29,
+          "en": "Increases chance of Battlegen. (10 uses)\n(Multiple purchases OK - Expires after battle)\n<U+0010>Ɓ<U+FF01>Current Stock: <U+0013><U+001B>",
+          "fr": "Augmente les chances de Génération. (10 utilisations)\n(Achat multiple OK - Expire après le combat)\n<U+0010>Ɓ<U+FF01>En stock : <U+0013><U+001B>"
+        },
+        {
+          "id": 30,
+          "en": "Increases Friend Rewards for battling the\nghost player of someone whose Friend Card\nyou possess.",
+          "fr": "Augmente les récompenses d'ami obtenues en\naffrontant le fantôme d'une Carte Ami."
+        },
+        {
+          "id": 31,
+          "en": "Adds \"Grind-lover\" play plan.",
+          "fr": "Ajoute le plan de jeu « Fana d'entraînement »."
+        },
+        {
+          "id": 32,
+          "en": "Adds \"Treasure Hunter\" play plan.",
+          "fr": "Ajoute le plan de jeu « Chasseur de trésors »."
+        },
+        {
+          "id": 33,
+          "en": "Unlocks new battle background music.\n<U+0010>ā<U+FF81>Playable in the Jukebox.<U+001B>",
+          "fr": "Débloque une nouvelle musique de combat.\n<U+0010>ā<U+FF81>Écoutable dans le Juke-box.<U+001B>"
+        },
+        {
+          "id": 34,
+          "en": "May gain AP even after losing an online battle.",
+          "fr": "Permet de gagner des PC même après une défaite en ligne."
+        },
+        {
+          "id": 35,
+          "en": "May obtain gil even after losing an online battle.",
+          "fr": "Permet de gagner des gils même après une défaite en ligne."
+        },
+        {
+          "id": 36,
+          "en": "May obtain items even after losing an online battle.\n<U+0010>ā<U+FF81>Includes dropped trade accessories.<U+001B>",
+          "fr": "Permet d'obtenir des objets même après une défaite en ligne.\n<U+0010>ā<U+FF81>Inclut les composants d'échange lâchés.<U+001B>"
+        },
+        {
+          "id": 37,
+          "en": "May obtain accessories even after\nlosing an online battle.",
+          "fr": "Permet d'obtenir des accessoires même après\nune défaite en ligne."
+        },
+        {
+          "id": 38,
+          "en": "Can Battlegen accessories worn by\nopponents in an online battle.",
+          "fr": "Permet de générer les accessoires portés par\nl'ennemi lors d'un combat en ligne."
+        },
+        {
+          "id": 39,
+          "en": "Can Battlegen accessories worn by\nopponents in a ghost battle.",
+          "fr": "Permet de générer les accessoires portés par\nl'ennemi lors d'un combat fantôme."
+        },
+        {
+          "id": 40,
+          "en": "Causes trade components for items and\naccessories that opponents wear to drop\nafter battles.",
+          "fr": "Fait tomber en fin de combat les composants\nd'échange des objets équipés par l'ennemi."
+        },
+        {
+          "id": 41,
+          "en": "Unlocks alternate look,\n\"Midnight Cloak,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Cape de minuit » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 42,
+          "en": "Unlocks alternate look,\n\"Guardian Corps Uniform,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Uniforme de la Garde » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 43,
+          "en": "Unlocks alternate look,\n\"Gunmetal Vest,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Veste gris acier » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 44,
+          "en": "Unlocks alternate look,\n\"Conflicted Hero,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Héros tourmenté » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 45,
+          "en": "Unlocks alternate look,\n\"Galbadian Soldier,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Soldat de Galbadia » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 46,
+          "en": "Unlocks alternate look,\n\"President,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Président » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 47,
+          "en": "Unlocks alternate look,\n\"Violet Hakama,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Hakama violet » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 48,
+          "en": "Unlocks alternate look,\n\"Wedding Dress,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Robe de mariée » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 49,
+          "en": "Unlocks alternate look,\n\"Noir Dragoon,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Chevalier dragon noir » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 50,
+          "en": "Unlocks alternate look,\n\"Light Seeker,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Quêteur de lumière » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 51,
+          "en": "Unlocks alternate look,\n\"Leather Suit,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Tenue de cuir » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 52,
+          "en": "Unlocks alternate look,\n\"Nibelheim Guide,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Guide de Nibelheim » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 53,
+          "en": "Unlocks alternate look,\n\"Amethyst Armor,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Armure d'améthyste » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 54,
+          "en": "Unlocks alternate look,\n\"Classic Red,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Rouge classique » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 55,
+          "en": "Unlocks alternate look,\n\"Spikey Hair,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Cheveux en bataille » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 56,
+          "en": "Unlocks alternate look,\n\"Bone Band,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Bandeau d'os » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 57,
+          "en": "Unlocks alternate look,\n\"Luneth,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Luneth » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 58,
+          "en": "Unlocks alternate look,\n\"Slasher,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Écorcheur » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 59,
+          "en": "Unlocks alternate look,\n\"Knight of the Red Moon,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Chevalier de la lune rouge » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 60,
+          "en": "Unlocks alternate look,\n\"Knight of the Silver Moon,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Chevalier de la lune d'argent » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 61,
+          "en": "Unlocks alternate look,\n\"White Mist Cape,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Cape de brume blanche » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 62,
+          "en": "Unlocks alternate look,\n\"Freelancer,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Free-lance » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 63,
+          "en": "Unlocks alternate look,\n\"Emerald Locks,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Boucles d'émeraude » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 64,
+          "en": "Unlocks alternate look,\n\"Narshean Princess,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Princesse de Narshe » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 65,
+          "en": "Unlocks alternate look,\n\"Cloudy Wolf,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Loup solitaire » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 66,
+          "en": "Unlocks alternate look,\n\"Steady Light,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Lumière constante » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 67,
+          "en": "Unlocks alternate look,\n\"SeeD Uniform,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Uniforme du SeeD » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 68,
+          "en": "Unlocks alternate look,\n\"Steely Blade,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Lame d'acier » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 69,
+          "en": "Unlocks alternate look,\n\"Navy Gilet,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Gilet bleu marine » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 70,
+          "en": "Unlocks alternate look,\n\"Pluto Uniform,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Uniforme Pluto » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 71,
+          "en": "Unlocks alternate look,\n\"Zanarkand Abes Uni,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Tenue des Abes de Zanarkand » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 72,
+          "en": "Unlocks alternate look,\n\"A Fleeting Dream,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Rêve éphémère » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 73,
+          "en": "Unlocks alternate look,\n\"Stalwart's Armor,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Armure du colosse » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 74,
+          "en": "Unlocks alternate look,\n\"Discord Incarnate,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Discorde incarnée » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 75,
+          "en": "Unlocks alternate look,\n\"Silver Despot,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Despote d'argent » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 76,
+          "en": "Unlocks alternate look,\n\"Violet Robe,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Toge violette » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 77,
+          "en": "Unlocks alternate look,\n\"Dark Robe,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Voile obscur » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 78,
+          "en": "Unlocks alternate look,\n\"Lucent Robe,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Voile radieux » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 79,
+          "en": "Unlocks alternate look,\n\"Cloak of Flame,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Cape de flammes » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 80,
+          "en": "Unlocks alternate look,\n\"Man in Black,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Homme en noir » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 81,
+          "en": "Unlocks alternate look,\n\"Santalum Robe,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Toge de santal » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 82,
+          "en": "Unlocks alternate look,\n\"Ebony Robe,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Toge d'ébène » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 83,
+          "en": "Unlocks alternate look,\n\"Zebra Tights,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Collants zébrés » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 84,
+          "en": "Unlocks alternate look,\n\"Snobbish Turban,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Turban prétentieux » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 85,
+          "en": "Unlocks alternate look,\n\"Executioner,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Bourreau » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 86,
+          "en": "Unlocks alternate look,\n\"Custom Coat,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Manteau sur mesure » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 87,
+          "en": "Unlocks alternate look,\n\"Onyx Dress,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Robe d'onyx » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 88,
+          "en": "Unlocks alternate look,\n\"Edea's Corpse,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Dépouille d'Edea » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 89,
+          "en": "Unlocks alternate look,\n\"Lapis Bolero,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Boléro lapis » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 90,
+          "en": "Unlocks alternate look,\n\"Achromatic Bolero,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Boléro achromatique » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 91,
+          "en": "Unlocks alternate look,\n\"Road Uni,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Tenue de tournoi » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 92,
+          "en": "Unlocks alternate look,\n\"Abes Uni,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Tenue des Abes » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 93,
+          "en": "Unlocks alternate look,\n\"Wizard's Coat,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Manteau d'enchanteur » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 94,
+          "en": "Unlocks alternate look,\n\"Black Cloak,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Cape noire » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 95,
+          "en": "Unlocks alternate look,\n\"Darksteel Armor,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Armure d'acier sombre » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 96,
+          "en": "Unlocks alternate look,\n\"Captain's Gear,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Tenue de capitaine » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 97,
+          "en": "Unlocks alternate look,\n\"Custom Corsage+,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Corsage modifié + » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 98,
+          "en": "Unlocks alternate look,\n\"Magna Top,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Haut Magna » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 99,
+          "en": "Unlocks \"Lv 50\" characters in\npreset customization options for\nArcade and Communications Modes.",
+          "fr": "Débloque les personnages « Niv. 50 » dans les\noptions prédéfinies en Modes Arcade et Com."
+        },
+        {
+          "id": 100,
+          "en": "Unlocks \"Lv 100\" characters in\npreset customization options for\nArcade and Communications Modes.",
+          "fr": "Débloque les personnages « Niv. 100 » dans les\noptions prédéfinies en Modes Arcade et Com."
+        },
+        {
+          "id": 101,
+          "en": "Makes new items available at the shop.",
+          "fr": "Ajoute de nouveaux articles à la boutique."
+        },
+        {
+          "id": 102,
+          "en": "Makes new items available at the shop.",
+          "fr": "Ajoute de nouveaux articles à la boutique."
+        },
+        {
+          "id": 103,
+          "en": "Makes new items available at the shop.",
+          "fr": "Ajoute de nouveaux articles à la boutique."
+        },
+        {
+          "id": 104,
+          "en": "Makes new items available at the shop.",
+          "fr": "Ajoute de nouveaux articles à la boutique."
+        },
+        {
+          "id": 105,
+          "en": "Unlocks alternate look,\n\"Jade Dissonance,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Discorde de jade » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 106,
+          "en": "Adds player icons themed on\npast Final Fantasy games.",
+          "fr": "Ajoute des icônes de joueur sur le thème\ndes anciens épisodes Final Fantasy."
+        },
+        {
+          "id": 107,
+          "en": "Adds player icons based on\nspecific themes.",
+          "fr": "Ajoute des icônes de joueur basées\nsur des thèmes spécifiques."
+        },
+        {
+          "id": 109,
+          "en": "Add player icons themed on\navatar costumes.",
+          "fr": "Ajoute des icônes de joueur sur le thème\ndes tenues d'avatar."
+        },
+        {
+          "id": 110,
+          "en": "Adds player icons based on honors\nonce bestowed on legendary heroes.",
+          "fr": "Ajoute des icônes de joueur inspirées des\ntitres jadis décernés aux héros légendaires."
+        },
+        {
+          "id": 111,
+          "en": "Unlocks option to challenge the ultimate foe\n<U+0010>ā<U+FF81>earlier<U+001B> in Story Mode.",
+          "fr": "Débloque l'option d'affronter l'ennemi ultime\n<U+0010>ā<U+FF81>plus tôt<U+001B> dans le Mode Histoire."
+        },
+        {
+          "id": 112,
+          "en": "Unlocks alternate look,\n\"Special Red Cloak,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Cape rouge spéciale » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+        },
+        {
+          "id": 113,
+          "en": "Unlocks alternate look,\n\"Special Steel Armor,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+          "fr": "Débloque la tenue alternative\n« Armure d'acier spéciale » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+        }
+      ]
+    },
+    {
+      "sub_index": 4,
+      "count": 28,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Auto",
+          "fr": "Auto"
+        },
+        {
+          "id": 4,
+          "en": "Random",
+          "fr": "Aléatoire"
+        },
+        {
+          "id": 5,
+          "en": "Tactician",
+          "fr": "Tacticien"
+        },
+        {
+          "id": 6,
+          "en": "Valiant",
+          "fr": "Vaillant"
+        },
+        {
+          "id": 7,
+          "en": "Survivor",
+          "fr": "Survivant"
+        },
+        {
+          "id": 8,
+          "en": "Cautious",
+          "fr": "Prudent"
+        },
+        {
+          "id": 9,
+          "en": "Calm",
+          "fr": "Calme"
+        },
+        {
+          "id": 10,
+          "en": "Extreme",
+          "fr": "Extrême"
+        },
+        {
+          "id": 11,
+          "en": "Conservative",
+          "fr": "Prudent"
+        },
+        {
+          "id": 12,
+          "en": "Vicious",
+          "fr": "Féroce"
+        },
+        {
+          "id": 13,
+          "en": "Minimal",
+          "fr": "Minimal"
+        },
+        {
+          "id": 14,
+          "en": "Very Low",
+          "fr": "Très faible"
+        },
+        {
+          "id": 15,
+          "en": "Low (Actions)",
+          "fr": "Faible (Actions)"
+        },
+        {
+          "id": 16,
+          "en": "Low (Equipment)",
+          "fr": "Faible (Équipement)"
+        },
+        {
+          "id": 17,
+          "en": "Average",
+          "fr": "Moyen"
+        },
+        {
+          "id": 18,
+          "en": "High (Equipment)",
+          "fr": "Élevé (Équipement)"
+        },
+        {
+          "id": 19,
+          "en": "High (Actions)",
+          "fr": "Élevé (Actions)"
+        },
+        {
+          "id": 20,
+          "en": "Very High",
+          "fr": "Très élevé"
+        },
+        {
+          "id": 21,
+          "en": "Maximum",
+          "fr": "Maximum"
+        },
+        {
+          "id": 22,
+          "en": "Chaotic",
+          "fr": "Chaotique"
+        },
+        {
+          "id": 23,
+          "en": "Varying",
+          "fr": "Variable"
+        },
+        {
+          "id": 24,
+          "en": "Nemesis",
+          "fr": "Némésis"
+        },
+        {
+          "id": 25,
+          "en": "Lawless",
+          "fr": "Sans foi ni loi"
+        },
+        {
+          "id": 26,
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "id": 27,
+          "en": "Cosmos Judgment",
+          "fr": "Jugement de Cosmos"
+        },
+        {
+          "id": 28,
+          "en": "Chaos Judgment",
+          "fr": "Jugement de Chaos"
+        },
+        {
+          "id": 29,
+          "en": "Double Judgment",
+          "fr": "Double jugement"
+        },
+        {
+          "id": 30,
+          "en": "Random",
+          "fr": "Aléatoire"
+        }
+      ]
+    },
+    {
+      "sub_index": 5,
+      "count": 225,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Select a start point.",
+          "fr": "Choisissez un point de départ."
+        },
+        {
+          "id": 6,
+          "en": "<U+0013>-<U+0013>",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "/",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Lv <U+0013>",
+          "fr": "Niv. <U+0013>"
+        },
+        {
+          "id": 10,
+          "en": "<U+0010>Ł<U+FF41>Strength: <U+001B>",
+          "fr": "<U+0010>Ł<U+FF41>Force : <U+001B>"
+        },
+        {
+          "id": 11,
+          "en": "<U+0010>Ł<U+FF41>Ruleset: <U+001B>",
+          "fr": "<U+0010>Ł<U+FF41>Règles : <U+001B>"
+        },
+        {
+          "id": 12,
+          "en": "x<U+0013>",
+          "fr": "x<U+0013>"
+        },
+        {
+          "id": 13,
+          "en": "Chain: <U+0013>  Points: <U+0013>",
+          "fr": "Série : <U+0013> Points : <U+0013>"
+        },
+        {
+          "id": 14,
+          "en": "Match #<U+0013>",
+          "fr": "Match n° <U+0013>"
+        },
+        {
+          "id": 15,
+          "en": "win chain",
+          "fr": "victoires d'affilée"
+        },
+        {
+          "id": 16,
+          "en": "points",
+          "fr": "points"
+        },
+        {
+          "id": 17,
+          "en": "Use",
+          "fr": "Utiliser"
+        },
+        {
+          "id": 18,
+          "en": "Active",
+          "fr": "Actif"
+        },
+        {
+          "id": 19,
+          "en": "Blue Mage",
+          "fr": "Mage bleu"
+        },
+        {
+          "id": 20,
+          "en": "White Mage",
+          "fr": "Mage blanc"
+        },
+        {
+          "id": 21,
+          "en": "Thief",
+          "fr": "Voleur"
+        },
+        {
+          "id": 22,
+          "en": "Knight",
+          "fr": "Chevalier"
+        },
+        {
+          "id": 23,
+          "en": "Ninja",
+          "fr": "Ninja"
+        },
+        {
+          "id": 24,
+          "en": "Black Mage",
+          "fr": "Mage noir"
+        },
+        {
+          "id": 25,
+          "en": "Red Mage",
+          "fr": "Mage rouge"
+        },
+        {
+          "id": 26,
+          "en": "Time Mage",
+          "fr": "Mage temporel"
+        },
+        {
+          "id": 27,
+          "en": "Ranger",
+          "fr": "Chasseur"
+        },
+        {
+          "id": 28,
+          "en": "Chemist",
+          "fr": "Chimiste"
+        },
+        {
+          "id": 29,
+          "en": "Mystic Knight",
+          "fr": "Lame-mage"
+        },
+        {
+          "id": 30,
+          "en": "Monk",
+          "fr": "Moine"
+        },
+        {
+          "id": 31,
+          "en": "Dragoon",
+          "fr": "Chevalier dragon"
+        },
+        {
+          "id": 32,
+          "en": "Summoner",
+          "fr": "Invocateur"
+        },
+        {
+          "id": 33,
+          "en": "Samurai",
+          "fr": "Samouraï"
+        },
+        {
+          "id": 34,
+          "en": "Mime",
+          "fr": "Mime"
+        },
+        {
+          "id": 35,
+          "en": "Mini",
+          "fr": "Mini"
+        },
+        {
+          "id": 36,
+          "en": "Toad",
+          "fr": "Crapaud"
+        },
+        {
+          "id": 37,
+          "en": "Imp",
+          "fr": "Kappa"
+        },
+        {
+          "id": 38,
+          "en": "Pig",
+          "fr": "Porcelet"
+        },
+        {
+          "id": 39,
+          "en": "[Learning]\nJob Cards are drawn more often.",
+          "fr": "[Apprentissage]\nLes cartes Job sont tirées plus souvent."
+        },
+        {
+          "id": 40,
+          "en": "[White Magic]\nCompletely restores character 1's HP.",
+          "fr": "[Magie blanche]\nRestaure tous les PV du personnage 1."
+        },
+        {
+          "id": 41,
+          "en": "[Find Passages]\nTreasure Cards are drawn more often.",
+          "fr": "[Passages secrets]\nLes cartes Trésor sont tirées plus souvent."
+        },
+        {
+          "id": 42,
+          "en": "[Guard]\nHand increases by 1.",
+          "fr": "[Garde]\nAugmente la main de 1 carte."
+        },
+        {
+          "id": 43,
+          "en": "[Mirage]\nCard Luck remains unchanged\nafter losing a battle.",
+          "fr": "[Mirage]\nLa Chance de tirage reste intacte\naprès une défaite au combat."
+        },
+        {
+          "id": 44,
+          "en": "[Black Magic]\nSecret Battle Cards\nare drawn more often.",
+          "fr": "[Magie noire]\nLes cartes Combat secret\nsont tirées plus souvent."
+        },
+        {
+          "id": 45,
+          "en": "[Chainspell]\nTreasure Cards cost half price.",
+          "fr": "[Sort double]\nLes cartes Trésor coûtent moitié prix."
+        },
+        {
+          "id": 46,
+          "en": "[Time Magic]\nCard Luck increases by 1.",
+          "fr": "[Magie temporelle]\nAugmente la Chance de tirage de 1."
+        },
+        {
+          "id": 47,
+          "en": "[Animals]\nReceive more medals\nwhen a battle is won.",
+          "fr": "[Animaux]\nOctroie davantage de médailles\nen cas de victoire."
+        },
+        {
+          "id": 48,
+          "en": "[Pharmacology]\nClears status ailments and prevents\ncards inflicting them from appearing.",
+          "fr": "[Pharmacologie]\nSoigne les altérations et empêche\nl'apparition des cartes qui les infligent."
+        },
+        {
+          "id": 49,
+          "en": "[Spellblade]\nParty Cards are drawn more often.",
+          "fr": "[Magilame]\nLes cartes Équipe sont tirées plus souvent."
+        },
+        {
+          "id": 50,
+          "en": "[Focus]\nThe opponents in the next drawn\nBattle Cards are Weakest strength.",
+          "fr": "[Concentration]\nLes ennemis des prochaines cartes\nCombat tirées sont au niveau Minimal."
+        },
+        {
+          "id": 51,
+          "en": "[Jump]\nNew Hand will include a Dragoon.",
+          "fr": "[Saut]\nLa nouvelle main inclura un Chevalier dragon."
+        },
+        {
+          "id": 52,
+          "en": "[Summon]\nThe next cards drawn\nare Treasure or Job Cards.",
+          "fr": "[Invocation]\nLes prochaines cartes tirées\nsont des cartes Trésor ou Job."
+        },
+        {
+          "id": 53,
+          "en": "[Iainuki]\nDiscards any Boss or Party\nBattle Cards in the Hand.",
+          "fr": "[Iainuki]\nDéfausse toutes les cartes Boss\nou Équipe de la main."
+        },
+        {
+          "id": 54,
+          "en": "[Mimic]\nEffects of other Job Cards\nrandomly occur.",
+          "fr": "[Mimétisme]\nDéclenche aléatoirement l'effet\nd'autres cartes Job."
+        },
+        {
+          "id": 55,
+          "en": "[Mini] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nHP does not replenish after battle.",
+          "fr": "[Mini] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nLes PV ne se régénèrent pas après un combat."
+        },
+        {
+          "id": 56,
+          "en": "[Toad] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nTreasure Cards are not drawn.",
+          "fr": "[Crapaud] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nAucune carte Trésor n'est tirée."
+        },
+        {
+          "id": 57,
+          "en": "[Imp] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nEffects of Job Cards are nullified.",
+          "fr": "[Kappa] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nAnnule l'effet des cartes Job."
+        },
+        {
+          "id": 58,
+          "en": "[Pig] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nValue of awarded medals is halved.",
+          "fr": "[Porc] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nRéduit de moitié la valeur des médailles gagnées."
+        },
+        {
+          "id": 59,
+          "en": "<U+001E>⸁Customization",
+          "fr": "<U+001E>⸁Personnalisation"
+        },
+        {
+          "id": 61,
+          "en": "Job Cards are drawn more often!",
+          "fr": "Les cartes Job apparaissent plus souvent !"
+        },
+        {
+          "id": 62,
+          "en": "HP completely refilled!",
+          "fr": "PV entièrement restaurés !"
+        },
+        {
+          "id": 63,
+          "en": "Treasure Cards are drawn more often!",
+          "fr": "Les cartes Trésor apparaissent plus souvent !"
+        },
+        {
+          "id": 64,
+          "en": "Hand has increased!",
+          "fr": "Taille de la main augmentée !"
+        },
+        {
+          "id": 65,
+          "en": "Card Luck will not decrease!",
+          "fr": "La Chance de tirage ne baissera pas !"
+        },
+        {
+          "id": 66,
+          "en": "Secret Battle Cards are drawn more often!",
+          "fr": "Les cartes Combat secret apparaissent plus souvent !"
+        },
+        {
+          "id": 67,
+          "en": "Treasure Cards half off!",
+          "fr": "Cartes Trésor à moitié prix !"
+        },
+        {
+          "id": 68,
+          "en": "Card Luck has risen!",
+          "fr": "La Chance de tirage a augmenté !"
+        },
+        {
+          "id": 69,
+          "en": "More medals received from Battle Cards!",
+          "fr": "Plus de médailles gagnées via les cartes Combat !"
+        },
+        {
+          "id": 70,
+          "en": "Status ailments cleared!",
+          "fr": "Altérations d'état guéries !"
+        },
+        {
+          "id": 71,
+          "en": "Party Cards are drawn more often!",
+          "fr": "Les cartes Équipe apparaissent plus souvent !"
+        },
+        {
+          "id": 72,
+          "en": "Battle Cards in the Hand are Weakest strength!",
+          "fr": "Les cartes Combat en main sont de niveau Minimal !"
+        },
+        {
+          "id": 73,
+          "en": "Dragoon reappears!",
+          "fr": "Le Chevalier dragon réapparaît !"
+        },
+        {
+          "id": 74,
+          "en": "Treasure and Job Cards are coming up!",
+          "fr": "Des cartes Trésor et Job arrivent !"
+        },
+        {
+          "id": 75,
+          "en": "Boss & Party Cards are discarded!",
+          "fr": "Cartes Boss et Équipe défaussées !"
+        },
+        {
+          "id": 76,
+          "en": "Mime powers activated!",
+          "fr": "Pouvoirs du Mime activés !"
+        },
+        {
+          "id": 77,
+          "en": "HP won't recover after battle!",
+          "fr": "Les PV ne récupéreront pas après le combat !"
+        },
+        {
+          "id": 78,
+          "en": "Treasure Cards won't be drawn!",
+          "fr": "Aucune carte Trésor ne sera tirée !"
+        },
+        {
+          "id": 79,
+          "en": "Job Card effects nullified!",
+          "fr": "Effets des cartes Job annulés !"
+        },
+        {
+          "id": 80,
+          "en": "Receive half as many medals!",
+          "fr": "Vous recevez deux fois moins de médailles !"
+        },
+        {
+          "id": 81,
+          "en": "Obtained <U+0010>膁<U+FF01><U+0018><U+001B>!",
+          "fr": "<U+0010>膁<U+FF01><U+0018><U+001B> obtenu !"
+        },
+        {
+          "id": 82,
+          "en": "Obtained <U+0010>膁<U+FF01><U+001A><U+001B>!",
+          "fr": "<U+0010>膁<U+FF01><U+001A><U+001B> obtenu !"
+        },
+        {
+          "id": 83,
+          "en": "Obtained <U+0010>膁<U+FF01><U+0013><U+001B>!",
+          "fr": "<U+0010>膁<U+FF01><U+0013><U+001B> obtenu !"
+        },
+        {
+          "id": 84,
+          "en": "<U+0010>膁<U+FF01><U+0013><U+001B> activated!",
+          "fr": "<U+0010>膁<U+FF01><U+0013><U+001B> activé !"
+        },
+        {
+          "id": 85,
+          "en": "It's not very effective...",
+          "fr": "Ce n'est pas très efficace..."
+        },
+        {
+          "id": 86,
+          "en": "<U+0013> no longer in effect.",
+          "fr": "<U+0013> n'est plus actif."
+        },
+        {
+          "id": 87,
+          "en": "Discarding Hand―you don't have enough medals.",
+          "fr": "Défausse de la main — vous n'avez pas assez de médailles."
+        },
+        {
+          "id": 88,
+          "en": "Begin battle.",
+          "fr": "Lancer le combat."
+        },
+        {
+          "id": 89,
+          "en": "Begin boss battle (this card cannot be discarded).",
+          "fr": "Affronter le boss (carte non défaussable)."
+        },
+        {
+          "id": 90,
+          "en": "Begin secret battle (high medal reward).",
+          "fr": "Lancer un combat secret (forte récompense en médailles)."
+        },
+        {
+          "id": 91,
+          "en": "You may purchase this treasure with medals.",
+          "fr": "Vous pouvez acheter ce trésor avec des médailles."
+        },
+        {
+          "id": 92,
+          "en": "This card could have many benefits...",
+          "fr": "Cette carte pourrait avoir bien des avantages..."
+        },
+        {
+          "id": 93,
+          "en": "Exit labyrinth and tally medals.",
+          "fr": "Quitter le Labyrinthe et compter les médailles."
+        },
+        {
+          "id": 94,
+          "en": "This will exit the Labyrinth and show your results.\nYour medals will be converted to PP. Proceed?",
+          "fr": "Ceci met fin au Labyrinthe et affiche vos résultats.\nVos médailles seront converties en PP. Continuer ?"
+        },
+        {
+          "id": 95,
+          "en": "You cannot play any of these cards...\nDiscard your Hand?",
+          "fr": "Vous ne pouvez jouer aucune de ces cartes...\nDéfausser votre main ?"
+        },
+        {
+          "id": 96,
+          "en": "<U+0013> <U+0013>F",
+          "fr": "<U+0013> Ét. <U+0013>"
+        },
+        {
+          "id": 97,
+          "en": "Player",
+          "fr": "Joueur"
+        },
+        {
+          "id": 98,
+          "en": "Tent",
+          "fr": "Tente"
+        },
+        {
+          "id": 99,
+          "en": "Cottage",
+          "fr": "Pavillon"
+        },
+        {
+          "id": 100,
+          "en": "Start",
+          "fr": "Départ"
+        },
+        {
+          "id": 101,
+          "en": "Goal",
+          "fr": "Sortie"
+        },
+        {
+          "id": 102,
+          "en": "Berserker",
+          "fr": "Berserker"
+        },
+        {
+          "id": 103,
+          "en": "Bard",
+          "fr": "Barde"
+        },
+        {
+          "id": 104,
+          "en": "Geomancer",
+          "fr": "Géomancien"
+        },
+        {
+          "id": 105,
+          "en": "Dancer",
+          "fr": "Danseuse"
+        },
+        {
+          "id": 106,
+          "en": "Beastmaster",
+          "fr": "Dresseur"
+        },
+        {
+          "id": 107,
+          "en": "Freelancer",
+          "fr": "Free-lance"
+        },
+        {
+          "id": 108,
+          "en": "Petrify",
+          "fr": "Pétrification"
+        },
+        {
+          "id": 109,
+          "en": "[Berserk]\nEX Gauge fills quickly after battle.",
+          "fr": "[Furie]\nLa jauge EX se remplit vite après un combat."
+        },
+        {
+          "id": 110,
+          "en": "[Sing]\nRevives KO'd characters.",
+          "fr": "[Chant]\nRanime les personnages K.O."
+        },
+        {
+          "id": 111,
+          "en": "[Find Pits]\n<U+001E>ᄁ items are kept upon exiting.",
+          "fr": "[Détection]\nLes objets <U+001E>ᄁ sont conservés à la sortie."
+        },
+        {
+          "id": 112,
+          "en": "[Dance]\nUnlocks all locked doors in the hand,\nexcept for gold doors.",
+          "fr": "[Danse]\nDéverrouille toutes les portes en main,\nsauf les portes dorées."
+        },
+        {
+          "id": 113,
+          "en": "[Catch]\nThe next Battle Cards all become\nMaximum strength cards.",
+          "fr": "[Capture]\nLes prochaines cartes Combat tirées\nsont toutes au niveau Maximum."
+        },
+        {
+          "id": 114,
+          "en": "[Freelancer]\nClears out all cards on the screen.",
+          "fr": "[Free-lance]\nDéfausse toutes les cartes à l'écran."
+        },
+        {
+          "id": 115,
+          "en": "[Petrify] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nHand decreases by 1.",
+          "fr": "[Pétrification] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nRéduit la main de 1 carte."
+        },
+        {
+          "id": 116,
+          "en": "A memento of <U+0013>",
+          "fr": "Un souvenir de <U+0013>"
+        },
+        {
+          "id": 117,
+          "en": "<U+0010>Ł<U+FF41>Date: <U+001B>",
+          "fr": "<U+0010>Ł<U+FF41>Date : <U+001B>"
+        },
+        {
+          "id": 118,
+          "en": "<U+0010>Ł<U+FF41>Entered:<U+001B>",
+          "fr": "<U+0010>Ł<U+FF41>Entrée : <U+001B>"
+        },
+        {
+          "id": 119,
+          "en": "Have this character join.",
+          "fr": "Recruter ce personnage."
+        },
+        {
+          "id": 120,
+          "en": "<U+0010>Ł<U+FF41>Unlock: <U+001B>",
+          "fr": "<U+0010>Ł<U+FF41>Débloquer : <U+001B>"
+        },
+        {
+          "id": 121,
+          "en": "Win battle",
+          "fr": "Remporter le combat"
+        },
+        {
+          "id": 122,
+          "en": "Floor <U+0013>",
+          "fr": "Étage <U+0013>"
+        },
+        {
+          "id": 123,
+          "en": "Goal",
+          "fr": "Sortie"
+        },
+        {
+          "id": 124,
+          "en": "Exit the labyrinth",
+          "fr": "Quitter le Labyrinthe"
+        },
+        {
+          "id": 125,
+          "en": "Shiny Medal",
+          "fr": "Médaille brillante"
+        },
+        {
+          "id": 126,
+          "en": "Tributes for the god of battle.\nExchange them in the labyrinth.",
+          "fr": "Offrandes pour le dieu de la guerre.\nÀ échanger dans le Labyrinthe."
+        },
+        {
+          "id": 127,
+          "en": "\"Find Pits\" ability in effect.\n<U+001E>ᄁ items can be kept.",
+          "fr": "Compétence « Détection » active.\nLes objets <U+001E>ᄁ peuvent être conservés."
+        },
+        {
+          "id": 128,
+          "en": "<U+001E>␁<U+001E>━Map",
+          "fr": "<U+001E>␁<U+001E>━Carte"
+        },
+        {
+          "id": 129,
+          "en": "<U+001E>␁<U+001E>━Close",
+          "fr": "<U+001E>␁<U+001E>━Fermer"
+        },
+        {
+          "id": 130,
+          "en": "<U+001E>Ⰱ<U+001E>ⴁSwitch Display",
+          "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger d'affichage"
+        },
+        {
+          "id": 131,
+          "en": "EX Gauge increases after each battle!",
+          "fr": "La jauge EX augmente après chaque combat !"
+        },
+        {
+          "id": 132,
+          "en": "Party member has been revived!",
+          "fr": "Un membre de l'équipe a été ranimé !"
+        },
+        {
+          "id": 133,
+          "en": "<U+001E>ᄁ items can be kept!",
+          "fr": "Les objets <U+001E>ᄁ peuvent être conservés !"
+        },
+        {
+          "id": 134,
+          "en": "Locked doors have been unlocked!",
+          "fr": "Les portes verrouillées sont ouvertes !"
+        },
+        {
+          "id": 135,
+          "en": "Maximum Battle Cards are coming up!",
+          "fr": "Des cartes Combat Maximum arrivent !"
+        },
+        {
+          "id": 136,
+          "en": "Hand discarded!",
+          "fr": "Main défaussée !"
+        },
+        {
+          "id": 137,
+          "en": "Hand has decreased!",
+          "fr": "Taille de la main réduite !"
+        },
+        {
+          "id": 138,
+          "en": "Unlocked a new start point!",
+          "fr": "Nouveau point de départ débloqué !"
+        },
+        {
+          "id": 139,
+          "en": "Obtain tent (this card cannot be discarded).",
+          "fr": "Obtenir une tente (carte non défaussable)."
+        },
+        {
+          "id": 140,
+          "en": "Obtaining cottage (this card cannot be discarded).",
+          "fr": "Obtenir un pavillon (carte non défaussable)."
+        },
+        {
+          "id": 141,
+          "en": "Have this character join the party or as an Assist.",
+          "fr": "Recruter ce personnage en équipe ou en soutien."
+        },
+        {
+          "id": 142,
+          "en": "Begin party battle (this card cannot be discarded).",
+          "fr": "Lancer un combat d'équipe (carte non défaussable)."
+        },
+        {
+          "id": 143,
+          "en": "Moving to another floor (this card cannot be discarded).",
+          "fr": "Changer d'étage (carte non défaussable)."
+        },
+        {
+          "id": 144,
+          "en": "Exit the labyrinth.",
+          "fr": "Quitter le Labyrinthe."
+        },
+        {
+          "id": 145,
+          "en": "Receive medals.",
+          "fr": "Recevoir des médailles."
+        },
+        {
+          "id": 146,
+          "en": "Exiting the labyrinth.\nPitching a tent will store your prizes.\n<U+0010>Ɓ<U+FF01>*Unrecovered tent will be discarded.\nThe current tent will be saved if a new one is not pitched.<U+001B>",
+          "fr": "Sortie du Labyrinthe.\nMonter une tente conserve vos gains.\n<U+0010>Ɓ<U+FF01>*Une tente non récupérée sera perdue.\nLa tente actuelle reste sauve si aucune autre n'est montée.<U+001B>"
+        },
+        {
+          "id": 147,
+          "en": "Pitch a tent and exit.",
+          "fr": "Monter une tente et quitter."
+        },
+        {
+          "id": 148,
+          "en": "Exit without pitching a tent.",
+          "fr": "Quitter sans monter de tente."
+        },
+        {
+          "id": 149,
+          "en": "Cancel",
+          "fr": "Annuler"
+        },
+        {
+          "id": 150,
+          "en": "Keep <U+001E>ᄁ item and exit the labyrinth.\nBuild a cottage to save your prizes.\n<U+0010>Ɓ<U+FF01>*Unrecovered cottages will be discarded.\nCurrent cottage will be saved if a new one is not created.<U+001B>",
+          "fr": "Garder l'objet <U+001E>ᄁ et quitter le Labyrinthe.\nBâtir un pavillon conserve vos gains.\n<U+0010>Ɓ<U+FF01>*Un pavillon non récupéré sera perdu.\nLe pavillon actuel reste sauf si aucun autre n'est bâti.<U+001B>"
+        },
+        {
+          "id": 151,
+          "en": "Build a cottage and exit.",
+          "fr": "Bâtir un pavillon et quitter."
+        },
+        {
+          "id": 152,
+          "en": "Exit without building a cottage.",
+          "fr": "Quitter sans bâtir de pavillon."
+        },
+        {
+          "id": 153,
+          "en": "Cancel",
+          "fr": "Annuler"
+        },
+        {
+          "id": 154,
+          "en": "Have character join as a party member or Assist.\nUp to 5 characters can join your party.",
+          "fr": "Recruter en équipe ou en soutien.\nVotre équipe peut compter jusqu'à 5 membres."
+        },
+        {
+          "id": 155,
+          "en": "Add to party",
+          "fr": "Ajouter à l'équipe"
+        },
+        {
+          "id": 156,
+          "en": "Set as Assist",
+          "fr": "Définir en soutien"
+        },
+        {
+          "id": 157,
+          "en": "Cancel",
+          "fr": "Annuler"
+        },
+        {
+          "id": 158,
+          "en": "<U+0013> times",
+          "fr": "<U+0013> fois"
+        },
+        {
+          "id": 159,
+          "en": "Cloister of Heroes",
+          "fr": "Cloître des Héros"
+        },
+        {
+          "id": 160,
+          "en": "Cloister of Beginnings",
+          "fr": "Cloître des Origines"
+        },
+        {
+          "id": 161,
+          "en": "Cloister of Encounters",
+          "fr": "Cloître des Rencontres"
+        },
+        {
+          "id": 162,
+          "en": "Cloister of Jobs",
+          "fr": "Cloître des Jobs"
+        },
+        {
+          "id": 163,
+          "en": "Cloister of Adventure",
+          "fr": "Cloître de l'Aventure"
+        },
+        {
+          "id": 164,
+          "en": "Cloister of Affection",
+          "fr": "Cloître de l'Affection"
+        },
+        {
+          "id": 165,
+          "en": "Cloister of Agony",
+          "fr": "Cloître de l'Agonie"
+        },
+        {
+          "id": 166,
+          "en": "Cloister of Greed",
+          "fr": "Cloître de l'Avarice"
+        },
+        {
+          "id": 167,
+          "en": "Cloister of Inquiry",
+          "fr": "Cloître de l'Enquête"
+        },
+        {
+          "id": 168,
+          "en": "Pinhole Galleria",
+          "fr": "Galerie du Judas"
+        },
+        {
+          "id": 169,
+          "en": "Cloister of Mirages",
+          "fr": "Cloître des Mirages"
+        },
+        {
+          "id": 170,
+          "en": "Cloister of Hidden Keys",
+          "fr": "Cloître des Clés cachées"
+        },
+        {
+          "id": 171,
+          "en": "Cloister of Demise",
+          "fr": "Cloître du Trépas"
+        },
+        {
+          "id": 172,
+          "en": "Galleria of Repose \"1\"",
+          "fr": "Galerie du Repos « 1 »"
+        },
+        {
+          "id": 173,
+          "en": "Galleria of Repose \"2\"",
+          "fr": "Galerie du Repos « 2 »"
+        },
+        {
+          "id": 174,
+          "en": "Galleria of Repose \"3\"",
+          "fr": "Galerie du Repos « 3 »"
+        },
+        {
+          "id": 175,
+          "en": "Obtained <U+0010>膁<U+FF01><U+001D><U+001B>",
+          "fr": "<U+0010>膁<U+FF01><U+001D><U+001B> obtenu !"
+        },
+        {
+          "id": 176,
+          "en": "<U+0010>膁<U+FF01><U+0013><U+001B> has joined the party!",
+          "fr": "<U+0010>膁<U+FF01><U+0013><U+001B> a rejoint l'équipe !"
+        },
+        {
+          "id": 177,
+          "en": "<U+0010>膁<U+FF01><U+0013><U+001B> has joined as an Assist!",
+          "fr": "<U+0010>膁<U+FF01><U+0013><U+001B> a rejoint en soutien !"
+        },
+        {
+          "id": 178,
+          "en": "Obtained rare item: <U+0010>膁<U+FF01>Tent<U+001B>!",
+          "fr": "Objet rare obtenu : <U+0010>膁<U+FF01>Tente<U+001B> !"
+        },
+        {
+          "id": 179,
+          "en": "Obtained rare item: <U+0010>膁<U+FF01>Cottage<U+001B>!",
+          "fr": "Objet rare obtenu : <U+0010>膁<U+FF01>Pavillon<U+001B> !"
+        },
+        {
+          "id": 180,
+          "en": "Entered <U+0010>膁<U+FF01><U+0013><U+001B>!",
+          "fr": "Entrée dans : <U+0010>膁<U+FF01><U+0013><U+001B> !"
+        },
+        {
+          "id": 181,
+          "en": "Battle Card has changed.",
+          "fr": "La carte Combat a changé."
+        },
+        {
+          "id": 182,
+          "en": "Win a battle with a\nmultiplier ≧ <U+0013>x",
+          "fr": "Gagner un combat avec un\nmultiplicateur ≧ x<U+0013>"
+        },
+        {
+          "id": 183,
+          "en": "Win without taking HP\ndamage",
+          "fr": "Gagner sans subir de\ndégâts aux PV"
+        },
+        {
+          "id": 184,
+          "en": "Win without taking damage",
+          "fr": "Gagner sans subir aucun dégât"
+        },
+        {
+          "id": 185,
+          "en": "Win against a Boss Battle\nCard",
+          "fr": "Vaincre une carte\nCombat de Boss"
+        },
+        {
+          "id": 186,
+          "en": "Win against a Party Battle\nCard",
+          "fr": "Vaincre une carte\nCombat d'équipe"
+        },
+        {
+          "id": 187,
+          "en": "Win against a Chaos Battle\nCard",
+          "fr": "Vaincre une carte\nCombat de Chaos"
+        },
+        {
+          "id": 188,
+          "en": "Defeat an enemy at\nleast <U+0013> levels higher.",
+          "fr": "Vaincre un ennemi ayant au\nmoins <U+0013> niveaux de plus"
+        },
+        {
+          "id": 189,
+          "en": "Earn at least <U+0013> medals\nin a single battle",
+          "fr": "Gagner au moins <U+0013> médailles\nen un seul combat"
+        },
+        {
+          "id": 190,
+          "en": "Equip <U+001E>ᄁ item?\n<U+0010>Ɓ<U+FF01>*Equipped items will be lost\nunless you reach the goal or use \"Find Pits\"!<U+001B>",
+          "fr": "Équiper l'objet <U+001E>ᄁ ?\n<U+0010>Ɓ<U+FF01>*Les objets équipés sont perdus\nsauf si vous atteignez la sortie ou utilisez « Détection » !<U+001B>"
+        },
+        {
+          "id": 191,
+          "en": "Enter the Labyrinth",
+          "fr": "Entrer dans le Labyrinthe"
+        },
+        {
+          "id": 192,
+          "en": "Equip",
+          "fr": "Équiper"
+        },
+        {
+          "id": 193,
+          "en": "Cancel",
+          "fr": "Annuler"
+        },
+        {
+          "id": 194,
+          "en": "Cloister of Duels \"1\"",
+          "fr": "Cloître des Duels « 1 »"
+        },
+        {
+          "id": 195,
+          "en": "<U+0010>膁<U+FF01><U+0013> Floor <U+0013><U+001B>",
+          "fr": "<U+0010>膁<U+FF01><U+0013> Étage <U+0013><U+001B>"
+        },
+        {
+          "id": 196,
+          "en": "Cloister of Duels \"2\"",
+          "fr": "Cloître des Duels « 2 »"
+        },
+        {
+          "id": 197,
+          "en": "Cloister of Duels \"3\"",
+          "fr": "Cloître des Duels « 3 »"
+        },
+        {
+          "id": 198,
+          "en": "Cloister of Duels \"4\"",
+          "fr": "Cloître des Duels « 4 »"
+        },
+        {
+          "id": 199,
+          "en": "Cloister of Rivals \"1\"",
+          "fr": "Cloître des Rivaux « 1 »"
+        },
+        {
+          "id": 200,
+          "en": "Cloister of Rivals \"2\"",
+          "fr": "Cloître des Rivaux « 2 »"
+        },
+        {
+          "id": 201,
+          "en": "Cloister of Rivals \"3\"",
+          "fr": "Cloître des Rivaux « 3 »"
+        },
+        {
+          "id": 202,
+          "en": "Galleria of Speed \"1\"",
+          "fr": "Galerie de la Célérité « 1 »"
+        },
+        {
+          "id": 203,
+          "en": "Galleria of Speed \"2\"",
+          "fr": "Galerie de la Célérité « 2 »"
+        },
+        {
+          "id": 204,
+          "en": "Galleria of Speed \"3\"",
+          "fr": "Galerie de la Célérité « 3 »"
+        },
+        {
+          "id": 205,
+          "en": "Remaining Cards: <U+0013> Cards",
+          "fr": "Cartes restantes : <U+0013> cartes"
+        },
+        {
+          "id": 206,
+          "en": "Unlocked",
+          "fr": "Débloqué"
+        },
+        {
+          "id": 207,
+          "en": "Locked",
+          "fr": "Verrouillé"
+        },
+        {
+          "id": 208,
+          "en": "???",
+          "fr": ""
+        },
+        {
+          "id": 209,
+          "en": "<U+001E>Ⰱ<U+001E>ⴁScroll page",
+          "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger de page"
+        },
+        {
+          "id": 210,
+          "en": "<U+001E>、+<U+001E>⨁<U+001E>⬁Jump to Start",
+          "fr": "<U+001E>、+<U+001E>⨁<U+001E>⬁Retour au départ"
+        },
+        {
+          "id": 211,
+          "en": "???",
+          "fr": ""
+        },
+        {
+          "id": 212,
+          "en": "Begin battle with Chaos (this card cannot be discarded).",
+          "fr": "Affronter Chaos (carte non défaussable)."
+        },
+        {
+          "id": 213,
+          "en": "Temp: Basic Floor for Debug",
+          "fr": "Temp: Basic Floor for Debug"
+        },
+        {
+          "id": 214,
+          "en": "Temp: Locked Doors for Debug",
+          "fr": "Temp: Locked Doors for Debug"
+        },
+        {
+          "id": 215,
+          "en": "Temp:",
+          "fr": "Temp:"
+        },
+        {
+          "id": 216,
+          "en": "Temp: Endless for Debug",
+          "fr": "Temp: Endless for Debug"
+        },
+        {
+          "id": 217,
+          "en": "Temp:",
+          "fr": "Temp:"
+        },
+        {
+          "id": 218,
+          "en": "Select a battle method.",
+          "fr": "Choisissez un mode de combat."
+        },
+        {
+          "id": 219,
+          "en": "Tournament",
+          "fr": "Tournoi"
+        },
+        {
+          "id": 220,
+          "en": "Round-Robin",
+          "fr": "Duel tournant"
+        },
+        {
+          "id": 221,
+          "en": "Cancel",
+          "fr": "Annuler"
+        },
+        {
+          "id": 222,
+          "en": "Won against the Party Battle Card!",
+          "fr": "Victoire contre la carte Combat d'équipe !"
+        },
+        {
+          "id": 223,
+          "en": "Lost against the Party Battle Card...",
+          "fr": "Défaite contre la carte Combat d'équipe..."
+        },
+        {
+          "id": 224,
+          "en": "Drew against the Party Battle Card",
+          "fr": "Égalité contre la carte Combat d'équipe"
+        },
+        {
+          "id": 225,
+          "en": "Returned to <U+0010>Ɓ<U+FF01><U+0013> Floor <U+0013><U+001B>...",
+          "fr": "Retour à : <U+0010>Ɓ<U+FF01><U+0013> Étage <U+0013><U+001B>..."
+        },
+        {
+          "id": 226,
+          "en": "<U+0010>Ɓ<U+FF01>HP is not replenished after battles here!<U+001B>",
+          "fr": "<U+0010>Ɓ<U+FF01>Les PV ne se régénèrent pas après les combats ici !<U+001B>"
+        },
+        {
+          "id": 227,
+          "en": "<U+0010>Ɓ<U+FF01>A character with increased CP via accessories is present.\nEither switch to a SET without a CP boosting accessory or unequip\nthe accessory to enter the Labyrinth.<U+001B>\nEntering the Labyrinth with this accessory equipped will\nreset the character's customization to their default.",
+          "fr": "<U+0010>Ɓ<U+FF01>Un personnage porte un accessoire augmentant ses PC.\nChoisissez un SET sans cet accessoire ou retirez-le pour entrer.<U+001B>\nEntrer dans le Labyrinthe avec cet accessoire réinitialisera\nles compétences du personnage par défaut."
+        },
+        {
+          "id": 228,
+          "en": "Return to Character Select screen.",
+          "fr": "Revenir à la sélection des personnages."
+        },
+        {
+          "id": 229,
+          "en": "Enter the Labyrinth.",
+          "fr": "Entrer dans le Labyrinthe."
+        },
+        {
+          "id": 230,
+          "en": "Cancel",
+          "fr": "Annuler"
+        },
+        {
+          "id": 231,
+          "en": "Reset CP-boosted character's abilities to\ninitial ability settings?",
+          "fr": "Réinitialiser les compétences du personnage\naux réglages initiaux ?"
+        }
+      ]
+    },
+    {
+      "sub_index": 6,
+      "count": 130,
+      "entries": [
+        {
+          "id": 0,
+          "en": "FFI - Battle",
+          "fr": "FFI - Combat"
+        },
+        {
+          "id": 1,
+          "en": "FFI - Dungeon",
+          "fr": "FFI - Donjon"
+        },
+        {
+          "id": 2,
+          "en": "FFI - Town",
+          "fr": "FFI - Ville"
+        },
+        {
+          "id": 3,
+          "en": "FFII - Battle Theme 1",
+          "fr": "FFII - Thème de combat 1"
+        },
+        {
+          "id": 4,
+          "en": "FFII - Battle Theme 2",
+          "fr": "FFII - Thème de combat 2"
+        },
+        {
+          "id": 5,
+          "en": "FFII - The Rebel Army",
+          "fr": "FFII - L'Armée rebelle"
+        },
+        {
+          "id": 6,
+          "en": "FFIII - Battle 2",
+          "fr": "FFIII - Combat 2"
+        },
+        {
+          "id": 7,
+          "en": "FFIII - This Is the Last Battle",
+          "fr": "FFIII - L'Ultime Combat"
+        },
+        {
+          "id": 8,
+          "en": "FFIII - The Crystal Tower",
+          "fr": "FFIII - La Tour de Cristal"
+        },
+        {
+          "id": 9,
+          "en": "FFIV - Battle with the Four Fiends",
+          "fr": "FFIV - Combat contre les Archidémons"
+        },
+        {
+          "id": 10,
+          "en": "FFIV - Battle 2",
+          "fr": "FFIV - Combat 2"
+        },
+        {
+          "id": 11,
+          "en": "FFIV - The Red Wings",
+          "fr": "FFIV - Les Ailes Rouges"
+        },
+        {
+          "id": 12,
+          "en": "FFV - Battle at the Big Bridge",
+          "fr": "FFV - Combat sur le Grand Pont"
+        },
+        {
+          "id": 13,
+          "en": "FFV - Battle 1",
+          "fr": "FFV - Combat 1"
+        },
+        {
+          "id": 14,
+          "en": "FFV - The Decisive Battle",
+          "fr": "FFV - La Bataille décisive"
+        },
+        {
+          "id": 15,
+          "en": "FFVI - The Decisive Battle",
+          "fr": "FFVI - La Bataille décisive"
+        },
+        {
+          "id": 16,
+          "en": "FFVI - Battle to the Death",
+          "fr": "FFVI - Combat à mort"
+        },
+        {
+          "id": 17,
+          "en": "FFVI - Dancing Mad",
+          "fr": "FFVI - Danse macabre"
+        },
+        {
+          "id": 18,
+          "en": "FFVII - One-Winged Angel",
+          "fr": "FFVII - L'Ange à une aile"
+        },
+        {
+          "id": 19,
+          "en": "FFVII - Fight On!",
+          "fr": "FFVII - Battez-vous !"
+        },
+        {
+          "id": 20,
+          "en": "FFVII - Opening - Bombing Mission",
+          "fr": "FFVII - Ouverture - Mission attentat"
+        },
+        {
+          "id": 21,
+          "en": "FFVIII - Don't Be Afraid",
+          "fr": "FFVIII - Don't Be Afraid"
+        },
+        {
+          "id": 22,
+          "en": "FFVIII - The Extreme",
+          "fr": "FFVIII - The Extreme"
+        },
+        {
+          "id": 23,
+          "en": "FFVIII - The Man with the Machine Gun",
+          "fr": "FFVIII - The Man with the Machine Gun"
+        },
+        {
+          "id": 24,
+          "en": "FFIX - Battle 1",
+          "fr": "FFIX - Combat 1"
+        },
+        {
+          "id": 25,
+          "en": "FFIX - Battle 2",
+          "fr": "FFIX - Combat 2"
+        },
+        {
+          "id": 26,
+          "en": "FFIX - The Darkness of Eternity",
+          "fr": "FFIX - Les Ténèbres de l'éternité"
+        },
+        {
+          "id": 27,
+          "en": "FFX - Otherworld",
+          "fr": "FFX - Otherworld"
+        },
+        {
+          "id": 28,
+          "en": "FFX - Battle Theme",
+          "fr": "FFX - Thème de combat"
+        },
+        {
+          "id": 29,
+          "en": "FFX - Fight with Seymour",
+          "fr": "FFX - Combat contre Seymour"
+        },
+        {
+          "id": 30,
+          "en": "FFXI - Battle in Dungeon #2",
+          "fr": "FFXI - Battle in Dungeon #2"
+        },
+        {
+          "id": 31,
+          "en": "FFXI - Awakening",
+          "fr": "FFXI - Awakening"
+        },
+        {
+          "id": 32,
+          "en": "FFXII - Boss Battle",
+          "fr": "FFXII - Combat de boss"
+        },
+        {
+          "id": 33,
+          "en": "FFXII - Fight to the Death",
+          "fr": "FFXII - Combat à mort"
+        },
+        {
+          "id": 34,
+          "en": "DFF - Opening",
+          "fr": "DFF - Ouverture"
+        },
+        {
+          "id": 35,
+          "en": "Cosmos",
+          "fr": "Cosmos"
+        },
+        {
+          "id": 36,
+          "en": "Chaos: Last Battle 1",
+          "fr": "Chaos : Ultime combat 1"
+        },
+        {
+          "id": 37,
+          "en": "Chaos: Last Battle 2",
+          "fr": "Chaos : Ultime combat 2"
+        },
+        {
+          "id": 38,
+          "en": "Chaos: Last Battle 3",
+          "fr": "Chaos : Ultime combat 3"
+        },
+        {
+          "id": 39,
+          "en": "FFI - Main Theme",
+          "fr": "FFI - Thème principal"
+        },
+        {
+          "id": 40,
+          "en": "FFII - Main Theme",
+          "fr": "FFII - Thème principal"
+        },
+        {
+          "id": 41,
+          "en": "FFIII - Eternal Wind",
+          "fr": "FFIII - Vent éternel"
+        },
+        {
+          "id": 42,
+          "en": "FFIV - Main Theme",
+          "fr": "FFIV - Thème principal"
+        },
+        {
+          "id": 43,
+          "en": "FFV - Four Hearts",
+          "fr": "FFV - Quatre cœurs"
+        },
+        {
+          "id": 44,
+          "en": "FFVI - Terra's Theme",
+          "fr": "FFVI - Thème de Terra"
+        },
+        {
+          "id": 45,
+          "en": "FFVII - Main Theme",
+          "fr": "FFVII - Thème principal"
+        },
+        {
+          "id": 46,
+          "en": "FFVIII - Blue Fields",
+          "fr": "FFVIII - Blue Fields"
+        },
+        {
+          "id": 47,
+          "en": "FFIX - Over the Hill",
+          "fr": "FFIX - Par-delà la colline"
+        },
+        {
+          "id": 48,
+          "en": "FFX - Movement In Green",
+          "fr": "FFX - En route"
+        },
+        {
+          "id": 49,
+          "en": "FFXI - Federation of Windurst",
+          "fr": "FFXI - Federation of Windurst"
+        },
+        {
+          "id": 50,
+          "en": "FFXII - Theme of the Empire",
+          "fr": "FFXII - Thème de l'Empire"
+        },
+        {
+          "id": 51,
+          "en": "Keeping the Peace",
+          "fr": "Maintenir la paix"
+        },
+        {
+          "id": 52,
+          "en": "Answer",
+          "fr": "Réponse"
+        },
+        {
+          "id": 53,
+          "en": "Prelude",
+          "fr": "Prélude"
+        },
+        {
+          "id": 54,
+          "en": "DFF - Opening",
+          "fr": "DFF - Ouverture"
+        },
+        {
+          "id": 55,
+          "en": "At Presentiment's Edge",
+          "fr": "Au bord du pressentiment"
+        },
+        {
+          "id": 56,
+          "en": "The Troops' Advance",
+          "fr": "L'avancée des troupes"
+        },
+        {
+          "id": 57,
+          "en": "Prelude - Menu",
+          "fr": "Prélude - Menu"
+        },
+        {
+          "id": 58,
+          "en": "DFF - Menu",
+          "fr": "DFF - Menu"
+        },
+        {
+          "id": 59,
+          "en": "Battle Preparations",
+          "fr": "Préparatifs de combat"
+        },
+        {
+          "id": 60,
+          "en": "The Quickening",
+          "fr": "L'accélération"
+        },
+        {
+          "id": 63,
+          "en": "Victory Fanfare: Cosmos",
+          "fr": "Fanfare de victoire : Cosmos"
+        },
+        {
+          "id": 64,
+          "en": "Victory Fanfare: Chaos",
+          "fr": "Fanfare de victoire : Chaos"
+        },
+        {
+          "id": 65,
+          "en": "Defeat",
+          "fr": "Défaite"
+        },
+        {
+          "id": 66,
+          "en": "A Brief Respite",
+          "fr": "Un bref répit"
+        },
+        {
+          "id": 67,
+          "en": "FFVI - Omen",
+          "fr": "FFVI - Présage"
+        },
+        {
+          "id": 68,
+          "en": "FFVI - Victory Fanfare",
+          "fr": "FFVI - Fanfare de victoire"
+        },
+        {
+          "id": 69,
+          "en": "Warriors of Light",
+          "fr": "Guerriers de la Lumière"
+        },
+        {
+          "id": 70,
+          "en": "No BGM",
+          "fr": "Aucune musique"
+        },
+        {
+          "id": 71,
+          "en": "FFI - Chaos Shrine",
+          "fr": "FFI - Sanctuaire du Chaos"
+        },
+        {
+          "id": 72,
+          "en": "FFII - Castle Pandemonium",
+          "fr": "FFII - Château de Pandaemonium"
+        },
+        {
+          "id": 73,
+          "en": "FFV - The Final Battle",
+          "fr": "FFV - L'Ultime Bataille"
+        },
+        {
+          "id": 74,
+          "en": "FFVI - Battle",
+          "fr": "FFVI - Combat"
+        },
+        {
+          "id": 75,
+          "en": "FFVII - J-E-N-O-V-A",
+          "fr": "FFVII - J-E-N-O-V-A"
+        },
+        {
+          "id": 76,
+          "en": "FFVIII - Force Your Way",
+          "fr": "FFVIII - Force Your Way"
+        },
+        {
+          "id": 77,
+          "en": "FFXIII - Blinded by Light",
+          "fr": "FFXIII - Blinded by Light"
+        },
+        {
+          "id": 78,
+          "en": "FFI - Mt. Gulg",
+          "fr": "FFI - Mont Gulg"
+        },
+        {
+          "id": 79,
+          "en": "FFIII - Let Me Know the Truth",
+          "fr": "FFIII - Révèle-moi la vérité"
+        },
+        {
+          "id": 80,
+          "en": "FFIV - Theme of Love",
+          "fr": "FFIV - Thème de l'amour"
+        },
+        {
+          "id": 81,
+          "en": "FFV - Home, Sweet Home",
+          "fr": "FFV - Doux foyer"
+        },
+        {
+          "id": 82,
+          "en": "FFVI - Searching for Friends",
+          "fr": "FFVI - À la recherche des amis"
+        },
+        {
+          "id": 83,
+          "en": "FFVII - Let the Battles Begin!",
+          "fr": "FFVII - Que le combat commence !"
+        },
+        {
+          "id": 84,
+          "en": "FFVIII - Premonition",
+          "fr": "FFVIII - Premonition"
+        },
+        {
+          "id": 85,
+          "en": "FFIX - Not Alone",
+          "fr": "FFIX - Pas seul"
+        },
+        {
+          "id": 86,
+          "en": "FFX - A Fleeting Dream",
+          "fr": "FFX - Un rêve éphémère"
+        },
+        {
+          "id": 87,
+          "en": "FFXI - Iron Colossus",
+          "fr": "FFXI - Iron Colossus"
+        },
+        {
+          "id": 88,
+          "en": "FFXII - The Battle for Freedom",
+          "fr": "FFXII - Le combat pour la liberté"
+        },
+        {
+          "id": 89,
+          "en": "FFXIII - Nascent Requiem",
+          "fr": "FFXIII - Nascent Requiem"
+        },
+        {
+          "id": 90,
+          "en": "FFII - The Imperial Army",
+          "fr": "FFII - L'Armée impériale"
+        },
+        {
+          "id": 91,
+          "en": "FFV - Mambo de Chocobo",
+          "fr": "FFV - Mambo de Chocobo"
+        },
+        {
+          "id": 92,
+          "en": "FFIII - Battle 1",
+          "fr": "FFIII - Combat 1"
+        },
+        {
+          "id": 93,
+          "en": "FFIV - Battle 1",
+          "fr": "FFIV - Combat 1"
+        },
+        {
+          "id": 94,
+          "en": "FFIX - The Final Battle",
+          "fr": "FFIX - L'Ultime Bataille"
+        },
+        {
+          "id": 95,
+          "en": "FFX - Summoned Beast Battle",
+          "fr": "FFX - Combat contre les Chimères"
+        },
+        {
+          "id": 96,
+          "en": "FFXI - A Realm of Emptiness",
+          "fr": "FFXI - A Realm of Emptiness"
+        },
+        {
+          "id": 97,
+          "en": "FFXII - Esper Battle",
+          "fr": "FFXII - Combat contre les Éons"
+        },
+        {
+          "id": 98,
+          "en": "FFXIII - Saber's Edge",
+          "fr": "FFXIII - Saber's Edge"
+        },
+        {
+          "id": 99,
+          "en": "Cantata Mortis & God in Fire",
+          "fr": "Cantata Mortis & God in Fire"
+        },
+        {
+          "id": 100,
+          "en": "FFIV - Suspicion",
+          "fr": "FFIV - Suspicion"
+        },
+        {
+          "id": 101,
+          "en": "FFVII - Tifa's Theme",
+          "fr": "FFVII - Thème de Tifa"
+        },
+        {
+          "id": 102,
+          "en": "FFVIII - Julia",
+          "fr": "FFVIII - Julia"
+        },
+        {
+          "id": 103,
+          "en": "FFX - Yuna's Theme",
+          "fr": "FFX - Thème de Yuna"
+        },
+        {
+          "id": 104,
+          "en": "FFXI - Ronfaure",
+          "fr": "FFXI - Ronfaure"
+        },
+        {
+          "id": 105,
+          "en": "FFXII - East Dalmasca Desert",
+          "fr": "FFXII - Désert Est de Dalmasca"
+        },
+        {
+          "id": 106,
+          "en": "FFXIII - The Archylte Steppe",
+          "fr": "FFXIII - La steppe d'Archylte"
+        },
+        {
+          "id": 107,
+          "en": "An Undocumented Battle",
+          "fr": "Une bataille inconnue"
+        },
+        {
+          "id": 108,
+          "en": "FFI - Matoya's Cave",
+          "fr": "FFI - Grotte de Matoya"
+        },
+        {
+          "id": 109,
+          "en": "FFII - Dungeon",
+          "fr": "FFII - Donjon"
+        },
+        {
+          "id": 110,
+          "en": "FFIII - Crystal Cave",
+          "fr": "FFIII - Caverne de Cristal"
+        },
+        {
+          "id": 111,
+          "en": "FFIV - Into the Darkness",
+          "fr": "FFIV - Dans les ténèbres"
+        },
+        {
+          "id": 112,
+          "en": "FFV - Dungeon",
+          "fr": "FFV - Donjon"
+        },
+        {
+          "id": 113,
+          "en": "FFVI - Phantom Forest",
+          "fr": "FFVI - Forêt fantôme"
+        },
+        {
+          "id": 114,
+          "en": "FFVII - Forested Temple",
+          "fr": "FFVII - Temple boisé"
+        },
+        {
+          "id": 115,
+          "en": "FFVIII - Find Your Way",
+          "fr": "FFVIII - Find Your Way"
+        },
+        {
+          "id": 116,
+          "en": "FFIX - A Place to Call Home",
+          "fr": "FFIX - Un endroit où rentrer"
+        },
+        {
+          "id": 117,
+          "en": "FFX - Via Purifico",
+          "fr": "FFX - Via Purifico"
+        },
+        {
+          "id": 118,
+          "en": "FFXII - The Golmore Jungle",
+          "fr": "FFXII - La jungle de Golmore"
+        },
+        {
+          "id": 119,
+          "en": "FFXIII - The Hanging Edge",
+          "fr": "FFXIII - La Côte de Palumpolum"
+        },
+        {
+          "id": 120,
+          "en": "Gate to the Rift",
+          "fr": "Porte de la Faille"
+        },
+        {
+          "id": 121,
+          "en": "Endless Horde",
+          "fr": "Horde sans fin"
+        },
+        {
+          "id": 122,
+          "en": "Tension",
+          "fr": "Tension"
+        },
+        {
+          "id": 123,
+          "en": "Final Resolve",
+          "fr": "Ultime résolution"
+        },
+        {
+          "id": 124,
+          "en": "Counterattack",
+          "fr": "Contre-attaque"
+        },
+        {
+          "id": 125,
+          "en": "The Threat",
+          "fr": "La menace"
+        },
+        {
+          "id": 126,
+          "en": "Peace of Mind",
+          "fr": "Sérénité"
+        },
+        {
+          "id": 127,
+          "en": "Event - 07",
+          "fr": "Événement - 07"
+        },
+        {
+          "id": 128,
+          "en": "Gentle Breath",
+          "fr": "Doux souffle"
+        },
+        {
+          "id": 129,
+          "en": "Reform",
+          "fr": "Réforme"
+        },
+        {
+          "id": 130,
+          "en": "Heroes",
+          "fr": "Héros"
+        },
+        {
+          "id": 131,
+          "en": "FFXI - Heavens Tower",
+          "fr": "FFXI - Heavens Tower"
+        }
+      ]
+    },
+    {
+      "sub_index": 7,
+      "count": 33,
+      "entries": [
+        {
+          "id": 0,
+          "en": "You cannot select this character yet.",
+          "fr": "Vous ne pouvez pas encore choisir ce personnage."
+        },
+        {
+          "id": 1,
+          "en": "[Paragon]\n　Crushes enemies with deft, balanced\n　sword techniques.",
+          "fr": "[Parangon]\n　Écrase l'ennemi grâce à des techniques\n　d'épée vives et équilibrées."
+        },
+        {
+          "id": 2,
+          "en": "[Nemesis]\n　Destroys foes with heavy attacks\n　from a multiform weapon.",
+          "fr": "[Némésis]\n　Détruit l'ennemi par de lourds assauts\n　avec une arme polymorphe."
+        },
+        {
+          "id": 3,
+          "en": "[Weapons Specialist]\n　Reels distant and aerial opponents in\n　for melee combat on solid ground.",
+          "fr": "[Maître d'armes]\n　Attire les ennemis éloignés ou aériens\n　pour les affronter au corps à corps au sol."
+        },
+        {
+          "id": 4,
+          "en": "[Trap Master]\n　Ensnares foes, then batters them with\n　HP attacks.",
+          "fr": "[Maître des pièges]\n　Piège ses adversaires avant de les\n　foudroyer avec des attaques PV."
+        },
+        {
+          "id": 5,
+          "en": "[Mystic Fencer]\n　Hails light, speedy attacks down upon\n　opponents.",
+          "fr": "[Escrimeur mystique]\n　Déchaîne une pluie d'attaques légères\n　et fulgurantes sur l'ennemi."
+        },
+        {
+          "id": 6,
+          "en": "[Bane of Life]\n　Harries foes from afar with a wide\n　variety of HP attacking energy beams.",
+          "fr": "[Fléau de la vie]\n　Harcèle l'ennemi à distance grâce à\n　de multiples rayons d'énergie PV."
+        },
+        {
+          "id": 7,
+          "en": "[Split Soul]\n　Shifts between the opposing strengths\n　of paladin and dark knight.",
+          "fr": "[Âme scindée]\n　Alterne entre les forces opposées du\n　paladin et du chevalier noir."
+        },
+        {
+          "id": 8,
+          "en": "[Thaumaturge]\n　Uses techniques that simultaneously\n　strike physically and magically.",
+          "fr": "[Thaumaturge]\n　Use de techniques frappant à la fois sur\n　le plan physique et magique."
+        },
+        {
+          "id": 9,
+          "en": "[Mimic]\n　Mimes the attacks of his companions,\n　adding his own special touches.",
+          "fr": "[Mime]\n　Imite les attaques de ses compagnons\n　en y ajoutant sa touche personnelle."
+        },
+        {
+          "id": 10,
+          "en": "[Entropic Adversary]\n　Unmatched in guards and counters,\n　he draws foes to inevitable defeat.",
+          "fr": "[Adversaire entropique]\n　Inégalé en garde et contre-attaque,\n　il mène l'ennemi à une défaite certaine."
+        },
+        {
+          "id": 11,
+          "en": "[Esperkin]\n　Fires spells that always find their mark.",
+          "fr": "[Sang d'Esper]\n　Lance des sorts qui atteignent toujours\n　leur cible."
+        },
+        {
+          "id": 12,
+          "en": "[Mad Mage] \n　Ensorcels opponents, confusing them\n　with unpredictable spells.",
+          "fr": "[Mage dément]\n　Ensorcelle ses adversaires et les trouble\n　avec des sorts imprévisibles."
+        },
+        {
+          "id": 13,
+          "en": "[Buster Basher]\n　Can send foes flying with a single\n　swipe of his massive sword.",
+          "fr": "[Briseur d'épée]\n　Peut projeter l'ennemi au loin d'un seul\n　revers de sa lourde épée."
+        },
+        {
+          "id": 14,
+          "en": "[Focused Blade]\n　Uses peerless swordsmanship to\n　deliver precise strikes.",
+          "fr": "[Lame concentrée]\n　Déploie une escrime sans égale pour\n　porter des coups d'une précision mortelle."
+        },
+        {
+          "id": 15,
+          "en": "[Relentless Revolver]\n　Corners enemies with chained combos.",
+          "fr": "[Pistolame implacable]\n　Accule l'ennemi grâce à des enchaînements\n　ininterrompus."
+        },
+        {
+          "id": 16,
+          "en": "[Sorcerous Fusileer]\n　Keeps opponents at a distance with\n　magical barrages.",
+          "fr": "[Fusilière sorcière]\n　Maintient l'ennemi à distance sous\n　un barrage de projectiles magiques."
+        },
+        {
+          "id": 17,
+          "en": "[Aerial Ace]\n　Unequaled in midair combat.",
+          "fr": "[As des airs]\n　Inégalé dans les combats aériens."
+        },
+        {
+          "id": 18,
+          "en": "[Graceful Glider]\n　Can freely change his distance from\n　foes to set up devastating attacks.",
+          "fr": "[Planeur gracieux]\n　Modifie librement sa distance pour\n　préparer des attaques dévastatrices."
+        },
+        {
+          "id": 19,
+          "en": "[Spry Striker]\n　Dazzles opponents with swift dodges\n　and speedy counters.",
+          "fr": "[Combattant agile]\n　Éblouit l'ennemi par ses esquives\n　vives et ses contres fulgurants."
+        },
+        {
+          "id": 20,
+          "en": "[Brutal Blitzer]\n　His ferocious melee strikes can be\n　charged to savage extremes.",
+          "fr": "[Cogneur brutal]\n　Ses coups au corps à corps peuvent être\n　chargés jusqu'à une puissance sauvage."
+        },
+        {
+          "id": 21,
+          "en": "[Chainspeller]\n　Batters foes with incredibly powerful\n　magical HP attacks.",
+          "fr": "[Enchaîneuse de sorts]\n　Écrase l'ennemi sous des attaques PV\n　magiques d'une puissance colossale."
+        },
+        {
+          "id": 22,
+          "en": "[EXecutioner] \n　Passes sentence from beneath the\n　Judge's helm.",
+          "fr": "[Exécuteur]\n　Rend sa sentence sous le heaume de\n　Juge Magister."
+        },
+        {
+          "id": 23,
+          "en": "[Master of Bedlam]\n　Instills ultimate despair through the\n　power of chaos.",
+          "fr": "[Maître du chaos]\n　Insuffle un désespoir ultime par le\n　pouvoir du chaos."
+        },
+        {
+          "id": 24,
+          "en": "[Tactical Striker]\n　Freely moves about in the air to\n　stay above his opponents.",
+          "fr": "[Combattant tactique]\n　Se déplace librement dans les airs pour\n　dominer ses adversaires."
+        },
+        {
+          "id": 25,
+          "en": "[Feint Brawler]\n　Batters foes with a flurry of quick punches\n　after disorienting them with feints.",
+          "fr": "[Bagarreuse feinteuse]\n　Déroute l'ennemi par ses feintes avant\n　de l'assaillir d'une pluie de coups."
+        },
+        {
+          "id": 26,
+          "en": "[Tactical Gunner]\n　Strategically attacks from long range,\n　utilizing his various firearms.",
+          "fr": "[Tireur tactique]\n　Attaque stratégiquement à longue portée\n　à l'aide de ses diverses armes à feu."
+        },
+        {
+          "id": 27,
+          "en": "[Grand Summoner]\n　Summons Aeons for varied attack\n　patterns.",
+          "fr": "[Grande Invokeuse]\n　Invoque des Chimères pour varier ses\n　schémas d'attaque."
+        },
+        {
+          "id": 28,
+          "en": "[Adroit Attacker]\n　Keeps opponents on their toes by\n　switching weapons quickly.",
+          "fr": "[Attaquant adroit]\n　Maintient l'ennemi sous pression en\n　changeant d'arme à toute vitesse."
+        },
+        {
+          "id": 29,
+          "en": "[Paradigm Commando]\n　Uses one of three roles to adapt to\n　the pace of battle.",
+          "fr": "[Commando stratégique]\n　Alterne entre trois rôles pour s'adapter\n　au rythme du combat."
+        },
+        {
+          "id": 30,
+          "en": "[Combo Blitzer]\n　Effortlessly creates original combos\n　leading up to devastating finishers.",
+          "fr": "[Combattante enchaînée]\n　Crée aisément des combos originaux\n　menant à des coups de grâce dévastateurs."
+        },
+        {
+          "id": 31,
+          "en": "[Frenzied Swordsman]\n　Strikes foes with a random weapon.\n　Damage dealt is unknown to all.",
+          "fr": "[Bretteur frénétique]\n　Frappe avec une arme aléatoire aux\n　dégâts imprévisibles pour tous."
+        },
+        {
+          "id": 32,
+          "en": "[The Omega and the Alpha]\n　Instills boundless despair through the\n　power of chaos.",
+          "fr": "[L'Oméga et l'Alpha]\n　Insuffle un désespoir sans limites par\n　le pouvoir du chaos."
+        }
+      ]
+    },
+    {
+      "sub_index": 8,
+      "count": 36,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Normal Mode",
+          "fr": "Mode Normal"
+        },
+        {
+          "id": 1,
+          "en": "Hard Mode",
+          "fr": "Mode Difficile"
+        },
+        {
+          "id": 2,
+          "en": "Time Attack",
+          "fr": "Contre-la-montre"
+        },
+        {
+          "id": 3,
+          "en": "Defeat a lineup of 5 opponents.\nRewards await you if you can last 'til the end.",
+          "fr": "Vainquez une série de 5 adversaires.\nDes récompenses vous attendent au bout."
+        },
+        {
+          "id": 4,
+          "en": "Defeat a lineup of 8 opponents.\nOpponents are fiercer than in Normal Mode.",
+          "fr": "Vainquez une série de 8 adversaires.\nLes ennemis sont plus coriaces qu'en Mode Normal."
+        },
+        {
+          "id": 5,
+          "en": "Select a character to use to defeat 10 opponents\nin timed matches. The quicker you win, the better\nthe rewards.",
+          "fr": "Choisissez un personnage pour battre 10 ennemis\nau chronomètre. Plus vous gagnez vite, meilleures\nsont les récompenses."
+        },
+        {
+          "id": 6,
+          "en": "Applies the \"Official Rules\" preset rule to all modes.",
+          "fr": "Applique les « Règles officielles » à tous les modes."
+        },
+        {
+          "id": 7,
+          "en": "A mode for experienced DISSIDIA players.\nTry out the improved battle system!!",
+          "fr": "Un mode pour les joueurs expérimentés de DISSIDIA.\nEssayez le système de combat amélioré !!"
+        },
+        {
+          "id": 8,
+          "en": "A mode for experienced DISSIDIA players.\nSuggested for those you have mastered Normal mode.",
+          "fr": "Un mode pour les joueurs expérimentés de DISSIDIA.\nConseillé après avoir maîtrisé le Mode Normal."
+        },
+        {
+          "id": 9,
+          "en": "Trial Mode",
+          "fr": "Mode Essai"
+        },
+        {
+          "id": 10,
+          "en": "A mode for new players to DISSIDIA or\nthose who haven't played in a while.\nTest your skills here first!",
+          "fr": "Un mode pour les nouveaux joueurs de DISSIDIA\nou ceux qui reprennent le jeu.\nTestez vos talents ici en premier !"
+        },
+        {
+          "id": 11,
+          "en": "Action-style",
+          "fr": "Style Action"
+        },
+        {
+          "id": 12,
+          "en": "RPG Mode",
+          "fr": "Mode RPG"
+        },
+        {
+          "id": 13,
+          "en": "Select control type.",
+          "fr": "Choisissez le type de commandes."
+        },
+        {
+          "id": 14,
+          "en": "Quick",
+          "fr": "Rapide"
+        },
+        {
+          "id": 15,
+          "en": "Standard",
+          "fr": "Standard"
+        },
+        {
+          "id": 16,
+          "en": "Defeat a lineup of 3 opponents.\nAll settings are chosen at random.\nRewards await you if you can last 'til the end.",
+          "fr": "Vainquez une série de 3 adversaires.\nTous les paramètres sont aléatoires.\nDes récompenses vous attendent au bout."
+        },
+        {
+          "id": 17,
+          "en": "Defeat a random lineup of 5 opponents.\nPlayable character can be selected.\nDifferent rewards await based on difficulty.",
+          "fr": "Vainquez une série aléatoire de 5 ennemis.\nPersonnage jouable au choix.\nLes récompenses varient selon la difficulté."
+        },
+        {
+          "id": 18,
+          "en": "Custom",
+          "fr": "Personnalisé"
+        },
+        {
+          "id": 19,
+          "en": "Preset",
+          "fr": "Prédéfini"
+        },
+        {
+          "id": 20,
+          "en": "Select a difficulty setting.",
+          "fr": "Choisissez la difficulté."
+        },
+        {
+          "id": 21,
+          "en": "Easy",
+          "fr": "Facile"
+        },
+        {
+          "id": 22,
+          "en": "Normal",
+          "fr": "Normal"
+        },
+        {
+          "id": 23,
+          "en": "Hard",
+          "fr": "Difficile"
+        },
+        {
+          "id": 24,
+          "en": "Select a course.",
+          "fr": "Choisissez un parcours."
+        },
+        {
+          "id": 25,
+          "en": "Iron Course (Lv 20 or below)",
+          "fr": "Parcours Fer (Niv. 20 ou moins)"
+        },
+        {
+          "id": 26,
+          "en": "Mythril Course (Lv 50 or below)",
+          "fr": "Parcours Mithril (Niv. 50 ou moins)"
+        },
+        {
+          "id": 27,
+          "en": "Crystal Course (No restrictions)",
+          "fr": "Parcours Cristal (Sans restriction)"
+        },
+        {
+          "id": 28,
+          "en": "Select preset level.",
+          "fr": "Choisissez le niveau prédéfini."
+        },
+        {
+          "id": 29,
+          "en": "Lv 20",
+          "fr": "Niv. 20"
+        },
+        {
+          "id": 30,
+          "en": "Lv 50",
+          "fr": "Niv. 50"
+        },
+        {
+          "id": 31,
+          "en": "Lv 100",
+          "fr": "Niv. 100"
+        },
+        {
+          "id": 32,
+          "en": "Commence battle?",
+          "fr": "Lancer le combat ?"
+        },
+        {
+          "id": 33,
+          "en": "Lv 20 (Iron Course)",
+          "fr": "Niv. 20 (Parcours Fer)"
+        },
+        {
+          "id": 34,
+          "en": "Lv 50 (Mythril Course)",
+          "fr": "Niv. 50 (Parcours Mithril)"
+        },
+        {
+          "id": 35,
+          "en": "Lv 100 (Crystal Course)",
+          "fr": "Niv. 100 (Parcours Cristal)"
+        }
+      ]
+    }
+  ]
+}

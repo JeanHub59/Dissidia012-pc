@@ -1,0 +1,186 @@
+{
+  "type": "arc",
+  "hash": "5BF5164D",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Terra, you feel something?",
+          "fr": "Terra ? Tu sens quelque chose ?"
+        },
+        {
+          "id": 1,
+          "en": "It's still up ahead...",
+          "fr": "C'est encore... Cette chose là-bas..."
+        },
+        {
+          "id": 2,
+          "en": "Watch out!",
+          "fr": "Attention !"
+        },
+        {
+          "id": 3,
+          "en": "Pawns of Cosmos, I presume.",
+          "fr": "Vous êtes des pions de Cosmos,\nje présume."
+        },
+        {
+          "id": 4,
+          "en": "(Whoa... What is with this guy?)",
+          "fr": "(Ce type dégage quelque chose de spécial...)"
+        },
+        {
+          "id": 5,
+          "en": "(I've never felt such an intimidating aura...)",
+          "fr": "(Il est très intimidant...)"
+        },
+        {
+          "id": 6,
+          "en": "I come out here to kill the time,\nand what do I find but a woman and child.",
+          "fr": "Je viens ici tuer le temps et qu'est-ce\nque je trouve ? Une femme et un enfant..."
+        },
+        {
+          "id": 7,
+          "en": "(No way I can look after Terra while fighting him.)",
+          "fr": "(Je ne peux veiller sur Terra\nsi je me bats contre lui.)"
+        },
+        {
+          "id": 8,
+          "en": "(I've got an idea...)",
+          "fr": "(Je sais ce que je vais faire...)"
+        },
+        {
+          "id": 9,
+          "en": "C-could you possibly let us go, sir?",
+          "fr": "Vous... Vous voulez bien nous laisser partir\ns'il vous plaît ?"
+        },
+        {
+          "id": 10,
+          "en": "What?",
+          "fr": "Pardon ?"
+        },
+        {
+          "id": 11,
+          "en": "Our strength is no match to yours.\nWe're hardly worth your time.",
+          "fr": "Nous ne faisons pas le poids contre vous.\nVous perdez votre temps avec nous."
+        },
+        {
+          "id": 12,
+          "en": "I think you'd be much better off\nfinding a stronger opponent to fight.",
+          "fr": "Je pense que vous feriez bien mieux de\ntrouver un adversaire à votre taille."
+        },
+        {
+          "id": 13,
+          "en": "Unless you're the cowardly type",
+          "fr": "À moins que vous ne soyez\ndu genre lâche qui se bat"
+        },
+        {
+          "id": 14,
+          "en": "who only picks on those weaker than yourself...",
+          "fr": "contre plus faible que lui."
+        },
+        {
+          "id": 15,
+          "en": "I suppose there is no point in\nsending harmless insects to the Void.",
+          "fr": "C'est vrai qu'il y a peu d'intérêt à envoyer\nde vulgaires insectes dans le Void..."
+        },
+        {
+          "id": 16,
+          "en": "Very well. I will let you go.",
+          "fr": "Fort bien, je vous laisse partir."
+        },
+        {
+          "id": 17,
+          "en": "But keep this in mind, little worm.",
+          "fr": "Mais n'oublie pas ceci, vermine."
+        },
+        {
+          "id": 18,
+          "en": "The crystals shun the unworthy hands\nof those without valor.",
+          "fr": "Les cristaux fuient ceux qui n'ont aucune\nvaleur."
+        },
+        {
+          "id": 19,
+          "en": "Well, that was easy!",
+          "fr": "C'était du gâteau !"
+        },
+        {
+          "id": 20,
+          "en": "Of course, even if he came for us,\nI would have run!",
+          "fr": "S'il nous avait couru après, j'aurais bien\névidemment détalé comme un lapin !"
+        },
+        {
+          "id": 21,
+          "en": "I don't fight against anyone unless I know I can win.",
+          "fr": "Je ne me bats que quand\nje suis sûr de gagner."
+        },
+        {
+          "id": 22,
+          "en": "But...wasn't it a bit strange?",
+          "fr": "Mais... C'est un peu bizarre tout de même,\nnon ?"
+        },
+        {
+          "id": 23,
+          "en": "What do you mean by that?",
+          "fr": "Que veux-tu dire ?"
+        },
+        {
+          "id": 24,
+          "en": "It seemed like he let us go on purpose.",
+          "fr": "On dirait qu'il nous a laissés partir exprès."
+        },
+        {
+          "id": 25,
+          "en": "He sort of even gave you advice\nwhen you wouldn't fight him...",
+          "fr": "Il t'a même donné une sorte de conseil\nquand tu as esquivé le combat contre lui..."
+        },
+        {
+          "id": 26,
+          "en": "You mean the \"those without valor\" line?",
+          "fr": "Tu veux dire le truc sur « ceux qui n'ont\naucune valeur » ?"
+        },
+        {
+          "id": 27,
+          "en": "Fighting against someone you can't beat\nisn't a sign of valor. It's simply being reckless!",
+          "fr": "Affronter quelqu'un que tu ne peux battre,\nc'est de l'inconscience !"
+        },
+        {
+          "id": 28,
+          "en": "I'm sorry. I just―",
+          "fr": "Pardon, je..."
+        },
+        {
+          "id": 29,
+          "en": "Then I'll prove it to you by getting the crystal!",
+          "fr": "Et je vais te le prouver en trouvant le\ncristal !"
+        },
+        {
+          "id": 30,
+          "en": "That'll show you I'm not \"without valor.\"",
+          "fr": "Tu verras ainsi que je ne suis pas\nune personne « sans valeur »."
+        },
+        {
+          "id": 31,
+          "en": "Let's go. Do you still feel the presence?",
+          "fr": "Allez. Tu sens toujours cette présence ?"
+        },
+        {
+          "id": 32,
+          "en": "It's up ahead.",
+          "fr": "C'est tout droit."
+        },
+        {
+          "id": 33,
+          "en": "Right!",
+          "fr": "OK !"
+        },
+        {
+          "id": 35,
+          "en": "　",
+          "fr": "　"
+        }
+      ]
+    }
+  ]
+}

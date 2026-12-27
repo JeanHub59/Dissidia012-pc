@@ -1,0 +1,1845 @@
+{
+  "hash": "0x80005D29",
+  "subtables": [
+    {
+      "sub_index": 0,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Close the pause menu.",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Return to the stage and rule selection screen.",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Battle against the same opponent on the same stage.",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Return to the character selection screen.",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Exit battle and return to the Start Menu.",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Return to the stage and rule selection screen.",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Battle again in the same stage.",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Exit battle and return to the lobby.",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Exit battle and return to the Start Menu.",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "Continue to the next battle.",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Retry this battle.",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "Reselect characters and start battle from the beginning\n<U+0010>Ɓ<U+FF01>A debug selection! This is not in the real game<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "Quit battle and return to character select\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 16,
+          "en": "Exit battle mode and return to start menu\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 17,
+          "en": "Change characters, then battle on the same stage.",
+          "fr": ""
+        },
+        {
+          "id": 18,
+          "en": "Return to top menu.",
+          "fr": ""
+        },
+        {
+          "id": 19,
+          "en": "Close the pause menu.",
+          "fr": ""
+        },
+        {
+          "id": 21,
+          "en": "Quit battle and display results.",
+          "fr": ""
+        },
+        {
+          "id": 22,
+          "en": "Return to battle.",
+          "fr": ""
+        },
+        {
+          "id": 24,
+          "en": "Reselect characters and start battle from the beginning\n<U+0010>Ɓ<U+FF01>A debug selection! This is not in the real game<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 25,
+          "en": "Quit battle and return to character select\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 26,
+          "en": "Quit battle and return to lobby\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 27,
+          "en": "Exit battle mode and return to start menu\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 28,
+          "en": "Fight the same opponent on the same stage\n<U+0010>Ɓ<U+FF01>in the real game, you would return to the Character Select<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 29,
+          "en": "Maintain network status and return to character select\n<U+0010>Ɓ<U+FF01>in the real game you would connect directly to Character Select<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 30,
+          "en": "Change characters and display a window for a rematch\n<U+0010>Ɓ<U+FF01>In the real game you'd return to character select<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 31,
+          "en": "Disconnect from opponent and reconnect to lobby\n<U+0010>Ɓ<U+FF01>In the real game you'd return to character select<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 32,
+          "en": "Disconnect from wireless battle, return to Start Menu\n<U+0010>Ɓ<U+FF01>In the real game you would return to the Character Select<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 37,
+          "en": "Start the current level from the beginning.",
+          "fr": ""
+        },
+        {
+          "id": 38,
+          "en": "Exit level and return to the story selection screen.",
+          "fr": ""
+        },
+        {
+          "id": 39,
+          "en": "Exit level and return to menu.\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game.<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 40,
+          "en": "Close the pause menu.",
+          "fr": ""
+        },
+        {
+          "id": 45,
+          "en": "Select a character.",
+          "fr": ""
+        },
+        {
+          "id": 46,
+          "en": "Skip event.",
+          "fr": ""
+        },
+        {
+          "id": 47,
+          "en": "Play event.",
+          "fr": ""
+        },
+        {
+          "id": 48,
+          "en": "Waiting for opponent...",
+          "fr": ""
+        },
+        {
+          "id": 49,
+          "en": "Opponent is selecting a character...",
+          "fr": ""
+        },
+        {
+          "id": 50,
+          "en": "Battle will commence with these characters.",
+          "fr": ""
+        },
+        {
+          "id": 51,
+          "en": "Return to battle.",
+          "fr": ""
+        },
+        {
+          "id": 53,
+          "en": "Quit battle and return to title screen.\n<U+0010>Ɓ<U+FF01>This selection is not used in the real game",
+          "fr": ""
+        },
+        {
+          "id": 54,
+          "en": "Try the same battle once more.",
+          "fr": ""
+        },
+        {
+          "id": 55,
+          "en": "Return to the title screen.",
+          "fr": ""
+        },
+        {
+          "id": 56,
+          "en": "Return to Battle Replay preview.",
+          "fr": ""
+        },
+        {
+          "id": 57,
+          "en": "Return to Camera Edit mode.",
+          "fr": ""
+        },
+        {
+          "id": 58,
+          "en": "Replay recorded camera data, then\nautomatically switch back to Camera Edit mode.",
+          "fr": ""
+        },
+        {
+          "id": 59,
+          "en": "Switch to Camera Edit mode.\nSwitch back with <U+001E>␁<U+001E>━.",
+          "fr": ""
+        },
+        {
+          "id": 60,
+          "en": "You cannot edit camera data of\nEX Burst or summon sequences.",
+          "fr": ""
+        },
+        {
+          "id": 61,
+          "en": "Switch to Replay Viewing mode.\nSwitch back with <U+001E>␁<U+001E>━.",
+          "fr": ""
+        },
+        {
+          "id": 62,
+          "en": "Play replay data from the beginning.",
+          "fr": ""
+        },
+        {
+          "id": 63,
+          "en": "Discard all saved camera edits and start over.",
+          "fr": ""
+        },
+        {
+          "id": 64,
+          "en": "Save current camera edits\nto the storage media.",
+          "fr": ""
+        },
+        {
+          "id": 65,
+          "en": "You cannot save camera data during\nEX Burst sequences.",
+          "fr": ""
+        },
+        {
+          "id": 66,
+          "en": "Quit Battle Replay and return to Creation menu.",
+          "fr": ""
+        },
+        {
+          "id": 67,
+          "en": "Play replay data from the beginning.",
+          "fr": ""
+        },
+        {
+          "id": 68,
+          "en": "Save edited camera data\nto the storage media.",
+          "fr": ""
+        },
+        {
+          "id": 69,
+          "en": "Return to Creation menu.",
+          "fr": ""
+        },
+        {
+          "id": 70,
+          "en": "Close the pause menu.",
+          "fr": ""
+        },
+        {
+          "id": 71,
+          "en": "Save current progress and return to the title screen.\nLoad save data to resume play.",
+          "fr": ""
+        },
+        {
+          "id": 73,
+          "en": "Configuring Original Rule Settings",
+          "fr": ""
+        },
+        {
+          "id": 74,
+          "en": "Display the help manual for gateways.\nCheck here if you're confused about something.",
+          "fr": ""
+        },
+        {
+          "id": 75,
+          "en": "Close the pause menu.",
+          "fr": ""
+        },
+        {
+          "id": 76,
+          "en": "Save current progress and return\nto the Start Menu.",
+          "fr": ""
+        },
+        {
+          "id": 77,
+          "en": "Configures Original Rule Settings.",
+          "fr": ""
+        },
+        {
+          "id": 78,
+          "en": "Display the help manual for the world map.\nCheck here if you're confused about something.",
+          "fr": ""
+        },
+        {
+          "id": 79,
+          "en": "Close the pause menu.",
+          "fr": ""
+        },
+        {
+          "id": 81,
+          "en": "Leave the battle with a loss.\nYou may continue to fight if you have an available party member.",
+          "fr": ""
+        },
+        {
+          "id": 82,
+          "en": "Allow the next fighter to enter.",
+          "fr": ""
+        },
+        {
+          "id": 89,
+          "en": "Player wins, proceeding to next quest.",
+          "fr": ""
+        },
+        {
+          "id": 90,
+          "en": "Player loses, loading results.",
+          "fr": ""
+        },
+        {
+          "id": 91,
+          "en": "Proceed to next event/battle.",
+          "fr": ""
+        },
+        {
+          "id": 93,
+          "en": "Stop movie and return to Theater menu.",
+          "fr": ""
+        },
+        {
+          "id": 95,
+          "en": "Quit battle and enter Lose menu.",
+          "fr": ""
+        },
+        {
+          "id": 96,
+          "en": "Retry this battle.",
+          "fr": ""
+        },
+        {
+          "id": 98,
+          "en": "Retry this battle.",
+          "fr": ""
+        },
+        {
+          "id": 99,
+          "en": "Quit battle and enter Lose menu.",
+          "fr": ""
+        },
+        {
+          "id": 100,
+          "en": "Retry this battle.",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Warrior of Light",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Garland",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Firion",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "The Emperor",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Onion Knight",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Cloud of Darkness",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Cecil",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Golbez",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Bartz",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Exdeath",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "Terra",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Kefka",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "Cloud",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "Sephiroth",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "Squall",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "Ultimecia",
+          "fr": ""
+        },
+        {
+          "id": 16,
+          "en": "Zidane",
+          "fr": ""
+        },
+        {
+          "id": 17,
+          "en": "Kuja",
+          "fr": ""
+        },
+        {
+          "id": 18,
+          "en": "Tidus",
+          "fr": ""
+        },
+        {
+          "id": 19,
+          "en": "Jecht",
+          "fr": ""
+        },
+        {
+          "id": 20,
+          "en": "Chaos",
+          "fr": ""
+        },
+        {
+          "id": 21,
+          "en": "Shantotto",
+          "fr": ""
+        },
+        {
+          "id": 22,
+          "en": "Gabranth",
+          "fr": ""
+        },
+        {
+          "id": 23,
+          "en": "False Hero",
+          "fr": ""
+        },
+        {
+          "id": 24,
+          "en": "Imitation Liegeman",
+          "fr": ""
+        },
+        {
+          "id": 25,
+          "en": "Counterfeit Youth",
+          "fr": ""
+        },
+        {
+          "id": 26,
+          "en": "Delusory Knight",
+          "fr": ""
+        },
+        {
+          "id": 27,
+          "en": "Fallacious Wanderer",
+          "fr": ""
+        },
+        {
+          "id": 28,
+          "en": "Phantasmal Girl",
+          "fr": ""
+        },
+        {
+          "id": 29,
+          "en": "Imaginary Soldier",
+          "fr": ""
+        },
+        {
+          "id": 30,
+          "en": "Transient Lion",
+          "fr": ""
+        },
+        {
+          "id": 31,
+          "en": "Capricious Thief",
+          "fr": ""
+        },
+        {
+          "id": 32,
+          "en": "Ephemeral Vision",
+          "fr": ""
+        },
+        {
+          "id": 33,
+          "en": "Lady of Antiquity",
+          "fr": ""
+        },
+        {
+          "id": 34,
+          "en": "False Stalwart",
+          "fr": ""
+        },
+        {
+          "id": 35,
+          "en": "Imitation Despot",
+          "fr": ""
+        },
+        {
+          "id": 36,
+          "en": "Counterfeit Wraith",
+          "fr": ""
+        },
+        {
+          "id": 37,
+          "en": "Delusory Warlock",
+          "fr": ""
+        },
+        {
+          "id": 38,
+          "en": "Fallacious Tree",
+          "fr": ""
+        },
+        {
+          "id": 39,
+          "en": "Phantasmal Harlequin",
+          "fr": ""
+        },
+        {
+          "id": 40,
+          "en": "Imaginary Champion",
+          "fr": ""
+        },
+        {
+          "id": 41,
+          "en": "Transient Witch",
+          "fr": ""
+        },
+        {
+          "id": 42,
+          "en": "Capricious Reaper",
+          "fr": ""
+        },
+        {
+          "id": 43,
+          "en": "Ephemeral Phantom",
+          "fr": ""
+        },
+        {
+          "id": 44,
+          "en": "Warrior of Antiquity",
+          "fr": ""
+        },
+        {
+          "id": 45,
+          "en": "Kain",
+          "fr": ""
+        },
+        {
+          "id": 46,
+          "en": "Tifa",
+          "fr": ""
+        },
+        {
+          "id": 47,
+          "en": "Laguna",
+          "fr": ""
+        },
+        {
+          "id": 48,
+          "en": "Yuna",
+          "fr": ""
+        },
+        {
+          "id": 49,
+          "en": "Vaan",
+          "fr": ""
+        },
+        {
+          "id": 50,
+          "en": "Lightning",
+          "fr": ""
+        },
+        {
+          "id": 51,
+          "en": "Prishe",
+          "fr": ""
+        },
+        {
+          "id": 52,
+          "en": "Gilgamesh",
+          "fr": ""
+        },
+        {
+          "id": 53,
+          "en": "Cosmos",
+          "fr": ""
+        },
+        {
+          "id": 54,
+          "en": "Delusory Dragoon",
+          "fr": ""
+        },
+        {
+          "id": 55,
+          "en": "Imaginary Brawler",
+          "fr": ""
+        },
+        {
+          "id": 56,
+          "en": "Transient Gunner",
+          "fr": ""
+        },
+        {
+          "id": 57,
+          "en": "Ephemeral Summoner",
+          "fr": ""
+        },
+        {
+          "id": 58,
+          "en": "Idle Sky Pirate",
+          "fr": ""
+        },
+        {
+          "id": 59,
+          "en": "Fleeting Flash",
+          "fr": ""
+        },
+        {
+          "id": 60,
+          "en": "Horror of Antiquity",
+          "fr": ""
+        },
+        {
+          "id": 61,
+          "en": "Fallacious Giant",
+          "fr": ""
+        },
+        {
+          "id": 62,
+          "en": "Feral Chaos",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 2,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Freelancer",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Warrior",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Monk",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Thief",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Dark Knight",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Dragoon",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "White Mage",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Black Mage",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Summoner",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Mime",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "Knight",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Samurai",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "Berserker",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "Mystic Knight",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "Ninja",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "Sage",
+          "fr": ""
+        },
+        {
+          "id": 16,
+          "en": "FL",
+          "fr": ""
+        },
+        {
+          "id": 17,
+          "en": "WR",
+          "fr": ""
+        },
+        {
+          "id": 18,
+          "en": "MO",
+          "fr": ""
+        },
+        {
+          "id": 19,
+          "en": "TF",
+          "fr": ""
+        },
+        {
+          "id": 20,
+          "en": "DK",
+          "fr": ""
+        },
+        {
+          "id": 21,
+          "en": "DG",
+          "fr": ""
+        },
+        {
+          "id": 22,
+          "en": "WM",
+          "fr": ""
+        },
+        {
+          "id": 23,
+          "en": "BM",
+          "fr": ""
+        },
+        {
+          "id": 24,
+          "en": "SM",
+          "fr": ""
+        },
+        {
+          "id": 25,
+          "en": "MM",
+          "fr": ""
+        },
+        {
+          "id": 26,
+          "en": "KN",
+          "fr": ""
+        },
+        {
+          "id": 27,
+          "en": "SA",
+          "fr": ""
+        },
+        {
+          "id": 28,
+          "en": "BR",
+          "fr": ""
+        },
+        {
+          "id": 29,
+          "en": "MK",
+          "fr": ""
+        },
+        {
+          "id": 30,
+          "en": "NJ",
+          "fr": ""
+        },
+        {
+          "id": 31,
+          "en": "SG",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 3,
+      "entries": [
+        {
+          "id": 1,
+          "en": "Basic stats up!",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "Charging <U+001D>...",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "<U+001D> automatically set.",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "<U+0010>Ɓ<U+FF01><U+001A> broke!<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 26,
+          "en": "Equipped <U+001A>.",
+          "fr": ""
+        },
+        {
+          "id": 27,
+          "en": "Changed to <U+001A>.",
+          "fr": ""
+        },
+        {
+          "id": 29,
+          "en": "Bonus:",
+          "fr": ""
+        },
+        {
+          "id": 30,
+          "en": "<U+0013> obtained <U+0013> EXP.",
+          "fr": ""
+        },
+        {
+          "id": 31,
+          "en": "<U+0013> has leveled up.",
+          "fr": ""
+        },
+        {
+          "id": 35,
+          "en": "Your <U+0010>Ɓ<U+FF01><U+0013><U+001B> has disappeared.",
+          "fr": ""
+        },
+        {
+          "id": 36,
+          "en": "Opponent has produced <U+0013>.",
+          "fr": ""
+        },
+        {
+          "id": 37,
+          "en": "Opponent's <U+0013> has disappeared.",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 4,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Invitation to Destruction",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Merciful Touch",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Divine Protection",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 6,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Near death!",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "A Finisher can win it!",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Beware of a Break!",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Go for a Break!",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "EX Core in play",
+          "fr": ""
+        },
+        {
+          "id": 74,
+          "en": "KP awarded!",
+          "fr": ""
+        },
+        {
+          "id": 75,
+          "en": "Discord increases damage!",
+          "fr": ""
+        },
+        {
+          "id": 76,
+          "en": "Discord halts the cowardly!",
+          "fr": ""
+        },
+        {
+          "id": 77,
+          "en": "Harmony fills the EX Gauge!",
+          "fr": ""
+        },
+        {
+          "id": 78,
+          "en": "Harmony restores the summons!",
+          "fr": ""
+        },
+        {
+          "id": 79,
+          "en": "EX Core evolution",
+          "fr": ""
+        },
+        {
+          "id": 80,
+          "en": "Bravery continues to rise!",
+          "fr": ""
+        },
+        {
+          "id": 81,
+          "en": "Prevent Break!",
+          "fr": ""
+        },
+        {
+          "id": 82,
+          "en": "Recovering initial bravery value!",
+          "fr": ""
+        },
+        {
+          "id": 83,
+          "en": "Bravery frozen!",
+          "fr": ""
+        },
+        {
+          "id": 84,
+          "en": "Bravery copied!",
+          "fr": ""
+        },
+        {
+          "id": 85,
+          "en": "Summon effects canceled!",
+          "fr": ""
+        },
+        {
+          "id": 86,
+          "en": "Bravery continues to rise!",
+          "fr": ""
+        },
+        {
+          "id": 87,
+          "en": "Break prevented!",
+          "fr": ""
+        },
+        {
+          "id": 88,
+          "en": "Recovering initial bravery value!",
+          "fr": ""
+        },
+        {
+          "id": 89,
+          "en": "Bravery frozen!",
+          "fr": ""
+        },
+        {
+          "id": 90,
+          "en": "Bravery copied!",
+          "fr": ""
+        },
+        {
+          "id": 91,
+          "en": "Summon effects canceled!",
+          "fr": ""
+        },
+        {
+          "id": 159,
+          "en": "Assist Gauge full!",
+          "fr": ""
+        },
+        {
+          "id": 160,
+          "en": "Assist Gauge filled!",
+          "fr": ""
+        },
+        {
+          "id": 165,
+          "en": "Harmony guards the Assist Gauge!",
+          "fr": ""
+        },
+        {
+          "id": 202,
+          "en": "Door unlocked!",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 7,
+      "entries": [
+        {
+          "id": 13,
+          "en": "Job",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "Change",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "Weapon",
+          "fr": ""
+        },
+        {
+          "id": 16,
+          "en": "Change",
+          "fr": ""
+        },
+        {
+          "id": 17,
+          "en": "Job",
+          "fr": ""
+        },
+        {
+          "id": 18,
+          "en": "Change",
+          "fr": ""
+        },
+        {
+          "id": 19,
+          "en": "Weapon",
+          "fr": ""
+        },
+        {
+          "id": 20,
+          "en": "Change",
+          "fr": ""
+        },
+        {
+          "id": 21,
+          "en": "Job",
+          "fr": ""
+        },
+        {
+          "id": 22,
+          "en": "Change",
+          "fr": ""
+        },
+        {
+          "id": 23,
+          "en": "Trance",
+          "fr": ""
+        },
+        {
+          "id": 24,
+          "en": "Change",
+          "fr": ""
+        },
+        {
+          "id": 25,
+          "en": "Weapon",
+          "fr": ""
+        },
+        {
+          "id": 26,
+          "en": "Change",
+          "fr": ""
+        },
+        {
+          "id": 27,
+          "en": "Weapon",
+          "fr": ""
+        },
+        {
+          "id": 28,
+          "en": "Change",
+          "fr": ""
+        },
+        {
+          "id": 29,
+          "en": "Trance",
+          "fr": ""
+        },
+        {
+          "id": 30,
+          "en": "Trance",
+          "fr": ""
+        },
+        {
+          "id": 31,
+          "en": "Weapon",
+          "fr": ""
+        },
+        {
+          "id": 32,
+          "en": "Change",
+          "fr": ""
+        },
+        {
+          "id": 33,
+          "en": "Change",
+          "fr": ""
+        },
+        {
+          "id": 34,
+          "en": "Change",
+          "fr": ""
+        },
+        {
+          "id": 35,
+          "en": "Flair",
+          "fr": ""
+        },
+        {
+          "id": 36,
+          "en": "Flair",
+          "fr": ""
+        },
+        {
+          "id": 37,
+          "en": "Flair",
+          "fr": ""
+        },
+        {
+          "id": 38,
+          "en": "Flair",
+          "fr": ""
+        },
+        {
+          "id": 39,
+          "en": "Flair",
+          "fr": ""
+        },
+        {
+          "id": 40,
+          "en": "Flair",
+          "fr": ""
+        },
+        {
+          "id": 41,
+          "en": "Flair",
+          "fr": ""
+        },
+        {
+          "id": 42,
+          "en": "Flair",
+          "fr": ""
+        },
+        {
+          "id": 43,
+          "en": "Flair",
+          "fr": ""
+        },
+        {
+          "id": 44,
+          "en": "Flair",
+          "fr": ""
+        },
+        {
+          "id": 47,
+          "en": "Limit",
+          "fr": ""
+        },
+        {
+          "id": 48,
+          "en": "Limit",
+          "fr": ""
+        },
+        {
+          "id": 49,
+          "en": "Limit",
+          "fr": ""
+        },
+        {
+          "id": 50,
+          "en": "Limit",
+          "fr": ""
+        },
+        {
+          "id": 51,
+          "en": "Dyne",
+          "fr": ""
+        },
+        {
+          "id": 52,
+          "en": "Dyne",
+          "fr": ""
+        },
+        {
+          "id": 53,
+          "en": "Overdrive",
+          "fr": ""
+        },
+        {
+          "id": 54,
+          "en": "Overdrive",
+          "fr": ""
+        },
+        {
+          "id": 55,
+          "en": "Skill",
+          "fr": ""
+        },
+        {
+          "id": 56,
+          "en": "Mist",
+          "fr": ""
+        },
+        {
+          "id": 59,
+          "en": "Job",
+          "fr": ""
+        },
+        {
+          "id": 60,
+          "en": "Weapon",
+          "fr": ""
+        },
+        {
+          "id": 61,
+          "en": "Weapon",
+          "fr": ""
+        },
+        {
+          "id": 63,
+          "en": "Weapon",
+          "fr": ""
+        },
+        {
+          "id": 64,
+          "en": "License",
+          "fr": ""
+        },
+        {
+          "id": 65,
+          "en": "Weapon",
+          "fr": ""
+        },
+        {
+          "id": 66,
+          "en": "Change",
+          "fr": ""
+        },
+        {
+          "id": 67,
+          "en": "Unleash",
+          "fr": ""
+        },
+        {
+          "id": 68,
+          "en": "Flair",
+          "fr": ""
+        },
+        {
+          "id": 69,
+          "en": "Limit",
+          "fr": ""
+        },
+        {
+          "id": 70,
+          "en": "Limit",
+          "fr": ""
+        },
+        {
+          "id": 71,
+          "en": "Overdrive",
+          "fr": ""
+        },
+        {
+          "id": 72,
+          "en": "Skill",
+          "fr": ""
+        },
+        {
+          "id": 73,
+          "en": "Mist",
+          "fr": ""
+        },
+        {
+          "id": 74,
+          "en": "Gestalt",
+          "fr": ""
+        },
+        {
+          "id": 75,
+          "en": "Flair",
+          "fr": ""
+        },
+        {
+          "id": 76,
+          "en": "Ruin",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 8,
+      "entries": [
+        {
+          "id": 5,
+          "en": "Cosmos Judgment",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Chaos Judgment",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Double Judgment",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "Win within 3 minutes",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "Win with EX Burst",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "Win with assist",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "Win with one blow",
+          "fr": ""
+        },
+        {
+          "id": 16,
+          "en": "Lose when warped",
+          "fr": ""
+        },
+        {
+          "id": 17,
+          "en": "Lose when rushed into a wall",
+          "fr": ""
+        },
+        {
+          "id": 18,
+          "en": "Lose when foe enters EX Mode",
+          "fr": ""
+        },
+        {
+          "id": 19,
+          "en": "Lose when damaged by assist",
+          "fr": ""
+        },
+        {
+          "id": 20,
+          "en": "Lose via bravery break",
+          "fr": ""
+        },
+        {
+          "id": 21,
+          "en": "Lose via EX Break",
+          "fr": ""
+        },
+        {
+          "id": 22,
+          "en": "Lose via Assist Break",
+          "fr": ""
+        },
+        {
+          "id": 23,
+          "en": "Lose via Break",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 9,
+      "entries": [
+        {
+          "id": 1,
+          "en": "Win without taking HP damage",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Avoid HP attacks for 20 seconds",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Avoid HP attacks for 60 seconds",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Win without taking damage",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Win without taking damage (KP+2)",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Avoid all damage for 30 seconds",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Avoid all damage for 60 seconds",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "BRV Break within 10 sec",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Wall Rush within 10 seconds",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "HP attack within 10 seconds",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "EX Burst within 10 seconds",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "Battlegen within 10 seconds",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "Critical hit within 10 seconds",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "Win battle",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "Win battle (KP+2)",
+          "fr": ""
+        },
+        {
+          "id": 16,
+          "en": "Win battle (KP+3)",
+          "fr": ""
+        },
+        {
+          "id": 17,
+          "en": "Win within 10 seconds",
+          "fr": ""
+        },
+        {
+          "id": 18,
+          "en": "Win within 20 seconds",
+          "fr": ""
+        },
+        {
+          "id": 19,
+          "en": "Win within 20 seconds (KP+2)",
+          "fr": ""
+        },
+        {
+          "id": 20,
+          "en": "Win within 30 seconds",
+          "fr": ""
+        },
+        {
+          "id": 21,
+          "en": "Booster acc. multiplier ≧ 8x (KP+1)",
+          "fr": ""
+        },
+        {
+          "id": 22,
+          "en": "Keep foe from getting EX Cores",
+          "fr": ""
+        },
+        {
+          "id": 23,
+          "en": "Keep foe's booster acc. multiplier at 1.0 (KP+1)",
+          "fr": ""
+        },
+        {
+          "id": 24,
+          "en": "BRV Break within 30 sec",
+          "fr": ""
+        },
+        {
+          "id": 25,
+          "en": "Wall Rush within 30 seconds",
+          "fr": ""
+        },
+        {
+          "id": 26,
+          "en": "HP attack within 30 seconds",
+          "fr": ""
+        },
+        {
+          "id": 27,
+          "en": "EX Burst within 30 seconds",
+          "fr": ""
+        },
+        {
+          "id": 28,
+          "en": "Battlegen within 30 seconds",
+          "fr": ""
+        },
+        {
+          "id": 29,
+          "en": "Critical hit within 30 seconds",
+          "fr": ""
+        },
+        {
+          "id": 30,
+          "en": "Win within 60 seconds",
+          "fr": ""
+        },
+        {
+          "id": 31,
+          "en": "Win within 90 seconds",
+          "fr": ""
+        },
+        {
+          "id": 32,
+          "en": "BRV Break within 60 sec",
+          "fr": ""
+        },
+        {
+          "id": 33,
+          "en": "BRV Break within 90 sec",
+          "fr": ""
+        },
+        {
+          "id": 34,
+          "en": "Win within 5 seconds",
+          "fr": ""
+        },
+        {
+          "id": 35,
+          "en": "None",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 10,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Bravery Break!",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "EX Break!",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Assist Break!",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "EX Revenge!",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Assist Lock!",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Assist Fully Charged!",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Assist Appears!",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Assist Charged!",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Assist Change!",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 11,
+      "entries": [
+        {
+          "id": 0,
+          "en": "More Commands",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Frame Advance",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Set Camera Data",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Change Camera Data",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Delete Camera Data",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Reset Camera",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Rotate Camera",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Preview Mode",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Set Cut Data",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "Screen Shot",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Delete Cut Data",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "Reset Camera Angle",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "Update Camera Data",
+          "fr": ""
+        },
+        {
+          "id": 16,
+          "en": "<U+001C><U+001E>ⴁ",
+          "fr": ""
+        },
+        {
+          "id": 17,
+          "en": "<U+001C><U+001E>Ⰱ",
+          "fr": ""
+        },
+        {
+          "id": 19,
+          "en": "<U+001C><U+001E>⸁",
+          "fr": ""
+        },
+        {
+          "id": 22,
+          "en": "<U+001C><U+001E>ȁ",
+          "fr": ""
+        },
+        {
+          "id": 23,
+          "en": "<U+001C><U+001E>ሁ",
+          "fr": ""
+        },
+        {
+          "id": 24,
+          "en": "<U+001C><U+001E>␁<U+001E>━",
+          "fr": ""
+        },
+        {
+          "id": 26,
+          "en": "<U+001C><U+001E>ⴁ<U+001E>⸁",
+          "fr": ""
+        },
+        {
+          "id": 29,
+          "en": "<U+001C><U+001E>ⴁ<U+001E>ȁ",
+          "fr": ""
+        },
+        {
+          "id": 30,
+          "en": "<U+001C><U+001E>ⴁ<U+001E>ሁ",
+          "fr": ""
+        },
+        {
+          "id": 31,
+          "en": "<U+001C><U+001E>Ⰱ<U+001E>ⴁ",
+          "fr": ""
+        },
+        {
+          "id": 43,
+          "en": "<U+001C><U+0013>ʹ<U+0013>ʹ<U+0013>ʹ<U+0013>",
+          "fr": ""
+        },
+        {
+          "id": 44,
+          "en": "<U+001C><U+0013>",
+          "fr": ""
+        },
+        {
+          "id": 45,
+          "en": "Default",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

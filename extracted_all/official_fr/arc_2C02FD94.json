@@ -1,0 +1,61 @@
+{
+  "type": "arc",
+  "hash": "2C02FD94",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "What!?",
+          "fr": "Comment ?!"
+        },
+        {
+          "id": 1,
+          "en": "I'm trapped!",
+          "fr": "Je suis piégé."
+        },
+        {
+          "id": 2,
+          "en": "You should have disposed of your\nfantasy and accepted me as master.",
+          "fr": "Tu aurais dû te débarrasser de tes\nidéaux et m'accepter comme maître."
+        },
+        {
+          "id": 3,
+          "en": "What...?",
+          "fr": "Quoi... ?"
+        },
+        {
+          "id": 4,
+          "en": "There is no meaning in strength\nonly used to hurt others.",
+          "fr": "Utiliser la force dans le seul but de nuire\naux autres est complètement absurde."
+        },
+        {
+          "id": 5,
+          "en": "I have dreams...",
+          "fr": "J'ai des rêves auxquels je crois..."
+        },
+        {
+          "id": 6,
+          "en": "Dreams worth dying for!",
+          "fr": "Des rêves qui valent la peine que l'on\ndonne sa vie pour eux !"
+        },
+        {
+          "id": 7,
+          "en": "What will an insect like you do?",
+          "fr": "Que peut bien faire un misérable insecte\ndans ton genre ?"
+        },
+        {
+          "id": 8,
+          "en": "Believe in the future―",
+          "fr": "Croire en l'avenir..."
+        },
+        {
+          "id": 9,
+          "en": "And persist in the present.\nThat's what I'll do!",
+          "fr": "Et persévérer dans le présent.\nVoilà ce que je vais faire !"
+        }
+      ]
+    }
+  ]
+}

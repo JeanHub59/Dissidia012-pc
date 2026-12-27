@@ -1,0 +1,76 @@
+{
+  "type": "arc",
+  "hash": "D1072A40",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "You will be the next ones to\nfall...into the eternal Void.",
+          "fr": "Vous serez les prochains à\ntomber... dans le Void éternel..."
+        },
+        {
+          "id": 1,
+          "en": "You did it.",
+          "fr": "Tu as réussi."
+        },
+        {
+          "id": 2,
+          "en": "It was easy! And I owe it all to this.",
+          "fr": "C'était du gâteau ! Et c'est grâce\nà cette plume."
+        },
+        {
+          "id": 3,
+          "en": "Thanks so much, Squall.",
+          "fr": "Merci infiniment, Squall."
+        },
+        {
+          "id": 4,
+          "en": "Huh?",
+          "fr": "Hein ?"
+        },
+        {
+          "id": 5,
+          "en": "What?\nYou mean it was here all along?",
+          "fr": "Ainsi, le cristal nous accompagnait\ndepuis le début ?"
+        },
+        {
+          "id": 6,
+          "en": "Talk about getting the runaround!",
+          "fr": "Tu parles d'une boucle bouclée !"
+        },
+        {
+          "id": 7,
+          "en": "It suits your style.",
+          "fr": "Je trouve que ça te va bien."
+        },
+        {
+          "id": 8,
+          "en": "Hey, over there!",
+          "fr": "Eh, regarde par ici !"
+        },
+        {
+          "id": 9,
+          "en": "Heeey!",
+          "fr": "Héééé !"
+        },
+        {
+          "id": 10,
+          "en": "I gotta go show this to Zidane.\nAnd this time, it's for real!",
+          "fr": "Je dois aller montrer ça à Djidane.\nEt ce coup-ci, c'est un vrai cristal !"
+        },
+        {
+          "id": 11,
+          "en": "You never learn...",
+          "fr": "Tu ne changeras jamais..."
+        },
+        {
+          "id": 12,
+          "en": "Come on. Let's get going!",
+          "fr": "Allez. On y va !"
+        }
+      ]
+    }
+  ]
+}

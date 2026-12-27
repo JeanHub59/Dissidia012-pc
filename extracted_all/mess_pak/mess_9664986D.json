@@ -1,0 +1,414 @@
+{
+  "hash": "0x9664986D",
+  "type": "mess",
+  "subtable_count": 1,
+  "total_strings": 80,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 80,
+      "entries": [
+        {
+          "id": 48,
+          "en": "Watch this story?",
+          "fr": "Regarder cette histoire ?"
+        },
+        {
+          "id": 69,
+          "en": "To a New Path",
+          "fr": "Vers une nouvelle voie"
+        },
+        {
+          "id": 70,
+          "en": "No More Savin' Your Skin",
+          "fr": "Fini de sauver ta peau"
+        },
+        {
+          "id": 71,
+          "en": "Knowledge",
+          "fr": "Savoir"
+        },
+        {
+          "id": 72,
+          "en": "My Road",
+          "fr": "Ma route"
+        },
+        {
+          "id": 73,
+          "en": "Victory Not Left to Chance",
+          "fr": "Une victoire rien moins que fortuite"
+        },
+        {
+          "id": 74,
+          "en": "Divine Memory Lost",
+          "fr": "Souvenirs divins perdus"
+        },
+        {
+          "id": 75,
+          "en": "The Girl Awakens",
+          "fr": "L'éveil de la jeune fille"
+        },
+        {
+          "id": 76,
+          "en": "The Grown-Up",
+          "fr": "L'adulte"
+        },
+        {
+          "id": 77,
+          "en": "Enjoy the Now -1-",
+          "fr": "Profiter de l'instant présent -1-"
+        },
+        {
+          "id": 78,
+          "en": "The Key for Us Both",
+          "fr": "Notre clé commune"
+        },
+        {
+          "id": 79,
+          "en": "The Roving Swordsman",
+          "fr": "Le bretteur errant"
+        },
+        {
+          "id": 80,
+          "en": "The Maiden Bringer of Light -1-",
+          "fr": "La jeune porteuse de lumière -1-"
+        },
+        {
+          "id": 81,
+          "en": "The Duel of Dreams",
+          "fr": "Le duel de rêve"
+        },
+        {
+          "id": 82,
+          "en": "The Witch's Scheme",
+          "fr": "Le complot de la sorcière"
+        },
+        {
+          "id": 83,
+          "en": "Hope Beyond",
+          "fr": "L'espoir au-delà"
+        },
+        {
+          "id": 84,
+          "en": "If We're Like Them",
+          "fr": "Si nous sommes comme eux"
+        },
+        {
+          "id": 85,
+          "en": "To Protect -1-",
+          "fr": "Protéger -1-"
+        },
+        {
+          "id": 86,
+          "en": "To Protect -2-",
+          "fr": "Protéger -2-"
+        },
+        {
+          "id": 87,
+          "en": "How Touching",
+          "fr": "Comme c'est touchant"
+        },
+        {
+          "id": 88,
+          "en": "A Convenient Loss of Memory",
+          "fr": "Une amnésie bien commode"
+        },
+        {
+          "id": 89,
+          "en": "Unshared Memories",
+          "fr": "Souvenirs non partagés"
+        },
+        {
+          "id": 90,
+          "en": "Unexpected Fulfillment -1-",
+          "fr": "Accomplissement inattendu -1-"
+        },
+        {
+          "id": 91,
+          "en": "Unexpected Fulfillment -2-",
+          "fr": "Accomplissement inattendu -2-"
+        },
+        {
+          "id": 92,
+          "en": "Unexpected Fulfillment -3-",
+          "fr": "Accomplissement inattendu -3-"
+        },
+        {
+          "id": 93,
+          "en": "Singer of the End -1-",
+          "fr": "Le chantre de la fin -1-"
+        },
+        {
+          "id": 94,
+          "en": "Singer of the End -2-",
+          "fr": "Le chantre de la fin -2-"
+        },
+        {
+          "id": 95,
+          "en": "The Maiden Bringer of Light -2-",
+          "fr": "La jeune porteuse de lumière -2-"
+        },
+        {
+          "id": 96,
+          "en": "Memories of Existence",
+          "fr": "Souvenirs d'existence"
+        },
+        {
+          "id": 97,
+          "en": "The Duel of Dreams!",
+          "fr": "Le duel de rêve !"
+        },
+        {
+          "id": 98,
+          "en": "Dissidia",
+          "fr": "Dissidia"
+        },
+        {
+          "id": 99,
+          "en": "A girl, fearing her own powers as\na tool for destruction, decides\nto fight of her own volition.",
+          "fr": "Craignant que ses propres pouvoirs ne soient\nqu'un outil de destruction, une jeune fille\ndécide de combattre de son plein gré."
+        },
+        {
+          "id": 100,
+          "en": "Tidus sacrifices himself to\nprotect Yuna. Jecht makes a\ndecision on impulse.",
+          "fr": "Tidus se sacrifie pour protéger\nYuna. Jecht prend alors une\ndécision sur un coup de tête."
+        },
+        {
+          "id": 101,
+          "en": "Hinting at possibilities to the\nwarriors of harmony is to defy\nthe warriors of discord.",
+          "fr": "Suggérer des possibilités aux\nguerriers de l'harmonie revient à\ndéfier les guerriers de la discorde."
+        },
+        {
+          "id": 102,
+          "en": "With his comrades headed for the\ndoor to the Rift, Kain is alone to\nface the endless flow of darkness.",
+          "fr": "Alors que ses alliés se dirigent vers\nla porte de la Faille, Kaïn affronte seul\nle flot incessant des ténèbres."
+        },
+        {
+          "id": 103,
+          "en": "Warriors of discord retaining\nmemories are not \"comrades,\" and\nprobe one another's motives.",
+          "fr": "Les guerriers de la discorde qui ont\ngardé la mémoire ne sont pas des « alliés »\net sondent leurs intentions mutuelles."
+        },
+        {
+          "id": 104,
+          "en": "Through the tale of defeat, the\ndeity and warrior that defied fate\nbegin to weave the end of history.",
+          "fr": "À travers le récit de la défaite, la divinité\net le guerrier ayant défié le destin\ncommencent à tisser la fin de l'histoire."
+        },
+        {
+          "id": 105,
+          "en": "Her strong resolve recognized by\nCosmos, Terra awakens as a\nwarrior of harmony and meets―",
+          "fr": "Sa détermination reconnue par Cosmos,\nTerra s'éveille en tant que guerrière\nde l'harmonie et rencontre―"
+        },
+        {
+          "id": 106,
+          "en": "In the midst of their battles,\nVaan can't help but wonder about\nhis young comrade.",
+          "fr": "Au cœur des combats, Vaan\nne peut s'empêcher de s'interroger\nsur son jeune compagnon."
+        },
+        {
+          "id": 107,
+          "en": "Laguna picks up a flower, starting\nthe \"dream\" for Firion and many\nmore warriors to follow.",
+          "fr": "Laguna ramasse une fleur, initiant\nle « rêve » pour Firion et bien\nd'autres guerriers après lui."
+        },
+        {
+          "id": 108,
+          "en": "Lightning finds a single rose,\nout of place in a battlefield.\nShe could not let it go until...",
+          "fr": "Lightning trouve une rose solitaire,\ndéplacée sur un champ de bataille.\nElle ne put s'en séparer jusqu'à..."
+        },
+        {
+          "id": 109,
+          "en": "The man in the red hood that\nconfronted Vaan and friends is\ntoo smart to be a monster.",
+          "fr": "L'homme au capuchon rouge qui a\naffronté Vaan et ses amis est\nbien trop rusé pour être un monstre."
+        },
+        {
+          "id": 110,
+          "en": "A tale in a time before some\nwarriors of the gods were\nfreed from the cycle.",
+          "fr": "Un récit se déroulant avant que\ncertains guerriers des dieux ne\nsoient libérés du cycle."
+        },
+        {
+          "id": 111,
+          "en": "Gilgamesh confronts a sleepy-\neyed Bartz to start a one-on-one\nthat decides the strongest.",
+          "fr": "Gilgamesh défie un Bartz encore\nendormi pour entamer un duel\nqui désignera le plus fort."
+        },
+        {
+          "id": 112,
+          "en": "Having gained strength from the\ncycles, the witch senses an end to\nthe conflict and takes action.",
+          "fr": "Renforcée par les cycles,\nla sorcière sent approcher la fin\ndu conflit et passe à l'action."
+        },
+        {
+          "id": 113,
+          "en": "Crystals restore the warriors'\nmemories of their homeworlds.\nWhat does Terra remember?",
+          "fr": "Les cristaux rendent aux guerriers\nles souvenirs de leur monde d'origine.\nDe quoi Terra se souvient-elle ?"
+        },
+        {
+          "id": 114,
+          "en": "The Onion Knight wonders about\nthe manikins' origins and\nquestions his own memories.",
+          "fr": "Le Chevalier Oignon s'interroge sur\nl'origine des simulacres et remet en\nquestion ses propres souvenirs."
+        },
+        {
+          "id": 115,
+          "en": "Cosmos is no more, but the\nWarrior of Light retains command\nand leads his comrades in battle.",
+          "fr": "Cosmos n'est plus, mais le Guerrier\nde la Lumière garde le commandement\net mène ses compagnons au combat."
+        },
+        {
+          "id": 116,
+          "en": "Watching the Warrior of Light's\nunshaking resolve, the Onion\nKnight cocks his head.",
+          "fr": "Observant la détermination inébranlable\ndu Guerrier de la Lumière, le Chevalier\nOignon penche la tête d'un air perplexe."
+        },
+        {
+          "id": 117,
+          "en": "The young are pure and innocent\nin Jecht's eyes, but there is one\nmember about whom he is worried.",
+          "fr": "Les jeunes sont purs et innocents\naux yeux de Jecht, mais l'un\nd'entre eux l'inquiète particulièrement."
+        },
+        {
+          "id": 118,
+          "en": "Tidus has to ask something to the\none among them who didn't seem\nto care about not having a home.",
+          "fr": "Tidus doit poser une question à celui\nd'entre eux qui ne semblait pas se\nsoucier de ne pas avoir de foyer."
+        },
+        {
+          "id": 119,
+          "en": "Kuja and Cloud.\nTwo warriors allied with Chaos\ntalk about what they remember.",
+          "fr": "Kuja et Cloud.\nDeux guerriers alliés à Chaos\nparlent de ce dont ils se souviennent."
+        },
+        {
+          "id": 120,
+          "en": "Kefka whispers to Sephiroth:\nUse the warrior that came from\nthe same homeworld as himself.",
+          "fr": "Kefka murmure à Séphiroth :\nutilise le guerrier venu du même\nmonde d'origine que lui."
+        },
+        {
+          "id": 121,
+          "en": "Having just been summoned, Tifa\ncan't even remember her nemesis.\nBut he points his sword at her.",
+          "fr": "Fraîchement invoquée, Tifa ne se\nsouvient même pas de son ennemi juré.\nPourtant, il pointe son épée sur elle."
+        },
+        {
+          "id": 122,
+          "en": "The never-ending calamity will\neventually cause her demise.\nCloud gambles on a possibility.",
+          "fr": "Cette calamité sans fin finira par\ncauser sa perte.\nCloud mise tout sur une possibilité."
+        },
+        {
+          "id": 123,
+          "en": "Confusion spreads fast as Kuja\nfurthers his plans while\nKefka moves to destroy them.",
+          "fr": "La confusion gagne du terrain tandis\nque Kuja avance ses pions et que\nKefka manœuvre pour les détruire."
+        },
+        {
+          "id": 124,
+          "en": "To defeat the opposing deity and\nits warriors is the one duty a\nsummoned warrior cannot avoid.",
+          "fr": "Vaincre la divinité adverse et ses\nguerriers est l'unique devoir auquel\nun guerrier invoqué ne peut échapper."
+        },
+        {
+          "id": 125,
+          "en": "Before the conflict raged, an\nempty-handed Prishe stumbles\nupon an amazing discovery.",
+          "fr": "Avant que le conflit ne fasse rage,\nPrishe, les mains vides, fait par\nhasard une découverte stupéfiante."
+        },
+        {
+          "id": 126,
+          "en": "Bartz has an idea for the Warrior\nof Light, who still can't remember\nanything after all the battles.",
+          "fr": "Bartz a une idée pour le Guerrier de la\nLumière, qui n'a toujours aucun souvenir\naprès tant de batailles."
+        },
+        {
+          "id": 127,
+          "en": "Not quite blue, blue skies and\nrolling seas, but a good day for\nfighting nonetheless.",
+          "fr": "Pas tout à fait un ciel d'azur et des\nmers houleuses, mais une belle\njournée pour se battre malgré tout."
+        },
+        {
+          "id": 128,
+          "en": "The denouement beyond the\nultimate fantasy―",
+          "fr": "Le dénouement par-delà\nl'ultime fantaisie―"
+        },
+        {
+          "id": 129,
+          "en": "[Recommended Level: 5]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 5]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 130,
+          "en": "[Recommended Level: 16]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 16]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 131,
+          "en": "[Recommended Level: 15]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 15]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 132,
+          "en": "[Recommended Level: 5]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 5]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 133,
+          "en": "[Recommended Level: 12]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 12]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 134,
+          "en": "[Recommended Level: 28]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 28]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 135,
+          "en": "[Recommended Level: 34]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 34]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 136,
+          "en": "[Recommended Level: 35]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 35]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 137,
+          "en": "[Recommended Level: 30]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 30]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 138,
+          "en": "[Recommended Level: 5]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 5]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 139,
+          "en": "[Recommended Level: 5]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 5]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 140,
+          "en": "[Recommended Level: 5]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 5]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 141,
+          "en": "[Recommended Level: 5]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 5]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 142,
+          "en": "[Recommended Level: 50]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 50]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 143,
+          "en": "[Recommended Level: 35]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 35]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 144,
+          "en": "[Recommended Level: 50]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 50]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 145,
+          "en": "<U+0010>Ɓ<U+FF01>You cannot play this subscenario because\nthe character hasn't been unlocked<U+001B>.\nGo to PP Catalog to unlock characters.",
+          "fr": "<U+0010>Ɓ<U+FF01>Vous ne pouvez pas jouer ce scénario secondaire\ncar le personnage n'a pas été débloqué<U+001B>.\nAllez au Catalogue PP pour débloquer des personnages."
+        },
+        {
+          "id": 146,
+          "en": "Enjoy the Now -2-",
+          "fr": "Profiter de l'instant présent -2-"
+        },
+        {
+          "id": 147,
+          "en": "Laguna cheerfully lectures an\nunfriendly youth, unaware of their\nrelationship in another realm.",
+          "fr": "Laguna sermonne joyeusement un jeune\nhomme peu aimable, ignorant le lien\nqui les unit dans un autre monde."
+        }
+      ]
+    }
+  ]
+}

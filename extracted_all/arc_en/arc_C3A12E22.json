@@ -1,0 +1,71 @@
+{
+  "hash": "0xC3A12E22",
+  "subtables": [
+    {
+      "sub_index": 11,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Gilgamesh Morphing Time!",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Powered Up!",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Select Excalibur!",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Ultimate Illusion",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "You worthless fool!",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Death Claw",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "Jump",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "Rocket Punch",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "Hurricane",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "Sword Dance",
+          "fr": ""
+        },
+        {
+          "id": 16,
+          "en": "Missile",
+          "fr": ""
+        },
+        {
+          "id": 17,
+          "en": "Strongest Sword",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

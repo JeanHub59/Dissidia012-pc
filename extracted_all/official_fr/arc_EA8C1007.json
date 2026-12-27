@@ -1,0 +1,26 @@
+{
+  "type": "arc",
+  "hash": "EA8C1007",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Do you miss the light?",
+          "fr": "La lumière te manque-t-elle ?"
+        },
+        {
+          "id": 1,
+          "en": "I merely have duties to fulfill.",
+          "fr": "Je ne fais que mon devoir."
+        },
+        {
+          "id": 2,
+          "en": "Too close to the brightness,\nand you may get scorched.",
+          "fr": "Ne t'approche pas trop de la clarté.\nTu risquerais de te brûler."
+        }
+      ]
+    }
+  ]
+}

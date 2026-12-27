@@ -1,0 +1,26 @@
+{
+  "type": "arc",
+  "hash": "6A1CB060",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "The wild rose...",
+          "fr": "La rose sauvage..."
+        },
+        {
+          "id": 1,
+          "en": "I guess that's...that's\nmy one and only answer.",
+          "fr": "C'est ma seule et unique réponse."
+        },
+        {
+          "id": 2,
+          "en": "That's what you call your princess?",
+          "fr": "C'est la prunelle de tes yeux,\nn'est-ce pas ?"
+        }
+      ]
+    }
+  ]
+}

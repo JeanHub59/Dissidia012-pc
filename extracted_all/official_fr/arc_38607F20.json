@@ -1,0 +1,76 @@
+{
+  "type": "arc",
+  "hash": "38607F20",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "You are strong.",
+          "fr": "Tu es fort."
+        },
+        {
+          "id": 1,
+          "en": "Don't you have any intention of using\nthat strength to protect the others?",
+          "fr": "Tu n'as pas l'intention d'utiliser cette\nforce pour protéger les autres ?"
+        },
+        {
+          "id": 2,
+          "en": "Fighting together's not the only way.",
+          "fr": "Combattre ensemble n'est pas la seule\nmanière de le faire."
+        },
+        {
+          "id": 3,
+          "en": "We can still help each other,\neven if we're apart.",
+          "fr": "On peut toujours s'entraider, même en\nétant séparés."
+        },
+        {
+          "id": 4,
+          "en": "And whether or not I needed it,\nI received their support.",
+          "fr": "Que j'en ai eu besoin ou pas, j'ai reçu\nl'aide des autres."
+        },
+        {
+          "id": 5,
+          "en": "So I'll return the favor\nin my own way.",
+          "fr": "Je les aide en retour, à ma manière."
+        },
+        {
+          "id": 6,
+          "en": "I have to carve out my path\nto change the situation.",
+          "fr": "Je dois me frayer un chemin, pour\nchanger les choses."
+        },
+        {
+          "id": 7,
+          "en": "I'm afraid I have misjudged you.",
+          "fr": "Pardon, je t'avais mal jugé."
+        },
+        {
+          "id": 8,
+          "en": "I had assumed you preferred to be alone\nbecause you did not trust your comrades.",
+          "fr": "Je croyais que tu préférais être seul, car\ntu ne faisais pas confiance aux autres."
+        },
+        {
+          "id": 9,
+          "en": "You should continue down this\nroad you have chosen.",
+          "fr": "Tu devrais continuer sur cette\nvoie que tu as choisie."
+        },
+        {
+          "id": 10,
+          "en": "Eventually, all paths join as one.",
+          "fr": "Au final, tous les chemins se rejoignent."
+        },
+        {
+          "id": 11,
+          "en": "Do not forget. None of us are alone.",
+          "fr": "N'oublie pas. Aucun d'entre nous n'est\nseul."
+        },
+        {
+          "id": 12,
+          "en": "(None of us are alone, huh...)",
+          "fr": "(Aucun d'entre nous n'est seul, mmm...)"
+        }
+      ]
+    }
+  ]
+}

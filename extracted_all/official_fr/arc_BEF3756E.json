@@ -1,0 +1,36 @@
+{
+  "type": "arc",
+  "hash": "BEF3756E",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Let me perform a piece for you.\nIt's your requiem!",
+          "fr": "Permets-moi de te jouer un\nmorceau. C'est ton requiem !"
+        },
+        {
+          "id": 1,
+          "en": "You call that music?",
+          "fr": "T'appelles ça de la musique ?"
+        },
+        {
+          "id": 2,
+          "en": "Just playing the overture!",
+          "fr": "Ce n'est que l'ouverture."
+        },
+        {
+          "id": 3,
+          "en": "Of course you are.\nNow I'm playing...",
+          "fr": "C'est ça...\nEt moi, je vais te jouer..."
+        },
+        {
+          "id": 4,
+          "en": "the finale!",
+          "fr": "le grand finale !"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "direct",
+  "hash": "770ED010",
+  "subtables": [
+    {
+      "sub_index": 0,
+      "entries": [
+        {
+          "id": 0,
+          "en": "I'm gonna help you, kupo!\nGimme a call whenever you need, kupo.",
+          "fr": "Je vais vous aider, kupo ! Appelez-moi\ndès que vous avez besoin de quelque chose, kupo."
+        },
+        {
+          "id": 1,
+          "en": "You're nicer than you look, kupo...\nI'll help you in return, kupo.",
+          "fr": "Nous autres, Moogles, sommes généreux, kupo.\nJe vais vous aider même si vous êtes avec Chaos."
+        },
+        {
+          "id": 2,
+          "en": "But lady...wouldja go easy on the\nfur fluffing, kupo?",
+          "fr": "Eh, miss...\nCessez de tripoter ma fourrure, kupo !"
+        }
+      ]
+    }
+  ]
+}

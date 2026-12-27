@@ -1,0 +1,91 @@
+{
+  "hash": "0x31A18444",
+  "subtables": [
+    {
+      "sub_index": 11,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Power of the Void",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Neo Almagest",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Grand Cross",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Delta Attack",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Delta Attack",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Almagest",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Almagest",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Almagest",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Grand Cross",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "Grand Cross",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Grand Cross",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "Power of the Void!",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "Powered Up!",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "You worthless fool!",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "Fall to the depths of the Rift!",
+          "fr": ""
+        },
+        {
+          "id": 16,
+          "en": "Maelstrom",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

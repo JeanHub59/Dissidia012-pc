@@ -1,0 +1,91 @@
+{
+  "type": "arc",
+  "hash": "2C93AACA",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Kuja, get out of my way.",
+          "fr": "Kuja, laisse-moi passer."
+        },
+        {
+          "id": 1,
+          "en": "As if you have any place to go.",
+          "fr": "Comme si tu avais besoin d'aller\nquelque part."
+        },
+        {
+          "id": 2,
+          "en": "I'm going back to my friends.",
+          "fr": "Je vais retrouver mes amis."
+        },
+        {
+          "id": 3,
+          "en": "Why not surrender?\nDo you despise being alone that much?",
+          "fr": "Pourquoi ne te rends-tu pas directement ?\nTu méprises tant que ça la solitude ?"
+        },
+        {
+          "id": 4,
+          "en": "I just believe in them.",
+          "fr": "Parce que je crois en eux."
+        },
+        {
+          "id": 5,
+          "en": "Believe? In others?\nWhy do you persist with this mummers' farce?",
+          "fr": "Croire ? En d'autres gens ?\nPourquoi t'obstines-tu dans cette mascarade ?"
+        },
+        {
+          "id": 6,
+          "en": "Believing in my friends isn't a game.",
+          "fr": "Croire en mes amis n'a rien d'un numéro\nni d'une farce."
+        },
+        {
+          "id": 7,
+          "en": "You should know.\nYou've got friends, right?",
+          "fr": "Tu devrais comprendre ça. Tu as des amis,\ntoi aussi."
+        },
+        {
+          "id": 8,
+          "en": "Friends?",
+          "fr": "Des amis ?"
+        },
+        {
+          "id": 9,
+          "en": "Don't you dare associate me\nwith those animals!",
+          "fr": "Comment oses-tu m'associer à ces\ncréatures ?!"
+        },
+        {
+          "id": 10,
+          "en": "But―",
+          "fr": "Mais..."
+        },
+        {
+          "id": 11,
+          "en": "You've disappointed me.",
+          "fr": "Tu m'as déçu."
+        },
+        {
+          "id": 12,
+          "en": "I wanted so much to enjoy\nthis hopeless tragedy.",
+          "fr": "Je voulais être aux premières loges de cette\ntragédie et en profiter."
+        },
+        {
+          "id": 13,
+          "en": "What an utter failure.",
+          "fr": "C'est un échec complet."
+        },
+        {
+          "id": 14,
+          "en": "It's time to close the curtains\nto this silly drama!",
+          "fr": "Il est temps de baisser le rideau sur cette\nvulgaire scène !"
+        },
+        {
+          "id": 15,
+          "en": "Why do you persist with\nthis mummers' farce?",
+          "fr": "　"
+        }
+      ]
+    }
+  ]
+}

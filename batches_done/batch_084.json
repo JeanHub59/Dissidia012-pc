@@ -1,0 +1,402 @@
+[
+  {
+    "id": "U0401",
+    "en": "True kindness might be to\nsit back and just watch.",
+    "fr": "La vraie bonté consiste peut-être\nà rester en retrait et observer."
+  },
+  {
+    "id": "U0402",
+    "en": "Do not let food go to waste.",
+    "fr": "Ne gaspillez jamais la nourriture."
+  },
+  {
+    "id": "U0403",
+    "en": "There's a world worth saving,\neven if you have to\nsacrifice yourself.",
+    "fr": "Il existe un monde qui mérite d'être\nsauvé, même au prix de sa vie."
+  },
+  {
+    "id": "U0404",
+    "en": "There is nothing to detest,\neverything is precious.",
+    "fr": "Il n'y a rien à haïr, chaque\nchose est précieuse."
+  },
+  {
+    "id": "U0405",
+    "en": "One must make their soul like\nthe wind to continue dreaming.\nDreams will come true...",
+    "fr": "Il faut rendre son âme semblable\nau vent pour continuer à rêver.\nLes rêves se réaliseront..."
+  },
+  {
+    "id": "U0406",
+    "en": "Stretch and forget the past.\nWalk down your chosen path\nto...the light.",
+    "fr": "Étire-toi et oublie le passé.\nAvance sur la voie choisie...\nvers la lumière."
+  },
+  {
+    "id": "U0407",
+    "en": "A metal used to create\nsalves to legendary weapons.",
+    "fr": "Un métal servant à forger des\nonguents pour armes légendaires."
+  },
+  {
+    "id": "U0408",
+    "en": "A shining ore blacksmiths\nthe world over yearn for.",
+    "fr": "Un minerai étincelant convoité\npar les forgerons du monde entier."
+  },
+  {
+    "id": "U0409",
+    "en": "A seed harboring the powers\nof the dead. Taking a bite\nrevitalizes the body.",
+    "fr": "Une graine renfermant le pouvoir\ndes morts. En croquer un morceau\nrevitalise le corps."
+  },
+  {
+    "id": "U0410",
+    "en": "A very cute and popular\npink tail. Cute is correct.",
+    "fr": "Une queue rose très mignonne et\nprisée. Tout ce qui est mignon\na raison."
+  },
+  {
+    "id": "U0411",
+    "en": "Can be traded for other\nmaterials. Try asking at\nthe shop.",
+    "fr": "Échangeable contre d'autres\nmatériaux. Renseignez-vous à\nla boutique."
+  },
+  {
+    "id": "U0412",
+    "en": "Gears necessary in an\nautomaton. Rare and\ndifficult to purchase.",
+    "fr": "Engrenages indispensables à un\nautomate. Rares et difficiles\nà acquérir."
+  },
+  {
+    "id": "U0413",
+    "en": "The crystallized pleasure of a\nwarrior who battled endlessly.",
+    "fr": "Le plaisir cristallisé d'un\nguerrier ayant combattu sans relâche."
+  },
+  {
+    "id": "U0414",
+    "en": "The crystallized anger of a\nwarrior who battled endlessly.",
+    "fr": "La colère cristallisée d'un\nguerrier ayant combattu sans relâche."
+  },
+  {
+    "id": "U0415",
+    "en": "The crystallized agony of a\nwarrior who battled endlessly.",
+    "fr": "L'agonie cristallisée d'un\nguerrier ayant combattu sans relâche."
+  },
+  {
+    "id": "U0416",
+    "en": "The crystallized joy of a\nwarrior who battled endlessly.",
+    "fr": "La joie cristallisée d'un\nguerrier ayant combattu sans relâche."
+  },
+  {
+    "id": "U0417",
+    "en": "<TAG:1000410101ff>BRV<TAG:1b00>=0\n<TAG:1000410101ff>Physical Damage<TAG:1b00>-100%\n<TAG:1000410101ff>Magic Damage<TAG:1b00>-100%",
+    "fr": "<TAG:1000410101ff>BRV<TAG:1b00>=0\n<TAG:1000410101ff>Dégâts physiques<TAG:1b00>-100%\n<TAG:1000410101ff>Dégâts magiques<TAG:1b00>-100%"
+  },
+  {
+    "id": "U0418",
+    "en": "Flowers that bloom in a small\nchurch. They bloom vibrantly yet\nshortly with her continued love.",
+    "fr": "Fleurs poussant dans une petite\néglise. Elles éclosent avec éclat\nmais brièvement, nourries de son amour."
+  },
+  {
+    "id": "U0419",
+    "en": "<TAG:1000410101ff>ATK<TAG:1b00>+16\n<TAG:1000410101ff>BRV<TAG:1b00>+300\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>ATT<TAG:1b00>+16\n<TAG:1000410101ff>BRV<TAG:1b00>+300\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0420",
+    "en": "<TAG:1000410101ff>DEF<TAG:1b00>+16\n<TAG:1000410101ff>BRV<TAG:1b00>+300\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>DÉF<TAG:1b00>+16\n<TAG:1000410101ff>BRV<TAG:1b00>+300\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0421",
+    "en": "<TAG:1000410101ff>Initial EX & AST Charge<TAG:1b00>+100%\n<TAG:1000410101ff>Initial Bravery<TAG:1b00>+300%\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>Charge EX et Soutien initiale<TAG:1b00>+100%\n<TAG:1000410101ff>Bravoure initiale<TAG:1b00>+300%\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0422",
+    "en": "<TAG:1000410101ff>HP<TAG:1b00>-20%",
+    "fr": "<TAG:1000410101ff>PV<TAG:1b00>-20%"
+  },
+  {
+    "id": "U0423",
+    "en": "<TAG:1000410101ff>BRV Boost on Dodge, Block,\nQuickmove, or stage destruction<TAG:1b00>\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure sur esquive, garde,\npas rapide ou destruction du décor<TAG:1b00>\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0424",
+    "en": "<TAG:1000410101ff>Last Chance<TAG:1b00> and BRV increases\nby 20% of max HP near death.\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>Dernière chance<TAG:1b00> et BRV +20 %\ndes PV max à l'agonie.\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0425",
+    "en": "<TAG:1000410101ff>EX & Assist Chance<TAG:1b00>\n<TAG:1000410101ff>EX & AST Gauge Depletion<TAG:1b00>+100%\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>Chance EX & Soutien<TAG:1b00>\n<TAG:1000410101ff>Baisse jauge EX & Soutien<TAG:1b00>+100%\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0426",
+    "en": "<TAG:1000410101ff>Assist Gauge Charge<TAG:1b00>+100%\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>Charge jauge de Soutien<TAG:1b00>+100%\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0427",
+    "en": "<TAG:1000410101ff>HP<TAG:1b00>+500%\n<TAG:1000410101ff>DEF<TAG:1b00>+30\n<TAG:1000410101ff>BRV<TAG:1b00>+1200",
+    "fr": "<TAG:1000410101ff>PV<TAG:1b00>+500%\n<TAG:1000410101ff>DÉF<TAG:1b00>+30\n<TAG:1000410101ff>BRV<TAG:1b00>+1200"
+  },
+  {
+    "id": "U0428",
+    "en": "<TAG:1000410101ff>Wall Rush damage<TAG:1b00>+100%\n<TAG:1000410101ff>Wall Rush Defense<TAG:1b00>+50%\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>Dégâts projection<TAG:1b00>+100%\n<TAG:1000410101ff>Défense projection<TAG:1b00>+50%\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0429",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>ATK & DEF<TAG:1b00>+2\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>ATT & DÉF<TAG:1b00>+2\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0430",
+    "en": "<TAG:1000410101ff>EX Force Absorption<TAG:1b00>+100%\n<TAG:1000410101ff>EX Core Absorption<TAG:1b00>+100%\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>Absorption Force EX<TAG:1b00>+100%\n<TAG:1000410101ff>Absorption EX Core<TAG:1b00>+100%\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0431",
+    "en": "<TAG:1e00010a><TAG:1000410141ff>15-45 seconds after battle\nstarts<TAG:1b00> Effect:  <TAG:1000010181ff>10 times<TAG:1b00>\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1e00010a><TAG:1000410141ff>15-45 seconds after battle\nstarts<TAG:1b00> Effet : <TAG:1000010181ff>10 fois<TAG:1b00>\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0432",
+    "en": "<TAG:1000410101ff>Drop and Battlegen Rate<TAG:1b00>+100%\n<TAG:1000410101ff>Gil<TAG:1b00>+100%\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>Taux de butin & matériaux<TAG:1b00>+100%\n<TAG:1000410101ff>Gils<TAG:1b00>+100%\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0433",
+    "en": "<TAG:1000410101ff>ATK<TAG:1b00>=190\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>ATT<TAG:1b00>=190\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0434",
+    "en": "<TAG:1e000103><TAG:1000410141ff>When you have 1 HP<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>4 times\u001b",
+    "fr": "<TAG:1e000103><TAG:1000410141ff>When you have 1 HP<TAG:1b00>\n　　Effet : <TAG:1000010181ff>4 fois\u001b"
+  },
+  {
+    "id": "U0435",
+    "en": "<TAG:1e000104><TAG:1000410141ff>When you haven't\ntaken BRV damage<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>3 times\u001b",
+    "fr": "<TAG:1e000104><TAG:1000410141ff>When you haven't\ntaken BRV damage<TAG:1b00>\n　　Effet : <TAG:1000010181ff>3 fois\u001b"
+  },
+  {
+    "id": "U0436",
+    "en": "<TAG:1e000109><TAG:1000410141ff>While near opponent<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>2 times\u001b",
+    "fr": "<TAG:1e000109><TAG:1000410141ff>While near opponent<TAG:1b00>\n　　Effet : <TAG:1000010181ff>2 fois\u001b"
+  },
+  {
+    "id": "U0437",
+    "en": "<TAG:1e000109><TAG:1000410141ff>While far from opponent<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>3 times\u001b",
+    "fr": "<TAG:1e000109><TAG:1000410141ff>While far from opponent<TAG:1b00>\n　　Effet : <TAG:1000010181ff>3 fois\u001b"
+  },
+  {
+    "id": "U0438",
+    "en": "<TAG:1e00010a><TAG:1000410141ff>15 seconds after battle starts<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
+    "fr": "<TAG:1e00010a><TAG:1000410141ff>15 seconds after battle starts<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+  },
+  {
+    "id": "U0439",
+    "en": "<TAG:1e00010a><TAG:1000410141ff>30 seconds after battle starts<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e00010a><TAG:1000410141ff>30 seconds after battle starts<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0440",
+    "en": "<TAG:1e00010a><TAG:1000410141ff>45 seconds after battle starts<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>2 times\u001b",
+    "fr": "<TAG:1e00010a><TAG:1000410141ff>45 seconds after battle starts<TAG:1b00>\n　　Effet : <TAG:1000010181ff>2 fois\u001b"
+  },
+  {
+    "id": "U0441",
+    "en": "<TAG:1e00010a><TAG:1000410141ff>60 seconds after battle starts<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>2.5 times\u001b",
+    "fr": "<TAG:1e00010a><TAG:1000410141ff>60 seconds after battle starts<TAG:1b00>\n　　Effet : <TAG:1000010181ff>2.5 fois\u001b"
+  },
+  {
+    "id": "U0442",
+    "en": "<TAG:1e00010a><TAG:1000410141ff>90 seconds after battle starts<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>3 times\u001b",
+    "fr": "<TAG:1e00010a><TAG:1000410141ff>90 seconds after battle starts<TAG:1b00>\n　　Effet : <TAG:1000010181ff>3 fois\u001b"
+  },
+  {
+    "id": "U0443",
+    "en": "<TAG:1000410101ff>Initial HP is 1\u001b",
+    "fr": "<TAG:1000410101ff>PV initiaux fixés à 1\u001b"
+  },
+  {
+    "id": "U0444",
+    "en": "<TAG:1000410101ff>Initial HP<TAG:1b00>-95%",
+    "fr": "<TAG:1000410101ff>PV initiaux<TAG:1b00>-95%"
+  },
+  {
+    "id": "U0445",
+    "en": "<TAG:1000410101ff>Initial BRV is 0\u001b",
+    "fr": "<TAG:1000410101ff>Bravoure initiale is 0\u001b"
+  },
+  {
+    "id": "U0446",
+    "en": "<TAG:1000410101ff>Initial BRV<TAG:1b00>+2000%",
+    "fr": "<TAG:1000410101ff>Bravoure initiale<TAG:1b00>+2000%"
+  },
+  {
+    "id": "U0447",
+    "en": "<TAG:1000410101ff>Initial BRV<TAG:1b00>+200%",
+    "fr": "<TAG:1000410101ff>Bravoure initiale<TAG:1b00>+200%"
+  },
+  {
+    "id": "U0448",
+    "en": "<TAG:1000410101ff>Initial EX Force<TAG:1b00>+100%\n<TAG:1000410101ff>EX Mode Duration<TAG:1b00>+500%\n<TAG:1000410101ff>EX Force Absorption<TAG:1b00>+2000%",
+    "fr": "<TAG:1000410101ff>Force EX initiale<TAG:1b00>+100%\n<TAG:1000410101ff>Durée Mode EX<TAG:1b00>+500%\n<TAG:1000410101ff>Absorption Force EX<TAG:1b00>+2000%"
+  },
+  {
+    "id": "U0449",
+    "en": "<TAG:1000410101ff>Initial Assist Gauge Charge<TAG:1b00>+100%\n<TAG:1000410101ff>Assist Gauge Charge<TAG:1b00>+1000%\n<TAG:1000410101ff>Assist Gauge Duration<TAG:1b00>+1000%",
+    "fr": "<TAG:1000410101ff>Charge de Soutien initiale<TAG:1b00>+100%\n<TAG:1000410101ff>Charge jauge de Soutien<TAG:1b00>+1000%\n<TAG:1000410101ff>Durée jauge de Soutien<TAG:1b00>+1000%"
+  },
+  {
+    "id": "U0450",
+    "en": "<TAG:1000410101ff>HP<TAG:1b00>+50000",
+    "fr": "<TAG:1000410101ff>PV<TAG:1b00>+50000"
+  },
+  {
+    "id": "U0451",
+    "en": "<TAG:1000410101ff>HP<TAG:1b00>+???",
+    "fr": "<TAG:1000410101ff>PV<TAG:1b00>+???"
+  },
+  {
+    "id": "U0452",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Damage<TAG:1b00>+5%\n<TAG:1000410101ff>Defense<TAG:1b00>+5%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Dégâts<TAG:1b00>+5%\n<TAG:1000410101ff>Défense<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0453",
+    "en": "<TAG:1000410101ff>EX Mode Damage<TAG:1b00>+400%\n<TAG:1000410101ff>Assist Gauge Charge<TAG:1b00>+50%",
+    "fr": "<TAG:1000410101ff>Dégâts Mode EX<TAG:1b00>+400%\n<TAG:1000410101ff>Charge jauge de Soutien<TAG:1b00>+50%"
+  },
+  {
+    "id": "U0454",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>EX Gauge Depletion<TAG:1b00>+5%\n<TAG:1000410101ff>Assist Gauge Depletion<TAG:1b00>+5%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Baisse jauge EX<TAG:1b00>+5%\n<TAG:1000410101ff>Baisse jauge de Soutien<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0455",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>EX Gauge Depletion<TAG:1b00>+100%\n<TAG:1000410101ff>Assist Gauge Depletion<TAG:1b00>+100%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Baisse jauge EX<TAG:1b00>+100%\n<TAG:1000410101ff>Baisse jauge de Soutien<TAG:1b00>+100%"
+  },
+  {
+    "id": "U0456",
+    "en": "<TAG:1e00010a><TAG:1000410141ff>60 seconds after battle starts<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>90 times\u001b",
+    "fr": "<TAG:1e00010a><TAG:1000410141ff>60 seconds after battle starts<TAG:1b00>\n　　Effet : <TAG:1000010181ff>90 fois\u001b"
+  },
+  {
+    "id": "U0457",
+    "en": "<TAG:1000410101ff>Defense<TAG:1b00>-50%",
+    "fr": "<TAG:1000410101ff>Défense<TAG:1b00>-50%"
+  },
+  {
+    "id": "U0458",
+    "en": "<TAG:1000410101ff>AP<TAG:1b00>+200%\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>PA<TAG:1b00>+200%\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0459",
+    "en": "<TAG:1000410101ff>AP<TAG:1b00>+100%\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>PA<TAG:1b00>+100%\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0460",
+    "en": "<TAG:1000410101ff>Battlegen Rate<TAG:1b00>+200%\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>Taux de matériaux<TAG:1b00>+200%\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0461",
+    "en": "<TAG:1000410101ff>Battlegen Rate<TAG:1b00>+400%\nAccessory Breakability: <TAG:1000810101ff>100<TAG:1b00>%",
+    "fr": "<TAG:1000410101ff>Taux de matériaux<TAG:1b00>+400%\nTaux de bris : <TAG:1000810101ff>100<TAG:1b00>%"
+  },
+  {
+    "id": "U0462",
+    "en": "<TAG:1e000103><TAG:1000410141ff>When you have\n50% or less of your HP<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
+    "fr": "<TAG:1e000103><TAG:1000410141ff>When you have\n50% or less of your HP<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+  },
+  {
+    "id": "U0463",
+    "en": "<TAG:1e000103><TAG:1000410141ff>When you have\n25% or less of your HP<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000103><TAG:1000410141ff>When you have\n25% or less of your HP<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0464",
+    "en": "<TAG:1e000107><TAG:1000410141ff>When opponent has\n50% or less of their HP<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
+    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent has\n50% or less of their HP<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+  },
+  {
+    "id": "U0465",
+    "en": "<TAG:1e000107><TAG:1000410141ff>When opponent has\n25% or less of their HP<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent has\n25% or less of their HP<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0466",
+    "en": "<TAG:1e000107><TAG:1000410141ff>When opponent's EX Gauge\nis empty<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
+    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent's EX Gauge\nis empty<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+  },
+  {
+    "id": "U0467",
+    "en": "A priceless material.",
+    "fr": "Un matériau inestimable."
+  },
+  {
+    "id": "U0468",
+    "en": "A valuable material that\nis quite common. Collect\nthem for a pleasant surprise.",
+    "fr": "Un matériau précieux assez courant.\nCollectionnez-en pour avoir une\nbelle surprise."
+  },
+  {
+    "id": "U0469",
+    "en": "A priceless material. Some\neven doubt its existence.",
+    "fr": "Un matériau inestimable. Certains\ndoutent même de son existence."
+  },
+  {
+    "id": "U0470",
+    "en": "<TAG:1e000108><TAG:1000410141ff>When any damage continues\nfor more than 5 seconds<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>4 times\u001b",
+    "fr": "<TAG:1e000108><TAG:1000410141ff>When any damage continues\nfor more than 5 seconds<TAG:1b00>\n　　Effet : <TAG:1000010181ff>4 fois\u001b"
+  },
+  {
+    "id": "U0471",
+    "en": "<TAG:1e000122><TAG:1000410101ff>Mystic Mythril<TAG:1b00> (1/3)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Mithril mystique<TAG:1b00> (1/3)"
+  },
+  {
+    "id": "U0472",
+    "en": "<TAG:1e000122><TAG:1000410101ff>Glorious Gold<TAG:1b00> (1/3)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Or glorieux<TAG:1b00> (1/3)"
+  },
+  {
+    "id": "U0473",
+    "en": "<TAG:1e000122><TAG:1000410101ff>Blessed Crystal<TAG:1b00> (1/3)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Cristal béni<TAG:1b00> (1/3)"
+  },
+  {
+    "id": "U0474",
+    "en": "<TAG:1e000122><TAG:1000410101ff>Dazzling Diamond<TAG:1b00> (1/3)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Diamant éblouissant<TAG:1b00> (1/3)"
+  },
+  {
+    "id": "U0475",
+    "en": "<TAG:1e000122><TAG:1000410101ff>Adamant Chains<TAG:1b00> (1/3)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Chaînes d'adamant<TAG:1b00> (1/3)"
+  },
+  {
+    "id": "U0476",
+    "en": "<TAG:1000410101ff>Initial Bravery<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Bravoure initiale<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0477",
+    "en": "<TAG:1000410101ff>Initial Bravery<TAG:1b00>+30%",
+    "fr": "<TAG:1000410101ff>Bravoure initiale<TAG:1b00>+30%"
+  },
+  {
+    "id": "U0478",
+    "en": "<TAG:1e000122><TAG:1000410101ff>Whisper of the Wyrm<TAG:1b00> (1/3)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Murmure du dragon<TAG:1b00> (1/3)"
+  },
+  {
+    "id": "U0479",
+    "en": "<TAG:1000410101ff>Initial Bravery<TAG:1b00>+40%",
+    "fr": "<TAG:1000410101ff>Bravoure initiale<TAG:1b00>+40%"
+  },
+  {
+    "id": "U0480",
+    "en": "<TAG:1000410101ff>Initial EX Force<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Force EX initiale<TAG:1b00>+5%"
+  }
+]

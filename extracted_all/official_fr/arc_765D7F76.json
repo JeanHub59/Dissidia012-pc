@@ -1,0 +1,31 @@
+{
+  "type": "arc",
+  "hash": "765D7F76",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "And then I bumped into you guys\nshortly afterwards.",
+          "fr": "Et puis je suis tombé sur vous\npeu de temps après."
+        },
+        {
+          "id": 1,
+          "en": "And that, my friends, is my story―",
+          "fr": "Voilà toute mon histoire, les gars..."
+        },
+        {
+          "id": 2,
+          "en": "You coming with us?",
+          "fr": "Tu viens avec nous ?"
+        },
+        {
+          "id": 3,
+          "en": "Guess what? The story continues.",
+          "fr": "Devine ! L'histoire continue."
+        }
+      ]
+    }
+  ]
+}

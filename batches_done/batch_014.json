@@ -1,0 +1,402 @@
+[
+  {
+    "id": "S01300",
+    "fr": "Indécis"
+  },
+  {
+    "id": "S01301",
+    "fr": "Équipe C"
+  },
+  {
+    "id": "S01302",
+    "fr": "Équipe D"
+  },
+  {
+    "id": "S01303",
+    "fr": "Équipe E"
+  },
+  {
+    "id": "S01304",
+    "fr": "Charger le menu d'édition d'équipe"
+  },
+  {
+    "id": "S01305",
+    "fr": "OK"
+  },
+  {
+    "id": "S01306",
+    "fr": "Un autre personnage porte déjà cet objet."
+  },
+  {
+    "id": "S01307",
+    "fr": "Voulez-vous supprimer cette équipe ?"
+  },
+  {
+    "id": "S01308",
+    "fr": "Renommer cette équipe ?"
+  },
+  {
+    "id": "S01309",
+    "fr": "Les autres joueurs voient le nom de votre équipe\nen sans-fil. Évitez toute donnée personnelle."
+  },
+  {
+    "id": "S01310",
+    "fr": "Renommer plus tard"
+  },
+  {
+    "id": "S01311",
+    "fr": "<U+001E>、Examiner"
+  },
+  {
+    "id": "S01312",
+    "fr": "Bonus de job"
+  },
+  {
+    "id": "S01313",
+    "fr": "Free-lance"
+  },
+  {
+    "id": "S01314",
+    "fr": "Mime"
+  },
+  {
+    "id": "S01315",
+    "fr": "Samouraï"
+  },
+  {
+    "id": "S01316",
+    "fr": "Berserker"
+  },
+  {
+    "id": "S01317",
+    "fr": "Lame-mage"
+  },
+  {
+    "id": "S01318",
+    "fr": "FL"
+  },
+  {
+    "id": "S01319",
+    "fr": "GR"
+  },
+  {
+    "id": "S01320",
+    "fr": "MO"
+  },
+  {
+    "id": "S01321",
+    "fr": "VO"
+  },
+  {
+    "id": "S01322",
+    "fr": "CN"
+  },
+  {
+    "id": "S01323",
+    "fr": "CD"
+  },
+  {
+    "id": "S01324",
+    "fr": "MB"
+  },
+  {
+    "id": "S01325",
+    "fr": "MN"
+  },
+  {
+    "id": "S01326",
+    "fr": "IN"
+  },
+  {
+    "id": "S01327",
+    "fr": "MI"
+  },
+  {
+    "id": "S01328",
+    "fr": "CH"
+  },
+  {
+    "id": "S01329",
+    "fr": "SA"
+  },
+  {
+    "id": "S01330",
+    "fr": "BR"
+  },
+  {
+    "id": "S01331",
+    "fr": "LM"
+  },
+  {
+    "id": "S01332",
+    "fr": "NJ"
+  },
+  {
+    "id": "S01333",
+    "fr": "SG"
+  },
+  {
+    "id": "S01334",
+    "fr": "Config. données"
+  },
+  {
+    "id": "S01335",
+    "fr": "◆Plan de jeu et Jour bonus"
+  },
+  {
+    "id": "S01336",
+    "fr": "◆Bases des équipes"
+  },
+  {
+    "id": "S01337",
+    "fr": "◆Équipe : bonus de job"
+  },
+  {
+    "id": "S01338",
+    "fr": "◆Bases des Cartes Ami"
+  },
+  {
+    "id": "S01339",
+    "fr": "◆Cartes Ami : fantômes"
+  },
+  {
+    "id": "S01340",
+    "fr": "◆Bases des règles persos"
+  },
+  {
+    "id": "S01341",
+    "fr": "◆Configurer les règles persos"
+  },
+  {
+    "id": "S01342",
+    "fr": "◆Équipe : icônes de job"
+  },
+  {
+    "id": "S01343",
+    "fr": "Vous vous souvenez avoir choisi un <U+0010>膁<U+FF01>Plan de jeu<U+001B>\net un <U+0010>膁<U+FF01>Jour bonus<U+001B> ? <U+0010>脁<U+FF81>Quel genre de joueur êtes-vous ?\nQuel jour de la semaine jouez-vous le plus ?<U+001B>\n\nRepassez par ici si vous souhaitez changer ces\nréglages : on a parfois envie de varier en cours\nde route, non ?\n\nHm ? Vous voulez savoir à quoi ça sert ?"
+  },
+  {
+    "id": "S01344",
+    "fr": "Vous voyez le Chocobo en bas à droite du <U+0010>脁<U+FF81>menu\nPersonnalisation<U+001B> ? Son trajet et les trésors qu'il\ndéterre dépendent du <U+0010>膁<U+FF01>Plan de jeu<U+001B> choisi.\n\nQuant au <U+0010>膁<U+FF01>Jour bonus<U+001B>, c'est un <U+0010>脁<U+FF81>jour offrant divers\nbonus<U+001B> pour amasser un maximum de gils les jours\noù vous avez le temps de jouer !\n\nVoilà tout ce qu'il faut savoir. Utile, non ?"
+  },
+  {
+    "id": "S01345",
+    "fr": "Hé, laissez-moi expliquer aussi ! Je veux faire\nmes preuves, moi aussi !\n\nL'<U+0010>膁<U+FF01>écran Équipe<U+001B> permet de <U+0010>脁<U+FF81>choisir vos combattants\npour les matchs d'équipe sans-fil ou libres<U+001B>.\n<U+0010>脁<U+FF81>Les persos verrouillés sont indisponibles<U+001B> : pensez\nà les débloquer dans le <U+0010>膁<U+FF01>Catalogue PP<U+001B> d'abord."
+  },
+  {
+    "id": "S01346",
+    "fr": "Une fois votre équipe formée, choisissez un\n<U+0010>膁<U+FF01>bonus de job<U+001B> pour chaque personnage.\n\nCes bonus modifient légèrement vos attributs.\n\nChaque job a un effet propre, comme <U+0010>脁<U+FF81>un bonus\nd'attaque pour les Guerriers ou des coups\nphysiques renforcés pour les Moines<U+001B>."
+  },
+  {
+    "id": "S01347",
+    "fr": "Mieux encore, vous pouvez créer des <U+0010>膁<U+FF01>jobs avancés<U+001B>\nen remplissant certaines conditions en duel !\n\nVous voyez les bonus de job grisés, comme\nChevalier ou Samouraï ? Ce sont des jobs avancés.\n\nVoyons tout de suite comment les débloquer."
+  },
+  {
+    "id": "S01348",
+    "fr": "En sélectionnant un job avancé, une formule\ncomme <U+0010>脁<U+FF81>(GR+MB)<U+001B> ou <U+0010>脁<U+FF81>(MB+MN+IN)<U+001B> s'affiche.\nRetenez bien ces combinaisons lors du choix.\n\nÀ la fin du duel d'un combattant, ses <U+0010>脁<U+FF81>pouvoirs\nde job<U+001B> sont transmis."
+  },
+  {
+    "id": "S01349",
+    "fr": "<U+0010>脁<U+FF81>Les pouvoirs transmis forment des\ncombinaisons précises<U+001B> et si <U+0010>脁<U+FF81>l'un des membres\nde votre équipe remporte le duel<U+001B>, un <U+0010>膁<U+FF01>job avancé<U+001B>\nest créé.\n\nUne fois obtenu, ce bonus reste actif jusqu'à\nune défaite. C'est tout simple, essayez !"
+  },
+  {
+    "id": "S01350",
+    "fr": "Comment dois-je parler dans cette tenue ?\n\nPeu importe ! Parlons des <U+0010>膁<U+FF01>Cartes Ami<U+001B> ! Elles\npermettent de <U+0010>脁<U+FF81>voir les infos d'un ami ou d'affronter\nson fantôme<U+001B>.\n\nOn les obtient dans le <U+0010>膁<U+FF01>Salon en ligne<U+001B>, mais\naussi via l'<U+0010>膁<U+FF01>Échange de cartes<U+001B> !"
+  },
+  {
+    "id": "S01351",
+    "fr": "Quand vous recevez une carte, l'autre joueur\nre?oit la v?tre : pensez ? configurer la v?tre ici.\n\n<U+0010>?<U+FF01>Nom<U+001B> d?finit votre <U+0010>?<U+FF81>nom de joueur<U+001B>. Consultez le\n<U+0010>?<U+FF81>Catalogue PP<U+001B> pour d?bloquer plus d'<U+0010>?<U+FF01>ic?nes<U+001B>.\nEntrez jusqu'? <U+0010>?<U+FF81>75 caract?res sur trois lignes<U+001B>\ndans la section <U+0010>?<U+FF01>Message<U+001B>.\n\nPassons maintenant aux <U+0010>?<U+FF81>fant?mes et r?gles persos<U+001B>."
+  },
+  {
+    "id": "S01352",
+    "fr": "Voyons d'abord les <U+0010>膁<U+FF01>fantômes<U+001B> liés aux Cartes Ami.\n\nLes <U+0010>膁<U+FF01>joueurs fantômes<U+001B> <U+0010>脁<U+FF81>reproduisent le style de\ncombat de leur propriétaire<U+001B>, comme si vous\naffrontiez votre ami en son absence.\n\nNouveauté : vous pouvez désormais <U+0010>脁<U+FF81>affronter<U+001B>\nune <U+0010>膁<U+FF01>équipe<U+001B> <U+0010>脁<U+FF81>composée des fantômes récoltés<U+001B> !"
+  },
+  {
+    "id": "S01353",
+    "fr": "<U+0010>脁<U+FF81>Si un joueur ayant reçu votre Carte Ami affronte\nvotre fantôme<U+001B>, vous <U+0010>脁<U+FF81>recevrez<U+001B> des <U+0010>膁<U+FF01>gils et PP<U+001B>\nen bonus lors de votre prochaine rencontre !\n\nC'est ce qu'on appelle une <U+0010>膁<U+FF01>Récompense d'ami<U+001B>.\n\nRendez-vous au <U+0010>膁<U+FF01>Catalogue PP<U+001B> pour améliorer ces\nrécompenses."
+  },
+  {
+    "id": "S01354",
+    "fr": "Outre l'am?lioration des bonus, le <U+0010>?<U+FF01>Catalogue PP<U+001B>\npermet de <U+0010>?<U+FF81>d?bloquer la G?n?ration sur les\naccessoires ?quip?s par un fant?me<U+001B> !\n\nVous pouvez aussi y <U+0010>?<U+FF81>acheter de nouvelles ic?nes<U+001B>\npour personnaliser votre <U+0010>?<U+FF01>Carte Ami<U+001B>."
+  },
+  {
+    "id": "S01355",
+    "fr": "Si vous avez économisé des PP, offrez-vous donc\nles icônes qui vous font de l'œil.\n\nQuoi d'autre... Ah, oui !\nJe dois vous expliquer comment associer un\nfantôme à votre Carte Ami !"
+  },
+  {
+    "id": "S01356",
+    "fr": "Les fantômes sont les reflets de leur joueur : <U+0010>脁<U+FF81>leur\nstratégie et leur force dépendent de leur expérience<U+001B>\ndans le jeu.\n\nIl vous suffit donc de choisir le personnage et\nl'équipement que votre fantôme utilisera.\n\nC'est plus stratégique que le mode <U+0010>膁<U+FF01>Équipe<U+001B>, où l'on\nchoisit juste les membres et leurs bonus de job !"
+  },
+  {
+    "id": "S01357",
+    "fr": "Parlons maintenant des <U+0010>膁<U+FF01>règles personnalisées<U+001B>.\n\nLes <U+0010>膁<U+FF01>règles persos<U+001B> sont des <U+0010>脁<U+FF81>paramètres permettant\nd'équilibrer les duels et conditions de jeu<U+001B>.\n\nVous pouvez ainsi <U+0010>脁<U+FF81>modifier les règles du combat<U+001B>\npour rendre <U+0010>脁<U+FF81>les coups critiques fréquents ou\ndésactiver l'équipement, misant tout sur le talent<U+001B>."
+  },
+  {
+    "id": "S01358",
+    "fr": "Les règles persos choisies <U+0010>脁<U+FF81>s'appliquent à tous les\ncombats<U+001B>, sauf en Mode Arcade.\n\nElles sont toutefois <U+0010>脁<U+FF81>inactives dans certains Portails<U+001B>\ndu <U+0010>膁<U+FF01>Mode Histoire<U+001B>, et même lorsqu'elles sont\nactives, <U+0010>脁<U+FF81>seul l'équilibrage s'applique (les objets\nActivés/Désactivés sont ignorés)<U+001B>."
+  },
+  {
+    "id": "S01359",
+    "fr": "J'oubliais : les règles persos sont <U+0010>脁<U+FF81>aussi actives\ndans les matchs en ligne<U+001B>.\n\nComme vous affrontez un autre joueur, <U+0010>脁<U+FF81>vous devez\ntous deux accepter ces règles<U+001B> pour qu'elles\ns'appliquent. Pensez à en discuter avant !"
+  },
+  {
+    "id": "S01360",
+    "fr": "Il existe deux grandes catégories de règles persos.\n\n　<U+0010>膁<U+FF01>★Réglages d'équilibrage<U+001B>\n　　Ajuste la Bravoure de zone, les critiques\n　　ou l'apparition des Cœurs EX.\n　<U+0010>膁<U+FF01>★Réglages Activer/Désactiver<U+001B>\n　　Définit si les objets et accessoires sont\n　　actifs ou non."
+  },
+  {
+    "id": "S01361",
+    "fr": "<U+0010>脁<U+FF81>Sélectionnez le paramètre à ajuster, appuyez\nsur <U+001E>㄁ et utilisez <U+001E>ȁ pour le modifier.<U+001B>\n\nVous ne voyez pas à quoi correspondent ces valeurs ?\n\nLe plus simple est encore d'essayer ! Testez\nd'abord les <U+0010>膁<U+FF01>règles prédéfinies<U+001B> pour vous en\nfaire une idée."
+  },
+  {
+    "id": "S01362",
+    "fr": "Passons aux réglages Activer/Désactiver.\n<U+0010>脁<U+FF81>Sélectionnez un élément, puis appuyez sur <U+001E>㄁\npour l'activer ou le désactiver<U+001B>.\n\nVous ne pouvez <U+0010>脁<U+FF81>modifier que les objets et\naccessoires déjà en votre possession<U+001B>.\n\nMême si vous possédez <U+0010>脁<U+FF81>un accessoire bonus PC<U+001B>,\nil est <U+0010>脁<U+FF81>impossible de désactiver son effet<U+001B>."
+  },
+  {
+    "id": "S01363",
+    "fr": "Salutations ! À mon tour de vous présenter la\nsignification des différentes icônes de job.\n\n<U+0010>膁<U+FF01>★Jobs de base (1/2)<U+001B>\n<U+0015>∜<U+0010>脁<U+FF81>Free-lance<U+001B> : aucun effet bonus\n<U+0015>∝<U+0010>脁<U+FF81>Guerrier<U+001B> : ATQ +3\n<U+0015>∞<U+0010>脁<U+FF81>Moine<U+001B> : attaque physique x 1,5\n<U+0015>∡<U+0010>脁<U+FF81>Voleur<U+001B> : Jauges EX et Assaut initiales +50 %\n<U+0015>∢<U+0010>脁<U+FF81>Chevalier noir<U+001B> : ATQ +5, DÉF -3"
+  },
+  {
+    "id": "S01364",
+    "fr": "<U+0010>膁<U+FF01>★Jobs de base (2/2)<U+001B>\n<U+0015>∣<U+0010>脁<U+FF81>Chevalier dragon<U+001B> : Saut + et Dracochoc (10 % PV)\n<U+0015>∤<U+0010>脁<U+FF81>Mage blanc<U+001B> : récupération Bravoure x 2\n<U+0015>∥<U+0010>脁<U+FF81>Mage noir<U+001B> : attaque magique x 1,5\n<U+0015>∦<U+0010>脁<U+FF81>Invocateur<U+001B> : utilisation d'invocation +1\n<U+0015>∧<U+0010>脁<U+FF81>Mime<U+001B> : copie le bonus avancé de l'ennemi"
+  },
+  {
+    "id": "S01365",
+    "fr": "<U+0010>膁<U+FF01>★Jobs avancés (1/2)<U+001B>\n<U+0015>∨<U+0010>脁<U+FF81>Chevalier<U+001B> : GR+MB\n　　ATQ +2, DÉF +2\n<U+0015>∩<U+0010>脁<U+FF81>Samouraï<U+001B> : GR+CD\n　　Frappe Iaï au premier coup (Choc Bravoure)\n<U+0015>∪<U+0010>脁<U+FF81>Berserker<U+001B> : MO+CN\n　　Bravoure initiale x 2\n<U+0015>∫<U+0010>脁<U+FF81>Lame-mage<U+001B> : MN+CN\n　　Dégâts subis /2, attaque x 2 en état critique"
+  },
+  {
+    "id": "S01366",
+    "fr": "<U+0010>膁<U+FF01>★Jobs avancés (2/2)<U+001B>\n<U+0015>∬<U+0010>脁<U+FF81>Ninja<U+001B> : GR+MO+VO\n　　Jauge d'assaut pleine au départ et baisse\n　　plus lentement\n<U+0015>∭<U+0010>脁<U+FF81>Sage<U+001B> : MB+MN+IN\n　　Jauge EX remplie deux fois plus vite"
+  },
+  {
+    "id": "S01367",
+    "fr": "Personnaliser les attaques et compétences passives."
+  },
+  {
+    "id": "S01368",
+    "fr": "Équiper des armes et des armures."
+  },
+  {
+    "id": "S01369",
+    "fr": "Équiper des accessoires."
+  },
+  {
+    "id": "S01370",
+    "fr": "Équiper des Chimérites."
+  },
+  {
+    "id": "S01371",
+    "fr": "Voir les compétences spéciales et attaques en Mode EX."
+  },
+  {
+    "id": "S01372",
+    "fr": "Voir la liste des objets obtenables par Génération."
+  },
+  {
+    "id": "S01373",
+    "fr": "Voir la liste des exploits."
+  },
+  {
+    "id": "S01374",
+    "fr": "Acheter des objets et des accessoires."
+  },
+  {
+    "id": "S01375",
+    "fr": "Configurer les options du jeu."
+  },
+  {
+    "id": "S01376",
+    "fr": "Attribuer des compétences à <U+001E>⼁ et <U+001E>、."
+  },
+  {
+    "id": "S01377",
+    "fr": "Attaques volant la Bravoure de l'ennemi."
+  },
+  {
+    "id": "S01378",
+    "fr": "Au sol, appuyez sur <U+001E>⼁ avec <U+001E>ሁ au neutre."
+  },
+  {
+    "id": "S01379",
+    "fr": "Dans les airs, appuyez sur <U+001E>⼁ avec <U+001E>ሁ au neutre."
+  },
+  {
+    "id": "S01380",
+    "fr": "Attaques enchaînables après d'autres coups."
+  },
+  {
+    "id": "S01381",
+    "fr": "Attaques infligeant des dégâts aux PV ennemis."
+  },
+  {
+    "id": "S01382",
+    "fr": "Au sol, appuyez sur <U+001E>、 avec <U+001E>ሁ au neutre."
+  },
+  {
+    "id": "S01383",
+    "fr": "Dans les airs, appuyez sur <U+001E>、 avec <U+001E>ሁ au neutre."
+  },
+  {
+    "id": "S01384",
+    "fr": "Dans les airs, appuyez sur <U+001E>、 + <U+001E>ሁ vers l'ennemi."
+  },
+  {
+    "id": "S01385",
+    "fr": "Dans les airs, appuyez sur <U+001E>、 + <U+001E>ሁ à l'opposé."
+  },
+  {
+    "id": "S01386",
+    "fr": "Activer diverses compétences hors attaque."
+  },
+  {
+    "id": "S01387",
+    "fr": "Compétences déclenchées par une touche."
+  },
+  {
+    "id": "S01388",
+    "fr": "Compétences passives toujours actives."
+  },
+  {
+    "id": "S01389",
+    "fr": "Compétences déclenchées sous certaines conditions."
+  },
+  {
+    "id": "S01390",
+    "fr": "Choisissez une compétence à activer."
+  },
+  {
+    "id": "S01391",
+    "fr": "Rétablir toutes les compétences par défaut."
+  },
+  {
+    "id": "S01392",
+    "fr": "Désactiver toutes les compétences actives."
+  },
+  {
+    "id": "S01393",
+    "fr": "Afficher toutes les compétences apprises."
+  },
+  {
+    "id": "S01394",
+    "fr": "Trier les compétences par type."
+  },
+  {
+    "id": "S01395",
+    "fr": "Trier par PC (décroissant)."
+  },
+  {
+    "id": "S01396",
+    "fr": "Trier par PC (croissant)."
+  },
+  {
+    "id": "S01397",
+    "fr": "Afficher les compétences actives en haut."
+  },
+  {
+    "id": "S01398",
+    "fr": "Équiper des objets."
+  },
+  {
+    "id": "S01399",
+    "fr": "Équiper des objets augmentant surtout l'attaque."
+  }
+]

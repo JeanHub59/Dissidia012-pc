@@ -1,0 +1,41 @@
+{
+  "type": "arc",
+  "hash": "7FCF7918",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Do not look outward for the light.",
+          "fr": "Ne cherche pas la lumière\nà l'extérieur."
+        },
+        {
+          "id": 1,
+          "en": "Who are you, anyway?",
+          "fr": "Qui es-tu, d'abord ?"
+        },
+        {
+          "id": 2,
+          "en": "A light approaches.",
+          "fr": "Une aura de lumière..."
+        },
+        {
+          "id": 3,
+          "en": "I'm outta here!",
+          "fr": "Fuyons !"
+        },
+        {
+          "id": 4,
+          "en": "The time is near.\nIn the end, one must find for oneself",
+          "fr": "L'heure approche.\nIl faut trouver le pouvoir..."
+        },
+        {
+          "id": 5,
+          "en": "the power that dwells within.",
+          "fr": "qui réside à l'intérieur..."
+        }
+      ]
+    }
+  ]
+}

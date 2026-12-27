@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "K00250",
+    "fr": "Revenir au menu principal ?\n<U+0010>ā<U+FF81>Votre progression actuelle sera perdue.<U+001B>"
+  },
+  {
+    "id": "K00251",
+    "fr": "FFI - Combat"
+  },
+  {
+    "id": "K00252",
+    "fr": "FFI - Donjon"
+  },
+  {
+    "id": "K00253",
+    "fr": "FFI - Ville"
+  },
+  {
+    "id": "K00254",
+    "fr": "FFII - Thème de combat 1"
+  },
+  {
+    "id": "K00255",
+    "fr": "FFII - Thème de combat 2"
+  },
+  {
+    "id": "K00256",
+    "fr": "FFII - L'Armée rebelle"
+  },
+  {
+    "id": "K00257",
+    "fr": "FFIII - Combat 2"
+  },
+  {
+    "id": "K00258",
+    "fr": "FFIII - L'Ultime Bataille"
+  },
+  {
+    "id": "K00259",
+    "fr": "FFIII - La Tour de Cristal"
+  },
+  {
+    "id": "K00260",
+    "fr": "FFIV - Combat contre les Quatre Démons"
+  },
+  {
+    "id": "K00261",
+    "fr": "FFIV - Combat 2"
+  },
+  {
+    "id": "K00262",
+    "fr": "FFIV - Les Ailes Rouges"
+  },
+  {
+    "id": "K00263",
+    "fr": "FFV - Bataille sur le Grand Pont"
+  },
+  {
+    "id": "K00264",
+    "fr": "FFV - Combat 1"
+  },
+  {
+    "id": "K00265",
+    "fr": "FFV - La Bataille décisive"
+  },
+  {
+    "id": "K00266",
+    "fr": "FFVI - La Bataille décisive"
+  },
+  {
+    "id": "K00267",
+    "fr": "FFVI - Combat à mort"
+  },
+  {
+    "id": "K00268",
+    "fr": "FFVI - Dancing Mad"
+  },
+  {
+    "id": "K00269",
+    "fr": "FFVII - One-Winged Angel"
+  },
+  {
+    "id": "K00270",
+    "fr": "FFVII - Fight On!"
+  },
+  {
+    "id": "K00271",
+    "fr": "FFVII - Ouverture - Mission attentat"
+  },
+  {
+    "id": "K00272",
+    "fr": "FFVIII - Don't Be Afraid"
+  },
+  {
+    "id": "K00273",
+    "fr": "FFVIII - The Extreme"
+  },
+  {
+    "id": "K00274",
+    "fr": "FFVIII - The Man with the Machine Gun"
+  },
+  {
+    "id": "K00275",
+    "fr": "FFIX - Combat 1"
+  },
+  {
+    "id": "K00276",
+    "fr": "FFIX - Combat 2"
+  },
+  {
+    "id": "K00277",
+    "fr": "FFIX - Les Ténèbres de l'éternité"
+  },
+  {
+    "id": "K00278",
+    "fr": "FFX - Otherworld"
+  },
+  {
+    "id": "K00279",
+    "fr": "FFX - Thème de combat"
+  },
+  {
+    "id": "K00280",
+    "fr": "FFX - Combat contre Seymour"
+  },
+  {
+    "id": "K00281",
+    "fr": "FFXI - Battle in Dungeon #2"
+  },
+  {
+    "id": "K00282",
+    "fr": "FFXI - Awakening"
+  },
+  {
+    "id": "K00283",
+    "fr": "FFXII - Combat contre un boss"
+  },
+  {
+    "id": "K00284",
+    "fr": "FFXII - Combat à mort"
+  },
+  {
+    "id": "K00285",
+    "fr": "DFF - Ouverture"
+  },
+  {
+    "id": "K00286",
+    "fr": "Chaos : Dernier combat 1"
+  },
+  {
+    "id": "K00287",
+    "fr": "Chaos : Dernier combat 2"
+  },
+  {
+    "id": "K00288",
+    "fr": "Chaos : Dernier combat 3"
+  },
+  {
+    "id": "K00289",
+    "fr": "FFI - Thème principal"
+  },
+  {
+    "id": "K00290",
+    "fr": "FFII - Thème principal"
+  },
+  {
+    "id": "K00291",
+    "fr": "FFIII - Vent éternel"
+  },
+  {
+    "id": "K00292",
+    "fr": "FFIV - Thème principal"
+  },
+  {
+    "id": "K00293",
+    "fr": "FFV - Quatre Cœurs"
+  },
+  {
+    "id": "K00294",
+    "fr": "FFVI - Thème de Terra"
+  },
+  {
+    "id": "K00295",
+    "fr": "FFVII - Thème principal"
+  },
+  {
+    "id": "K00296",
+    "fr": "FFVIII - Blue Fields"
+  },
+  {
+    "id": "K00297",
+    "fr": "FFIX - Par-delà la colline"
+  },
+  {
+    "id": "K00298",
+    "fr": "FFX - Mouvement en vert"
+  },
+  {
+    "id": "K00299",
+    "fr": "FFXI - Federation of Windurst"
+  },
+  {
+    "id": "K00300",
+    "fr": "FFXII - Thème de l'Empire"
+  },
+  {
+    "id": "K00301",
+    "fr": "Préserver la paix"
+  },
+  {
+    "id": "K00302",
+    "fr": "Réponse"
+  },
+  {
+    "id": "K00303",
+    "fr": "Prélude"
+  },
+  {
+    "id": "K00304",
+    "fr": "À l'orée du pressentiment"
+  },
+  {
+    "id": "K00305",
+    "fr": "L'Avancée des troupes"
+  },
+  {
+    "id": "K00306",
+    "fr": "Prélude - Menu"
+  },
+  {
+    "id": "K00307",
+    "fr": "DFF - Menu"
+  },
+  {
+    "id": "K00308",
+    "fr": "Préparatifs de combat"
+  },
+  {
+    "id": "K00309",
+    "fr": "L'Éveil"
+  },
+  {
+    "id": "K00310",
+    "fr": "Fanfare de victoire : Cosmos"
+  },
+  {
+    "id": "K00311",
+    "fr": "Fanfare de victoire : Chaos"
+  },
+  {
+    "id": "K00312",
+    "fr": "Défaite"
+  },
+  {
+    "id": "K00313",
+    "fr": "Un court répit"
+  },
+  {
+    "id": "K00314",
+    "fr": "FFVI - Présage"
+  },
+  {
+    "id": "K00315",
+    "fr": "FFVI - Fanfare de victoire"
+  },
+  {
+    "id": "K00316",
+    "fr": "Guerriers de la Lumière"
+  },
+  {
+    "id": "K00317",
+    "fr": "Aucune musique"
+  },
+  {
+    "id": "K00318",
+    "fr": "FFI - Sanctuaire du Chaos"
+  },
+  {
+    "id": "K00319",
+    "fr": "FFII - Château Pandémonium"
+  },
+  {
+    "id": "K00320",
+    "fr": "FFV - Le Combat final"
+  },
+  {
+    "id": "K00321",
+    "fr": "FFVI - Combat"
+  },
+  {
+    "id": "K00322",
+    "fr": "FFVII - J-E-N-O-V-A"
+  },
+  {
+    "id": "K00323",
+    "fr": "FFVIII - Force Your Way"
+  },
+  {
+    "id": "K00324",
+    "fr": "FFXIII - Blinded by Light"
+  },
+  {
+    "id": "K00325",
+    "fr": "FFI - Mont Goulg"
+  },
+  {
+    "id": "K00326",
+    "fr": "FFIII - Dis-moi la vérité"
+  },
+  {
+    "id": "K00327",
+    "fr": "FFIV - Thème d'amour"
+  },
+  {
+    "id": "K00328",
+    "fr": "FFV - Doux foyer"
+  },
+  {
+    "id": "K00329",
+    "fr": "FFVI - À la recherche des amis"
+  },
+  {
+    "id": "K00330",
+    "fr": "FFVII - Que les combats commencent !"
+  },
+  {
+    "id": "K00331",
+    "fr": "FFVIII - Premonition"
+  },
+  {
+    "id": "K00332",
+    "fr": "FFIX - Jamais seul"
+  },
+  {
+    "id": "K00333",
+    "fr": "FFX - Un rêve éphémère"
+  },
+  {
+    "id": "K00334",
+    "fr": "FFXI - Iron Colossus"
+  },
+  {
+    "id": "K00335",
+    "fr": "FFXII - Combat pour la liberté"
+  },
+  {
+    "id": "K00336",
+    "fr": "FFXIII - Nascent Requiem"
+  },
+  {
+    "id": "K00337",
+    "fr": "FFII - L'Armée impériale"
+  },
+  {
+    "id": "K00338",
+    "fr": "FFV - Mambo de Chocobo"
+  },
+  {
+    "id": "K00339",
+    "fr": "FFIII - Combat 1"
+  },
+  {
+    "id": "K00340",
+    "fr": "FFIV - Combat 1"
+  },
+  {
+    "id": "K00341",
+    "fr": "FFIX - Le Combat final"
+  },
+  {
+    "id": "K00342",
+    "fr": "FFX - Combat contre les Chimères"
+  },
+  {
+    "id": "K00343",
+    "fr": "FFXI - A Realm of Emptiness"
+  },
+  {
+    "id": "K00344",
+    "fr": "FFXII - Combat contre les Éons"
+  },
+  {
+    "id": "K00345",
+    "fr": "FFXIII - Saber's Edge"
+  },
+  {
+    "id": "K00346",
+    "fr": "Cantata Mortis & God in Fire"
+  },
+  {
+    "id": "K00347",
+    "fr": "FFIV - Soupçons"
+  },
+  {
+    "id": "K00348",
+    "fr": "FFVII - Thème de Tifa"
+  },
+  {
+    "id": "K00349",
+    "fr": "FFVIII - Julia"
+  },
+  {
+    "id": "K00350",
+    "fr": "FFX - Thème de Yuna"
+  },
+  {
+    "id": "K00351",
+    "fr": "FFXI - Ronfaure"
+  },
+  {
+    "id": "K00352",
+    "fr": "FFXII - Désert Est de Dalmasca"
+  },
+  {
+    "id": "K00353",
+    "fr": "FFXIII - La Steppe d'Archylte"
+  },
+  {
+    "id": "K00354",
+    "fr": "Un combat sans témoin"
+  },
+  {
+    "id": "K00355",
+    "fr": "FFI - Caverne de Matoya"
+  },
+  {
+    "id": "K00356",
+    "fr": "FFII - Donjon"
+  },
+  {
+    "id": "K00357",
+    "fr": "FFIII - Grotte du Cristal"
+  },
+  {
+    "id": "K00358",
+    "fr": "FFIV - Au cœur des ténèbres"
+  },
+  {
+    "id": "K00359",
+    "fr": "FFV - Donjon"
+  },
+  {
+    "id": "K00360",
+    "fr": "FFVI - Forêt fantôme"
+  },
+  {
+    "id": "K00361",
+    "fr": "FFVII - Temple de la forêt"
+  },
+  {
+    "id": "K00362",
+    "fr": "FFVIII - Find Your Way"
+  },
+  {
+    "id": "K00363",
+    "fr": "FFIX - Un foyer où revenir"
+  },
+  {
+    "id": "K00364",
+    "fr": "FFX - Via Purifico"
+  },
+  {
+    "id": "K00365",
+    "fr": "FFXII - La Jungle de Golmore"
+  },
+  {
+    "id": "K00366",
+    "fr": "FFXIII - La Côte escarpée"
+  },
+  {
+    "id": "K00367",
+    "fr": "Porte vers la Faille"
+  },
+  {
+    "id": "K00368",
+    "fr": "Horde sans fin"
+  },
+  {
+    "id": "K00369",
+    "fr": "Tension"
+  },
+  {
+    "id": "K00370",
+    "fr": "Ultime résolution"
+  },
+  {
+    "id": "K00371",
+    "fr": "Contre-attaque"
+  },
+  {
+    "id": "K00372",
+    "fr": "La Menace"
+  },
+  {
+    "id": "K00373",
+    "fr": "Sérénité"
+  },
+  {
+    "id": "K00374",
+    "fr": "Événement - 07"
+  },
+  {
+    "id": "K00375",
+    "fr": "Doux souffle"
+  },
+  {
+    "id": "K00376",
+    "fr": "Réforme"
+  },
+  {
+    "id": "K00377",
+    "fr": "Héros"
+  },
+  {
+    "id": "K00378",
+    "fr": "FFXI - Heavens Tower"
+  },
+  {
+    "id": "K00379",
+    "fr": "Moggo"
+  },
+  {
+    "id": "K00380",
+    "fr": "Si sec et flétri, kupo..."
+  },
+  {
+    "id": "K00381",
+    "fr": "Voici ta Carte Ami.\nPersonnalise-la avec ton\nmessage !"
+  },
+  {
+    "id": "K00382",
+    "fr": "Mog promeneur"
+  },
+  {
+    "id": "K00383",
+    "fr": "Les choses oubliées\nprennent de la valeur avec\nle temps, kupo."
+  },
+  {
+    "id": "K00384",
+    "fr": "Mog acheteur"
+  },
+  {
+    "id": "K00385",
+    "fr": "C'est l'armurerie, kupo !\nOups, au temps pour moi,\nkupo."
+  },
+  {
+    "id": "K00386",
+    "fr": "Vieux Mog sage"
+  },
+  {
+    "id": "K00387",
+    "fr": "La vraie sagesse est de\nsavoir qu'on ne sait rien,\nkupo."
+  },
+  {
+    "id": "K00388",
+    "fr": "Mog de l'Au-delà"
+  },
+  {
+    "id": "K00389",
+    "fr": "J'ai poursuivi l'amour et\nl'ambition... et j'ai tout\nperdu."
+  },
+  {
+    "id": "K00390",
+    "fr": "Mog célèbre"
+  },
+  {
+    "id": "K00391",
+    "fr": "Tu ignores mon nom ?\nTout le monde ne retient\nque le poulpe..."
+  },
+  {
+    "id": "K00392",
+    "fr": "Mog karmique"
+  },
+  {
+    "id": "K00393",
+    "fr": "Tout commence et finit\navec lui."
+  },
+  {
+    "id": "K00394",
+    "fr": "Mog n° 1"
+  },
+  {
+    "id": "K00395",
+    "fr": "On pense à ses amis et on\nhésite au combat...\nou pas ?"
+  },
+  {
+    "id": "K00396",
+    "fr": "Mog crépusculaire"
+  },
+  {
+    "id": "K00397",
+    "fr": "Un regard perçant... et la\npassion de ses amis..."
+  },
+  {
+    "id": "K00398",
+    "fr": "TEST_00"
+  },
+  {
+    "id": "K00399",
+    "fr": "Esquive au sol"
+  },
+  {
+    "id": "K00400",
+    "fr": "Esquive aérienne"
+  },
+  {
+    "id": "K00401",
+    "fr": "Garde au sol"
+  },
+  {
+    "id": "K00402",
+    "fr": "Garde aérienne"
+  },
+  {
+    "id": "K00403",
+    "fr": "Rétablissement aérien"
+  },
+  {
+    "id": "K00404",
+    "fr": "Attaque de rétablissement"
+  },
+  {
+    "id": "K00405",
+    "fr": "Ruée aérienne"
+  },
+  {
+    "id": "K00406",
+    "fr": "Ruée aérienne arrière"
+  },
+  {
+    "id": "K00407",
+    "fr": "Ruée aérienne omni"
+  },
+  {
+    "id": "K00408",
+    "fr": "Vol plané"
+  },
+  {
+    "id": "K00409",
+    "fr": "Ruée aérienne libre"
+  },
+  {
+    "id": "K00410",
+    "fr": "Ruée aérienne libre arrière"
+  },
+  {
+    "id": "K00411",
+    "fr": "Multi-glissade aérienne"
+  },
+  {
+    "id": "K00412",
+    "fr": "Multi-glissade aérienne +"
+  },
+  {
+    "id": "K00413",
+    "fr": "Vitesse +"
+  },
+  {
+    "id": "K00414",
+    "fr": "Vitesse ++"
+  },
+  {
+    "id": "K00415",
+    "fr": "Vitesse +++"
+  },
+  {
+    "id": "K00416",
+    "fr": "Saut +"
+  },
+  {
+    "id": "K00417",
+    "fr": "Saut ++"
+  },
+  {
+    "id": "K00418",
+    "fr": "Saut +++"
+  },
+  {
+    "id": "K00419",
+    "fr": "Vol plané +"
+  },
+  {
+    "id": "K00420",
+    "fr": "Vol plané EX +"
+  },
+  {
+    "id": "K00421",
+    "fr": "Sauts multiples +"
+  },
+  {
+    "id": "K00422",
+    "fr": "Sauts multiples ++"
+  },
+  {
+    "id": "K00423",
+    "fr": "Sauts multiples +++"
+  },
+  {
+    "id": "K00424",
+    "fr": "Rétablissement contrôlé"
+  },
+  {
+    "id": "K00425",
+    "fr": "Roulade rapide"
+  },
+  {
+    "id": "K00426",
+    "fr": "Esquive aérienne +"
+  },
+  {
+    "id": "K00427",
+    "fr": "Ruée au sol"
+  },
+  {
+    "id": "K00428",
+    "fr": "Ruée au sol arrière"
+  },
+  {
+    "id": "K00429",
+    "fr": "Ruée au sol omni"
+  },
+  {
+    "id": "K00430",
+    "fr": "Esquive au sol +"
+  },
+  {
+    "id": "K00431",
+    "fr": "Ruée aérienne +"
+  },
+  {
+    "id": "K00432",
+    "fr": "Ruée aérienne libre +"
+  },
+  {
+    "id": "K00433",
+    "fr": "Descente rapide +"
+  },
+  {
+    "id": "K00434",
+    "fr": "Apesanteur"
+  },
+  {
+    "id": "K00435",
+    "fr": "Ruée aérienne omni +"
+  },
+  {
+    "id": "K00436",
+    "fr": "Ruée au sol omni +"
+  },
+  {
+    "id": "K00437",
+    "fr": "Saut mural"
+  },
+  {
+    "id": "K00438",
+    "fr": "Ruée jauge Soutien +"
+  },
+  {
+    "id": "K00439",
+    "fr": "Verrouillage +"
+  },
+  {
+    "id": "K00440",
+    "fr": "Cible permanente"
+  },
+  {
+    "id": "K00441",
+    "fr": "Indicateur de ruée"
+  },
+  {
+    "id": "K00442",
+    "fr": "Verrouillage"
+  },
+  {
+    "id": "K00443",
+    "fr": "Verrouillage EX Core"
+  },
+  {
+    "id": "K00444",
+    "fr": "Verrouillage Soutien"
+  },
+  {
+    "id": "K00445",
+    "fr": "Poursuite auto"
+  },
+  {
+    "id": "K00446",
+    "fr": "Esquive auto"
+  },
+  {
+    "id": "K00447",
+    "fr": "Garde auto"
+  },
+  {
+    "id": "K00448",
+    "fr": "Rétablissement auto"
+  },
+  {
+    "id": "K00449",
+    "fr": "Exploit EX auto"
+  },
+  {
+    "id": "K00450",
+    "fr": "Commande EX auto"
+  },
+  {
+    "id": "K00451",
+    "fr": "Commande EX auto Ω"
+  },
+  {
+    "id": "K00452",
+    "fr": "Défense EX auto"
+  },
+  {
+    "id": "K00453",
+    "fr": "Défense EX auto Ω"
+  },
+  {
+    "id": "K00454",
+    "fr": "Verrouillage Soutien auto"
+  },
+  {
+    "id": "K00455",
+    "fr": "Bonus Mode RPG"
+  },
+  {
+    "id": "K00456",
+    "fr": "Bonus Mode RPG +"
+  },
+  {
+    "id": "K00457",
+    "fr": "Bonus Mode RPG ++"
+  },
+  {
+    "id": "K00458",
+    "fr": "Soutien auto"
+  },
+  {
+    "id": "K00459",
+    "fr": "Esquive +"
+  },
+  {
+    "id": "K00460",
+    "fr": "Garde précise"
+  },
+  {
+    "id": "K00461",
+    "fr": "Saut précis"
+  },
+  {
+    "id": "K00462",
+    "fr": "Alerte II"
+  },
+  {
+    "id": "K00463",
+    "fr": "Alerte III"
+  },
+  {
+    "id": "K00464",
+    "fr": "Concentration"
+  },
+  {
+    "id": "K00465",
+    "fr": "Concentration +"
+  },
+  {
+    "id": "K00466",
+    "fr": "Concentration ++"
+  },
+  {
+    "id": "K00467",
+    "fr": "Dormeur puni"
+  },
+  {
+    "id": "K00468",
+    "fr": "Courbatures"
+  },
+  {
+    "id": "K00469",
+    "fr": "Courbatures +"
+  },
+  {
+    "id": "K00470",
+    "fr": "Bouclier magique"
+  },
+  {
+    "id": "K00471",
+    "fr": "Bouclier physique"
+  },
+  {
+    "id": "K00472",
+    "fr": "Récup Bravoure"
+  },
+  {
+    "id": "K00473",
+    "fr": "Attaque sournoise"
+  },
+  {
+    "id": "K00474",
+    "fr": "Initiative"
+  },
+  {
+    "id": "K00475",
+    "fr": "Critique EX +"
+  },
+  {
+    "id": "K00476",
+    "fr": "Herbe à chat"
+  },
+  {
+    "id": "K00477",
+    "fr": "Riposte"
+  },
+  {
+    "id": "K00478",
+    "fr": "Dos au mur"
+  },
+  {
+    "id": "K00479",
+    "fr": "Âme de joueur"
+  },
+  {
+    "id": "K00480",
+    "fr": "Anti-EX"
+  },
+  {
+    "id": "K00481",
+    "fr": "Annule Contre-attaque"
+  },
+  {
+    "id": "K00482",
+    "fr": "Annule Attaque sournoise"
+  },
+  {
+    "id": "K00483",
+    "fr": "Annule Initiative"
+  },
+  {
+    "id": "K00484",
+    "fr": "Annule Critique EX +"
+  },
+  {
+    "id": "K00485",
+    "fr": "Annule Herbe à chat"
+  },
+  {
+    "id": "K00486",
+    "fr": "Annule Riposte"
+  },
+  {
+    "id": "K00487",
+    "fr": "Annule Dos au mur"
+  },
+  {
+    "id": "K00488",
+    "fr": "Annule Âme de joueur"
+  },
+  {
+    "id": "K00489",
+    "fr": "Annule Anti-EX"
+  },
+  {
+    "id": "K00490",
+    "fr": "EXP en PV"
+  },
+  {
+    "id": "K00491",
+    "fr": "EXP en Bravoure"
+  },
+  {
+    "id": "K00492",
+    "fr": "EXP en Force EX"
+  },
+  {
+    "id": "K00493",
+    "fr": "Rancœur"
+  },
+  {
+    "id": "K00494",
+    "fr": "Anxiété"
+  },
+  {
+    "id": "K00495",
+    "fr": "Fierté fragile"
+  },
+  {
+    "id": "K00496",
+    "fr": "Critique Soutien +"
+  },
+  {
+    "id": "K00497",
+    "fr": "Annule Rancœur"
+  },
+  {
+    "id": "K00498",
+    "fr": "Annule Anxiété"
+  },
+  {
+    "id": "K00499",
+    "fr": "Annule Fierté fragile"
+  }
+]

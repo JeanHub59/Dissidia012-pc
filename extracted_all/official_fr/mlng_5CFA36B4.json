@@ -1,0 +1,176 @@
+{
+  "type": "direct",
+  "hash": "5CFA36B4",
+  "subtables": [
+    {
+      "sub_index": 0,
+      "entries": [
+        {
+          "id": 0,
+          "en": "...Who are you?",
+          "fr": "Qui es-tu ?"
+        },
+        {
+          "id": 1,
+          "en": "Hmph. Just another stray being\nplayed with by the gods.",
+          "fr": "Pff. Rien qu'un autre être égaré,\nun jouet des dieux."
+        },
+        {
+          "id": 2,
+          "en": "No matter.\nChoose the path you wish to take.",
+          "fr": "Peu importe. Choisis la route\nque tu veux suivre !"
+        },
+        {
+          "id": 3,
+          "en": "All paths lead to the same end, anyway.\nYou keep fighting...and die like a dog.",
+          "fr": "Tous les chemins mènent au même endroit.\nTu te bats, puis tu meurs comme un chien."
+        },
+        {
+          "id": 4,
+          "en": "...Not completely incapable. Good.",
+          "fr": "Pas complètement incapable...\nBien."
+        },
+        {
+          "id": 5,
+          "en": "What did you do to end up here?\nHmph. Do you even know where you are?",
+          "fr": "Qu'as-tu fait pour arriver ici ? Pff.\nSais-tu seulement où tu te trouves ?"
+        },
+        {
+          "id": 6,
+          "en": "We are disconnected from where the\ngods fight over the fate of the world.",
+          "fr": "Nous sommes isolés du lieu où les\ndieux se disputent le sort du monde."
+        },
+        {
+          "id": 7,
+          "en": "We are in a hell where broken warriors\nfight empty battles.",
+          "fr": "Nous sommes dans un enfer où des\nguerriers brisés s'affrontent vainement."
+        },
+        {
+          "id": 8,
+          "en": "Those who overcome the trials here are\nsummoned back to the battle of the gods...",
+          "fr": "Ceux qui réussissent ici sont appelés\npour reprendre le combat des dieux..."
+        },
+        {
+          "id": 9,
+          "en": "But going back only means more fighting.\nWhat could be more pointless?",
+          "fr": "Mais y retourner n'implique que plus\nde combats. Quelle absurdité !"
+        },
+        {
+          "id": 10,
+          "en": "We are shackled to endless conflict.\nYou should surrender to your fate.",
+          "fr": "Nous sommes enchaînés à un conflit éternel.\nTu devrais accepter ton sort."
+        },
+        {
+          "id": 11,
+          "en": "...Still not giving in?",
+          "fr": "Tu ne capitules toujours pas ?"
+        },
+        {
+          "id": 12,
+          "en": "I was robbed of everything. My brothers\nin arms, the pride I was to defend...",
+          "fr": "On m'a tout pris. Mes frères d'armes,\nla fierté que je défendais..."
+        },
+        {
+          "id": 13,
+          "en": "You should be the same...wandering this\nwasteland after having lost everything.",
+          "fr": "Tu devrais être dans le même état... Errant \ndans ce lieu désolé après avoir tout perdu."
+        },
+        {
+          "id": 14,
+          "en": "Why have you not lost yourself yet?\nFor what do you keep struggling!?",
+          "fr": "Comment as-tu évité de te perdre ?\nPourquoi continues-tu à lutter ?!"
+        },
+        {
+          "id": 15,
+          "en": "Do you long to return to the battlefield\nof the gods? To keep fighting evermore?",
+          "fr": "As-tu hâte de retourner sur le champ de\nbataille des dieux et de te battre ?"
+        },
+        {
+          "id": 16,
+          "en": "Let me tell you about a hound I knew.",
+          "fr": "Je vais te raconter l'histoire\nd'un chien que j'ai connu."
+        },
+        {
+          "id": 17,
+          "en": "The gods bid the cur to face a certain mage.\nHe fought without hesitation or restraint...",
+          "fr": "Le chien devait affronter un certain mage.\nIl se battit sans hésitation ni retenue..."
+        },
+        {
+          "id": 18,
+          "en": "As the struggle continued, the hound swelled\nwith pride―this was what he had lived for.",
+          "fr": "Pendant la lutte, la fierté du chien grandit...\nIl n'avait vécu que pour cet instant."
+        },
+        {
+          "id": 19,
+          "en": "But to the gods, the hound's pride and the\nfuture it brought meant less than nothing.",
+          "fr": "Mais pour les dieux, la fierté du chien et\nl'avenir qu'il apportait ne valaient rien."
+        },
+        {
+          "id": 20,
+          "en": "The gods filled the world with disorder...\nThen the wyrm sent all life to the Void.",
+          "fr": "Les dieux instaurèrent le désordre. Puis la\nguivre envoya toute forme de vie au Void."
+        },
+        {
+          "id": 21,
+          "en": "The hound was cast aside like a broken toy.\nThus Judge Gabranth was sent to this hell.",
+          "fr": "Le chien fut abandonné tel un jouet cassé\net le juge Gabranth envoyé dans cet enfer."
+        },
+        {
+          "id": 22,
+          "en": "That is what comes of standing against the\ngods. But fight, if you still desire it.",
+          "fr": "C'est ce qui arrive si l'on se dresse contre\nles dieux. Mais bats-toi, si tu y tiens !"
+        },
+        {
+          "id": 23,
+          "en": "...I see you have no hesitation.",
+          "fr": "Je vois que tu n'as aucune hésitation..."
+        },
+        {
+          "id": 24,
+          "en": "You would fight the gods again... The world\nyou left must hold much meaning to you.",
+          "fr": "Tu te battrais encore contre les dieux...\nLe monde que tu as laissé compte pour toi."
+        },
+        {
+          "id": 25,
+          "en": "Hmph. I understand you clearly now.",
+          "fr": "Mmm. Je te comprends très bien à présent."
+        },
+        {
+          "id": 26,
+          "en": "Very well. I am the Judge Magister.",
+          "fr": "Fort bien. Je suis le Haut-Juge."
+        },
+        {
+          "id": 27,
+          "en": "As hell's watchdog, I shall judge whether\nor not your life is worth living!",
+          "fr": "En tant que chien de garde de l'enfer, je vais\njuger si ta vie vaut la peine d'être vécue !"
+        },
+        {
+          "id": 28,
+          "en": "Go. Straight ahead is the exit...or\nrather, the entrance to the battlefield.",
+          "fr": "La sortie est droit devant. Ou plutôt la\nporte menant au champ de bataille..."
+        },
+        {
+          "id": 29,
+          "en": "You know this, and still you would leave?\nThen allow me to give you one last word.",
+          "fr": "Tu pars même en sachant cela ? Alors,\npermets-moi de te dire encore une chose !"
+        },
+        {
+          "id": 30,
+          "en": "What must be defended is inevitably lost.\nYou will know despair and emptiness.",
+          "fr": "Ce qui doit être défendu sera perdu, c'est\nfatal. Tu connaîtras l'angoisse et le vide."
+        },
+        {
+          "id": 31,
+          "en": "But remember, surrender to despair, and\nyou will be no more than a pathetic dog.",
+          "fr": "Le désespoir est un maître que tu ne peux\nrenier. Or seul un chien a besoin d'un maître."
+        },
+        {
+          "id": 32,
+          "en": "Never cast away hope, and live on with\npride. Don't ever become like me.",
+          "fr": "Que seul l'espoir dans ton cœur te guide !\nNe deviens pas un chien battu comme moi !"
+        }
+      ]
+    }
+  ]
+}

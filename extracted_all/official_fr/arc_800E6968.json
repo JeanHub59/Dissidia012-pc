@@ -1,0 +1,76 @@
+{
+  "type": "arc",
+  "hash": "800E6968",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Peace is but a shadow of death,",
+          "fr": "La paix n'est rien d'autre que l'ombre\nde la mort ;"
+        },
+        {
+          "id": 1,
+          "en": "desperate to forget about its painful past.",
+          "fr": "elle a hâte d'oublier son passé douloureux."
+        },
+        {
+          "id": 2,
+          "en": "Though we hope for promising years...",
+          "fr": "Mais nous gardons l'espoir de jours meilleurs,"
+        },
+        {
+          "id": 3,
+          "en": "After shedding a thousand tears,\nyesterday's sorrow constantly nears.",
+          "fr": "après avoir pleuré toutes les larmes de\nnos corps, dans la peine des jours passés."
+        },
+        {
+          "id": 4,
+          "en": "I see that you're just as long-winded as ever.",
+          "fr": "Je vois que tu es toujours aussi bavard."
+        },
+        {
+          "id": 5,
+          "en": "And I see that you never learn.",
+          "fr": "Moi, je vois que tu n'as toujours pas compris."
+        },
+        {
+          "id": 6,
+          "en": "Where will you go after all has been lost?",
+          "fr": "Que pouvais-tu sérieusement faire après\navoir tout perdu ?"
+        },
+        {
+          "id": 7,
+          "en": "A lady has left the future up to me.\nI can't run away with my tail between my legs.",
+          "fr": "Une dame m'a laissé en charge du futur.\nJe ne peux m'en aller piteusement."
+        },
+        {
+          "id": 8,
+          "en": "Maybe you need to\nlearn things the hard way.",
+          "fr": "Peut-être as-tu besoin d'apprendre les\nchoses à la dure."
+        },
+        {
+          "id": 9,
+          "en": "Yeah. Let the curtains rise.",
+          "fr": "Oui. Laissons le rideau se lever."
+        },
+        {
+          "id": 10,
+          "en": "In this world, only the fittest survive.",
+          "fr": "Dans ce bas monde, seuls les plus forts\nsurvivent."
+        },
+        {
+          "id": 11,
+          "en": "Resign yourself to vanish...",
+          "fr": "Accepte le fait que tu vas disparaître..."
+        },
+        {
+          "id": 12,
+          "en": "into the mellifluous twilight that awaits!",
+          "fr": "dans le gracieux crépuscule qui nous attend !"
+        }
+      ]
+    }
+  ]
+}

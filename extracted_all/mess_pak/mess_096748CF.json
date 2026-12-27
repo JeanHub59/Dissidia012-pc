@@ -1,0 +1,6258 @@
+{
+  "hash": "0x096748CF",
+  "type": "mess",
+  "subtable_count": 10,
+  "total_strings": 1238,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 161,
+      "entries": [
+        {
+          "id": 0,
+          "en": "<U+001E>、Calendar",
+          "fr": "<U+001E>、Calendrier"
+        },
+        {
+          "id": 1,
+          "en": "<U+001E>␁<U+001E>━Set",
+          "fr": "<U+001E>␁<U+001E>━Équiper"
+        },
+        {
+          "id": 2,
+          "en": "<U+001E>ⴁEquipment",
+          "fr": "<U+001E>ⴁÉquipement"
+        },
+        {
+          "id": 3,
+          "en": "<U+001E>ⰁSummons",
+          "fr": "<U+001E>ⰁInvocations"
+        },
+        {
+          "id": 4,
+          "en": "<U+001E>、Command chart",
+          "fr": "<U+001E>、Liste des commandes"
+        },
+        {
+          "id": 5,
+          "en": "<U+001E>⸁Sort",
+          "fr": "<U+001E>⸁Trier"
+        },
+        {
+          "id": 6,
+          "en": "<U+001E>老Enable",
+          "fr": "<U+001E>老Activer"
+        },
+        {
+          "id": 7,
+          "en": "<U+001E>老Disable",
+          "fr": "<U+001E>老Désactiver"
+        },
+        {
+          "id": 8,
+          "en": "<U+001E>ⴁAccessories",
+          "fr": "<U+001E>ⴁAccessoires"
+        },
+        {
+          "id": 9,
+          "en": "<U+001E>ⰁAbilities",
+          "fr": "<U+001E>ⰁCompétences"
+        },
+        {
+          "id": 10,
+          "en": "<U+001E>、Characters",
+          "fr": "<U+001E>、Personnages"
+        },
+        {
+          "id": 11,
+          "en": "<U+001E>、Details",
+          "fr": "<U+001E>、Détails"
+        },
+        {
+          "id": 12,
+          "en": "<U+001E>ⴁSummons",
+          "fr": "<U+001E>ⴁInvocations"
+        },
+        {
+          "id": 13,
+          "en": "<U+001E>ⰁEquipment",
+          "fr": "<U+001E>ⰁÉquipement"
+        },
+        {
+          "id": 14,
+          "en": "<U+001E>ⴁAbilities",
+          "fr": "<U+001E>ⴁCompétences"
+        },
+        {
+          "id": 15,
+          "en": "<U+001E>ⰁAccessories",
+          "fr": "<U+001E>ⰁAccessoires"
+        },
+        {
+          "id": 16,
+          "en": "<U+001E>ⴁChange Play Plan",
+          "fr": "<U+001E>ⴁPlan de jeu"
+        },
+        {
+          "id": 17,
+          "en": "<U+001E>、Mognet",
+          "fr": "<U+001E>、Mog-Poste"
+        },
+        {
+          "id": 18,
+          "en": "<U+001E>⸁Look",
+          "fr": "<U+001E>⸁Tenue"
+        },
+        {
+          "id": 19,
+          "en": "<U+001E>脁Back",
+          "fr": "<U+001E>脁Retour"
+        },
+        {
+          "id": 20,
+          "en": "<U+001E>老Set order",
+          "fr": "<U+001E>老Définir l'ordre"
+        },
+        {
+          "id": 21,
+          "en": "<U+001E>、Confirm",
+          "fr": "<U+001E>、Confirmer"
+        },
+        {
+          "id": 22,
+          "en": "<U+001E>老Close",
+          "fr": "<U+001E>老Fermer"
+        },
+        {
+          "id": 23,
+          "en": "<U+001E>ⰁBattle tips",
+          "fr": "<U+001E>ⰁAstuces de combat"
+        },
+        {
+          "id": 24,
+          "en": "<U+001E>老Next",
+          "fr": "<U+001E>老Suivant"
+        },
+        {
+          "id": 25,
+          "en": "<U+001E>老Close",
+          "fr": "<U+001E>老Fermer"
+        },
+        {
+          "id": 26,
+          "en": "<U+001E>脁Close",
+          "fr": "<U+001E>脁Fermer"
+        },
+        {
+          "id": 27,
+          "en": "Equip",
+          "fr": "Équiper"
+        },
+        {
+          "id": 28,
+          "en": "Unequip",
+          "fr": "Retirer"
+        },
+        {
+          "id": 29,
+          "en": "Remove All",
+          "fr": "Tout retirer"
+        },
+        {
+          "id": 30,
+          "en": "Optimize",
+          "fr": "Optimiser"
+        },
+        {
+          "id": 31,
+          "en": "AP (descending)",
+          "fr": "PC (décroissant)"
+        },
+        {
+          "id": 32,
+          "en": "AP (ascending)",
+          "fr": "PC (croissant)"
+        },
+        {
+          "id": 33,
+          "en": "Equipped",
+          "fr": "Équipé"
+        },
+        {
+          "id": 34,
+          "en": "Default",
+          "fr": "Par défaut"
+        },
+        {
+          "id": 35,
+          "en": "Rank (descending)",
+          "fr": "Rang (décroissant)"
+        },
+        {
+          "id": 36,
+          "en": "Rank (ascending)",
+          "fr": "Rang (croissant)"
+        },
+        {
+          "id": 37,
+          "en": "Basic",
+          "fr": "Base"
+        },
+        {
+          "id": 38,
+          "en": "Booster",
+          "fr": "Boost"
+        },
+        {
+          "id": 39,
+          "en": "Special",
+          "fr": "Spécial"
+        },
+        {
+          "id": 40,
+          "en": "Trade",
+          "fr": "Échange"
+        },
+        {
+          "id": 41,
+          "en": "Equip Level (descending)",
+          "fr": "Niv. requis (décroissant)"
+        },
+        {
+          "id": 42,
+          "en": "Equip Level (ascending)",
+          "fr": "Niv. requis (croissant)"
+        },
+        {
+          "id": 43,
+          "en": "Stats (descending)",
+          "fr": "Attributs (décroissant)"
+        },
+        {
+          "id": 44,
+          "en": "Stats (ascending)",
+          "fr": "Attributs (croissant)"
+        },
+        {
+          "id": 45,
+          "en": "Category",
+          "fr": "Catégorie"
+        },
+        {
+          "id": 46,
+          "en": "Disable all currently enabled abilities?",
+          "fr": "Désactiver toutes les compétences actives ?"
+        },
+        {
+          "id": 47,
+          "en": "Return abilities to their default arrangement?",
+          "fr": "Rétablir la configuration par défaut des compétences ?"
+        },
+        {
+          "id": 48,
+          "en": "Remove all currently equipped accessories?",
+          "fr": "Retirer tous les accessoires équipés ?"
+        },
+        {
+          "id": 49,
+          "en": "Remove all equipment?",
+          "fr": "Retirer tout l'équipement ?"
+        },
+        {
+          "id": 50,
+          "en": "Optimize equipment?",
+          "fr": "Optimiser l'équipement ?"
+        },
+        {
+          "id": 51,
+          "en": "/",
+          "fr": ""
+        },
+        {
+          "id": 52,
+          "en": "Offensive Abilities",
+          "fr": "Compétences offensives"
+        },
+        {
+          "id": 53,
+          "en": "<U+001E>⼁Bravery Attacks",
+          "fr": "<U+001E>⼁Attaques de bravoure"
+        },
+        {
+          "id": 54,
+          "en": "<U+001E>、HP Attacks",
+          "fr": "<U+001E>、Attaques PV"
+        },
+        {
+          "id": 55,
+          "en": "Basic Abilities",
+          "fr": "Compétences de base"
+        },
+        {
+          "id": 56,
+          "en": "Actions",
+          "fr": "Actions"
+        },
+        {
+          "id": 57,
+          "en": "Support",
+          "fr": "Soutien"
+        },
+        {
+          "id": 58,
+          "en": "Extra",
+          "fr": "Extra"
+        },
+        {
+          "id": 59,
+          "en": "Default",
+          "fr": "Par défaut"
+        },
+        {
+          "id": 60,
+          "en": "List",
+          "fr": "Liste"
+        },
+        {
+          "id": 61,
+          "en": "<U+0011>UBranching from <U+0013><U+0011>d",
+          "fr": "<U+0011>UDérivé de <U+0013><U+0011>d"
+        },
+        {
+          "id": 63,
+          "en": "AP",
+          "fr": "PC"
+        },
+        {
+          "id": 64,
+          "en": "Disable",
+          "fr": "Désactiver"
+        },
+        {
+          "id": 65,
+          "en": "<U+001E>⼁",
+          "fr": ""
+        },
+        {
+          "id": 66,
+          "en": "<U+001E>、",
+          "fr": ""
+        },
+        {
+          "id": 79,
+          "en": "Dark Knight",
+          "fr": "Chevalier noir"
+        },
+        {
+          "id": 80,
+          "en": "Paladin",
+          "fr": "Paladin"
+        },
+        {
+          "id": 81,
+          "en": "Normal",
+          "fr": "Normal"
+        },
+        {
+          "id": 82,
+          "en": "EX Mode",
+          "fr": "Mode EX"
+        },
+        {
+          "id": 83,
+          "en": "<U+FF08>",
+          "fr": ""
+        },
+        {
+          "id": 84,
+          "en": "<U+FF09>",
+          "fr": ""
+        },
+        {
+          "id": 85,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 86,
+          "en": "-",
+          "fr": ""
+        },
+        {
+          "id": 87,
+          "en": "Equip Level",
+          "fr": "Niv. requis"
+        },
+        {
+          "id": 88,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 89,
+          "en": "Ⅰ",
+          "fr": ""
+        },
+        {
+          "id": 90,
+          "en": "Ⅱ",
+          "fr": ""
+        },
+        {
+          "id": 91,
+          "en": "Ⅲ",
+          "fr": ""
+        },
+        {
+          "id": 92,
+          "en": "Ⅳ",
+          "fr": ""
+        },
+        {
+          "id": 93,
+          "en": "Ⅴ",
+          "fr": ""
+        },
+        {
+          "id": 94,
+          "en": "Ⅵ",
+          "fr": ""
+        },
+        {
+          "id": 95,
+          "en": "Ⅶ",
+          "fr": ""
+        },
+        {
+          "id": 96,
+          "en": "Ⅷ",
+          "fr": ""
+        },
+        {
+          "id": 97,
+          "en": "Ⅸ",
+          "fr": ""
+        },
+        {
+          "id": 98,
+          "en": "Ⅹ",
+          "fr": ""
+        },
+        {
+          "id": 99,
+          "en": "<U+0011>PSword<U+0011>d",
+          "fr": "<U+0011>PÉpée<U+0011>d"
+        },
+        {
+          "id": 100,
+          "en": "<U+0011>PDagger<U+0011>d",
+          "fr": "<U+0011>PDague<U+0011>d"
+        },
+        {
+          "id": 101,
+          "en": "<U+0011>PGreatsword<U+0011>d",
+          "fr": "<U+0011>PÉpée longue<U+0011>d"
+        },
+        {
+          "id": 102,
+          "en": "<U+0011>PKatana<U+0011>d",
+          "fr": "<U+0011>PKatana<U+0011>d"
+        },
+        {
+          "id": 103,
+          "en": "<U+0011>PSpear<U+0011>d",
+          "fr": "<U+0011>PLance<U+0011>d"
+        },
+        {
+          "id": 104,
+          "en": "<U+0011>PAxe<U+0011>d",
+          "fr": "<U+0011>PHache<U+0011>d"
+        },
+        {
+          "id": 105,
+          "en": "<U+0011>PRod<U+0011>d",
+          "fr": "<U+0011>PSceptre<U+0011>d"
+        },
+        {
+          "id": 106,
+          "en": "<U+0011>PStaff<U+0011>d",
+          "fr": "<U+0011>PBâton<U+0011>d"
+        },
+        {
+          "id": 107,
+          "en": "<U+0011>PThrown<U+0011>d",
+          "fr": "<U+0011>PArme de jet<U+0011>d"
+        },
+        {
+          "id": 108,
+          "en": "<U+0011>PGrappling<U+0011>d",
+          "fr": "<U+0011>PGriffes / Poings<U+0011>d"
+        },
+        {
+          "id": 109,
+          "en": "<U+0011>PInstrument<U+0011>d",
+          "fr": "<U+0011>PInstrument<U+0011>d"
+        },
+        {
+          "id": 110,
+          "en": "<U+0011>PParrying<U+0011>d",
+          "fr": "<U+0011>PArme de parade<U+0011>d"
+        },
+        {
+          "id": 111,
+          "en": "<U+0011>PShield<U+0011>d",
+          "fr": "<U+0011>PBouclier<U+0011>d"
+        },
+        {
+          "id": 112,
+          "en": "<U+0011>PBangle<U+0011>d",
+          "fr": "<U+0011>PBracelet<U+0011>d"
+        },
+        {
+          "id": 113,
+          "en": "<U+0011>PGauntlet<U+0011>d",
+          "fr": "<U+0011>PGantelet<U+0011>d"
+        },
+        {
+          "id": 114,
+          "en": "<U+0011>PHat<U+0011>d",
+          "fr": "<U+0011>PChapeau<U+0011>d"
+        },
+        {
+          "id": 115,
+          "en": "<U+0011>PHairpin<U+0011>d",
+          "fr": "<U+0011>PBarrette<U+0011>d"
+        },
+        {
+          "id": 116,
+          "en": "<U+0011>PHelm<U+0011>d",
+          "fr": "<U+0011>PCasque<U+0011>d"
+        },
+        {
+          "id": 117,
+          "en": "<U+0011>PClothing<U+0011>d",
+          "fr": "<U+0011>PVêtement<U+0011>d"
+        },
+        {
+          "id": 118,
+          "en": "<U+0011>PRobe<U+0011>d",
+          "fr": "<U+0011>PRobe<U+0011>d"
+        },
+        {
+          "id": 119,
+          "en": "<U+0011>PLight Armor<U+0011>d",
+          "fr": "<U+0011>PArmure légère<U+0011>d"
+        },
+        {
+          "id": 120,
+          "en": "<U+0011>PHeavy Armor<U+0011>d",
+          "fr": "<U+0011>PArmure lourde<U+0011>d"
+        },
+        {
+          "id": 121,
+          "en": "<U+0011>PExclusive<U+0011>d",
+          "fr": "<U+0011>PExclusif<U+0011>d"
+        },
+        {
+          "id": 122,
+          "en": "<U+0011>PSpecial<U+0011>d",
+          "fr": "<U+0011>PSpécial<U+0011>d"
+        },
+        {
+          "id": 123,
+          "en": "<U+0011>PMachine<U+0011>d",
+          "fr": "<U+0011>PMachine<U+0011>d"
+        },
+        {
+          "id": 124,
+          "en": "<U+0011>PRibbon<U+0011>d",
+          "fr": "<U+0011>PRuban<U+0011>d"
+        },
+        {
+          "id": 125,
+          "en": "Can be equipped by:",
+          "fr": "Équipable par :"
+        },
+        {
+          "id": 126,
+          "en": "HP",
+          "fr": "PV"
+        },
+        {
+          "id": 127,
+          "en": "CP",
+          "fr": "CP"
+        },
+        {
+          "id": 128,
+          "en": "BRV",
+          "fr": "BRV"
+        },
+        {
+          "id": 129,
+          "en": "ATK",
+          "fr": "ATQ"
+        },
+        {
+          "id": 130,
+          "en": "DEF",
+          "fr": "DÉF"
+        },
+        {
+          "id": 131,
+          "en": "LUK",
+          "fr": "CHA"
+        },
+        {
+          "id": 132,
+          "en": "x",
+          "fr": "x"
+        },
+        {
+          "id": 133,
+          "en": "Can't Equip",
+          "fr": "Équipement impossible"
+        },
+        {
+          "id": 134,
+          "en": "→",
+          "fr": ""
+        },
+        {
+          "id": 135,
+          "en": "Maximum <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nyou may equip: <U+0013>",
+          "fr": "Maximum de <U+0010>Ɓ<U+FF01><U+0013><U+001B>\néquipables : <U+0013>"
+        },
+        {
+          "id": 136,
+          "en": "Maximum <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nyou may equip: <U+0013>",
+          "fr": "Maximum de <U+0010>Ɓ<U+FF01><U+0013><U+001B>\néquipables : <U+0013>"
+        },
+        {
+          "id": 137,
+          "en": "You only have\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> x <U+0013>",
+          "fr": "Vous n'avez que\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> x <U+0013>"
+        },
+        {
+          "id": 138,
+          "en": "C",
+          "fr": "C"
+        },
+        {
+          "id": 139,
+          "en": "Set reserves",
+          "fr": "Gérer la réserve"
+        },
+        {
+          "id": 140,
+          "en": "Clear reserves",
+          "fr": "Vider la réserve"
+        },
+        {
+          "id": 141,
+          "en": "Select an order for your Summonstones.",
+          "fr": "Choisissez l'ordre de vos Chimérites."
+        },
+        {
+          "id": 142,
+          "en": "Is this the order you want?",
+          "fr": "Cet ordre vous convient-il ?"
+        },
+        {
+          "id": 143,
+          "en": "Will you change this order?",
+          "fr": "Voulez-vous modifier cet ordre ?"
+        },
+        {
+          "id": 144,
+          "en": "The current Summonstone order will be\ndiscarded. Proceed without reserves?",
+          "fr": "L'ordre actuel des Chimérites sera\nannulé. Continuer sans réserve ?"
+        },
+        {
+          "id": 145,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 146,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 147,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 148,
+          "en": "<U+0019> cannot be enabled\nat the same time as <U+0019>.\n<U+0019> was removed.",
+          "fr": "<U+0019> ne peut pas être activé\nen même temps que <U+0019>.\n<U+0019> a été retiré."
+        },
+        {
+          "id": 149,
+          "en": "This affects your CP and cannot be removed.\nPlease adjust your enabled abilities.",
+          "fr": "Cela affecte vos PC et ne peut être retiré.\nVeuillez ajuster vos compétences actives."
+        },
+        {
+          "id": 154,
+          "en": "A currently equipped accessory affects your CP &\ncannot be removed. Please adjust your abilities.",
+          "fr": "Un accessoire équipé affecte vos PC et ne\npeut être retiré. Ajustez vos compétences."
+        },
+        {
+          "id": 159,
+          "en": "You don't have any HP attacks enabled.\nPlease enable at least one HP attack in each set.",
+          "fr": "Aucune attaque PV n'est activée.\nActivez au moins une attaque PV par jeu."
+        },
+        {
+          "id": 160,
+          "en": "You cannot enable any more abilities.",
+          "fr": "Vous ne pouvez plus activer de compétences."
+        },
+        {
+          "id": 161,
+          "en": "This affects your CP and cannot be exchanged.\nPlease adjust your enabled abilities.",
+          "fr": "Cela affecte vos PC et ne peut être échangé.\nVeuillez ajuster vos compétences actives."
+        },
+        {
+          "id": 162,
+          "en": "<U+001E>Ⰱ<U+001E>ⴁChange Character",
+          "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger de perso"
+        },
+        {
+          "id": 163,
+          "en": "<U+0011>PGun<U+0011>d",
+          "fr": "<U+0011>PArbalète / Fusil<U+0011>d"
+        },
+        {
+          "id": 164,
+          "en": "<U+0011>PPole<U+0011>d",
+          "fr": "<U+0011>PBâton de combat<U+0011>d"
+        },
+        {
+          "id": 165,
+          "en": "<U+0011>PLarge Shield<U+0011>d",
+          "fr": "<U+0011>PGrand bouclier<U+0011>d"
+        },
+        {
+          "id": 166,
+          "en": "<U+0011>PHeadband<U+0011>d",
+          "fr": "<U+0011>PBandeau<U+0011>d"
+        },
+        {
+          "id": 167,
+          "en": "<U+0011>PChestplate<U+0011>d",
+          "fr": "<U+0011>PPlastron<U+0011>d"
+        },
+        {
+          "id": 168,
+          "en": "Commando",
+          "fr": "Attaquant"
+        },
+        {
+          "id": 169,
+          "en": "Ravager",
+          "fr": "Ravageur"
+        },
+        {
+          "id": 170,
+          "en": "Medic",
+          "fr": "Soigneur"
+        },
+        {
+          "id": 171,
+          "en": "Change Assist",
+          "fr": "Changer soutien"
+        },
+        {
+          "id": 172,
+          "en": "Remove Assist",
+          "fr": "Retirer soutien"
+        },
+        {
+          "id": 173,
+          "en": "<U+001E>、Default Level",
+          "fr": "<U+001E>、Niveau par défaut"
+        },
+        {
+          "id": 174,
+          "en": "<U+001E>老Confirm",
+          "fr": "<U+001E>老Confirmer"
+        },
+        {
+          "id": 175,
+          "en": "<U+001E>脁Back",
+          "fr": "<U+001E>脁Retour"
+        },
+        {
+          "id": 176,
+          "en": "Change level settings.",
+          "fr": "Modifier les réglages de niveau."
+        },
+        {
+          "id": 177,
+          "en": "Change Lv",
+          "fr": "Changer Niv."
+        },
+        {
+          "id": 178,
+          "en": "Optimize equipment after level adjustment?",
+          "fr": "Optimiser l'équipement après le changement de niveau ?"
+        },
+        {
+          "id": 179,
+          "en": "<U+001E>、Edit Party",
+          "fr": "<U+001E>、Équipe"
+        },
+        {
+          "id": 180,
+          "en": "Can only equip one ability\nbranching from <U+0019>.\n<U+0019> has been removed.",
+          "fr": "Une seule compétence dérivée\nde <U+0019> peut être équipée.\n<U+0019> a été retiré."
+        },
+        {
+          "id": 181,
+          "en": "Disabled",
+          "fr": "Désactivé"
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "count": 218,
+      "entries": [
+        {
+          "id": 0,
+          "en": "<U+001E>老Close",
+          "fr": "<U+001E>老Fermer"
+        },
+        {
+          "id": 1,
+          "en": "<U+001E>老Next",
+          "fr": "<U+001E>老Suivant"
+        },
+        {
+          "id": 2,
+          "en": "<U+001E>脁Cancel wireless",
+          "fr": "<U+001E>脁Annuler sans-fil"
+        },
+        {
+          "id": 3,
+          "en": "<U+001E>脁Back",
+          "fr": "<U+001E>脁Retour"
+        },
+        {
+          "id": 4,
+          "en": "<U+001E>老Confirm",
+          "fr": "<U+001E>老Confirmer"
+        },
+        {
+          "id": 5,
+          "en": "<U+001E>、Card Info",
+          "fr": "<U+001E>、Infos carte"
+        },
+        {
+          "id": 6,
+          "en": "<U+001E>␁<U+001E>━Artifacts",
+          "fr": "<U+001E>␁<U+001E>━Artefacts"
+        },
+        {
+          "id": 7,
+          "en": "<U+001E>⸁Customization",
+          "fr": "<U+001E>⸁Personnalisation"
+        },
+        {
+          "id": 8,
+          "en": "<U+001E>脁Cancel battle",
+          "fr": "<U+001E>脁Annuler combat"
+        },
+        {
+          "id": 9,
+          "en": "<U+001E>⸁Sell",
+          "fr": "<U+001E>⸁Vendre"
+        },
+        {
+          "id": 10,
+          "en": "<U+001E>、Characters",
+          "fr": "<U+001E>、Personnages"
+        },
+        {
+          "id": 11,
+          "en": "<U+001E>␁<U+001E>━Lobby",
+          "fr": "<U+001E>␁<U+001E>━Salon"
+        },
+        {
+          "id": 12,
+          "en": "<U+001E>、Info",
+          "fr": "<U+001E>、Infos"
+        },
+        {
+          "id": 13,
+          "en": "<U+001E>⸁Display offline cards",
+          "fr": "<U+001E>⸁Afficher cartes hors-ligne"
+        },
+        {
+          "id": 14,
+          "en": "<U+001E>⸁Hide offline cards",
+          "fr": "<U+001E>⸁Masquer cartes hors-ligne"
+        },
+        {
+          "id": 15,
+          "en": "Cornelia",
+          "fr": "Cornélia"
+        },
+        {
+          "id": 16,
+          "en": "Fynn",
+          "fr": "Fynn"
+        },
+        {
+          "id": 17,
+          "en": "Palamecia",
+          "fr": "Palamecia"
+        },
+        {
+          "id": 18,
+          "en": "Sasune",
+          "fr": "Sasune"
+        },
+        {
+          "id": 19,
+          "en": "Baron",
+          "fr": "Baron"
+        },
+        {
+          "id": 20,
+          "en": "Tycoon",
+          "fr": "Tycoon"
+        },
+        {
+          "id": 21,
+          "en": "Bal",
+          "fr": "Bal"
+        },
+        {
+          "id": 22,
+          "en": "Figaro",
+          "fr": "Figaro"
+        },
+        {
+          "id": 23,
+          "en": "Midgar",
+          "fr": "Midgar"
+        },
+        {
+          "id": 24,
+          "en": "Balamb",
+          "fr": "Balamb"
+        },
+        {
+          "id": 25,
+          "en": "Galbadia",
+          "fr": "Galbadia"
+        },
+        {
+          "id": 26,
+          "en": "Esthar",
+          "fr": "Esthar"
+        },
+        {
+          "id": 27,
+          "en": "Alexandria",
+          "fr": "Alexandrie"
+        },
+        {
+          "id": 28,
+          "en": "Lindblum",
+          "fr": "Lindblum"
+        },
+        {
+          "id": 29,
+          "en": "Besaid",
+          "fr": "Besaid"
+        },
+        {
+          "id": 30,
+          "en": "Zanarkand",
+          "fr": "Zanarkand"
+        },
+        {
+          "id": 31,
+          "en": "Offline",
+          "fr": "Hors-ligne"
+        },
+        {
+          "id": 32,
+          "en": "For customized characters",
+          "fr": "Pour personnages personnalisés"
+        },
+        {
+          "id": 33,
+          "en": "For preset characters",
+          "fr": "Pour personnages prédéfinis"
+        },
+        {
+          "id": 34,
+          "en": "Lobbies for characters you've worked hard to make your own.",
+          "fr": "Salons pour vos personnages personnalisés avec soin."
+        },
+        {
+          "id": 35,
+          "en": "Lobbies for preset characters.",
+          "fr": "Salons pour personnages prédéfinis."
+        },
+        {
+          "id": 36,
+          "en": "You'll receive the Friend Cards of players in the same room",
+          "fr": "Vous recevrez les Cartes Ami des joueurs présents dans le salon."
+        },
+        {
+          "id": 37,
+          "en": "Connecting to lobby...",
+          "fr": "Connexion au salon..."
+        },
+        {
+          "id": 38,
+          "en": "Challenging <U+0013>\nto an online match!",
+          "fr": "Vous défiez <U+0013>\nen match en ligne !"
+        },
+        {
+          "id": 39,
+          "en": "<U+0010>ā<U+FF81><U+0013><U+001B> wants to battle!\nWill you accept the challenge?",
+          "fr": "<U+0010>ā<U+FF81><U+0013><U+001B> veut combattre !\nAccepter le défi ?"
+        },
+        {
+          "id": 40,
+          "en": "The challenge was canceled.",
+          "fr": "Le défi a été annulé."
+        },
+        {
+          "id": 41,
+          "en": "Preparing for online battle...",
+          "fr": "Préparation du combat en ligne..."
+        },
+        {
+          "id": 42,
+          "en": "Closing connection...",
+          "fr": "Fermeture de la connexion..."
+        },
+        {
+          "id": 43,
+          "en": "Wireless battle was canceled.",
+          "fr": "Le combat sans-fil a été annulé."
+        },
+        {
+          "id": 44,
+          "en": "<U+0013>",
+          "fr": ""
+        },
+        {
+          "id": 45,
+          "en": "<U+0013>",
+          "fr": ""
+        },
+        {
+          "id": 46,
+          "en": "Date Gained:",
+          "fr": "Date d'obtention :"
+        },
+        {
+          "id": 47,
+          "en": "Last Changed:",
+          "fr": "Dernière modif. :"
+        },
+        {
+          "id": 48,
+          "en": "Online Record:",
+          "fr": "Palmarès en ligne :"
+        },
+        {
+          "id": 49,
+          "en": "Battle Request [1-on-1]",
+          "fr": "Demande de duel [1 contre 1]"
+        },
+        {
+          "id": 50,
+          "en": "Ghost Battle [1-on-1]",
+          "fr": "Combat Fantôme [1 contre 1]"
+        },
+        {
+          "id": 51,
+          "en": "Lock Card Data",
+          "fr": "Verrouiller la carte"
+        },
+        {
+          "id": 52,
+          "en": "Unlock Card Data",
+          "fr": "Déverrouiller la carte"
+        },
+        {
+          "id": 53,
+          "en": "Delete",
+          "fr": "Supprimer"
+        },
+        {
+          "id": 54,
+          "en": "Received Friend Card",
+          "fr": "Carte Ami reçue"
+        },
+        {
+          "id": 55,
+          "en": "You've been challenged to an online match!",
+          "fr": "On vous défie en match en ligne !"
+        },
+        {
+          "id": 56,
+          "en": "The match was canceled.",
+          "fr": "Le match a été annulé."
+        },
+        {
+          "id": 57,
+          "en": "Received <U+0010>膁<U+FF01><U+0013><U+001B> gil!",
+          "fr": "<U+0010>膁<U+FF01><U+0013><U+001B> gils reçus !"
+        },
+        {
+          "id": 58,
+          "en": "Received <U+0010>脁<U+FF81><U+0013><U+001B> PP!",
+          "fr": "<U+0010>脁<U+FF81><U+0013><U+001B> PP reçus !"
+        },
+        {
+          "id": 59,
+          "en": "Received ghost battle results and <U+0010>膁<U+FF01>friend reward<U+001B>!",
+          "fr": "Résultats du combat Fantôme et <U+0010>膁<U+FF01>récompense d'ami<U+001B> reçus !"
+        },
+        {
+          "id": 60,
+          "en": "Your ghost record: <U+0010>膁<U+FF01><U+0013><U+001B> Wins  <U+0010>Ɓ<U+FF01><U+0013><U+001B> Losses!",
+          "fr": "Votre bilan Fantôme : <U+0010>膁<U+FF01><U+0013><U+001B> victoires <U+0010>Ɓ<U+FF01><U+0013><U+001B> défaites !"
+        },
+        {
+          "id": 61,
+          "en": "Disconnect wireless and return to the Start Menu?",
+          "fr": "Couper le sans-fil et revenir au menu Start ?"
+        },
+        {
+          "id": 62,
+          "en": "Delete this Friend Card?",
+          "fr": "Supprimer cette Carte Ami ?"
+        },
+        {
+          "id": 63,
+          "en": "You can't save any more Friend Cards!",
+          "fr": "Vous ne pouvez plus enregistrer de Cartes Ami !"
+        },
+        {
+          "id": 64,
+          "en": "Welcome to the <U+0010>膁<U+FF01><U+0013><U+001B> lobby.",
+          "fr": "Bienvenue dans le salon <U+0010>膁<U+FF01><U+0013><U+001B>."
+        },
+        {
+          "id": 65,
+          "en": "By putting your system into Sleep Mode, you can\nexchange your quests and Friend Card with people\nyou pass. You can receive up to 16 players' data.\nYou may send your data to as many people as you like.",
+          "fr": "En mettant votre console en veille, vous pouvez\néchanger vos quêtes et Cartes Ami avec les joueurs\ncroisés (jusqu'à 16 joueurs reçus).\nVous pouvez envoyer vos données à volonté."
+        },
+        {
+          "id": 66,
+          "en": "While in sleep mode, the screen will go blank.\nThe system sometimes briefly exits sleep mode,\nsuch as during card exchange. When you wish\nto start playing again, turn off sleep mode.",
+          "fr": "En mode veille, l'écran devient noir.\nLa console sort brièvement de veille lors d'un\néchange de cartes. Pour reprendre la partie,\ndésactivez le mode veille."
+        },
+        {
+          "id": 67,
+          "en": "Begin player exchange?",
+          "fr": "Lancer l'échange entre joueurs ?"
+        },
+        {
+          "id": 68,
+          "en": "Searching for players to exchange with...\nWhen your system is in sleep mode,\nresume gameplay with the power/hold switch.",
+          "fr": "Recherche de joueurs pour l'échange...\nLorsque la console est en veille,\nreprenez le jeu avec l'interrupteur Power/Hold."
+        },
+        {
+          "id": 69,
+          "en": "Searching for players to exchange with...\nCancel wireless with <U+001E>脁\nReceiving data from <U+0010>Ɓ<U+FF01><U+0013> players<U+001B>...",
+          "fr": "Recherche de joueurs pour l'échange...\nAnnuler le sans-fil avec <U+001E>脁\nRéception des données de <U+0010>Ɓ<U+FF01><U+0013> joueurs<U+001B>..."
+        },
+        {
+          "id": 70,
+          "en": "Player found!\nExchanging data...",
+          "fr": "Joueur trouvé !\nÉchange des données en cours..."
+        },
+        {
+          "id": 71,
+          "en": "No data has been received.\nContinue data transfer?",
+          "fr": "Aucune donnée reçue.\nPoursuivre le transfert ?"
+        },
+        {
+          "id": 72,
+          "en": "Data received: <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nContinue data transfer?",
+          "fr": "Données reçues : <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nPoursuivre le transfert ?"
+        },
+        {
+          "id": 73,
+          "en": "<U+0010>膁<U+FF01>SSS<U+001B>",
+          "fr": "<U+0010>膁<U+FF01>SSS<U+001B>"
+        },
+        {
+          "id": 74,
+          "en": "SS",
+          "fr": "SS"
+        },
+        {
+          "id": 75,
+          "en": "S",
+          "fr": "S"
+        },
+        {
+          "id": 76,
+          "en": "A",
+          "fr": "A"
+        },
+        {
+          "id": 77,
+          "en": "B",
+          "fr": "B"
+        },
+        {
+          "id": 78,
+          "en": "C",
+          "fr": "C"
+        },
+        {
+          "id": 79,
+          "en": "D",
+          "fr": "D"
+        },
+        {
+          "id": 80,
+          "en": "E",
+          "fr": "E"
+        },
+        {
+          "id": 81,
+          "en": "F",
+          "fr": "F"
+        },
+        {
+          "id": 82,
+          "en": "G",
+          "fr": "G"
+        },
+        {
+          "id": 83,
+          "en": "H",
+          "fr": "H"
+        },
+        {
+          "id": 84,
+          "en": "Vicious",
+          "fr": "Féroce"
+        },
+        {
+          "id": 85,
+          "en": "Tactician",
+          "fr": "Tacticien"
+        },
+        {
+          "id": 86,
+          "en": "Valiant",
+          "fr": "Vaillant"
+        },
+        {
+          "id": 87,
+          "en": "Cautious",
+          "fr": "Prudent"
+        },
+        {
+          "id": 88,
+          "en": "Survivor",
+          "fr": "Survivant"
+        },
+        {
+          "id": 89,
+          "en": "Calm",
+          "fr": "Calme"
+        },
+        {
+          "id": 90,
+          "en": "<U+0013> gil",
+          "fr": "<U+0013> gils"
+        },
+        {
+          "id": 91,
+          "en": "<U+0013> PP",
+          "fr": "<U+0013> PP"
+        },
+        {
+          "id": 92,
+          "en": "<U+001A>",
+          "fr": ""
+        },
+        {
+          "id": 93,
+          "en": "<U+0010>脁<U+FF81>Total Friend Rewards:<U+001B>",
+          "fr": "<U+0010>脁<U+FF81>Total récompenses d'ami :<U+001B>"
+        },
+        {
+          "id": 94,
+          "en": "　<U+0010>膁<U+FF01><U+0013><U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 95,
+          "en": "<U+0010>脁<U+FF81>Receive gil and PP for<U+001B>",
+          "fr": "<U+0010>脁<U+FF81>Gagnez des gils et des PP en<U+001B>"
+        },
+        {
+          "id": 96,
+          "en": "<U+0010>脁<U+FF81>fighting a<U+001B> <U+0010>膁<U+FF01>ghost battle<U+001B><U+0010>脁<U+FF81>.<U+001B>",
+          "fr": "<U+0010>脁<U+FF81>livrant un<U+001B> <U+0010>膁<U+FF01>combat Fantôme<U+001B><U+0010>脁<U+FF81>.<U+001B>"
+        },
+        {
+          "id": 97,
+          "en": "WHI",
+          "fr": "BLA"
+        },
+        {
+          "id": 98,
+          "en": "SKY",
+          "fr": "CIE"
+        },
+        {
+          "id": 99,
+          "en": "BLU",
+          "fr": "BLE"
+        },
+        {
+          "id": 100,
+          "en": "PUR",
+          "fr": "VIO"
+        },
+        {
+          "id": 101,
+          "en": "GRE",
+          "fr": "VER"
+        },
+        {
+          "id": 102,
+          "en": "YEL",
+          "fr": "JAU"
+        },
+        {
+          "id": 103,
+          "en": "ORG",
+          "fr": "ORA"
+        },
+        {
+          "id": 104,
+          "en": "RED",
+          "fr": "ROU"
+        },
+        {
+          "id": 105,
+          "en": "/",
+          "fr": ""
+        },
+        {
+          "id": 106,
+          "en": "Edit message",
+          "fr": "Éditer le message"
+        },
+        {
+          "id": 107,
+          "en": "Set A",
+          "fr": "Jeu A"
+        },
+        {
+          "id": 108,
+          "en": "Set B",
+          "fr": "Jeu B"
+        },
+        {
+          "id": 109,
+          "en": "Set C",
+          "fr": "Jeu C"
+        },
+        {
+          "id": 110,
+          "en": "Select a player icon.",
+          "fr": "Choisissez une icône de joueur."
+        },
+        {
+          "id": 111,
+          "en": "Edit the message displayed on your Friend Card.",
+          "fr": "Modifiez le message affiché sur votre Carte Ami."
+        },
+        {
+          "id": 112,
+          "en": "Configure a solitary or party ghost character.",
+          "fr": "Configurez un combattant fantôme seul ou en équipe."
+        },
+        {
+          "id": 114,
+          "en": "Edit message.",
+          "fr": "Éditer le message."
+        },
+        {
+          "id": 115,
+          "en": "Password accepted.",
+          "fr": "Mot de passe accepté."
+        },
+        {
+          "id": 116,
+          "en": "Your card is now <U+0010>膁<U+FF01>special<U+001B>.",
+          "fr": "Votre carte est désormais <U+0010>膁<U+FF01>spéciale<U+001B>."
+        },
+        {
+          "id": 117,
+          "en": "Your card is no longer <U+0010>膁<U+FF01>special<U+001B>.",
+          "fr": "Votre carte n'est plus <U+0010>膁<U+FF01>spéciale<U+001B>."
+        },
+        {
+          "id": 118,
+          "en": "Received <U+0010>膁<U+FF01>player icon<U+001B>!",
+          "fr": "<U+0010>膁<U+FF01>Icône de joueur<U+001B> reçue !"
+        },
+        {
+          "id": 119,
+          "en": "Obtained <U+0010>膁<U+FF01><U+0018><U+001B>!",
+          "fr": "<U+0010>膁<U+FF01><U+0018><U+001B> obtenu !"
+        },
+        {
+          "id": 120,
+          "en": "Obtained <U+0010>膁<U+FF01><U+001A><U+001B>!",
+          "fr": "<U+0010>膁<U+FF01><U+001A><U+001B> obtenu !"
+        },
+        {
+          "id": 121,
+          "en": "Received Friend Card!",
+          "fr": "Carte Ami reçue !"
+        },
+        {
+          "id": 122,
+          "en": "Name the artifact.",
+          "fr": "Nommez l'artefact."
+        },
+        {
+          "id": 123,
+          "en": "<U+0018>'s use has changed!",
+          "fr": "L'effet de <U+0018> a changé !"
+        },
+        {
+          "id": 124,
+          "en": "This artifact can now be equipped!",
+          "fr": "Cet artefact peut désormais être équipé !"
+        },
+        {
+          "id": 125,
+          "en": "Selling price: <U+0013> gil\nWill you sell this item?",
+          "fr": "Prix de vente : <U+0013> gils\nVendre cet objet ?"
+        },
+        {
+          "id": 126,
+          "en": "Selling price: <U+0013> gil\nThis item is currently equipped.\nWill you sell it anyway?",
+          "fr": "Prix de vente : <U+0013> gils\nCet objet est actuellement équipé.\nLe vendre quand même ?"
+        },
+        {
+          "id": 127,
+          "en": "<U+001E>␁<U+001E>━Watch match",
+          "fr": "<U+001E>␁<U+001E>━Regarder le match"
+        },
+        {
+          "id": 128,
+          "en": "Either create a room and wait for other players\nto join, or search for an existing room.",
+          "fr": "Créez une salle et attendez d'autres joueurs,\nou recherchez une salle existante."
+        },
+        {
+          "id": 129,
+          "en": "Create Room (Custom)",
+          "fr": "Créer une salle (Perso)"
+        },
+        {
+          "id": 130,
+          "en": "Create Room (Preset)",
+          "fr": "Créer une salle (Prédéfini)"
+        },
+        {
+          "id": 131,
+          "en": "Search for a Room",
+          "fr": "Rechercher une salle"
+        },
+        {
+          "id": 132,
+          "en": "Rooms for characters you've worked hard to make.",
+          "fr": "Salles pour vos personnages personnalisés."
+        },
+        {
+          "id": 133,
+          "en": "Rooms where preset options for a character are used.",
+          "fr": "Salles utilisant des personnages prédéfinis."
+        },
+        {
+          "id": 134,
+          "en": "Search for rooms created by other players.",
+          "fr": "Rechercher des salles créées par d'autres joueurs."
+        },
+        {
+          "id": 135,
+          "en": "Please select a level setting.",
+          "fr": "Veuillez choisir un réglage de niveau."
+        },
+        {
+          "id": 136,
+          "en": "Lv 100",
+          "fr": "Niv. 100"
+        },
+        {
+          "id": 137,
+          "en": "Lv 50",
+          "fr": "Niv. 50"
+        },
+        {
+          "id": 138,
+          "en": "Lv 20",
+          "fr": "Niv. 20"
+        },
+        {
+          "id": 139,
+          "en": "Customize",
+          "fr": "Personnaliser"
+        },
+        {
+          "id": 140,
+          "en": "Connecting...",
+          "fr": "Connexion..."
+        },
+        {
+          "id": 141,
+          "en": "Creating room...",
+          "fr": "Création de la salle..."
+        },
+        {
+          "id": 142,
+          "en": "Searching for a room...",
+          "fr": "Recherche d'une salle..."
+        },
+        {
+          "id": 143,
+          "en": "Start Group Battle.",
+          "fr": "Lancer le combat d'équipe."
+        },
+        {
+          "id": 144,
+          "en": "Searching for members...",
+          "fr": "Recherche de membres..."
+        },
+        {
+          "id": 145,
+          "en": "Party A",
+          "fr": "Équipe A"
+        },
+        {
+          "id": 146,
+          "en": "Party B",
+          "fr": "Équipe B"
+        },
+        {
+          "id": 147,
+          "en": "<U+0010>Ɓ<U+FF01>Cannot start match. Add members to both parties.<U+001B>",
+          "fr": "<U+0010>Ɓ<U+FF01>Impossible de lancer. Ajoutez des membres aux deux équipes.<U+001B>"
+        },
+        {
+          "id": 148,
+          "en": "Please select a battle format.",
+          "fr": "Veuillez choisir un format de combat."
+        },
+        {
+          "id": 149,
+          "en": "Tournament",
+          "fr": "Tournoi"
+        },
+        {
+          "id": 150,
+          "en": "Round-Robin (3 Rounds)",
+          "fr": "Duel tournant (3 manches)"
+        },
+        {
+          "id": 151,
+          "en": "Round-Robin (5 Rounds)",
+          "fr": "Duel tournant (5 manches)"
+        },
+        {
+          "id": 152,
+          "en": "Battles occur in a tournament format. The\nteam to defeat the opponent's captain wins.",
+          "fr": "Combats en format tournoi. L'équipe qui\nvainc le capitaine adverse l'emporte."
+        },
+        {
+          "id": 153,
+          "en": "3 rounds of 1-on-1 battles.\nThe team with a higher win total wins.",
+          "fr": "3 manches de duels en 1 contre 1.\nL'équipe avec le plus de victoires gagne."
+        },
+        {
+          "id": 154,
+          "en": "5 rounds of 1-on-1 battles.\nThe team with a higher win total wins.",
+          "fr": "5 manches de duels en 1 contre 1.\nL'équipe avec le plus de victoires gagne."
+        },
+        {
+          "id": 155,
+          "en": "Set D",
+          "fr": "Jeu D"
+        },
+        {
+          "id": 156,
+          "en": "Set E",
+          "fr": "Jeu E"
+        },
+        {
+          "id": 157,
+          "en": "Send Friend Card",
+          "fr": "Envoyer Carte Ami"
+        },
+        {
+          "id": 158,
+          "en": "Send Original Quest",
+          "fr": "Envoyer Quête originale"
+        },
+        {
+          "id": 159,
+          "en": "Import a Friend Card",
+          "fr": "Importer une Carte Ami"
+        },
+        {
+          "id": 160,
+          "en": "Receive Friend Cards or Quests while sending your Friend Card data.",
+          "fr": "Recevez des Cartes Ami ou Quêtes tout en envoyant votre Carte Ami."
+        },
+        {
+          "id": 161,
+          "en": "Receive Friend Cards or Quests while sending your Original Quest.",
+          "fr": "Recevez des Cartes Ami ou Quêtes tout en envoyant votre Quête originale."
+        },
+        {
+          "id": 162,
+          "en": "Import and save Friend Card data.",
+          "fr": "Importer et sauvegarder les données d'une Carte Ami."
+        },
+        {
+          "id": 163,
+          "en": "<U+0010>ā<U+FF81>Battle Format [Custom: <U+0013>]<U+001B>\nAccept challenge and begin online match?",
+          "fr": "<U+0010>ā<U+FF81>Format de combat [Perso : <U+0013>]<U+001B>\nAccepter le défi et lancer le match ?"
+        },
+        {
+          "id": 164,
+          "en": "<U+0010>ā<U+FF81>Battle Format [Preset <U+0013>: <U+0013>]<U+001B>\nAccept challenge and begin online match?",
+          "fr": "<U+0010>ā<U+FF81>Format de combat [Prédéfini <U+0013> : <U+0013>]<U+001B>\nAccepter le défi et lancer le match ?"
+        },
+        {
+          "id": 165,
+          "en": "Battle Request [Party]",
+          "fr": "Demande de duel [Équipe]"
+        },
+        {
+          "id": 166,
+          "en": "Export",
+          "fr": "Exporter"
+        },
+        {
+          "id": 167,
+          "en": "Rules On",
+          "fr": "Règles oui"
+        },
+        {
+          "id": 168,
+          "en": "Rules Off",
+          "fr": "Règles non"
+        },
+        {
+          "id": 169,
+          "en": "Ghost",
+          "fr": "Fantôme"
+        },
+        {
+          "id": 170,
+          "en": "<U+001E>ⴁJob Bonus Settings",
+          "fr": "<U+001E>ⴁBonus de job"
+        },
+        {
+          "id": 171,
+          "en": "Currently viewing <U+0013>'s Friend Card.",
+          "fr": "Vous consultez la Carte Ami de <U+0013>."
+        },
+        {
+          "id": 172,
+          "en": "Beginning Group Battle with following members.",
+          "fr": "Lancement du combat d'équipe avec ces membres."
+        },
+        {
+          "id": 173,
+          "en": "Confirm members and begin Group Battle?",
+          "fr": "Confirmer les membres et lancer le combat d'équipe ?"
+        },
+        {
+          "id": 174,
+          "en": "Not enough players to begin\nGroup Battle.",
+          "fr": "Pas assez de joueurs pour lancer\nle combat d'équipe."
+        },
+        {
+          "id": 175,
+          "en": "Cancel searching for members and\ndisconnect from wireless?",
+          "fr": "Annuler la recherche de membres et\ncouper le sans-fil ?"
+        },
+        {
+          "id": 176,
+          "en": "Host",
+          "fr": "Hôte"
+        },
+        {
+          "id": 177,
+          "en": "Battle Format",
+          "fr": "Format de combat"
+        },
+        {
+          "id": 178,
+          "en": "Enter",
+          "fr": "Entrer"
+        },
+        {
+          "id": 179,
+          "en": "Searching for a room...",
+          "fr": "Recherche d'une salle..."
+        },
+        {
+          "id": 180,
+          "en": "Press <U+001E>老 to request entry to this room.",
+          "fr": "Pressez <U+001E>老 pour demander l'accès à cette salle."
+        },
+        {
+          "id": 181,
+          "en": "<U+0010>Ɓ<U+FF01>Capacity has been met. Cannot enter this room.<U+001B>",
+          "fr": "<U+0010>Ɓ<U+FF01>Capacité maximale atteinte. Entrée impossible.<U+001B>"
+        },
+        {
+          "id": 182,
+          "en": "Entered <U+0013>'s room.\nPlease wait while the members are finalized.",
+          "fr": "Vous avez rejoint la salle de <U+0013>.\nVeuillez patienter pendant la formation des équipes."
+        },
+        {
+          "id": 183,
+          "en": "<U+0013> is selecting a battle format.\nPlease wait a while.",
+          "fr": "<U+0013> choisit un format de combat.\nVeuillez patienter un instant."
+        },
+        {
+          "id": 184,
+          "en": "Watching: <U+0013>",
+          "fr": "Spectateur : <U+0013>"
+        },
+        {
+          "id": 185,
+          "en": "Select a party to join.",
+          "fr": "Choisissez une équipe à rejoindre."
+        },
+        {
+          "id": 186,
+          "en": "Please wait while a member completes\ntheir selections.",
+          "fr": "Veuillez patienter pendant qu'un membre\ntermine sa sélection."
+        },
+        {
+          "id": 187,
+          "en": "All settings have been completed.\nMatch will begin when the timer reaches 0.",
+          "fr": "Tous les réglages sont prêts.\nLe match débutera à la fin du compte à rebours."
+        },
+        {
+          "id": 188,
+          "en": "Disconnect from wireless and return to room\ncreation/search screen?\n<U+0010>Ɓ<U+FF01>Disconnecting will cause all other\nplayers to disconnect as well!<U+001B>",
+          "fr": "Couper le sans-fil et revenir à l'écran\nde création/recherche de salle ?\n<U+0010>Ɓ<U+FF01>Tous les autres joueurs seront également\ndéconnectés !<U+001B>"
+        },
+        {
+          "id": 189,
+          "en": "A character has not been set. Each player\nmust have a character set to a slot.",
+          "fr": "Personnage non défini. Chaque joueur\ndoit avoir un personnage attribué."
+        },
+        {
+          "id": 190,
+          "en": "Please configure the battle options.",
+          "fr": "Veuillez configurer les options de combat."
+        },
+        {
+          "id": 191,
+          "en": "There is an open character slot.\nPlease fill all open slots.",
+          "fr": "Un emplacement de personnage est vide.\nVeuillez remplir tous les emplacements."
+        },
+        {
+          "id": 192,
+          "en": "Create Room",
+          "fr": "Créer une salle"
+        },
+        {
+          "id": 193,
+          "en": "Room Search",
+          "fr": "Rechercher une salle"
+        },
+        {
+          "id": 194,
+          "en": "Party Select",
+          "fr": "Choix de l'équipe"
+        },
+        {
+          "id": 195,
+          "en": "<U+001E>脁Cancel",
+          "fr": "<U+001E>脁Annuler"
+        },
+        {
+          "id": 196,
+          "en": "A member has disconnected. Cancelling\nGroup Battle and closing room...",
+          "fr": "Un membre s'est déconnecté. Annulation\ndu combat d'équipe et fermeture de la salle..."
+        },
+        {
+          "id": 197,
+          "en": "Disconnect wireless and return to the lobby?",
+          "fr": "Couper le sans-fil et revenir au salon ?"
+        },
+        {
+          "id": 198,
+          "en": "Cannot begin match as there is an open\ncharacter slot. Please fill in character\nslots in order.",
+          "fr": "Impossible de lancer le match : un emplacement\nest vide. Veuillez remplir les emplacements\ndans l'ordre."
+        },
+        {
+          "id": 199,
+          "en": "Save this original quest?",
+          "fr": "Sauvegarder cette quête originale ?"
+        },
+        {
+          "id": 200,
+          "en": "Quit player exchange?\n<U+0010>ā<U+FF81>*Unsaved Original Quest data will be lost.<U+001B>",
+          "fr": "Quitter l'échange entre joueurs ?\n<U+0010>ā<U+FF81>*Les quêtes originales non sauvées seront perdues.<U+001B>"
+        },
+        {
+          "id": 201,
+          "en": "<U+001E>脁Close",
+          "fr": "<U+001E>脁Fermer"
+        },
+        {
+          "id": 202,
+          "en": "Received Original Quest",
+          "fr": "Quête originale reçue"
+        },
+        {
+          "id": 203,
+          "en": "Configure original rule settings.",
+          "fr": "Configurer vos règles personnalisées."
+        },
+        {
+          "id": 204,
+          "en": "Select the character that represents your ghost player.",
+          "fr": "Choisissez le personnage représentant votre joueur fantôme."
+        },
+        {
+          "id": 205,
+          "en": "Select a set to be used.",
+          "fr": "Choisissez un jeu à utiliser."
+        },
+        {
+          "id": 206,
+          "en": "Select an equipment set for your ghost player.",
+          "fr": "Choisissez un jeu d'équipement pour votre joueur fantôme."
+        },
+        {
+          "id": 207,
+          "en": "Configure the displayed member's set.",
+          "fr": "Configurer le jeu du membre affiché."
+        },
+        {
+          "id": 208,
+          "en": "<U+001E>、Export",
+          "fr": "<U+001E>、Exporter"
+        },
+        {
+          "id": 209,
+          "en": "<U+001E>老Save",
+          "fr": "<U+001E>老Sauvegarder"
+        },
+        {
+          "id": 210,
+          "en": "Lv 20",
+          "fr": "Niv. 20"
+        },
+        {
+          "id": 211,
+          "en": "Lv 50",
+          "fr": "Niv. 50"
+        },
+        {
+          "id": 212,
+          "en": "1-on-1",
+          "fr": "1 contre 1"
+        },
+        {
+          "id": 213,
+          "en": "Party",
+          "fr": "Équipe"
+        },
+        {
+          "id": 214,
+          "en": "Lv 100",
+          "fr": "Niv. 100"
+        },
+        {
+          "id": 215,
+          "en": "Ghost Battle [Party]",
+          "fr": "Combat Fantôme [Équipe]"
+        },
+        {
+          "id": 216,
+          "en": "桔獩椠⁳湡漠晦捩慩⁬畱獥⹴䤠ੴ慣湮瑯戠⁥硥档湡敧⹤",
+          "fr": ""
+        },
+        {
+          "id": 217,
+          "en": "<U+001E>␁<U+001E>━View Cards",
+          "fr": "<U+001E>␁<U+001E>━Voir les cartes"
+        },
+        {
+          "id": 218,
+          "en": "Room has been deleted due to a connection error.",
+          "fr": "La salle a été supprimée suite à une erreur de connexion."
+        }
+      ]
+    },
+    {
+      "sub_index": 2,
+      "count": 413,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Warrior",
+          "fr": "Guerrier"
+        },
+        {
+          "id": 1,
+          "en": "Thief",
+          "fr": "Voleur"
+        },
+        {
+          "id": 2,
+          "en": "Monk",
+          "fr": "Moine"
+        },
+        {
+          "id": 3,
+          "en": "Red Mage",
+          "fr": "Mage rouge"
+        },
+        {
+          "id": 4,
+          "en": "White Mage",
+          "fr": "Mage blanc"
+        },
+        {
+          "id": 5,
+          "en": "Black Mage",
+          "fr": "Mage noir"
+        },
+        {
+          "id": 6,
+          "en": "Knight",
+          "fr": "Chevalier"
+        },
+        {
+          "id": 7,
+          "en": "Ninja",
+          "fr": "Ninja"
+        },
+        {
+          "id": 8,
+          "en": "Master",
+          "fr": "Maître"
+        },
+        {
+          "id": 9,
+          "en": "Red Wizard",
+          "fr": "Sorcier rouge"
+        },
+        {
+          "id": 10,
+          "en": "White Wizard",
+          "fr": "Sorcier blanc"
+        },
+        {
+          "id": 11,
+          "en": "Black Wizard",
+          "fr": "Sorcier noir"
+        },
+        {
+          "id": 12,
+          "en": "Matoya",
+          "fr": "Matoya"
+        },
+        {
+          "id": 13,
+          "en": "Goblin",
+          "fr": "Gobelin"
+        },
+        {
+          "id": 14,
+          "en": "Sahagin",
+          "fr": "Sahuagin"
+        },
+        {
+          "id": 15,
+          "en": "Astos",
+          "fr": "Astos"
+        },
+        {
+          "id": 16,
+          "en": "Ochu",
+          "fr": "Otyugh"
+        },
+        {
+          "id": 17,
+          "en": "Mindflayer",
+          "fr": "Flagelleur mental"
+        },
+        {
+          "id": 18,
+          "en": "Evil Eye",
+          "fr": "Œil maléfique"
+        },
+        {
+          "id": 19,
+          "en": "Death Machine",
+          "fr": "Machine mortelle"
+        },
+        {
+          "id": 20,
+          "en": "Garland",
+          "fr": "Garland"
+        },
+        {
+          "id": 21,
+          "en": "Lich",
+          "fr": "Liche"
+        },
+        {
+          "id": 22,
+          "en": "Marilith",
+          "fr": "Malyris"
+        },
+        {
+          "id": 23,
+          "en": "Kraken",
+          "fr": "Kraken"
+        },
+        {
+          "id": 24,
+          "en": "Tiamat",
+          "fr": "Tiamat"
+        },
+        {
+          "id": 25,
+          "en": "Chaos",
+          "fr": "Chaos"
+        },
+        {
+          "id": 26,
+          "en": "Firion / Battle",
+          "fr": "Firion / Combat"
+        },
+        {
+          "id": 27,
+          "en": "Maria / Battle",
+          "fr": "Maria / Combat"
+        },
+        {
+          "id": 28,
+          "en": "Guy / Battle",
+          "fr": "Guy / Combat"
+        },
+        {
+          "id": 29,
+          "en": "Leon / Battle",
+          "fr": "Léon / Combat"
+        },
+        {
+          "id": 30,
+          "en": "Minwu / Battle",
+          "fr": "Minwu / Combat"
+        },
+        {
+          "id": 31,
+          "en": "Josef / Battle",
+          "fr": "Josef / Combat"
+        },
+        {
+          "id": 32,
+          "en": "Gordon / Battle",
+          "fr": "Gordon / Combat"
+        },
+        {
+          "id": 33,
+          "en": "Leila / Battle",
+          "fr": "Leila / Combat"
+        },
+        {
+          "id": 34,
+          "en": "Richard / Battle",
+          "fr": "Richard / Combat"
+        },
+        {
+          "id": 35,
+          "en": "Firion",
+          "fr": "Firion"
+        },
+        {
+          "id": 36,
+          "en": "Maria",
+          "fr": "Maria"
+        },
+        {
+          "id": 37,
+          "en": "Guy",
+          "fr": "Guy"
+        },
+        {
+          "id": 38,
+          "en": "Leon",
+          "fr": "Léon"
+        },
+        {
+          "id": 39,
+          "en": "Minwu",
+          "fr": "Minwu"
+        },
+        {
+          "id": 40,
+          "en": "Josef",
+          "fr": "Josef"
+        },
+        {
+          "id": 41,
+          "en": "Gordon",
+          "fr": "Gordon"
+        },
+        {
+          "id": 42,
+          "en": "Leila",
+          "fr": "Leila"
+        },
+        {
+          "id": 43,
+          "en": "Richard",
+          "fr": "Richard"
+        },
+        {
+          "id": 44,
+          "en": "Bomb",
+          "fr": "Bombo"
+        },
+        {
+          "id": 45,
+          "en": "Malboro",
+          "fr": "Morbol"
+        },
+        {
+          "id": 46,
+          "en": "Iron Giant",
+          "fr": "Géant de fer"
+        },
+        {
+          "id": 47,
+          "en": "Adamantoise",
+          "fr": "Adamankhélone"
+        },
+        {
+          "id": 48,
+          "en": "Coeurl",
+          "fr": "Coeurl"
+        },
+        {
+          "id": 49,
+          "en": "Astaroth",
+          "fr": "Astaroth"
+        },
+        {
+          "id": 50,
+          "en": "Beelzebub",
+          "fr": "Belzébuth"
+        },
+        {
+          "id": 51,
+          "en": "Borghen",
+          "fr": "Borghen"
+        },
+        {
+          "id": 52,
+          "en": "Queen Lamia",
+          "fr": "Reine Lamia"
+        },
+        {
+          "id": 53,
+          "en": "Behemoth",
+          "fr": "Béhémoth"
+        },
+        {
+          "id": 54,
+          "en": "The Emperor",
+          "fr": "L'Empereur"
+        },
+        {
+          "id": 55,
+          "en": "The Emperor",
+          "fr": "L'Empereur"
+        },
+        {
+          "id": 56,
+          "en": "Onion Knight",
+          "fr": "Chevalier Oignon"
+        },
+        {
+          "id": 57,
+          "en": "Warrior",
+          "fr": "Guerrier"
+        },
+        {
+          "id": 58,
+          "en": "Monk",
+          "fr": "Moine"
+        },
+        {
+          "id": 59,
+          "en": "White Mage",
+          "fr": "Mage blanc"
+        },
+        {
+          "id": 60,
+          "en": "Black Mage",
+          "fr": "Mage noir"
+        },
+        {
+          "id": 61,
+          "en": "Red Mage",
+          "fr": "Mage rouge"
+        },
+        {
+          "id": 62,
+          "en": "Ranger",
+          "fr": "Chasseur"
+        },
+        {
+          "id": 63,
+          "en": "Knight",
+          "fr": "Chevalier"
+        },
+        {
+          "id": 64,
+          "en": "Thief",
+          "fr": "Voleur"
+        },
+        {
+          "id": 65,
+          "en": "Scholar",
+          "fr": "Érudit"
+        },
+        {
+          "id": 66,
+          "en": "Geomancer",
+          "fr": "Géomancien"
+        },
+        {
+          "id": 67,
+          "en": "Dragoon",
+          "fr": "Chevalier dragon"
+        },
+        {
+          "id": 68,
+          "en": "Viking",
+          "fr": "Viking"
+        },
+        {
+          "id": 69,
+          "en": "Black Belt",
+          "fr": "Karatéka"
+        },
+        {
+          "id": 70,
+          "en": "Dark Knight",
+          "fr": "Chevalier noir"
+        },
+        {
+          "id": 71,
+          "en": "Illusionist",
+          "fr": "Illusionniste"
+        },
+        {
+          "id": 72,
+          "en": "Bard",
+          "fr": "Barde"
+        },
+        {
+          "id": 73,
+          "en": "Magus",
+          "fr": "Magus"
+        },
+        {
+          "id": 74,
+          "en": "Devout",
+          "fr": "Dévot"
+        },
+        {
+          "id": 75,
+          "en": "Summoner",
+          "fr": "Invocateur"
+        },
+        {
+          "id": 76,
+          "en": "Sage",
+          "fr": "Sage"
+        },
+        {
+          "id": 77,
+          "en": "Ninja",
+          "fr": "Ninja"
+        },
+        {
+          "id": 78,
+          "en": "Nepto Dragon",
+          "fr": "Dragon Nepto"
+        },
+        {
+          "id": 79,
+          "en": "Hein",
+          "fr": "Hein"
+        },
+        {
+          "id": 80,
+          "en": "Garuda",
+          "fr": "Garuda"
+        },
+        {
+          "id": 81,
+          "en": "Goldor",
+          "fr": "Goldor"
+        },
+        {
+          "id": 82,
+          "en": "Kunoichi",
+          "fr": "Kunoichi"
+        },
+        {
+          "id": 83,
+          "en": "Xande",
+          "fr": "Xande"
+        },
+        {
+          "id": 84,
+          "en": "Ahriman",
+          "fr": "Ahriman"
+        },
+        {
+          "id": 85,
+          "en": "Cloud of Darkness",
+          "fr": "Nuage des Ténèbres"
+        },
+        {
+          "id": 86,
+          "en": "Cecil (Dark Knight)/ Battle",
+          "fr": "Cécil (Chevalier noir) / Combat"
+        },
+        {
+          "id": 87,
+          "en": "Cecil (Paladin)/ Battle",
+          "fr": "Cécil (Paladin) / Combat"
+        },
+        {
+          "id": 88,
+          "en": "Kain / Battle",
+          "fr": "Kaïn / Combat"
+        },
+        {
+          "id": 89,
+          "en": "Rydia (Child) / Battle",
+          "fr": "Rydia (enfant) / Combat"
+        },
+        {
+          "id": 90,
+          "en": "Edward / Battle",
+          "fr": "Edward / Combat"
+        },
+        {
+          "id": 91,
+          "en": "Rosa / Battle",
+          "fr": "Rosa / Combat"
+        },
+        {
+          "id": 92,
+          "en": "Palom / Battle",
+          "fr": "Palom / Combat"
+        },
+        {
+          "id": 93,
+          "en": "Porom / Battle",
+          "fr": "Porom / Combat"
+        },
+        {
+          "id": 94,
+          "en": "Tellah / Battle",
+          "fr": "Tellah / Combat"
+        },
+        {
+          "id": 95,
+          "en": "Yang / Battle",
+          "fr": "Yang / Combat"
+        },
+        {
+          "id": 96,
+          "en": "Cid / Battle",
+          "fr": "Cid / Combat"
+        },
+        {
+          "id": 97,
+          "en": "Rydia / Battle",
+          "fr": "Rydia / Combat"
+        },
+        {
+          "id": 98,
+          "en": "Edge / Battle",
+          "fr": "Edge / Combat"
+        },
+        {
+          "id": 99,
+          "en": "Fusoya / Battle",
+          "fr": "Fusoya / Combat"
+        },
+        {
+          "id": 100,
+          "en": "Fusoya (KO)",
+          "fr": "Fusoya (K.O.)"
+        },
+        {
+          "id": 101,
+          "en": "Golbez / Battle",
+          "fr": "Golbez / Combat"
+        },
+        {
+          "id": 102,
+          "en": "Golbez's Hand",
+          "fr": "Main de Golbez"
+        },
+        {
+          "id": 103,
+          "en": "Cecil (Dark Knight)",
+          "fr": "Cécil (Chevalier noir)"
+        },
+        {
+          "id": 104,
+          "en": "Cecil",
+          "fr": "Cécil"
+        },
+        {
+          "id": 105,
+          "en": "Kain",
+          "fr": "Kaïn"
+        },
+        {
+          "id": 106,
+          "en": "Rydia (Child)",
+          "fr": "Rydia (enfant)"
+        },
+        {
+          "id": 107,
+          "en": "Edward",
+          "fr": "Edward"
+        },
+        {
+          "id": 108,
+          "en": "Rosa",
+          "fr": "Rosa"
+        },
+        {
+          "id": 109,
+          "en": "Palom",
+          "fr": "Palom"
+        },
+        {
+          "id": 110,
+          "en": "Porom",
+          "fr": "Porom"
+        },
+        {
+          "id": 111,
+          "en": "Tellah",
+          "fr": "Tellah"
+        },
+        {
+          "id": 112,
+          "en": "Yang",
+          "fr": "Yang"
+        },
+        {
+          "id": 113,
+          "en": "Cid",
+          "fr": "Cid"
+        },
+        {
+          "id": 114,
+          "en": "Rydia",
+          "fr": "Rydia"
+        },
+        {
+          "id": 115,
+          "en": "Edge",
+          "fr": "Edge"
+        },
+        {
+          "id": 116,
+          "en": "Fusoya",
+          "fr": "Fusoya"
+        },
+        {
+          "id": 117,
+          "en": "Namingway",
+          "fr": "Nommeway"
+        },
+        {
+          "id": 118,
+          "en": "Pig",
+          "fr": "Porcelet"
+        },
+        {
+          "id": 119,
+          "en": "Toad",
+          "fr": "Crapaud"
+        },
+        {
+          "id": 120,
+          "en": "Mini",
+          "fr": "Mini"
+        },
+        {
+          "id": 121,
+          "en": "Mist Dragon",
+          "fr": "Dragon brume"
+        },
+        {
+          "id": 122,
+          "en": "Antlion",
+          "fr": "Fourmilion"
+        },
+        {
+          "id": 123,
+          "en": "Mom Bomb",
+          "fr": "Mère Bombo"
+        },
+        {
+          "id": 124,
+          "en": "Magus Sisters",
+          "fr": "Sœurs Magus"
+        },
+        {
+          "id": 125,
+          "en": "Calcabrina",
+          "fr": "Calcabrina"
+        },
+        {
+          "id": 126,
+          "en": "Dr. Lugae",
+          "fr": "Dr Lugae"
+        },
+        {
+          "id": 127,
+          "en": "Demon Wall",
+          "fr": "Mur démoniaque"
+        },
+        {
+          "id": 128,
+          "en": "Scarmiglione",
+          "fr": "Scarmiglione"
+        },
+        {
+          "id": 129,
+          "en": "Cagnazzo",
+          "fr": "Cagnazzo"
+        },
+        {
+          "id": 130,
+          "en": "Barbariccia",
+          "fr": "Barbariccia"
+        },
+        {
+          "id": 131,
+          "en": "Rubicante",
+          "fr": "Rubicante"
+        },
+        {
+          "id": 132,
+          "en": "Golbez",
+          "fr": "Golbez"
+        },
+        {
+          "id": 133,
+          "en": "CPU",
+          "fr": "Processeur"
+        },
+        {
+          "id": 134,
+          "en": "Deathmask",
+          "fr": "Masque mortuaire"
+        },
+        {
+          "id": 135,
+          "en": "Zemus's Breath",
+          "fr": "Souffle de Zémus"
+        },
+        {
+          "id": 136,
+          "en": "Flan Princess",
+          "fr": "Princesse Flan"
+        },
+        {
+          "id": 137,
+          "en": "White Dragon",
+          "fr": "Dragon blanc"
+        },
+        {
+          "id": 138,
+          "en": "Zemus",
+          "fr": "Zémus"
+        },
+        {
+          "id": 139,
+          "en": "Zeromus",
+          "fr": "Zéromus"
+        },
+        {
+          "id": 140,
+          "en": "Zeromus",
+          "fr": "Zéromus"
+        },
+        {
+          "id": 141,
+          "en": "Bartz / Freelancer",
+          "fr": "Bartz / Free-lance"
+        },
+        {
+          "id": 142,
+          "en": "Lenna / Freelancer",
+          "fr": "Lenna / Free-lance"
+        },
+        {
+          "id": 143,
+          "en": "Galuf / Freelancer",
+          "fr": "Galuf / Free-lance"
+        },
+        {
+          "id": 144,
+          "en": "Faris / Freelancer",
+          "fr": "Faris / Free-lance"
+        },
+        {
+          "id": 145,
+          "en": "Krile / Freelancer",
+          "fr": "Krile / Free-lance"
+        },
+        {
+          "id": 146,
+          "en": "Bartz / Knight",
+          "fr": "Bartz / Chevalier"
+        },
+        {
+          "id": 147,
+          "en": "Lenna / Monk",
+          "fr": "Lenna / Moine"
+        },
+        {
+          "id": 148,
+          "en": "Galuf / Thief",
+          "fr": "Galuf / Voleur"
+        },
+        {
+          "id": 149,
+          "en": "Krile / Dragoon",
+          "fr": "Krile / Chevalier dragon"
+        },
+        {
+          "id": 150,
+          "en": "Faris / Ninja",
+          "fr": "Faris / Ninja"
+        },
+        {
+          "id": 151,
+          "en": "Galuf / Samurai",
+          "fr": "Galuf / Samouraï"
+        },
+        {
+          "id": 152,
+          "en": "Krile / Berserker",
+          "fr": "Krile / Berserker"
+        },
+        {
+          "id": 153,
+          "en": "Lenna / Ranger",
+          "fr": "Lenna / Chasseur"
+        },
+        {
+          "id": 154,
+          "en": "Faris / Mystic Knight",
+          "fr": "Faris / Lame-mage"
+        },
+        {
+          "id": 155,
+          "en": "Krile / White Mage",
+          "fr": "Krile / Mage blanc"
+        },
+        {
+          "id": 156,
+          "en": "Bartz / Black Mage",
+          "fr": "Bartz / Mage noir"
+        },
+        {
+          "id": 157,
+          "en": "Lenna / Time Mage",
+          "fr": "Lenna / Chronomancien"
+        },
+        {
+          "id": 158,
+          "en": "Faris / Summoner",
+          "fr": "Faris / Invocateur"
+        },
+        {
+          "id": 159,
+          "en": "Lenna / Blue Mage",
+          "fr": "Lenna / Mage bleu"
+        },
+        {
+          "id": 160,
+          "en": "Faris / Red Mage",
+          "fr": "Faris / Mage rouge"
+        },
+        {
+          "id": 161,
+          "en": "Galuf / Beastmaster",
+          "fr": "Galuf / Dresseur"
+        },
+        {
+          "id": 162,
+          "en": "Galuf / Chemist",
+          "fr": "Galuf / Apothicaire"
+        },
+        {
+          "id": 163,
+          "en": "Krile / Geomancer",
+          "fr": "Krile / Géomancien"
+        },
+        {
+          "id": 164,
+          "en": "Bartz / Bard",
+          "fr": "Bartz / Barde"
+        },
+        {
+          "id": 165,
+          "en": "Bartz / Dancer",
+          "fr": "Bartz / Danseur"
+        },
+        {
+          "id": 166,
+          "en": "Bartz / Mimic",
+          "fr": "Bartz / Mime"
+        },
+        {
+          "id": 167,
+          "en": "Boko",
+          "fr": "Boko"
+        },
+        {
+          "id": 168,
+          "en": "The Dawn Warriors",
+          "fr": "Guerriers de l'Aube"
+        },
+        {
+          "id": 169,
+          "en": "Sage Ghido",
+          "fr": "Sage Ghido"
+        },
+        {
+          "id": 170,
+          "en": "Mr. Clio",
+          "fr": "M. Clio"
+        },
+        {
+          "id": 171,
+          "en": "Magic Pot",
+          "fr": "Pot magique"
+        },
+        {
+          "id": 172,
+          "en": "Famed Mimic Gogo",
+          "fr": "Gogo le célèbre mime"
+        },
+        {
+          "id": 173,
+          "en": "Nutkin",
+          "fr": "Écureuil"
+        },
+        {
+          "id": 174,
+          "en": "Soul Cannon",
+          "fr": "Canon à âmes"
+        },
+        {
+          "id": 175,
+          "en": "Atomos",
+          "fr": "Atomos"
+        },
+        {
+          "id": 176,
+          "en": "Gilgamesh",
+          "fr": "Gilgamesh"
+        },
+        {
+          "id": 177,
+          "en": "Gilgamesh",
+          "fr": "Gilgamesh"
+        },
+        {
+          "id": 178,
+          "en": "Exdeath",
+          "fr": "Exdeath"
+        },
+        {
+          "id": 179,
+          "en": "Melusine",
+          "fr": "Mélusine"
+        },
+        {
+          "id": 180,
+          "en": "Tonberry",
+          "fr": "Tomberry"
+        },
+        {
+          "id": 181,
+          "en": "Calofisteri",
+          "fr": "Calofisteri"
+        },
+        {
+          "id": 182,
+          "en": "Catastrophe",
+          "fr": "Catastrophe"
+        },
+        {
+          "id": 183,
+          "en": "Twintania",
+          "fr": "Gémellia"
+        },
+        {
+          "id": 184,
+          "en": "Mover",
+          "fr": "Déménageur"
+        },
+        {
+          "id": 185,
+          "en": "Necrophobe",
+          "fr": "Nécrophobe"
+        },
+        {
+          "id": 186,
+          "en": "Exdeath",
+          "fr": "Exdeath"
+        },
+        {
+          "id": 187,
+          "en": "Neo Exdeath",
+          "fr": "Néo-Exdeath"
+        },
+        {
+          "id": 188,
+          "en": "Omega",
+          "fr": "Oméga"
+        },
+        {
+          "id": 189,
+          "en": "Shinryu",
+          "fr": "Shinryu"
+        },
+        {
+          "id": 190,
+          "en": "Terra / Battle",
+          "fr": "Terra / Combat"
+        },
+        {
+          "id": 191,
+          "en": "Terra (Esper) / Battle",
+          "fr": "Terra (Chimère) / Combat"
+        },
+        {
+          "id": 192,
+          "en": "Locke / Battle",
+          "fr": "Locke / Combat"
+        },
+        {
+          "id": 193,
+          "en": "Edgar / Battle",
+          "fr": "Edgar / Combat"
+        },
+        {
+          "id": 194,
+          "en": "Sabin / Battle",
+          "fr": "Sabin / Combat"
+        },
+        {
+          "id": 195,
+          "en": "Shadow / Battle",
+          "fr": "Shadow / Combat"
+        },
+        {
+          "id": 196,
+          "en": "Cyan / Battle",
+          "fr": "Cyan / Combat"
+        },
+        {
+          "id": 197,
+          "en": "Gau / Battle",
+          "fr": "Gau / Combat"
+        },
+        {
+          "id": 198,
+          "en": "Celes / Battle",
+          "fr": "Celes / Combat"
+        },
+        {
+          "id": 199,
+          "en": "Setzer / Battle",
+          "fr": "Setzer / Combat"
+        },
+        {
+          "id": 200,
+          "en": "Strago / Battle",
+          "fr": "Strago / Combat"
+        },
+        {
+          "id": 201,
+          "en": "Relm / Battle",
+          "fr": "Relm / Combat"
+        },
+        {
+          "id": 202,
+          "en": "Mog / Battle",
+          "fr": "Mog / Combat"
+        },
+        {
+          "id": 203,
+          "en": "Umaro / Battle",
+          "fr": "Umaro / Combat"
+        },
+        {
+          "id": 204,
+          "en": "Gogo / Battle",
+          "fr": "Gogo / Combat"
+        },
+        {
+          "id": 205,
+          "en": "Terra",
+          "fr": "Terra"
+        },
+        {
+          "id": 206,
+          "en": "Locke",
+          "fr": "Locke"
+        },
+        {
+          "id": 207,
+          "en": "Edgar",
+          "fr": "Edgar"
+        },
+        {
+          "id": 208,
+          "en": "Sabin",
+          "fr": "Sabin"
+        },
+        {
+          "id": 209,
+          "en": "Shadow",
+          "fr": "Shadow"
+        },
+        {
+          "id": 210,
+          "en": "Cyan",
+          "fr": "Cyan"
+        },
+        {
+          "id": 211,
+          "en": "Gau",
+          "fr": "Gau"
+        },
+        {
+          "id": 212,
+          "en": "Celes",
+          "fr": "Celes"
+        },
+        {
+          "id": 213,
+          "en": "Setzer",
+          "fr": "Setzer"
+        },
+        {
+          "id": 214,
+          "en": "Strago",
+          "fr": "Strago"
+        },
+        {
+          "id": 215,
+          "en": "Relm",
+          "fr": "Relm"
+        },
+        {
+          "id": 216,
+          "en": "Mog",
+          "fr": "Mog"
+        },
+        {
+          "id": 217,
+          "en": "Umaro",
+          "fr": "Umaro"
+        },
+        {
+          "id": 218,
+          "en": "Gogo",
+          "fr": "Gogo"
+        },
+        {
+          "id": 219,
+          "en": "Biggs & Wedge",
+          "fr": "Biggs & Wedge"
+        },
+        {
+          "id": 220,
+          "en": "Banon",
+          "fr": "Banon"
+        },
+        {
+          "id": 221,
+          "en": "Leo",
+          "fr": "Léo"
+        },
+        {
+          "id": 222,
+          "en": "Maria (Celes)",
+          "fr": "Maria (Celes)"
+        },
+        {
+          "id": 223,
+          "en": "Rachel",
+          "fr": "Rachel"
+        },
+        {
+          "id": 224,
+          "en": "Imp",
+          "fr": "Kappa"
+        },
+        {
+          "id": 225,
+          "en": "Mysidian Rabbit",
+          "fr": "Lapin de Mysidia"
+        },
+        {
+          "id": 226,
+          "en": "Phantom Train",
+          "fr": "Train Fantôme"
+        },
+        {
+          "id": 227,
+          "en": "Kefka",
+          "fr": "Kefka"
+        },
+        {
+          "id": 228,
+          "en": "Cactuar",
+          "fr": "Pampa"
+        },
+        {
+          "id": 229,
+          "en": "Tyrannosaur",
+          "fr": "Tyrannosaure"
+        },
+        {
+          "id": 230,
+          "en": "Brachiosaur",
+          "fr": "Brachiosaure"
+        },
+        {
+          "id": 231,
+          "en": "Humbaba",
+          "fr": "Humbaba"
+        },
+        {
+          "id": 232,
+          "en": "Chadarnook",
+          "fr": "Chadarnook"
+        },
+        {
+          "id": 233,
+          "en": "Curlax",
+          "fr": "Curlax"
+        },
+        {
+          "id": 234,
+          "en": "Laragorn",
+          "fr": "Laragorn"
+        },
+        {
+          "id": 235,
+          "en": "Moebius",
+          "fr": "Moebius"
+        },
+        {
+          "id": 236,
+          "en": "Deathgaze",
+          "fr": "Nécrophore"
+        },
+        {
+          "id": 237,
+          "en": "Ultros",
+          "fr": "Orthros"
+        },
+        {
+          "id": 238,
+          "en": "Typhon",
+          "fr": "Typhon"
+        },
+        {
+          "id": 239,
+          "en": "Siegfried",
+          "fr": "Siegfried"
+        },
+        {
+          "id": 240,
+          "en": "Fiend",
+          "fr": "Démon"
+        },
+        {
+          "id": 241,
+          "en": "Demon",
+          "fr": "Diable"
+        },
+        {
+          "id": 242,
+          "en": "Goddess",
+          "fr": "Déesse"
+        },
+        {
+          "id": 243,
+          "en": "Kefka",
+          "fr": "Kefka"
+        },
+        {
+          "id": 244,
+          "en": "Cloud",
+          "fr": "Cloud"
+        },
+        {
+          "id": 245,
+          "en": "Tifa",
+          "fr": "Tifa"
+        },
+        {
+          "id": 246,
+          "en": "Barret",
+          "fr": "Barret"
+        },
+        {
+          "id": 247,
+          "en": "Aerith",
+          "fr": "Aerith"
+        },
+        {
+          "id": 248,
+          "en": "Red XIII",
+          "fr": "Rouge XIII"
+        },
+        {
+          "id": 249,
+          "en": "Cait Sith",
+          "fr": "Cait Sith"
+        },
+        {
+          "id": 250,
+          "en": "Yuffie",
+          "fr": "Youffie"
+        },
+        {
+          "id": 251,
+          "en": "Vincent",
+          "fr": "Vincent"
+        },
+        {
+          "id": 252,
+          "en": "Cid",
+          "fr": "Cid"
+        },
+        {
+          "id": 253,
+          "en": "Sephiroth",
+          "fr": "Séphiroth"
+        },
+        {
+          "id": 254,
+          "en": "Squall",
+          "fr": "Squall"
+        },
+        {
+          "id": 255,
+          "en": "Zell",
+          "fr": "Zell"
+        },
+        {
+          "id": 256,
+          "en": "Quistis",
+          "fr": "Quistis"
+        },
+        {
+          "id": 257,
+          "en": "Selphie",
+          "fr": "Selphie"
+        },
+        {
+          "id": 258,
+          "en": "Rinoa",
+          "fr": "Linoa"
+        },
+        {
+          "id": 259,
+          "en": "Irvine",
+          "fr": "Irvine"
+        },
+        {
+          "id": 260,
+          "en": "Laguna",
+          "fr": "Laguna"
+        },
+        {
+          "id": 261,
+          "en": "Kiros",
+          "fr": "Kiros"
+        },
+        {
+          "id": 262,
+          "en": "Ward",
+          "fr": "Ward"
+        },
+        {
+          "id": 263,
+          "en": "Seifer",
+          "fr": "Seifer"
+        },
+        {
+          "id": 264,
+          "en": "Edea",
+          "fr": "Edea"
+        },
+        {
+          "id": 265,
+          "en": "Zidane",
+          "fr": "Djidane"
+        },
+        {
+          "id": 266,
+          "en": "Vivi",
+          "fr": "Bibi"
+        },
+        {
+          "id": 267,
+          "en": "Garnet",
+          "fr": "Grenat"
+        },
+        {
+          "id": 268,
+          "en": "Steiner",
+          "fr": "Steiner"
+        },
+        {
+          "id": 269,
+          "en": "Freya",
+          "fr": "Freyja"
+        },
+        {
+          "id": 270,
+          "en": "Quina",
+          "fr": "Kweena"
+        },
+        {
+          "id": 271,
+          "en": "Eiko",
+          "fr": "Eiko"
+        },
+        {
+          "id": 272,
+          "en": "Amarant",
+          "fr": "Tarask"
+        },
+        {
+          "id": 273,
+          "en": "Tidus",
+          "fr": "Tidus"
+        },
+        {
+          "id": 274,
+          "en": "Yuna",
+          "fr": "Yuna"
+        },
+        {
+          "id": 275,
+          "en": "Wakka",
+          "fr": "Wakka"
+        },
+        {
+          "id": 276,
+          "en": "Lulu",
+          "fr": "Lulu"
+        },
+        {
+          "id": 277,
+          "en": "Kimahri",
+          "fr": "Kimahri"
+        },
+        {
+          "id": 278,
+          "en": "Auron",
+          "fr": "Auron"
+        },
+        {
+          "id": 279,
+          "en": "Rikku",
+          "fr": "Rikku"
+        },
+        {
+          "id": 280,
+          "en": "Seymour",
+          "fr": "Seymour"
+        },
+        {
+          "id": 281,
+          "en": "Hume Male",
+          "fr": "Hume (homme)"
+        },
+        {
+          "id": 282,
+          "en": "Hume Female",
+          "fr": "Hume (femme)"
+        },
+        {
+          "id": 283,
+          "en": "Elvaan Male",
+          "fr": "Elvaan (homme)"
+        },
+        {
+          "id": 284,
+          "en": "Elvaan Female",
+          "fr": "Elvaan (femme)"
+        },
+        {
+          "id": 285,
+          "en": "Tarutaru Male",
+          "fr": "Tarutaru (homme)"
+        },
+        {
+          "id": 286,
+          "en": "Tarutaru Female",
+          "fr": "Tarutaru (femme)"
+        },
+        {
+          "id": 287,
+          "en": "Mithra",
+          "fr": "Mithra"
+        },
+        {
+          "id": 288,
+          "en": "Galka",
+          "fr": "Galka"
+        },
+        {
+          "id": 289,
+          "en": "Vaan",
+          "fr": "Vaan"
+        },
+        {
+          "id": 290,
+          "en": "Penelo",
+          "fr": "Penelo"
+        },
+        {
+          "id": 291,
+          "en": "Balthier",
+          "fr": "Balthier"
+        },
+        {
+          "id": 292,
+          "en": "Fran",
+          "fr": "Fran"
+        },
+        {
+          "id": 293,
+          "en": "Ashe",
+          "fr": "Ashe"
+        },
+        {
+          "id": 294,
+          "en": "Basch",
+          "fr": "Basch"
+        },
+        {
+          "id": 295,
+          "en": "Larsa",
+          "fr": "Larsa"
+        },
+        {
+          "id": 296,
+          "en": "Vossler",
+          "fr": "Vossler"
+        },
+        {
+          "id": 297,
+          "en": "Reddas",
+          "fr": "Reddas"
+        },
+        {
+          "id": 298,
+          "en": "Reks",
+          "fr": "Reks"
+        },
+        {
+          "id": 299,
+          "en": "Lightning",
+          "fr": "Lightning"
+        },
+        {
+          "id": 300,
+          "en": "Snow",
+          "fr": "Snow"
+        },
+        {
+          "id": 301,
+          "en": "Sazh",
+          "fr": "Sazh"
+        },
+        {
+          "id": 302,
+          "en": "Hope",
+          "fr": "Hope"
+        },
+        {
+          "id": 303,
+          "en": "Vanille",
+          "fr": "Vanille"
+        },
+        {
+          "id": 304,
+          "en": "Fang",
+          "fr": "Fang"
+        },
+        {
+          "id": 305,
+          "en": "Serah",
+          "fr": "Serah"
+        },
+        {
+          "id": 306,
+          "en": "Yaag Rosch",
+          "fr": "Yaag Rosch"
+        },
+        {
+          "id": 307,
+          "en": "Jihl Nabaat",
+          "fr": "Jihl Nabaat"
+        },
+        {
+          "id": 308,
+          "en": "Cid Raines",
+          "fr": "Cid Raines"
+        },
+        {
+          "id": 309,
+          "en": "Chocobo Chick",
+          "fr": "Poussin chocobo"
+        },
+        {
+          "id": 310,
+          "en": "Lightning",
+          "fr": "Lightning"
+        },
+        {
+          "id": 311,
+          "en": "Vaan",
+          "fr": "Vaan"
+        },
+        {
+          "id": 312,
+          "en": "Laguna",
+          "fr": "Laguna"
+        },
+        {
+          "id": 313,
+          "en": "Yuna",
+          "fr": "Yuna"
+        },
+        {
+          "id": 314,
+          "en": "Kain",
+          "fr": "Kaïn"
+        },
+        {
+          "id": 315,
+          "en": "Tifa",
+          "fr": "Tifa"
+        },
+        {
+          "id": 316,
+          "en": "Warrior of Light",
+          "fr": "Guerrier de la Lumière"
+        },
+        {
+          "id": 317,
+          "en": "Firion",
+          "fr": "Firion"
+        },
+        {
+          "id": 318,
+          "en": "Onion Knight",
+          "fr": "Chevalier Oignon"
+        },
+        {
+          "id": 319,
+          "en": "Cecil",
+          "fr": "Cécil"
+        },
+        {
+          "id": 320,
+          "en": "Bartz",
+          "fr": "Bartz"
+        },
+        {
+          "id": 321,
+          "en": "Terra",
+          "fr": "Terra"
+        },
+        {
+          "id": 322,
+          "en": "Cloud",
+          "fr": "Cloud"
+        },
+        {
+          "id": 323,
+          "en": "Squall",
+          "fr": "Squall"
+        },
+        {
+          "id": 324,
+          "en": "Zidane",
+          "fr": "Djidane"
+        },
+        {
+          "id": 325,
+          "en": "Tidus",
+          "fr": "Tidus"
+        },
+        {
+          "id": 326,
+          "en": "Garland",
+          "fr": "Garland"
+        },
+        {
+          "id": 327,
+          "en": "The Emperor",
+          "fr": "L'Empereur"
+        },
+        {
+          "id": 328,
+          "en": "Cloud of Darkness",
+          "fr": "Nuage des Ténèbres"
+        },
+        {
+          "id": 329,
+          "en": "Golbez",
+          "fr": "Golbez"
+        },
+        {
+          "id": 330,
+          "en": "Exdeath",
+          "fr": "Exdeath"
+        },
+        {
+          "id": 331,
+          "en": "Kefka",
+          "fr": "Kefka"
+        },
+        {
+          "id": 332,
+          "en": "Sephiroth",
+          "fr": "Séphiroth"
+        },
+        {
+          "id": 333,
+          "en": "Ultimecia",
+          "fr": "Ultimecia"
+        },
+        {
+          "id": 334,
+          "en": "Kuja",
+          "fr": "Kuja"
+        },
+        {
+          "id": 335,
+          "en": "Jecht",
+          "fr": "Jecht"
+        },
+        {
+          "id": 336,
+          "en": "Shantotto",
+          "fr": "Shantotto"
+        },
+        {
+          "id": 337,
+          "en": "Gabranth",
+          "fr": "Gabranth"
+        },
+        {
+          "id": 338,
+          "en": "Prishe",
+          "fr": "Prishe"
+        },
+        {
+          "id": 339,
+          "en": "Gilgamesh",
+          "fr": "Gilgamesh"
+        },
+        {
+          "id": 340,
+          "en": "Cosmos",
+          "fr": "Cosmos"
+        },
+        {
+          "id": 341,
+          "en": "Chaos",
+          "fr": "Chaos"
+        },
+        {
+          "id": 342,
+          "en": "Feral Chaos",
+          "fr": "Chaos Sauvage"
+        },
+        {
+          "id": 343,
+          "en": "Asura",
+          "fr": "Asura"
+        },
+        {
+          "id": 344,
+          "en": "Shiva",
+          "fr": "Shiva"
+        },
+        {
+          "id": 345,
+          "en": "Ifrit",
+          "fr": "Ifrit"
+        },
+        {
+          "id": 346,
+          "en": "Ramuh",
+          "fr": "Ramuh"
+        },
+        {
+          "id": 347,
+          "en": "Sylph",
+          "fr": "Sylphe"
+        },
+        {
+          "id": 348,
+          "en": "Syldra",
+          "fr": "Syldra"
+        },
+        {
+          "id": 349,
+          "en": "Leviathan",
+          "fr": "Léviathan"
+        },
+        {
+          "id": 350,
+          "en": "Phoenix",
+          "fr": "Phénix"
+        },
+        {
+          "id": 351,
+          "en": "Cait Sith",
+          "fr": "Cait Sith"
+        },
+        {
+          "id": 352,
+          "en": "Fenrir",
+          "fr": "Fenrir"
+        },
+        {
+          "id": 353,
+          "en": "Odin",
+          "fr": "Odin"
+        },
+        {
+          "id": 354,
+          "en": "Raiden",
+          "fr": "Raiden"
+        },
+        {
+          "id": 355,
+          "en": "Alexander",
+          "fr": "Alexandre"
+        },
+        {
+          "id": 356,
+          "en": "Bahamut",
+          "fr": "Bahamut"
+        },
+        {
+          "id": 357,
+          "en": "Ragnarok",
+          "fr": "Ragnarok"
+        },
+        {
+          "id": 358,
+          "en": "Item Shop",
+          "fr": "Boutique d'objets"
+        },
+        {
+          "id": 359,
+          "en": "Weapon Shop",
+          "fr": "Armurerie"
+        },
+        {
+          "id": 360,
+          "en": "Armor Shop",
+          "fr": "Échoppe d'armures"
+        },
+        {
+          "id": 361,
+          "en": "Floating Continent",
+          "fr": "Continent flottant"
+        },
+        {
+          "id": 362,
+          "en": "Moai Statue",
+          "fr": "Statue Moaï"
+        },
+        {
+          "id": 363,
+          "en": "Treasure Chest",
+          "fr": "Coffre au trésor"
+        },
+        {
+          "id": 364,
+          "en": "Tent",
+          "fr": "Tente"
+        },
+        {
+          "id": 365,
+          "en": "Crystal",
+          "fr": "Cristal"
+        },
+        {
+          "id": 366,
+          "en": "Fish",
+          "fr": "Poisson"
+        },
+        {
+          "id": 367,
+          "en": "Airship",
+          "fr": "Aéronef"
+        },
+        {
+          "id": 368,
+          "en": "The Invincible",
+          "fr": "L'Invincible"
+        },
+        {
+          "id": 369,
+          "en": "Red Wings",
+          "fr": "Ailes Rouges"
+        },
+        {
+          "id": 370,
+          "en": "Wyvern",
+          "fr": "Vouivre"
+        },
+        {
+          "id": 371,
+          "en": "The Lunar Whale",
+          "fr": "La Baleine Lunaire"
+        },
+        {
+          "id": 372,
+          "en": "The Blackjack",
+          "fr": "Le Blackjack"
+        },
+        {
+          "id": 373,
+          "en": "Fat Chocobo",
+          "fr": "Gros Chocobo"
+        },
+        {
+          "id": 374,
+          "en": "Chocobo World",
+          "fr": "Chocobo World"
+        },
+        {
+          "id": 375,
+          "en": "Chocobo",
+          "fr": "Chocobo"
+        },
+        {
+          "id": 376,
+          "en": "Moogle",
+          "fr": "Mog"
+        },
+        {
+          "id": 377,
+          "en": "FINAL FANTASY XIII",
+          "fr": "FINAL FANTASY XIII"
+        },
+        {
+          "id": 378,
+          "en": "FINAL FANTASY XIII",
+          "fr": "FINAL FANTASY XIII"
+        },
+        {
+          "id": 379,
+          "en": "FINAL FANTASY Agito XIII",
+          "fr": "FINAL FANTASY Agito XIII"
+        },
+        {
+          "id": 380,
+          "en": "FINAL FANTASY Agito XIII",
+          "fr": "FINAL FANTASY Agito XIII"
+        },
+        {
+          "id": 381,
+          "en": "FINAL FANTASY Versus XIII",
+          "fr": "FINAL FANTASY Versus XIII"
+        },
+        {
+          "id": 382,
+          "en": "FINAL FANTASY Versus XIII",
+          "fr": "FINAL FANTASY Versus XIII"
+        },
+        {
+          "id": 383,
+          "en": "Midlander",
+          "fr": "Hyurois"
+        },
+        {
+          "id": 384,
+          "en": "Highlander",
+          "fr": "Hyurgoth"
+        },
+        {
+          "id": 385,
+          "en": "Seeker of the Sun",
+          "fr": "Tribu du Soleil"
+        },
+        {
+          "id": 386,
+          "en": "Keeper of the Moon",
+          "fr": "Tribu de la Lune"
+        },
+        {
+          "id": 387,
+          "en": "Plainsfolk",
+          "fr": "Peuple des Plaines"
+        },
+        {
+          "id": 388,
+          "en": "Dunesfolk",
+          "fr": "Peuple des Dunes"
+        },
+        {
+          "id": 389,
+          "en": "Wildwood",
+          "fr": "Sylvestre"
+        },
+        {
+          "id": 390,
+          "en": "Duskwight",
+          "fr": "Crépusculaire"
+        },
+        {
+          "id": 391,
+          "en": "Sea Wolf",
+          "fr": "Clan de la Mer"
+        },
+        {
+          "id": 392,
+          "en": "Hellsguard",
+          "fr": "Clan du Feu"
+        },
+        {
+          "id": 393,
+          "en": "Warrior of Light",
+          "fr": "Guerrier de la Lumière"
+        },
+        {
+          "id": 394,
+          "en": "Firion",
+          "fr": "Firion"
+        },
+        {
+          "id": 395,
+          "en": "Onion Knight",
+          "fr": "Chevalier Oignon"
+        },
+        {
+          "id": 396,
+          "en": "Cecil",
+          "fr": "Cécil"
+        },
+        {
+          "id": 397,
+          "en": "Kain",
+          "fr": "Kaïn"
+        },
+        {
+          "id": 398,
+          "en": "Bartz",
+          "fr": "Bartz"
+        },
+        {
+          "id": 399,
+          "en": "Terra",
+          "fr": "Terra"
+        },
+        {
+          "id": 400,
+          "en": "Cloud",
+          "fr": "Cloud"
+        },
+        {
+          "id": 401,
+          "en": "Tifa",
+          "fr": "Tifa"
+        },
+        {
+          "id": 402,
+          "en": "Squall",
+          "fr": "Squall"
+        },
+        {
+          "id": 403,
+          "en": "Laguna",
+          "fr": "Laguna"
+        },
+        {
+          "id": 404,
+          "en": "Zidane",
+          "fr": "Djidane"
+        },
+        {
+          "id": 405,
+          "en": "Tidus",
+          "fr": "Tidus"
+        },
+        {
+          "id": 406,
+          "en": "Yuna",
+          "fr": "Yuna"
+        },
+        {
+          "id": 407,
+          "en": "Shantotto",
+          "fr": "Shantotto"
+        },
+        {
+          "id": 408,
+          "en": "Prishe",
+          "fr": "Prishe"
+        },
+        {
+          "id": 409,
+          "en": "Vaan",
+          "fr": "Vaan"
+        },
+        {
+          "id": 410,
+          "en": "Lightning",
+          "fr": "Lightning"
+        },
+        {
+          "id": 411,
+          "en": "Quest: ???",
+          "fr": "Quête : ???"
+        },
+        {
+          "id": 412,
+          "en": "Quest: No Character",
+          "fr": "Quête : aucun personnage"
+        }
+      ]
+    },
+    {
+      "sub_index": 3,
+      "count": 63,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Warrior of Light",
+          "fr": "Guerrier de la Lumière"
+        },
+        {
+          "id": 1,
+          "en": "Garland",
+          "fr": "Garland"
+        },
+        {
+          "id": 2,
+          "en": "Firion",
+          "fr": "Firion"
+        },
+        {
+          "id": 3,
+          "en": "The Emperor",
+          "fr": "L'Empereur"
+        },
+        {
+          "id": 4,
+          "en": "Onion Knight",
+          "fr": "Chevalier Oignon"
+        },
+        {
+          "id": 5,
+          "en": "Cloud of Darkness",
+          "fr": "Nuage des Ténèbres"
+        },
+        {
+          "id": 6,
+          "en": "Cecil",
+          "fr": "Cécil"
+        },
+        {
+          "id": 7,
+          "en": "Golbez",
+          "fr": "Golbez"
+        },
+        {
+          "id": 8,
+          "en": "Bartz",
+          "fr": "Bartz"
+        },
+        {
+          "id": 9,
+          "en": "Exdeath",
+          "fr": "Exdeath"
+        },
+        {
+          "id": 10,
+          "en": "Terra",
+          "fr": "Terra"
+        },
+        {
+          "id": 11,
+          "en": "Kefka",
+          "fr": "Kefka"
+        },
+        {
+          "id": 12,
+          "en": "Cloud",
+          "fr": "Cloud"
+        },
+        {
+          "id": 13,
+          "en": "Sephiroth",
+          "fr": "Séphiroth"
+        },
+        {
+          "id": 14,
+          "en": "Squall",
+          "fr": "Squall"
+        },
+        {
+          "id": 15,
+          "en": "Ultimecia",
+          "fr": "Ultimecia"
+        },
+        {
+          "id": 16,
+          "en": "Zidane",
+          "fr": "Djidane"
+        },
+        {
+          "id": 17,
+          "en": "Kuja",
+          "fr": "Kuja"
+        },
+        {
+          "id": 18,
+          "en": "Tidus",
+          "fr": "Tidus"
+        },
+        {
+          "id": 19,
+          "en": "Jecht",
+          "fr": "Jecht"
+        },
+        {
+          "id": 20,
+          "en": "Chaos",
+          "fr": "Chaos"
+        },
+        {
+          "id": 21,
+          "en": "Shantotto",
+          "fr": "Shantotto"
+        },
+        {
+          "id": 22,
+          "en": "Gabranth",
+          "fr": "Gabranth"
+        },
+        {
+          "id": 23,
+          "en": "False Hero",
+          "fr": "Faux héros"
+        },
+        {
+          "id": 24,
+          "en": "Imitation Liegeman",
+          "fr": "Vassal factice"
+        },
+        {
+          "id": 25,
+          "en": "Counterfeit Youth",
+          "fr": "Jouvenceau contrefait"
+        },
+        {
+          "id": 26,
+          "en": "Delusory Knight",
+          "fr": "Chevalier illusoire"
+        },
+        {
+          "id": 27,
+          "en": "Fallacious Wanderer",
+          "fr": "Vagabond trompeur"
+        },
+        {
+          "id": 28,
+          "en": "Phantasmal Girl",
+          "fr": "Fille chimérique"
+        },
+        {
+          "id": 29,
+          "en": "Imaginary Soldier",
+          "fr": "Soldat imaginaire"
+        },
+        {
+          "id": 30,
+          "en": "Transient Lion",
+          "fr": "Lion éphémère"
+        },
+        {
+          "id": 31,
+          "en": "Capricious Thief",
+          "fr": "Voleur capricieux"
+        },
+        {
+          "id": 32,
+          "en": "Ephemeral Vision",
+          "fr": "Vision fugace"
+        },
+        {
+          "id": 33,
+          "en": "Lady of Antiquity",
+          "fr": "Dame de l'Antiquité"
+        },
+        {
+          "id": 34,
+          "en": "False Stalwart",
+          "fr": "Faux paladin"
+        },
+        {
+          "id": 35,
+          "en": "Imitation Despot",
+          "fr": "Despote factice"
+        },
+        {
+          "id": 36,
+          "en": "Counterfeit Wraith",
+          "fr": "Spectre contrefait"
+        },
+        {
+          "id": 37,
+          "en": "Delusory Warlock",
+          "fr": "Sorcier illusoire"
+        },
+        {
+          "id": 38,
+          "en": "Fallacious Tree",
+          "fr": "Arbre trompeur"
+        },
+        {
+          "id": 39,
+          "en": "Phantasmal Harlequin",
+          "fr": "Arlequin chimérique"
+        },
+        {
+          "id": 40,
+          "en": "Imaginary Champion",
+          "fr": "Champion imaginaire"
+        },
+        {
+          "id": 41,
+          "en": "Transient Witch",
+          "fr": "Sorcière éphémère"
+        },
+        {
+          "id": 42,
+          "en": "Capricious Reaper",
+          "fr": "Faucheur capricieux"
+        },
+        {
+          "id": 43,
+          "en": "Ephemeral Phantom",
+          "fr": "Fantôme fugace"
+        },
+        {
+          "id": 44,
+          "en": "Warrior of Antiquity",
+          "fr": "Guerrier de l'Antiquité"
+        },
+        {
+          "id": 45,
+          "en": "Kain",
+          "fr": "Kaïn"
+        },
+        {
+          "id": 46,
+          "en": "Tifa",
+          "fr": "Tifa"
+        },
+        {
+          "id": 47,
+          "en": "Laguna",
+          "fr": "Laguna"
+        },
+        {
+          "id": 48,
+          "en": "Yuna",
+          "fr": "Yuna"
+        },
+        {
+          "id": 49,
+          "en": "Vaan",
+          "fr": "Vaan"
+        },
+        {
+          "id": 50,
+          "en": "Lightning",
+          "fr": "Lightning"
+        },
+        {
+          "id": 51,
+          "en": "Prishe",
+          "fr": "Prishe"
+        },
+        {
+          "id": 52,
+          "en": "Gilgamesh",
+          "fr": "Gilgamesh"
+        },
+        {
+          "id": 53,
+          "en": "Cosmos",
+          "fr": "Cosmos"
+        },
+        {
+          "id": 54,
+          "en": "Delusory Dragoon",
+          "fr": "Chevalier dragon illusoire"
+        },
+        {
+          "id": 55,
+          "en": "Imaginary Brawler",
+          "fr": "Combattante imaginaire"
+        },
+        {
+          "id": 56,
+          "en": "Transient Gunner",
+          "fr": "Tireur éphémère"
+        },
+        {
+          "id": 57,
+          "en": "Ephemeral Summoner",
+          "fr": "Invokeuse fugace"
+        },
+        {
+          "id": 58,
+          "en": "Idle Sky Pirate",
+          "fr": "Pirate du ciel oisif"
+        },
+        {
+          "id": 59,
+          "en": "Fleeting Flash",
+          "fr": "Éclair fugitif"
+        },
+        {
+          "id": 60,
+          "en": "Horror of Antiquity",
+          "fr": "Horreur de l'Antiquité"
+        },
+        {
+          "id": 61,
+          "en": "Fallacious Giant",
+          "fr": "Géant trompeur"
+        },
+        {
+          "id": 62,
+          "en": "Feral Chaos",
+          "fr": "Chaos Sauvage"
+        }
+      ]
+    },
+    {
+      "sub_index": 5,
+      "count": 207,
+      "entries": [
+        {
+          "id": 0,
+          "en": "012 - Prologue",
+          "fr": "012 - Prologue"
+        },
+        {
+          "id": 1,
+          "en": "012 - Chapter 1",
+          "fr": "012 - Chapitre 1"
+        },
+        {
+          "id": 2,
+          "en": "012 - Chapter 2",
+          "fr": "012 - Chapitre 2"
+        },
+        {
+          "id": 3,
+          "en": "012 - Chapter 3",
+          "fr": "012 - Chapitre 3"
+        },
+        {
+          "id": 4,
+          "en": "012 - Chapter 4",
+          "fr": "012 - Chapitre 4"
+        },
+        {
+          "id": 5,
+          "en": "012 - Chapter 5",
+          "fr": "012 - Chapitre 5"
+        },
+        {
+          "id": 6,
+          "en": "012 - Chapter 6",
+          "fr": "012 - Chapitre 6"
+        },
+        {
+          "id": 7,
+          "en": "012 - Chapter 7",
+          "fr": "012 - Chapitre 7"
+        },
+        {
+          "id": 8,
+          "en": "012 - Epilogue",
+          "fr": "012 - Épilogue"
+        },
+        {
+          "id": 9,
+          "en": "KP Baron",
+          "fr": "Baron des PK"
+        },
+        {
+          "id": 10,
+          "en": "KP Millionaire",
+          "fr": "Millionnaire en PK"
+        },
+        {
+          "id": 11,
+          "en": "Chain Czar",
+          "fr": "Roi des enchaînements"
+        },
+        {
+          "id": 12,
+          "en": "Chain Striker",
+          "fr": "As de l'enchaînement"
+        },
+        {
+          "id": 13,
+          "en": "Treasure Hunter",
+          "fr": "Chasseur de trésors"
+        },
+        {
+          "id": 14,
+          "en": "High Stakes",
+          "fr": "Gros parieur"
+        },
+        {
+          "id": 15,
+          "en": "Excavator",
+          "fr": "Excavateur"
+        },
+        {
+          "id": 16,
+          "en": "013 - Prologue",
+          "fr": "013 - Prologue"
+        },
+        {
+          "id": 17,
+          "en": "013 - Epilogue Challenger",
+          "fr": "013 - Épilogue (Défi)"
+        },
+        {
+          "id": 18,
+          "en": "013 - Epilogue",
+          "fr": "013 - Épilogue"
+        },
+        {
+          "id": 19,
+          "en": "Legionnaire",
+          "fr": "Légionnaire"
+        },
+        {
+          "id": 20,
+          "en": "Time Keeper",
+          "fr": "Maître du temps"
+        },
+        {
+          "id": 21,
+          "en": "Mark of a Lady",
+          "fr": "Marque d'une dame"
+        },
+        {
+          "id": 22,
+          "en": "Ravager",
+          "fr": "Ravageur"
+        },
+        {
+          "id": 23,
+          "en": "Gaia Shard",
+          "fr": "Éclat de Gaïa"
+        },
+        {
+          "id": 24,
+          "en": "Lufenian Chime",
+          "fr": "Carillon lufénien"
+        },
+        {
+          "id": 35,
+          "en": "The Dragon King",
+          "fr": "Le Roi Dragon"
+        },
+        {
+          "id": 36,
+          "en": "Miracle Worker",
+          "fr": "Faiseur de miracles"
+        },
+        {
+          "id": 37,
+          "en": "Bookworm",
+          "fr": "Rat de bibliothèque"
+        },
+        {
+          "id": 48,
+          "en": "Arcade Rat",
+          "fr": "Accro à l'Arcade"
+        },
+        {
+          "id": 49,
+          "en": "Time Attacker",
+          "fr": "Contre-la-montre"
+        },
+        {
+          "id": 50,
+          "en": "I Love a Brawl",
+          "fr": "Fana de bagarre"
+        },
+        {
+          "id": 51,
+          "en": "The Road to Conquest",
+          "fr": "En route pour la conquête"
+        },
+        {
+          "id": 52,
+          "en": "World Champs",
+          "fr": "Champions du monde"
+        },
+        {
+          "id": 53,
+          "en": "Battle 'Em All",
+          "fr": "Tous au tapis !"
+        },
+        {
+          "id": 54,
+          "en": "World Warrior",
+          "fr": "Guerrier mondial"
+        },
+        {
+          "id": 55,
+          "en": "Hard Habit to Break",
+          "fr": "Choc après choc"
+        },
+        {
+          "id": 56,
+          "en": "Time for Some Action",
+          "fr": "Place à l'action"
+        },
+        {
+          "id": 57,
+          "en": "Two Piece and a Biscuit",
+          "fr": "Combo gagnant"
+        },
+        {
+          "id": 58,
+          "en": "The Most Valiant of All",
+          "fr": "Le plus vaillant"
+        },
+        {
+          "id": 59,
+          "en": "Test One's Mettle",
+          "fr": "Épreuve de force"
+        },
+        {
+          "id": 60,
+          "en": "Hit Where It Hurts",
+          "fr": "Là où ça fait mal"
+        },
+        {
+          "id": 61,
+          "en": "Impenetrable Defense",
+          "fr": "Défense impénétrable"
+        },
+        {
+          "id": 62,
+          "en": "Artful Dodger",
+          "fr": "As de l'esquive"
+        },
+        {
+          "id": 63,
+          "en": "Core Blimey",
+          "fr": "Chasseur de Cœurs"
+        },
+        {
+          "id": 64,
+          "en": "Modus EX-perandi",
+          "fr": "Mode EX-périmenté"
+        },
+        {
+          "id": 65,
+          "en": "Out for Revenge",
+          "fr": "Soif de vengeance"
+        },
+        {
+          "id": 66,
+          "en": "Rejuvenation",
+          "fr": "Cure de jouvence"
+        },
+        {
+          "id": 67,
+          "en": "Go Out With a Bang",
+          "fr": "Sortie explosive"
+        },
+        {
+          "id": 68,
+          "en": "Road Trip",
+          "fr": "Virée en équipe"
+        },
+        {
+          "id": 69,
+          "en": "Tag-Team",
+          "fr": "Duo de choc"
+        },
+        {
+          "id": 70,
+          "en": "Suckerpunch",
+          "fr": "Coup en traître"
+        },
+        {
+          "id": 71,
+          "en": "Bravery Bandits",
+          "fr": "Voleurs de Bravoure"
+        },
+        {
+          "id": 72,
+          "en": "Shilly-shally",
+          "fr": "Indécis"
+        },
+        {
+          "id": 73,
+          "en": "On the Level",
+          "fr": "À armes égales"
+        },
+        {
+          "id": 74,
+          "en": "Greenhorn",
+          "fr": "Bleusaille"
+        },
+        {
+          "id": 75,
+          "en": "Intermediary",
+          "fr": "Intermédiaire"
+        },
+        {
+          "id": 76,
+          "en": "Virtuoso",
+          "fr": "Virtuose"
+        },
+        {
+          "id": 77,
+          "en": "Item Collector",
+          "fr": "Collectionneur d'objets"
+        },
+        {
+          "id": 78,
+          "en": "Goal Getter",
+          "fr": "Chasseur d'objectifs"
+        },
+        {
+          "id": 79,
+          "en": "Marathon",
+          "fr": "Marathonien"
+        },
+        {
+          "id": 80,
+          "en": "One for the Record Books",
+          "fr": "Dans les annales"
+        },
+        {
+          "id": 81,
+          "en": "Pugilist Pointillist",
+          "fr": "Pointilliste pugiliste"
+        },
+        {
+          "id": 82,
+          "en": "Hope They're All Gold",
+          "fr": "Tout en or"
+        },
+        {
+          "id": 83,
+          "en": "Referee",
+          "fr": "Arbitre"
+        },
+        {
+          "id": 84,
+          "en": "Taskmaster",
+          "fr": "Maître d'œuvre"
+        },
+        {
+          "id": 85,
+          "en": "Magistrate",
+          "fr": "Magistrat"
+        },
+        {
+          "id": 86,
+          "en": "A Fistful of Gil",
+          "fr": "Pour une poignée de gils"
+        },
+        {
+          "id": 87,
+          "en": "It's Got AP-peal",
+          "fr": "Pluie de PC"
+        },
+        {
+          "id": 88,
+          "en": "Bonus Round",
+          "fr": "Manche bonus"
+        },
+        {
+          "id": 89,
+          "en": "PP Baron",
+          "fr": "Baron des PP"
+        },
+        {
+          "id": 90,
+          "en": "Master of Disguise",
+          "fr": "Maître du déguisement"
+        },
+        {
+          "id": 91,
+          "en": "Jacks of All Trades",
+          "fr": "Touche-à-tout"
+        },
+        {
+          "id": 92,
+          "en": "Loaded for Bear",
+          "fr": "Armé jusqu'aux dents"
+        },
+        {
+          "id": 93,
+          "en": "Fashion Conscious",
+          "fr": "Féru de mode"
+        },
+        {
+          "id": 94,
+          "en": "A Little Help from My Friends",
+          "fr": "Avec l'aide de mes amis"
+        },
+        {
+          "id": 95,
+          "en": "Mass Production",
+          "fr": "Production de masse"
+        },
+        {
+          "id": 96,
+          "en": "Battlegenesis Does",
+          "fr": "Génération en série"
+        },
+        {
+          "id": 97,
+          "en": "Productive Battling",
+          "fr": "Combats productifs"
+        },
+        {
+          "id": 98,
+          "en": "Boosteriffic!",
+          "fr": "Boosté à bloc !"
+        },
+        {
+          "id": 99,
+          "en": "Bull in a China Shop",
+          "fr": "Éléphant dans un magasin de porcelaine"
+        },
+        {
+          "id": 100,
+          "en": "Tis Better to Receive",
+          "fr": "Il vaut mieux recevoir"
+        },
+        {
+          "id": 101,
+          "en": "The Blessings of Mercantilism",
+          "fr": "Les bienfaits du commerce"
+        },
+        {
+          "id": 102,
+          "en": "Cutting Losses",
+          "fr": "Limiter les pertes"
+        },
+        {
+          "id": 103,
+          "en": "Special Delivery",
+          "fr": "Livraison spéciale"
+        },
+        {
+          "id": 104,
+          "en": "The Daily Grind",
+          "fr": "Routine quotidienne"
+        },
+        {
+          "id": 105,
+          "en": "A Long Road",
+          "fr": "Un long chemin"
+        },
+        {
+          "id": 106,
+          "en": "Restocker's Paradise",
+          "fr": "Paradis du réassort"
+        },
+        {
+          "id": 107,
+          "en": "Hey, Big Spender",
+          "fr": "Gros dépensier"
+        },
+        {
+          "id": 108,
+          "en": "Catalog Shopper",
+          "fr": "Client sur catalogue"
+        },
+        {
+          "id": 109,
+          "en": "Collect Them All!",
+          "fr": "Attrapez-les tous !"
+        },
+        {
+          "id": 110,
+          "en": "Travelling Minstrel",
+          "fr": "Ménestrel errant"
+        },
+        {
+          "id": 111,
+          "en": "Best Customer Kupo",
+          "fr": "Meilleur client, kupo"
+        },
+        {
+          "id": 112,
+          "en": "Junkyard Diver",
+          "fr": "Ferrailleur"
+        },
+        {
+          "id": 113,
+          "en": "Queller",
+          "fr": "Dompteur"
+        },
+        {
+          "id": 114,
+          "en": "Limit Breaker",
+          "fr": "Briseur de limites"
+        },
+        {
+          "id": 115,
+          "en": "Praemonitus",
+          "fr": "Praemonitus"
+        },
+        {
+          "id": 116,
+          "en": "Magnus",
+          "fr": "Magnus"
+        },
+        {
+          "id": 117,
+          "en": "Odyssey",
+          "fr": "Odyssée"
+        },
+        {
+          "id": 118,
+          "en": "Gambler",
+          "fr": "Parieur"
+        },
+        {
+          "id": 119,
+          "en": "Historian",
+          "fr": "Historien"
+        },
+        {
+          "id": 144,
+          "en": "2991.0",
+          "fr": ""
+        },
+        {
+          "id": 145,
+          "en": "37379.0",
+          "fr": ""
+        },
+        {
+          "id": 146,
+          "en": "5903.0",
+          "fr": ""
+        },
+        {
+          "id": 147,
+          "en": "11957.0",
+          "fr": ""
+        },
+        {
+          "id": 148,
+          "en": "3001.0",
+          "fr": ""
+        },
+        {
+          "id": 149,
+          "en": "48566.0",
+          "fr": ""
+        },
+        {
+          "id": 150,
+          "en": "78640.0",
+          "fr": ""
+        },
+        {
+          "id": 151,
+          "en": "23957.0",
+          "fr": ""
+        },
+        {
+          "id": 152,
+          "en": "10040.0",
+          "fr": ""
+        },
+        {
+          "id": 153,
+          "en": "77204.0",
+          "fr": ""
+        },
+        {
+          "id": 154,
+          "en": "65629.0",
+          "fr": ""
+        },
+        {
+          "id": 155,
+          "en": "31034.0",
+          "fr": ""
+        },
+        {
+          "id": 156,
+          "en": "39118.0",
+          "fr": ""
+        },
+        {
+          "id": 157,
+          "en": "96452.0",
+          "fr": ""
+        },
+        {
+          "id": 158,
+          "en": "90257.0",
+          "fr": ""
+        },
+        {
+          "id": 159,
+          "en": "46061.0",
+          "fr": ""
+        },
+        {
+          "id": 160,
+          "en": "10882.0",
+          "fr": ""
+        },
+        {
+          "id": 161,
+          "en": "91063.0",
+          "fr": ""
+        },
+        {
+          "id": 162,
+          "en": "95803.0",
+          "fr": ""
+        },
+        {
+          "id": 163,
+          "en": "82716.0",
+          "fr": ""
+        },
+        {
+          "id": 164,
+          "en": "31942.0",
+          "fr": ""
+        },
+        {
+          "id": 165,
+          "en": "19847.0",
+          "fr": ""
+        },
+        {
+          "id": 166,
+          "en": "88812.0",
+          "fr": ""
+        },
+        {
+          "id": 167,
+          "en": "61125.0",
+          "fr": ""
+        },
+        {
+          "id": 168,
+          "en": "60085.0",
+          "fr": ""
+        },
+        {
+          "id": 169,
+          "en": "67871.0",
+          "fr": ""
+        },
+        {
+          "id": 170,
+          "en": "18945.0",
+          "fr": ""
+        },
+        {
+          "id": 171,
+          "en": "59264.0",
+          "fr": ""
+        },
+        {
+          "id": 172,
+          "en": "7580.0",
+          "fr": ""
+        },
+        {
+          "id": 173,
+          "en": "66013.0",
+          "fr": ""
+        },
+        {
+          "id": 174,
+          "en": "94718.0",
+          "fr": ""
+        },
+        {
+          "id": 175,
+          "en": "2943.0",
+          "fr": ""
+        },
+        {
+          "id": 176,
+          "en": "8155.0",
+          "fr": ""
+        },
+        {
+          "id": 177,
+          "en": "44127.0",
+          "fr": ""
+        },
+        {
+          "id": 178,
+          "en": "55490.0",
+          "fr": ""
+        },
+        {
+          "id": 179,
+          "en": "2864.0",
+          "fr": ""
+        },
+        {
+          "id": 180,
+          "en": "7001.0",
+          "fr": ""
+        },
+        {
+          "id": 181,
+          "en": "12988.0",
+          "fr": ""
+        },
+        {
+          "id": 182,
+          "en": "59126.0",
+          "fr": ""
+        },
+        {
+          "id": 183,
+          "en": "76890.0",
+          "fr": ""
+        },
+        {
+          "id": 184,
+          "en": "12905.0",
+          "fr": ""
+        },
+        {
+          "id": 185,
+          "en": "67762.0",
+          "fr": ""
+        },
+        {
+          "id": 186,
+          "en": "4199.0",
+          "fr": ""
+        },
+        {
+          "id": 187,
+          "en": "48727.0",
+          "fr": ""
+        },
+        {
+          "id": 188,
+          "en": "34906.0",
+          "fr": ""
+        },
+        {
+          "id": 189,
+          "en": "82563.0",
+          "fr": ""
+        },
+        {
+          "id": 190,
+          "en": "90229.0",
+          "fr": ""
+        },
+        {
+          "id": 191,
+          "en": "3294.0",
+          "fr": ""
+        },
+        {
+          "id": 192,
+          "en": "55520.0",
+          "fr": ""
+        },
+        {
+          "id": 193,
+          "en": "3881.0",
+          "fr": ""
+        },
+        {
+          "id": 194,
+          "en": "2971.0",
+          "fr": ""
+        },
+        {
+          "id": 195,
+          "en": "3318.0",
+          "fr": ""
+        },
+        {
+          "id": 196,
+          "en": "68849.0",
+          "fr": ""
+        },
+        {
+          "id": 197,
+          "en": "11774.0",
+          "fr": ""
+        },
+        {
+          "id": 198,
+          "en": "61050.0",
+          "fr": ""
+        },
+        {
+          "id": 199,
+          "en": "91741.0",
+          "fr": ""
+        },
+        {
+          "id": 200,
+          "en": "6144.0",
+          "fr": ""
+        },
+        {
+          "id": 201,
+          "en": "2958.0",
+          "fr": ""
+        },
+        {
+          "id": 202,
+          "en": "22938.0",
+          "fr": ""
+        },
+        {
+          "id": 203,
+          "en": "1752.0",
+          "fr": ""
+        },
+        {
+          "id": 204,
+          "en": "3946.0",
+          "fr": ""
+        },
+        {
+          "id": 205,
+          "en": "7813.0",
+          "fr": ""
+        },
+        {
+          "id": 206,
+          "en": "77172.0",
+          "fr": ""
+        },
+        {
+          "id": 207,
+          "en": "33961.0",
+          "fr": ""
+        },
+        {
+          "id": 208,
+          "en": "45451.0",
+          "fr": ""
+        },
+        {
+          "id": 209,
+          "en": "66107.0",
+          "fr": ""
+        },
+        {
+          "id": 210,
+          "en": "10027.0",
+          "fr": ""
+        },
+        {
+          "id": 211,
+          "en": "55398.0",
+          "fr": ""
+        },
+        {
+          "id": 212,
+          "en": "33215.0",
+          "fr": ""
+        },
+        {
+          "id": 213,
+          "en": "34347.0",
+          "fr": ""
+        },
+        {
+          "id": 214,
+          "en": "76762.0",
+          "fr": ""
+        },
+        {
+          "id": 215,
+          "en": "6642.0",
+          "fr": ""
+        },
+        {
+          "id": 216,
+          "en": "44015.0",
+          "fr": ""
+        },
+        {
+          "id": 217,
+          "en": "80824.0",
+          "fr": ""
+        },
+        {
+          "id": 218,
+          "en": "7828.0",
+          "fr": ""
+        },
+        {
+          "id": 219,
+          "en": "20463.0",
+          "fr": ""
+        },
+        {
+          "id": 220,
+          "en": "19055.0",
+          "fr": ""
+        },
+        {
+          "id": 221,
+          "en": "2276.0",
+          "fr": ""
+        },
+        {
+          "id": 222,
+          "en": "22096.0",
+          "fr": ""
+        },
+        {
+          "id": 223,
+          "en": "56059.0",
+          "fr": ""
+        },
+        {
+          "id": 224,
+          "en": "36905.0",
+          "fr": ""
+        },
+        {
+          "id": 225,
+          "en": "56763.0",
+          "fr": ""
+        },
+        {
+          "id": 226,
+          "en": "47659.0",
+          "fr": ""
+        },
+        {
+          "id": 227,
+          "en": "84229.0",
+          "fr": ""
+        },
+        {
+          "id": 228,
+          "en": "22012.0",
+          "fr": ""
+        },
+        {
+          "id": 229,
+          "en": "18976.0",
+          "fr": ""
+        },
+        {
+          "id": 230,
+          "en": "Temporary Accomplishment Text",
+          "fr": "Texte d'exploit temporaire"
+        },
+        {
+          "id": 231,
+          "en": "Connecting Hope",
+          "fr": "L'espoir qui unit"
+        },
+        {
+          "id": 232,
+          "en": "Bringer of the End",
+          "fr": "Porteur de la fin"
+        },
+        {
+          "id": 233,
+          "en": "Vested Researcher",
+          "fr": "Chercheur assidu"
+        },
+        {
+          "id": 234,
+          "en": "Dungeon Expert",
+          "fr": "Expert des donjons"
+        },
+        {
+          "id": 235,
+          "en": "The Great Conqueror",
+          "fr": "Le Grand Conquérant"
+        },
+        {
+          "id": 236,
+          "en": "Reincarnation of Ares",
+          "fr": "Réincarnation d'Arès"
+        },
+        {
+          "id": 237,
+          "en": "Arcade Champ",
+          "fr": "Champion d'Arcade"
+        },
+        {
+          "id": 238,
+          "en": "Speedster",
+          "fr": "Éclair"
+        },
+        {
+          "id": 239,
+          "en": "True Explorer",
+          "fr": "Véritable explorateur"
+        },
+        {
+          "id": 240,
+          "en": "Herculean Underdog",
+          "fr": "Outsider herculéen"
+        },
+        {
+          "id": 241,
+          "en": "White Belt",
+          "fr": "Ceinture blanche"
+        },
+        {
+          "id": 242,
+          "en": "Brown Belt",
+          "fr": "Ceinture marron"
+        },
+        {
+          "id": 243,
+          "en": "Black Belt",
+          "fr": "Karatéka"
+        },
+        {
+          "id": 244,
+          "en": "United We Stand",
+          "fr": "L'union fait la force"
+        },
+        {
+          "id": 245,
+          "en": "Trend Setter",
+          "fr": "Lanceur de tendances"
+        },
+        {
+          "id": 246,
+          "en": "Items Virtuoso",
+          "fr": "Virtuose des objets"
+        },
+        {
+          "id": 247,
+          "en": "Summon Master",
+          "fr": "Maître des invocations"
+        },
+        {
+          "id": 248,
+          "en": "Lord of Conquest",
+          "fr": "Seigneur de la conquête"
+        },
+        {
+          "id": 249,
+          "en": "Portrait Collector",
+          "fr": "Collectionneur de portraits"
+        },
+        {
+          "id": 250,
+          "en": "Formidable Ghouls",
+          "fr": "Redoutables goules"
+        }
+      ]
+    },
+    {
+      "sub_index": 6,
+      "count": 33,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Communications Mode",
+          "fr": "Mode Communications"
+        },
+        {
+          "id": 1,
+          "en": "◆Wireless Battles",
+          "fr": "◆Combats sans-fil"
+        },
+        {
+          "id": 2,
+          "en": "◆Group Battles",
+          "fr": "◆Combats d'équipe"
+        },
+        {
+          "id": 3,
+          "en": "◆Group Battle Precautions",
+          "fr": "◆Précautions en combat d'équipe"
+        },
+        {
+          "id": 4,
+          "en": "◆About Friend Cards",
+          "fr": "◆À propos des Cartes Ami"
+        },
+        {
+          "id": 5,
+          "en": "◆About Trade Mode",
+          "fr": "◆À propos du mode Échange"
+        },
+        {
+          "id": 6,
+          "en": "◆Importing and Exporting",
+          "fr": "◆Importer et exporter"
+        },
+        {
+          "id": 7,
+          "en": "As it seems that Laguna's got his hands tied, I guess\nwe should help out, too.\n\nOnline matches usually refer to <U+0010>脁<U+FF81>facing a friend\nnearby<U+001B>.\n\nYou'll be able to face anyone in the room you select.\n<U+0010>脁<U+FF81>But remember to be in the same room if you want to\nfight a pal.<U+001B> Oh, right, <U+0010>脁<U+FF81>each room only holds 16 people<U+001B>.",
+          "fr": "Laguna a l'air débordé, alors donnons-lui un\ncoup de main.\n\nLes matchs en ligne permettent d'<U+0010>脁<U+FF81>affronter un ami\nà proximité<U+001B>.\n\nVous pouvez défier n'importe qui dans votre salle.\n<U+0010>脁<U+FF81>Veillez à rejoindre la même salle pour affronter\nun ami.<U+001B> Ah, <U+0010>脁<U+FF81>chaque salle accueille 16 joueurs max<U+001B>."
+        },
+        {
+          "id": 8,
+          "en": "Next, we'll cover some more details about the rooms.\n\nThe <U+0010>膁<U+FF01>Customized Character Room<U+001B> allows\nplayers to <U+0010>脁<U+FF81>use the characters they've carefully\ncustomized and face one another<U+001B>.\n\nThe <U+0010>膁<U+FF01>Preset Character Room<U+001B> is a room\n<U+0010>脁<U+FF81>limiting customizations<U+001B> and is great when\nthe progress or level of the two players differs.",
+          "fr": "Voyons maintenant les détails des salles.\n\nLa <U+0010>膁<U+FF01>Salle Perso<U+001B> permet aux joueurs d'<U+0010>脁<U+FF81>utiliser leurs\npersonnages personnalisés pour s'affronter<U+001B>.\n\nLa <U+0010>膁<U+FF01>Salle Prédéfini<U+001B> <U+0010>脁<U+FF81>limite la personnalisation<U+001B>,\nce qui est idéal lorsque le niveau ou l'avancée\ndes deux joueurs diffère."
+        },
+        {
+          "id": 9,
+          "en": "<U+0010>膁<U+FF01>Friend Cards<U+001B> are traded between players in the same\nroom. You can view the cards you've obtained from the\n<U+0010>膁<U+FF01>Friend Cards List<U+001B> within the Communications Mode\nscreen.\n\nHere are some of the types of cards you may encounter:\n　<U+0015>┱: The Friend Card you give others\n　<U+0015>┡: Cards exchanged while online\n　<U+0015>┩: Cards from special circumstances",
+          "fr": "Les <U+0010>膁<U+FF01>Cartes Ami<U+001B> s'échangent entre joueurs d'une même\nsalle. Consultez vos cartes obtenues depuis la\n<U+0010>膁<U+FF01>Liste des Cartes Ami<U+001B> du Mode Communications.\n\nVoici les types de cartes que vous croiserez :\n　<U+0015>┱ : votre Carte Ami remise aux autres\n　<U+0015>┡ : cartes échangées en ligne\n　<U+0015>┩ : cartes obtenues dans des cas spéciaux"
+        },
+        {
+          "id": 10,
+          "en": "You can hold up to <U+0010>脁<U+FF81>25 Friend Cards<U+001B>, but they\nstart being deleted once your list is maxed out.\n\nYou can <U+0010>膁<U+FF01>lock<U+001B> Friend Cards you want to keep,\nand can do so by using the <U+0015>√. Remember, you\ncan only lock up to <U+0010>脁<U+FF81>9 cards<U+001B>.\n\nIf you want to save even more cards, I suggest\nusing the <U+0010>膁<U+FF01>Export<U+001B> feature to do so.",
+          "fr": "Vous pouvez garder jusqu'à <U+0010>脁<U+FF81>25 Cartes Ami<U+001B> ; au-delà,\nles plus anciennes sont effacées automatiquement.\n\nVous pouvez <U+0010>膁<U+FF01>verrouiller<U+001B> les cartes à conserver\navec <U+0015>√. Attention : vous ne pouvez verrouiller que\n<U+0010>脁<U+FF81>9 cartes au maximum<U+001B>.\n\nPour en sauvegarder davantage, utilisez la\nfonction <U+0010>膁<U+FF01>Exporter<U+001B>."
+        },
+        {
+          "id": 11,
+          "en": "<U+0010>膁<U+FF01>Group Battles<U+001B> refer to <U+0010>脁<U+FF81>online matches with up to\n10 players<U+001B> with preset rules.\n\nBut, it's not an all-out brawl. <U+0010>脁<U+FF81>This mode consists of\nparty battles between two groups of five players each.<U+001B>\n\nNoncombatants can <U+0010>脁<U+FF81>view the battle<U+001B> on their system.\nThere's also a <U+0010>脁<U+FF81>spectator mode<U+001B> for those who don't want\nto get in on the action and prefer to just watch.",
+          "fr": "Les <U+0010>膁<U+FF01>Combats d'équipe<U+001B> sont des <U+0010>脁<U+FF81>matchs en ligne\njusqu'à 10 joueurs<U+001B> selon des règles prédéfinies.\n\nMais ce n'est pas une mêlée générale : <U+0010>脁<U+FF81>deux équipes\nde cinq joueurs s'affrontent en duels successifs<U+001B>.\n\nLes autres joueurs peuvent <U+0010>脁<U+FF81>suivre le combat<U+001B> sur\nleur écran, et un <U+0010>脁<U+FF81>mode spectateur<U+001B> existe pour ceux\nqui préfèrent simplement regarder."
+        },
+        {
+          "id": 12,
+          "en": "First, someone's going to have to create a room and\nhost the fight, then wait for other players to join in.\n<U+0010>脁<U+FF81>\nGroup Battle rules are the same as online match\nrules, so you can select from Customization allowed or\npreset character battles<U+001B>.\n\nParticipants need to enter an existing room, and <U+0010>脁<U+FF81>select\na team once the number of participants is met<U+001B>.",
+          "fr": "D'abord, un joueur doit créer une salle et héberger\nla partie en attendant les autres participants.\n<U+0010>脁<U+FF81>\nLes règles sont identiques aux matchs en ligne :\npersonnages personnalisés ou prédéfinis<U+001B>.\n\nLes participants rejoignent une salle existante et\n<U+0010>脁<U+FF81>choisissent une équipe une fois au complet<U+001B>."
+        },
+        {
+          "id": 13,
+          "en": "One thing, the battle format is decided by the host\nplayer. Here're the details.\n\n<U+0010>膁<U+FF01>A tournament mode<U+001B> <U+0010>脁<U+FF81>where the winning player fights\nuntil they lose<U+001B>, or a <U+0010>膁<U+FF01>round-robin mode<U+001B>, <U+0010>脁<U+FF81>where the\nwin-lose of a match don't matter and player 1 from\nTeam A faces off against player 1 from Team B, etc.<U+001B>\n\nLet loose once the various options have been set!",
+          "fr": "L'hôte choisit le format de combat. En voici les\ndétails :\n\nLe <U+0010>膁<U+FF01>mode Tournoi<U+001B>, <U+0010>脁<U+FF81>où le vainqueur continue jusqu'à\nsa défaite<U+001B>, ou le <U+0010>膁<U+FF01>Duel tournant<U+001B>, <U+0010>脁<U+FF81>où chaque joueur\nde l'équipe A affronte son vis-à-vis de l'équipe B<U+001B>.\n\nLancez-vous une fois les options réglées !"
+        },
+        {
+          "id": 14,
+          "en": "There's one thing you should keep in mind when\nplaying Group Battles...\n\n<U+0010>膁<U+FF01>When one person's connection is lost, everyone\nbecomes disconnected<U+001B>, regardless of who it is. This\nhappens even if <U+0010>脁<U+FF81>you're in the midst of battle<U+001B>.\n\n<U+0010>脁<U+FF81>You'll need to be especially careful to ensure that you\ndon't end an important match early<U+001B>.",
+          "fr": "Gardez une chose importante à l'esprit lors des\nCombats d'équipe...\n\n<U+0010>膁<U+FF01>Si un seul joueur perd la connexion, tout le monde\nest déconnecté<U+001B>, même <U+0010>脁<U+FF81>en plein milieu d'un combat<U+001B>.\n\n<U+0010>脁<U+FF81>Veillez donc à ne pas interrompre prématurément\nun match important<U+001B>."
+        },
+        {
+          "id": 15,
+          "en": "For our spectator friends out there, there's always\ngoing to be a time when <U+0010>脁<U+FF81>you absolutely want to log\noff, right? Well, press <U+001E>Ⰱ+<U+001E>ⴁ+<U+001E>☁<U+001E>✁+<U+001E>␁<U+001E>━ to\ndisconnect<U+001B>, but...\n\n<U+0010>脁<U+FF81>This is a last resort. Like jumping off a giant cliff\n(trust me).<U+001B> I'd suggest asking a fighter to take the\nproper steps towards ending a fight to avoid any\nproblems later on.",
+          "fr": "Amis spectateurs, il vous arrivera sûrement de\n<U+0010>脁<U+FF81>vouloir quitter la partie en cours, non ? Appuyez\nsur <U+001E>Ⰱ+<U+001E>ⴁ+<U+001E>☁<U+001E>✁+<U+001E>␁<U+001E>━ pour vous déconnecter<U+001B>, mais...\n\n<U+0010>脁<U+FF81>C'est un dernier recours, comme sauter d'une falaise\n(croyez-moi).<U+001B> Mieux vaut demander à un combattant\nde clore la partie proprement pour éviter tout souci."
+        },
+        {
+          "id": 16,
+          "en": "...\n(You can check the details of a card by highlighting\nit and pressing <U+001E>、.)\n\n...?\n(<U+0010>脁<U+FF81>You can change the information shown by pressing\n<U+001E>⨁ or <U+001E>⬁.<U+001B> Information of each member in a Ghost Party\nis also displayed. Hm? Interested in what the last\npage mentions are you?)",
+          "fr": "...\n(Affichez les détails d'une carte en la sélectionnant\net en appuyant sur <U+001E>、.)\n\n... ?\n(<U+0010>脁<U+FF81>Changez les infos affichées avec <U+001E>⨁ ou <U+001E>⬁.<U+001B>\nLes infos de chaque membre d'une équipe Fantôme\ns'affichent aussi. Hm ? Curieux de voir la dernière\npage ?)"
+        },
+        {
+          "id": 17,
+          "en": "...\n(This page <U+0010>脁<U+FF81>details the DDFF play information<U+001B> for the\ncard's owner. Think of it like a list of that player's\nachievements.)\n\n...\n(You don't get rewards, but you can still gloat, right?\n<U+0010>脁<U+FF81>Meeting the requirements will cause the details to\ndisplay<U+001B>.)",
+          "fr": "...\n(Cette page <U+0010>脁<U+FF81>détaille les statistiques DDFF<U+001B> du\npropriétaire de la carte, un peu comme sa liste\nd'exploits.)\n\n...\n(Pas de récompense à la clé, mais de quoi frimer,\nnon ? <U+0010>脁<U+FF81>Remplissez les conditions pour afficher\nles détails<U+001B>.)"
+        },
+        {
+          "id": 18,
+          "en": "...\n(There are some achievements that only appear\nwhen you exceed the requirements shown. You'll be\ngreater than some president if you can unlock every\nachievement.)",
+          "fr": "...\n(Certains exploits n'apparaissent qu'en dépassant\nles conditions affichées. Vous aurez l'étoffe d'un\nprésident si vous parvenez à tous les débloquer.)"
+        },
+        {
+          "id": 19,
+          "en": "...?\n(So you want someone else's Friend Card, do you?\nYou can gain Friend Cards <U+0010>脁<U+FF81>or even collect quests<U+001B> if\nyou use the <U+0010>膁<U+FF01>Communications<U+001B> function.)\n\n...\n(You can receive up to 16 quests per transmission, but\nyou'll have to choose to export <U+0010>脁<U+FF81>your Friend Card or a\nquest only<U+001B>.)",
+          "fr": "... ?\n(Vous voulez la Carte Ami d'un autre joueur ?\nObtenez des Cartes Ami <U+0010>脁<U+FF81>et même des quêtes<U+001B> via\nla fonction <U+0010>膁<U+FF01>Communications<U+001B>.)\n\n...\n(Vous pouvez recevoir jusqu'à 16 quêtes par envoi,\nmais il faut choisir d'exporter <U+0010>脁<U+FF81>votre Carte Ami ou\nune quête uniquement<U+001B>.)"
+        },
+        {
+          "id": 20,
+          "en": "...\n(Once you've battled against someone's Ghost Player\nand <U+0010>脁<U+FF81>meet them again<U+001B>, you may get a special reward.)\n\n...\n(Remember, you can change your Friend Card settings\nfrom the <U+0010>膁<U+FF01>Data Config<U+001B> menu, so be sure\nto check that out, too.)",
+          "fr": "...\n(Après avoir affronté le joueur Fantôme d'un ami,\n<U+0010>脁<U+FF81>recroisez-le<U+001B> pour obtenir une récompense spéciale.)\n\n...\n(Vous pouvez modifier les réglages de votre Carte\nAmi depuis le menu <U+0010>膁<U+FF01>Config. données<U+001B>, pensez à\ny jeter un œil.)"
+        },
+        {
+          "id": 21,
+          "en": "Hey, good job, Ward.\nI'm sure all these guys understood what you\nwanted to say.\n\nAlright, one final note from me. <U+0010>膁<U+FF01>Friend Cards<U+001B> can\nbe <U+0010>脁<U+FF81>saved to or read from the storage media<U+001B>.",
+          "fr": "Beau travail, Ward.\nJe suis sûr que tout le monde a compris ce que tu\nvoulais dire.\n\nUne dernière chose : les <U+0010>膁<U+FF01>Cartes Ami<U+001B> peuvent être\n<U+0010>脁<U+FF81>sauvegardées ou chargées depuis la carte mémoire<U+001B>."
+        },
+        {
+          "id": 22,
+          "en": "If you want to read, or rather import data, select\n<U+0010>膁<U+FF01>Communications Mode: Import<U+001B> and then\nselect a card you want to import.\n\nIf you want to read, or export data, select the\ncard you want to export from the <U+0010>膁<U+FF01>Friend\nCard List<U+001B>, and press <U+001E>老 to export.",
+          "fr": "Pour charger ou importer des données, choisissez\n<U+0010>膁<U+FF01>Mode Communications : Importer<U+001B>, puis sélectionnez\nla carte souhaitée.\n\nPour exporter des données, choisissez la carte dans\nla <U+0010>膁<U+FF01>Liste des Cartes Ami<U+001B> et appuyez sur <U+001E>老."
+        },
+        {
+          "id": 23,
+          "en": "If you import <U+0010>脁<U+FF81>a Friend Card you already have<U+001B>, it'll be\n<U+0010>脁<U+FF81>treated as a new card with the same player name<U+001B>.\n\nMeeting with that friend in the Online Lobby will only <U+0010>脁<U+FF81>\nupdate the original Friend Card you had<U+001B>.\n\nBut there is a way to update the newer Friend Card you\nimported. To do this, you just need to delete the card\nyou currently have, and re-import it.",
+          "fr": "Si vous importez <U+0010>脁<U+FF81>une Carte Ami déjà possédée<U+001B>, elle\nsera <U+0010>脁<U+FF81>traitée comme une nouvelle carte du même nom<U+001B>.\n\nRetrouver cet ami dans le salon mettra à jour <U+0010>脁<U+FF81>votre\nCarte Ami d'origine uniquement<U+001B>.\n\nPour mettre à jour la carte importée, supprimez\nl'ancienne carte puis réimportez la nouvelle."
+        },
+        {
+          "id": 24,
+          "en": "Artifacts",
+          "fr": "Artefacts"
+        },
+        {
+          "id": 25,
+          "en": "◆Artifacts",
+          "fr": "◆Artefacts"
+        },
+        {
+          "id": 26,
+          "en": "◆Renaming and Artifact History",
+          "fr": "◆Renommer et historique d'artefact"
+        },
+        {
+          "id": 27,
+          "en": "◆Artifact Attributes",
+          "fr": "◆Attributs d'artefact"
+        },
+        {
+          "id": 28,
+          "en": "You may come across an item with a <U+001E>ᔁ icon\n<U+0010>脁<U+FF81>after online matches<U+001B>.\n\nThese are <U+0010>膁<U+FF01>Artifacts<U+001B> and are <U+0010>脁<U+FF81>items equipped by\nyour opponent that have changed into a new item<U+001B>.\n\nThis time around they're <U+0010>脁<U+FF81>dropped in Ghost battles too<U+001B>,\nso be sure to check out the Friend Card details.",
+          "fr": "Vous trouverez parfois un objet marqué d'un <U+001E>ᔁ\n<U+0010>脁<U+FF81>après un match en ligne<U+001B>.\n\nCe sont des <U+0010>膁<U+FF01>Artefacts<U+001B>, des <U+0010>脁<U+FF81>objets équipés par\nl'ennemi qui ont muté en un nouvel objet<U+001B>.\n\nOn en obtient aussi <U+0010>脁<U+FF81>en combat Fantôme<U+001B>, alors\npensez à consulter vos Cartes Ami."
+        },
+        {
+          "id": 29,
+          "en": "You may have obtained an artifact, but it may\nhave come with a name like...<U+001E>ᤁManly Charm<U+001E>ᐁ\n\nIf you find items with the <U+001E>ᐁ icon, <U+0010>脁<U+FF81>it'll remain\nunequippable until you rename the thing<U+001B>.\n\nSelecting the <U+001E>ᐁ on the right side of the screen allows\nyou to <U+0010>膁<U+FF01>rename<U+001B> the item. And don't worry, the item's\nattributes are not affected by the name you give it.",
+          "fr": "Un artefact obtenu peut porter un nom tel que...\n<U+001E>ᤁCharme viril<U+001E>ᐁ.\n\nTant qu'un objet porte l'icône <U+001E>ᐁ, <U+0010>脁<U+FF81>il reste\nimpossible à équiper avant d'être renommé<U+001B>.\n\nSélectionnez <U+001E>ᐁ à droite de l'écran pour <U+0010>膁<U+FF01>renommer<U+001B>\nl'objet. Le nom choisi n'affecte pas ses attributs."
+        },
+        {
+          "id": 30,
+          "en": "A history is created when an artifact's renamed. The\nhistory <U+0010>脁<U+FF81>details the last five names used and up to\n50 players who have owned it<U+001B>. But the artifact can be\n<U+0010>脁<U+FF81>renamed even after the limit has been reached<U+001B>.\n\nThis isn't a friendly feature for those who have used\nan awful name. <U+0010>脁<U+FF81>You give the item new attributes when\nyou rename them<U+001B>.",
+          "fr": "Renommer un artefact crée un historique indiquant\n<U+0010>脁<U+FF81>ses cinq derniers noms et jusqu'à 50 propriétaires<U+001B>.\nIl reste possible de <U+0010>脁<U+FF81>le renommer même une fois\ncette limite atteinte<U+001B>.\n\nPas idéal pour ceux qui choisissent un nom douteux.\n<U+0010>脁<U+FF81>Renommer l'objet lui confère de nouveaux attributs<U+001B>."
+        },
+        {
+          "id": 31,
+          "en": "By the way, <U+0010>脁<U+FF81>you can sell unwanted\nartifacts by pressing <U+001E>⸁<U+001B>.\nBut the <U+0010>膁<U+FF01>shops<U+001B> don't deal\nwith these items, so be careful.",
+          "fr": "Par ailleurs, <U+0010>脁<U+FF81>vous pouvez vendre vos artefacts\ninutiles avec <U+001E>⸁<U+001B>.\nMais les <U+0010>膁<U+FF01>boutiques<U+001B> ne reprennent pas ces\nobjets, alors soyez vigilant."
+        },
+        {
+          "id": 32,
+          "en": "...\n(Want to know more about changes to abilities?\nThe name doesn't matter... I'm sure Kiros covered that.)\n\n...\n(For abilities, <U+0010>脁<U+FF81>they may not change even after a\nrenaming<U+001B> as changes are random. <U+0010>脁<U+FF81>The longer the\nhistory, the better the artifact is<U+001B>. You may get a\nbad ability, but don't give up and keep trying.)",
+          "fr": "...\n(Curieux de savoir comment changent ses effets ?\nPeu importe le nom... Kiros a dû vous l'expliquer.)\n\n...\n(Les effets <U+0010>脁<U+FF81>ne changent pas toujours après un\nrenommage<U+001B>, car c'est aléatoire. <U+0010>脁<U+FF81>Plus l'historique\nest long, plus l'artefact est puissant<U+001B>. Persévérez !)"
+        }
+      ]
+    },
+    {
+      "sub_index": 7,
+      "count": 22,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Edit Party",
+          "fr": "Modifier l'équipe"
+        },
+        {
+          "id": 1,
+          "en": "Change Name",
+          "fr": "Changer le nom"
+        },
+        {
+          "id": 2,
+          "en": "Delete Party",
+          "fr": "Supprimer l'équipe"
+        },
+        {
+          "id": 3,
+          "en": "Undecided",
+          "fr": "Indécis"
+        },
+        {
+          "id": 4,
+          "en": "Party A",
+          "fr": "Équipe A"
+        },
+        {
+          "id": 5,
+          "en": "Party B",
+          "fr": "Équipe B"
+        },
+        {
+          "id": 6,
+          "en": "Party C",
+          "fr": "Équipe C"
+        },
+        {
+          "id": 7,
+          "en": "Party D",
+          "fr": "Équipe D"
+        },
+        {
+          "id": 8,
+          "en": "Party E",
+          "fr": "Équipe E"
+        },
+        {
+          "id": 9,
+          "en": "Load party edit menu",
+          "fr": "Charger le menu d'édition d'équipe"
+        },
+        {
+          "id": 10,
+          "en": "OK",
+          "fr": "OK"
+        },
+        {
+          "id": 11,
+          "en": "[",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "]",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "Another character has this equipped.",
+          "fr": "Un autre personnage porte déjà cet objet."
+        },
+        {
+          "id": 14,
+          "en": "Do you wish to delete this party?",
+          "fr": "Voulez-vous supprimer cette équipe ?"
+        },
+        {
+          "id": 15,
+          "en": "Rename this party?",
+          "fr": "Renommer cette équipe ?"
+        },
+        {
+          "id": 16,
+          "en": "Other players can see your party name during wireless\nplay. Avoid entering any sensitive information.",
+          "fr": "Les autres joueurs voient le nom de votre équipe\nen sans-fil. Évitez toute donnée personnelle."
+        },
+        {
+          "id": 17,
+          "en": "Rename later",
+          "fr": "Renommer plus tard"
+        },
+        {
+          "id": 18,
+          "en": "<U+001E>␁<U+001E>━Set",
+          "fr": "<U+001E>␁<U+001E>━Équiper"
+        },
+        {
+          "id": 19,
+          "en": "<U+001E>、Look",
+          "fr": "<U+001E>、Examiner"
+        },
+        {
+          "id": 20,
+          "en": "<U+001E>⸁Customization",
+          "fr": "<U+001E>⸁Personnalisation"
+        },
+        {
+          "id": 21,
+          "en": "Job Bonus Settings",
+          "fr": "Bonus de job"
+        }
+      ]
+    },
+    {
+      "sub_index": 8,
+      "count": 35,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Freelancer",
+          "fr": "Free-lance"
+        },
+        {
+          "id": 1,
+          "en": "Warrior",
+          "fr": "Guerrier"
+        },
+        {
+          "id": 2,
+          "en": "Monk",
+          "fr": "Moine"
+        },
+        {
+          "id": 3,
+          "en": "Thief",
+          "fr": "Voleur"
+        },
+        {
+          "id": 4,
+          "en": "Dark Knight",
+          "fr": "Chevalier noir"
+        },
+        {
+          "id": 5,
+          "en": "Dragoon",
+          "fr": "Chevalier dragon"
+        },
+        {
+          "id": 6,
+          "en": "White Mage",
+          "fr": "Mage blanc"
+        },
+        {
+          "id": 7,
+          "en": "Black Mage",
+          "fr": "Mage noir"
+        },
+        {
+          "id": 8,
+          "en": "Summoner",
+          "fr": "Invocateur"
+        },
+        {
+          "id": 9,
+          "en": "Mime",
+          "fr": "Mime"
+        },
+        {
+          "id": 10,
+          "en": "Knight",
+          "fr": "Chevalier"
+        },
+        {
+          "id": 11,
+          "en": "Samurai",
+          "fr": "Samouraï"
+        },
+        {
+          "id": 12,
+          "en": "Berserker",
+          "fr": "Berserker"
+        },
+        {
+          "id": 13,
+          "en": "Mystic Knight",
+          "fr": "Lame-mage"
+        },
+        {
+          "id": 14,
+          "en": "Ninja",
+          "fr": "Ninja"
+        },
+        {
+          "id": 15,
+          "en": "Sage",
+          "fr": "Sage"
+        },
+        {
+          "id": 16,
+          "en": "FL",
+          "fr": "FL"
+        },
+        {
+          "id": 17,
+          "en": "WR",
+          "fr": "GR"
+        },
+        {
+          "id": 18,
+          "en": "MO",
+          "fr": "MO"
+        },
+        {
+          "id": 19,
+          "en": "TF",
+          "fr": "VO"
+        },
+        {
+          "id": 20,
+          "en": "DK",
+          "fr": "CN"
+        },
+        {
+          "id": 21,
+          "en": "DG",
+          "fr": "CD"
+        },
+        {
+          "id": 22,
+          "en": "WM",
+          "fr": "MB"
+        },
+        {
+          "id": 23,
+          "en": "BM",
+          "fr": "MN"
+        },
+        {
+          "id": 24,
+          "en": "SM",
+          "fr": "IN"
+        },
+        {
+          "id": 25,
+          "en": "MM",
+          "fr": "MI"
+        },
+        {
+          "id": 26,
+          "en": "KN",
+          "fr": "CH"
+        },
+        {
+          "id": 27,
+          "en": "SA",
+          "fr": "SA"
+        },
+        {
+          "id": 28,
+          "en": "BR",
+          "fr": "BR"
+        },
+        {
+          "id": 29,
+          "en": "MK",
+          "fr": "LM"
+        },
+        {
+          "id": 30,
+          "en": "NJ",
+          "fr": "NJ"
+        },
+        {
+          "id": 31,
+          "en": "SG",
+          "fr": "SG"
+        },
+        {
+          "id": 32,
+          "en": "(",
+          "fr": ""
+        },
+        {
+          "id": 33,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 34,
+          "en": ")",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 9,
+      "count": 53,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Initial Stage Bravery",
+          "fr": "Bravoure de zone initiale"
+        },
+        {
+          "id": 1,
+          "en": "Stage Bravery Recovery Time",
+          "fr": "Récupération Bravoure de zone"
+        },
+        {
+          "id": 2,
+          "en": "Banish Trap Damage",
+          "fr": "Dégâts piège Bannissement"
+        },
+        {
+          "id": 3,
+          "en": "Warp Damage",
+          "fr": "Dégâts de téléportation"
+        },
+        {
+          "id": 4,
+          "en": "Critical Hit Rate",
+          "fr": "Taux de coups critiques"
+        },
+        {
+          "id": 5,
+          "en": "Critical Damage",
+          "fr": "Dégâts critiques"
+        },
+        {
+          "id": 6,
+          "en": "EX Core Appearance Rate",
+          "fr": "Apparition des EX Cores"
+        },
+        {
+          "id": 7,
+          "en": "EX Core Absorption",
+          "fr": "Absorption des EX Cores"
+        },
+        {
+          "id": 8,
+          "en": "EX Force Absorption",
+          "fr": "Absorption de Force EX"
+        },
+        {
+          "id": 9,
+          "en": "EX Mode Duration",
+          "fr": "Durée du Mode EX"
+        },
+        {
+          "id": 10,
+          "en": "Wall Rush Damage",
+          "fr": "Dégâts de Projection"
+        },
+        {
+          "id": 11,
+          "en": "Bravery Bonus",
+          "fr": "Bonus de Bravoure"
+        },
+        {
+          "id": 12,
+          "en": "Stage bravery at start of battle\nchanges based on set percentage.\n<U+0010>Ɓ<U+FF01>Does not apply to Story Mode<U+001B>",
+          "fr": "Modifie la Bravoure de zone initiale\nselon le pourcentage défini.\n<U+0010>Ɓ<U+FF01>Sans effet en Mode Histoire<U+001B>"
+        },
+        {
+          "id": 13,
+          "en": "Time required for stage bravery\nto recover changes based on set\npercentage.",
+          "fr": "Modifie le temps de récupération\nde la Bravoure de zone selon le\npourcentage défini."
+        },
+        {
+          "id": 14,
+          "en": "Damage received when caught in\nBanish Traps changes based on set\npercentage.",
+          "fr": "Modifie les dégâts subis dans les\npièges Bannissement selon le\npourcentage défini."
+        },
+        {
+          "id": 15,
+          "en": "Damage received when warped from\nBanish Traps changes based on set\npercentage.",
+          "fr": "Modifie les dégâts subis lors d'une\ntéléportation de piège selon le\npourcentage défini."
+        },
+        {
+          "id": 16,
+          "en": "Set critical hit rate chances.\nThe higher the number the more\nlikely critical hits occur, while\nsetting this to 0 disables critical hits.",
+          "fr": "Définit le taux de coups critiques.\nPlus la valeur est élevée, plus ils\nsont fréquents ; à 0, ils sont\ndésactivés."
+        },
+        {
+          "id": 17,
+          "en": "Set damage inflicted as a percentage\nwhen critical hits connect.\n<U+0010>Ɓ<U+FF01>Does not apply to Story Mode<U+001B>",
+          "fr": "Définit les dégâts infligés (%)\nlors des coups critiques.\n<U+0010>Ɓ<U+FF01>Sans effet en Mode Histoire<U+001B>"
+        },
+        {
+          "id": 18,
+          "en": "Select one of four settings\nfor frequency of EX Cores appearing.\nSelecting 0 will make none appear.",
+          "fr": "Choisissez l'un des quatre réglages\nde fréquence des EX Cores.\nÀ 0, aucun EX Core n'apparaît."
+        },
+        {
+          "id": 19,
+          "en": "Set how much the EX Gauge rises\nwhen an EX Core is obtained.\nSelecting 0 will make the gauge\nremain static.",
+          "fr": "Définit le gain de Jauge EX lors\nde la prise d'un EX Core.\nÀ 0, la jauge reste fixe."
+        },
+        {
+          "id": 20,
+          "en": "EX Point Multiplier (Force)\nSet how much the EX Gauge rises when\nEX Force is absorbed. Selecting 0\nwill make the gauge remain static.",
+          "fr": "Multiplicateur EX (Force)\nDéfinit le gain de Jauge EX lors de\nl'absorption de Force EX. À 0,\nla jauge reste fixe."
+        },
+        {
+          "id": 21,
+          "en": "Set duration of EX Mode in seconds.\nDoes not include boost via equipment.",
+          "fr": "Définit la durée du Mode EX (en s).\nN'inclut pas les bonus d'équipement."
+        },
+        {
+          "id": 22,
+          "en": "Select how much additional damage (%)\nis inflicted upon receiving Wall Rush\ndamage.",
+          "fr": "Définit les dégâts supplémentaires (%)\ninfligés lors d'une Projection."
+        },
+        {
+          "id": 23,
+          "en": "Select a percentage to increase\ninitial bravery by. Selecting +\nincreases, and - decreases bravery.\n<U+0010>Ɓ<U+FF01>Does not affect Story Mode<U+001B>",
+          "fr": "Définit le modificateur (%) de la\nBravoure initiale. + l'augmente,\n- la diminue.\n<U+0010>Ɓ<U+FF01>Sans effet en Mode Histoire<U+001B>"
+        },
+        {
+          "id": 24,
+          "en": "Official",
+          "fr": "Officielle"
+        },
+        {
+          "id": 25,
+          "en": "Off. (Skill)",
+          "fr": "Off. (Talent)"
+        },
+        {
+          "id": 26,
+          "en": "EX-Centric",
+          "fr": "Axe EX"
+        },
+        {
+          "id": 27,
+          "en": "AST-Centric",
+          "fr": "Axe Assaut"
+        },
+        {
+          "id": 28,
+          "en": "BRV-Centric",
+          "fr": "Axe Bravoure"
+        },
+        {
+          "id": 29,
+          "en": "Stage Bravery",
+          "fr": "Bravoure de zone"
+        },
+        {
+          "id": 30,
+          "en": "Assist Break Rate",
+          "fr": "Taux Choc d'assaut"
+        },
+        {
+          "id": 31,
+          "en": "EX Break Rate",
+          "fr": "Taux Choc EX"
+        },
+        {
+          "id": 32,
+          "en": "Select either 100 or 0.\nSelecting 0 will disable receiving\nstage bravery upon breaking opponent.",
+          "fr": "Choisissez 100 ou 0.\nÀ 0, le gain de Bravoure de zone\naprès un Choc est désactivé."
+        },
+        {
+          "id": 33,
+          "en": "Select either 100 or 0.\nSelecting 0 will disable Assist Breaks.",
+          "fr": "Choisissez 100 ou 0.\nÀ 0, les Chocs d'assaut sont\ndésactivés."
+        },
+        {
+          "id": 34,
+          "en": "Select either 100 or 0.\nSelecting 0 will disable EX Breaks.",
+          "fr": "Choisissez 100 ou 0.\nÀ 0, les Chocs EX sont\ndésactivés."
+        },
+        {
+          "id": 35,
+          "en": "EX Revenge Duration",
+          "fr": "Durée Vengeance EX"
+        },
+        {
+          "id": 36,
+          "en": "Assist Gauge Charge (Attack)",
+          "fr": "Charge Jauge d'assaut (Attaque)"
+        },
+        {
+          "id": 37,
+          "en": "Assist Gauge Charge (Hit)",
+          "fr": "Charge Jauge d'assaut (Impact)"
+        },
+        {
+          "id": 38,
+          "en": "Assist Lock Duration",
+          "fr": "Durée Blocage d'assaut"
+        },
+        {
+          "id": 39,
+          "en": "Assist Gauge Depletion Rate",
+          "fr": "Baisse de la Jauge d'assaut"
+        },
+        {
+          "id": 40,
+          "en": "EX Damage from Assist Attack",
+          "fr": "Dégâts EX par attaque d'assaut"
+        },
+        {
+          "id": 41,
+          "en": "Set a percentage by which the Assist\nGauge increases by when using an attack.",
+          "fr": "Définit le gain (%) de Jauge d'assaut\nlors du lancement d'une attaque."
+        },
+        {
+          "id": 42,
+          "en": "Set a percentage by which the Assist\nGauge increases by when an attack\nconnects.",
+          "fr": "Définit le gain (%) de Jauge d'assaut\nlorsqu'une attaque touche."
+        },
+        {
+          "id": 43,
+          "en": "Sets how long an Assist Lock lasts\nvia percentage.\nSelecting 0 dissolves an Assist Lock\nimmediately.",
+          "fr": "Définit la durée (%) d'un Blocage\nd'assaut.\nÀ 0, le blocage est annulé\nimmédiatement."
+        },
+        {
+          "id": 44,
+          "en": "Set how quickly the Assist Gauge\ndepletes by (%).\nSelecting 0 will disable depletion\nof the gauge.",
+          "fr": "Définit la vitesse de baisse (%) de\nla Jauge d'assaut.\nÀ 0, la jauge ne baisse pas."
+        },
+        {
+          "id": 45,
+          "en": "Set how much the EX Gauge depletes by\n(%) when an Assist Attack connects.",
+          "fr": "Définit la baisse (%) de Jauge EX\nlorsqu'une attaque d'assaut touche."
+        },
+        {
+          "id": 46,
+          "en": "Set duration of EX Revenge in seconds.\nDoes not include boost via equipment.",
+          "fr": "Définit la durée de la Vengeance EX\n(en s). N'inclut pas les bonus\nd'équipement."
+        },
+        {
+          "id": 47,
+          "en": "Standard rule for Group Battles with breakable\naccessories and powerful Summonstones disabled.",
+          "fr": "Règle standard pour les combats d'équipe : accessoires\nfragiles et Chimérites puissantes désactivés."
+        },
+        {
+          "id": 48,
+          "en": "A technical rule for those who wish to focus\non skilled action battles.",
+          "fr": "Règle technique destinée à ceux qui privilégient\ndes duels basés sur la maîtrise pure."
+        },
+        {
+          "id": 49,
+          "en": "A rule making EX Force easier to absorb and EX Mode last longer.",
+          "fr": "Règle facilitant l'absorption de Force EX et prolongeant le Mode EX."
+        },
+        {
+          "id": 50,
+          "en": "A rule focused on the use of support by making the\nAssist Gauge fill more rapidly and deplete slower.",
+          "fr": "Règle axée sur le soutien : la Jauge d'assaut se\nremplit plus vite et se vide plus lentement."
+        },
+        {
+          "id": 51,
+          "en": "A dynamic rule that makes bravery stats change rapidly.",
+          "fr": "Règle dynamique faisant varier rapidement la Bravoure."
+        },
+        {
+          "id": 52,
+          "en": "Choose original battle rules of your own design.",
+          "fr": "Choisissez des règles de combat personnalisées."
+        }
+      ]
+    },
+    {
+      "sub_index": 10,
+      "count": 33,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Data Config",
+          "fr": "Config. données"
+        },
+        {
+          "id": 1,
+          "en": "◆Play Plan and Bonus Day",
+          "fr": "◆Plan de jeu et Jour bonus"
+        },
+        {
+          "id": 2,
+          "en": "◆Party Basics",
+          "fr": "◆Bases des équipes"
+        },
+        {
+          "id": 3,
+          "en": "◆Party: Job Bonuses",
+          "fr": "◆Équipe : bonus de job"
+        },
+        {
+          "id": 4,
+          "en": "◆Friend Card Basics",
+          "fr": "◆Bases des Cartes Ami"
+        },
+        {
+          "id": 5,
+          "en": "◆Friend Cards: Ghosts",
+          "fr": "◆Cartes Ami : fantômes"
+        },
+        {
+          "id": 6,
+          "en": "◆Original Rule Basics",
+          "fr": "◆Bases des règles persos"
+        },
+        {
+          "id": 7,
+          "en": "◆Configuring the Original Rules",
+          "fr": "◆Configurer les règles persos"
+        },
+        {
+          "id": 8,
+          "en": "◆Party: Job Icons",
+          "fr": "◆Équipe : icônes de job"
+        },
+        {
+          "id": 9,
+          "en": "You remember choosing a <U+0010>膁<U+FF01>Play Plan<U+001B> and <U+0010>膁<U+FF01>Bonus Day<U+001B>,\nright? <U+0010>脁<U+FF81>What sort of gamer are you? Which day of the\nweek do you play the most?<U+001B> Remember?\n\nBe sure to drop on by if you want to change any of\nthose settings, 'cause there are times you want to\nchange things up during a journey, right?\n\nHm? You want to know why I asked about that stuff?",
+          "fr": "Vous vous souvenez avoir choisi un <U+0010>膁<U+FF01>Plan de jeu<U+001B>\net un <U+0010>膁<U+FF01>Jour bonus<U+001B> ? <U+0010>脁<U+FF81>Quel genre de joueur êtes-vous ?\nQuel jour de la semaine jouez-vous le plus ?<U+001B>\n\nRepassez par ici si vous souhaitez changer ces\nréglages : on a parfois envie de varier en cours\nde route, non ?\n\nHm ? Vous voulez savoir à quoi ça sert ?"
+        },
+        {
+          "id": 10,
+          "en": "See the Chocobo in the lower right of the <U+0010>脁<U+FF81>Customization\nMenu<U+001B>? The path it takes and the treasures it'll dig up\nfor you depends on which <U+0010>膁<U+FF01>Play Plan<U+001B> you selected.\n\nNow the <U+0010>膁<U+FF01>Bonus Day<U+001B> is a <U+0010>脁<U+FF81>day where you can get all kinds\nof bonuses<U+001B>, 'cause you want to be able to rack up the\ngil on a day you spend time playing!\n\nThat's about all I have to tell you. It's been helpful, no?",
+          "fr": "Vous voyez le Chocobo en bas à droite du <U+0010>脁<U+FF81>menu\nPersonnalisation<U+001B> ? Son trajet et les trésors qu'il\ndéterre dépendent du <U+0010>膁<U+FF01>Plan de jeu<U+001B> choisi.\n\nQuant au <U+0010>膁<U+FF01>Jour bonus<U+001B>, c'est un <U+0010>脁<U+FF81>jour offrant divers\nbonus<U+001B> pour amasser un maximum de gils les jours\noù vous avez le temps de jouer !\n\nVoilà tout ce qu'il faut savoir. Utile, non ?"
+        },
+        {
+          "id": 11,
+          "en": "Hey, let me do some explaining too! I want to prove\nmyself you know!\n\nThe <U+0010>膁<U+FF01>Party screen<U+001B> allows you to <U+0010>脁<U+FF81>select characters in\nyour party when you take part in wireless party battles\nor free battles<U+001B>. <U+0010>脁<U+FF81>You can't use locked characters<U+001B>, so if\nyou want to use those Chaos guys, be sure to unlock\nthem from the <U+0010>膁<U+FF01>PP Catalog<U+001B> first.",
+          "fr": "Hé, laissez-moi expliquer aussi ! Je veux faire\nmes preuves, moi aussi !\n\nL'<U+0010>膁<U+FF01>écran Équipe<U+001B> permet de <U+0010>脁<U+FF81>choisir vos combattants\npour les matchs d'équipe sans-fil ou libres<U+001B>.\n<U+0010>脁<U+FF81>Les persos verrouillés sont indisponibles<U+001B> : pensez\nà les débloquer dans le <U+0010>膁<U+FF01>Catalogue PP<U+001B> d'abord."
+        },
+        {
+          "id": 12,
+          "en": "Once you've set up your party, you need to choose\na <U+0010>膁<U+FF01>job bonus<U+001B> for each character.\n\nThese bonuses slightly alter your character's stats.\n\nEach job has a unique attribute, like <U+0010>脁<U+FF81>increased attack\npower for Warriors or increased physical attacks\nfor Monks<U+001B>, just to name a few.",
+          "fr": "Une fois votre équipe formée, choisissez un\n<U+0010>膁<U+FF01>bonus de job<U+001B> pour chaque personnage.\n\nCes bonus modifient légèrement vos attributs.\n\nChaque job a un effet propre, comme <U+0010>脁<U+FF81>un bonus\nd'attaque pour les Guerriers ou des coups\nphysiques renforcés pour les Moines<U+001B>."
+        },
+        {
+          "id": 13,
+          "en": "Even better, you'll create <U+0010>膁<U+FF01>advanced jobs<U+001B> by meeting\ncertain conditions during party battles!\n\nSee those job bonuses that you can't select and are\ngreyed out, like the Knight or Samurai? Those are\nadvanced jobs.\n\nNow let's get to the down and dirty on how to create\nthese jobs.",
+          "fr": "Mieux encore, vous pouvez créer des <U+0010>膁<U+FF01>jobs avancés<U+001B>\nen remplissant certaines conditions en duel !\n\nVous voyez les bonus de job grisés, comme\nChevalier ou Samouraï ? Ce sont des jobs avancés.\n\nVoyons tout de suite comment les débloquer."
+        },
+        {
+          "id": 14,
+          "en": "Once you've highlighted an advanced job, a combination\nlike <U+0010>脁<U+FF81>(WR+WM)<U+001B> or <U+0010>脁<U+FF81>(WM+BM+SM)<U+001B> is shown.\nRemember these combinations when you're choosing\na job.\n\nOnce a character's battle concludes, their <U+0010>脁<U+FF81>job powers<U+001B>\nare transferred.",
+          "fr": "En sélectionnant un job avancé, une formule\ncomme <U+0010>脁<U+FF81>(GR+MB)<U+001B> ou <U+0010>脁<U+FF81>(MB+MN+IN)<U+001B> s'affiche.\nRetenez bien ces combinaisons lors du choix.\n\nÀ la fin du duel d'un combattant, ses <U+0010>脁<U+FF81>pouvoirs\nde job<U+001B> sont transmis."
+        },
+        {
+          "id": 15,
+          "en": "<U+0010>脁<U+FF81>Transferred job powers have\ndistinct combinations<U+001B> and if <U+0010>脁<U+FF81>one\nof your party members can win the fight<U+001B>, an\n<U+0010>膁<U+FF01>advanced job<U+001B> is created.\n\nOnce you get an advanced job, the advanced job\nbonus will be effective until you lose a battle.\nIt's quite easy, so give it a shot!",
+          "fr": "<U+0010>脁<U+FF81>Les pouvoirs transmis forment des\ncombinaisons précises<U+001B> et si <U+0010>脁<U+FF81>l'un des membres\nde votre équipe remporte le duel<U+001B>, un <U+0010>膁<U+FF01>job avancé<U+001B>\nest créé.\n\nUne fois obtenu, ce bonus reste actif jusqu'à\nune défaite. C'est tout simple, essayez !"
+        },
+        {
+          "id": 16,
+          "en": "How should I talk in this attire?\n\nWhatever! Let's talk about <U+0010>膁<U+FF01>Friend Cards<U+001B>! You can\n<U+0010>脁<U+FF81>view a friend's information or fight their ghost\ncharacter<U+001B> using these cards.\n\nThey can generally be received from people you've\nmet in the <U+0010>膁<U+FF01>Online Lobby<U+001B>, but you can get them through\n<U+0010>膁<U+FF01>Card Exchange<U+001B>, too!",
+          "fr": "Comment dois-je parler dans cette tenue ?\n\nPeu importe ! Parlons des <U+0010>膁<U+FF01>Cartes Ami<U+001B> ! Elles\npermettent de <U+0010>脁<U+FF81>voir les infos d'un ami ou d'affronter\nson fantôme<U+001B>.\n\nOn les obtient dans le <U+0010>膁<U+FF01>Salon en ligne<U+001B>, mais\naussi via l'<U+0010>膁<U+FF01>Échange de cartes<U+001B> !"
+        },
+        {
+          "id": 17,
+          "en": "And when you get someone's card, they'll get your\ncard, so you'll want to set up your card here.\n\n<U+0010>膁<U+FF01>Name<U+001B> refers to your <U+0010>脁<U+FF81>player name<U+001B>. Remember to\ncheck out the <U+0010>脁<U+FF81>PP Catalog<U+001B> if you want more <U+0010>膁<U+FF01>icons<U+001B>\nto select from. You can also enter up to <U+0010>脁<U+FF81>75 characters\non three lines<U+001B> in the <U+0010>膁<U+FF01>Message<U+001B> section.\n\nWe'll go over <U+0010>脁<U+FF81>ghost players and original rules<U+001B> next.",
+          "fr": "Quand vous recevez une carte, l'autre joueur\nre?oit la v?tre : pensez ? configurer la v?tre ici.\n\n<U+0010>?<U+FF01>Nom<U+001B> d?finit votre <U+0010>?<U+FF81>nom de joueur<U+001B>. Consultez le\n<U+0010>?<U+FF81>Catalogue PP<U+001B> pour d?bloquer plus d'<U+0010>?<U+FF01>ic?nes<U+001B>.\nEntrez jusqu'? <U+0010>?<U+FF81>75 caract?res sur trois lignes<U+001B>\ndans la section <U+0010>?<U+FF01>Message<U+001B>.\n\nPassons maintenant aux <U+0010>?<U+FF81>fant?mes et r?gles persos<U+001B>."
+        },
+        {
+          "id": 18,
+          "en": "First we'll go over the <U+0010>膁<U+FF01>ghosts<U+001B> attached to Friend Cards.\n\n<U+0010>膁<U+FF01>Ghost players<U+001B> <U+0010>脁<U+FF81>reflect the card-bearer's own fighting\nstyle<U+001B>, so it kind of feels like you're fighting against your\nfriend when they're not around.\n\nThe big difference this time is that you can now <U+0010>脁<U+FF81>fight<U+001B>\nagainst a <U+0010>膁<U+FF01>party<U+001B> <U+0010>脁<U+FF81>consisting of the ghosts\nyou've collected<U+001B>!",
+          "fr": "Voyons d'abord les <U+0010>膁<U+FF01>fantômes<U+001B> liés aux Cartes Ami.\n\nLes <U+0010>膁<U+FF01>joueurs fantômes<U+001B> <U+0010>脁<U+FF81>reproduisent le style de\ncombat de leur propriétaire<U+001B>, comme si vous\naffrontiez votre ami en son absence.\n\nNouveauté : vous pouvez désormais <U+0010>脁<U+FF81>affronter<U+001B>\nune <U+0010>膁<U+FF01>équipe<U+001B> <U+0010>脁<U+FF81>composée des fantômes récoltés<U+001B> !"
+        },
+        {
+          "id": 19,
+          "en": "<U+0010>脁<U+FF81>If someone you've exchanged Friend Cards with has\nbattled your ghost<U+001B>, the next time you meet them\nyou'll <U+0010>脁<U+FF81>receive<U+001B> some <U+0010>膁<U+FF01>gil and PP<U+001B> as a bonus!\n\nThis is called a <U+0010>膁<U+FF01>Friend Reward<U+001B> bonus.\n\nHead over to the <U+0010>膁<U+FF01>PP Catalog<U+001B> if you want to get\neven better rewards.",
+          "fr": "<U+0010>脁<U+FF81>Si un joueur ayant reçu votre Carte Ami affronte\nvotre fantôme<U+001B>, vous <U+0010>脁<U+FF81>recevrez<U+001B> des <U+0010>膁<U+FF01>gils et PP<U+001B>\nen bonus lors de votre prochaine rencontre !\n\nC'est ce qu'on appelle une <U+0010>膁<U+FF01>Récompense d'ami<U+001B>.\n\nRendez-vous au <U+0010>膁<U+FF01>Catalogue PP<U+001B> pour améliorer ces\nrécompenses."
+        },
+        {
+          "id": 20,
+          "en": "Besides upgrading bonuses, you can use the <U+0010>膁<U+FF01>PP\nCatalog<U+001B> to <U+0010>脁<U+FF81>unlock the ability to Battlegen\naccessories a ghost has equipped<U+001B>!\n\nOn top of that, you can also <U+0010>脁<U+FF81>purchase more icons to use\non your Friend Card<U+001B> from the <U+0010>膁<U+FF01>PP Catalog<U+001B>.",
+          "fr": "Outre l'am?lioration des bonus, le <U+0010>?<U+FF01>Catalogue PP<U+001B>\npermet de <U+0010>?<U+FF81>d?bloquer la G?n?ration sur les\naccessoires ?quip?s par un fant?me<U+001B> !\n\nVous pouvez aussi y <U+0010>?<U+FF81>acheter de nouvelles ic?nes<U+001B>\npour personnaliser votre <U+0010>?<U+FF01>Carte Ami<U+001B>."
+        },
+        {
+          "id": 21,
+          "en": "If you've been saving up those PP, be sure to grab some\nof those icons you've been eyeing.\n\nWhat else is there... Oh, that's right!\nI need to tell you how to set a ghost to your\nFriend Card!",
+          "fr": "Si vous avez économisé des PP, offrez-vous donc\nles icônes qui vous font de l'œil.\n\nQuoi d'autre... Ah, oui !\nJe dois vous expliquer comment associer un\nfantôme à votre Carte Ami !"
+        },
+        {
+          "id": 22,
+          "en": "Ghost players are avatars of their owners, <U+0010>脁<U+FF81>their\nbattle strategies and strength depend on their\nexperiences<U+001B> in the game.\n\nSo the only thing you need to choose is which character\nand which setup you want your ghost to use.\n\nIt's more strategy-oriented than the <U+0010>膁<U+FF01>party<U+001B> where you\nonly select your party members and their job bonuses!",
+          "fr": "Les fantômes sont les reflets de leur joueur : <U+0010>脁<U+FF81>leur\nstratégie et leur force dépendent de leur expérience<U+001B>\ndans le jeu.\n\nIl vous suffit donc de choisir le personnage et\nl'équipement que votre fantôme utilisera.\n\nC'est plus stratégique que le mode <U+0010>膁<U+FF01>Équipe<U+001B>, où l'on\nchoisit juste les membres et leurs bonus de job !"
+        },
+        {
+          "id": 23,
+          "en": "Now I'll discuss the <U+0010>膁<U+FF01>original rules<U+001B> with you.\n\n<U+0010>膁<U+FF01>Original rules<U+001B> are simply <U+0010>脁<U+FF81>settings you choose to\nbalance out battles and other rules<U+001B>.\n\nThe signature of original rules is that you can <U+0010>脁<U+FF81>change\nthe various conditions and parameters in battle<U+001B> so that\n<U+0010>脁<U+FF81>critical hits occur frequently or equipment bonuses\nare ineffective, requiring players to rely on their skills<U+001B>.",
+          "fr": "Parlons maintenant des <U+0010>膁<U+FF01>règles personnalisées<U+001B>.\n\nLes <U+0010>膁<U+FF01>règles persos<U+001B> sont des <U+0010>脁<U+FF81>paramètres permettant\nd'équilibrer les duels et conditions de jeu<U+001B>.\n\nVous pouvez ainsi <U+0010>脁<U+FF81>modifier les règles du combat<U+001B>\npour rendre <U+0010>脁<U+FF81>les coups critiques fréquents ou\ndésactiver l'équipement, misant tout sur le talent<U+001B>."
+        },
+        {
+          "id": 24,
+          "en": "The original rules you choose are <U+0010>脁<U+FF81>generally\nused in all battles<U+001B> except in Arcade Mode.\n\nBut they <U+0010>脁<U+FF81>are ineffective in some gateways<U+001B>\nin <U+0010>膁<U+FF01>Story Mode<U+001B>, and even if they are\neffective, <U+0010>脁<U+FF81>only battle balancing is used\nwhile Active/Inactive Settings don't count<U+001B>,\nso keep that in mind when you're playing.",
+          "fr": "Les règles persos choisies <U+0010>脁<U+FF81>s'appliquent à tous les\ncombats<U+001B>, sauf en Mode Arcade.\n\nElles sont toutefois <U+0010>脁<U+FF81>inactives dans certains Portails<U+001B>\ndu <U+0010>膁<U+FF01>Mode Histoire<U+001B>, et même lorsqu'elles sont\nactives, <U+0010>脁<U+FF81>seul l'équilibrage s'applique (les objets\nActivés/Désactivés sont ignorés)<U+001B>."
+        },
+        {
+          "id": 25,
+          "en": "I forgot to mention that original rules are <U+0010>脁<U+FF81>also\neffective in online matches<U+001B>.\n\nThe only thing is that since there's another player\ninvolved, <U+0010>脁<U+FF81>you'll both have to agree on\nthe rules for them to be used<U+001B>. So be sure\nto talk it over with your opponent.",
+          "fr": "J'oubliais : les règles persos sont <U+0010>脁<U+FF81>aussi actives\ndans les matchs en ligne<U+001B>.\n\nComme vous affrontez un autre joueur, <U+0010>脁<U+FF81>vous devez\ntous deux accepter ces règles<U+001B> pour qu'elles\ns'appliquent. Pensez à en discuter avant !"
+        },
+        {
+          "id": 26,
+          "en": "There are two major types of original rules.\n\n　<U+0010>膁<U+FF01>★Game Balance Settings<U+001B>\n　　Adjust stage bravery, critical hit rate,\n　　or EX Core appearance rate stats.\n　<U+0010>膁<U+FF01>★Enable/Disable Settings<U+001B>\n　　Select whether items and accessories are\n　　ineffective or not.",
+          "fr": "Il existe deux grandes catégories de règles persos.\n\n　<U+0010>膁<U+FF01>★Réglages d'équilibrage<U+001B>\n　　Ajuste la Bravoure de zone, les critiques\n　　ou l'apparition des EX Cores.\n　<U+0010>膁<U+FF01>★Réglages Activer/Désactiver<U+001B>\n　　Définit si les objets et accessoires sont\n　　actifs ou non."
+        },
+        {
+          "id": 27,
+          "en": "<U+0010>脁<U+FF81>After highlighting the stat you want to adjust,\npress <U+001E>㄁ and use the <U+001E>ȁ to change the stat.<U+001B>\n\nDon't understand what the stats represent?\n\nIt's easier to try it out than for me to explain.\nTry using the <U+0010>膁<U+FF01>preset rules<U+001B> first to get an\nidea of what the stats represent.",
+          "fr": "<U+0010>脁<U+FF81>Sélectionnez le paramètre à ajuster, appuyez\nsur <U+001E>㄁ et utilisez <U+001E>ȁ pour le modifier.<U+001B>\n\nVous ne voyez pas à quoi correspondent ces valeurs ?\n\nLe plus simple est encore d'essayer ! Testez\nd'abord les <U+0010>膁<U+FF01>règles prédéfinies<U+001B> pour vous en\nfaire une idée."
+        },
+        {
+          "id": 28,
+          "en": "Now we'll go over the Active/Inactive Settings.\nSimply <U+0010>脁<U+FF81>highlight a parameter you want to change,\nthen press <U+001E>㄁ to toggle the parameter on or off<U+001B>.\n\nRemember that you can <U+0010>脁<U+FF81>only change the settings for\nindividual items and accessories in your possession<U+001B>.\n\nEven if you have <U+0010>脁<U+FF81>a CP-boosting accessory<U+001B>, you <U+0010>脁<U+FF81>can't\ntoggle this accessory's effects on or off<U+001B>.",
+          "fr": "Passons aux réglages Activer/Désactiver.\n<U+0010>脁<U+FF81>Sélectionnez un élément, puis appuyez sur <U+001E>㄁\npour l'activer ou le désactiver<U+001B>.\n\nVous ne pouvez <U+0010>脁<U+FF81>modifier que les objets et\naccessoires déjà en votre possession<U+001B>.\n\nMême si vous possédez <U+0010>脁<U+FF81>un accessoire bonus PC<U+001B>,\nil est <U+0010>脁<U+FF81>impossible de désactiver son effet<U+001B>."
+        },
+        {
+          "id": 29,
+          "en": "Greetings! It's now my turn to inform you of what the\nvarious job icons represent.\n\n<U+0010>膁<U+FF01>★Basic Jobs (part 1)<U+001B>\n<U+0015>∜<U+0010>脁<U+FF81>Freelancer<U+001B>: No bonus effects\n<U+0015>∝<U+0010>脁<U+FF81>Warrior<U+001B>: ATK +3\n<U+0015>∞<U+0010>脁<U+FF81>Monk<U+001B>: Physical attack x 1.5\n<U+0015>∡<U+0010>脁<U+FF81>Thief<U+001B>: Initial EX & Assist Gauge +50%\n<U+0015>∢<U+0010>脁<U+FF81>Dark Knight<U+001B>: ATK +5, DEF -3",
+          "fr": "Salutations ! À mon tour de vous présenter la\nsignification des différentes icônes de job.\n\n<U+0010>膁<U+FF01>★Jobs de base (1/2)<U+001B>\n<U+0015>∜<U+0010>脁<U+FF81>Free-lance<U+001B> : aucun effet bonus\n<U+0015>∝<U+0010>脁<U+FF81>Guerrier<U+001B> : ATQ +3\n<U+0015>∞<U+0010>脁<U+FF81>Moine<U+001B> : attaque physique x 1,5\n<U+0015>∡<U+0010>脁<U+FF81>Voleur<U+001B> : Jauges EX et Assaut initiales +50 %\n<U+0015>∢<U+0010>脁<U+FF81>Chevalier noir<U+001B> : ATQ +5, DÉF -3"
+        },
+        {
+          "id": 30,
+          "en": "<U+0010>膁<U+FF01>★Basic Jobs (part 2)<U+001B>\n<U+0015>∣<U+0010>脁<U+FF81>Dragoon<U+001B>: Jump Boost & Lancet (Drain 10% HP)\n<U+0015>∤<U+0010>脁<U+FF81>White Mage<U+001B>: Bravery recovery x 2\n<U+0015>∥<U+0010>脁<U+FF81>Black Mage<U+001B>: Magic attack x 1.5\n<U+0015>∦<U+0010>脁<U+FF81>Summoner<U+001B>: Summon use +1\n<U+0015>∧<U+0010>脁<U+FF81>Mime<U+001B>: Add opponent's advanced job bonus",
+          "fr": "<U+0010>膁<U+FF01>★Jobs de base (2/2)<U+001B>\n<U+0015>∣<U+0010>脁<U+FF81>Chevalier dragon<U+001B> : Saut + et Dracochoc (10 % PV)\n<U+0015>∤<U+0010>脁<U+FF81>Mage blanc<U+001B> : récupération Bravoure x 2\n<U+0015>∥<U+0010>脁<U+FF81>Mage noir<U+001B> : attaque magique x 1,5\n<U+0015>∦<U+0010>脁<U+FF81>Invocateur<U+001B> : utilisation d'invocation +1\n<U+0015>∧<U+0010>脁<U+FF81>Mime<U+001B> : copie le bonus avancé de l'ennemi"
+        },
+        {
+          "id": 31,
+          "en": "<U+0010>膁<U+FF01>★Advanced Jobs (part 1)<U+001B>\n<U+0015>∨<U+0010>脁<U+FF81>Knight<U+001B>: WR+WM\n　　ATK +2, DEF +2\n<U+0015>∩<U+0010>脁<U+FF81>Samurai<U+001B>: WR+DG\n　　Iai Strike on first strike (Break opponent's BRV)\n<U+0015>∪<U+0010>脁<U+FF81>Berserker<U+001B>: MO+DK\n　　Initial Bravery x 2\n<U+0015>∫<U+0010>脁<U+FF81>Mystic Knight<U+001B>: BM+DK\n　　All damage 1/2, attacks x 2 while in critical condition",
+          "fr": "<U+0010>膁<U+FF01>★Jobs avancés (1/2)<U+001B>\n<U+0015>∨<U+0010>脁<U+FF81>Chevalier<U+001B> : GR+MB\n　　ATQ +2, DÉF +2\n<U+0015>∩<U+0010>脁<U+FF81>Samouraï<U+001B> : GR+CD\n　　Frappe Iaï au premier coup (Choc Bravoure)\n<U+0015>∪<U+0010>脁<U+FF81>Berserker<U+001B> : MO+CN\n　　Bravoure initiale x 2\n<U+0015>∫<U+0010>脁<U+FF81>Lame-mage<U+001B> : MN+CN\n　　Dégâts subis /2, attaque x 2 en état critique"
+        },
+        {
+          "id": 32,
+          "en": "<U+0010>膁<U+FF01>★Advanced Jobs (part 2)<U+001B>\n<U+0015>∬<U+0010>脁<U+FF81>Ninja<U+001B>: WR+MO+TF\n　　Assist Gauge completely filled and depletes at a\n　　slower rate\n<U+0015>∭<U+0010>脁<U+FF81>Sage<U+001B>: WM+BM+SM\n　　EX Gauge fills twice as fast",
+          "fr": "<U+0010>膁<U+FF01>★Jobs avancés (2/2)<U+001B>\n<U+0015>∬<U+0010>脁<U+FF81>Ninja<U+001B> : GR+MO+VO\n　　Jauge d'assaut pleine au départ et baisse\n　　plus lentement\n<U+0015>∭<U+0010>脁<U+FF81>Sage<U+001B> : MB+MN+IN\n　　Jauge EX remplie deux fois plus vite"
+        }
+      ]
+    }
+  ]
+}

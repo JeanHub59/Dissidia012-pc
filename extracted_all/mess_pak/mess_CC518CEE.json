@@ -1,0 +1,1536 @@
+{
+  "hash": "0xCC518CEE",
+  "type": "mess",
+  "subtable_count": 8,
+  "total_strings": 296,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 22,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Edit Party",
+          "fr": "Modifier l'équipe"
+        },
+        {
+          "id": 1,
+          "en": "Change Name",
+          "fr": "Changer le nom"
+        },
+        {
+          "id": 2,
+          "en": "Delete Party",
+          "fr": "Supprimer l'équipe"
+        },
+        {
+          "id": 3,
+          "en": "Undecided",
+          "fr": "Indécis"
+        },
+        {
+          "id": 4,
+          "en": "Party A",
+          "fr": "Équipe A"
+        },
+        {
+          "id": 5,
+          "en": "Party B",
+          "fr": "Équipe B"
+        },
+        {
+          "id": 6,
+          "en": "Party C",
+          "fr": "Équipe C"
+        },
+        {
+          "id": 7,
+          "en": "Party D",
+          "fr": "Équipe D"
+        },
+        {
+          "id": 8,
+          "en": "Party E",
+          "fr": "Équipe E"
+        },
+        {
+          "id": 9,
+          "en": "Load party edit menu",
+          "fr": "Charger le menu d'édition d'équipe"
+        },
+        {
+          "id": 10,
+          "en": "OK",
+          "fr": "OK"
+        },
+        {
+          "id": 11,
+          "en": "[",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "]",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "Another character has this equipped.",
+          "fr": "Un autre personnage porte déjà cet objet."
+        },
+        {
+          "id": 14,
+          "en": "Do you wish to delete this party?",
+          "fr": "Voulez-vous supprimer cette équipe ?"
+        },
+        {
+          "id": 15,
+          "en": "Rename this party?",
+          "fr": "Renommer cette équipe ?"
+        },
+        {
+          "id": 16,
+          "en": "Other players can see your party name during wireless\nplay. Avoid entering any sensitive information.",
+          "fr": "Les autres joueurs voient le nom de votre équipe\nen sans-fil. Évitez toute donnée personnelle."
+        },
+        {
+          "id": 17,
+          "en": "Rename later",
+          "fr": "Renommer plus tard"
+        },
+        {
+          "id": 18,
+          "en": "<U+001E>␁<U+001E>━Set",
+          "fr": "<U+001E>␁<U+001E>━Équiper"
+        },
+        {
+          "id": 19,
+          "en": "<U+001E>、Look",
+          "fr": "<U+001E>、Examiner"
+        },
+        {
+          "id": 20,
+          "en": "<U+001E>⸁Customization",
+          "fr": "<U+001E>⸁Personnalisation"
+        },
+        {
+          "id": 21,
+          "en": "Job Bonus Settings",
+          "fr": "Bonus de job"
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "count": 9,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Set A",
+          "fr": "Jeu A"
+        },
+        {
+          "id": 1,
+          "en": "Set B",
+          "fr": "Jeu B"
+        },
+        {
+          "id": 2,
+          "en": "Set C",
+          "fr": "Jeu C"
+        },
+        {
+          "id": 3,
+          "en": "Set D",
+          "fr": "Jeu D"
+        },
+        {
+          "id": 4,
+          "en": "Set E",
+          "fr": "Jeu E"
+        },
+        {
+          "id": 5,
+          "en": "Lv 20",
+          "fr": "Niv. 20"
+        },
+        {
+          "id": 6,
+          "en": "Lv 50",
+          "fr": "Niv. 50"
+        },
+        {
+          "id": 7,
+          "en": "Lv 100",
+          "fr": "Niv. 100"
+        },
+        {
+          "id": 8,
+          "en": "-",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 2,
+      "count": 35,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Freelancer",
+          "fr": "Free-lance"
+        },
+        {
+          "id": 1,
+          "en": "Warrior",
+          "fr": "Guerrier"
+        },
+        {
+          "id": 2,
+          "en": "Monk",
+          "fr": "Moine"
+        },
+        {
+          "id": 3,
+          "en": "Thief",
+          "fr": "Voleur"
+        },
+        {
+          "id": 4,
+          "en": "Dark Knight",
+          "fr": "Chevalier noir"
+        },
+        {
+          "id": 5,
+          "en": "Dragoon",
+          "fr": "Chevalier dragon"
+        },
+        {
+          "id": 6,
+          "en": "White Mage",
+          "fr": "Mage blanc"
+        },
+        {
+          "id": 7,
+          "en": "Black Mage",
+          "fr": "Mage noir"
+        },
+        {
+          "id": 8,
+          "en": "Summoner",
+          "fr": "Invocateur"
+        },
+        {
+          "id": 9,
+          "en": "Mime",
+          "fr": "Mime"
+        },
+        {
+          "id": 10,
+          "en": "Knight",
+          "fr": "Chevalier"
+        },
+        {
+          "id": 11,
+          "en": "Samurai",
+          "fr": "Samouraï"
+        },
+        {
+          "id": 12,
+          "en": "Berserker",
+          "fr": "Berserker"
+        },
+        {
+          "id": 13,
+          "en": "Mystic Knight",
+          "fr": "Lame-mage"
+        },
+        {
+          "id": 14,
+          "en": "Ninja",
+          "fr": "Ninja"
+        },
+        {
+          "id": 15,
+          "en": "Sage",
+          "fr": "Sage"
+        },
+        {
+          "id": 16,
+          "en": "FL",
+          "fr": "FL"
+        },
+        {
+          "id": 17,
+          "en": "WR",
+          "fr": "GR"
+        },
+        {
+          "id": 18,
+          "en": "MO",
+          "fr": "MO"
+        },
+        {
+          "id": 19,
+          "en": "TF",
+          "fr": "VO"
+        },
+        {
+          "id": 20,
+          "en": "DK",
+          "fr": "CN"
+        },
+        {
+          "id": 21,
+          "en": "DG",
+          "fr": "CD"
+        },
+        {
+          "id": 22,
+          "en": "WM",
+          "fr": "MB"
+        },
+        {
+          "id": 23,
+          "en": "BM",
+          "fr": "MN"
+        },
+        {
+          "id": 24,
+          "en": "SM",
+          "fr": "IN"
+        },
+        {
+          "id": 25,
+          "en": "MM",
+          "fr": "MI"
+        },
+        {
+          "id": 26,
+          "en": "KN",
+          "fr": "CH"
+        },
+        {
+          "id": 27,
+          "en": "SA",
+          "fr": "SA"
+        },
+        {
+          "id": 28,
+          "en": "BR",
+          "fr": "BR"
+        },
+        {
+          "id": 29,
+          "en": "MK",
+          "fr": "LM"
+        },
+        {
+          "id": 30,
+          "en": "NJ",
+          "fr": "NJ"
+        },
+        {
+          "id": 31,
+          "en": "SG",
+          "fr": "SG"
+        },
+        {
+          "id": 32,
+          "en": "(",
+          "fr": ""
+        },
+        {
+          "id": 33,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 34,
+          "en": ")",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 3,
+      "count": 16,
+      "entries": [
+        {
+          "id": 0,
+          "en": "FL: No Bonus Effects",
+          "fr": "NI : Aucun effet bonus"
+        },
+        {
+          "id": 1,
+          "en": "WR: ATK +3",
+          "fr": "GR : ATQ +3"
+        },
+        {
+          "id": 2,
+          "en": "MO: Physical Attack Power x 1.5",
+          "fr": "MN : Puissance d'attaque physique x 1,5"
+        },
+        {
+          "id": 3,
+          "en": "TF: Initial EX & Assist Gauge +50%",
+          "fr": "VL : Jauge EX et Soutien initiale +50 %"
+        },
+        {
+          "id": 4,
+          "en": "DK: ATK +5 & DEF -3",
+          "fr": "CN : ATQ +5 et DÉF -3"
+        },
+        {
+          "id": 5,
+          "en": "DG: Jump Boost & Drain 10% HP",
+          "fr": "CD : Saut amélioré et Drain 10 % PV"
+        },
+        {
+          "id": 6,
+          "en": "WM: Bravery Recovery x 2",
+          "fr": "MB : Récupération de Bravoure x 2"
+        },
+        {
+          "id": 7,
+          "en": "BM: Magic Attack Power x 1.5",
+          "fr": "MN : Puissance d'attaque magique x 1,5"
+        },
+        {
+          "id": 8,
+          "en": "SM: Summonstone Use +1",
+          "fr": "IV : Utilisation de Chimérite +1"
+        },
+        {
+          "id": 9,
+          "en": "MM: Add foe's advanced job effect",
+          "fr": "MM : Ajoute l'effet de job avancé de l'ennemi"
+        },
+        {
+          "id": 10,
+          "en": "KN: ATK +2 & DEF +2\n<U+0010>ā<U+FF81>Warrior + White Mage<U+001B> to unlock.",
+          "fr": "CH : ATQ +2 et DÉF +2\n<U+0010>Ä<U+FF81>Guerrier + Mage blanc<U+001B> pour débloquer."
+        },
+        {
+          "id": 11,
+          "en": "SA: Iai Strike with first strike\n<U+0010>ā<U+FF81>Warrior + Dragoon<U+001B> to unlock.",
+          "fr": "SM : Frappe Iai dès le premier coup\n<U+0010>Ä<U+FF81>Guerrier + Chevalier dragon<U+001B> pour débloquer."
+        },
+        {
+          "id": 12,
+          "en": "BR: Initial Bravery x 2\n<U+0010>ā<U+FF81>Monk + Dark Knight<U+001B> to unlock.",
+          "fr": "BS : Bravoure initiale x 2\n<U+0010>Ä<U+FF81>Moine + Chevalier noir<U+001B> pour débloquer."
+        },
+        {
+          "id": 13,
+          "en": "MK: Damage 1/2, attacks x2 when in critical\n<U+0010>ā<U+FF81>Black Mage + Dark Knight<U+001B> to unlock.",
+          "fr": "CM : Dégâts 1/2, attaques x2 en état critique\n<U+0010>Ä<U+FF81>Mage noir + Chevalier noir<U+001B> pour débloquer."
+        },
+        {
+          "id": 14,
+          "en": "NJ: Assist Gauge filled and depletes slowly\n<U+0010>ā<U+FF81>Warrior + Monk + Thief<U+001B> to unlock.",
+          "fr": "NJ : Jauge de Soutien pleine et se vide lentement\n<U+0010>ā<U+FF81>Guerrier + Moine + Voleur<U+001B> pour débloquer."
+        },
+        {
+          "id": 15,
+          "en": "SG: EX Gauge Increase x 2\n<U+0010>ā<U+FF81>WM + BM + SM<U+001B> to unlock.",
+          "fr": "SG : Gain de jauge EX x 2\n<U+0010>ā<U+FF81>MB + MN + IV<U+001B> pour débloquer."
+        }
+      ]
+    },
+    {
+      "sub_index": 4,
+      "count": 26,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Normal",
+          "fr": "Normal"
+        },
+        {
+          "id": 1,
+          "en": "Alt 1",
+          "fr": "Tenue alt. 1"
+        },
+        {
+          "id": 2,
+          "en": "Normal",
+          "fr": "Normal"
+        },
+        {
+          "id": 3,
+          "en": "Alt 1",
+          "fr": "Tenue alt. 1"
+        },
+        {
+          "id": 4,
+          "en": "Alt 2",
+          "fr": "Tenue alt. 2"
+        },
+        {
+          "id": 5,
+          "en": "DLC 1",
+          "fr": "DLC 1"
+        },
+        {
+          "id": 6,
+          "en": "DLC 2",
+          "fr": "DLC 2"
+        },
+        {
+          "id": 7,
+          "en": "DLC 3",
+          "fr": "DLC 3"
+        },
+        {
+          "id": 8,
+          "en": "DLC 4",
+          "fr": "DLC 4"
+        },
+        {
+          "id": 9,
+          "en": "DLC 5",
+          "fr": "DLC 5"
+        },
+        {
+          "id": 10,
+          "en": "DLC 6",
+          "fr": "DLC 6"
+        },
+        {
+          "id": 11,
+          "en": "DLC 7",
+          "fr": "DLC 7"
+        },
+        {
+          "id": 12,
+          "en": "DLC 8",
+          "fr": "DLC 8"
+        },
+        {
+          "id": 13,
+          "en": "DLC 9",
+          "fr": "DLC 9"
+        },
+        {
+          "id": 14,
+          "en": "Alt 2",
+          "fr": "Tenue alt. 2"
+        },
+        {
+          "id": 15,
+          "en": "DLC 1",
+          "fr": "DLC 1"
+        },
+        {
+          "id": 16,
+          "en": "DLC 2",
+          "fr": "DLC 2"
+        },
+        {
+          "id": 17,
+          "en": "DLC 3",
+          "fr": "DLC 3"
+        },
+        {
+          "id": 18,
+          "en": "DLC 4",
+          "fr": "DLC 4"
+        },
+        {
+          "id": 19,
+          "en": "DLC 5",
+          "fr": "DLC 5"
+        },
+        {
+          "id": 20,
+          "en": "DLC 6",
+          "fr": "DLC 6"
+        },
+        {
+          "id": 21,
+          "en": "DLC 7",
+          "fr": "DLC 7"
+        },
+        {
+          "id": 22,
+          "en": "DLC 8",
+          "fr": "DLC 8"
+        },
+        {
+          "id": 23,
+          "en": "DLC 9",
+          "fr": "DLC 9"
+        },
+        {
+          "id": 24,
+          "en": "――",
+          "fr": ""
+        },
+        {
+          "id": 25,
+          "en": "――",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 5,
+      "count": 33,
+      "entries": [
+        {
+          "id": 0,
+          "en": "You cannot select this character yet.",
+          "fr": "Vous ne pouvez pas encore choisir ce personnage."
+        },
+        {
+          "id": 1,
+          "en": "[Paragon]\n　Crushes enemies with deft, balanced\n　sword techniques.",
+          "fr": "[Parangon]\n　Écrase l'ennemi grâce à des techniques\n　d'épée vives et équilibrées."
+        },
+        {
+          "id": 2,
+          "en": "[Nemesis]\n　Destroys foes with heavy attacks\n　from a multiform weapon.",
+          "fr": "[Némésis]\n　Détruit l'ennemi par de lourds assauts\n　avec une arme polymorphe."
+        },
+        {
+          "id": 3,
+          "en": "[Weapons Specialist]\n　Reels distant and aerial opponents in\n　for melee combat on solid ground.",
+          "fr": "[Maître d'armes]\n　Attire les ennemis éloignés ou aériens\n　pour les affronter au corps à corps au sol."
+        },
+        {
+          "id": 4,
+          "en": "[Trap Master]\n　Ensnares foes, then batters them with\n　HP attacks.",
+          "fr": "[Maître des pièges]\n　Piège ses adversaires avant de les\n　foudroyer avec des attaques PV."
+        },
+        {
+          "id": 5,
+          "en": "[Mystic Fencer]\n　Hails light, speedy attacks down upon\n　opponents.",
+          "fr": "[Escrimeur mystique]\n　Déchaîne une pluie d'attaques légères\n　et fulgurantes sur l'ennemi."
+        },
+        {
+          "id": 6,
+          "en": "[Bane of Life]\n　Harries foes from afar with a wide\n　variety of HP attacking energy beams.",
+          "fr": "[Fléau de la vie]\n　Harcèle l'ennemi à distance grâce à\n　de multiples rayons d'énergie PV."
+        },
+        {
+          "id": 7,
+          "en": "[Split Soul]\n　Shifts between the opposing strengths\n　of paladin and dark knight.",
+          "fr": "[Âme scindée]\n　Alterne entre les forces opposées du\n　paladin et du chevalier noir."
+        },
+        {
+          "id": 8,
+          "en": "[Thaumaturge]\n　Uses techniques that simultaneously\n　strike physically and magically.",
+          "fr": "[Thaumaturge]\n　Use de techniques frappant à la fois sur\n　le plan physique et magique."
+        },
+        {
+          "id": 9,
+          "en": "[Mimic]\n　Mimes the attacks of his companions,\n　adding his own special touches.",
+          "fr": "[Mime]\n　Imite les attaques de ses compagnons\n　en y ajoutant sa touche personnelle."
+        },
+        {
+          "id": 10,
+          "en": "[Entropic Adversary]\n　Unmatched in guards and counters,\n　he draws foes to inevitable defeat.",
+          "fr": "[Adversaire entropique]\n　Inégalé en garde et contre-attaque,\n　il mène l'ennemi à une défaite certaine."
+        },
+        {
+          "id": 11,
+          "en": "[Esperkin]\n　Fires spells that always find their mark.",
+          "fr": "[Sang d'Esper]\n　Lance des sorts qui atteignent toujours\n　leur cible."
+        },
+        {
+          "id": 12,
+          "en": "[Mad Mage] \n　Ensorcels opponents, confusing them\n　with unpredictable spells.",
+          "fr": "[Mage dément]\n　Ensorcelle ses adversaires et les trouble\n　avec des sorts imprévisibles."
+        },
+        {
+          "id": 13,
+          "en": "[Buster Basher]\n　Can send foes flying with a single\n　swipe of his massive sword.",
+          "fr": "[Briseur d'épée]\n　Peut projeter l'ennemi au loin d'un seul\n　revers de sa lourde épée."
+        },
+        {
+          "id": 14,
+          "en": "[Focused Blade]\n　Uses peerless swordsmanship to\n　deliver precise strikes.",
+          "fr": "[Lame concentrée]\n　Déploie une escrime sans égale pour\n　porter des coups d'une précision mortelle."
+        },
+        {
+          "id": 15,
+          "en": "[Relentless Revolver]\n　Corners enemies with chained combos.",
+          "fr": "[Pistolame implacable]\n　Accule l'ennemi grâce à des enchaînements\n　ininterrompus."
+        },
+        {
+          "id": 16,
+          "en": "[Sorcerous Fusileer]\n　Keeps opponents at a distance with\n　magical barrages.",
+          "fr": "[Fusilière sorcière]\n　Maintient l'ennemi à distance sous\n　un barrage de projectiles magiques."
+        },
+        {
+          "id": 17,
+          "en": "[Aerial Ace]\n　Unequaled in midair combat.",
+          "fr": "[As des airs]\n　Inégalé dans les combats aériens."
+        },
+        {
+          "id": 18,
+          "en": "[Graceful Glider]\n　Can freely change his distance from\n　foes to set up devastating attacks.",
+          "fr": "[Planeur gracieux]\n　Modifie librement sa distance pour\n　préparer des attaques dévastatrices."
+        },
+        {
+          "id": 19,
+          "en": "[Spry Striker]\n　Dazzles opponents with swift dodges\n　and speedy counters.",
+          "fr": "[Combattant agile]\n　Éblouit l'ennemi par ses esquives\n　vives et ses contres fulgurants."
+        },
+        {
+          "id": 20,
+          "en": "[Brutal Blitzer]\n　His ferocious melee strikes can be\n　charged to savage extremes.",
+          "fr": "[Cogneur brutal]\n　Ses coups au corps à corps peuvent être\n　chargés jusqu'à une puissance sauvage."
+        },
+        {
+          "id": 21,
+          "en": "[Chainspeller]\n　Batters foes with incredibly powerful\n　magical HP attacks.",
+          "fr": "[Enchaîneuse de sorts]\n　Écrase l'ennemi sous des attaques PV\n　magiques d'une puissance colossale."
+        },
+        {
+          "id": 22,
+          "en": "[EXecutioner] \n　Passes sentence from beneath the\n　Judge's helm.",
+          "fr": "[Exécuteur]\n　Rend sa sentence sous le heaume de\n　Juge Magister."
+        },
+        {
+          "id": 23,
+          "en": "[Master of Bedlam]\n　Instills ultimate despair through the\n　power of chaos.",
+          "fr": "[Maître du chaos]\n　Insuffle un désespoir ultime par le\n　pouvoir du chaos."
+        },
+        {
+          "id": 24,
+          "en": "[Tactical Striker]\n　Freely moves about in the air to\n　stay above his opponents.",
+          "fr": "[Combattant tactique]\n　Se déplace librement dans les airs pour\n　dominer ses adversaires."
+        },
+        {
+          "id": 25,
+          "en": "[Feint Brawler]\n　Batters foes with a flurry of quick punches\n　after disorienting them with feints.",
+          "fr": "[Bagarreuse feinteuse]\n　Déroute l'ennemi par ses feintes avant\n　de l'assaillir d'une pluie de coups."
+        },
+        {
+          "id": 26,
+          "en": "[Tactical Gunner]\n　Strategically attacks from long range,\n　utilizing his various firearms.",
+          "fr": "[Tireur tactique]\n　Attaque stratégiquement à longue portée\n　à l'aide de ses diverses armes à feu."
+        },
+        {
+          "id": 27,
+          "en": "[Grand Summoner]\n　Summons Aeons for varied attack\n　patterns.",
+          "fr": "[Grande Invokeuse]\n　Invoque des Chimères pour varier ses\n　schémas d'attaque."
+        },
+        {
+          "id": 28,
+          "en": "[Adroit Attacker]\n　Keeps opponents on their toes by\n　switching weapons quickly.",
+          "fr": "[Attaquant adroit]\n　Maintient l'ennemi sous pression en\n　changeant d'arme à toute vitesse."
+        },
+        {
+          "id": 29,
+          "en": "[Paradigm Commando]\n　Uses one of three roles to adapt to\n　the pace of battle.",
+          "fr": "[Commando stratégique]\n　Alterne entre trois rôles pour s'adapter\n　au rythme du combat."
+        },
+        {
+          "id": 30,
+          "en": "[Combo Blitzer]\n　Effortlessly creates original combos\n　leading up to devastating finishers.",
+          "fr": "[Combattante enchaînée]\n　Crée aisément des combos originaux\n　menant à des coups de grâce dévastateurs."
+        },
+        {
+          "id": 31,
+          "en": "[Frenzied Swordsman]\n　Strikes foes with a random weapon.\n　Damage dealt is unknown to all.",
+          "fr": "[Bretteur frénétique]\n　Frappe avec une arme aléatoire aux\n　dégâts imprévisibles pour tous."
+        },
+        {
+          "id": 32,
+          "en": "[The Omega and the Alpha]\n　Instills boundless despair through the\n　power of chaos.",
+          "fr": "[L'Oméga et l'Alpha]\n　Insuffle un désespoir sans limites par\n　le pouvoir du chaos."
+        }
+      ]
+    },
+    {
+      "sub_index": 6,
+      "count": 122,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Play as this character?",
+          "fr": "Incarner ce personnage ?"
+        },
+        {
+          "id": 1,
+          "en": "Fight against this character?",
+          "fr": "Affronter ce personnage ?"
+        },
+        {
+          "id": 2,
+          "en": "Check abilities and equipment?",
+          "fr": "Vérifier compétences et équipement ?"
+        },
+        {
+          "id": 3,
+          "en": "???",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "<U+001E>、All Random",
+          "fr": "<U+001E>、Tout aléatoire"
+        },
+        {
+          "id": 5,
+          "en": "<U+001E>☁<U+001E>✁Random",
+          "fr": "<U+001E>☁<U+001E>✁Aléatoire"
+        },
+        {
+          "id": 6,
+          "en": "<U+001E>⸁Customization",
+          "fr": "<U+001E>⸁Personnalisation"
+        },
+        {
+          "id": 7,
+          "en": "Warrior of Light",
+          "fr": "Guerrier de la Lumière"
+        },
+        {
+          "id": 8,
+          "en": "Garland",
+          "fr": "Garland"
+        },
+        {
+          "id": 9,
+          "en": "Firion",
+          "fr": "Firion"
+        },
+        {
+          "id": 10,
+          "en": "The Emperor",
+          "fr": "L'Empereur"
+        },
+        {
+          "id": 11,
+          "en": "Onion Knight",
+          "fr": "Chevalier Oignon"
+        },
+        {
+          "id": 12,
+          "en": "Cloud of Darkness",
+          "fr": "Nuage des Ténèbres"
+        },
+        {
+          "id": 13,
+          "en": "Cecil Harvey",
+          "fr": "Cécil Harvey"
+        },
+        {
+          "id": 14,
+          "en": "Golbez",
+          "fr": "Golbez"
+        },
+        {
+          "id": 15,
+          "en": "Bartz Klauser",
+          "fr": "Bartz Klauser"
+        },
+        {
+          "id": 16,
+          "en": "Exdeath",
+          "fr": "Exdeath"
+        },
+        {
+          "id": 17,
+          "en": "Terra Branford",
+          "fr": "Terra Branford"
+        },
+        {
+          "id": 18,
+          "en": "Kefka Palazzo",
+          "fr": "Kefka Palazzo"
+        },
+        {
+          "id": 19,
+          "en": "Cloud Strife",
+          "fr": "Cloud Strife"
+        },
+        {
+          "id": 20,
+          "en": "Sephiroth",
+          "fr": "Séphiroth"
+        },
+        {
+          "id": 21,
+          "en": "Squall Leonhart",
+          "fr": "Squall Leonhart"
+        },
+        {
+          "id": 22,
+          "en": "Ultimecia",
+          "fr": "Ultimecia"
+        },
+        {
+          "id": 23,
+          "en": "Zidane Tribal",
+          "fr": "Djidane Tribal"
+        },
+        {
+          "id": 24,
+          "en": "Kuja",
+          "fr": "Kuja"
+        },
+        {
+          "id": 25,
+          "en": "Tidus",
+          "fr": "Tidus"
+        },
+        {
+          "id": 26,
+          "en": "Jecht",
+          "fr": "Jecht"
+        },
+        {
+          "id": 27,
+          "en": "Shantotto",
+          "fr": "Shantotto"
+        },
+        {
+          "id": 28,
+          "en": "Gabranth",
+          "fr": "Gabranth"
+        },
+        {
+          "id": 29,
+          "en": "Enter Battle",
+          "fr": "Lancer le combat"
+        },
+        {
+          "id": 30,
+          "en": "Random",
+          "fr": "Aléatoire"
+        },
+        {
+          "id": 31,
+          "en": "<U+001E>、Default",
+          "fr": "<U+001E>、Par défaut"
+        },
+        {
+          "id": 32,
+          "en": "<U+001E>、Even",
+          "fr": "<U+001E>、Équilibré"
+        },
+        {
+          "id": 33,
+          "en": "/",
+          "fr": ""
+        },
+        {
+          "id": 34,
+          "en": "Enter battle.",
+          "fr": "Lancer le combat."
+        },
+        {
+          "id": 35,
+          "en": "Select a stage.",
+          "fr": "Choisissez une arène."
+        },
+        {
+          "id": 36,
+          "en": "Set your opponent's strength.",
+          "fr": "Réglez la force de l'ennemi."
+        },
+        {
+          "id": 37,
+          "en": "Set your opponent's level.",
+          "fr": "Réglez le niveau de l'ennemi."
+        },
+        {
+          "id": 38,
+          "en": "Select your opponent's behavior.",
+          "fr": "Choisissez le comportement de l'ennemi."
+        },
+        {
+          "id": 39,
+          "en": "Set match rules.",
+          "fr": "Réglez les conditions du match."
+        },
+        {
+          "id": 40,
+          "en": "This is your opponent's behavior.",
+          "fr": "Voici le comportement de votre adversaire."
+        },
+        {
+          "id": 41,
+          "en": "Disconnect and return to lobby?",
+          "fr": "Se déconnecter et revenir au salon ?"
+        },
+        {
+          "id": 42,
+          "en": "Network connection disconnected.\nReturning to the lobby.",
+          "fr": "Connexion réseau interrompue.\nRetour au salon."
+        },
+        {
+          "id": 43,
+          "en": "Select a difficulty",
+          "fr": "Choisissez une difficulté"
+        },
+        {
+          "id": 44,
+          "en": "Normal",
+          "fr": "Normal"
+        },
+        {
+          "id": 45,
+          "en": "Hard",
+          "fr": "Difficile"
+        },
+        {
+          "id": 46,
+          "en": "A basic mode anyone can handle.\nPerfect for those just starting out.",
+          "fr": "Un mode de base accessible à tous.\nIdéal pour bien débuter."
+        },
+        {
+          "id": 47,
+          "en": "A mode aimed at pros familiar with the game.\nIf you find Normal mode a breeze, give this a\ntry.",
+          "fr": "Un mode destiné aux joueurs aguerris.\nEssayez-le si le Mode Normal vous semble\ntrop facile."
+        },
+        {
+          "id": 48,
+          "en": "Standard controls",
+          "fr": "Commandes standard"
+        },
+        {
+          "id": 49,
+          "en": "Technical controls",
+          "fr": "Commandes techniques"
+        },
+        {
+          "id": 50,
+          "en": "<U+001E>␁<U+001E>━Set",
+          "fr": "<U+001E>␁<U+001E>━Équiper"
+        },
+        {
+          "id": 51,
+          "en": "<U+001E>、Look",
+          "fr": "<U+001E>、Examiner"
+        },
+        {
+          "id": 52,
+          "en": "<U+001E>⸁Customization",
+          "fr": "<U+001E>⸁Personnalisation"
+        },
+        {
+          "id": 53,
+          "en": "A selectable character is chosen at random.",
+          "fr": "Un personnage jouable est choisi au hasard."
+        },
+        {
+          "id": 54,
+          "en": "<U+001E>老: One slot random\n<U+001E>、: All Random",
+          "fr": "<U+001E>老 : Un emplacement aléatoire\n<U+001E>、 : Tout aléatoire"
+        },
+        {
+          "id": 55,
+          "en": "Select this to allow players to\nfreely choose a character to use.",
+          "fr": "Choisissez ceci pour laisser les joueurs\nsélectionner librement leur personnage."
+        },
+        {
+          "id": 56,
+          "en": "<U+001E>老: Reset highlighted slot\n<U+001E>、: Reset all slots",
+          "fr": "<U+001E>老 : Réinitialiser l'emplacement\n<U+001E>、 : Réinitialiser tous les emplacements"
+        },
+        {
+          "id": 57,
+          "en": "Kain Highwind",
+          "fr": "Kaïn Highwind"
+        },
+        {
+          "id": 58,
+          "en": "Tifa Lockhart",
+          "fr": "Tifa Lockhart"
+        },
+        {
+          "id": 59,
+          "en": "Laguna Loire",
+          "fr": "Laguna Loire"
+        },
+        {
+          "id": 60,
+          "en": "Yuna",
+          "fr": "Yuna"
+        },
+        {
+          "id": 61,
+          "en": "Vaan",
+          "fr": "Vaan"
+        },
+        {
+          "id": 62,
+          "en": "Lightning",
+          "fr": "Lightning"
+        },
+        {
+          "id": 63,
+          "en": "Prishe",
+          "fr": "Prishe"
+        },
+        {
+          "id": 64,
+          "en": "Gilgamesh",
+          "fr": "Gilgamesh"
+        },
+        {
+          "id": 65,
+          "en": "Chaos",
+          "fr": "Chaos"
+        },
+        {
+          "id": 66,
+          "en": "False Hero",
+          "fr": "Faux héros"
+        },
+        {
+          "id": 67,
+          "en": "False Stalwart",
+          "fr": "Faux paladin"
+        },
+        {
+          "id": 68,
+          "en": "Imitation Liegeman",
+          "fr": "Vassal factice"
+        },
+        {
+          "id": 69,
+          "en": "Imitation Despot",
+          "fr": "Despote factice"
+        },
+        {
+          "id": 70,
+          "en": "Counterfeit Youth",
+          "fr": "Jouvenceau contrefait"
+        },
+        {
+          "id": 71,
+          "en": "Counterfeit Wraith",
+          "fr": "Spectre contrefait"
+        },
+        {
+          "id": 72,
+          "en": "Delusory Knight",
+          "fr": "Chevalier illusoire"
+        },
+        {
+          "id": 73,
+          "en": "Delusory Warlock",
+          "fr": "Sorcier illusoire"
+        },
+        {
+          "id": 74,
+          "en": "Fallacious Wanderer",
+          "fr": "Vagabond trompeur"
+        },
+        {
+          "id": 75,
+          "en": "Fallacious Tree",
+          "fr": "Arbre trompeur"
+        },
+        {
+          "id": 76,
+          "en": "Phantasmal Girl",
+          "fr": "Fille chimérique"
+        },
+        {
+          "id": 77,
+          "en": "Phantasmal Harlequin",
+          "fr": "Arlequin chimérique"
+        },
+        {
+          "id": 78,
+          "en": "Imaginary Soldier",
+          "fr": "Soldat imaginaire"
+        },
+        {
+          "id": 79,
+          "en": "Imaginary Champion",
+          "fr": "Champion imaginaire"
+        },
+        {
+          "id": 80,
+          "en": "Transient Lion",
+          "fr": "Lion éphémère"
+        },
+        {
+          "id": 81,
+          "en": "Transient Witch",
+          "fr": "Sorcière éphémère"
+        },
+        {
+          "id": 82,
+          "en": "Capricious Thief",
+          "fr": "Voleur capricieux"
+        },
+        {
+          "id": 83,
+          "en": "Capricious Reaper",
+          "fr": "Faucheur capricieux"
+        },
+        {
+          "id": 84,
+          "en": "Ephemeral Vision",
+          "fr": "Vision fugace"
+        },
+        {
+          "id": 85,
+          "en": "Ephemeral Phantom",
+          "fr": "Fantôme fugace"
+        },
+        {
+          "id": 86,
+          "en": "Lady of Antiquity",
+          "fr": "Dame de l'Antiquité"
+        },
+        {
+          "id": 87,
+          "en": "Warrior of Antiquity",
+          "fr": "Guerrier de l'Antiquité"
+        },
+        {
+          "id": 88,
+          "en": "Delusory Dragoon",
+          "fr": "Chevalier dragon illusoire"
+        },
+        {
+          "id": 89,
+          "en": "Imaginary Brawler",
+          "fr": "Combattante imaginaire"
+        },
+        {
+          "id": 90,
+          "en": "Transient Gunner",
+          "fr": "Tireur éphémère"
+        },
+        {
+          "id": 91,
+          "en": "Ephemeral Summoner",
+          "fr": "Invokeuse fugace"
+        },
+        {
+          "id": 92,
+          "en": "Idle Sky Pirate",
+          "fr": "Pirate du ciel oisif"
+        },
+        {
+          "id": 93,
+          "en": "Fleeting Flash",
+          "fr": "Éclair fugitif"
+        },
+        {
+          "id": 94,
+          "en": "Horror of Antiquity",
+          "fr": "Horreur de l'Antiquité"
+        },
+        {
+          "id": 95,
+          "en": "Fallacious Giant",
+          "fr": "Géant trompeur"
+        },
+        {
+          "id": 96,
+          "en": "1-on-1",
+          "fr": "1 contre 1"
+        },
+        {
+          "id": 97,
+          "en": "Party",
+          "fr": "Équipe"
+        },
+        {
+          "id": 98,
+          "en": "Select a battle method.",
+          "fr": "Choisissez un mode de combat."
+        },
+        {
+          "id": 99,
+          "en": "Tournament",
+          "fr": "Tournoi"
+        },
+        {
+          "id": 100,
+          "en": "Round-Robin",
+          "fr": "Duel tournant"
+        },
+        {
+          "id": 101,
+          "en": "A mode where the same character battles\nuntil they are defeated. Defeat the\nopposing team's captain to attain victory.",
+          "fr": "Un mode où chaque personnage combat jusqu'à\nsa défaite. Battez le capitaine de l'équipe\nadverse pour remporter la victoire."
+        },
+        {
+          "id": 102,
+          "en": "A mode where each character participates\nin battle. The team with more victories wins.",
+          "fr": "Un mode où chaque personnage prend part\nau combat. L'équipe comptant le plus de\nvictoires l'emporte."
+        },
+        {
+          "id": 103,
+          "en": "Cannot change party roster.\n*Party can be repositioned at any time.",
+          "fr": "Impossible de modifier la composition.\n*L'ordre de l'équipe reste modifiable à tout moment."
+        },
+        {
+          "id": 104,
+          "en": "Please create a party.\n*Party roster cannot be changed in a gateway.",
+          "fr": "Veuillez former une équipe.\n*La composition ne peut être modifiée dans un Portail."
+        },
+        {
+          "id": 105,
+          "en": "Please choose a member. A party can\nconsist of one or more members.",
+          "fr": "Veuillez choisir un membre. Une équipe peut\ncompter un ou plusieurs combattants."
+        },
+        {
+          "id": 106,
+          "en": "Create a party to fight.\n*Set CPU strength and levels on the next screen.",
+          "fr": "Formez une équipe pour combattre.\n*Réglez la force et le niveau de l'IA à l'écran suivant."
+        },
+        {
+          "id": 107,
+          "en": "Please create a party.\n*All character slots must be filled.",
+          "fr": "Veuillez former une équipe.\n*Tous les emplacements doivent être remplis."
+        },
+        {
+          "id": 108,
+          "en": "OK",
+          "fr": "OK"
+        },
+        {
+          "id": 109,
+          "en": "Close the window to have settings reflected.",
+          "fr": "Fermez la fenêtre pour appliquer les réglages."
+        },
+        {
+          "id": 110,
+          "en": "<U+0010>膁<U+FF01>You cannot select this as\nit exceeds the level cap.<U+001B>",
+          "fr": "<U+0010>膁<U+FF01>Sélection impossible :\nce choix dépasse la limite de niveau.<U+001B>"
+        },
+        {
+          "id": 111,
+          "en": "Select which form of Chaos to face.",
+          "fr": "Choisissez quelle forme de Chaos affronter."
+        },
+        {
+          "id": 112,
+          "en": "1st Form",
+          "fr": "1re forme"
+        },
+        {
+          "id": 113,
+          "en": "2nd Form",
+          "fr": "2e forme"
+        },
+        {
+          "id": 114,
+          "en": "Final Form",
+          "fr": "Forme finale"
+        },
+        {
+          "id": 115,
+          "en": "<U+001E>ⴁJob Settings",
+          "fr": "<U+001E>ⴁRéglages des jobs"
+        },
+        {
+          "id": 116,
+          "en": "<U+001E>⸁Edit Party",
+          "fr": "<U+001E>⸁Modifier l'équipe"
+        },
+        {
+          "id": 117,
+          "en": "<U+001E>ⰁView Ruleset",
+          "fr": "<U+001E>ⰁVoir les règles"
+        },
+        {
+          "id": 118,
+          "en": "<U+001E>、Swap format",
+          "fr": "<U+001E>、Changer de format"
+        },
+        {
+          "id": 119,
+          "en": "Remove selected character from party\nand return to Battle Setup menu.",
+          "fr": "Retirer le personnage sélectionné de l'équipe\net revenir au menu Configuration de combat."
+        },
+        {
+          "id": 120,
+          "en": "――",
+          "fr": ""
+        },
+        {
+          "id": 121,
+          "en": "Feral Chaos",
+          "fr": "Chaos Sauvage"
+        }
+      ]
+    },
+    {
+      "sub_index": 7,
+      "count": 33,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Data Config",
+          "fr": "Config. données"
+        },
+        {
+          "id": 1,
+          "en": "◆Play Plan and Bonus Day",
+          "fr": "◆Plan de jeu et Jour bonus"
+        },
+        {
+          "id": 2,
+          "en": "◆Party Basics",
+          "fr": "◆Bases des équipes"
+        },
+        {
+          "id": 3,
+          "en": "◆Party: Job Bonuses",
+          "fr": "◆Équipe : bonus de job"
+        },
+        {
+          "id": 4,
+          "en": "◆Friend Card Basics",
+          "fr": "◆Bases des Cartes Ami"
+        },
+        {
+          "id": 5,
+          "en": "◆Friend Cards: Ghosts",
+          "fr": "◆Cartes Ami : fantômes"
+        },
+        {
+          "id": 6,
+          "en": "◆Original Rule Basics",
+          "fr": "◆Bases des règles persos"
+        },
+        {
+          "id": 7,
+          "en": "◆Configuring the Original Rules",
+          "fr": "◆Configurer les règles persos"
+        },
+        {
+          "id": 8,
+          "en": "◆Party: Job Icons",
+          "fr": "◆Équipe : icônes de job"
+        },
+        {
+          "id": 9,
+          "en": "You remember choosing a <U+0010>膁<U+FF01>Play Plan<U+001B> and <U+0010>膁<U+FF01>Bonus Day<U+001B>,\nright? <U+0010>脁<U+FF81>What sort of gamer are you? Which day of the\nweek do you play the most?<U+001B> Remember?\n\nBe sure to drop on by if you want to change any of\nthose settings, 'cause there are times you want to\nchange things up during a journey, right?\n\nHm? You want to know why I asked about that stuff?",
+          "fr": "Vous vous souvenez avoir choisi un <U+0010>膁<U+FF01>Plan de jeu<U+001B>\net un <U+0010>膁<U+FF01>Jour bonus<U+001B> ? <U+0010>脁<U+FF81>Quel genre de joueur êtes-vous ?\nQuel jour de la semaine jouez-vous le plus ?<U+001B>\n\nRepassez par ici si vous souhaitez changer ces\nréglages : on a parfois envie de varier en cours\nde route, non ?\n\nHm ? Vous voulez savoir à quoi ça sert ?"
+        },
+        {
+          "id": 10,
+          "en": "See the Chocobo in the lower right of the <U+0010>脁<U+FF81>Customization\nMenu<U+001B>? The path it takes and the treasures it'll dig up\nfor you depends on which <U+0010>膁<U+FF01>Play Plan<U+001B> you selected.\n\nNow the <U+0010>膁<U+FF01>Bonus Day<U+001B> is a <U+0010>脁<U+FF81>day where you can get all kinds\nof bonuses<U+001B>, 'cause you want to be able to rack up the\ngil on a day you spend time playing!\n\nThat's about all I have to tell you. It's been helpful, no?",
+          "fr": "Vous voyez le Chocobo en bas à droite du <U+0010>脁<U+FF81>menu\nPersonnalisation<U+001B> ? Son trajet et les trésors qu'il\ndéterre dépendent du <U+0010>膁<U+FF01>Plan de jeu<U+001B> choisi.\n\nQuant au <U+0010>膁<U+FF01>Jour bonus<U+001B>, c'est un <U+0010>脁<U+FF81>jour offrant divers\nbonus<U+001B> pour amasser un maximum de gils les jours\noù vous avez le temps de jouer !\n\nVoilà tout ce qu'il faut savoir. Utile, non ?"
+        },
+        {
+          "id": 11,
+          "en": "Hey, let me do some explaining too! I want to prove\nmyself you know!\n\nThe <U+0010>膁<U+FF01>Party screen<U+001B> allows you to <U+0010>脁<U+FF81>select characters in\nyour party when you take part in wireless party battles\nor free battles<U+001B>. <U+0010>脁<U+FF81>You can't use locked characters<U+001B>, so if\nyou want to use those Chaos guys, be sure to unlock\nthem from the <U+0010>膁<U+FF01>PP Catalog<U+001B> first.",
+          "fr": "Hé, laissez-moi expliquer aussi ! Je veux faire\nmes preuves, moi aussi !\n\nL'<U+0010>膁<U+FF01>écran Équipe<U+001B> permet de <U+0010>脁<U+FF81>choisir vos combattants\npour les matchs d'équipe sans-fil ou libres<U+001B>.\n<U+0010>脁<U+FF81>Les persos verrouillés sont indisponibles<U+001B> : pensez\nà les débloquer dans le <U+0010>膁<U+FF01>Catalogue PP<U+001B> d'abord."
+        },
+        {
+          "id": 12,
+          "en": "Once you've set up your party, you need to choose\na <U+0010>膁<U+FF01>job bonus<U+001B> for each character.\n\nThese bonuses slightly alter your character's stats.\n\nEach job has a unique attribute, like <U+0010>脁<U+FF81>increased attack\npower for Warriors or increased physical attacks\nfor Monks<U+001B>, just to name a few.",
+          "fr": "Une fois votre équipe formée, choisissez un\n<U+0010>膁<U+FF01>bonus de job<U+001B> pour chaque personnage.\n\nCes bonus modifient légèrement vos attributs.\n\nChaque job a un effet propre, comme <U+0010>脁<U+FF81>un bonus\nd'attaque pour les Guerriers ou des coups\nphysiques renforcés pour les Moines<U+001B>."
+        },
+        {
+          "id": 13,
+          "en": "Even better, you'll create <U+0010>膁<U+FF01>advanced jobs<U+001B> by meeting\ncertain conditions during party battles!\n\nSee those job bonuses that you can't select and are\ngreyed out, like the Knight or Samurai? Those are\nadvanced jobs.\n\nNow let's get to the down and dirty on how to create\nthese jobs.",
+          "fr": "Mieux encore, vous pouvez créer des <U+0010>膁<U+FF01>jobs avancés<U+001B>\nen remplissant certaines conditions en duel !\n\nVous voyez les bonus de job grisés, comme\nChevalier ou Samouraï ? Ce sont des jobs avancés.\n\nVoyons tout de suite comment les débloquer."
+        },
+        {
+          "id": 14,
+          "en": "Once you've highlighted an advanced job, a combination\nlike <U+0010>脁<U+FF81>(WR+WM)<U+001B> or <U+0010>脁<U+FF81>(WM+BM+SM)<U+001B> is shown.\nRemember these combinations when you're choosing\na job.\n\nOnce a character's battle concludes, their <U+0010>脁<U+FF81>job powers<U+001B>\nare transferred.",
+          "fr": "En sélectionnant un job avancé, une formule\ncomme <U+0010>脁<U+FF81>(GR+MB)<U+001B> ou <U+0010>脁<U+FF81>(MB+MN+IN)<U+001B> s'affiche.\nRetenez bien ces combinaisons lors du choix.\n\nÀ la fin du duel d'un combattant, ses <U+0010>脁<U+FF81>pouvoirs\nde job<U+001B> sont transmis."
+        },
+        {
+          "id": 15,
+          "en": "<U+0010>脁<U+FF81>Transferred job powers have\ndistinct combinations<U+001B> and if <U+0010>脁<U+FF81>one\nof your party members can win the fight<U+001B>, an\n<U+0010>膁<U+FF01>advanced job<U+001B> is created.\n\nOnce you get an advanced job, the advanced job\nbonus will be effective until you lose a battle.\nIt's quite easy, so give it a shot!",
+          "fr": "<U+0010>脁<U+FF81>Les pouvoirs transmis forment des\ncombinaisons précises<U+001B> et si <U+0010>脁<U+FF81>l'un des membres\nde votre équipe remporte le duel<U+001B>, un <U+0010>膁<U+FF01>job avancé<U+001B>\nest créé.\n\nUne fois obtenu, ce bonus reste actif jusqu'à\nune défaite. C'est tout simple, essayez !"
+        },
+        {
+          "id": 16,
+          "en": "How should I talk in this attire?\n\nWhatever! Let's talk about <U+0010>膁<U+FF01>Friend Cards<U+001B>! You can\n<U+0010>脁<U+FF81>view a friend's information or fight their ghost\ncharacter<U+001B> using these cards.\n\nThey can generally be received from people you've\nmet in the <U+0010>膁<U+FF01>Online Lobby<U+001B>, but you can get them through\n<U+0010>膁<U+FF01>Card Exchange<U+001B>, too!",
+          "fr": "Comment dois-je parler dans cette tenue ?\n\nPeu importe ! Parlons des <U+0010>膁<U+FF01>Cartes Ami<U+001B> ! Elles\npermettent de <U+0010>脁<U+FF81>voir les infos d'un ami ou d'affronter\nson fantôme<U+001B>.\n\nOn les obtient dans le <U+0010>膁<U+FF01>Salon en ligne<U+001B>, mais\naussi via l'<U+0010>膁<U+FF01>Échange de cartes<U+001B> !"
+        },
+        {
+          "id": 17,
+          "en": "And when you get someone's card, they'll get your\ncard, so you'll want to set up your card here.\n\n<U+0010>膁<U+FF01>Name<U+001B> refers to your <U+0010>脁<U+FF81>player name<U+001B>. Remember to\ncheck out the <U+0010>脁<U+FF81>PP Catalog<U+001B> if you want more <U+0010>膁<U+FF01>icons<U+001B>\nto select from. You can also enter up to <U+0010>脁<U+FF81>75 characters\non three lines<U+001B> in the <U+0010>膁<U+FF01>Message<U+001B> section.\n\nWe'll go over <U+0010>脁<U+FF81>ghost players and original rules<U+001B> next.",
+          "fr": "Quand vous recevez une carte, l'autre joueur\nre?oit la v?tre : pensez ? configurer la v?tre ici.\n\n<U+0010>?<U+FF01>Nom<U+001B> d?finit votre <U+0010>?<U+FF81>nom de joueur<U+001B>. Consultez le\n<U+0010>?<U+FF81>Catalogue PP<U+001B> pour d?bloquer plus d'<U+0010>?<U+FF01>ic?nes<U+001B>.\nEntrez jusqu'? <U+0010>?<U+FF81>75 caract?res sur trois lignes<U+001B>\ndans la section <U+0010>?<U+FF01>Message<U+001B>.\n\nPassons maintenant aux <U+0010>?<U+FF81>fant?mes et r?gles persos<U+001B>."
+        },
+        {
+          "id": 18,
+          "en": "First we'll go over the <U+0010>膁<U+FF01>ghosts<U+001B> attached to Friend Cards.\n\n<U+0010>膁<U+FF01>Ghost players<U+001B> <U+0010>脁<U+FF81>reflect the card-bearer's own fighting\nstyle<U+001B>, so it kind of feels like you're fighting against your\nfriend when they're not around.\n\nThe big difference this time is that you can now <U+0010>脁<U+FF81>fight<U+001B>\nagainst a <U+0010>膁<U+FF01>party<U+001B> <U+0010>脁<U+FF81>consisting of the ghosts\nyou've collected<U+001B>!",
+          "fr": "Voyons d'abord les <U+0010>膁<U+FF01>fantômes<U+001B> liés aux Cartes Ami.\n\nLes <U+0010>膁<U+FF01>joueurs fantômes<U+001B> <U+0010>脁<U+FF81>reproduisent le style de\ncombat de leur propriétaire<U+001B>, comme si vous\naffrontiez votre ami en son absence.\n\nNouveauté : vous pouvez désormais <U+0010>脁<U+FF81>affronter<U+001B>\nune <U+0010>膁<U+FF01>équipe<U+001B> <U+0010>脁<U+FF81>composée des fantômes récoltés<U+001B> !"
+        },
+        {
+          "id": 19,
+          "en": "<U+0010>脁<U+FF81>If someone you've exchanged Friend Cards with has\nbattled your ghost<U+001B>, the next time you meet them\nyou'll <U+0010>脁<U+FF81>receive<U+001B> some <U+0010>膁<U+FF01>gil and PP<U+001B> as a bonus!\n\nThis is called a <U+0010>膁<U+FF01>Friend Reward<U+001B> bonus.\n\nHead over to the <U+0010>膁<U+FF01>PP Catalog<U+001B> if you want to get\neven better rewards.",
+          "fr": "<U+0010>脁<U+FF81>Si un joueur ayant reçu votre Carte Ami affronte\nvotre fantôme<U+001B>, vous <U+0010>脁<U+FF81>recevrez<U+001B> des <U+0010>膁<U+FF01>gils et PP<U+001B>\nen bonus lors de votre prochaine rencontre !\n\nC'est ce qu'on appelle une <U+0010>膁<U+FF01>Récompense d'ami<U+001B>.\n\nRendez-vous au <U+0010>膁<U+FF01>Catalogue PP<U+001B> pour améliorer ces\nrécompenses."
+        },
+        {
+          "id": 20,
+          "en": "Besides upgrading bonuses, you can use the <U+0010>膁<U+FF01>PP\nCatalog<U+001B> to <U+0010>脁<U+FF81>unlock the ability to Battlegen\naccessories a ghost has equipped<U+001B>!\n\nOn top of that, you can also <U+0010>脁<U+FF81>purchase more icons to use\non your Friend Card<U+001B> from the <U+0010>膁<U+FF01>PP Catalog<U+001B>.",
+          "fr": "Outre l'am?lioration des bonus, le <U+0010>?<U+FF01>Catalogue PP<U+001B>\npermet de <U+0010>?<U+FF81>d?bloquer la G?n?ration sur les\naccessoires ?quip?s par un fant?me<U+001B> !\n\nVous pouvez aussi y <U+0010>?<U+FF81>acheter de nouvelles ic?nes<U+001B>\npour personnaliser votre <U+0010>?<U+FF01>Carte Ami<U+001B>."
+        },
+        {
+          "id": 21,
+          "en": "If you've been saving up those PP, be sure to grab some\nof those icons you've been eyeing.\n\nWhat else is there... Oh, that's right!\nI need to tell you how to set a ghost to your\nFriend Card!",
+          "fr": "Si vous avez économisé des PP, offrez-vous donc\nles icônes qui vous font de l'œil.\n\nQuoi d'autre... Ah, oui !\nJe dois vous expliquer comment associer un\nfantôme à votre Carte Ami !"
+        },
+        {
+          "id": 22,
+          "en": "Ghost players are avatars of their owners, <U+0010>脁<U+FF81>their\nbattle strategies and strength depend on their\nexperiences<U+001B> in the game.\n\nSo the only thing you need to choose is which character\nand which setup you want your ghost to use.\n\nIt's more strategy-oriented than the <U+0010>膁<U+FF01>party<U+001B> where you\nonly select your party members and their job bonuses!",
+          "fr": "Les fantômes sont les reflets de leur joueur : <U+0010>脁<U+FF81>leur\nstratégie et leur force dépendent de leur expérience<U+001B>\ndans le jeu.\n\nIl vous suffit donc de choisir le personnage et\nl'équipement que votre fantôme utilisera.\n\nC'est plus stratégique que le mode <U+0010>膁<U+FF01>Équipe<U+001B>, où l'on\nchoisit juste les membres et leurs bonus de job !"
+        },
+        {
+          "id": 23,
+          "en": "Now I'll discuss the <U+0010>膁<U+FF01>original rules<U+001B> with you.\n\n<U+0010>膁<U+FF01>Original rules<U+001B> are simply <U+0010>脁<U+FF81>settings you choose to\nbalance out battles and other rules<U+001B>.\n\nThe signature of original rules is that you can <U+0010>脁<U+FF81>change\nthe various conditions and parameters in battle<U+001B> so that\n<U+0010>脁<U+FF81>critical hits occur frequently or equipment bonuses\nare ineffective, requiring players to rely on their skills<U+001B>.",
+          "fr": "Parlons maintenant des <U+0010>膁<U+FF01>règles personnalisées<U+001B>.\n\nLes <U+0010>膁<U+FF01>règles persos<U+001B> sont des <U+0010>脁<U+FF81>paramètres permettant\nd'équilibrer les duels et conditions de jeu<U+001B>.\n\nVous pouvez ainsi <U+0010>脁<U+FF81>modifier les règles du combat<U+001B>\npour rendre <U+0010>脁<U+FF81>les coups critiques fréquents ou\ndésactiver l'équipement, misant tout sur le talent<U+001B>."
+        },
+        {
+          "id": 24,
+          "en": "The original rules you choose are <U+0010>脁<U+FF81>generally\nused in all battles<U+001B> except in Arcade Mode.\n\nBut they <U+0010>脁<U+FF81>are ineffective in some gateways<U+001B>\nin <U+0010>膁<U+FF01>Story Mode<U+001B>, and even if they are\neffective, <U+0010>脁<U+FF81>only battle balancing is used\nwhile Active/Inactive Settings don't count<U+001B>,\nso keep that in mind when you're playing.",
+          "fr": "Les règles persos choisies <U+0010>脁<U+FF81>s'appliquent à tous les\ncombats<U+001B>, sauf en Mode Arcade.\n\nElles sont toutefois <U+0010>脁<U+FF81>inactives dans certains Portails<U+001B>\ndu <U+0010>膁<U+FF01>Mode Histoire<U+001B>, et même lorsqu'elles sont\nactives, <U+0010>脁<U+FF81>seul l'équilibrage s'applique (les objets\nActivés/Désactivés sont ignorés)<U+001B>."
+        },
+        {
+          "id": 25,
+          "en": "I forgot to mention that original rules are <U+0010>脁<U+FF81>also\neffective in online matches<U+001B>.\n\nThe only thing is that since there's another player\ninvolved, <U+0010>脁<U+FF81>you'll both have to agree on\nthe rules for them to be used<U+001B>. So be sure\nto talk it over with your opponent.",
+          "fr": "J'oubliais : les règles persos sont <U+0010>脁<U+FF81>aussi actives\ndans les matchs en ligne<U+001B>.\n\nComme vous affrontez un autre joueur, <U+0010>脁<U+FF81>vous devez\ntous deux accepter ces règles<U+001B> pour qu'elles\ns'appliquent. Pensez à en discuter avant !"
+        },
+        {
+          "id": 26,
+          "en": "There are two major types of original rules.\n\n　<U+0010>膁<U+FF01>★Game Balance Settings<U+001B>\n　　Adjust stage bravery, critical hit rate,\n　　or EX Core appearance rate stats.\n　<U+0010>膁<U+FF01>★Enable/Disable Settings<U+001B>\n　　Select whether items and accessories are\n　　ineffective or not.",
+          "fr": "Il existe deux grandes catégories de règles persos.\n\n　<U+0010>膁<U+FF01>★Réglages d'équilibrage<U+001B>\n　　Ajuste la Bravoure de zone, les critiques\n　　ou l'apparition des EX Cores.\n　<U+0010>膁<U+FF01>★Réglages Activer/Désactiver<U+001B>\n　　Définit si les objets et accessoires sont\n　　actifs ou non."
+        },
+        {
+          "id": 27,
+          "en": "<U+0010>脁<U+FF81>After highlighting the stat you want to adjust,\npress <U+001E>㄁ and use the <U+001E>ȁ to change the stat.<U+001B>\n\nDon't understand what the stats represent?\n\nIt's easier to try it out than for me to explain.\nTry using the <U+0010>膁<U+FF01>preset rules<U+001B> first to get an\nidea of what the stats represent.",
+          "fr": "<U+0010>脁<U+FF81>Sélectionnez le paramètre à ajuster, appuyez\nsur <U+001E>㄁ et utilisez <U+001E>ȁ pour le modifier.<U+001B>\n\nVous ne voyez pas à quoi correspondent ces valeurs ?\n\nLe plus simple est encore d'essayer ! Testez\nd'abord les <U+0010>膁<U+FF01>règles prédéfinies<U+001B> pour vous en\nfaire une idée."
+        },
+        {
+          "id": 28,
+          "en": "Now we'll go over the Active/Inactive Settings.\nSimply <U+0010>脁<U+FF81>highlight a parameter you want to change,\nthen press <U+001E>㄁ to toggle the parameter on or off<U+001B>.\n\nRemember that you can <U+0010>脁<U+FF81>only change the settings for\nindividual items and accessories in your possession<U+001B>.\n\nEven if you have <U+0010>脁<U+FF81>a CP-boosting accessory<U+001B>, you <U+0010>脁<U+FF81>can't\ntoggle this accessory's effects on or off<U+001B>.",
+          "fr": "Passons aux réglages Activer/Désactiver.\n<U+0010>脁<U+FF81>Sélectionnez un élément, puis appuyez sur <U+001E>㄁\npour l'activer ou le désactiver<U+001B>.\n\nVous ne pouvez <U+0010>脁<U+FF81>modifier que les objets et\naccessoires déjà en votre possession<U+001B>.\n\nMême si vous possédez <U+0010>脁<U+FF81>un accessoire bonus PC<U+001B>,\nil est <U+0010>脁<U+FF81>impossible de désactiver son effet<U+001B>."
+        },
+        {
+          "id": 29,
+          "en": "Greetings! It's now my turn to inform you of what the\nvarious job icons represent.\n\n<U+0010>膁<U+FF01>★Basic Jobs (part 1)<U+001B>\n<U+0015>∜<U+0010>脁<U+FF81>Freelancer<U+001B>: No bonus effects\n<U+0015>∝<U+0010>脁<U+FF81>Warrior<U+001B>: ATK +3\n<U+0015>∞<U+0010>脁<U+FF81>Monk<U+001B>: Physical attack x 1.5\n<U+0015>∡<U+0010>脁<U+FF81>Thief<U+001B>: Initial EX & Assist Gauge +50%\n<U+0015>∢<U+0010>脁<U+FF81>Dark Knight<U+001B>: ATK +5, DEF -3",
+          "fr": "Salutations ! À mon tour de vous présenter la\nsignification des différentes icônes de job.\n\n<U+0010>膁<U+FF01>★Jobs de base (1/2)<U+001B>\n<U+0015>∜<U+0010>脁<U+FF81>Free-lance<U+001B> : aucun effet bonus\n<U+0015>∝<U+0010>脁<U+FF81>Guerrier<U+001B> : ATQ +3\n<U+0015>∞<U+0010>脁<U+FF81>Moine<U+001B> : attaque physique x 1,5\n<U+0015>∡<U+0010>脁<U+FF81>Voleur<U+001B> : Jauges EX et Assaut initiales +50 %\n<U+0015>∢<U+0010>脁<U+FF81>Chevalier noir<U+001B> : ATQ +5, DÉF -3"
+        },
+        {
+          "id": 30,
+          "en": "<U+0010>膁<U+FF01>★Basic Jobs (part 2)<U+001B>\n<U+0015>∣<U+0010>脁<U+FF81>Dragoon<U+001B>: Jump Boost & Lancet (Drain 10% HP)\n<U+0015>∤<U+0010>脁<U+FF81>White Mage<U+001B>: Bravery recovery x 2\n<U+0015>∥<U+0010>脁<U+FF81>Black Mage<U+001B>: Magic attack x 1.5\n<U+0015>∦<U+0010>脁<U+FF81>Summoner<U+001B>: Summon use +1\n<U+0015>∧<U+0010>脁<U+FF81>Mime<U+001B>: Add opponent's advanced job bonus",
+          "fr": "<U+0010>膁<U+FF01>★Jobs de base (2/2)<U+001B>\n<U+0015>∣<U+0010>脁<U+FF81>Chevalier dragon<U+001B> : Saut + et Dracochoc (10 % PV)\n<U+0015>∤<U+0010>脁<U+FF81>Mage blanc<U+001B> : récupération Bravoure x 2\n<U+0015>∥<U+0010>脁<U+FF81>Mage noir<U+001B> : attaque magique x 1,5\n<U+0015>∦<U+0010>脁<U+FF81>Invocateur<U+001B> : utilisation d'invocation +1\n<U+0015>∧<U+0010>脁<U+FF81>Mime<U+001B> : copie le bonus avancé de l'ennemi"
+        },
+        {
+          "id": 31,
+          "en": "<U+0010>膁<U+FF01>★Advanced Jobs (part 1)<U+001B>\n<U+0015>∨<U+0010>脁<U+FF81>Knight<U+001B>: WR+WM\n　　ATK +2, DEF +2\n<U+0015>∩<U+0010>脁<U+FF81>Samurai<U+001B>: WR+DG\n　　Iai Strike on first strike (Break opponent's BRV)\n<U+0015>∪<U+0010>脁<U+FF81>Berserker<U+001B>: MO+DK\n　　Initial Bravery x 2\n<U+0015>∫<U+0010>脁<U+FF81>Mystic Knight<U+001B>: BM+DK\n　　All damage 1/2, attacks x 2 while in critical condition",
+          "fr": "<U+0010>膁<U+FF01>★Jobs avancés (1/2)<U+001B>\n<U+0015>∨<U+0010>脁<U+FF81>Chevalier<U+001B> : GR+MB\n　　ATQ +2, DÉF +2\n<U+0015>∩<U+0010>脁<U+FF81>Samouraï<U+001B> : GR+CD\n　　Frappe Iaï au premier coup (Choc Bravoure)\n<U+0015>∪<U+0010>脁<U+FF81>Berserker<U+001B> : MO+CN\n　　Bravoure initiale x 2\n<U+0015>∫<U+0010>脁<U+FF81>Lame-mage<U+001B> : MN+CN\n　　Dégâts subis /2, attaque x 2 en état critique"
+        },
+        {
+          "id": 32,
+          "en": "<U+0010>膁<U+FF01>★Advanced Jobs (part 2)<U+001B>\n<U+0015>∬<U+0010>脁<U+FF81>Ninja<U+001B>: WR+MO+TF\n　　Assist Gauge completely filled and depletes at a\n　　slower rate\n<U+0015>∭<U+0010>脁<U+FF81>Sage<U+001B>: WM+BM+SM\n　　EX Gauge fills twice as fast",
+          "fr": "<U+0010>膁<U+FF01>★Jobs avancés (2/2)<U+001B>\n<U+0015>∬<U+0010>脁<U+FF81>Ninja<U+001B> : GR+MO+VO\n　　Jauge d'assaut pleine au départ et baisse\n　　plus lentement\n<U+0015>∭<U+0010>脁<U+FF81>Sage<U+001B> : MB+MN+IN\n　　Jauge EX remplie deux fois plus vite"
+        }
+      ]
+    }
+  ]
+}

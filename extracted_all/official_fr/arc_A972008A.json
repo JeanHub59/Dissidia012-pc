@@ -1,0 +1,36 @@
+{
+  "type": "arc",
+  "hash": "A972008A",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Come, light!",
+          "fr": "Que la lumière jaillisse !"
+        },
+        {
+          "id": 1,
+          "en": "This is the cycle of battle!",
+          "fr": "C'est le cycle du combat !"
+        },
+        {
+          "id": 2,
+          "en": "We will never come to accept one another.\nWe shall always be in conflict!",
+          "fr": "Nous ne nous accepterons jamais les uns\nles autres. Notre conflit est sans fin !"
+        },
+        {
+          "id": 3,
+          "en": "Destiny―ends here.",
+          "fr": "Cette fatalité s'achève ici et maintenant."
+        },
+        {
+          "id": 4,
+          "en": "End it if you can!",
+          "fr": "C'est ce que nous allons voir !"
+        }
+      ]
+    }
+  ]
+}

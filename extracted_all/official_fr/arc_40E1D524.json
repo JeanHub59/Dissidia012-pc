@@ -1,0 +1,71 @@
+{
+  "type": "arc",
+  "hash": "40E1D524",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "With the gates to the Void wide open,\nyou are already dissolving into darkness.",
+          "fr": "Les portes du Void sont grandes ouvertes et\nles ténèbres ont déjà commencé à t'envahir."
+        },
+        {
+          "id": 1,
+          "en": "There is nothing more you can do.",
+          "fr": "Tu ne peux plus rien y faire."
+        },
+        {
+          "id": 2,
+          "en": "You're right.",
+          "fr": "Tu as raison."
+        },
+        {
+          "id": 3,
+          "en": "If I listened to my head, I'd probably just run.",
+          "fr": "Rien que d'y penser, j'ai envie de m'enfuir."
+        },
+        {
+          "id": 4,
+          "en": "Then why fight?",
+          "fr": "Alors pourquoi veux-tu te battre ?"
+        },
+        {
+          "id": 5,
+          "en": "My friends give me the strength.",
+          "fr": "Mes amis me donnent de la force."
+        },
+        {
+          "id": 6,
+          "en": "I just need to follow \"this,\"\nand the path will open up.",
+          "fr": "Il me suffit de suivre « ceci » et la voie\ndevrait s'ouvrir devant moi."
+        },
+        {
+          "id": 7,
+          "en": "Such interesting creatures.",
+          "fr": "Voilà qui est intéressant."
+        },
+        {
+          "id": 8,
+          "en": "But there is no escaping the fate of doom.",
+          "fr": "Mais tu n'échapperas pas à ton destin."
+        },
+        {
+          "id": 9,
+          "en": "We will be waiting―\namong the clouds in the Void...",
+          "fr": "J'attendrai parmi les nuages du Void..."
+        },
+        {
+          "id": 10,
+          "en": "It's only the end if we think it is.",
+          "fr": "Ça n'est la fin que si nous croyons que tout\nest fini."
+        },
+        {
+          "id": 11,
+          "en": "We'll change that.",
+          "fr": "Mais nous allons changer cela !"
+        }
+      ]
+    }
+  ]
+}

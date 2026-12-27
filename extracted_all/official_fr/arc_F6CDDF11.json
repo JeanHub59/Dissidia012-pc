@@ -1,0 +1,41 @@
+{
+  "type": "arc",
+  "hash": "F6CDDF11",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "So―",
+          "fr": "Alors..."
+        },
+        {
+          "id": 1,
+          "en": "what happens when we\nall get our crystals?",
+          "fr": "Que va-t-il se passer une fois que nous\naurons tous récupéré nos cristaux ?"
+        },
+        {
+          "id": 2,
+          "en": "All Cosmos said was\nthey would give us hope.",
+          "fr": "Cosmos a seulement dit qu'ils nous\ndonneraient de l'espoir."
+        },
+        {
+          "id": 3,
+          "en": "What's up?",
+          "fr": "Qu'est-ce qu'il y a ?"
+        },
+        {
+          "id": 4,
+          "en": "Nothing.",
+          "fr": "Rien."
+        },
+        {
+          "id": 5,
+          "en": "Was that a phantom?",
+          "fr": "C'était un fantôme ?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "type": "arc",
+  "hash": "A752E701",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Sephiroth!",
+          "fr": "Sephiroth !"
+        },
+        {
+          "id": 1,
+          "en": "It ends here.",
+          "fr": "C'est ici que cela se termine."
+        },
+        {
+          "id": 2,
+          "en": "Go back to sleep.",
+          "fr": "Retourne à ton sommeil."
+        },
+        {
+          "id": 3,
+          "en": "Accept it.",
+          "fr": "Accepte-le."
+        },
+        {
+          "id": 4,
+          "en": "I am the one who guides you―",
+          "fr": "C'est moi qui te guide..."
+        },
+        {
+          "id": 5,
+          "en": "forever.",
+          "fr": "pour toujours."
+        },
+        {
+          "id": 6,
+          "en": "If it's despair you want―",
+          "fr": "Si c'est du désespoir que tu veux..."
+        },
+        {
+          "id": 7,
+          "en": "then I shall provide.",
+          "fr": "je saurai t'en donner."
+        },
+        {
+          "id": 8,
+          "en": "What I want most―",
+          "fr": "Ce que je désire par-dessus tout,"
+        },
+        {
+          "id": 9,
+          "en": "I'll find myself.",
+          "fr": "je le trouverai moi-même."
+        },
+        {
+          "id": 10,
+          "en": "You are nothing but a puppet.",
+          "fr": "Tu n'es rien d'autre qu'une marionnette."
+        }
+      ]
+    }
+  ]
+}

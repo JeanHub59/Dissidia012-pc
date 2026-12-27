@@ -1,0 +1,76 @@
+{
+  "hash": "0x094A1A7A",
+  "subtables": [
+    {
+      "sub_index": 12,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Absolute Dominion",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Entice",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Cyclone",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Press the buttons that appear!",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Flare",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Flare",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Starfall",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Starfall",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Starfall",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Starfall",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "Power of Hellfire!",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Powered Up!",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "Dreary Cell",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

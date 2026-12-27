@@ -1,0 +1,46 @@
+{
+  "type": "arc",
+  "hash": "DFE3CB47",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Hatred alone will never yield the crystal.",
+          "fr": "La haine seule ne pourra jamais\ngénérer le cristal."
+        },
+        {
+          "id": 1,
+          "en": "Your prayers shall be heard by no one.",
+          "fr": "Personne n'entendra tes prières."
+        },
+        {
+          "id": 2,
+          "en": "What does that mean!?\nTry making some sense!",
+          "fr": "Qu'est-ce que ça veut dire ?!\nTu peux être plus clair ?!"
+        },
+        {
+          "id": 3,
+          "en": "(When it came down to it,)",
+          "fr": "(En y repensant,"
+        },
+        {
+          "id": 4,
+          "en": "(my problem wasn't that he got away.)",
+          "fr": "ce qui m'a le plus\nénervé, ce n'est pas qu'il soit parti,"
+        },
+        {
+          "id": 5,
+          "en": "(The thing that really made me mad was―)",
+          "fr": "c'est que...)"
+        },
+        {
+          "id": 6,
+          "en": "It just isn't like you...\ntaking orders like that!",
+          "fr": "Ça ne te ressemble pas de recevoir des ordres\ncomme ça !"
+        }
+      ]
+    }
+  ]
+}

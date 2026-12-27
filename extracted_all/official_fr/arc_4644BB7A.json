@@ -1,0 +1,66 @@
+{
+  "type": "arc",
+  "hash": "4644BB7A",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "I see the strength of which you spoke.",
+          "fr": "Je vois de quelle force tu veux parler..."
+        },
+        {
+          "id": 1,
+          "en": "The crystal!",
+          "fr": "Le cristal... !"
+        },
+        {
+          "id": 2,
+          "en": "This is ours, Brother.\nWe found this light together.",
+          "fr": "C'est à nous, frère.\nNous l'avons trouvé ensemble..."
+        },
+        {
+          "id": 3,
+          "en": "Spare me the folderol.\nYou found that on your own.",
+          "fr": "Épargne-moi le refrain de la fraternité.\nTu l'as trouvé tout seul."
+        },
+        {
+          "id": 4,
+          "en": "But―",
+          "fr": "Mais..."
+        },
+        {
+          "id": 5,
+          "en": "This is only the beginning.\nDo your eyes see as far as the light shines?",
+          "fr": "Ce n'est que le début. Tes yeux voient-ils\njusqu'où brille cette lumière ?"
+        },
+        {
+          "id": 6,
+          "en": "Brother...",
+          "fr": "Frère..."
+        },
+        {
+          "id": 7,
+          "en": "No matter the hardship,\nI'll face it head-on, together with my friends.",
+          "fr": "Peu importe les épreuves, j'y ferai\nface la tête haute, avec mes amis."
+        },
+        {
+          "id": 8,
+          "en": "(And someday, with you as well.)",
+          "fr": "(Et un jour, avec toi également...)"
+        },
+        {
+          "id": 9,
+          "en": "(Because our bond is my guiding light.)",
+          "fr": "(Parce que notre lien est cette lumière\nqui nous guide.)"
+        },
+        {
+          "id": 10,
+          "en": "My mind will not waver.",
+          "fr": "Mon esprit ne faiblira pas."
+        }
+      ]
+    }
+  ]
+}

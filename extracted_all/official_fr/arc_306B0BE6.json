@@ -1,0 +1,131 @@
+{
+  "type": "arc",
+  "hash": "306B0BE6",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Not bad at all...",
+          "fr": "Pas mal du tout..."
+        },
+        {
+          "id": 1,
+          "en": "But I now realize there is only one\nwho could defeat me.",
+          "fr": "Mais il n'y a qu'une seule personne\nqui soit capable de me vaincre."
+        },
+        {
+          "id": 2,
+          "en": "What in the world are you―",
+          "fr": "Que veux-tu dire ?"
+        },
+        {
+          "id": 3,
+          "en": "I have one question for you.",
+          "fr": "J'ai une question à te poser."
+        },
+        {
+          "id": 4,
+          "en": "For what reason do you take up that blade?",
+          "fr": "Pourquoi te bats-tu ?"
+        },
+        {
+          "id": 5,
+          "en": "To obtain the crystal, and\nput an end to the conflict.",
+          "fr": "Pour obtenir le cristal et mettre\nun terme à ce conflit."
+        },
+        {
+          "id": 6,
+          "en": "So you fight to end the fighting...",
+          "fr": "Donc, tu as pris les armes pour\nque l'on ne se batte plus. Tss..."
+        },
+        {
+          "id": 7,
+          "en": "You have a long road ahead.",
+          "fr": "Tu as du pain sur la planche."
+        },
+        {
+          "id": 8,
+          "en": "Do you really expect to end the\nconflict after all your battles?",
+          "fr": "Tu crois vraiment pouvoir mettre un terme\nau conflit, une fois tes combats remportés ?"
+        },
+        {
+          "id": 9,
+          "en": "However long the road,\neach battle brings me closer.",
+          "fr": "Peu m'importe l'ampleur de ma tâche.\nChaque combat me rapproche de mon but."
+        },
+        {
+          "id": 10,
+          "en": "I think not.",
+          "fr": "Mmm. Je ne crois pas."
+        },
+        {
+          "id": 11,
+          "en": "You don't wish an end to the fighting.",
+          "fr": "Tu n'as pas envie que cela s'arrête."
+        },
+        {
+          "id": 12,
+          "en": "You find pleasure in it, just as I do.",
+          "fr": "Car tu y prends du plaisir, tout comme moi."
+        },
+        {
+          "id": 13,
+          "en": "(The wild rose...)",
+          "fr": "(La rose sauvage...)"
+        },
+        {
+          "id": 14,
+          "en": "(That must be what Firion came for...)",
+          "fr": "(N'appartenait-elle pas à Firion ?)"
+        },
+        {
+          "id": 15,
+          "en": "You and I are the same―",
+          "fr": "Toi et moi sommes pareils ;"
+        },
+        {
+          "id": 16,
+          "en": "entities befitting this closed world.",
+          "fr": "des entités coexistant dans\nce monde fermé."
+        },
+        {
+          "id": 17,
+          "en": "Closed world?",
+          "fr": "Ce monde fermé ?"
+        },
+        {
+          "id": 18,
+          "en": "The time has come.",
+          "fr": "Le temps est venu."
+        },
+        {
+          "id": 19,
+          "en": "I must face him and fulfill my obligation.",
+          "fr": "Il me faut l'affronter et faire mon devoir."
+        },
+        {
+          "id": 20,
+          "en": "He got away...",
+          "fr": "Il a disparu..."
+        },
+        {
+          "id": 21,
+          "en": "(What does the enemy know about this world?)",
+          "fr": "(Que connaît-il de ce monde ?)"
+        },
+        {
+          "id": 22,
+          "en": "(...No use worrying.)",
+          "fr": "(Mmm. Il est inutile de s'en soucier.)"
+        },
+        {
+          "id": 23,
+          "en": "For now, I must continue my quest for the crystal.",
+          "fr": "Pour le moment, je dois poursuivre\nma quête et retrouver le cristal."
+        }
+      ]
+    }
+  ]
+}

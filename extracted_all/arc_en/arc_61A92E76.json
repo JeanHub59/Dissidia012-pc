@@ -1,0 +1,91 @@
+{
+  "hash": "0x61A92E76",
+  "subtables": [
+    {
+      "sub_index": 11,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Quickening",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Fulminating Oblivion",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Ruin Unflinching",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Frost Purge",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Mist Charge",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Inferno",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Ark Blast",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Black Hole",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Hatred",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "Execution",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Innocence",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "Innocence",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "EX Charge",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "EX Charge",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "Mist!",
+          "fr": ""
+        },
+        {
+          "id": 16,
+          "en": "Powered Up!",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

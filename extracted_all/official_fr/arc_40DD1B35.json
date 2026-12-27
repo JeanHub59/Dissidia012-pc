@@ -1,0 +1,96 @@
+{
+  "type": "arc",
+  "hash": "40DD1B35",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Wait a minute...",
+          "fr": "Attends une minute..."
+        },
+        {
+          "id": 1,
+          "en": "What?",
+          "fr": "Quoi ?"
+        },
+        {
+          "id": 2,
+          "en": "I feel something...",
+          "fr": "Je sens quelque chose..."
+        },
+        {
+          "id": 3,
+          "en": "Something very powerful from that direction...",
+          "fr": "Quelque chose de très puissant et\nvenant de cette direction..."
+        },
+        {
+          "id": 4,
+          "en": "Do you think it's a crystal?",
+          "fr": "Tu penses que c'est un cristal ?"
+        },
+        {
+          "id": 5,
+          "en": "I can't tell. It's just a strong presence.",
+          "fr": "Je ne sais pas.\nMais c'est une présence très forte..."
+        },
+        {
+          "id": 6,
+          "en": "Let's check it out.",
+          "fr": "Allons voir."
+        },
+        {
+          "id": 7,
+          "en": "What's wrong?",
+          "fr": "Qu'est-ce qu'il y a ?"
+        },
+        {
+          "id": 8,
+          "en": "Something about this doesn't feel right.",
+          "fr": "Il y a quelque chose qui ne tourne pas\nrond."
+        },
+        {
+          "id": 9,
+          "en": "I don't think we should get any closer.",
+          "fr": "Je pense que nous ne devrions pas\nnous en approcher."
+        },
+        {
+          "id": 10,
+          "en": "Terra, even if it isn't a crystal,\nwe might find some clues.",
+          "fr": "Terra, même si ce n'est pas un cristal,\nnous trouverons peut-être des indices."
+        },
+        {
+          "id": 11,
+          "en": "It's alright. I can handle\nany enemy that comes our way.",
+          "fr": "Ça va. Je peux me charger des ennemis\nqui risquent de nous barrer la route."
+        },
+        {
+          "id": 12,
+          "en": "But...",
+          "fr": "Mais..."
+        },
+        {
+          "id": 13,
+          "en": "Chaos's puppets may be strong,\nbut they're just big lunkheads.",
+          "fr": "Les pantins de Chaos sont forts,\nmais n'en sont pas moins des attardés."
+        },
+        {
+          "id": 14,
+          "en": "And I've got something they don't...",
+          "fr": "Et puis j'ai quelque chose qu'ils n'ont pas..."
+        },
+        {
+          "id": 15,
+          "en": "Right here, if you know what I mean!",
+          "fr": "Juste ici, si tu vois ce que je veux dire !"
+        },
+        {
+          "id": 16,
+          "en": "Come on, let's keep going.",
+          "fr": "Allez, c'est parti !"
+        }
+      ]
+    }
+  ]
+}

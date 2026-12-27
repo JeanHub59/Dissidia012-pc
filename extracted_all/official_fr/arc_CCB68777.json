@@ -1,0 +1,76 @@
+{
+  "type": "arc",
+  "hash": "CCB68777",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "You're not half bad!\nCome on. We're not done yet!",
+          "fr": "Tu n'es pas mauvais !\nAllez ! On n'a pas encore fini !"
+        },
+        {
+          "id": 1,
+          "en": "I won't fight against you.",
+          "fr": "Je ne vais pas me battre contre\ntoi."
+        },
+        {
+          "id": 2,
+          "en": "What? What's the matter?",
+          "fr": "Quoi ? Quel est ton problème ?"
+        },
+        {
+          "id": 3,
+          "en": "I realized something as I fought you.",
+          "fr": "J'ai réalisé quelque chose en\nme battant contre toi."
+        },
+        {
+          "id": 4,
+          "en": "The one you really want to fight isn't me.\nIt's Tidus!",
+          "fr": "Celui que tu veux vraiment\ncombattre, c'est Tidus, pas moi."
+        },
+        {
+          "id": 5,
+          "en": "Why use me as a substitute\nwhen you know he's determined to face you?",
+          "fr": "Pourquoi m'utiliser comme substitut ?\nTu sais qu'il est déterminé à t'affronter."
+        },
+        {
+          "id": 6,
+          "en": "Here's another kid who thinks he knows it all.",
+          "fr": "Voilà encore un gamin qui croit\nqu'il sait tout sur tout."
+        },
+        {
+          "id": 7,
+          "en": "But you sure know how to hit a guy where it hurts.",
+          "fr": "Mais au moins, tu sais frapper là\noù ça fait mal."
+        },
+        {
+          "id": 8,
+          "en": "Where are you going?",
+          "fr": "Où vas-tu ?"
+        },
+        {
+          "id": 9,
+          "en": "I finally see where I'm supposed to go,\nthanks to all your meddling.",
+          "fr": "Grâce à toi, je sais enfin où il\nfaut que j'aille."
+        },
+        {
+          "id": 10,
+          "en": "You know, when you're having a bad day,\nyou just gotta let yourself go!",
+          "fr": "Tu sais, quand on passe une mauvaise\njournée, il faut se relaxer."
+        },
+        {
+          "id": 11,
+          "en": "Firion! Are you okay?",
+          "fr": "Firion ! Tu vas bien ?"
+        },
+        {
+          "id": 12,
+          "en": "I get it now. Like father, like son.\nWhat a resemblance.",
+          "fr": "Je comprends maintenant. Tel père,\ntel fils. Tu parles d'une ressemblance."
+        }
+      ]
+    }
+  ]
+}

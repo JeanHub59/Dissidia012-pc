@@ -1,0 +1,96 @@
+{
+  "type": "arc",
+  "hash": "A0F83688",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Someday, you too will know.",
+          "fr": "Toi aussi, un jour, tu sauras."
+        },
+        {
+          "id": 1,
+          "en": "The truth of time that\ncan never be reclaimed.",
+          "fr": "La vérité sur le temps qu'on\nne peut jamais retrouver."
+        },
+        {
+          "id": 2,
+          "en": "Squall!",
+          "fr": "Squall !"
+        },
+        {
+          "id": 3,
+          "en": "Zidane, I owe you one.",
+          "fr": "Djidane, je te dois une fière chandelle."
+        },
+        {
+          "id": 4,
+          "en": "Ah, it's okay...",
+          "fr": "Non, c'est bon..."
+        },
+        {
+          "id": 5,
+          "en": "Wait a minute! Nothing's okay!\nWe got trouble! Big trouble!",
+          "fr": "Minute ! Rien ne va plus ! Une tuile\nvient de nous tomber dessus !"
+        },
+        {
+          "id": 6,
+          "en": "(I can't imagine bigger trouble than you...)",
+          "fr": "(Je ne peux pas imaginer plus grosse\ntuile que toi...)"
+        },
+        {
+          "id": 7,
+          "en": "Bartz! Bartz got caught!",
+          "fr": "Bartz ! Bartz a été pris dans un piège\net enlevé !"
+        },
+        {
+          "id": 8,
+          "en": "It was a trap!\nWe gotta go find him! Now!",
+          "fr": "Nous devons aller le chercher !"
+        },
+        {
+          "id": 9,
+          "en": "Bartz?\nAlright. Let's go.",
+          "fr": "Bartz ? Très bien. Allons-y !"
+        },
+        {
+          "id": 10,
+          "en": "Huh? Really?",
+          "fr": "Hein ? Vraiment ?"
+        },
+        {
+          "id": 11,
+          "en": "Gotta give this back to him.",
+          "fr": "Je dois lui rendre ça."
+        },
+        {
+          "id": 12,
+          "en": "Is that why?",
+          "fr": "Donc, c'est pour ça."
+        },
+        {
+          "id": 13,
+          "en": "And because he's my friend.",
+          "fr": "Et parce qu'il est mon ami."
+        },
+        {
+          "id": 14,
+          "en": "Yeah!",
+          "fr": "Bien sûr !"
+        },
+        {
+          "id": 15,
+          "en": "That light...\nYou think it's pointing towards Bartz?",
+          "fr": "Cette lumière... Tu penses qu'elle\nmène à Bartz ?"
+        },
+        {
+          "id": 16,
+          "en": "Hang in there...",
+          "fr": "Tiens bon..."
+        }
+      ]
+    }
+  ]
+}

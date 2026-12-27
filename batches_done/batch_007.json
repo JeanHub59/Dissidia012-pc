@@ -1,0 +1,402 @@
+[
+  {
+    "id": "S00600",
+    "fr": "L'ordre actuel des Chimérites sera\nannulé. Continuer sans réserve ?"
+  },
+  {
+    "id": "S00601",
+    "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+  },
+  {
+    "id": "S00602",
+    "fr": "<U+0019> ne peut pas être activé\nen même temps que <U+0019>.\n<U+0019> a été retiré."
+  },
+  {
+    "id": "S00603",
+    "fr": "Cela affecte vos PC et ne peut être retiré.\nVeuillez ajuster vos compétences actives."
+  },
+  {
+    "id": "S00604",
+    "fr": "Un accessoire équipé affecte vos PC et ne\npeut être retiré. Ajustez vos compétences."
+  },
+  {
+    "id": "S00605",
+    "fr": "Aucune attaque PV n'est activée.\nActivez au moins une attaque PV par jeu."
+  },
+  {
+    "id": "S00606",
+    "fr": "Vous ne pouvez plus activer de compétences."
+  },
+  {
+    "id": "S00607",
+    "fr": "Cela affecte vos PC et ne peut être échangé.\nVeuillez ajuster vos compétences actives."
+  },
+  {
+    "id": "S00608",
+    "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger de perso"
+  },
+  {
+    "id": "S00609",
+    "fr": "<U+0011>PArbalète / Fusil<U+0011>d"
+  },
+  {
+    "id": "S00610",
+    "fr": "<U+0011>PBâton de combat<U+0011>d"
+  },
+  {
+    "id": "S00611",
+    "fr": "<U+0011>PGrand bouclier<U+0011>d"
+  },
+  {
+    "id": "S00612",
+    "fr": "<U+0011>PBandeau<U+0011>d"
+  },
+  {
+    "id": "S00613",
+    "fr": "<U+0011>PPlastron<U+0011>d"
+  },
+  {
+    "id": "S00614",
+    "fr": "Attaquant"
+  },
+  {
+    "id": "S00615",
+    "fr": "Ravageur"
+  },
+  {
+    "id": "S00616",
+    "fr": "Soigneur"
+  },
+  {
+    "id": "S00617",
+    "fr": "Changer soutien"
+  },
+  {
+    "id": "S00618",
+    "fr": "Retirer soutien"
+  },
+  {
+    "id": "S00619",
+    "fr": "<U+001E>、Niveau par défaut"
+  },
+  {
+    "id": "S00620",
+    "fr": "<U+001E>老Confirmer"
+  },
+  {
+    "id": "S00621",
+    "fr": "Modifier les réglages de niveau."
+  },
+  {
+    "id": "S00622",
+    "fr": "Changer Niv."
+  },
+  {
+    "id": "S00623",
+    "fr": "Optimiser l'équipement après le changement de niveau ?"
+  },
+  {
+    "id": "S00624",
+    "fr": "<U+001E>、Équipe"
+  },
+  {
+    "id": "S00625",
+    "fr": "Une seule compétence dérivée\nde <U+0019> peut être équipée.\n<U+0019> a été retiré."
+  },
+  {
+    "id": "S00626",
+    "fr": "Désactivé"
+  },
+  {
+    "id": "S00627",
+    "fr": "<U+001E>脁Annuler sans-fil"
+  },
+  {
+    "id": "S00628",
+    "fr": "<U+001E>、Infos carte"
+  },
+  {
+    "id": "S00629",
+    "fr": "<U+001E>␁<U+001E>━Artefacts"
+  },
+  {
+    "id": "S00630",
+    "fr": "<U+001E>⸁Personnalisation"
+  },
+  {
+    "id": "S00631",
+    "fr": "<U+001E>脁Annuler combat"
+  },
+  {
+    "id": "S00632",
+    "fr": "<U+001E>⸁Vendre"
+  },
+  {
+    "id": "S00633",
+    "fr": "<U+001E>␁<U+001E>━Salon"
+  },
+  {
+    "id": "S00634",
+    "fr": "<U+001E>、Infos"
+  },
+  {
+    "id": "S00635",
+    "fr": "<U+001E>⸁Afficher cartes hors-ligne"
+  },
+  {
+    "id": "S00636",
+    "fr": "<U+001E>⸁Masquer cartes hors-ligne"
+  },
+  {
+    "id": "S00637",
+    "fr": "Cornélia"
+  },
+  {
+    "id": "S00638",
+    "fr": "Fynn"
+  },
+  {
+    "id": "S00639",
+    "fr": "Palamecia"
+  },
+  {
+    "id": "S00640",
+    "fr": "Sasune"
+  },
+  {
+    "id": "S00641",
+    "fr": "Baron"
+  },
+  {
+    "id": "S00642",
+    "fr": "Tycoon"
+  },
+  {
+    "id": "S00643",
+    "fr": "Bal"
+  },
+  {
+    "id": "S00644",
+    "fr": "Figaro"
+  },
+  {
+    "id": "S00645",
+    "fr": "Midgar"
+  },
+  {
+    "id": "S00646",
+    "fr": "Balamb"
+  },
+  {
+    "id": "S00647",
+    "fr": "Galbadia"
+  },
+  {
+    "id": "S00648",
+    "fr": "Esthar"
+  },
+  {
+    "id": "S00649",
+    "fr": "Alexandrie"
+  },
+  {
+    "id": "S00650",
+    "fr": "Lindblum"
+  },
+  {
+    "id": "S00651",
+    "fr": "Besaid"
+  },
+  {
+    "id": "S00652",
+    "fr": "Zanarkand"
+  },
+  {
+    "id": "S00653",
+    "fr": "Hors-ligne"
+  },
+  {
+    "id": "S00654",
+    "fr": "Pour personnages personnalisés"
+  },
+  {
+    "id": "S00655",
+    "fr": "Pour personnages prédéfinis"
+  },
+  {
+    "id": "S00656",
+    "fr": "Salons pour vos personnages personnalisés avec soin."
+  },
+  {
+    "id": "S00657",
+    "fr": "Salons pour personnages prédéfinis."
+  },
+  {
+    "id": "S00658",
+    "fr": "Vous recevrez les Cartes Ami des joueurs présents dans le salon."
+  },
+  {
+    "id": "S00659",
+    "fr": "Connexion au salon..."
+  },
+  {
+    "id": "S00660",
+    "fr": "Vous défiez <U+0013>\nen match en ligne !"
+  },
+  {
+    "id": "S00661",
+    "fr": "<U+0010>ā<U+FF81><U+0013><U+001B> veut combattre !\nAccepter le défi ?"
+  },
+  {
+    "id": "S00662",
+    "fr": "Le défi a été annulé."
+  },
+  {
+    "id": "S00663",
+    "fr": "Préparation du combat en ligne..."
+  },
+  {
+    "id": "S00664",
+    "fr": "Fermeture de la connexion..."
+  },
+  {
+    "id": "S00665",
+    "fr": "Le combat sans-fil a été annulé."
+  },
+  {
+    "id": "S00666",
+    "fr": "Date d'obtention :"
+  },
+  {
+    "id": "S00667",
+    "fr": "Dernière modif. :"
+  },
+  {
+    "id": "S00668",
+    "fr": "Palmarès en ligne :"
+  },
+  {
+    "id": "S00669",
+    "fr": "Demande de duel [1 contre 1]"
+  },
+  {
+    "id": "S00670",
+    "fr": "Combat Fantôme [1 contre 1]"
+  },
+  {
+    "id": "S00671",
+    "fr": "Verrouiller la carte"
+  },
+  {
+    "id": "S00672",
+    "fr": "Déverrouiller la carte"
+  },
+  {
+    "id": "S00673",
+    "fr": "Supprimer"
+  },
+  {
+    "id": "S00674",
+    "fr": "Carte Ami reçue"
+  },
+  {
+    "id": "S00675",
+    "fr": "On vous défie en match en ligne !"
+  },
+  {
+    "id": "S00676",
+    "fr": "Le match a été annulé."
+  },
+  {
+    "id": "S00677",
+    "fr": "<U+0010>膁<U+FF01><U+0013><U+001B> gils reçus !"
+  },
+  {
+    "id": "S00678",
+    "fr": "<U+0010>脁<U+FF81><U+0013><U+001B> PP reçus !"
+  },
+  {
+    "id": "S00679",
+    "fr": "Résultats du combat Fantôme et <U+0010>膁<U+FF01>récompense d'ami<U+001B> reçus !"
+  },
+  {
+    "id": "S00680",
+    "fr": "Votre bilan Fantôme : <U+0010>膁<U+FF01><U+0013><U+001B> victoires <U+0010>Ɓ<U+FF01><U+0013><U+001B> défaites !"
+  },
+  {
+    "id": "S00681",
+    "fr": "Couper le sans-fil et revenir au menu Start ?"
+  },
+  {
+    "id": "S00682",
+    "fr": "Supprimer cette Carte Ami ?"
+  },
+  {
+    "id": "S00683",
+    "fr": "Vous ne pouvez plus enregistrer de Cartes Ami !"
+  },
+  {
+    "id": "S00684",
+    "fr": "Bienvenue dans le salon <U+0010>膁<U+FF01><U+0013><U+001B>."
+  },
+  {
+    "id": "S00685",
+    "fr": "En mettant votre console en veille, vous pouvez\néchanger vos quêtes et Cartes Ami avec les joueurs\ncroisés (jusqu'à 16 joueurs reçus).\nVous pouvez envoyer vos données à volonté."
+  },
+  {
+    "id": "S00686",
+    "fr": "En mode veille, l'écran devient noir.\nLa console sort brièvement de veille lors d'un\néchange de cartes. Pour reprendre la partie,\ndésactivez le mode veille."
+  },
+  {
+    "id": "S00687",
+    "fr": "Lancer l'échange entre joueurs ?"
+  },
+  {
+    "id": "S00688",
+    "fr": "Recherche de joueurs pour l'échange...\nLorsque la console est en veille,\nreprenez le jeu avec l'interrupteur Power/Hold."
+  },
+  {
+    "id": "S00689",
+    "fr": "Recherche de joueurs pour l'échange...\nAnnuler le sans-fil avec <U+001E>脁\nRéception des données de <U+0010>Ɓ<U+FF01><U+0013> joueurs<U+001B>..."
+  },
+  {
+    "id": "S00690",
+    "fr": "Joueur trouvé !\nÉchange des données en cours..."
+  },
+  {
+    "id": "S00691",
+    "fr": "Aucune donnée reçue.\nPoursuivre le transfert ?"
+  },
+  {
+    "id": "S00692",
+    "fr": "Données reçues : <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nPoursuivre le transfert ?"
+  },
+  {
+    "id": "S00693",
+    "fr": "<U+0010>膁<U+FF01>SSS<U+001B>"
+  },
+  {
+    "id": "S00694",
+    "fr": "SS"
+  },
+  {
+    "id": "S00695",
+    "fr": "S"
+  },
+  {
+    "id": "S00696",
+    "fr": "A"
+  },
+  {
+    "id": "S00697",
+    "fr": "B"
+  },
+  {
+    "id": "S00698",
+    "fr": "D"
+  },
+  {
+    "id": "S00699",
+    "fr": "E"
+  }
+]

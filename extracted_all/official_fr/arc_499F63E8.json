@@ -1,0 +1,91 @@
+{
+  "type": "arc",
+  "hash": "499F63E8",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "What's wrong?",
+          "fr": "Qu'est-ce qui ne va pas ?"
+        },
+        {
+          "id": 1,
+          "en": "It's all my fault.",
+          "fr": "Tout est de ma faute."
+        },
+        {
+          "id": 2,
+          "en": "Zidane came to rescue me,\nand I got him trapped.",
+          "fr": "Djidane est venu me sauver et\nil est tombé dans un piège."
+        },
+        {
+          "id": 3,
+          "en": "Looks like you need this more than I do.",
+          "fr": "Tiens, tu en as plus besoin que moi."
+        },
+        {
+          "id": 4,
+          "en": "The feather...",
+          "fr": "La plume..."
+        },
+        {
+          "id": 5,
+          "en": "Whenever I found myself in danger,\nthis good-luck charm saved me.",
+          "fr": "Ce porte-bonheur m'a toujours\nsauvé du danger."
+        },
+        {
+          "id": 6,
+          "en": "Zidane risked his life trying to find you.",
+          "fr": "Djidane a risqué sa vie pour te trouver."
+        },
+        {
+          "id": 7,
+          "en": "So, what are you going to do?",
+          "fr": "Que comptes-tu faire ?"
+        },
+        {
+          "id": 8,
+          "en": "I'll find you wherever you go!",
+          "fr": "Où que tu ailles, je te trouverai !"
+        },
+        {
+          "id": 9,
+          "en": "Hold on.\nI'll take care of this.",
+          "fr": "Attends.\nJe vais m'en occuper."
+        },
+        {
+          "id": 10,
+          "en": "Bartz...",
+          "fr": "Bartz..."
+        },
+        {
+          "id": 11,
+          "en": "I have to settle this myself.\nI have to fight him on my own!",
+          "fr": "Je dois régler cela moi-même.\nJe dois l'affronter seul !"
+        },
+        {
+          "id": 12,
+          "en": "When you're done, we're going to find Zidane.",
+          "fr": "Une fois que tu auras fini,\nnous irons trouver Djidane."
+        },
+        {
+          "id": 13,
+          "en": "Yeah. With a big smile on my face!",
+          "fr": "Pour mon plus grand plaisir !"
+        },
+        {
+          "id": 14,
+          "en": "You've nowhere to run.",
+          "fr": "Tu ne peux m'échapper."
+        },
+        {
+          "id": 15,
+          "en": "It's okay. I was getting tired of running!",
+          "fr": "Parfait, je comptais justement te tenir\ncompagnie !"
+        }
+      ]
+    }
+  ]
+}

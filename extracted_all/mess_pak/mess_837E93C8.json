@@ -1,0 +1,550 @@
+{
+  "hash": "0x837E93C8",
+  "type": "mess",
+  "subtable_count": 2,
+  "total_strings": 106,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 73,
+      "entries": [
+        {
+          "id": 0,
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "id": 1,
+          "en": "<U+001E>老Confirm",
+          "fr": "<U+001E>老Confirmer"
+        },
+        {
+          "id": 2,
+          "en": "<U+001E>脁Back to Customization",
+          "fr": "<U+001E>脁Retour à la personnalisation"
+        },
+        {
+          "id": 3,
+          "en": "Player Name Entry",
+          "fr": "Saisie du nom du joueur"
+        },
+        {
+          "id": 4,
+          "en": "Enter a nickname.<U+0010>ā<U+FF81>\nOther players can see your nickname during\nwireless play. Avoid entering any sensitive\ninformation.<U+001B>",
+          "fr": "Entrez un pseudonyme.<U+0010>ā<U+FF81>\nLes autres joueurs peuvent voir votre pseudonyme\nlors des parties sans fil. Évitez d'entrer toute\ninformation sensible.<U+001B>"
+        },
+        {
+          "id": 5,
+          "en": "What sort of gamer are you?",
+          "fr": "Quel type de joueur êtes-vous ?"
+        },
+        {
+          "id": 6,
+          "en": "Which day of the week do you play the most?",
+          "fr": "Quel jour de la semaine jouez-vous le plus ?"
+        },
+        {
+          "id": 7,
+          "en": "Select a category to edit.",
+          "fr": "Sélectionnez une catégorie à modifier."
+        },
+        {
+          "id": 8,
+          "en": "Proceed with these settings?",
+          "fr": "Continuer avec ces paramètres ?"
+        },
+        {
+          "id": 9,
+          "en": "This will change your play plan. Proceed?",
+          "fr": "Cela modifiera votre Plan de jeu. Continuer ?"
+        },
+        {
+          "id": 10,
+          "en": "This will change your Bonus Day. Proceed?",
+          "fr": "Cela modifiera votre Jour bonus. Continuer ?"
+        },
+        {
+          "id": 11,
+          "en": "Play plan changed.",
+          "fr": "Plan de jeu modifié."
+        },
+        {
+          "id": 12,
+          "en": "Bonus Day changed.",
+          "fr": "Jour bonus modifié."
+        },
+        {
+          "id": 13,
+          "en": "Sun",
+          "fr": "Dim"
+        },
+        {
+          "id": 14,
+          "en": "Mon",
+          "fr": "Lun"
+        },
+        {
+          "id": 15,
+          "en": "Tue",
+          "fr": "Mar"
+        },
+        {
+          "id": 16,
+          "en": "Wed",
+          "fr": "Mer"
+        },
+        {
+          "id": 17,
+          "en": "Thu",
+          "fr": "Jeu"
+        },
+        {
+          "id": 18,
+          "en": "Fri",
+          "fr": "Ven"
+        },
+        {
+          "id": 19,
+          "en": "Sat",
+          "fr": "Sam"
+        },
+        {
+          "id": 20,
+          "en": "Casual",
+          "fr": "Occasionnel"
+        },
+        {
+          "id": 21,
+          "en": "Average",
+          "fr": "Moyen"
+        },
+        {
+          "id": 22,
+          "en": "Hardcore",
+          "fr": "Assidu"
+        },
+        {
+          "id": 23,
+          "en": "Grind-lover",
+          "fr": "Fana d'entraînement"
+        },
+        {
+          "id": 24,
+          "en": "Treasure Hunter",
+          "fr": "Chasseur de trésors"
+        },
+        {
+          "id": 25,
+          "en": "Create New Data",
+          "fr": "Créer de nouvelles données"
+        },
+        {
+          "id": 26,
+          "en": "Transfer save data",
+          "fr": "Transférer des données de sauvegarde"
+        },
+        {
+          "id": 27,
+          "en": "Creates new \"DISSIDIA 012 FINAL FANTASY\"\ngame save data.",
+          "fr": "Crée de nouvelles données de sauvegarde\n« DISSIDIA 012 FINAL FANTASY »."
+        },
+        {
+          "id": 28,
+          "en": "Transfers \"DISSIDIA FINAL FANTASY\" game save data\nfor use with \"DISSIDIA 012 FINAL FANTASY\" game save\ndata.\n<U+0010>Ɓ<U+FF01>*Data Install does not transfer over.<U+001B>",
+          "fr": "Transfère des données de sauvegarde « DISSIDIA FINAL FANTASY »\npour les utiliser dans « DISSIDIA 012 FINAL FANTASY ».\n<U+0010>Ɓ<U+FF01>*L'installation de données n'est pas transférée.<U+001B>"
+        },
+        {
+          "id": 29,
+          "en": "Character Lv",
+          "fr": "Niv. des personnages"
+        },
+        {
+          "id": 30,
+          "en": "Import Bonus",
+          "fr": "Bonus d'importation"
+        },
+        {
+          "id": 31,
+          "en": "Select a transfer method.",
+          "fr": "Sélectionnez une méthode de transfert."
+        },
+        {
+          "id": 32,
+          "en": "Full Set",
+          "fr": "Transfert complet"
+        },
+        {
+          "id": 33,
+          "en": "Simple Transfer",
+          "fr": "Transfert simple"
+        },
+        {
+          "id": 34,
+          "en": "Simple Transfer",
+          "fr": "Transfert simple"
+        },
+        {
+          "id": 35,
+          "en": "Transfers a set containing most features you have\nunlocked in DISSIDIA: FINAL FANTASY.\nFor those who want to quickly <U+0010>ā<U+FF81>fight\nother players<U+001B>.",
+          "fr": "Transfère un ensemble contenant la plupart des éléments\ndébloqués dans DISSIDIA: FINAL FANTASY.\nPour ceux qui veulent rapidement <U+0010>ā<U+FF81>affronter\nd'autres joueurs<U+001B>."
+        },
+        {
+          "id": 37,
+          "en": "Transfer Cap: Lv 50",
+          "fr": "Limite de transfert : Niv. 50"
+        },
+        {
+          "id": 38,
+          "en": "Simple Transfer",
+          "fr": "Transfert simple"
+        },
+        {
+          "id": 39,
+          "en": "Transfers a set of levels and well-rounded\ncustomizations. For those who want to make\nuse of their preivous game data and features.",
+          "fr": "Transfère un ensemble de niveaux et une personnalisation\néquilibrée. Pour ceux qui souhaitent profiter de\nleurs anciennes données et fonctionnalités."
+        },
+        {
+          "id": 40,
+          "en": "Reset character levels",
+          "fr": "Réinitialiser le niveau des personnages"
+        },
+        {
+          "id": 41,
+          "en": "Reset to Lv 1",
+          "fr": "Réinitialiser au Niv. 1"
+        },
+        {
+          "id": 42,
+          "en": "Elixir Pack",
+          "fr": "Pack Élixir"
+        },
+        {
+          "id": 43,
+          "en": "Features in blue text will be\ntransferred over:\n<U+0010>慡<U+FF61>Abilities<U+001B> <U+0010>ā<U+FF81>Accessory Slots<U+001B>\n<U+0010>慡<U+FF61>AP<U+001B> <U+0010>ā<U+FF81>Player Icons,\nPP Catalog Inventory (partial)<U+001B>",
+          "fr": "Les éléments en bleu seront\ntransférés :\n<U+0010>慡<U+FF61>Compétences<U+001B> <U+0010>ā<U+FF81>Emplacements d'accessoires<U+001B>\n<U+0010>慡<U+FF61>PC<U+001B> <U+0010>ā<U+FF81>Icônes de joueur,\nInventaire du Catalogue PP (partiel)<U+001B>"
+        },
+        {
+          "id": 44,
+          "en": "New Game +",
+          "fr": "Nouvelle partie +"
+        },
+        {
+          "id": 45,
+          "en": "Simple Transfer",
+          "fr": "Transfert simple"
+        },
+        {
+          "id": 46,
+          "en": "Elixir Pack",
+          "fr": "Pack Élixir"
+        },
+        {
+          "id": 47,
+          "en": "Features in blue text will be\ntransferred over:\n<U+0010>ā<U+FF81>Abilities, Accessory Slots,\nAP, Player Icons,\nPP Catalog Inventory (partial)<U+001B>",
+          "fr": "Les éléments en bleu seront\ntransférés :\n<U+0010>ā<U+FF81>Compétences, Emplacements d'accessoires,\nPC, Icônes de joueur,\nInventaire du Catalogue PP (partiel)<U+001B>"
+        },
+        {
+          "id": 48,
+          "en": "Party",
+          "fr": "Équipe"
+        },
+        {
+          "id": 49,
+          "en": "Friend Card",
+          "fr": "Carte Ami"
+        },
+        {
+          "id": 50,
+          "en": "Original Rules",
+          "fr": "Règles originales"
+        },
+        {
+          "id": 51,
+          "en": "Party Name Entry",
+          "fr": "Saisie du nom d'équipe"
+        },
+        {
+          "id": 52,
+          "en": "Rule Name Entry",
+          "fr": "Saisie du nom de règle"
+        },
+        {
+          "id": 53,
+          "en": "Transfer save data (Russian game).",
+          "fr": "Transférer des données de sauvegarde (jeu russe)."
+        },
+        {
+          "id": 54,
+          "en": "Transfers \"DISSIDIA FINAL FANTASY\" (Russian) game\nsave data for use with \"DISSIDIA 012 FINAL FANTASY\" \ngame save data.\n<U+0010>Ɓ<U+FF01>*Data Install does not transfer over.<U+001B>",
+          "fr": "Transfère des données de sauvegarde « DISSIDIA FINAL FANTASY »\n(russe) pour les utiliser dans « DISSIDIA 012 FINAL FANTASY ».\n<U+0010>Ɓ<U+FF01>*L'installation de données n'est pas transférée.<U+001B>"
+        },
+        {
+          "id": 55,
+          "en": "Proceed with selecting source save data from\n\"DISSIDIA 012 Prologus FINAL FANTASY\"?",
+          "fr": "Sélectionner les données de sauvegarde sources depuis\n« DISSIDIA 012 Prologus FINAL FANTASY » ?"
+        },
+        {
+          "id": 56,
+          "en": "\"DISSIDIA Duodecim Prologus FINAL FANTASY\" \nsave data can also be transferred.\nTransfer this data as well?",
+          "fr": "Les données de sauvegarde de « DISSIDIA Duodecim\nPrologus FINAL FANTASY » peuvent aussi être transférées.\nTransférer ces données également ?"
+        },
+        {
+          "id": 57,
+          "en": "<U+0010>ā<U+FF81>*Refer to \"DISSIDIA Duodecim Prologus FINAL\nFANTASY\" data for transferred data details.<U+001B>",
+          "fr": "<U+0010>ā<U+FF81>*Consultez les données de « DISSIDIA Duodecim Prologus\nFINAL FANTASY » pour le détail des éléments transférés.<U+001B>"
+        },
+        {
+          "id": 58,
+          "en": "\"DISSIDIA Duodecim Prologus FINAL FANTASY\" \ndata transfer completed!",
+          "fr": "Transfert des données de « DISSIDIA Duodecim\nPrologus FINAL FANTASY » terminé !"
+        },
+        {
+          "id": 59,
+          "en": "Mogweb",
+          "fr": "Mogweb"
+        },
+        {
+          "id": 60,
+          "en": "Data Install",
+          "fr": "Installation de données"
+        },
+        {
+          "id": 61,
+          "en": "\"Prologus\" Data Transfer",
+          "fr": "Transfert des données « Prologus »"
+        },
+        {
+          "id": 62,
+          "en": "Connect to the official site and upload/download\nOriginal Quests and Friend Cards.\n<U+0010>ā<U+FF81>*DDFF save data required!<U+001B>",
+          "fr": "Connectez-vous au site officiel pour envoyer/télécharger\ndes Quêtes originales et des Cartes Ami.\n<U+0010>ā<U+FF81>*Données de sauvegarde DDFF requises !<U+001B>"
+        },
+        {
+          "id": 63,
+          "en": "Installs data from game disc to improve\nload times. Installation will take\napproximately 40-100 minutes.",
+          "fr": "Installe les données du disque de jeu pour réduire\nles temps de chargement. L'installation prendra\nenviron 40 à 100 minutes."
+        },
+        {
+          "id": 64,
+          "en": "Transfers rewards obtained in \"DISSIDIA \nDuodecim Prologus FINAL FANTASY\".\n<U+0010>ā<U+FF81>*DDFF save data required!<U+001B>",
+          "fr": "Transfère les récompenses obtenues dans « DISSIDIA\nDuodecim Prologus FINAL FANTASY ».\n<U+0010>ā<U+FF81>*Données de sauvegarde DDFF requises !<U+001B>"
+        },
+        {
+          "id": 65,
+          "en": "Which battle style will you use?",
+          "fr": "Quel style de combat utiliserez-vous ?"
+        },
+        {
+          "id": 66,
+          "en": "Action-style",
+          "fr": "Style Action"
+        },
+        {
+          "id": 67,
+          "en": "RPG Mode",
+          "fr": "Mode RPG"
+        },
+        {
+          "id": 68,
+          "en": "<U+0010>ā<U+FF81>\"Prologus Reward Transfer\"<U+001B>\nRewards obtained in\n\"DISSIDIA 012 Prologus FINAL FANTASY\"\ncan be transferred to the retail version.\nSelect transfer destination save data.\n\n<U+0010>ā<U+FF81>Save data for \"DISSIDIA 012 FINAL FANTASY\"\n(retail version) is required. Select \"NEW GAME\"\nfrom the title screen if you have not created\na save data file yet.<U+001B>",
+          "fr": "<U+0010>ā<U+FF81>« Transfert des récompenses Prologus »<U+001B>\nLes récompenses obtenues dans\n« DISSIDIA 012 Prologus FINAL FANTASY »\npeuvent être transférées vers la version complète.\nSélectionnez les données de sauvegarde de destination.\n\n<U+0010>ā<U+FF81>Des données de sauvegarde de « DISSIDIA 012 FINAL FANTASY »\n(version complète) sont requises. Sélectionnez « NOUVELLE PARTIE »\nà l'écran-titre si vous n'avez pas encore créé\nde fichier de sauvegarde.<U+001B>"
+        },
+        {
+          "id": 69,
+          "en": "Select difficulty of opponents in Story Mode.\n<U+0010>脁<U+FF81>*Events and rewards obtained will be unchanged.<U+001B>",
+          "fr": "Sélectionnez la difficulté des adversaires en Mode Histoire.\n<U+0010>脁<U+FF81>*Les événements et récompenses obtenus restent inchangés.<U+001B>"
+        },
+        {
+          "id": 70,
+          "en": "Standard",
+          "fr": "Standard"
+        },
+        {
+          "id": 71,
+          "en": "Strong",
+          "fr": "Fort"
+        },
+        {
+          "id": 72,
+          "en": "Moderate",
+          "fr": "Modéré"
+        },
+        {
+          "id": 73,
+          "en": "<U+001E>老Next",
+          "fr": "<U+001E>老Suivant"
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "count": 33,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Data Config",
+          "fr": "Config. données"
+        },
+        {
+          "id": 1,
+          "en": "◆Play Plan and Bonus Day",
+          "fr": "◆Plan de jeu et Jour bonus"
+        },
+        {
+          "id": 2,
+          "en": "◆Party Basics",
+          "fr": "◆Bases des équipes"
+        },
+        {
+          "id": 3,
+          "en": "◆Party: Job Bonuses",
+          "fr": "◆Équipe : bonus de job"
+        },
+        {
+          "id": 4,
+          "en": "◆Friend Card Basics",
+          "fr": "◆Bases des Cartes Ami"
+        },
+        {
+          "id": 5,
+          "en": "◆Friend Cards: Ghosts",
+          "fr": "◆Cartes Ami : fantômes"
+        },
+        {
+          "id": 6,
+          "en": "◆Original Rule Basics",
+          "fr": "◆Bases des règles persos"
+        },
+        {
+          "id": 7,
+          "en": "◆Configuring the Original Rules",
+          "fr": "◆Configurer les règles persos"
+        },
+        {
+          "id": 8,
+          "en": "◆Party: Job Icons",
+          "fr": "◆Équipe : icônes de job"
+        },
+        {
+          "id": 9,
+          "en": "You remember choosing a <U+0010>膁<U+FF01>Play Plan<U+001B> and <U+0010>膁<U+FF01>Bonus Day<U+001B>,\nright? <U+0010>脁<U+FF81>What sort of gamer are you? Which day of the\nweek do you play the most?<U+001B> Remember?\n\nBe sure to drop on by if you want to change any of\nthose settings, 'cause there are times you want to\nchange things up during a journey, right?\n\nHm? You want to know why I asked about that stuff?",
+          "fr": "Vous vous souvenez avoir choisi un <U+0010>膁<U+FF01>Plan de jeu<U+001B>\net un <U+0010>膁<U+FF01>Jour bonus<U+001B> ? <U+0010>脁<U+FF81>Quel genre de joueur êtes-vous ?\nQuel jour de la semaine jouez-vous le plus ?<U+001B>\n\nRepassez par ici si vous souhaitez changer ces\nréglages : on a parfois envie de varier en cours\nde route, non ?\n\nHm ? Vous voulez savoir à quoi ça sert ?"
+        },
+        {
+          "id": 10,
+          "en": "See the Chocobo in the lower right of the <U+0010>脁<U+FF81>Customization\nMenu<U+001B>? The path it takes and the treasures it'll dig up\nfor you depends on which <U+0010>膁<U+FF01>Play Plan<U+001B> you selected.\n\nNow the <U+0010>膁<U+FF01>Bonus Day<U+001B> is a <U+0010>脁<U+FF81>day where you can get all kinds\nof bonuses<U+001B>, 'cause you want to be able to rack up the\ngil on a day you spend time playing!\n\nThat's about all I have to tell you. It's been helpful, no?",
+          "fr": "Vous voyez le Chocobo en bas à droite du <U+0010>脁<U+FF81>menu\nPersonnalisation<U+001B> ? Son trajet et les trésors qu'il\ndéterre dépendent du <U+0010>膁<U+FF01>Plan de jeu<U+001B> choisi.\n\nQuant au <U+0010>膁<U+FF01>Jour bonus<U+001B>, c'est un <U+0010>脁<U+FF81>jour offrant divers\nbonus<U+001B> pour amasser un maximum de gils les jours\noù vous avez le temps de jouer !\n\nVoilà tout ce qu'il faut savoir. Utile, non ?"
+        },
+        {
+          "id": 11,
+          "en": "Hey, let me do some explaining too! I want to prove\nmyself you know!\n\nThe <U+0010>膁<U+FF01>Party screen<U+001B> allows you to <U+0010>脁<U+FF81>select characters in\nyour party when you take part in wireless party battles\nor free battles<U+001B>. <U+0010>脁<U+FF81>You can't use locked characters<U+001B>, so if\nyou want to use those Chaos guys, be sure to unlock\nthem from the <U+0010>膁<U+FF01>PP Catalog<U+001B> first.",
+          "fr": "Hé, laissez-moi expliquer aussi ! Je veux faire\nmes preuves, moi aussi !\n\nL'<U+0010>膁<U+FF01>écran Équipe<U+001B> permet de <U+0010>脁<U+FF81>choisir vos combattants\npour les matchs d'équipe sans-fil ou libres<U+001B>.\n<U+0010>脁<U+FF81>Les persos verrouillés sont indisponibles<U+001B> : pensez\nà les débloquer dans le <U+0010>膁<U+FF01>Catalogue PP<U+001B> d'abord."
+        },
+        {
+          "id": 12,
+          "en": "Once you've set up your party, you need to choose\na <U+0010>膁<U+FF01>job bonus<U+001B> for each character.\n\nThese bonuses slightly alter your character's stats.\n\nEach job has a unique attribute, like <U+0010>脁<U+FF81>increased attack\npower for Warriors or increased physical attacks\nfor Monks<U+001B>, just to name a few.",
+          "fr": "Une fois votre équipe formée, choisissez un\n<U+0010>膁<U+FF01>bonus de job<U+001B> pour chaque personnage.\n\nCes bonus modifient légèrement vos attributs.\n\nChaque job a un effet propre, comme <U+0010>脁<U+FF81>un bonus\nd'attaque pour les Guerriers ou des coups\nphysiques renforcés pour les Moines<U+001B>."
+        },
+        {
+          "id": 13,
+          "en": "Even better, you'll create <U+0010>膁<U+FF01>advanced jobs<U+001B> by meeting\ncertain conditions during party battles!\n\nSee those job bonuses that you can't select and are\ngreyed out, like the Knight or Samurai? Those are\nadvanced jobs.\n\nNow let's get to the down and dirty on how to create\nthese jobs.",
+          "fr": "Mieux encore, vous pouvez créer des <U+0010>膁<U+FF01>jobs avancés<U+001B>\nen remplissant certaines conditions en duel !\n\nVous voyez les bonus de job grisés, comme\nChevalier ou Samouraï ? Ce sont des jobs avancés.\n\nVoyons tout de suite comment les débloquer."
+        },
+        {
+          "id": 14,
+          "en": "Once you've highlighted an advanced job, a combination\nlike <U+0010>脁<U+FF81>(WR+WM)<U+001B> or <U+0010>脁<U+FF81>(WM+BM+SM)<U+001B> is shown.\nRemember these combinations when you're choosing\na job.\n\nOnce a character's battle concludes, their <U+0010>脁<U+FF81>job powers<U+001B>\nare transferred.",
+          "fr": "En sélectionnant un job avancé, une formule\ncomme <U+0010>脁<U+FF81>(GR+MB)<U+001B> ou <U+0010>脁<U+FF81>(MB+MN+IN)<U+001B> s'affiche.\nRetenez bien ces combinaisons lors du choix.\n\nÀ la fin du duel d'un combattant, ses <U+0010>脁<U+FF81>pouvoirs\nde job<U+001B> sont transmis."
+        },
+        {
+          "id": 15,
+          "en": "<U+0010>脁<U+FF81>Transferred job powers have\ndistinct combinations<U+001B> and if <U+0010>脁<U+FF81>one\nof your party members can win the fight<U+001B>, an\n<U+0010>膁<U+FF01>advanced job<U+001B> is created.\n\nOnce you get an advanced job, the advanced job\nbonus will be effective until you lose a battle.\nIt's quite easy, so give it a shot!",
+          "fr": "<U+0010>脁<U+FF81>Les pouvoirs transmis forment des\ncombinaisons précises<U+001B> et si <U+0010>脁<U+FF81>l'un des membres\nde votre équipe remporte le duel<U+001B>, un <U+0010>膁<U+FF01>job avancé<U+001B>\nest créé.\n\nUne fois obtenu, ce bonus reste actif jusqu'à\nune défaite. C'est tout simple, essayez !"
+        },
+        {
+          "id": 16,
+          "en": "How should I talk in this attire?\n\nWhatever! Let's talk about <U+0010>膁<U+FF01>Friend Cards<U+001B>! You can\n<U+0010>脁<U+FF81>view a friend's information or fight their ghost\ncharacter<U+001B> using these cards.\n\nThey can generally be received from people you've\nmet in the <U+0010>膁<U+FF01>Online Lobby<U+001B>, but you can get them through\n<U+0010>膁<U+FF01>Card Exchange<U+001B>, too!",
+          "fr": "Comment dois-je parler dans cette tenue ?\n\nPeu importe ! Parlons des <U+0010>膁<U+FF01>Cartes Ami<U+001B> ! Elles\npermettent de <U+0010>脁<U+FF81>voir les infos d'un ami ou d'affronter\nson fantôme<U+001B>.\n\nOn les obtient dans le <U+0010>膁<U+FF01>Salon en ligne<U+001B>, mais\naussi via l'<U+0010>膁<U+FF01>Échange de cartes<U+001B> !"
+        },
+        {
+          "id": 17,
+          "en": "And when you get someone's card, they'll get your\ncard, so you'll want to set up your card here.\n\n<U+0010>膁<U+FF01>Name<U+001B> refers to your <U+0010>脁<U+FF81>player name<U+001B>. Remember to\ncheck out the <U+0010>脁<U+FF81>PP Catalog<U+001B> if you want more <U+0010>膁<U+FF01>icons<U+001B>\nto select from. You can also enter up to <U+0010>脁<U+FF81>75 characters\non three lines<U+001B> in the <U+0010>膁<U+FF01>Message<U+001B> section.\n\nWe'll go over <U+0010>脁<U+FF81>ghost players and original rules<U+001B> next.",
+          "fr": "Quand vous recevez une carte, l'autre joueur\nre?oit la v?tre : pensez ? configurer la v?tre ici.\n\n<U+0010>?<U+FF01>Nom<U+001B> d?finit votre <U+0010>?<U+FF81>nom de joueur<U+001B>. Consultez le\n<U+0010>?<U+FF81>Catalogue PP<U+001B> pour d?bloquer plus d'<U+0010>?<U+FF01>ic?nes<U+001B>.\nEntrez jusqu'? <U+0010>?<U+FF81>75 caract?res sur trois lignes<U+001B>\ndans la section <U+0010>?<U+FF01>Message<U+001B>.\n\nPassons maintenant aux <U+0010>?<U+FF81>fant?mes et r?gles persos<U+001B>."
+        },
+        {
+          "id": 18,
+          "en": "First we'll go over the <U+0010>膁<U+FF01>ghosts<U+001B> attached to Friend Cards.\n\n<U+0010>膁<U+FF01>Ghost players<U+001B> <U+0010>脁<U+FF81>reflect the card-bearer's own fighting\nstyle<U+001B>, so it kind of feels like you're fighting against your\nfriend when they're not around.\n\nThe big difference this time is that you can now <U+0010>脁<U+FF81>fight<U+001B>\nagainst a <U+0010>膁<U+FF01>party<U+001B> <U+0010>脁<U+FF81>consisting of the ghosts\nyou've collected<U+001B>!",
+          "fr": "Voyons d'abord les <U+0010>膁<U+FF01>fantômes<U+001B> liés aux Cartes Ami.\n\nLes <U+0010>膁<U+FF01>joueurs fantômes<U+001B> <U+0010>脁<U+FF81>reproduisent le style de\ncombat de leur propriétaire<U+001B>, comme si vous\naffrontiez votre ami en son absence.\n\nNouveauté : vous pouvez désormais <U+0010>脁<U+FF81>affronter<U+001B>\nune <U+0010>膁<U+FF01>équipe<U+001B> <U+0010>脁<U+FF81>composée des fantômes récoltés<U+001B> !"
+        },
+        {
+          "id": 19,
+          "en": "<U+0010>脁<U+FF81>If someone you've exchanged Friend Cards with has\nbattled your ghost<U+001B>, the next time you meet them\nyou'll <U+0010>脁<U+FF81>receive<U+001B> some <U+0010>膁<U+FF01>gil and PP<U+001B> as a bonus!\n\nThis is called a <U+0010>膁<U+FF01>Friend Reward<U+001B> bonus.\n\nHead over to the <U+0010>膁<U+FF01>PP Catalog<U+001B> if you want to get\neven better rewards.",
+          "fr": "<U+0010>脁<U+FF81>Si un joueur ayant reçu votre Carte Ami affronte\nvotre fantôme<U+001B>, vous <U+0010>脁<U+FF81>recevrez<U+001B> des <U+0010>膁<U+FF01>gils et PP<U+001B>\nen bonus lors de votre prochaine rencontre !\n\nC'est ce qu'on appelle une <U+0010>膁<U+FF01>Récompense d'ami<U+001B>.\n\nRendez-vous au <U+0010>膁<U+FF01>Catalogue PP<U+001B> pour améliorer ces\nrécompenses."
+        },
+        {
+          "id": 20,
+          "en": "Besides upgrading bonuses, you can use the <U+0010>膁<U+FF01>PP\nCatalog<U+001B> to <U+0010>脁<U+FF81>unlock the ability to Battlegen\naccessories a ghost has equipped<U+001B>!\n\nOn top of that, you can also <U+0010>脁<U+FF81>purchase more icons to use\non your Friend Card<U+001B> from the <U+0010>膁<U+FF01>PP Catalog<U+001B>.",
+          "fr": "Outre l'am?lioration des bonus, le <U+0010>?<U+FF01>Catalogue PP<U+001B>\npermet de <U+0010>?<U+FF81>d?bloquer la G?n?ration sur les\naccessoires ?quip?s par un fant?me<U+001B> !\n\nVous pouvez aussi y <U+0010>?<U+FF81>acheter de nouvelles ic?nes<U+001B>\npour personnaliser votre <U+0010>?<U+FF01>Carte Ami<U+001B>."
+        },
+        {
+          "id": 21,
+          "en": "If you've been saving up those PP, be sure to grab some\nof those icons you've been eyeing.\n\nWhat else is there... Oh, that's right!\nI need to tell you how to set a ghost to your\nFriend Card!",
+          "fr": "Si vous avez économisé des PP, offrez-vous donc\nles icônes qui vous font de l'œil.\n\nQuoi d'autre... Ah, oui !\nJe dois vous expliquer comment associer un\nfantôme à votre Carte Ami !"
+        },
+        {
+          "id": 22,
+          "en": "Ghost players are avatars of their owners, <U+0010>脁<U+FF81>their\nbattle strategies and strength depend on their\nexperiences<U+001B> in the game.\n\nSo the only thing you need to choose is which character\nand which setup you want your ghost to use.\n\nIt's more strategy-oriented than the <U+0010>膁<U+FF01>party<U+001B> where you\nonly select your party members and their job bonuses!",
+          "fr": "Les fantômes sont les reflets de leur joueur : <U+0010>脁<U+FF81>leur\nstratégie et leur force dépendent de leur expérience<U+001B>\ndans le jeu.\n\nIl vous suffit donc de choisir le personnage et\nl'équipement que votre fantôme utilisera.\n\nC'est plus stratégique que le mode <U+0010>膁<U+FF01>Équipe<U+001B>, où l'on\nchoisit juste les membres et leurs bonus de job !"
+        },
+        {
+          "id": 23,
+          "en": "Now I'll discuss the <U+0010>膁<U+FF01>original rules<U+001B> with you.\n\n<U+0010>膁<U+FF01>Original rules<U+001B> are simply <U+0010>脁<U+FF81>settings you choose to\nbalance out battles and other rules<U+001B>.\n\nThe signature of original rules is that you can <U+0010>脁<U+FF81>change\nthe various conditions and parameters in battle<U+001B> so that\n<U+0010>脁<U+FF81>critical hits occur frequently or equipment bonuses\nare ineffective, requiring players to rely on their skills<U+001B>.",
+          "fr": "Parlons maintenant des <U+0010>膁<U+FF01>règles personnalisées<U+001B>.\n\nLes <U+0010>膁<U+FF01>règles persos<U+001B> sont des <U+0010>脁<U+FF81>paramètres permettant\nd'équilibrer les duels et conditions de jeu<U+001B>.\n\nVous pouvez ainsi <U+0010>脁<U+FF81>modifier les règles du combat<U+001B>\npour rendre <U+0010>脁<U+FF81>les coups critiques fréquents ou\ndésactiver l'équipement, misant tout sur le talent<U+001B>."
+        },
+        {
+          "id": 24,
+          "en": "The original rules you choose are <U+0010>脁<U+FF81>generally\nused in all battles<U+001B> except in Arcade Mode.\n\nBut they <U+0010>脁<U+FF81>are ineffective in some gateways<U+001B>\nin <U+0010>膁<U+FF01>Story Mode<U+001B>, and even if they are\neffective, <U+0010>脁<U+FF81>only battle balancing is used\nwhile Active/Inactive Settings don't count<U+001B>,\nso keep that in mind when you're playing.",
+          "fr": "Les règles persos choisies <U+0010>脁<U+FF81>s'appliquent à tous les\ncombats<U+001B>, sauf en Mode Arcade.\n\nElles sont toutefois <U+0010>脁<U+FF81>inactives dans certains Portails<U+001B>\ndu <U+0010>膁<U+FF01>Mode Histoire<U+001B>, et même lorsqu'elles sont\nactives, <U+0010>脁<U+FF81>seul l'équilibrage s'applique (les objets\nActivés/Désactivés sont ignorés)<U+001B>."
+        },
+        {
+          "id": 25,
+          "en": "I forgot to mention that original rules are <U+0010>脁<U+FF81>also\neffective in online matches<U+001B>.\n\nThe only thing is that since there's another player\ninvolved, <U+0010>脁<U+FF81>you'll both have to agree on\nthe rules for them to be used<U+001B>. So be sure\nto talk it over with your opponent.",
+          "fr": "J'oubliais : les règles persos sont <U+0010>脁<U+FF81>aussi actives\ndans les matchs en ligne<U+001B>.\n\nComme vous affrontez un autre joueur, <U+0010>脁<U+FF81>vous devez\ntous deux accepter ces règles<U+001B> pour qu'elles\ns'appliquent. Pensez à en discuter avant !"
+        },
+        {
+          "id": 26,
+          "en": "There are two major types of original rules.\n\n　<U+0010>膁<U+FF01>★Game Balance Settings<U+001B>\n　　Adjust stage bravery, critical hit rate,\n　　or EX Core appearance rate stats.\n　<U+0010>膁<U+FF01>★Enable/Disable Settings<U+001B>\n　　Select whether items and accessories are\n　　ineffective or not.",
+          "fr": "Il existe deux grandes catégories de règles persos.\n\n　<U+0010>膁<U+FF01>★Réglages d'équilibrage<U+001B>\n　　Ajuste la Bravoure de zone, les critiques\n　　ou l'apparition des EX Cores.\n　<U+0010>膁<U+FF01>★Réglages Activer/Désactiver<U+001B>\n　　Définit si les objets et accessoires sont\n　　actifs ou non."
+        },
+        {
+          "id": 27,
+          "en": "<U+0010>脁<U+FF81>After highlighting the stat you want to adjust,\npress <U+001E>㄁ and use the <U+001E>ȁ to change the stat.<U+001B>\n\nDon't understand what the stats represent?\n\nIt's easier to try it out than for me to explain.\nTry using the <U+0010>膁<U+FF01>preset rules<U+001B> first to get an\nidea of what the stats represent.",
+          "fr": "<U+0010>脁<U+FF81>Sélectionnez le paramètre à ajuster, appuyez\nsur <U+001E>㄁ et utilisez <U+001E>ȁ pour le modifier.<U+001B>\n\nVous ne voyez pas à quoi correspondent ces valeurs ?\n\nLe plus simple est encore d'essayer ! Testez\nd'abord les <U+0010>膁<U+FF01>règles prédéfinies<U+001B> pour vous en\nfaire une idée."
+        },
+        {
+          "id": 28,
+          "en": "Now we'll go over the Active/Inactive Settings.\nSimply <U+0010>脁<U+FF81>highlight a parameter you want to change,\nthen press <U+001E>㄁ to toggle the parameter on or off<U+001B>.\n\nRemember that you can <U+0010>脁<U+FF81>only change the settings for\nindividual items and accessories in your possession<U+001B>.\n\nEven if you have <U+0010>脁<U+FF81>a CP-boosting accessory<U+001B>, you <U+0010>脁<U+FF81>can't\ntoggle this accessory's effects on or off<U+001B>.",
+          "fr": "Passons aux réglages Activer/Désactiver.\n<U+0010>脁<U+FF81>Sélectionnez un élément, puis appuyez sur <U+001E>㄁\npour l'activer ou le désactiver<U+001B>.\n\nVous ne pouvez <U+0010>脁<U+FF81>modifier que les objets et\naccessoires déjà en votre possession<U+001B>.\n\nMême si vous possédez <U+0010>脁<U+FF81>un accessoire bonus PC<U+001B>,\nil est <U+0010>脁<U+FF81>impossible de désactiver son effet<U+001B>."
+        },
+        {
+          "id": 29,
+          "en": "Greetings! It's now my turn to inform you of what the\nvarious job icons represent.\n\n<U+0010>膁<U+FF01>★Basic Jobs (part 1)<U+001B>\n<U+0015>∜<U+0010>脁<U+FF81>Freelancer<U+001B>: No bonus effects\n<U+0015>∝<U+0010>脁<U+FF81>Warrior<U+001B>: ATK +3\n<U+0015>∞<U+0010>脁<U+FF81>Monk<U+001B>: Physical attack x 1.5\n<U+0015>∡<U+0010>脁<U+FF81>Thief<U+001B>: Initial EX & Assist Gauge +50%\n<U+0015>∢<U+0010>脁<U+FF81>Dark Knight<U+001B>: ATK +5, DEF -3",
+          "fr": "Salutations ! À mon tour de vous présenter la\nsignification des différentes icônes de job.\n\n<U+0010>膁<U+FF01>★Jobs de base (1/2)<U+001B>\n<U+0015>∜<U+0010>脁<U+FF81>Free-lance<U+001B> : aucun effet bonus\n<U+0015>∝<U+0010>脁<U+FF81>Guerrier<U+001B> : ATQ +3\n<U+0015>∞<U+0010>脁<U+FF81>Moine<U+001B> : attaque physique x 1,5\n<U+0015>∡<U+0010>脁<U+FF81>Voleur<U+001B> : Jauges EX et Assaut initiales +50 %\n<U+0015>∢<U+0010>脁<U+FF81>Chevalier noir<U+001B> : ATQ +5, DÉF -3"
+        },
+        {
+          "id": 30,
+          "en": "<U+0010>膁<U+FF01>★Basic Jobs (part 2)<U+001B>\n<U+0015>∣<U+0010>脁<U+FF81>Dragoon<U+001B>: Jump Boost & Lancet (Drain 10% HP)\n<U+0015>∤<U+0010>脁<U+FF81>White Mage<U+001B>: Bravery recovery x 2\n<U+0015>∥<U+0010>脁<U+FF81>Black Mage<U+001B>: Magic attack x 1.5\n<U+0015>∦<U+0010>脁<U+FF81>Summoner<U+001B>: Summon use +1\n<U+0015>∧<U+0010>脁<U+FF81>Mime<U+001B>: Add opponent's advanced job bonus",
+          "fr": "<U+0010>膁<U+FF01>★Jobs de base (2/2)<U+001B>\n<U+0015>∣<U+0010>脁<U+FF81>Chevalier dragon<U+001B> : Saut + et Dracochoc (10 % PV)\n<U+0015>∤<U+0010>脁<U+FF81>Mage blanc<U+001B> : récupération Bravoure x 2\n<U+0015>∥<U+0010>脁<U+FF81>Mage noir<U+001B> : attaque magique x 1,5\n<U+0015>∦<U+0010>脁<U+FF81>Invocateur<U+001B> : utilisation d'invocation +1\n<U+0015>∧<U+0010>脁<U+FF81>Mime<U+001B> : copie le bonus avancé de l'ennemi"
+        },
+        {
+          "id": 31,
+          "en": "<U+0010>膁<U+FF01>★Advanced Jobs (part 1)<U+001B>\n<U+0015>∨<U+0010>脁<U+FF81>Knight<U+001B>: WR+WM\n　　ATK +2, DEF +2\n<U+0015>∩<U+0010>脁<U+FF81>Samurai<U+001B>: WR+DG\n　　Iai Strike on first strike (Break opponent's BRV)\n<U+0015>∪<U+0010>脁<U+FF81>Berserker<U+001B>: MO+DK\n　　Initial Bravery x 2\n<U+0015>∫<U+0010>脁<U+FF81>Mystic Knight<U+001B>: BM+DK\n　　All damage 1/2, attacks x 2 while in critical condition",
+          "fr": "<U+0010>膁<U+FF01>★Jobs avancés (1/2)<U+001B>\n<U+0015>∨<U+0010>脁<U+FF81>Chevalier<U+001B> : GR+MB\n　　ATQ +2, DÉF +2\n<U+0015>∩<U+0010>脁<U+FF81>Samouraï<U+001B> : GR+CD\n　　Frappe Iaï au premier coup (Choc Bravoure)\n<U+0015>∪<U+0010>脁<U+FF81>Berserker<U+001B> : MO+CN\n　　Bravoure initiale x 2\n<U+0015>∫<U+0010>脁<U+FF81>Lame-mage<U+001B> : MN+CN\n　　Dégâts subis /2, attaque x 2 en état critique"
+        },
+        {
+          "id": 32,
+          "en": "<U+0010>膁<U+FF01>★Advanced Jobs (part 2)<U+001B>\n<U+0015>∬<U+0010>脁<U+FF81>Ninja<U+001B>: WR+MO+TF\n　　Assist Gauge completely filled and depletes at a\n　　slower rate\n<U+0015>∭<U+0010>脁<U+FF81>Sage<U+001B>: WM+BM+SM\n　　EX Gauge fills twice as fast",
+          "fr": "<U+0010>膁<U+FF01>★Jobs avancés (2/2)<U+001B>\n<U+0015>∬<U+0010>脁<U+FF81>Ninja<U+001B> : GR+MO+VO\n　　Jauge d'assaut pleine au départ et baisse\n　　plus lentement\n<U+0015>∭<U+0010>脁<U+FF81>Sage<U+001B> : MB+MN+IN\n　　Jauge EX remplie deux fois plus vite"
+        }
+      ]
+    }
+  ]
+}

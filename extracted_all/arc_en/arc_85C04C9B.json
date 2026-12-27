@@ -1,0 +1,21 @@
+{
+  "hash": "0x85C04C9B",
+  "subtables": [
+    {
+      "sub_index": 10,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Planet Protector",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Holy",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

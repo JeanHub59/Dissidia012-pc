@@ -1,0 +1,274 @@
+[
+  {
+    "id": "S06100",
+    "fr": "Non sélectionnable en personnage libre."
+  },
+  {
+    "id": "S06101",
+    "fr": "Non sélectionnable pour Chaos."
+  },
+  {
+    "id": "S06102",
+    "fr": "Données d'événement sauvegardées."
+  },
+  {
+    "id": "S06103",
+    "fr": "<U+001E>脁Annuler copie"
+  },
+  {
+    "id": "S06104",
+    "fr": "Libre"
+  },
+  {
+    "id": "S06105",
+    "fr": "Niv. auto <U+0013>"
+  },
+  {
+    "id": "S06106",
+    "fr": "Niv. auto"
+  },
+  {
+    "id": "S06107",
+    "fr": "<U+001E>␁<U+001E>━Déplacer"
+  },
+  {
+    "id": "S06108",
+    "fr": "<U+001E>␁<U+001E>━Insérer"
+  },
+  {
+    "id": "S06109",
+    "fr": "Fermer fenêtre (bas)"
+  },
+  {
+    "id": "S06110",
+    "fr": "Fermer fenêtres (les deux)"
+  },
+  {
+    "id": "S06111",
+    "fr": "Couleur (Sépia)"
+  },
+  {
+    "id": "S06112",
+    "fr": "Couleur (Monochrome)"
+  },
+  {
+    "id": "S06113",
+    "fr": "Couleur (Normale)"
+  },
+  {
+    "id": "S06114",
+    "fr": "Flash"
+  },
+  {
+    "id": "S06115",
+    "fr": "Secousse"
+  },
+  {
+    "id": "S06116",
+    "fr": "Pause"
+  },
+  {
+    "id": "S06117",
+    "fr": "Flash (long)"
+  },
+  {
+    "id": "S06118",
+    "fr": "Secousse (longue)"
+  },
+  {
+    "id": "S06119",
+    "fr": "Gagner en moins de <U+0013> minutes"
+  },
+  {
+    "id": "S06120",
+    "fr": "Défaite au moindre Choc ou rupture"
+  },
+  {
+    "id": "S06121",
+    "fr": "Défaite en cas de Choc Bravoure"
+  },
+  {
+    "id": "S06122",
+    "fr": "Personnaliser"
+  },
+  {
+    "id": "S06123",
+    "fr": "◆Qu'est-ce que le Mode Arcade ?"
+  },
+  {
+    "id": "S06124",
+    "fr": "◆Persos personnalisés et prédéfinis"
+  },
+  {
+    "id": "S06125",
+    "fr": "◆Récompenses"
+  },
+  {
+    "id": "S06126",
+    "fr": "◆Contre-la-montre"
+  },
+  {
+    "id": "S06127",
+    "fr": "Ohé l'ami ! Première fois en <U+0010>膁<U+FF01>Mode Arcade<U+001B> ?\nÉcoute bien ce que je vais t'expliquer !\n\nEn Mode Arcade, tu <U+0010>脁<U+FF81>enchaînes les duels pour\nremporter un prix !<U+001B>\n\n<U+0010>脁<U+FF81>Des combattants déjà configurés sont prêts<U+001B>\npour que tu puisses te battre sans attendre !"
+  },
+  {
+    "id": "S06128",
+    "fr": "Deux modes s'offrent d'abord à toi : le <U+0010>脁<U+FF81>Mode\nRapide<U+001B>, avec un héros tiré au hasard, et le <U+0010>脁<U+FF81>Mode\nStandard<U+001B>, où tu choisis ton favori. Remplis\ncertaines conditions pour débloquer le <U+0010>脁<U+FF81>Contre-la-\nmontre<U+001B> et vaincre tes rivaux dans le temps imparti.\n\nChaque mode propose plusieurs difficultés."
+  },
+  {
+    "id": "S06129",
+    "fr": "En Mode Arcade, les <U+0010>脁<U+FF81>« Règles officielles »\ns'appliquent<U+001B> pour pimenter les duels.\n\nEn bref, ces règles <U+0010>脁<U+FF81>interdisent les accessoires\nfragiles et les invocations puissantes<U+001B>.\n\nConsulte les Règles originales dans <U+0010>膁<U+FF01>Config.\ndonnées<U+001B> si tu veux tous les détails."
+  },
+  {
+    "id": "S06130",
+    "fr": "En Modes Standard et Contre-la-montre, tu peux\njouer en <U+0010>膁<U+FF01>Prédéfini<U+001B> ou en <U+0010>膁<U+FF01>Personnalisé<U+001B>.\n\n<U+0010>膁<U+FF01>Prédéfini<U+001B> désigne <U+0010>脁<U+FF81>des héros déjà équipés selon\ntes besoins<U+001B>, tandis que <U+0010>膁<U+FF01>Personnalisé<U+001B> utilise\n<U+0010>脁<U+FF81>les combattants que tu as préparés toi-même<U+001B>."
+  },
+  {
+    "id": "S06131",
+    "fr": "Au départ, seuls les héros niv. 20 sont dispo\nen Prédéfini, mais le <U+0010>膁<U+FF01>Catalogue PP<U+001B> permet de\n<U+0010>脁<U+FF81>débloquer des niveaux supérieurs !<U+001B>\n\nComment ? Tu ne peux pas choisir un guerrier de\nChaos ? File au <U+0010>膁<U+FF01>Catalogue PP<U+001B>, gamin ! Débloque-le\nlà-bas pour l'utiliser en Mode Arcade."
+  },
+  {
+    "id": "S06132",
+    "fr": "D'habitude, on gagne de l'EXP et des objets en\nfin de combat, pas vrai ?\n\nMais pas en Mode Arcade ! Tu <U+0010>脁<U+FF81>ne gagneras ni EXP\nni butin, peu importe tes victoires !<U+001B>\n\nCe n'est pas perdu pour autant : <U+0010>脁<U+FF81>tu recevras un\nprix pour tes efforts, mais pas en gils<U+001B>..."
+  },
+  {
+    "id": "S06133",
+    "fr": "D'abord, de l'<U+0010>脁<U+FF81>équipement facilitant le gain\nd'EXP et de PC<U+001B>.\n\nEnsuite, des <U+0010>脁<U+FF81>objets revendables en boutique<U+001B>, et\navec de la chance, un accessoire d'échange.\n\nSers-toi du Mode Arcade pour renforcer tes héros !"
+  },
+  {
+    "id": "S06134",
+    "fr": "Contrairement aux autres modes, le Contre-la-\nmontre mesure ton <U+0010>膁<U+FF01>temps de victoire<U+001B>. <U+0010>脁<U+FF81>Plus tu es\nrapide, meilleur est ton prix !<U+001B> Interdiction de\nperdre, car <U+0010>脁<U+FF81>chaque essai s'ajoute au chrono<U+001B> !\n\nEt l'<U+0010>脁<U+FF81>ordre des combats ne change jamais<U+001B> : avec de\nl'entraînement, tu battras tous les records !"
+  },
+  {
+    "id": "S06135",
+    "fr": "Configuration combat"
+  },
+  {
+    "id": "S06136",
+    "fr": "◆À propos de l'adversaire"
+  },
+  {
+    "id": "S06137",
+    "fr": "◆Lancer un combat rapide"
+  },
+  {
+    "id": "S06138",
+    "fr": "◆Combattre en Mode Communication"
+  },
+  {
+    "id": "S06139",
+    "fr": "◆Combats en équipe"
+  },
+  {
+    "id": "S06140",
+    "fr": "◆Bonus de job"
+  },
+  {
+    "id": "S06141",
+    "fr": "◆Bonus de Bravoure"
+  },
+  {
+    "id": "S06142",
+    "fr": "◆Le système de Jugement"
+  },
+  {
+    "id": "S06143",
+    "fr": "◆Icônes de job"
+  },
+  {
+    "id": "S06144",
+    "fr": "Bienvenue dans <U+0010>膁<U+FF01>Configuration combat<U+001B>. Vous pouvez\ny <U+0010>脁<U+FF81>paramétrer vos duels librement<U+001B>. Moi, Lenna,\nprincesse de Tycoon, serai votre guide.\n\nPeu d'adversaires disponibles ? Débloquez-en\nd'autres dans le <U+0010>膁<U+FF01>Catalogue PP<U+001B>, qui s'<U+0010>膁<U+FF01>étoffe au\nfil de votre avancée en Mode Histoire<U+001B>."
+  },
+  {
+    "id": "S06145",
+    "fr": "Voyons d'abord les Combats rapides, un <U+0010>脁<U+FF81>mode où\nvous affrontez l'ordinateur.<U+001B>\n\n<U+0010>膁<U+FF01>★Arène<U+001B>\n　Le lieu du duel. Les arènes <U+0010>脁<U+FF81>où la Bravoure\n　fluctue, dites Ω, s'achètent dans le\n　Catalogue PP.<U+001B>\n<U+0010>膁<U+FF01>★Force (IA)<U+001B>\n　Détermine <U+0010>脁<U+FF81>la puissance de votre adversaire<U+001B>."
+  },
+  {
+    "id": "S06146",
+    "fr": "　<U+0010>膁<U+FF01>Minimale<U+001B> : Victoire aisée si vous maîtrisez les bases.\n　<U+0010>膁<U+FF01>Très faible<U+001B> : Idéal si vous manquez d'assurance.\n　<U+0010>膁<U+FF01>Faible (Actions)<U+001B> : Parfait pour s'entraîner.\n　<U+0010>膁<U+FF01>Faible (Équipement)<U+001B> : Ennemis peu équipés.\n　<U+0010>膁<U+FF01>Moyenne<U+001B> : Tentez ce niveau une fois à l'aise.\n　<U+0010>膁<U+FF01>Élevée (Équipement)<U+001B> : Ennemis bien équipés.\n　<U+0010>膁<U+FF01>Élevée (Actions)<U+001B> : Guettez la moindre faille !\n　<U+0010>膁<U+FF01>Très élevée<U+001B> : Préparez-vous soigneusement.\n　<U+0010>膁<U+FF01>Maximale<U+001B> : Surhumain ? Non, vous pouvez vaincre."
+  },
+  {
+    "id": "S06147",
+    "fr": "<U+0010>膁<U+FF01>★Niveau (IA)<U+001B>\n　Le niveau adverse <U+0010>脁<U+FF81>ne peut dépasser le vôtre<U+001B>.\n　Cette limite se lève au Catalogue PP. En mode\n　<U+0010>膁<U+FF01>Auto<U+001B>, <U+0010>脁<U+FF81>le niveau s'adapte à la<U+001B> <U+0010>膁<U+FF01>force IA<U+001B>.\n<U+0010>膁<U+FF01>★Style (IA)<U+001B>\n　Définit son comportement : offensif en première\n　ligne ou attentiste à l'affût d'une ouverture."
+  },
+  {
+    "id": "S06148",
+    "fr": "<U+0010>膁<U+FF01>★Règles<U+001B>\n　Les <U+0010>脁<U+FF81>règles originales<U+001B> se paramètrent dans le\n　menu <U+0010>脁<U+FF81>Config. données<U+001B>.\n<U+0010>膁<U+FF01>★Jugement<U+001B>\n　Permet d'activer les règles débloquées au\n　<U+0010>脁<U+FF81>Catalogue PP<U+001B>. Ma sœur vous en dira plus."
+  },
+  {
+    "id": "S06149",
+    "fr": "Un rappel avant de détailler ces réglages !\n\nD'abord, <U+0010>脁<U+FF81>si quelqu'un perd la connexion<U+001B> en ligne,\n<U+0010>脁<U+FF81>le combat s'arrête aussitôt<U+001B>. En Combat de groupe,\n<U+0010>脁<U+FF81>tout le monde est déconnecté si un spectateur\nquitte la partie<U+001B> !\n\nPour quitter en tant que spectateur, <U+0010>脁<U+FF81>pressez\n<U+001E>Ⰱ + <U+001E>ⴁ + <U+001E>☁<U+001E>✁ + <U+001E>␁<U+001E>━<U+001B>."
+  },
+  {
+    "id": "S06150",
+    "fr": "Passons aux r?glages du <U+0010>?<U+FF01>Mode Communication<U+001B>.\n\nComme vous affrontez un autre joueur, chacun\n<U+0010>?<U+FF81>configure ses personnages de son c?t?<U+001B>.\n\nLes joueurs comme les <U+0010>?<U+FF01>fant?mes<U+001B> utilisent des\nh?ros pr?r?gl?s (via Cartes Ami)<U+001B>, impossibles ?\nmodifier comme en Combat rapide."
+  },
+  {
+    "id": "S06151",
+    "fr": "Les options en ligne sont identiques à celles\ndes duels 1 contre 1 et des combats en équipe.\n<U+0010>膁<U+FF01>★Arène<U+001B>\n　Le lieu où se déroulera l'affrontement.\n<U+0010>膁<U+FF01>★Règles<U+001B>\n　Choisit les règles originales appliquées au duel\n　(valables aussi en Combat de groupe)."
+  },
+  {
+    "id": "S06152",
+    "fr": "<U+0010>膁<U+FF01>★Jugement<U+001B>\nActive ou désactive le système de Jugement.\n\nFace à un adversaire d'un autre niveau, vous\npouvez <U+0010>膁<U+FF01>ajuster votre niveau<U+001B> dans le menu\nPersonnalisation, ou choisir l'<U+0010>膁<U+FF01>option Prédéfini<U+001B>\nsi vous préférez ne pas le régler manuellement."
+  },
+  {
+    "id": "S06153",
+    "fr": "Si vous ouvrez ce menu, c'est que vous préparez\nun combat en équipe, n'est-ce pas ?\n\nEh oui, vous pouvez désormais <U+0010>脁<U+FF81>former une équipe<U+001B> !\n\nChoisissez le <U+0010>膁<U+FF01>Tournoi<U+001B>, <U+0010>脁<U+FF81>où le combattant suivant\nprend la relève après une défaite<U+001B>, ou le\n<U+0010>膁<U+FF01>Championnat<U+001B>, <U+0010>脁<U+FF81>où chaque guerrier affronte son\nhomologue.<U+001B>"
+  },
+  {
+    "id": "S06154",
+    "fr": "Former une équipe est très simple : <U+0010>脁<U+FF81>il suffit de\nsélectionner les héros voulus<U+001B>. Toutefois, <U+0010>脁<U+FF81>vous\nne pouvez pas choisir un personnage verrouillé.<U+001B>\n\nSachez aussi que <U+0010>脁<U+FF81>tous les membres de l'équipe\ngagnent de l'EXP<U+001B> lors de ces combats."
+  },
+  {
+    "id": "S06155",
+    "fr": "Une fois l'équipe formée, vous pouvez <U+0010>脁<U+FF81>modifier\nles paramètres de chaque duel<U+001B>.\n\nUne <U+0010>脁<U+FF81>icône signale les héros dont l'équipement\nest restreint<U+001B> par les Règles originales.\n<U+0010>脁<U+FF81>Définissez ces règles duel par duel<U+001B> et consultez-\nen le détail avec <U+001E>Ⰱ."
+  },
+  {
+    "id": "S06156",
+    "fr": "Toute équipe créée ici est <U+0010>脁<U+FF81>enregistrée sous\n« Mon équipe »<U+001B> et accessible depuis le menu\n<U+0010>膁<U+FF01>Config. données<U+001B>.\n\nPensez à préparer et sauvegarder vos équipes\nfavorites à l'avance."
+  },
+  {
+    "id": "S06157",
+    "fr": "Moi, donner un cours ? Vous plaisantez !\nBon, si j'y suis obligée, autant le faire bien !\n\nUne fois l'équipe créée, attribuez un <U+0010>膁<U+FF01>bonus de\njob<U+001B> à chaque membre.\n\nChaque job confère un avantage, comme <U+0010>脁<U+FF81>un bonus\nd'attaque pour le guerrier ou des coups physiques\nrenforcés pour le moine<U+001B>."
+  },
+  {
+    "id": "S06158",
+    "fr": "Vous voyez ces <U+0010>脁<U+FF81>jobs grisés<U+001B>, comme chevalier,\nninja ou sage ?\n\nCe sont des <U+0010>膁<U+FF01>jobs avancés<U+001B> obtenus en\n<U+0010>脁<U+FF81>combinant les jobs de vos équipiers<U+001B>.\n\nRepérez bien les combinaisons indiquées dans\nl'aide !"
+  },
+  {
+    "id": "S06159",
+    "fr": "À la fin du combat d'un équipier, ses\n<U+0010>脁<U+FF81>compétences de job restent en héritage<U+001B>.\n\n<U+0010>脁<U+FF81>Si les jobs hérités forment une combinaison<U+001B>\net que <U+0010>脁<U+FF81>l'un des équipiers ayant laissé son pouvoir\nl'emporte<U+001B>, un <U+0010>膁<U+FF01>job avancé<U+001B> apparaît."
+  },
+  {
+    "id": "S06160",
+    "fr": "Si vous créez un job avancé, vous bénéficierez\nde ses bonus dès le duel suivant.\n\nCe bonus <U+0010>脁<U+FF81>s'ajoute à celui d'un job de base<U+001B>,\nmais le job avancé disparaît en cas de <U+0010>脁<U+FF81>défaite<U+001B>,\nalors prudence."
+  },
+  {
+    "id": "S06161",
+    "fr": "Vous avez déjà vu l'icône <U+0010>膁<U+FF01><U+001E>⌁Bonus BRV : Niv +5<U+001B>\nsur l'écran de chargement avant un duel ?\n\n<U+0010>脁<U+FF81>En cas d'écart de niveau, le combattant le plus\nhaut niveau reçoit un bonus de Bravoure<U+001B>, d'autant\nplus élevé que l'écart est grand.\n\nMéfiez-vous d'<U+0010>脁<U+FF81>un rival de niveau supérieur<U+001B>..."
+  },
+  {
+    "id": "S06162",
+    "fr": "Les <U+0010>膁<U+FF01>règles de Jugement<U+001B> pimentent les duels.\nElles se débloquent au <U+0010>膁<U+FF01>Catalogue PP<U+001B> après avoir\nterminé le Mode Histoire.\n\nLe <U+0010>膁<U+FF01>Jugement de Cosmos<U+001B> aide les joueurs en\ndifficulté, tandis que le <U+0010>膁<U+FF01>Jugement de Chaos<U+001B>\nrécompense les victoires rapides."
+  },
+  {
+    "id": "S06163",
+    "fr": "<U+0010>膁<U+FF01>★Jugement de Cosmos<U+001B>\n　<U+0010>膁<U+FF01>Grâce clémente<U+001B>\n　En état critique, <U+0010>脁<U+FF81>la jauge EX monte à 100 %.<U+001B>\n　<U+0010>膁<U+FF01>Voie de la rétribution<U+001B>\n　Si un Choc donne assez de BRV pour vaincre,\n　<U+0010>脁<U+FF81>les Chimérites retrouvent leurs charges.<U+001B>\n　<U+0010>膁<U+FF01>Protection divine<U+001B>\n　En passant en Mode EX si la BRV adverse est\n　sous sa base, <U+0010>脁<U+FF81>sa jauge Soutien reste intacte<U+001B>."
+  },
+  {
+    "id": "S06164",
+    "fr": "<U+0010>膁<U+FF01>★Jugement de Chaos<U+001B>\n　<U+0010>膁<U+FF01>Appel de la destruction<U+001B>\n　　Passé un certain délai de combat,\n　　<U+0010>脁<U+FF81>le taux critique des deux joueurs augmente<U+001B>.\n　<U+0010>膁<U+FF01>Châtiment des lâches<U+001B>\n　　Rester trop longtemps sans attaquer inflige\n　　<U+0010>脁<U+FF81>Stop<U+001B>, immobilisant brièvement le fuyard."
+  },
+  {
+    "id": "S06165",
+    "fr": "<U+0010>膁<U+FF01>★Double Jugement<U+001B>\n　Le duel ultime cumulant les règles de <U+0010>膁<U+FF01>Cosmos<U+001B>\n　et de <U+0010>膁<U+FF01>Chaos<U+001B>.\n\nLe système de Jugement <U+0010>脁<U+FF81>s'applique aux deux\ncombattants<U+001B>, y compris l'IA.\n\nEssayez ces règles dès que vous maîtriserez le jeu."
+  },
+  {
+    "id": "S06166",
+    "fr": "Voici la liste des icônes de job.\n\n<U+0010>膁<U+FF01>★Jobs de base (1/2)<U+001B>\n<U+0015>∜<U+0010>脁<U+FF81>Free-lance<U+001B> : Aucun effet bonus\n<U+0015>∝<U+0010>脁<U+FF81>Guerrier<U+001B> : ATQ +3\n<U+0015>∞<U+0010>脁<U+FF81>Moine<U+001B> : Attaque physique x 1,5\n<U+0015>∡<U+0010>脁<U+FF81>Voleur<U+001B> : Jauges EX et Soutien initiales +50 %\n<U+0015>∢<U+0010>脁<U+FF81>Chevalier noir<U+001B> : ATQ +5, DÉF -3"
+  },
+  {
+    "id": "S06167",
+    "fr": "<U+0010>膁<U+FF01>★Jobs avancés (2/2)<U+001B>\n<U+0015>∬<U+0010>脁<U+FF81>Ninja<U+001B> : GU+MO+VO\n　　Jauge Soutien pleine au départ et baisse\n　　plus lentement\n<U+0015>∭<U+0010>脁<U+FF81>Sage<U+001B> : MB+MN+IN\n　　Jauge EX se remplit deux fois plus vite"
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "hash": "0xF6193075",
+  "subtables": [
+    {
+      "sub_index": 11,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Stormblade",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Lightning Strike",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Razor Gale",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Thunderfall",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Zantetsuken",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Enter the commands shown!",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Omega Weapon equipped!",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Powered Up!",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Flourish of Steel",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Lightning Strike",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "Razor Gale",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Crushing Blow",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "Thunderfall",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "Commando",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "Ravager",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "Medic",
+          "fr": ""
+        },
+        {
+          "id": 16,
+          "en": "Gestalt Drive",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

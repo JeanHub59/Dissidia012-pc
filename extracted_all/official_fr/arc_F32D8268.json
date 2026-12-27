@@ -1,0 +1,36 @@
+{
+  "type": "arc",
+  "hash": "F32D8268",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "All shall bear fruit in due time.",
+          "fr": "Chaque chose portera ses fruits\nen temps voulu."
+        },
+        {
+          "id": 1,
+          "en": "The ultimate mortal conflict―",
+          "fr": "L'ultime conflit..."
+        },
+        {
+          "id": 2,
+          "en": "As well as the absolute end of the world.",
+          "fr": "et la fin absolue du monde."
+        },
+        {
+          "id": 3,
+          "en": "Perhaps the only thing\nthat is out of our reach―",
+          "fr": "Peut-être que la seule chose\nqui n'est pas à notre portée..."
+        },
+        {
+          "id": 4,
+          "en": "is the whimsy of the gods.",
+          "fr": "n'est autre que les caprices des dieux."
+        }
+      ]
+    }
+  ]
+}

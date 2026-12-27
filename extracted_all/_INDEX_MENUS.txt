@@ -1,0 +1,26 @@
+mess_01212BB8.json     | sous-tables:14 | lignes:  539 | ex: <U+0010>脁<U+FF81>KP Chance: <U+001B>
+mess_096748CF.json     | sous-tables:10 | lignes: 1238 | ex: <U+001E>、Calendar
+mess_1198DDA4.json     | sous-tables: 8 | lignes:  790 | ex: <U+001E>、Calendar
+mess_1CB50F3D.json     | sous-tables: 2 | lignes:   86 | ex: Story Mode
+mess_2C77E3DE.json     | sous-tables: 8 | lignes: 1502 | ex: <U+001E>Ⰱ<U+001E>ⴁCharacter Files
+mess_44810BB7.json     | sous-tables:10 | lignes:  479 | ex: <U+0010>脁<U+FF81>KP Chance: <U+001B>
+mess_4E442D40.json     | sous-tables: 9 | lignes:  865 | ex: None
+mess_5452CE8F.json     | sous-tables: 4 | lignes:  443 | ex: <U+001E>、Calendar
+mess_62A0D957.json     | sous-tables: 3 | lignes:  131 | ex: Play as this character?
+mess_68004B7F.json     | sous-tables: 4 | lignes:  459 | ex: <U+001E>、Calendar
+mess_72DD576C.json     | sous-tables:13 | lignes:  705 | ex: 「 導かれし光 」 　終わりを信じ 戦士は闇に立ち向かう　 　すべての物語はここから始まっ
+mess_837E93C8.json     | sous-tables: 2 | lignes:  106 | ex: None
+mess_8A2A580F.json     | sous-tables: 7 | lignes:  355 | ex: <U+001E>、Calendar
+mess_8AAEAC98.json     | sous-tables: 6 | lignes:  589 | ex: Select a start point.
+mess_9664986D.json     | sous-tables: 1 | lignes:   80 | ex: Watch this story?
+mess_983443A6.json     | sous-tables: 5 | lignes:  704 | ex: Test
+mess_AE729F6B.json     | sous-tables: 9 | lignes: 2182 | ex: <U+001E>、Calendar
+mess_B6E31C13.json     | sous-tables: 9 | lignes:  535 | ex: <U+001E>、Calendar
+mess_B789BACE.json     | sous-tables: 1 | lignes: 1221 | ex: Help for TEST_00.
+mess_BBEE2D5B.json     | sous-tables:16 | lignes: 1526 | ex: <U+001E>Ⰱ<U+001E>ⴁCharacter Files
+mess_C61A5B44.json     | sous-tables: 4 | lignes:  340 | ex: <U+001E>老Close
+mess_CC518CEE.json     | sous-tables: 8 | lignes:  296 | ex: Edit Party
+mess_D0A5D92F.json     | sous-tables: 4 | lignes:  502 | ex: Auto Berserk explanation
+menu_DA0C3313.json     | sous-tables: 1 | lignes:    1 | ex: 
+mess_DD5068E9.json     | sous-tables: 2 | lignes:   49 | ex: Normal Mode
+mess_DE49846C.json     | sous-tables:13 | lignes:  708 | ex: Play as this character?

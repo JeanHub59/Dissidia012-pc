@@ -1,0 +1,56 @@
+{
+  "type": "arc",
+  "hash": "AC925DF3",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "You have already taken such a beating...",
+          "fr": "Tu as déjà subi de nombreuses\nblessures..."
+        },
+        {
+          "id": 1,
+          "en": "and you still want to save her?",
+          "fr": "et tu veux toujours la sauver ?"
+        },
+        {
+          "id": 2,
+          "en": "Gotcha!",
+          "fr": "Par là !"
+        },
+        {
+          "id": 3,
+          "en": "A lone heart will not change the world...",
+          "fr": "Ce n'est pas un cœur solitaire qui va\nchanger le monde..."
+        },
+        {
+          "id": 4,
+          "en": "What awaits when you awake is always―",
+          "fr": "Tout ce qui t'attend à ton réveil"
+        },
+        {
+          "id": 5,
+          "en": "nothing but despair.",
+          "fr": "n'est que désespoir."
+        },
+        {
+          "id": 6,
+          "en": "Not even you can destroy this.\nWhat I've found is strength―",
+          "fr": "Tu ne peux rien contre cela.\nCe que j'ai trouvé, c'est la force..."
+        },
+        {
+          "id": 7,
+          "en": "Strength to protect everyone!",
+          "fr": "La force de protéger tout le monde !"
+        },
+        {
+          "id": 8,
+          "en": "But can you use it?",
+          "fr": "Mais sauras-tu l'utiliser ?"
+        }
+      ]
+    }
+  ]
+}

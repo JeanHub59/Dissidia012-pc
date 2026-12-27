@@ -1,0 +1,402 @@
+[
+  {
+    "id": "S03500",
+    "fr": "Enfin, je dois évoquer les <U+0010>膁<U+FF01>combinaisons<U+001B> qui\nproduisent des effets spéciaux.\n\n<U+0010>Ɓ<U+FF81>　<U+001E>∁Or glorieux (1/3)<U+001B>\n\nSi vous voyez un tel effet, soyez attentif !\n<U+0010>脁<U+FF81>En équipant toutes les pièces d'une panoplie,\nleur pouvoir caché se révélera<U+001B>.\nCe sera prodigieux, je vous l'assure !"
+  },
+  {
+    "id": "S03501",
+    "fr": "Accessoires"
+  },
+  {
+    "id": "S03502",
+    "fr": "◆Bases des accessoires"
+  },
+  {
+    "id": "S03503",
+    "fr": "◆Catégories (amplificateurs et de base)"
+  },
+  {
+    "id": "S03504",
+    "fr": "◆Accessoires d'échange et emplacements"
+  },
+  {
+    "id": "S03505",
+    "fr": "◆Restrictions et conditions d'équipement"
+  },
+  {
+    "id": "S03506",
+    "fr": "◆Accessoires fragiles et tri"
+  },
+  {
+    "id": "S03507",
+    "fr": "◇Liste des effets spéciaux (1)"
+  },
+  {
+    "id": "S03508",
+    "fr": "◇Liste des effets spéciaux (2)"
+  },
+  {
+    "id": "S03509",
+    "fr": "◇Liste des effets spéciaux (3)"
+  },
+  {
+    "id": "S03510",
+    "fr": "◇Liste des effets spéciaux (4)"
+  },
+  {
+    "id": "S03511",
+    "fr": "Vous pensiez ne plus me revoir ?\nJ'ai plus de vies que de tentacules !\n\nIl existe quatre catégories d'accessoires.\nVous le saviez ? Hein ? Vous le saviez ?\n<U+0010>脁<U+FF81>\n　<U+0015>∗Accessoires de base　　<U+0015>∘Amplificateurs\n　<U+0015>∙Accessoires spéciaux　<U+0015>√Objets d'échange\n<U+001B>"
+  },
+  {
+    "id": "S03512",
+    "fr": "Les débutants peuvent s'en tenir aux accessoires\nspéciaux qui agissent seuls.\n\nJe ne connais pas tous les détails.\nJe ne suis qu'une invocation dans cet épisode.\n\nJe sais ce que vous pensez...\n« Tu n'es qu'un vieux poulpe fini ! »\nPardon, mille fois pardon !"
+  },
+  {
+    "id": "S03513",
+    "fr": "Oh, Ortho... Tu embrouilles tout le monde.\nLaisse-moi m'en charger.\n\nLes effets des <U+0010>膁<U+FF01><U+0015>∗accessoires de base<U+001B> peuvent\nêtre renforcés par les amplificateurs.\n\nEt les <U+0010>膁<U+FF01><U+0015>∘amplificateurs<U+001B> ont des conditions qui,\nune fois remplies au combat, multiplient le bonus !"
+  },
+  {
+    "id": "S03514",
+    "fr": "Pris séparément, les accessoires de base ont peu\nd'effet et les amplificateurs aucun, mais réunis,\nils deviennent redoutables.\n\nAvec un bonus de +7 % de dégâts physiques et un\namplificateur x1,5, vous obtenez +10,5 % de dégâts.\n\nAlors si vous remplissez 9 conditions de x1,5—"
+  },
+  {
+    "id": "S03515",
+    "fr": "Ça fait un multiplicateur de... 30 fois,\ndonc vous infligez... 3 fois plus de dégâts ?\n\nHmm, les calculs sont un peu compliqués, mais\nvous savez que vous frappez comme une brute !\n\nPas vrai, Ortho ?"
+  },
+  {
+    "id": "S03516",
+    "fr": "Orth... Ortho !?\nQuel culot, cette gamine !\n\nJe peux très bien tout vous expliquer sur les\naccessoires si je veux. Regardez un peu !\n\nSavez-vous comment gagner des emplacements ? Hein ?"
+  },
+  {
+    "id": "S03517",
+    "fr": "Vous commencez avec seulement 3 emplacements.\nMais ! Si vous échangez une Pierre de Rosette en\nboutique contre un emplacement supplémentaire...\n\nPaf ! Vous pouvez monter jusqu'à 10 emplacements !\n\nLa Pierre de Rosette est un <U+0010>膁<U+FF01><U+0015>√objet d'échange<U+001B> !\nIls servent à <U+0010>脁<U+FF81>troquer dans les boutiques<U+001B>.\nCompris ? Compris ?"
+  },
+  {
+    "id": "S03518",
+    "fr": "<U+0015>∗Les accessoires de base donnent de nouveaux effets.\n<U+0015>∘Les amplificateurs décuplent ces effets.\n<U+0015>∙Les accessoires spéciaux agissent tels quels.\n<U+0015>√Les objets d'échange servent au troc.\n\nC'est tout ce que je sais ! Mais un copain à moi\npeut vous expliquer la suite.\nM. Typhon ! À vous l'honneur !!!"
+  },
+  {
+    "id": "S03519",
+    "fr": "Fungahhh !!!\n(Les accessoires sont classés par rang.)\n\nFungahhh !!!\n(Le rang détermine combien on peut en équiper.)\n\nFungahhh !!!\n(On ne peut équiper qu'un seul rang <U+001E>ഁ à la fois.)"
+  },
+  {
+    "id": "S03520",
+    "fr": "Fungahhh !!!\n(On peut équiper jusqu'à deux rangs <U+001E>ก.)\n\nFungahhh !!!\n(On peut équiper jusqu'à trois rangs <U+001E>༁.)\n\nFungahhh !!!\n(Le rang <U+001E>ခ peut être équipé sans limite.)"
+  },
+  {
+    "id": "S03521",
+    "fr": "Fungahhh !!!\n(Les <U+0010>膁<U+FF01><U+0015>∘amplificateurs<U+001B> se classent ainsi.)\n\n<U+0010>脁<U+FF81>★Types d'amplificateurs 1<U+001B>\n　<U+001E>ā Bonus liés au niveau\n　<U+001E>́ Bonus liés aux PV\n　<U+001E>Ё Bonus liés à la Bravoure\n　<U+001E>ԁ Bonus liés à l'EX\n　<U+001E>؁ Bonus liés au Soutien"
+  },
+  {
+    "id": "S03522",
+    "fr": "<U+0010>脁<U+FF81>★Types d'amplificateurs 2<U+001B>\n　<U+001E>ࠁ Bonus liés aux actions\n　<U+001E>܁ Bonus liés aux altérations\n　<U+001E>ँ Bonus liés au lieu\n　<U+001E>ਁ Bonus liés au temps\n　<U+001E>ଁ Autres bonus"
+  },
+  {
+    "id": "S03523",
+    "fr": "Stop ! Vous ne faites qu'embrouiller les choses !\nAllez, ouste !\n\n... Ouf. Et si je vous expliquais maintenant les\naccessoires fragiles ?\n\nSi la mention <U+0010>膁<U+FF01>Fragilité XX %<U+001B> apparaît dans l'aide,\nl'objet <U+0010>脁<U+FF81>risque de se briser au combat<U+001B>."
+  },
+  {
+    "id": "S03524",
+    "fr": "Si un accessoire affiche 100 % de fragilité, il\nse brisera à coup sûr lors du combat.\n\nMais il ne sert à rien à dormir dans votre sac.\nUtilisez-le avant de vieillir !\n\nAprès avoir choisi un emplacement, appuyez sur\n<U+001E>⸁ pour trier l'ordre de vos accessoires."
+  },
+  {
+    "id": "S03525",
+    "fr": "Fungahhh !!! (Voici une liste d'effets spéciaux.)\n\n<U+0010>脁<U+FF81>★Effets sur les caractéristiques 1<U+001B>\n　<U+0010>膁<U+FF01>PV<U+FF0B>○○% / PV−○○%<U+001B> Modifie les PV\n　<U+0010>膁<U+FF01>BRV<U+FF0B>○○% / BRV−○○%<U+001B> Modifie la BRV\n　<U+0010>膁<U+FF01>ATQ<U+FF0B>○○% / ATQ−○○%<U+001B> Modifie l'ATQ\n　<U+0010>膁<U+FF01>DÉF<U+FF0B>○○% / DÉF−○○%<U+001B> Modifie la DÉF\n　<U+0010>膁<U+FF01>CHA<U+FF0B>○○% / CHA−○○%<U+001B> Modifie la CHA\n　<U+0010>膁<U+FF01>PC<U+FF0B>○○% / PC−○○%<U+001B> Modifie les PC"
+  },
+  {
+    "id": "S03526",
+    "fr": "<U+0010>脁<U+FF81>★Effets sur les caractéristiques 2<U+001B>\n　<U+0010>膁<U+FF01>PV=○○<U+001B> Fixe les PV.\n　<U+0010>膁<U+FF01>BRV=○○<U+001B> Fixe la BRV.\n　<U+0010>膁<U+FF01>ATQ=○○<U+001B> Fixe l'ATQ.\n　<U+0010>膁<U+FF01>DÉF=○○<U+001B> Fixe la DÉF.\n　<U+0010>膁<U+FF01>BRV initiale=○○<U+001B> Fixe la BRV initiale.\n\nFungahhh !!! (Les effets « =○○ » priment sur\n les autres bonus de caractéristiques.)"
+  },
+  {
+    "id": "S03527",
+    "fr": "<U+0010>脁<U+FF81>★Effets Force EX / Cœur EX<U+001B>\n　<U+0010>膁<U+FF01>Portée d'absorption EX +○○m<U+001B>\n　　Absorbe la Force EX de plus loin.\n　<U+0010>膁<U+FF01>Absorption Force EX +○○%<U+001B> <U+0010>脁<U+FF81>(+50 % = x1,5)<U+001B>\n　　La Force EX remplit davantage la jauge EX.\n　<U+0010>膁<U+FF01>Absorption Cœur EX +○○%<U+001B>\n　　Les Cœurs EX remplissent plus la jauge EX.\n　<U+0010>膁<U+FF01>Apparition Cœur EX +<U+001B>\n　　Les Cœurs EX apparaissent plus souvent."
+  },
+  {
+    "id": "S03528",
+    "fr": "<U+0010>脁<U+FF81>★Effets Mode EX / Vengeance EX<U+001B>\n　<U+0010>膁<U+FF01>Durée Mode EX +○○%<U+001B>\n　　Prolonge la durée du Mode EX.\n　<U+0010>膁<U+FF01>Dégâts Mode EX +○○%<U+001B>\n　　Inflige plus de dégâts en Mode EX.\n　<U+0010>膁<U+FF01>Durée Vengeance EX +○○%<U+001B>\n　　Prolonge le ralentissement en Vengeance EX.\n　<U+0010>膁<U+FF01>Dégâts Vengeance EX +○○%<U+001B>\n　　Inflige plus de dégâts en Vengeance EX."
+  },
+  {
+    "id": "S03529",
+    "fr": "<U+0010>脁<U+FF81>★Effets Jauge EX<U+001B>\n　<U+0010>膁<U+FF01>Blocage jauge EX<U+001B>\n　　Empêche la jauge EX d'augmenter.\n\n<U+0010>脁<U+FF81>★Effets Soutien<U+001B>\n　<U+0010>膁<U+FF01>Durée jauge Soutien +○○%<U+001B>\n　　Retarde la baisse de la jauge de Soutien.\n　<U+0010>膁<U+FF01>Charge jauge Soutien +○○%<U+001B>\n　　Remplit plus vite la jauge de Soutien."
+  },
+  {
+    "id": "S03530",
+    "fr": "　<U+0010>膁<U+FF01>Charge Soutien sur dégâts +○○%<U+001B>\n　　Remplit la jauge de Soutien en subissant des coups.\n　<U+0010>膁<U+FF01>Charge Soutien sur attaque PV<U+001B>\n　　Remplit la jauge de Soutien sur attaque PV réussie.\n　<U+0010>膁<U+FF01>Soutien gratuit<U+001B>\n　　5 % de chance que la jauge de Soutien reste\n　　intacte lors d'un appel.\n　<U+0010>膁<U+FF01>Blocage jauge Soutien<U+001B>\n　　Empêche la jauge de Soutien d'augmenter."
+  },
+  {
+    "id": "S03531",
+    "fr": "<U+0010>脁<U+FF81>★Effets de dégâts<U+001B>\n　<U+0010>膁<U+FF01>Dégâts +○○%<U+001B>\n　　Augmente les dégâts de Bravoure infligés\n　　(physiques, magiques et poursuite).\n　<U+0010>膁<U+FF01>Défense +○○%<U+001B>\n　　Réduit les dégâts de Bravoure subis\n　　(physiques, magiques et poursuite)."
+  },
+  {
+    "id": "S03532",
+    "fr": "　<U+0010>膁<U+FF01>Dégâts Projection +○○%<U+001B>\n　　Augmente les dégâts de Projection infligés\n　　(BRV, PV ou les deux).\n　<U+0010>膁<U+FF01>Défense Projection +○○%<U+001B>\n　　Réduit les dégâts de Projection subis\n　　(BRV, PV ou les deux)."
+  },
+  {
+    "id": "S03533",
+    "fr": "　<U+0010>膁<U+FF01>Défense arène +○○%<U+001B>\n　　Réduit les dégâts BRV des pièges de l'arène.\n　<U+0010>膁<U+FF01>Défense téléportation +○○%<U+001B>\n　　Réduit les dégâts subis dans les failles.\n　<U+0010>膁<U+FF01>Défense piège de faille +○○%<U+001B>\n　　Réduit les dégâts dans les pièges dimensionnels."
+  },
+  {
+    "id": "S03534",
+    "fr": "　<U+0010>膁<U+FF01>Tolérance<U+001B>\n　　4 % de chance de réduire les dégâts reçus à 1.\n　<U+0010>膁<U+FF01>Taux critique ennemi -○○%<U+001B>\n　　Réduit les chances de coup critique adverse."
+  },
+  {
+    "id": "S03535",
+    "fr": "<U+0010>脁<U+FF81>★Effets de gain de Bravoure<U+001B>\n　<U+0010>膁<U+FF01>Bonus BRV sur esquive +○○%<U+001B>\n　　Augmente la Bravoure en esquivant une attaque\n　　(calculé sur la BRV de base sans équipement).\n　<U+0010>膁<U+FF01>Bonus BRV sur garde +○○%<U+001B>\n　　Augmente la Bravoure en bloquant une attaque\n　　(calculé sur la BRV de base sans équipement)."
+  },
+  {
+    "id": "S03536",
+    "fr": "　<U+0010>膁<U+FF01>Bonus BRV sur sprint +○○%<U+001B>\n　　Augmente peu à peu la BRV durant un sprint\n　　(calculé sur la BRV de base sans équipement).\n　<U+0010>膁<U+FF01>Bonus BRV destruction décor +○○%<U+001B>\n　　Augmente la BRV en brisant des éléments du\n　　décor (calculé sur la BRV de base).\""
+  },
+  {
+    "id": "S03537",
+    "fr": "<U+0010>脁<U+FF81>★Effets d'amélioration de compétences<U+001B>\n　<U+0010>膁<U+FF01>Récupération BRV +○○%<U+001B>\n　　Restaure plus vite la Bravoure de base après\n　　une attaque PV ou un Choc Bravoure.\n　<U+0010>膁<U+FF01>Puissance contre magique +○○%<U+001B>\n　　Inflige plus de dégâts BRV en renvoyant la magie.\n　<U+0010>膁<U+FF01>Récup +○○%<U+001B>\n　　L'effet EX <U+0010>膁<U+FF01>Récup<U+001B> restaure davantage de PV."
+  },
+  {
+    "id": "S03538",
+    "fr": "<U+0010>脁<U+FF81>★Effets de récompense<U+001B>\n　<U+0010>膁<U+FF01>Taux Génération +○○%<U+001B>\n　　Augmente les chances de Génération.\n　<U+0010>膁<U+FF01>EXP +○○%<U+001B>\n　　Augmente l'EXP gagnée au combat.\n　<U+0010>膁<U+FF01>Gils +○○%<U+001B>\n　　Augmente les gils gagnés au combat.\n　<U+0010>膁<U+FF01>PC +○○%<U+001B>\n　　Augmente les PC gagnés au combat."
+  },
+  {
+    "id": "S03539",
+    "fr": "　<U+0010>膁<U+FF01>PP +○○%<U+001B>\n　　Augmente les PP obtenus.\n　<U+0010>膁<U+FF01>Taux de butin +○○%<U+001B>\n　　Augmente les chances de butin ennemi.\n　<U+0010>膁<U+FF01>Fragilité accessoire +○○%<U+001B>\n　　Les <U+0010>膁<U+FF01>accessoires fragiles<U+001B> équipés ont plus\n　　de risques de se briser."
+  },
+  {
+    "id": "S03540",
+    "fr": "<U+0010>脁<U+FF81>★Effets d'invocation<U+001B>\n　<U+0010>膁<U+FF01>Recharge invocation +○<U+001B>\n　　Les invocations se rechargent plus vite.\n　<U+0010>膁<U+FF01>Absorption Force EX sur invocation<U+001B>\n　　Absorbe toute la Force EX après invocation."
+  },
+  {
+    "id": "S03541",
+    "fr": "<U+0010>脁<U+FF81>★Effets de début de combat<U+001B>\n　<U+0010>膁<U+FF01>Jauge Soutien initiale +○○%<U+001B>\n　　Débute le duel avec plus de jauge Soutien.\n　<U+0010>膁<U+FF01>PV initiaux -○○%<U+001B>\n　　Débute le duel avec moins de PV.\n　<U+0010>膁<U+FF01>Bravoure initiale +○○%<U+001B>\n　　Débute le duel avec plus de Bravoure.\n　<U+0010>膁<U+FF01>Force EX initiale +○○%<U+001B>\n　　Débute le duel avec plus de jauge EX."
+  },
+  {
+    "id": "S03542",
+    "fr": "<U+0010>脁<U+FF81>★Effets de survie<U+001B>\n　<U+0010>膁<U+FF01>Dernière chance +○○%<U+001B>\n　　Un coup fatal laisse 1 PV (inutile à 1 PV).\n　<U+0010>膁<U+FF01>Seconde chance<U+001B>\n　　Lorsque les PV tombent à 0, échange les\n　　valeurs de BRV et de PV.\n　<U+0010>膁<U+FF01>Sans chance<U+001B>\n　　Annule les effets de survie de l'ennemi."
+  },
+  {
+    "id": "S03543",
+    "fr": "　<U+0010>膁<U+FF01>Dernière chance BRV<U+001B>\n　　Un coup menant au Choc Bravoure laisse 0 BRV\n　　sans rupture (inutile si BRV déjà à 0).\n　<U+0010>膁<U+FF01>Chance combo BRV<U+001B>\n　　Un combo menant au Choc Bravoure laisse 0 BRV\n　　sans rupture (inutile si BRV déjà à 0)."
+  },
+  {
+    "id": "S03544",
+    "fr": "　<U+0010>膁<U+FF01>Chance rupture EX<U+001B>\n　　Résiste à une Rupture EX.\n　<U+0010>膁<U+FF01>Armure de soutien<U+001B>\n　　Le soutien encaisse une attaque ennemie."
+  },
+  {
+    "id": "S03545",
+    "fr": "<U+0010>脁<U+FF81>★Autres effets<U+001B>\n　<U+0010>膁<U+FF01>Surplus PV en BRV<U+001B>\n　　Sous l'effet EX <U+0010>膁<U+FF01>Récup<U+001B>, les soins au-delà\n　　des PV max. s'ajoutent à la Bravoure.\n　<U+0010>膁<U+FF01>Cœurs et Force EX en BRV<U+001B>\n　　Remplit la Bravoure au lieu de la jauge EX.\n　<U+0010>膁<U+FF01>Frappe Iai +○○%<U+001B>\n　　Permet d'infliger un Choc Bravoure au hasard."
+  },
+  {
+    "id": "S03546",
+    "fr": "　<U+0010>膁<U+FF01>Frappe Iai EX +○○%<U+001B>\n　　Permet d'infliger une Rupture EX au hasard.\n　<U+0010>膁<U+FF01>Frappe Iai Soutien +○○%<U+001B>\n　　Permet d'infliger une Rupture Soutien au hasard.\n　<U+0010>膁<U+FF01>Brise-os<U+001B>\n　　En état critique, augmente la Bravoure de\n　　20 % des PV max."
+  },
+  {
+    "id": "S03547",
+    "fr": "　<U+0010>膁<U+FF01>Œil pour œil<U+001B>\n　　En contrant une attaque PV magique, convertit\n　　les dégâts PV du sort en Bravoure.\n　<U+0010>膁<U+FF01>Drain jauge EX +○○%<U+001B>\n　　Réduit la jauge EX ennemie sur attaque PV.\n　<U+0010>膁<U+FF01>Drain jauge Soutien +○○%<U+001B>\n　　Réduit la jauge Soutien sur attaque PV."
+  },
+  {
+    "id": "S03548",
+    "fr": "　<U+0010>膁<U+FF01>Absorption EX en attaque<U+001B>\n　　Absorbe la Force EX en infligeant des dégâts.\n　<U+0010>膁<U+FF01>Absorption EX en défense<U+001B>\n　　Absorbe la Force EX en subissant des dégâts.\n　<U+0010>膁<U+FF01>Absorption EX permanente<U+001B>\n　　Absorbe la Force EX en attaquant ou défendant."
+  },
+  {
+    "id": "S03549",
+    "fr": "　<U+0010>膁<U+FF01>Absorption Force EX désactivée<U+001B>\n　　Désactive l'absorption de Force EX.\n　<U+0010>膁<U+FF01>Absorption Cœur EX désactivée<U+001B>\n　　Désactive l'absorption de Cœurs EX."
+  },
+  {
+    "id": "S03550",
+    "fr": "Invocations"
+  },
+  {
+    "id": "S03551",
+    "fr": "◆Bases des Chimérites"
+  },
+  {
+    "id": "S03552",
+    "fr": "◆Icônes et activation des Chimérites"
+  },
+  {
+    "id": "S03553",
+    "fr": "◆Utilisation et recharge"
+  },
+  {
+    "id": "S03554",
+    "fr": "◆Réserve d'invocations"
+  },
+  {
+    "id": "S03555",
+    "fr": "Ici maître Edge, pour vous parler des Chimérites !\n\nAllez d'abord dans <U+0010>膁<U+FF01>Invocations<U+001B> et équipez une\n<U+001E>ἁ<U+0010>膁<U+FF01>Chimérite<U+001B> (une seule par combat).\nEn duel, appuyez simultanément sur <U+0010>脁<U+FF81><U+001E>ⴁ et <U+001E>⼁<U+001B>.\nCertaines agissent même automatiquement !\n\nPeu importe les détails, essayez pour voir !"
+  },
+  {
+    "id": "S03556",
+    "fr": "Oh, tu ne fais aucun effort, Edge ! Je vais\ndevoir préciser tout ça.\n\nLes <U+0010>膁<U+FF01>Chimérites<U+001B> servent à <U+0010>脁<U+FF81>modifier la Bravoure\npour prendre l'avantage<U+001B> au combat : augmenter\nla vôtre ou réduire celle de l'ennemi.\n\nVous pouvez en activer une à tout moment si\nvous en avez équipé une."
+  },
+  {
+    "id": "S03557",
+    "fr": "Ces icônes indiquent le mode d'activation des\nChimérites :\n<U+0015>≥ … Manuel (<U+001E>ⴁ<U+FF0B><U+001E>⼁).\n<U+0015>≦ … Automatique, selon un déclencheur propre à\n　　　chaque invocation.\n<U+0015>≨ … Automatique après une invocation adverse.\n\nAu fait, toutes les Chimérites <U+0010>膁<U+FF01>ont un nombre\nd'utilisations limité<U+001B>. Tu le savais, Edge ?"
+  },
+  {
+    "id": "S03558",
+    "fr": "Bien sûr que je le savais ! Pour qui me prends-tu ?\n\nJe sais aussi qu'une <U+0010>脁<U+FF81>Chimérite ne sert qu'une fois\npar combat<U+001B>, mais reste utilisable tant qu'il lui\nreste des <U+0010>膁<U+FF01>charges<U+001B>. En revanche, impossible de\nl'utiliser pendant sa <U+0010>膁<U+FF01>recharge<U+001B>.\n\nJe ne suis pas un simple prince gâté, tu sais !"
+  },
+  {
+    "id": "S03559",
+    "fr": "Une fois épuisée, une Chimérite <U+0010>脁<U+FF81>récupère un\ncran par combat<U+001B>.\n\n<U+0010>脁<U+FF81>Elle se recharge même sans être équipée<U+001B>, alors\npensez à équiper une <U+0010>脁<U+FF81>Chimérite chargée<U+001B> avant\nd'entrer en duel.\n\nAlors Rydia, impressionnée ? Je n'ai pas que\nmon allure ravageuse et mes techniques secrètes !"
+  },
+  {
+    "id": "S03560",
+    "fr": "Hmm. Pas mal du tout.\nTerminons donc avec la réserve.\n\nLorsqu'une Chimérite est épuisée, <U+0010>脁<U+FF81>une autre prend\nautomatiquement sa place<U+001B> depuis votre <U+0010>膁<U+FF01>réserve<U+001B>.\n\n<U+0010>脁<U+FF81>Vous pouvez placer jusqu'à cinq pierres par\nordre de priorité<U+001B> : le temps d'en utiliser quelques-\nunes, la première sera de nouveau prête."
+  },
+  {
+    "id": "S03561",
+    "fr": "Un point important sur <U+0010>脁<U+FF81>l'ordre de priorité de\nvotre réserve<U+001B>.\n\nQuand la pierre équipée doit se recharger, la\npriorité n° 1 prend le relais. <U+0010>脁<U+FF81>Dès que la n° 1 a\nfini de recharger alors que la n° 2 est équipée,\nla n° 1 la remplace aussitôt<U+001B>.\n\nTrouvez vos Chimérites favorites ! Bon combat !"
+  },
+  {
+    "id": "S03562",
+    "fr": "◆Qu'est-ce que le Soutien ?"
+  },
+  {
+    "id": "S03563",
+    "fr": "◆Conditions d'apparition"
+  },
+  {
+    "id": "S03564",
+    "fr": "◆En Mode Histoire"
+  },
+  {
+    "id": "S03565",
+    "fr": "Permettez-moi de vous présenter le Soutien.\n\nVous pouvez y choisir un allié qui viendra vous\n<U+0010>膁<U+FF01>épauler<U+001B> au combat.\n\nChoisissez simplement un personnage, puis en duel,\n<U+0010>脁<U+FF81>appuyez sur <U+001E>Ⰱ+<U+001E>⼁ ou <U+001E>Ⰱ+<U+001E>、 pour appeler votre\nSoutien<U+001B>. Consultez les <U+0010>膁<U+FF01>Astuces de combat<U+001B>."
+  },
+  {
+    "id": "S03566",
+    "fr": "Les noms affichés sous l'allié indiquent les\nattaques utilisées par le personnage de Soutien.\n<U+0010>脁<U+FF81>L'attaque Bravoure figure en haut, et l'attaque\nPV en bas<U+001B>.\n\nVous voyez les icônes <U+0015>≫ encadrant ces noms ?\n\nElles indiquent <U+0010>脁<U+FF81>où et dans quelles conditions\nl'allié apparaît pour lancer ces attaques<U+001B>."
+  },
+  {
+    "id": "S03567",
+    "fr": "Icônes <U+0010>膁<U+FF01>devant<U+001B> le nom de la compétence :\n<U+0015>≫ … Le joueur est au sol\n<U+0015>≪ … Le joueur est en l'air\n<U+0015>≮ … L'adversaire est au sol\n<U+0015>≭ … L'adversaire est en l'air\n\nIcônes <U+0010>膁<U+FF01>derrière<U+001B> le nom de la compétence :\n<U+0015>≩ … S'exécute près du joueur\n<U+0015>≬ … S'exécute près de l'ennemi"
+  },
+  {
+    "id": "S03568",
+    "fr": "Prenons l'exemple de Lightning avec <U+0010>脁<U+FF81><U+0015>≮ Extra Vent<U+0015>≬<U+001B>\ncomme attaque Bravoure de Soutien.\n\nSi <U+0010>脁<U+FF81>mon adversaire est au sol quand je lance un\nSoutien Bravoure<U+001B>, Lightning <U+0010>脁<U+FF81>surgit près de lui\net lance Extra Vent<U+001B>."
+  },
+  {
+    "id": "S03569",
+    "fr": "Si vous êtes en plein Mode Histoire, écoutez\nattentivement ce qui suit.\n\nDans l'histoire, <U+0010>脁<U+FF81>votre Soutien est en principe\nimposé<U+001B>, et <U+0010>脁<U+FF81>si vous voyagez seul, aucun Soutien\nn'est disponible<U+001B>.\n\nBien entendu, <U+0010>脁<U+FF81>les guerriers de Chaos ne sont pas\naccessibles<U+001B> : il serait étrange de voir l'ennemi\nvoler à votre secours, n'est-ce pas ?"
+  },
+  {
+    "id": "S03570",
+    "fr": "<U+0010>脁<U+FF81>Vous pouvez choisir un allié hors équipe comme\npersonnage de Soutien<U+001B>, mais ceux qui vous aident\ndans un Portail semblent <U+0010>脁<U+FF81>désignés au hasard<U+001B>.\n\nEn bref, si vous voyagez seul, surveillez vos\narrières.\n\nPour essayer tous les duos possibles, plongez\nplutôt dans le Mode Combat."
+  },
+  {
+    "id": "S03571",
+    "fr": "Ajuster niveau"
+  },
+  {
+    "id": "S03572",
+    "fr": "◆Ajuster les niveaux"
+  },
+  {
+    "id": "S03573",
+    "fr": "◆Gagner de l'EXP"
+  },
+  {
+    "id": "S03574",
+    "fr": "Serait-ce toi qui oses troubler mon sommeil ?\n\nCe menu te permet d'<U+0010>脁<U+FF81>abaisser temporairement le\nniveau de ton personnage<U+001B>.\n\nPourquoi ? Pour <U+0010>膁<U+FF01>respecter la ligne bonus en\nentrant dans un Portail<U+001B>. N'est-ce pas pour cela\nque tu es venu ?"
+  },
+  {
+    "id": "S03575",
+    "fr": "Dois-je te rappeler qu'une fois dans un Portail,\n<U+0010>脁<U+FF81>tu ne peux plus changer d'équipement<U+001B> ?\n\nD'autres usages ? On raconte qu'<U+0010>脁<U+FF81>entrer dans un\ncertain labyrinthe à bas niveau rapporte plus\nde médailles<U+001B>.\n\nFais tes essais et laisse-moi tranquille, humain !"
+  },
+  {
+    "id": "S03576",
+    "fr": "De quoi viens-tu encore m'importuner !?\n\n<U+0010>脁<U+FF81>Même si tu abaisses ton niveau, l'EXP gagnée\nreste calculée sur ton niveau d'origine !<U+001B>\n\n<U+0010>脁<U+FF81>Tu continueras à monter de niveau avec l'EXP<U+001B> !\nMais cela n'annule pas ton ajustement : <U+0010>脁<U+FF81>tu ne\ndeviendras pas plus fort dans ce Portail<U+001B>."
+  },
+  {
+    "id": "S03577",
+    "fr": "<U+0010>脁<U+FF81>Si tu combats en équipe, tes alliés gagnent aussi\nde l'EXP<U+001B>. Tu devrais déjà le savoir.\n<U+0010>脁<U+FF81>Cela ne change pas durant l'ajustement de niveau<U+001B> !\n\n<U+0010>膁<U+FF01>C'est tout ce qu'il y a à savoir à ce sujet<U+001B> !\n\nSi tu t'attardes encore un instant,\nmes flammes te réduiront en cendres !"
+  },
+  {
+    "id": "S03578",
+    "fr": "Tenue alt. 1"
+  },
+  {
+    "id": "S03579",
+    "fr": "Tenue alt. 2"
+  },
+  {
+    "id": "S03580",
+    "fr": "DLC 1"
+  },
+  {
+    "id": "S03581",
+    "fr": "DLC 2"
+  },
+  {
+    "id": "S03582",
+    "fr": "DLC 3"
+  },
+  {
+    "id": "S03583",
+    "fr": "DLC 4"
+  },
+  {
+    "id": "S03584",
+    "fr": "DLC 5"
+  },
+  {
+    "id": "S03585",
+    "fr": "DLC 6"
+  },
+  {
+    "id": "S03586",
+    "fr": "DLC 7"
+  },
+  {
+    "id": "S03587",
+    "fr": "DLC 8"
+  },
+  {
+    "id": "S03588",
+    "fr": "DLC 9"
+  },
+  {
+    "id": "S03589",
+    "fr": "« L'Ultime Bataille »\n　Dix guerriers réunis aux confins de l'ordre et du chaos　\n　Leur ultime fantaisie s'écrit ici et maintenant　"
+  },
+  {
+    "id": "S03590",
+    "fr": "Les données en cours seront effacées pour recommencer\nle chapitre depuis le début. Continuer <U+FF1F>"
+  },
+  {
+    "id": "S03591",
+    "fr": "XI−"
+  },
+  {
+    "id": "S03592",
+    "fr": "XII−"
+  },
+  {
+    "id": "S03593",
+    "fr": "I.C−"
+  },
+  {
+    "id": "S03594",
+    "fr": "P−"
+  },
+  {
+    "id": "S03595",
+    "fr": "C1−"
+  },
+  {
+    "id": "S03596",
+    "fr": "C2−"
+  },
+  {
+    "id": "S03597",
+    "fr": "C3−"
+  },
+  {
+    "id": "S03598",
+    "fr": "C4−"
+  },
+  {
+    "id": "S03599",
+    "fr": "CHAPITRE　1"
+  }
+]

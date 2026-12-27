@@ -1,0 +1,91 @@
+{
+  "type": "arc",
+  "hash": "063B1116",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Do you think...your victory means the end?",
+          "fr": "Tu crois que parce que tu as remporté la\nvictoire, tout est fini ?"
+        },
+        {
+          "id": 1,
+          "en": "Nothing you do will ever matter.",
+          "fr": "Ce que tu fais n'aura jamais d'importance."
+        },
+        {
+          "id": 2,
+          "en": "Your strength is not enough to save the world,\nno matter how hard you try.",
+          "fr": "Ta force seule ne pourra pas sauver le monde\net tes efforts n'y changeront rien."
+        },
+        {
+          "id": 3,
+          "en": "Your deceptions fail you.",
+          "fr": "Tes illusions te mèneront à l'échec."
+        },
+        {
+          "id": 4,
+          "en": "I have comrades who are in search\nof their own crystals.",
+          "fr": "Mes camarades recherchent leurs propres\ncristaux."
+        },
+        {
+          "id": 5,
+          "en": "I think you're rather unaware...",
+          "fr": "Tu ne m'as pas l'air au courant..."
+        },
+        {
+          "id": 6,
+          "en": "What?",
+          "fr": "De quoi ?"
+        },
+        {
+          "id": 7,
+          "en": "Those comrades that you speak of are suffering.",
+          "fr": "Ces camarades dont tu parles sont bien mal\nen point."
+        },
+        {
+          "id": 8,
+          "en": "Some do not yet know why they fight,",
+          "fr": "Certains ne savent pas pourquoi ils se\nbattent... Les autres sont seuls et ont"
+        },
+        {
+          "id": 9,
+          "en": "while others stand alone,\nhaving lost faith in their comrades.",
+          "fr": "perdu foi en leurs frères."
+        },
+        {
+          "id": 10,
+          "en": "When this conflict comes to an end...",
+          "fr": "Quand ce conflit prendra fin..."
+        },
+        {
+          "id": 11,
+          "en": "all you will gain is utter despair.",
+          "fr": "tout ce que tu récolteras ne\nsera que désespoir."
+        },
+        {
+          "id": 12,
+          "en": "You will not find hope.\nYou will not find a future.",
+          "fr": "Tu n'auras plus d'espoir, pas\nplus que tu n'auras de futur !"
+        },
+        {
+          "id": 13,
+          "en": "(It is true, I have not yet found a way to the crystal,)",
+          "fr": "(C'est vrai que je n'ai pas encore\ntrouvé la piste du cristal"
+        },
+        {
+          "id": 14,
+          "en": "(nor do I know what the future holds...)",
+          "fr": "et que je ne sais pas ce que l'avenir nous réserve...)"
+        },
+        {
+          "id": 15,
+          "en": "But the future...is yet to come.",
+          "fr": "Mais... je sais qu'il y a un futur."
+        }
+      ]
+    }
+  ]
+}

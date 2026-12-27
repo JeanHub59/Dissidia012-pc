@@ -1,0 +1,1146 @@
+{
+  "type": "direct",
+  "hash": "CC9E30B0",
+  "subtables": [
+    {
+      "sub_index": 0,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Has my power waned so greatly? \nNo, I can still sense it somehow.",
+          "fr": "Mon pouvoir aurait-il tant diminué ? Non,\nje peux encore le sentir..."
+        },
+        {
+          "id": 1,
+          "en": "What could this mean?",
+          "fr": "Qu'est-ce que cela signifie ?"
+        },
+        {
+          "id": 2,
+          "en": "Goddess of harmony. \nI see you have awoken.",
+          "fr": "Déesse de l'harmonie.\nJe vois que tu t'es réveillée."
+        },
+        {
+          "id": 3,
+          "en": "And you are?",
+          "fr": "Qui es-tu ?"
+        },
+        {
+          "id": 4,
+          "en": "I am an ally of Chaos.",
+          "fr": "Je suis un allié de Chaos."
+        },
+        {
+          "id": 5,
+          "en": "However, I have come bearing you \na message, and nothing more.",
+          "fr": "Cela dit, je suis porteur d'un message\nqui t'est destiné. Rien de plus."
+        },
+        {
+          "id": 6,
+          "en": "A message?",
+          "fr": "Un message ?"
+        },
+        {
+          "id": 7,
+          "en": "Very well. Let us hear your words.",
+          "fr": "Très bien. Je suis tout ouïe."
+        },
+        {
+          "id": 8,
+          "en": "You do not doubt my intentions?",
+          "fr": "Tu ne questionnes pas mes intentions ?"
+        },
+        {
+          "id": 9,
+          "en": "My warriors have yet to rise from their slumber.",
+          "fr": "Mes guerriers ne sont pas encore\nsortis de leur sommeil."
+        },
+        {
+          "id": 10,
+          "en": "The first blow in this new war \nhas not yet been struck.",
+          "fr": "Le premier coup de cette nouvelle\nguerre n'a pas encore été porté."
+        },
+        {
+          "id": 11,
+          "en": "You have been deliberate \nin the timing of your arrival.",
+          "fr": "Tu as bien calculé\nl'heure de ton arrivée."
+        },
+        {
+          "id": 12,
+          "en": "I assume that before my chosen awake, \nand the battle begins,",
+          "fr": "Je suppose qu'avant que mes élus ne se\nréveillent et que le combat ne commence..."
+        },
+        {
+          "id": 13,
+          "en": "there is something you feel that I should know.",
+          "fr": "il y a quelque chose que tu aimerais que je sache."
+        },
+        {
+          "id": 14,
+          "en": "In the previous battle, you fell \nbefore your minions were defeated.",
+          "fr": "Lors du précédent combat, tu es tombée avant\nque tes sous-fifres ne soient vaincus."
+        },
+        {
+          "id": 15,
+          "en": "By the rules of this conflict, the heroes of harmony \nshould have been destroyed along with you.",
+          "fr": "D'après les règles du conflit, les héros\nde l'harmonie auraient dû périr avec toi."
+        },
+        {
+          "id": 16,
+          "en": "However, they remained upon this world, \nand received purification.",
+          "fr": "Cependant, ils n'ont pas quitté ce monde\net ont été purifiés."
+        },
+        {
+          "id": 17,
+          "en": "They did?",
+          "fr": "Vraiment ?"
+        },
+        {
+          "id": 18,
+          "en": "With the divine energy that maintains this realm.",
+          "fr": "Grâce à l'énergie divine qui maintient ce royaume."
+        },
+        {
+          "id": 19,
+          "en": "Ah... This explains much―\nwhy I feel so weakened.",
+          "fr": "Ah... Cela explique...\npourquoi je me sens si faible."
+        },
+        {
+          "id": 20,
+          "en": "You are weakened, and the reason why is that \nyour minions yet bear the power you surrendered.",
+          "fr": "Tu es affaiblie, car tes sous-fifres portent\nencore le pouvoir que tu leur as cédé."
+        },
+        {
+          "id": 21,
+          "en": "Yes. I sense it. I feel my energy burning \nbrightly within them, as well as its purpose.",
+          "fr": "Oui. Je le sens. Je sens mon énergie brûlant\nnettement en eux, ainsi que son dessein."
+        },
+        {
+          "id": 22,
+          "en": "However, have you considered the consequences",
+          "fr": "Cela dit, en as-tu considéré les conséquences..."
+        },
+        {
+          "id": 23,
+          "en": "I choose my path, knowing what may come. \nKnowing what the future may hold, and what's at stake.",
+          "fr": "Je choisis ma voie, en connaissance de cause.\nSachant ce que l'avenir réserve et ce qui est en jeu."
+        },
+        {
+          "id": 24,
+          "en": "If you have indeed embarked willingly upon this course, \nthen I shall depart―there is nothing left for me to say.",
+          "fr": "Si tu t'es engagée dans cette voie de ton plein gré,\nalors je me retire. Je n'ai rien d'autre à ajouter."
+        },
+        {
+          "id": 25,
+          "en": "The depth of your resolve is...\nadmirable.",
+          "fr": "Ta détermination est...\nadmirable."
+        },
+        {
+          "id": 26,
+          "en": "My resolve...\nIf only I had discovered it so much sooner.",
+          "fr": "Ma détermination... \nSi seulement j'avais réagi plus tôt..."
+        },
+        {
+          "id": 27,
+          "en": "You dismiss us as mere pawns in this conflict. \nYet you yourself struggle; fret over your plans.",
+          "fr": "Tu me considères comme un vulgaire pion. Mais tu as,\ntoi aussi des difficultés ; tu t'inquiètes pour ton plan."
+        },
+        {
+          "id": 28,
+          "en": "We are amused.",
+          "fr": "Cela me fait sourire."
+        },
+        {
+          "id": 29,
+          "en": "I am not fool enough to surrender my will \nto some nebulous deity.",
+          "fr": "Je ne suis pas assez stupide pour me\nsoumettre à quelque nébuleuse divinité !"
+        },
+        {
+          "id": 30,
+          "en": "That and nothing more.",
+          "fr": "Je ne ferai rien de plus."
+        },
+        {
+          "id": 31,
+          "en": "Perhaps bowing our heads and accepting our fate, \nas our opponents have done, is by far the wiser course.",
+          "fr": "Peut-être que s'incliner et accepter son destin, comme\nnos ennemis l'ont fait, est de loin l'attitude la plus sage."
+        },
+        {
+          "id": 32,
+          "en": "How you choose to embrace your fate \nis none of my concern.",
+          "fr": "La façon dont tu appréhendes\nton destin ne me regarde pas."
+        },
+        {
+          "id": 33,
+          "en": "Unless you choose to interfere.",
+          "fr": "À moins que tu ne choisisses d'interférer."
+        },
+        {
+          "id": 34,
+          "en": "With your \"time magic\"?",
+          "fr": "Avec ta « magie temporelle » ?"
+        },
+        {
+          "id": 35,
+          "en": "And what do you hope to accomplish \nwith this power of yours?",
+          "fr": "Et qu'espères-tu accomplir avec\nce pouvoir que tu détiens ?"
+        },
+        {
+          "id": 36,
+          "en": "Time compression.",
+          "fr": "Une compression temporelle."
+        },
+        {
+          "id": 37,
+          "en": "I shall freeze the hands of time on this petty squabble, \nand extinguish all other lives in this world but my own.",
+          "fr": "Je vais geler les aiguilles du temps sur cette vile rixe\net éteindre toutes les vies de ce monde, sauf la mienne."
+        },
+        {
+          "id": 38,
+          "en": "That is what I plan to do with this \"power of mine.\"\nDo you believe me, I wonder?",
+          "fr": "C'est ce que je prévois de faire avec ce « pouvoir que\nje détiens ». Tu me crois ? Je me le demande."
+        },
+        {
+          "id": 39,
+          "en": "Believe you? Perhaps we do.",
+          "fr": "Si je te crois ? Peut-être."
+        },
+        {
+          "id": 40,
+          "en": "But for the Void, time and divine will \nare of no consequence.",
+          "fr": "Mais quant au Void, le temps et la\nvolonté divine n'ont aucun impact."
+        },
+        {
+          "id": 41,
+          "en": "No matter your plans, \nthey mean less than nothing to us.",
+          "fr": "Peu importe tes plans. Ils n'ont\naucune signification pour moi."
+        },
+        {
+          "id": 42,
+          "en": "I do not doubt it. They will mean \nnothing for those that fade into oblivion.",
+          "fr": "Je n'en doute pas. Ils n'auront aucun sens\npour ceux qui tomberont dans l'oubli."
+        },
+        {
+          "id": 43,
+          "en": "However, this world? \nIt already creeps towards the edge of destruction.",
+          "fr": "Mais, et ce monde ? \nIl glisse déjà vers le bord de la destruction."
+        },
+        {
+          "id": 44,
+          "en": "Thank you. I didn't notice\nthe enemies behind me.",
+          "fr": "Merci. Je n'avais pas remarqué les\nennemis derrière moi."
+        },
+        {
+          "id": 45,
+          "en": "If you hadn't helped me, I―",
+          "fr": "Si tu ne m'avais pas aidée, je..."
+        },
+        {
+          "id": 46,
+          "en": "It was not I that aided you.\nI just lent a hand to him.",
+          "fr": "Je ne t'ai pas vraiment aidée.\nJe lui ai juste donné un coup de main."
+        },
+        {
+          "id": 47,
+          "en": "To...him?",
+          "fr": "À... lui ?"
+        },
+        {
+          "id": 48,
+          "en": "Yes.\nIt is he who you should thank.",
+          "fr": "Oui.\nC'est lui que tu devrais remercier."
+        },
+        {
+          "id": 49,
+          "en": "Wait. Thank you,\nfor protecting him.",
+          "fr": "Attends. Merci de\nl'avoir protégé."
+        },
+        {
+          "id": 50,
+          "en": "You should tell―",
+          "fr": "Tu devrais..."
+        },
+        {
+          "id": 51,
+          "en": "You should thank those that help you.\nYou just said so yourself.",
+          "fr": "Tu devrais remercier ceux qui t'aident.\nTu l'as dit toi-même."
+        },
+        {
+          "id": 52,
+          "en": "...",
+          "fr": "..."
+        },
+        {
+          "id": 53,
+          "en": "And when someone says \"thank you,\"\nyou should reply with \"you're welcome.\"",
+          "fr": "Et quand quelqu'un te dit « merci »,\ntu dois répondre « de rien »."
+        },
+        {
+          "id": 54,
+          "en": "Thank you for protecting both of us.",
+          "fr": "Merci de nous avoir protégés tous les deux."
+        },
+        {
+          "id": 55,
+          "en": "You're...welcome...",
+          "fr": "De... rien..."
+        },
+        {
+          "id": 56,
+          "en": "Say, why did you desire to\nprotect Terra?",
+          "fr": "Dis-moi, pourquoi voulais-tu\nprotéger Terra ?"
+        },
+        {
+          "id": 57,
+          "en": "Huh? It's because―",
+          "fr": "Euh ? Parce que..."
+        },
+        {
+          "id": 58,
+          "en": "She's been uneasy since we met,\nso I thought I needed to protect her.",
+          "fr": "Elle est anxieuse depuis notre rencontre, alors\nje me suis dit qu'il fallait que je la protège."
+        },
+        {
+          "id": 59,
+          "en": "So you've fallen for her, I see.",
+          "fr": "Donc tu as le béguin pour elle, je vois."
+        },
+        {
+          "id": 60,
+          "en": "Tha―that's not the reason!\nI have a more honorable reason...",
+          "fr": "Ce... ce n'est pas pour ça !\nJ'ai une raison bien plus honorable..."
+        },
+        {
+          "id": 61,
+          "en": "I mean, if I didn't, we couldn't\nobtain the crystals―",
+          "fr": "C'est-à-dire... Si je n'avais pas fait ça,\non ne pourrait pas obtenir les cristaux..."
+        },
+        {
+          "id": 62,
+          "en": "Then you should take action\nin accordance to the crystals.",
+          "fr": "Alors, tu dois continuer dans\ncette voie."
+        },
+        {
+          "id": 63,
+          "en": "Huh? What do you mean?",
+          "fr": "Hein ? Que veux-tu dire ?"
+        },
+        {
+          "id": 64,
+          "en": "Manikins are rampant in this area.\nYou should be by her side.",
+          "fr": "Les Simulacres abondent dans cette zone.\nTu devrais être à ses côtés."
+        },
+        {
+          "id": 65,
+          "en": "Ah!",
+          "fr": "Ah !"
+        },
+        {
+          "id": 66,
+          "en": "A true knight is defined by that which he protects.\nIf you've decided your calling, see it through.",
+          "fr": "Un véritable chevalier se définit par ce qu'il protège.\nSi tu as déjà fait ton choix, va jusqu'au bout !"
+        },
+        {
+          "id": 67,
+          "en": "Y-Yes, sir!",
+          "fr": "Oui, chef !"
+        },
+        {
+          "id": 68,
+          "en": "\"Defined by that which he protects\"...",
+          "fr": "« Il se définit par ce qu'il protège »..."
+        },
+        {
+          "id": 69,
+          "en": "We appear to be safe for the moment. \nLet's chance a short rest.",
+          "fr": "Cette zone semble sûre.\nProfitons-en pour nous reposer !"
+        },
+        {
+          "id": 70,
+          "en": "Hey, Cecil. I don't get it. \nHow does he stay so calm all the time?",
+          "fr": "Eh, Cecil. Je ne comprends pas. \nComment peut-il rester si calme tout le temps ?"
+        },
+        {
+          "id": 71,
+          "en": "Now that Cosmos is gone...",
+          "fr": "Maintenant que Cosmos est partie..."
+        },
+        {
+          "id": 72,
+          "en": "Now that we know the truth behind the crystals, \nI can barely keep from yelling in frustration.",
+          "fr": "Et maintenant que l'on connaît la vérité sur les cristaux,\nj'ai du mal à me retenir de crier ma frustration."
+        },
+        {
+          "id": 73,
+          "en": "Yes. I feel the same.",
+          "fr": "Oui. J'éprouve la même chose."
+        },
+        {
+          "id": 74,
+          "en": "Wasn't he always the one \ngiving encouragement?",
+          "fr": "C'est pourtant lui qui\nencourageait toujours les autres !"
+        },
+        {
+          "id": 75,
+          "en": "\"We have to end this conflict.\"",
+          "fr": "« Nous devons mettre fin à ce conflit. »"
+        },
+        {
+          "id": 76,
+          "en": "\"We have to do this for Cosmos.\"\n\"We have to keep pushing onwards.\"",
+          "fr": "« Nous devons faire cela pour Cosmos.\nNous devons continuer à aller de l'avant. »"
+        },
+        {
+          "id": 77,
+          "en": "You heard him, right, Cecil? \nSo how...?",
+          "fr": "Tu l'as entendu, hein, Cecil ?\nAlors comment... ?"
+        },
+        {
+          "id": 78,
+          "en": "Now that she's gone, how can he stay so calm?",
+          "fr": "Maintenant qu'elle est partie, comment peut-il\nrester aussi calme ?"
+        },
+        {
+          "id": 79,
+          "en": "Does he feel nothing? Nothing at all?",
+          "fr": "Il ne ressent donc rien ? Rien du tout ?"
+        },
+        {
+          "id": 80,
+          "en": "I doubt he feels nothing.",
+          "fr": "Je doute qu'il ne ressente rien."
+        },
+        {
+          "id": 81,
+          "en": "I'm sure he's just as sad as us. \nJust as angry.",
+          "fr": "Je suis sûr qu'il est aussi triste que nous.\nEt tout aussi en colère."
+        },
+        {
+          "id": 82,
+          "en": "For now, he can't surrender to his emotions.",
+          "fr": "Pour le moment, il ne peut se laisser envahir\npar ses émotions."
+        },
+        {
+          "id": 83,
+          "en": "There is still so much for him to protect.",
+          "fr": "Il a encore tant à protéger."
+        },
+        {
+          "id": 84,
+          "en": "So much to protect? But Cosmos is...",
+          "fr": "Tant à protéger ? Mais Cosmos est..."
+        },
+        {
+          "id": 85,
+          "en": "The crystals hold the power \nCosmos entrusted to us all.",
+          "fr": "Les cristaux détiennent le pouvoir \nque Cosmos nous a confié à tous."
+        },
+        {
+          "id": 86,
+          "en": "And so, by keeping his companions safe, \nhe protects that which Cosmos desired as well.",
+          "fr": "Ainsi, en assurant la sécurité de ses compagnons,\nil protège également ce que Cosmos souhaitait."
+        },
+        {
+          "id": 88,
+          "en": "A knight is made by that which he protects. \nRemember?",
+          "fr": "Un chevalier se définit par ce qu'il protège.\nTu te souviens ?"
+        },
+        {
+          "id": 89,
+          "en": "Cecil...",
+          "fr": "Cecil..."
+        },
+        {
+          "id": 90,
+          "en": "I swear, I'll keep Terra safe. I'll watch out for everyone...\nas well as for myself.",
+          "fr": "Je jure que je protégerai Terra. Je ferai attention à\ntout le monde, moi y compris."
+        },
+        {
+          "id": 91,
+          "en": "Yes. You'll do just fine.",
+          "fr": "Oui. Tu t'en sortiras comme un chef."
+        },
+        {
+          "id": 92,
+          "en": "Hey, you okay?",
+          "fr": "Eh, tu vas bien ?"
+        },
+        {
+          "id": 93,
+          "en": "Yes, and you?",
+          "fr": "Oui et toi ?"
+        },
+        {
+          "id": 94,
+          "en": "Of course! You wanna head back? \nOr should we stay here a bit longer?",
+          "fr": "Bien sûr ! Tu veux rentrer ou bien\nrester ici un peu plus longtemps ?"
+        },
+        {
+          "id": 95,
+          "en": "Stay here? For what?",
+          "fr": "Rester ici ? Pour quoi faire ?"
+        },
+        {
+          "id": 96,
+          "en": "Well, you know, \nI thought you liked this place.",
+          "fr": "Eh bien, je pensais\nque tu aimais cet endroit."
+        },
+        {
+          "id": 97,
+          "en": "Why is that?",
+          "fr": "Pourquoi ?"
+        },
+        {
+          "id": 98,
+          "en": "I've seen you here. \nStaring up at the sky.",
+          "fr": "Je t'ai vu ici admirant le ciel."
+        },
+        {
+          "id": 99,
+          "en": "I suppose...",
+          "fr": "C'est possible..."
+        },
+        {
+          "id": 100,
+          "en": "So, is this spot, like, special or\nsomething?",
+          "fr": "Alors, cet endroit est spécial pour toi, non ?"
+        },
+        {
+          "id": 101,
+          "en": "I... Let us be going. Time is precious.",
+          "fr": "Je...\nAllons-y ! Chaque minute compte !"
+        },
+        {
+          "id": 102,
+          "en": "Wait. One more thing.",
+          "fr": "Attends ! Encore une chose."
+        },
+        {
+          "id": 103,
+          "en": "Yes?",
+          "fr": "Oui ?"
+        },
+        {
+          "id": 104,
+          "en": "Your name. \nYou still haven't remembered what it is?",
+          "fr": "Ton nom.\nTu ne t'en es toujours pas souvenu ?"
+        },
+        {
+          "id": 105,
+          "en": "No...",
+          "fr": "Non..."
+        },
+        {
+          "id": 106,
+          "en": "Well, then. How about this for an idea? \nWe get everyone to come up with a new name together!",
+          "fr": "Eh bien, que dis-tu de ça ? On demande à tout le\nmonde de se concerter pour trouver un nom !"
+        },
+        {
+          "id": 107,
+          "en": "For me?",
+          "fr": "Un nom pour moi ?"
+        },
+        {
+          "id": 108,
+          "en": "No, for me.\nOf course for you!",
+          "fr": "Mais oui, pas pour moi.\nÉvidemment pour toi !"
+        },
+        {
+          "id": 109,
+          "en": "You are kind, but...I must refuse.",
+          "fr": "C'est gentil, mais je dois refuser."
+        },
+        {
+          "id": 110,
+          "en": "Huh? Why's that?",
+          "fr": "Hein ? Pourquoi ?"
+        },
+        {
+          "id": 111,
+          "en": "My past is but a blank page.",
+          "fr": "Mon passé n'est qu'une page blanche."
+        },
+        {
+          "id": 112,
+          "en": "No memories. No name.",
+          "fr": "Pas de souvenirs. Pas de nom."
+        },
+        {
+          "id": 113,
+          "en": "I cannot recall even the slightest detail.",
+          "fr": "Je ne peux me rappeler même le\nplus petit détail."
+        },
+        {
+          "id": 114,
+          "en": "Still, there are the faintest traces...\nlike writing carefully erased.",
+          "fr": "Cependant, il y a des traces à peine visibles...\nComme des mots soigneusement effacés."
+        },
+        {
+          "id": 115,
+          "en": "Hm? What could it be?",
+          "fr": "Hum ? Qu'est-ce que ça pourrait être ?"
+        },
+        {
+          "id": 116,
+          "en": "Hmm. I have a theory―\nthis feeling is the last remnant of my lost memories.",
+          "fr": "Mmm. J'ai une théorie... Ce sentiment est l'ultime\nréminiscence de mes souvenirs perdus."
+        },
+        {
+          "id": 117,
+          "en": "Even if it is closed to me, its existence proves \nthat I once had a past. Or so I believe.",
+          "fr": "Même si je n'y ai pas accès, son existence même\ndémontre que j'ai un passé. Enfin, c'est ce que je crois."
+        },
+        {
+          "id": 118,
+          "en": "Someone once called me by name.\n I'm certain of it.",
+          "fr": "Avant, quelqu'un m'a appelé par mon nom.\nJ'en suis certain."
+        },
+        {
+          "id": 119,
+          "en": "And I do not wish to...\nobscure that memory.",
+          "fr": "Et je ne veux pas...\nembrouiller ce souvenir."
+        },
+        {
+          "id": 120,
+          "en": "I get it. You don't want that feeling \nto get buried under a new identity.",
+          "fr": "Je comprends. Tu ne veux pas que ce sentiment\nsoit enterré sous une nouvelle identité."
+        },
+        {
+          "id": 121,
+          "en": "Shall we?",
+          "fr": "On y va ?"
+        },
+        {
+          "id": 122,
+          "en": "Enough already. Those damn puppets, there's just \ntoo many of 'em. Wish they'd let up for a bit.",
+          "fr": "Ça suffit ! Fichus pantins, il y en a beaucoup\ntrop ! Si seulement ils se calmaient un peu !"
+        },
+        {
+          "id": 123,
+          "en": "The manikins you mean?",
+          "fr": "Les Simulacres, tu veux dire ?"
+        },
+        {
+          "id": 124,
+          "en": "Yeah. If they're gonna go around using my form,\nthey can at least show some of my restraint.",
+          "fr": "Ouais. S'ils vont se balader en utilisant mon apparence,\nils pourraient au moins faire preuve de ma modération."
+        },
+        {
+          "id": 125,
+          "en": "What if we're like them?",
+          "fr": "Et si on était comme eux ?"
+        },
+        {
+          "id": 126,
+          "en": "Huh?",
+          "fr": "Hein ?"
+        },
+        {
+          "id": 127,
+          "en": "What if they're not imitations of us? What if there were \nnothing but manikins from the very start...",
+          "fr": "Et s'ils n'étaient pas nos imitations ? Et s'il n'y\navait que des Simulacres depuis le départ... ?"
+        },
+        {
+          "id": 128,
+          "en": "And then later, we were just chosen at random \nand then made into what we are now?",
+          "fr": "Et qu'ensuite, nous avions été choisis au hasard\net transformés en ce que nous sommes aujourd'hui ?"
+        },
+        {
+          "id": 129,
+          "en": "What if we were?",
+          "fr": "Et alors ?"
+        },
+        {
+          "id": 130,
+          "en": "The thought doesn't bother you?",
+          "fr": "Cette pensée ne te tourmente pas ?"
+        },
+        {
+          "id": 131,
+          "en": "It's just not that big a deal really.",
+          "fr": "Ce n'est pas si important."
+        },
+        {
+          "id": 132,
+          "en": "How we were born into the world doesn't matter; \nit's what we do with ourselves afterwards that counts.",
+          "fr": "Peu importe comment nous sommes arrivés ici ;\nc'est ce que nous faisons ensuite qui compte."
+        },
+        {
+          "id": 133,
+          "en": "You might be right but...",
+          "fr": "Tu as peut-être raison, mais..."
+        },
+        {
+          "id": 134,
+          "en": "But, just suppose that we were born into this world.",
+          "fr": "Mais, imagine que nous sommes nés dans ce monde."
+        },
+        {
+          "id": 135,
+          "en": "All the memories we thought were ours, \nthey'd be nothing but lies. How can you―",
+          "fr": "Alors, tous les souvenirs que nous croyions nôtres\nne seraient que des mensonges. Comment peux-tu... ?"
+        },
+        {
+          "id": 136,
+          "en": "\"What if?\" \"Just suppose.\" \nYou'll never find any answers that way.",
+          "fr": "« Et si », « Imagine ». Avec des « si » et\ndes « imagine », on peut refaire le monde."
+        },
+        {
+          "id": 137,
+          "en": "That's why Cosmos gave us these.",
+          "fr": "Pense à pourquoi Cosmos nous a donné ceci."
+        },
+        {
+          "id": 138,
+          "en": "The crystals...",
+          "fr": "Les cristaux."
+        },
+        {
+          "id": 139,
+          "en": "We go take down Chaos. After that, \nwho knows what's gonna happen?",
+          "fr": "Nous allons vaincre Chaos et après ça,\nqui sait ce qu'il va advenir."
+        },
+        {
+          "id": 140,
+          "en": "Me? I'll worry about it once we get there.",
+          "fr": "Moi, je m'en soucierai une fois que l'on sera\nlà-bas."
+        },
+        {
+          "id": 141,
+          "en": "Hey, lighten up, will ya? \nYou don't want to upset your big sister do you?",
+          "fr": "Eh, détends-toi ! Tu ne veux pas donner\ndu souci à ta grande sœur, quand même ?"
+        },
+        {
+          "id": 142,
+          "en": "My big sister?",
+          "fr": "Ma grande sœur ?"
+        },
+        {
+          "id": 143,
+          "en": "Terra's gotta look out for you like you're her...\nannoying little brother.",
+          "fr": "Terra doit faire attention à toi comme si tu\nétais son embêtant petit frère."
+        },
+        {
+          "id": 144,
+          "en": "H-hey!",
+          "fr": "Hé !"
+        },
+        {
+          "id": 145,
+          "en": "Hah, that got ya going.",
+          "fr": "Ah enfin !"
+        },
+        {
+          "id": 146,
+          "en": "I knew you had some spirit left. \nCan't have the kids mopin' around all day. No sir.",
+          "fr": "Je savais qu'il te restait de l'humour. Hors de question\nde laisser les gamins se morfondre toute la journée !"
+        },
+        {
+          "id": 147,
+          "en": "You... You're still just a kid yourself!",
+          "fr": "Toi... Tu es toi-même encore un gamin !"
+        },
+        {
+          "id": 148,
+          "en": "Doesn't this war have you fighting against \nyour brother, Cecil? How do you cope with that?",
+          "fr": "Cette guerre ne t'oblige-t-elle pas à affronter ton\nfrère, Cecil ? Comment supportes-tu ça ?"
+        },
+        {
+          "id": 149,
+          "en": "Not very well, I'm afraid.",
+          "fr": "Pas très bien, je dois dire."
+        },
+        {
+          "id": 150,
+          "en": "I realize that this is a battle we must fight.\nBut I do not eagerly join the fray.",
+          "fr": "Je sais que c'est un combat que nous devons mener.\nMais je n'ai guère hâte de me joindre à la mêlée."
+        },
+        {
+          "id": 151,
+          "en": "I understand. I hope it all ends soon.",
+          "fr": "Je comprends. J'espère que tout sera bientôt fini."
+        },
+        {
+          "id": 152,
+          "en": "Once the battle's over,",
+          "fr": "Une fois que le combat sera terminé..."
+        },
+        {
+          "id": 153,
+          "en": "you won't have to fight your brother anymore, \nand you can go home together.",
+          "fr": "Tu n'auras plus à affronter ton frère et vous\npourrez rentrer ensemble chez vous."
+        },
+        {
+          "id": 154,
+          "en": "What's wrong?",
+          "fr": "Qu'est-ce qui ne va pas ?"
+        },
+        {
+          "id": 155,
+          "en": "Once the battle's over, \neveyone will go their separate ways.",
+          "fr": "Une fois que le combat sera terminé,\ntout le monde partira de son côté."
+        },
+        {
+          "id": 156,
+          "en": "And that means, \nwe'll never see each other again...",
+          "fr": "Et cela veut dire que jamais\nnous ne nous reverrons..."
+        },
+        {
+          "id": 157,
+          "en": "Terra...",
+          "fr": "Terra..."
+        },
+        {
+          "id": 158,
+          "en": "When I go back to my homeworld, I'll...\nI'll probably have to go straight back to fighting again.",
+          "fr": "Quand je serai rentrée dans mon monde, je... je devrai\nprobablement me remettre à combattre directement."
+        },
+        {
+          "id": 159,
+          "en": "The only type of memories that come back to me \nare images of war and death.",
+          "fr": "Les seuls souvenirs qui me reviennent\nsont des images de guerre et de mort."
+        },
+        {
+          "id": 160,
+          "en": "I wonder. Did I ever have friends like you before?",
+          "fr": "Je me demande...\nAvais-je des amis comme vous avant ?"
+        },
+        {
+          "id": 161,
+          "en": "Even if you must take up arms once more; \neven if there are none to welcome you;",
+          "fr": "Même si tu dois prendre les armes une fois de plus,\nmême s'il n'y a personne pour t'accueillir..."
+        },
+        {
+          "id": 162,
+          "en": "it is no different from how \nwe all began our journey here.",
+          "fr": "Ça ne sera pas si différent du début de \nnotre aventure ici."
+        },
+        {
+          "id": 163,
+          "en": "We were all strangers. \nWe had no way of knowing who we could trust.",
+          "fr": "Nous étions tous des étrangers. Nous n'avions aucun\nmoyen de savoir à qui nous pourrions faire confiance."
+        },
+        {
+          "id": 164,
+          "en": "At first, we were alone. But now we have allies―\nthose who greet us with open arms.",
+          "fr": "Au départ, nous étions seuls. Mais à présent, nous\navons des alliés qui nous accueillent à bras ouverts."
+        },
+        {
+          "id": 165,
+          "en": "True.",
+          "fr": "C'est vrai."
+        },
+        {
+          "id": 166,
+          "en": "Believe me, Terra. \nWe will prevail in this conflict.",
+          "fr": "Crois-moi, Terra !\nNous remporterons la victoire."
+        },
+        {
+          "id": 167,
+          "en": "And once we do, and you return to your own world, \nthings will go just as well for you there.",
+          "fr": "Une fois que nous aurons vaincu et que tu seras\nrentrée, tout ira très bien pour toi là-bas."
+        },
+        {
+          "id": 168,
+          "en": "Oh. I never thought of it that way before.",
+          "fr": "Oh. Je n'avais jamais vu les choses sous cet angle."
+        },
+        {
+          "id": 169,
+          "en": "It...hurts...",
+          "fr": "Ça... fait mal..."
+        },
+        {
+          "id": 170,
+          "en": "Watch out!",
+          "fr": "Attention !"
+        },
+        {
+          "id": 171,
+          "en": "Aaah!",
+          "fr": "Aaah !"
+        },
+        {
+          "id": 172,
+          "en": "You alright?",
+          "fr": "Tu vas bien ?"
+        },
+        {
+          "id": 173,
+          "en": "There's a horde of manikins here.\nIt's dangerous wandering around alone.",
+          "fr": "Ça grouille de Simulacres par ici.\nC'est dangereux de rester seule."
+        },
+        {
+          "id": 174,
+          "en": "You saved me...but, why?",
+          "fr": "Tu m'as sauvée... Mais, pourquoi ?"
+        },
+        {
+          "id": 175,
+          "en": "You don't like to fight, right?\nHow are you now? Are you okay?",
+          "fr": "Tu n'aimes pas combattre, n'est-ce pas ? Comment\nvas-tu maintenant ? Tu te sens bien ?"
+        },
+        {
+          "id": 176,
+          "en": "I'm fine now.\nThank you.",
+          "fr": "Oui, je vais bien.\nMerci."
+        },
+        {
+          "id": 177,
+          "en": "Are you going off...alone?",
+          "fr": "Tu t'en vas... seule ?"
+        },
+        {
+          "id": 178,
+          "en": "Yes.",
+          "fr": "Oui."
+        },
+        {
+          "id": 179,
+          "en": "That's fine...but―\ncan you protect yourself?",
+          "fr": "Très bien... Mais est-ce que...\ntu sauras t'en sortir ?"
+        },
+        {
+          "id": 180,
+          "en": "I can fight if I have to.\nI think...",
+          "fr": "Je peux me battre si je le dois.\nEnfin, je crois..."
+        },
+        {
+          "id": 181,
+          "en": "You really don't want\nto fight, do you?",
+          "fr": "Tu ne veux vraiment pas te battre,\nn'est-ce pas ?"
+        },
+        {
+          "id": 182,
+          "en": "It's not that... It's just...\nNever mind. Thank you for thinking about me.",
+          "fr": "Ce n'est pas ça... C'est juste que...\nCe n'est rien. Merci d'avoir pensé à moi."
+        },
+        {
+          "id": 183,
+          "en": "Say, why don't we travel together?",
+          "fr": "Et si nous voyagions ensemble ?"
+        },
+        {
+          "id": 184,
+          "en": "Together?",
+          "fr": "Ensemble ?"
+        },
+        {
+          "id": 185,
+          "en": "I think you're still afraid to fight.\nIf that's the case, you shouldn't push yourself.",
+          "fr": "Je pense que tu as encore peur de te battre.\nSi c'est le cas, tu ne devrais pas te forcer."
+        },
+        {
+          "id": 186,
+          "en": "I'll protect you until you're ready.\nIt'll give you time to get the hang of things.",
+          "fr": "Je te protégerai jusqu'à ce que tu sois prête.\nTu auras le temps de prendre le coup de main."
+        },
+        {
+          "id": 187,
+          "en": "But if we go together,\nI'll just be a burden.",
+          "fr": "Mais si nous partons ensemble,\nje serai un fardeau pour toi."
+        },
+        {
+          "id": 188,
+          "en": "Don't sweat it!\nI'm pretty experienced, you know.",
+          "fr": "Ne t'inquiète pas !\nJ'ai beaucoup d'expérience, tu sais."
+        },
+        {
+          "id": 189,
+          "en": "You just lay low somewhere safe and\nwait for me once a battle starts.",
+          "fr": "Quand un combat commence, fais-toi oublier\ndans un coin sûr et attends-moi !"
+        },
+        {
+          "id": 190,
+          "en": "Lay low...\nWait...",
+          "fr": "Me faire oublier...\nAttends !"
+        },
+        {
+          "id": 191,
+          "en": "What's the matter?",
+          "fr": "Il y a un problème ?"
+        },
+        {
+          "id": 192,
+          "en": "Ah...it's nothing.",
+          "fr": "Ah... Ce n'est rien."
+        },
+        {
+          "id": 193,
+          "en": "Then let's go.",
+          "fr": "Alors, allons-y !"
+        },
+        {
+          "id": 194,
+          "en": "Bartz?",
+          "fr": "Bartz ?"
+        },
+        {
+          "id": 195,
+          "en": "Hm?",
+          "fr": "Mmm ?"
+        },
+        {
+          "id": 196,
+          "en": "I was just curious. \nWhat do you remember about your homeworld?",
+          "fr": "Je me demandais... De quoi te souviens-tu\nsur ton monde d'origine ?"
+        },
+        {
+          "id": 197,
+          "en": "My homeworld? Hmmm... \nI barely remember anything.",
+          "fr": "Mon monde d'origine ? Mmm...\nJe ne me souviens de presque rien."
+        },
+        {
+          "id": 198,
+          "en": "Really, so...\nall you have from there is that nasty feather?",
+          "fr": "Vraiment, alors... Tout ce que tu as\nde là-bas, c'est cette vilaine plume ?"
+        },
+        {
+          "id": 199,
+          "en": "You guys don't hold back, do ya?",
+          "fr": "Vous faites pas dans la dentelle,\nvous autres, hein ?"
+        },
+        {
+          "id": 200,
+          "en": "But yeah, the feather is the only thing \nI have memories about.",
+          "fr": "Mais oui, cette plume est la seule chose\ndont je me souvienne."
+        },
+        {
+          "id": 201,
+          "en": "Uh, doesn't that bug you?",
+          "fr": "Et ça ne te dérange pas ?"
+        },
+        {
+          "id": 202,
+          "en": "Uh, whaddya mean?",
+          "fr": "Hein ? Comment ça ?"
+        },
+        {
+          "id": 203,
+          "en": "I mean, I remember stuff about my old man, \nbut almost everything else is a blur.",
+          "fr": "Eh bien, j'ai quelques souvenirs de mon\npère, mais tout le reste est très flou."
+        },
+        {
+          "id": 204,
+          "en": "There might be more important things I've forgotten, \nand it really bugs me.",
+          "fr": "Il y a peut-être des choses importantes que\nj'ai oubliées et ça m'énerve vraiment."
+        },
+        {
+          "id": 205,
+          "en": "Well, I just―",
+          "fr": "Eh bien, je..."
+        },
+        {
+          "id": 206,
+          "en": "hello, we got company!",
+          "fr": "Salut, on a de la compagnie !"
+        },
+        {
+          "id": 211,
+          "en": "Hey Bartz. What were you gonna say?\nBefore the battle I mean.",
+          "fr": "Eh, Bartz. Qu'allais-tu dire ?\nAvant le combat, je veux dire."
+        },
+        {
+          "id": 212,
+          "en": "Oh, it's no big deal, it's just...",
+          "fr": "Oh, rien de très intéressant.\nC'est juste que..."
+        },
+        {
+          "id": 213,
+          "en": "someone once told me that there's no point \nworrying over something you can't control.",
+          "fr": "Quelqu'un m'a dit un jour que ça ne sert à rien de\ns'inquiéter pour ce que l'on ne peut contrôler."
+        },
+        {
+          "id": 214,
+          "en": "This was a person...\nnot a bird, right?",
+          "fr": "C'est une personne qui t'a dit ça...\npas un oiseau, hein ?"
+        },
+        {
+          "id": 215,
+          "en": "Uh-huh.",
+          "fr": "Oui."
+        },
+        {
+          "id": 216,
+          "en": "Had memory loss like I do now, \nbut was still always cheerful, and a really good friend.",
+          "fr": "Quelqu'un qui souffrait d'amnésie comme moi \naujourd'hui, mais toujours de bonne humeur et loyal."
+        },
+        {
+          "id": 217,
+          "en": "Ohhh...",
+          "fr": "Oooh..."
+        },
+        {
+          "id": 218,
+          "en": "You know, I think that's where I get \na lot of my encouragement.",
+          "fr": "Tu sais, je crois que c'est ce qui me\ndonne tant de courage !"
+        },
+        {
+          "id": 219,
+          "en": "So, even though I can't remember the face, \nI can still try to live by the memory.",
+          "fr": "Donc, même si je ne me souviens pas de son visage,\nj'essaie de faire vivre son souvenir."
+        },
+        {
+          "id": 220,
+          "en": "Wow, Bartz, sounds like \nthat someone was pretty special!",
+          "fr": "Ouah, Bartz, on dirait que c'était\nquelqu'un de très spécial !"
+        },
+        {
+          "id": 221,
+          "en": "You think?",
+          "fr": "Tu crois ?"
+        },
+        {
+          "id": 222,
+          "en": "Then I guess I'll probably remember more eventually. \nNow what was that guy's name...?",
+          "fr": "Bon, je pense que je finirai par me rappeler plus\nde choses. Et quel était le nom de ce gars, déjà ?"
+        },
+        {
+          "id": 223,
+          "en": "Huh? That \"guy\"? \nDon't you mean \"girl\"?",
+          "fr": "Hein ? Ce « gars » ?\nTu ne voulais pas plutôt dire cette « fille » ?"
+        },
+        {
+          "id": 224,
+          "en": "Nope. Old guy.",
+          "fr": "Non. Un vieux gars."
+        },
+        {
+          "id": 225,
+          "en": "First it's birds, and now grandpas. \nBartz, you...",
+          "fr": "D'abord les oiseaux et maintenant, les papis.\nBartz, tu..."
+        },
+        {
+          "id": 226,
+          "en": "What? I what?",
+          "fr": "Quoi ? Je quoi ?"
+        },
+        {
+          "id": 227,
+          "en": "Nothing. Forget it.",
+          "fr": "Non rien. Oublie ça !"
+        },
+        {
+          "id": 228,
+          "en": "And as such, it almost makes me believe \nthere was nothing there to begin with.",
+          "fr": "Et du coup, j'en viens à penser qu'il\nn'y avait rien pour commencer."
+        },
+        {
+          "id": 229,
+          "en": "You unleashed your power―\nset it free for the sake of your chosen.",
+          "fr": "Tu as déclenché ton pouvoir...\nTu l'as libéré pour sauver tes élus."
+        },
+        {
+          "id": 230,
+          "en": "should you again decide to share your \ndivine strength in this diminished state...",
+          "fr": "si tu décidais à nouveau de partager\nta force divine dans cet état... ?"
+        },
+        {
+          "id": 231,
+          "en": "When I get back, will there be anyone... \nto welcome me home?",
+          "fr": "Quand je serai de retour, y aura-t-il\nquelqu'un... pour m'accueillir ?"
+        }
+      ]
+    }
+  ]
+}

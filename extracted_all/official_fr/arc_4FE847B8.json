@@ -1,0 +1,51 @@
+{
+  "type": "arc",
+  "hash": "4FE847B8",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Are you enjoying your solitude?",
+          "fr": "Tu aimes la solitude ?"
+        },
+        {
+          "id": 1,
+          "en": "What do you want?",
+          "fr": "Que veux-tu ?"
+        },
+        {
+          "id": 2,
+          "en": "Just came to get my bait for\nZidane-fishing.",
+          "fr": "Je suis juste venu chercher mes\nappâts pour la pêche au Djidane."
+        },
+        {
+          "id": 3,
+          "en": "And a reckless, lonesome traveler\nlike yourself is just what I needed.",
+          "fr": "Et un voyageur solitaire et téméraire comme\ntoi est pile ce dont j'ai besoin."
+        },
+        {
+          "id": 4,
+          "en": "Sorry, but I'm not interested.",
+          "fr": "Désolé, mais ça ne m'intéresse pas."
+        },
+        {
+          "id": 5,
+          "en": "Beg pardon?",
+          "fr": "Je te demande pardon ?"
+        },
+        {
+          "id": 6,
+          "en": "I see that Zidane has some\nworthless enemies.",
+          "fr": "Je constate que Djidane a des\nennemis plutôt minables."
+        },
+        {
+          "id": 7,
+          "en": "Bark while you can, boy.\nYou'll soon be yelping for mercy.",
+          "fr": "Médis tant que tu le peux, mon garçon.\nTu me supplieras bientôt de t'épargner."
+        }
+      ]
+    }
+  ]
+}

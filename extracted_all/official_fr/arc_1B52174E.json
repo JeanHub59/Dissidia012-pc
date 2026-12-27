@@ -1,0 +1,81 @@
+{
+  "type": "arc",
+  "hash": "1B52174E",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "You're still alive? You pathetic\ndregs can't even die properly.",
+          "fr": "Toujours en vie ? La vermine est tenace à\nce que je vois !"
+        },
+        {
+          "id": 1,
+          "en": "Kefka...",
+          "fr": "Kefka..."
+        },
+        {
+          "id": 2,
+          "en": "Oh, I know. You came here to be\ndestroyed by me, right?",
+          "fr": "Je sais, tu es venue ici pour que je\nte détruise, n'est-ce pas ?"
+        },
+        {
+          "id": 3,
+          "en": "Of course! After what you did to Cosmos,\nwho wouldn't wanna follow?",
+          "fr": "Après ce que vous avez fait à Cosmos, qui\nne serait pas tenté par l'aventure ?!"
+        },
+        {
+          "id": 4,
+          "en": "Tell me. What is it that you know?",
+          "fr": "Que sais-tu ?"
+        },
+        {
+          "id": 5,
+          "en": "You wanna hear?",
+          "fr": "Tu veux vraiment le savoir ?"
+        },
+        {
+          "id": 6,
+          "en": "Do you? In that case...",
+          "fr": "Vraiment ?\nEh bien..."
+        },
+        {
+          "id": 7,
+          "en": "I'm not telling!",
+          "fr": "Je ne vais pas te le dire !"
+        },
+        {
+          "id": 8,
+          "en": "Stop fooling around!",
+          "fr": "Arrête ces pitreries !"
+        },
+        {
+          "id": 9,
+          "en": "Sorry, ma'am.",
+          "fr": "Désolé, ma jolie."
+        },
+        {
+          "id": 10,
+          "en": "Come on. What does it matter anymore?",
+          "fr": "Allez. Qu'est-ce que ça peut faire ?"
+        },
+        {
+          "id": 11,
+          "en": "Destruction is the fate of all things.",
+          "fr": "Toute chose est amenée à être\ndétruite."
+        },
+        {
+          "id": 12,
+          "en": "Listen... Do you hear it?\nThose are fate's footsteps!",
+          "fr": "Écoute... Tu entends ? Ce sont les pas du\ndestin qui approche !"
+        },
+        {
+          "id": 13,
+          "en": "Beyond the chaos, the end draws near.",
+          "fr": "Au bout de la confusion, la fin est proche."
+        }
+      ]
+    }
+  ]
+}

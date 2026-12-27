@@ -1,0 +1,131 @@
+{
+  "type": "arc",
+  "hash": "52B76E90",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Bartz! Where've you been?",
+          "fr": "Bartz ! Où étais-tu passé ?"
+        },
+        {
+          "id": 1,
+          "en": "Zidane! Squall, you came too!",
+          "fr": "Djidane ! Et Squall, est-ce bien toi ?"
+        },
+        {
+          "id": 2,
+          "en": "You look alright.",
+          "fr": "Tu m'as l'air en forme."
+        },
+        {
+          "id": 3,
+          "en": "Yeah, I managed to get away from\na lot of mean-looking guys.",
+          "fr": "J'ai dû éviter plein de sales\ntypes en chemin, mais ça va."
+        },
+        {
+          "id": 4,
+          "en": "But, never mind that. Look at this!",
+          "fr": "Enfin, peu importe. Regarde-moi ça !"
+        },
+        {
+          "id": 5,
+          "en": "I nicked this crystal from them.\nLooks like I win!",
+          "fr": "Je leur ai chipé ce cristal.\nOn dirait que c'est moi qui ai gagné !"
+        },
+        {
+          "id": 6,
+          "en": "I don't believe it. And here I was,\nactually worried about you!",
+          "fr": "Je ne peux pas le croire. Moi qui\nm'inquiétais pour toi ! Fais voir..."
+        },
+        {
+          "id": 7,
+          "en": "Wait! Don't touch―",
+          "fr": "Attends ! Ne touche pas..."
+        },
+        {
+          "id": 8,
+          "en": "Zidane!?",
+          "fr": "Djidane ?!"
+        },
+        {
+          "id": 9,
+          "en": "Did you really think obtaining\nthe crystal would be that easy?",
+          "fr": "Tu croyais vraiment qu'obtenir le\ncristal serait aussi facile que ça ?"
+        },
+        {
+          "id": 10,
+          "en": "That was nothing but an imitation\nthat I created from the Void.",
+          "fr": "Ce n'est qu'une imitation que j'ai\ncréée à partir du Void."
+        },
+        {
+          "id": 11,
+          "en": "What?",
+          "fr": "Hein ?"
+        },
+        {
+          "id": 12,
+          "en": "You've played straight into Kuja's hands.",
+          "fr": "Tu t'es fait prendre au jeu de Kuja."
+        },
+        {
+          "id": 13,
+          "en": "Your apelike companion has been sent\nto Kuja―and soon to the Void.",
+          "fr": "Ton ami à l'allure simiesque a été\nenvoyé à Kuja... et bientôt au Void."
+        },
+        {
+          "id": 14,
+          "en": "So you only used me!?",
+          "fr": "Alors, tu m'as utilisé !"
+        },
+        {
+          "id": 15,
+          "en": "You think cheap tricks can defeat Zidane?",
+          "fr": "Tu penses pouvoir vaincre Djidane\navec tes tours à trois sous ?"
+        },
+        {
+          "id": 16,
+          "en": "Enough babbling!\nYou will be seeing him soon!",
+          "fr": "Assez bavardé !\nTu vas bientôt le retrouver !"
+        },
+        {
+          "id": 17,
+          "en": "Manikins, come forth and take them!",
+          "fr": "Simulacres, approchez et\nemparez-vous d'eux !"
+        },
+        {
+          "id": 18,
+          "en": "You ready?",
+          "fr": "Tu vas bien ?"
+        },
+        {
+          "id": 19,
+          "en": "Bartz!",
+          "fr": "Bartz !"
+        },
+        {
+          "id": 20,
+          "en": "Yeah.",
+          "fr": "Oui."
+        },
+        {
+          "id": 21,
+          "en": "We'd better regroup later.",
+          "fr": "Il vaut mieux que l'on se regroupe plus tard."
+        },
+        {
+          "id": 22,
+          "en": "Sure.",
+          "fr": "D'accord."
+        },
+        {
+          "id": 23,
+          "en": "It's no use running.",
+          "fr": "Ça ne sert à rien de fuir."
+        }
+      ]
+    }
+  ]
+}

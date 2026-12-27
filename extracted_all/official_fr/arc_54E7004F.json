@@ -1,0 +1,51 @@
+{
+  "type": "arc",
+  "hash": "54E7004F",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 10,
+          "en": "Grr... What is this...?",
+          "fr": "Grr... Que se passe-t-il ?"
+        },
+        {
+          "id": 11,
+          "en": "Rushing into me... Every single\nmemory in the world!",
+          "fr": "Ils me reviennent... Tous les\nsouvenirs du monde !"
+        },
+        {
+          "id": 12,
+          "en": "The never-ending cycle...of grief\n...infinite...discord...hatred...",
+          "fr": "Le cycle infini... de chagrin...\nla discorde... infinie... la haine..."
+        },
+        {
+          "id": 13,
+          "en": "...Graaaaaagh!!!",
+          "fr": "Aaaaaaaah !!!"
+        },
+        {
+          "id": 14,
+          "en": "Calm yourself... You have been granted\nunderstanding of the tale of the Great Will.",
+          "fr": "Calme-toi... Tu as reçu la connaissance\nde l'histoire de la Great Will."
+        },
+        {
+          "id": 15,
+          "en": "The tale ends with your victory.\nThe cycle ends. My burden ends.",
+          "fr": "Cette histoire se termine par ta victoire.\nLe cycle se termine. Mon fardeau prend fin."
+        },
+        {
+          "id": 16,
+          "en": "I shall lend you the glorious power\nof Shinryu, the wyrm that cleanses all.\nLet us crush Cosmos's remnants―",
+          "fr": "Je te prêterai le pouvoir de Shinryu, la guivre qui\npurifie tout. Écrasons les derniers élus de Cosmos..."
+        },
+        {
+          "id": 17,
+          "en": "―and bring this fantasy to its conclusion.",
+          "fr": "et mettons un terme à cette illusion !"
+        }
+      ]
+    }
+  ]
+}

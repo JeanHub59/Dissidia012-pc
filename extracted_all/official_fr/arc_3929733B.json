@@ -1,0 +1,96 @@
+{
+  "type": "arc",
+  "hash": "3929733B",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Well? Any clues on the crystal?",
+          "fr": "Alors ? Du nouveau sur le cristal ?"
+        },
+        {
+          "id": 1,
+          "en": "No, nothing...",
+          "fr": "Non, rien..."
+        },
+        {
+          "id": 2,
+          "en": "So these crystals can save the world, huh?",
+          "fr": "Ainsi, ces cristaux peuvent sauver\nle monde, c'est cela ?"
+        },
+        {
+          "id": 3,
+          "en": "I wonder how we're supposed to find them.",
+          "fr": "Je me demande ce qu'il faut\nfaire pour les trouver."
+        },
+        {
+          "id": 4,
+          "en": "We probably have to fight more.",
+          "fr": "Probablement, combattre encore plus."
+        },
+        {
+          "id": 5,
+          "en": "Just defeat every enemy we encounter―",
+          "fr": "Vaincre chaque ennemi rencontré..."
+        },
+        {
+          "id": 6,
+          "en": "Don't know if we should be running into\nbattle without knowing what's going on.",
+          "fr": "Je ne sais pas si nous faisons bien de nous\njeter dans le combat sans en savoir plus."
+        },
+        {
+          "id": 7,
+          "en": "After all, most people can't win every fight.",
+          "fr": "La plupart des gens ne peuvent\nremporter combat sur combat."
+        },
+        {
+          "id": 8,
+          "en": "I guess we gotta rest up sometime.",
+          "fr": "Il nous faut aussi du repos."
+        },
+        {
+          "id": 9,
+          "en": "There is some truth to that.",
+          "fr": "C'est vrai."
+        },
+        {
+          "id": 10,
+          "en": "It's good to have you with us, Cloud.\nYou've the sense to think things through.",
+          "fr": "C'est bien que tu nous accompagnes,\nCloud. Tu es plein de bon sens."
+        },
+        {
+          "id": 11,
+          "en": "You could learn something, Cecil.",
+          "fr": "Tu pourrais en prendre de la graine, Cecil."
+        },
+        {
+          "id": 12,
+          "en": "Look who's talking!",
+          "fr": "C'est bien à toi de dire ça !"
+        },
+        {
+          "id": 13,
+          "en": "Guess we all need some of that sense!",
+          "fr": "Je crois qu'il nous bat\ntous à ce niveau-là !"
+        },
+        {
+          "id": 14,
+          "en": "(Sense?)",
+          "fr": "(Du bon sens ?)"
+        },
+        {
+          "id": 15,
+          "en": "(No, that's not it.)",
+          "fr": "(Non, ce n'est pas cela.)"
+        },
+        {
+          "id": 16,
+          "en": "(I'm just―)",
+          "fr": "(Je suis simplement...)"
+        }
+      ]
+    }
+  ]
+}

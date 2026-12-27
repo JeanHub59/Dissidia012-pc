@@ -1,0 +1,3611 @@
+{
+  "hash": "0x72DD576C",
+  "type": "mess",
+  "subtable_count": 13,
+  "total_strings": 705,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 93,
+      "entries": [
+        {
+          "id": 0,
+          "en": "「 導かれし光 」\n　終わりを信じ 戦士は闇に立ち向かう　\n　すべての物語はここから始まった　",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "「 見果てぬ夢 」\n　絆に生きようとした仲間と別れ　\n　彼もまた自分だけの明日を追い求める　",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "「 少年は誇りを胸に 」\n　少年は少女と戦いに巻き込まれていく　\n　力の本当の意味すら知らぬままに　",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "「 月影の騎士たち 」\n　宿命の道をゆく仲間を見送り　\n　騎士もまた 新たな絆を試される　",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "「 旅と勇気と相棒と 」\n　流浪の旅人は宝を求めていた　\n　敵の手に落ちた彼が見つけたものは　",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "「 誰がための力 」\n　人を惑わす魔導の力　\n　少女はただ その意味を知りたかった　",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "「 宿命 」\n　仲間と歩んでも 見いだせない心　\n　やがて試練は影とともに訪れる　",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "「 獅子は荒野を越えて 」\n　命令に忠実であろうとするひとりの兵　\n　さまざまな輝きが 彼を導かんとする　",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "「 生命のしらべ 」\n　旅人と獅子の狭間で　\n　盗賊は世界から何を盗めるのか　",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "「 明日へ続く道 」\n　絆や夢とも違う ある想いが　\n　彼の たったひとつの戦う理由だった　",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "「 伝説の淑女 」\n　その高らかな笑い声は　\n　いにしえに存在した最強の証か　",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "「 贖罪の武人 」\n　鎧とともに重き過去を背負う　\n　ただ己の忠義を貫くために　",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "「 究極の幻想へ 」\n　幻想に限りはない 終焉を決めるのは　\n　いつでも その世界の住人である　",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "「 Shade Impulse 」\n　秩序と混沌の果て集結した十人の戦士　\n　最後の幻想が 今ここに刻まれる　",
+          "fr": "« L'Ultime Bataille »\n　Dix guerriers réunis aux confins de l'ordre et du chaos　\n　Leur ultime fantaisie s'écrit ici et maintenant"
+        },
+        {
+          "id": 14,
+          "en": "「 序章 」\n　創造と破壊をくりかえす世界　\n　新たな闘争の歴史がここに幕を開ける　",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "「 失われた真理 」\n　秩序と調和を司る神は死んだ　\n　残された世界はただ絶望に沈む　",
+          "fr": ""
+        },
+        {
+          "id": 16,
+          "en": "「 策謀の支配者 」\n　彼らはクリスタルの意味を知った　\n　同時に 新たな危機がその姿を現す　",
+          "fr": ""
+        },
+        {
+          "id": 17,
+          "en": "「 限りある時の中で 」\n　残酷なまでに儚い 世界の真実　\n　決断の時はすぐそこまで来ていた　",
+          "fr": ""
+        },
+        {
+          "id": 18,
+          "en": "「 決戦 」\n　死を超えた無が近づく　\n　混沌の果て 彼らが見つけた答えは　",
+          "fr": ""
+        },
+        {
+          "id": 19,
+          "en": "このストーリーはまだ選択できません",
+          "fr": ""
+        },
+        {
+          "id": 20,
+          "en": "ステージを攻略するキャラクターを選んでください",
+          "fr": ""
+        },
+        {
+          "id": 21,
+          "en": "このストーリーの続きを遊びますか<U+FF1F>",
+          "fr": ""
+        },
+        {
+          "id": 22,
+          "en": "つづきから",
+          "fr": ""
+        },
+        {
+          "id": 23,
+          "en": "はじめから",
+          "fr": ""
+        },
+        {
+          "id": 24,
+          "en": "途中までのデータを破棄してストーリーの最初から始めます\nよろしいですか<U+FF1F>",
+          "fr": ""
+        },
+        {
+          "id": 25,
+          "en": "途中までのデータを破棄してChapterの最初から始めます\nよろしいですか<U+FF1F>",
+          "fr": "Les données en cours seront effacées pour recommencer\nle chapitre depuis le début. Continuer <U+FF1F>"
+        },
+        {
+          "id": 26,
+          "en": "Ⅰ−",
+          "fr": ""
+        },
+        {
+          "id": 27,
+          "en": "Ⅱ−",
+          "fr": ""
+        },
+        {
+          "id": 28,
+          "en": "Ⅲ−",
+          "fr": ""
+        },
+        {
+          "id": 29,
+          "en": "Ⅳ−",
+          "fr": ""
+        },
+        {
+          "id": 30,
+          "en": "Ⅴ−",
+          "fr": ""
+        },
+        {
+          "id": 31,
+          "en": "Ⅵ−",
+          "fr": ""
+        },
+        {
+          "id": 32,
+          "en": "Ⅶ−",
+          "fr": ""
+        },
+        {
+          "id": 33,
+          "en": "Ⅷ−",
+          "fr": ""
+        },
+        {
+          "id": 34,
+          "en": "Ⅸ−",
+          "fr": ""
+        },
+        {
+          "id": 35,
+          "en": "Ⅹ−",
+          "fr": ""
+        },
+        {
+          "id": 36,
+          "en": "XI−",
+          "fr": "XI−"
+        },
+        {
+          "id": 37,
+          "en": "XII−",
+          "fr": "XII−"
+        },
+        {
+          "id": 38,
+          "en": "I.C−",
+          "fr": "I.C−"
+        },
+        {
+          "id": 39,
+          "en": "P−",
+          "fr": "P−"
+        },
+        {
+          "id": 40,
+          "en": "C1−",
+          "fr": "C1−"
+        },
+        {
+          "id": 41,
+          "en": "C2−",
+          "fr": "C2−"
+        },
+        {
+          "id": 42,
+          "en": "C3−",
+          "fr": "C3−"
+        },
+        {
+          "id": 43,
+          "en": "C4−",
+          "fr": "C4−"
+        },
+        {
+          "id": 44,
+          "en": "<U+FF05>",
+          "fr": ""
+        },
+        {
+          "id": 45,
+          "en": "☆☆☆☆",
+          "fr": ""
+        },
+        {
+          "id": 46,
+          "en": "★☆☆☆",
+          "fr": ""
+        },
+        {
+          "id": 47,
+          "en": "★★☆☆",
+          "fr": ""
+        },
+        {
+          "id": 48,
+          "en": "★★★☆",
+          "fr": ""
+        },
+        {
+          "id": 49,
+          "en": "★★★★",
+          "fr": ""
+        },
+        {
+          "id": 50,
+          "en": "☆",
+          "fr": ""
+        },
+        {
+          "id": 51,
+          "en": "★",
+          "fr": ""
+        },
+        {
+          "id": 52,
+          "en": "難易度<U+FF1A><U+0010>Ɓ<U+FF01>★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 53,
+          "en": "難易度<U+FF1A><U+0010>ā<U+FF81>★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 54,
+          "en": "難易度<U+FF1A><U+0010>憞<U+FF01>★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 55,
+          "en": "難易度<U+FF1A><U+0010>ā<U+FF81>★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 56,
+          "en": "難易度<U+FF1A><U+0010>憞<U+FF01>★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 57,
+          "en": "難易度<U+FF1A><U+0010>Ɓ<U+FF01>★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 58,
+          "en": "難易度<U+FF1A><U+0010>ā<U+FF81>★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 59,
+          "en": "難易度<U+FF1A><U+0010>憞<U+FF01>★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 60,
+          "en": "難易度<U+FF1A><U+0010>憞<U+FF01>★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 61,
+          "en": "難易度<U+FF1A><U+0010>ā<U+FF81>★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 62,
+          "en": "難易度<U+FF1A><U+0010>Ł<U+FF41>★★★★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 63,
+          "en": "難易度<U+FF1A><U+0010>Ł<U+FF41>★★★★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 64,
+          "en": "難易度<U+FF1A><U+0010>ā<U+FF01>★★★★★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 65,
+          "en": "難易度<U+FF1A><U+FF1F><U+FF1F><U+FF1F>",
+          "fr": ""
+        },
+        {
+          "id": 66,
+          "en": "チュートリアル",
+          "fr": ""
+        },
+        {
+          "id": 67,
+          "en": "難易度<U+FF1A><U+0010>Ł<U+FF41>★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 68,
+          "en": "難易度<U+FF1A><U+0010>Ł<U+FF41>★★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 69,
+          "en": "難易度<U+FF1A><U+0010>Ł<U+FF41>★★★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 70,
+          "en": "難易度<U+FF1A><U+0010>Ł<U+FF41>★★★★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 71,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>Ɓ<U+FF01>★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 72,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>ā<U+FF81>★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 73,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>憞<U+FF01>★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 74,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>ā<U+FF81>★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 75,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>憞<U+FF01>★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 76,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>Ɓ<U+FF01>★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 77,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>ā<U+FF81>★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 78,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>憞<U+FF01>★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 79,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>憞<U+FF01>★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 80,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>ā<U+FF81>★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 81,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>Ł<U+FF41>★★★★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 82,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>Ł<U+FF41>★★★★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 83,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>ā<U+FF01>★★★★★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 84,
+          "en": "チュートリアルを始めますか<U+FF1F>",
+          "fr": ""
+        },
+        {
+          "id": 85,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>Ł<U+FF41>★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 86,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>Ł<U+FF41>★★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 87,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>Ł<U+FF41>★★★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 88,
+          "en": "このストーリーを遊びますか<U+FF1F>\n難易度<U+FF1A><U+0010>Ł<U+FF41>★★★★★★★★★<U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 89,
+          "en": "CHAPTER　1",
+          "fr": "CHAPITRE　1"
+        },
+        {
+          "id": 90,
+          "en": "CHAPTER　2",
+          "fr": "CHAPITRE　2"
+        },
+        {
+          "id": 91,
+          "en": "CHAPTER　3",
+          "fr": "CHAPITRE　3"
+        },
+        {
+          "id": 92,
+          "en": "CHAPTER　4",
+          "fr": "CHAPITRE　4"
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "count": 33,
+      "entries": [
+        {
+          "id": 0,
+          "en": "You cannot select this character yet.",
+          "fr": "Vous ne pouvez pas encore choisir ce personnage."
+        },
+        {
+          "id": 1,
+          "en": "[Paragon]\n　Crushes enemies with deft, balanced\n　sword techniques.",
+          "fr": "[Parangon]\n　Écrase l'ennemi grâce à des techniques\n　d'épée vives et équilibrées."
+        },
+        {
+          "id": 2,
+          "en": "[Nemesis]\n　Destroys foes with heavy attacks\n　from a multiform weapon.",
+          "fr": "[Némésis]\n　Détruit l'ennemi par de lourds assauts\n　avec une arme polymorphe."
+        },
+        {
+          "id": 3,
+          "en": "[Weapons Specialist]\n　Reels distant and aerial opponents in\n　for melee combat on solid ground.",
+          "fr": "[Maître d'armes]\n　Attire les ennemis éloignés ou aériens\n　pour les affronter au corps à corps au sol."
+        },
+        {
+          "id": 4,
+          "en": "[Trap Master]\n　Ensnares foes, then batters them with\n　HP attacks.",
+          "fr": "[Maître des pièges]\n　Piège ses adversaires avant de les\n　foudroyer avec des attaques PV."
+        },
+        {
+          "id": 5,
+          "en": "[Mystic Fencer]\n　Hails light, speedy attacks down upon\n　opponents.",
+          "fr": "[Escrimeur mystique]\n　Déchaîne une pluie d'attaques légères\n　et fulgurantes sur l'ennemi."
+        },
+        {
+          "id": 6,
+          "en": "[Bane of Life]\n　Harries foes from afar with a wide\n　variety of HP attacking energy beams.",
+          "fr": "[Fléau de la vie]\n　Harcèle l'ennemi à distance grâce à\n　de multiples rayons d'énergie PV."
+        },
+        {
+          "id": 7,
+          "en": "[Split Soul]\n　Shifts between the opposing strengths\n　of paladin and dark knight.",
+          "fr": "[Âme scindée]\n　Alterne entre les forces opposées du\n　paladin et du chevalier noir."
+        },
+        {
+          "id": 8,
+          "en": "[Thaumaturge]\n　Uses techniques that simultaneously\n　strike physically and magically.",
+          "fr": "[Thaumaturge]\n　Use de techniques frappant à la fois sur\n　le plan physique et magique."
+        },
+        {
+          "id": 9,
+          "en": "[Mimic]\n　Mimes the attacks of his companions,\n　adding his own special touches.",
+          "fr": "[Mime]\n　Imite les attaques de ses compagnons\n　en y ajoutant sa touche personnelle."
+        },
+        {
+          "id": 10,
+          "en": "[Entropic Adversary]\n　Unmatched in guards and counters,\n　he draws foes to inevitable defeat.",
+          "fr": "[Adversaire entropique]\n　Inégalé en garde et contre-attaque,\n　il mène l'ennemi à une défaite certaine."
+        },
+        {
+          "id": 11,
+          "en": "[Esperkin]\n　Fires spells that always find their mark.",
+          "fr": "[Sang d'Esper]\n　Lance des sorts qui atteignent toujours\n　leur cible."
+        },
+        {
+          "id": 12,
+          "en": "[Mad Mage] \n　Ensorcels opponents, confusing them\n　with unpredictable spells.",
+          "fr": "[Mage dément]\n　Ensorcelle ses adversaires et les trouble\n　avec des sorts imprévisibles."
+        },
+        {
+          "id": 13,
+          "en": "[Buster Basher]\n　Can send foes flying with a single\n　swipe of his massive sword.",
+          "fr": "[Briseur d'épée]\n　Peut projeter l'ennemi au loin d'un seul\n　revers de sa lourde épée."
+        },
+        {
+          "id": 14,
+          "en": "[Focused Blade]\n　Uses peerless swordsmanship to\n　deliver precise strikes.",
+          "fr": "[Lame concentrée]\n　Déploie une escrime sans égale pour\n　porter des coups d'une précision mortelle."
+        },
+        {
+          "id": 15,
+          "en": "[Relentless Revolver]\n　Corners enemies with chained combos.",
+          "fr": "[Pistolame implacable]\n　Accule l'ennemi grâce à des enchaînements\n　ininterrompus."
+        },
+        {
+          "id": 16,
+          "en": "[Sorcerous Fusileer]\n　Keeps opponents at a distance with\n　magical barrages.",
+          "fr": "[Fusilière sorcière]\n　Maintient l'ennemi à distance sous\n　un barrage de projectiles magiques."
+        },
+        {
+          "id": 17,
+          "en": "[Aerial Ace]\n　Unequaled in midair combat.",
+          "fr": "[As des airs]\n　Inégalé dans les combats aériens."
+        },
+        {
+          "id": 18,
+          "en": "[Graceful Glider]\n　Can freely change his distance from\n　foes to set up devastating attacks.",
+          "fr": "[Planeur gracieux]\n　Modifie librement sa distance pour\n　préparer des attaques dévastatrices."
+        },
+        {
+          "id": 19,
+          "en": "[Spry Striker]\n　Dazzles opponents with swift dodges\n　and speedy counters.",
+          "fr": "[Combattant agile]\n　Éblouit l'ennemi par ses esquives\n　vives et ses contres fulgurants."
+        },
+        {
+          "id": 20,
+          "en": "[Brutal Blitzer]\n　His ferocious melee strikes can be\n　charged to savage extremes.",
+          "fr": "[Cogneur brutal]\n　Ses coups au corps à corps peuvent être\n　chargés jusqu'à une puissance sauvage."
+        },
+        {
+          "id": 21,
+          "en": "[Chainspeller]\n　Batters foes with incredibly powerful\n　magical HP attacks.",
+          "fr": "[Enchaîneuse de sorts]\n　Écrase l'ennemi sous des attaques PV\n　magiques d'une puissance colossale."
+        },
+        {
+          "id": 22,
+          "en": "[EXecutioner] \n　Passes sentence from beneath the\n　Judge's helm.",
+          "fr": "[Exécuteur]\n　Rend sa sentence sous le heaume de\n　Juge Magister."
+        },
+        {
+          "id": 23,
+          "en": "[Master of Bedlam]\n　Instills ultimate despair through the\n　power of chaos.",
+          "fr": "[Maître du chaos]\n　Insuffle un désespoir ultime par le\n　pouvoir du chaos."
+        },
+        {
+          "id": 24,
+          "en": "[Tactical Striker]\n　Freely moves about in the air to\n　stay above his opponents.",
+          "fr": "[Combattant tactique]\n　Se déplace librement dans les airs pour\n　dominer ses adversaires."
+        },
+        {
+          "id": 25,
+          "en": "[Feint Brawler]\n　Batters foes with a flurry of quick punches\n　after disorienting them with feints.",
+          "fr": "[Bagarreuse feinteuse]\n　Déroute l'ennemi par ses feintes avant\n　de l'assaillir d'une pluie de coups."
+        },
+        {
+          "id": 26,
+          "en": "[Tactical Gunner]\n　Strategically attacks from long range,\n　utilizing his various firearms.",
+          "fr": "[Tireur tactique]\n　Attaque stratégiquement à longue portée\n　à l'aide de ses diverses armes à feu."
+        },
+        {
+          "id": 27,
+          "en": "[Grand Summoner]\n　Summons Aeons for varied attack\n　patterns.",
+          "fr": "[Grande Invokeuse]\n　Invoque des Chimères pour varier ses\n　schémas d'attaque."
+        },
+        {
+          "id": 28,
+          "en": "[Adroit Attacker]\n　Keeps opponents on their toes by\n　switching weapons quickly.",
+          "fr": "[Attaquant adroit]\n　Maintient l'ennemi sous pression en\n　changeant d'arme à toute vitesse."
+        },
+        {
+          "id": 29,
+          "en": "[Paradigm Commando]\n　Uses one of three roles to adapt to\n　the pace of battle.",
+          "fr": "[Commando stratégique]\n　Alterne entre trois rôles pour s'adapter\n　au rythme du combat."
+        },
+        {
+          "id": 30,
+          "en": "[Combo Blitzer]\n　Effortlessly creates original combos\n　leading up to devastating finishers.",
+          "fr": "[Combattante enchaînée]\n　Crée aisément des combos originaux\n　menant à des coups de grâce dévastateurs."
+        },
+        {
+          "id": 31,
+          "en": "[Frenzied Swordsman]\n　Strikes foes with a random weapon.\n　Damage dealt is unknown to all.",
+          "fr": "[Bretteur frénétique]\n　Frappe avec une arme aléatoire aux\n　dégâts imprévisibles pour tous."
+        },
+        {
+          "id": 32,
+          "en": "[The Omega and the Alpha]\n　Instills boundless despair through the\n　power of chaos.",
+          "fr": "[L'Oméga et l'Alpha]\n　Insuffle un désespoir sans limites par\n　le pouvoir du chaos."
+        }
+      ]
+    },
+    {
+      "sub_index": 2,
+      "count": 87,
+      "entries": [
+        {
+          "id": 0,
+          "en": "The Twelfth Cycle",
+          "fr": "Le Douzième Cycle"
+        },
+        {
+          "id": 1,
+          "en": "The Final Battle",
+          "fr": "L'Ultime Bataille"
+        },
+        {
+          "id": 2,
+          "en": "An Untold Tale",
+          "fr": "Récit inédit"
+        },
+        {
+          "id": 3,
+          "en": "Reports",
+          "fr": "Rapports"
+        },
+        {
+          "id": 4,
+          "en": "Prologue - Path to Sanctuary",
+          "fr": "Prologue - Route vers le Sanctuaire"
+        },
+        {
+          "id": 5,
+          "en": "Chapter 1 - A New Threat",
+          "fr": "Chapitre 1 - Nouvelle menace"
+        },
+        {
+          "id": 6,
+          "en": "Chapter 2 - Stern Eyes",
+          "fr": "Chapitre 2 - Regards sévères"
+        },
+        {
+          "id": 7,
+          "en": "Chapter 3 - Clues",
+          "fr": "Chapitre 3 - Indices"
+        },
+        {
+          "id": 8,
+          "en": "Chapter 4 - Where Memories Wait",
+          "fr": "Chapitre 4 - Là où attendent les souvenirs"
+        },
+        {
+          "id": 9,
+          "en": "Chapter 5 - Decision",
+          "fr": "Chapitre 5 - Décision"
+        },
+        {
+          "id": 10,
+          "en": "Chapter 6 - Indiscernible Truth",
+          "fr": "Chapitre 6 - Vérité indiscernable"
+        },
+        {
+          "id": 11,
+          "en": "Chapter 7 - Ally",
+          "fr": "Chapitre 7 - Allié"
+        },
+        {
+          "id": 12,
+          "en": "Epilogue - An Undocumented Battle",
+          "fr": "Épilogue - Bataille inconnue"
+        },
+        {
+          "id": 13,
+          "en": "Prologue - A Final Hope",
+          "fr": "Prologue - Un dernier espoir"
+        },
+        {
+          "id": 14,
+          "en": "Chapter 10 - Champions of Her Will",
+          "fr": "Chapitre 10 - Champions de sa volonté"
+        },
+        {
+          "id": 15,
+          "en": "Chapter 6 - Seeds of Hope",
+          "fr": "Chapitre 6 - Graines d'espoir"
+        },
+        {
+          "id": 16,
+          "en": "Chapter 2 - Wisdom or Courage?",
+          "fr": "Chapitre 2 - Sagesse ou courage ?"
+        },
+        {
+          "id": 17,
+          "en": "Chapter 4 - Guidance of the Moon",
+          "fr": "Chapitre 4 - Conseil de la lune"
+        },
+        {
+          "id": 18,
+          "en": "Chapter 9 - A Treasure Hunt",
+          "fr": "Chapitre 9 - Chasse au trésor"
+        },
+        {
+          "id": 19,
+          "en": "Chapter 3 - The Chosen Path",
+          "fr": "Chapitre 3 - La voie choisie"
+        },
+        {
+          "id": 20,
+          "en": "Chapter 1 - Beyond Doubt",
+          "fr": "Chapitre 1 - Au-delà du doute"
+        },
+        {
+          "id": 21,
+          "en": "Chapter 7 - Resolve for Seclusion",
+          "fr": "Chapitre 7 - Résolu à la retraite"
+        },
+        {
+          "id": 22,
+          "en": "Chapter 8 - Trust",
+          "fr": "Chapitre 8 - Confiance"
+        },
+        {
+          "id": 23,
+          "en": "Chapter 5 - Entrusted Power",
+          "fr": "Chapitre 5 - Pouvoir confié"
+        },
+        {
+          "id": 24,
+          "en": "Epilogue - Conclusion of the Cycle",
+          "fr": "Épilogue - Conclusion du cycle"
+        },
+        {
+          "id": 25,
+          "en": "In the midst of battle, Cosmos recalls her warriors to Sanctuary.",
+          "fr": "En pleine bataille, Cosmos rappelle ses guerriers au Sanctuaire."
+        },
+        {
+          "id": 26,
+          "en": "Cosmos entrusts her warriors with a special \"power\" at Sanctuary.",
+          "fr": "Au Sanctuaire, Cosmos confie un « pouvoir » spécial à ses guerriers."
+        },
+        {
+          "id": 27,
+          "en": "Vaan successfully flees from the hordes of manikins...",
+          "fr": "Vaan parvient à fuir les hordes de simulacres..."
+        },
+        {
+          "id": 28,
+          "en": "Laguna ends up within a gateway during his return to Sanctuary...",
+          "fr": "Laguna se retrouve dans un Portail en rentrant au Sanctuaire..."
+        },
+        {
+          "id": 29,
+          "en": "Yuna heads eastward with Jecht. There she meets...",
+          "fr": "Yuna fait route vers l'est avec Jecht, où elle rencontre..."
+        },
+        {
+          "id": 30,
+          "en": "Lightning arrives at the Cornelia Plains, where Sanctuary is located.",
+          "fr": "Lightning atteint les plaines de Cornélia, où se dresse le Sanctuaire."
+        },
+        {
+          "id": 31,
+          "en": "Kain works behind the scenes to prevent the warriors' demise.",
+          "fr": "Kaïn agit dans l'ombre pour empêcher la perte des guerriers."
+        },
+        {
+          "id": 32,
+          "en": "Fighting the manikins alone, Tifa decides to rush back to Sanctuary.",
+          "fr": "Combattant seule les simulacres, Tifa décide de regagner le Sanctuaire."
+        },
+        {
+          "id": 33,
+          "en": "Following the manikins' \"aura\", our heroes reach the land of discord.",
+          "fr": "Suivant l'« aura » des simulacres, nos héros gagnent les terres de discorde."
+        },
+        {
+          "id": 34,
+          "en": "Difficulty: ★☆☆☆☆",
+          "fr": "Difficulté : ★☆☆☆☆"
+        },
+        {
+          "id": 35,
+          "en": "Difficulty: ★★★★★",
+          "fr": "Difficulté : ★★★★★"
+        },
+        {
+          "id": 36,
+          "en": "Difficulty: ★★★☆☆",
+          "fr": "Difficulté : ★★★☆☆"
+        },
+        {
+          "id": 37,
+          "en": "Difficulty: ★☆☆☆☆",
+          "fr": "Difficulté : ★☆☆☆☆"
+        },
+        {
+          "id": 38,
+          "en": "Difficulty: ★★☆☆☆",
+          "fr": "Difficulté : ★★☆☆☆"
+        },
+        {
+          "id": 39,
+          "en": "Difficulty: ★★★★☆",
+          "fr": "Difficulté : ★★★★☆"
+        },
+        {
+          "id": 40,
+          "en": "Difficulty: ★★☆☆☆",
+          "fr": "Difficulté : ★★☆☆☆"
+        },
+        {
+          "id": 41,
+          "en": "Difficulty: ★☆☆☆☆",
+          "fr": "Difficulté : ★☆☆☆☆"
+        },
+        {
+          "id": 42,
+          "en": "Difficulty: ★★★☆☆",
+          "fr": "Difficulté : ★★★☆☆"
+        },
+        {
+          "id": 43,
+          "en": "Difficulty: ★★★★☆",
+          "fr": "Difficulté : ★★★★☆"
+        },
+        {
+          "id": 44,
+          "en": "Difficulty: ★★★☆☆",
+          "fr": "Difficulté : ★★★☆☆"
+        },
+        {
+          "id": 45,
+          "en": "Difficulty: ★★★★★★",
+          "fr": "Difficulté : ★★★★★★"
+        },
+        {
+          "id": 47,
+          "en": "<U+001E>⸁Customization",
+          "fr": "<U+001E>⸁Personnalisation"
+        },
+        {
+          "id": 48,
+          "en": "<U+001E>Ⰱ<U+001E>ⴁSwitch Reports",
+          "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger de rapports"
+        },
+        {
+          "id": 49,
+          "en": "<U+001E>、Highlight",
+          "fr": "<U+001E>、Sélectionner"
+        },
+        {
+          "id": 50,
+          "en": "Edit Party",
+          "fr": "Modifier l'équipe"
+        },
+        {
+          "id": 51,
+          "en": "Party cannot be changed.\nArrange party alignment and confirm.",
+          "fr": "Équipe non modifiable.\nOrganisez l'ordre des membres et validez."
+        },
+        {
+          "id": 52,
+          "en": "Select members to join your party.\nMembers can be used as Assist Characters.",
+          "fr": "Choisissez les membres de votre équipe.\nIls pourront servir de personnages de soutien."
+        },
+        {
+          "id": 53,
+          "en": "Select members to join your party.\nEvents will not be affected.",
+          "fr": "Choisissez les membres de votre équipe.\nCela n'affecte pas les événements."
+        },
+        {
+          "id": 54,
+          "en": "OK",
+          "fr": "OK"
+        },
+        {
+          "id": 55,
+          "en": "Play this story?\n<U+0010>ā<U+FF81><U+001E>⸁: Open the Customization menu.<U+001B>",
+          "fr": "Jouer ce récit ?\n<U+0010>ā<U+FF81><U+001E>⸁ : Ouvrir le menu Personnalisation.<U+001B>"
+        },
+        {
+          "id": 56,
+          "en": "Depart on a journey?",
+          "fr": "Partir à l'aventure ?"
+        },
+        {
+          "id": 57,
+          "en": "There is a story in progress.",
+          "fr": "Une histoire est déjà en cours."
+        },
+        {
+          "id": 58,
+          "en": "Continue",
+          "fr": "Continuer"
+        },
+        {
+          "id": 59,
+          "en": "Return to story selection menu.",
+          "fr": "Revenir au choix du récit."
+        },
+        {
+          "id": 60,
+          "en": "Continue this story?",
+          "fr": "Continuer ce récit ?"
+        },
+        {
+          "id": 61,
+          "en": "Restart this story?",
+          "fr": "Recommencer ce récit ?"
+        },
+        {
+          "id": 62,
+          "en": "Do you wish to abandon the\ncurrent story in progress?",
+          "fr": "Voulez-vous abandonner le\nrécit actuellement en cours ?"
+        },
+        {
+          "id": 63,
+          "en": "Chapter 1",
+          "fr": "Chapitre 1"
+        },
+        {
+          "id": 64,
+          "en": "Chapter 2",
+          "fr": "Chapitre 2"
+        },
+        {
+          "id": 65,
+          "en": "Chapter 3",
+          "fr": "Chapitre 3"
+        },
+        {
+          "id": 66,
+          "en": "Chapter 4",
+          "fr": "Chapitre 4"
+        },
+        {
+          "id": 67,
+          "en": "Chapter 5",
+          "fr": "Chapitre 5"
+        },
+        {
+          "id": 68,
+          "en": "Chapter 6",
+          "fr": "Chapitre 6"
+        },
+        {
+          "id": 69,
+          "en": "Chapter 7",
+          "fr": "Chapitre 7"
+        },
+        {
+          "id": 70,
+          "en": "Chapter 8",
+          "fr": "Chapitre 8"
+        },
+        {
+          "id": 71,
+          "en": "Cornelia Plains",
+          "fr": "Plaines de Cornélia"
+        },
+        {
+          "id": 72,
+          "en": "Ancient Volcano Ring - Gulg",
+          "fr": "Cercle du Mont Gulg"
+        },
+        {
+          "id": 73,
+          "en": "Elven Snowfields",
+          "fr": "Plaines enneigées des Elfes"
+        },
+        {
+          "id": 74,
+          "en": "Melmond Fens",
+          "fr": "Marais de Melmond"
+        },
+        {
+          "id": 75,
+          "en": "Mirage Sandsea",
+          "fr": "Mer de sable des mirages"
+        },
+        {
+          "id": 76,
+          "en": "Bahamut Isles",
+          "fr": "Îles Bahamut"
+        },
+        {
+          "id": 77,
+          "en": "Land of Discord",
+          "fr": "Terre de la Discorde"
+        },
+        {
+          "id": 78,
+          "en": "A new tale has been added to Story Mode!",
+          "fr": "Un nouveau récit a été ajouté au Mode Histoire !"
+        },
+        {
+          "id": 79,
+          "en": "A new tale has been added to Story Mode!",
+          "fr": "Un nouveau récit a été ajouté au Mode Histoire !"
+        },
+        {
+          "id": 80,
+          "en": "A new report has been added!",
+          "fr": "Un nouveau rapport a été ajouté !"
+        },
+        {
+          "id": 81,
+          "en": "A new tale has been added to the Reports!",
+          "fr": "Un nouveau récit a été ajouté aux Rapports !"
+        },
+        {
+          "id": 82,
+          "en": "<U+001E>␁<U+001E>━Set",
+          "fr": "<U+001E>␁<U+001E>━Équiper"
+        },
+        {
+          "id": 83,
+          "en": "<U+001E>、Look",
+          "fr": "<U+001E>、Examiner"
+        },
+        {
+          "id": 84,
+          "en": "<U+0010>ā<U+FF81>[Bonus Line: Lv 2]<U+001B>\nPlay this story?",
+          "fr": "<U+0010>ā<U+FF81>[Ligne bonus : Niv. 2]<U+001B>\nJouer ce récit ?"
+        },
+        {
+          "id": 85,
+          "en": "<U+0010>ā<U+FF81>[Bonus Line: Lv 23]<U+001B>\nPlay this story?",
+          "fr": "<U+0010>ā<U+FF81>[Ligne bonus : Niv. 23]<U+001B>\nJouer ce récit ?"
+        },
+        {
+          "id": 86,
+          "en": "<U+0010>ā<U+FF81>[Bonus Line: Lv 2]<U+001B>\nPlay this story?",
+          "fr": "<U+0010>ā<U+FF81>[Ligne bonus : Niv. 2]<U+001B>\nJouer ce récit ?"
+        },
+        {
+          "id": 87,
+          "en": "<U+0010>ā<U+FF81>[Bonus Line: Lv 14]<U+001B>\nPlay this story?",
+          "fr": "<U+0010>ā<U+FF81>[Ligne bonus : Niv. 14]<U+001B>\nJouer ce récit ?"
+        }
+      ]
+    },
+    {
+      "sub_index": 3,
+      "count": 80,
+      "entries": [
+        {
+          "id": 48,
+          "en": "Watch this story?",
+          "fr": "Regarder cette histoire ?"
+        },
+        {
+          "id": 69,
+          "en": "To a New Path",
+          "fr": "Vers une nouvelle voie"
+        },
+        {
+          "id": 70,
+          "en": "No More Savin' Your Skin",
+          "fr": "Fini de sauver ta peau"
+        },
+        {
+          "id": 71,
+          "en": "Knowledge",
+          "fr": "Savoir"
+        },
+        {
+          "id": 72,
+          "en": "My Road",
+          "fr": "Ma route"
+        },
+        {
+          "id": 73,
+          "en": "Victory Not Left to Chance",
+          "fr": "Une victoire rien moins que fortuite"
+        },
+        {
+          "id": 74,
+          "en": "Divine Memory Lost",
+          "fr": "Souvenirs divins perdus"
+        },
+        {
+          "id": 75,
+          "en": "The Girl Awakens",
+          "fr": "L'éveil de la jeune fille"
+        },
+        {
+          "id": 76,
+          "en": "The Grown-Up",
+          "fr": "L'adulte"
+        },
+        {
+          "id": 77,
+          "en": "Enjoy the Now -1-",
+          "fr": "Profiter de l'instant présent -1-"
+        },
+        {
+          "id": 78,
+          "en": "The Key for Us Both",
+          "fr": "Notre clé commune"
+        },
+        {
+          "id": 79,
+          "en": "The Roving Swordsman",
+          "fr": "Le bretteur errant"
+        },
+        {
+          "id": 80,
+          "en": "The Maiden Bringer of Light -1-",
+          "fr": "La jeune porteuse de lumière -1-"
+        },
+        {
+          "id": 81,
+          "en": "The Duel of Dreams",
+          "fr": "Le duel de rêve"
+        },
+        {
+          "id": 82,
+          "en": "The Witch's Scheme",
+          "fr": "Le complot de la sorcière"
+        },
+        {
+          "id": 83,
+          "en": "Hope Beyond",
+          "fr": "L'espoir au-delà"
+        },
+        {
+          "id": 84,
+          "en": "If We're Like Them",
+          "fr": "Si nous sommes comme eux"
+        },
+        {
+          "id": 85,
+          "en": "To Protect -1-",
+          "fr": "Protéger -1-"
+        },
+        {
+          "id": 86,
+          "en": "To Protect -2-",
+          "fr": "Protéger -2-"
+        },
+        {
+          "id": 87,
+          "en": "How Touching",
+          "fr": "Comme c'est touchant"
+        },
+        {
+          "id": 88,
+          "en": "A Convenient Loss of Memory",
+          "fr": "Une amnésie bien commode"
+        },
+        {
+          "id": 89,
+          "en": "Unshared Memories",
+          "fr": "Souvenirs non partagés"
+        },
+        {
+          "id": 90,
+          "en": "Unexpected Fulfillment -1-",
+          "fr": "Accomplissement inattendu -1-"
+        },
+        {
+          "id": 91,
+          "en": "Unexpected Fulfillment -2-",
+          "fr": "Accomplissement inattendu -2-"
+        },
+        {
+          "id": 92,
+          "en": "Unexpected Fulfillment -3-",
+          "fr": "Accomplissement inattendu -3-"
+        },
+        {
+          "id": 93,
+          "en": "Singer of the End -1-",
+          "fr": "Le chantre de la fin -1-"
+        },
+        {
+          "id": 94,
+          "en": "Singer of the End -2-",
+          "fr": "Le chantre de la fin -2-"
+        },
+        {
+          "id": 95,
+          "en": "The Maiden Bringer of Light -2-",
+          "fr": "La jeune porteuse de lumière -2-"
+        },
+        {
+          "id": 96,
+          "en": "Memories of Existence",
+          "fr": "Souvenirs d'existence"
+        },
+        {
+          "id": 97,
+          "en": "The Duel of Dreams!",
+          "fr": "Le duel de rêve !"
+        },
+        {
+          "id": 98,
+          "en": "Dissidia",
+          "fr": "Dissidia"
+        },
+        {
+          "id": 99,
+          "en": "A girl, fearing her own powers as\na tool for destruction, decides\nto fight of her own volition.",
+          "fr": "Craignant que ses propres pouvoirs ne soient\nqu'un outil de destruction, une jeune fille\ndécide de combattre de son plein gré."
+        },
+        {
+          "id": 100,
+          "en": "Tidus sacrifices himself to\nprotect Yuna. Jecht makes a\ndecision on impulse.",
+          "fr": "Tidus se sacrifie pour protéger\nYuna. Jecht prend alors une\ndécision sur un coup de tête."
+        },
+        {
+          "id": 101,
+          "en": "Hinting at possibilities to the\nwarriors of harmony is to defy\nthe warriors of discord.",
+          "fr": "Suggérer des possibilités aux\nguerriers de l'harmonie revient à\ndéfier les guerriers de la discorde."
+        },
+        {
+          "id": 102,
+          "en": "With his comrades headed for the\ndoor to the Rift, Kain is alone to\nface the endless flow of darkness.",
+          "fr": "Alors que ses alliés se dirigent vers\nla porte de la Faille, Kaïn affronte seul\nle flot incessant des ténèbres."
+        },
+        {
+          "id": 103,
+          "en": "Warriors of discord retaining\nmemories are not \"comrades,\" and\nprobe one another's motives.",
+          "fr": "Les guerriers de la discorde qui ont\ngardé la mémoire ne sont pas des « alliés »\net sondent leurs intentions mutuelles."
+        },
+        {
+          "id": 104,
+          "en": "Through the tale of defeat, the\ndeity and warrior that defied fate\nbegin to weave the end of history.",
+          "fr": "À travers le récit de la défaite, la divinité\net le guerrier ayant défié le destin\ncommencent à tisser la fin de l'histoire."
+        },
+        {
+          "id": 105,
+          "en": "Her strong resolve recognized by\nCosmos, Terra awakens as a\nwarrior of harmony and meets―",
+          "fr": "Sa détermination reconnue par Cosmos,\nTerra s'éveille en tant que guerrière\nde l'harmonie et rencontre―"
+        },
+        {
+          "id": 106,
+          "en": "In the midst of their battles,\nVaan can't help but wonder about\nhis young comrade.",
+          "fr": "Au cœur des combats, Vaan\nne peut s'empêcher de s'interroger\nsur son jeune compagnon."
+        },
+        {
+          "id": 107,
+          "en": "Laguna picks up a flower, starting\nthe \"dream\" for Firion and many\nmore warriors to follow.",
+          "fr": "Laguna ramasse une fleur, initiant\nle « rêve » pour Firion et bien\nd'autres guerriers après lui."
+        },
+        {
+          "id": 108,
+          "en": "Lightning finds a single rose,\nout of place in a battlefield.\nShe could not let it go until...",
+          "fr": "Lightning trouve une rose solitaire,\ndéplacée sur un champ de bataille.\nElle ne put s'en séparer jusqu'à..."
+        },
+        {
+          "id": 109,
+          "en": "The man in the red hood that\nconfronted Vaan and friends is\ntoo smart to be a monster.",
+          "fr": "L'homme au capuchon rouge qui a\naffronté Vaan et ses amis est\nbien trop rusé pour être un monstre."
+        },
+        {
+          "id": 110,
+          "en": "A tale in a time before some\nwarriors of the gods were\nfreed from the cycle.",
+          "fr": "Un récit se déroulant avant que\ncertains guerriers des dieux ne\nsoient libérés du cycle."
+        },
+        {
+          "id": 111,
+          "en": "Gilgamesh confronts a sleepy-\neyed Bartz to start a one-on-one\nthat decides the strongest.",
+          "fr": "Gilgamesh défie un Bartz encore\nendormi pour entamer un duel\nqui désignera le plus fort."
+        },
+        {
+          "id": 112,
+          "en": "Having gained strength from the\ncycles, the witch senses an end to\nthe conflict and takes action.",
+          "fr": "Renforcée par les cycles,\nla sorcière sent approcher la fin\ndu conflit et passe à l'action."
+        },
+        {
+          "id": 113,
+          "en": "Crystals restore the warriors'\nmemories of their homeworlds.\nWhat does Terra remember?",
+          "fr": "Les cristaux rendent aux guerriers\nles souvenirs de leur monde d'origine.\nDe quoi Terra se souvient-elle ?"
+        },
+        {
+          "id": 114,
+          "en": "The Onion Knight wonders about\nthe manikins' origins and\nquestions his own memories.",
+          "fr": "Le Chevalier Oignon s'interroge sur\nl'origine des simulacres et remet en\nquestion ses propres souvenirs."
+        },
+        {
+          "id": 115,
+          "en": "Cosmos is no more, but the\nWarrior of Light retains command\nand leads his comrades in battle.",
+          "fr": "Cosmos n'est plus, mais le Guerrier\nde la Lumière garde le commandement\net mène ses compagnons au combat."
+        },
+        {
+          "id": 116,
+          "en": "Watching the Warrior of Light's\nunshaking resolve, the Onion\nKnight cocks his head.",
+          "fr": "Observant la détermination inébranlable\ndu Guerrier de la Lumière, le Chevalier\nOignon penche la tête d'un air perplexe."
+        },
+        {
+          "id": 117,
+          "en": "The young are pure and innocent\nin Jecht's eyes, but there is one\nmember about whom he is worried.",
+          "fr": "Les jeunes sont purs et innocents\naux yeux de Jecht, mais l'un\nd'entre eux l'inquiète particulièrement."
+        },
+        {
+          "id": 118,
+          "en": "Tidus has to ask something to the\none among them who didn't seem\nto care about not having a home.",
+          "fr": "Tidus doit poser une question à celui\nd'entre eux qui ne semblait pas se\nsoucier de ne pas avoir de foyer."
+        },
+        {
+          "id": 119,
+          "en": "Kuja and Cloud.\nTwo warriors allied with Chaos\ntalk about what they remember.",
+          "fr": "Kuja et Cloud.\nDeux guerriers alliés à Chaos\nparlent de ce dont ils se souviennent."
+        },
+        {
+          "id": 120,
+          "en": "Kefka whispers to Sephiroth:\nUse the warrior that came from\nthe same homeworld as himself.",
+          "fr": "Kefka murmure à Séphiroth :\nutilise le guerrier venu du même\nmonde d'origine que lui."
+        },
+        {
+          "id": 121,
+          "en": "Having just been summoned, Tifa\ncan't even remember her nemesis.\nBut he points his sword at her.",
+          "fr": "Fraîchement invoquée, Tifa ne se\nsouvient même pas de son ennemi juré.\nPourtant, il pointe son épée sur elle."
+        },
+        {
+          "id": 122,
+          "en": "The never-ending calamity will\neventually cause her demise.\nCloud gambles on a possibility.",
+          "fr": "Cette calamité sans fin finira par\ncauser sa perte.\nCloud mise tout sur une possibilité."
+        },
+        {
+          "id": 123,
+          "en": "Confusion spreads fast as Kuja\nfurthers his plans while\nKefka moves to destroy them.",
+          "fr": "La confusion gagne du terrain tandis\nque Kuja avance ses pions et que\nKefka manœuvre pour les détruire."
+        },
+        {
+          "id": 124,
+          "en": "To defeat the opposing deity and\nits warriors is the one duty a\nsummoned warrior cannot avoid.",
+          "fr": "Vaincre la divinité adverse et ses\nguerriers est l'unique devoir auquel\nun guerrier invoqué ne peut échapper."
+        },
+        {
+          "id": 125,
+          "en": "Before the conflict raged, an\nempty-handed Prishe stumbles\nupon an amazing discovery.",
+          "fr": "Avant que le conflit ne fasse rage,\nPrishe, les mains vides, fait par\nhasard une découverte stupéfiante."
+        },
+        {
+          "id": 126,
+          "en": "Bartz has an idea for the Warrior\nof Light, who still can't remember\nanything after all the battles.",
+          "fr": "Bartz a une idée pour le Guerrier de la\nLumière, qui n'a toujours aucun souvenir\naprès tant de batailles."
+        },
+        {
+          "id": 127,
+          "en": "Not quite blue, blue skies and\nrolling seas, but a good day for\nfighting nonetheless.",
+          "fr": "Pas tout à fait un ciel d'azur et des\nmers houleuses, mais une belle\njournée pour se battre malgré tout."
+        },
+        {
+          "id": 128,
+          "en": "The denouement beyond the\nultimate fantasy―",
+          "fr": "Le dénouement par-delà\nl'ultime fantaisie―"
+        },
+        {
+          "id": 129,
+          "en": "[Recommended Level: 5]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 5]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 130,
+          "en": "[Recommended Level: 16]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 16]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 131,
+          "en": "[Recommended Level: 15]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 15]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 132,
+          "en": "[Recommended Level: 5]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 5]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 133,
+          "en": "[Recommended Level: 12]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 12]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 134,
+          "en": "[Recommended Level: 28]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 28]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 135,
+          "en": "[Recommended Level: 34]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 34]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 136,
+          "en": "[Recommended Level: 35]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 35]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 137,
+          "en": "[Recommended Level: 30]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 30]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 138,
+          "en": "[Recommended Level: 5]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 5]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 139,
+          "en": "[Recommended Level: 5]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 5]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 140,
+          "en": "[Recommended Level: 5]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 5]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 141,
+          "en": "[Recommended Level: 5]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 5]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 142,
+          "en": "[Recommended Level: 50]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 50]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 143,
+          "en": "[Recommended Level: 35]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 35]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 144,
+          "en": "[Recommended Level: 50]\nWould you like to play this story?",
+          "fr": "[Niveau conseillé : 50]\nVoulez-vous jouer cette histoire ?"
+        },
+        {
+          "id": 145,
+          "en": "<U+0010>Ɓ<U+FF01>You cannot play this subscenario because\nthe character hasn't been unlocked<U+001B>.\nGo to PP Catalog to unlock characters.",
+          "fr": "<U+0010>Ɓ<U+FF01>Vous ne pouvez pas jouer ce scénario secondaire\ncar le personnage n'a pas été débloqué<U+001B>.\nAllez au Catalogue PP pour débloquer des personnages."
+        },
+        {
+          "id": 146,
+          "en": "Enjoy the Now -2-",
+          "fr": "Profiter de l'instant présent -2-"
+        },
+        {
+          "id": 147,
+          "en": "Laguna cheerfully lectures an\nunfriendly youth, unaware of their\nrelationship in another realm.",
+          "fr": "Laguna sermonne joyeusement un jeune\nhomme peu aimable, ignorant le lien\nqui les unit dans un autre monde."
+        }
+      ]
+    },
+    {
+      "sub_index": 4,
+      "count": 86,
+      "entries": [
+        {
+          "id": 0,
+          "en": "　<U+0010>䅁<U+FF41>World: A<U+001B>\n　<U+0010>䅁<U+FF41>Place: Town on the Hawk's Wing<U+001B>\n\n　Inherited Memories -02-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : A<U+001B>\n　<U+0010>䅁<U+FF41>Lieu : Ville sur l'Aile du Faucon<U+001B>\n\n　Souvenirs hérités -02-"
+        },
+        {
+          "id": 1,
+          "en": "　<U+0010>䅁<U+FF41>World: A<U+001B>\n　<U+0010>䅁<U+FF41>Place: Town on the Hawk's Wing<U+001B>\n\n　Inherited Memories -03-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : A<U+001B>\n　<U+0010>䅁<U+FF41>Lieu : Ville sur l'Aile du Faucon<U+001B>\n\n　Souvenirs hérités -03-"
+        },
+        {
+          "id": 2,
+          "en": "　<U+0010>䅁<U+FF41>World: A<U+001B>\n　<U+0010>䅁<U+FF41>Place: Town on the Hawk's Wing<U+001B>\n\n　Inherited Memories -04-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : A<U+001B>\n　<U+0010>䅁<U+FF41>Lieu : Ville sur l'Aile du Faucon<U+001B>\n\n　Souvenirs hérités -04-"
+        },
+        {
+          "id": 3,
+          "en": "　<U+0010>䅁<U+FF41>World: A<U+001B>\n　<U+0010>䅁<U+FF41>Place: Town on the Hawk's Wing<U+001B>\n\n　Inherited Memories -05-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : A<U+001B>\n　<U+0010>䅁<U+FF41>Lieu : Ville sur l'Aile du Faucon<U+001B>\n\n　Souvenirs hérités -05-"
+        },
+        {
+          "id": 4,
+          "en": "　<U+0010>䅁<U+FF41>World: A<U+001B>\n　<U+0010>䅁<U+FF41>Place: Town on the Hawk's Wing<U+001B>\n\n　Inherited Memories -06-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : A<U+001B>\n　<U+0010>䅁<U+FF41>Lieu : Ville sur l'Aile du Faucon<U+001B>\n\n　Souvenirs hérités -06-"
+        },
+        {
+          "id": 5,
+          "en": "　<U+0010>䅁<U+FF41>World: A<U+001B>\n　<U+0010>䅁<U+FF41>Place: Town on the Hawk's Wing<U+001B>\n\n　Inherited Memories -07-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : A<U+001B>\n　<U+0010>䅁<U+FF41>Lieu : Ville sur l'Aile du Faucon<U+001B>\n\n　Souvenirs hérités -07-"
+        },
+        {
+          "id": 6,
+          "en": "　<U+0010>䅁<U+FF41>World: A-B<U+001B>\n　<U+0010>䅁<U+FF41>Place: Onrac Region Camp<U+001B>\n\n　Exploration Report",
+          "fr": "<U+0010>䅁<U+FF41>Monde : A-B<U+001B>\n　<U+0010>䅁<U+FF41>Lieu : Camp de la région d'Onrac<U+001B>\n\n　Rapport d'exploration"
+        },
+        {
+          "id": 7,
+          "en": "　<U+0010>䅁<U+FF41>World: A<U+001B>\n　<U+0010>䅁<U+FF41>Place: Cardian Islands Laboratory<U+001B>\n\n　From a Researcher's Notes -01-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : A<U+001B>\n　<U+0010>䅁<U+FF41>Lieu : Laboratoire des îles Cardia<U+001B>\n\n　Notes d'un chercheur -01-"
+        },
+        {
+          "id": 8,
+          "en": "　<U+0010>䅁<U+FF41>World: A<U+001B>\n　<U+0010>䅁<U+FF41>Place: Cardian Islands Laboratory<U+001B>\n\n　From a Researcher's Notes -02-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : A<U+001B>\n　<U+0010>䅁<U+FF41>Lieu : Laboratoire des îles Cardia<U+001B>\n\n　Notes d'un chercheur -02-"
+        },
+        {
+          "id": 9,
+          "en": "　<U+0010>䅁<U+FF41>World: A<U+001B>\n　<U+0010>䅁<U+FF41>Place: Cardian Islands Laboratory<U+001B>\n\n　From a Researcher's Notes -03-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : A<U+001B>\n　<U+0010>䅁<U+FF41>Lieu : Laboratoire des îles Cardia<U+001B>\n\n　Notes d'un chercheur -03-"
+        },
+        {
+          "id": 10,
+          "en": "　<U+0010>䅁<U+FF41>World: B<U+001B>　\n　<U+0010>䅁<U+FF41>Place: Hill with View of the Water Temple<U+001B>　\n\n　One Man's Monologue",
+          "fr": "<U+0010>䅁<U+FF41>Monde : B<U+001B>　\n　<U+0010>䅁<U+FF41>Lieu : Colline surplombant le Temple de l'Eau<U+001B>　\n\n　Monologue d'un homme"
+        },
+        {
+          "id": 11,
+          "en": "　<U+0010>䅁<U+FF41>World: B<U+001B>　\n　<U+0010>䅁<U+FF41>Place: Land of Discord<U+001B>　\n\n　Fragments of the Dragon's Words",
+          "fr": "<U+0010>䅁<U+FF41>Monde : B<U+001B>　\n　<U+0010>䅁<U+FF41>Lieu : Terre de la Discorde<U+001B>　\n\n　Fragments des paroles du dragon"
+        },
+        {
+          "id": 12,
+          "en": "　<U+0010>䅁<U+FF41>World: B<U+001B>　\n　<U+0010>䅁<U+FF41>Place: Chasm in the Rotting Land<U+001B>　\n\n　Record of Experiments -01-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : B<U+001B>　\n　<U+0010>䅁<U+FF41>Lieu : Gouffre de la Terre Putride<U+001B>　\n\n　Journal des expériences -01-"
+        },
+        {
+          "id": 13,
+          "en": "　<U+0010>䅁<U+FF41>World: B<U+001B>　\n　<U+0010>䅁<U+FF41>Place: Chasm in the Rotting Land<U+001B>　\n\n　Record of Experiments -02-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : B<U+001B>　\n　<U+0010>䅁<U+FF41>Lieu : Gouffre de la Terre Putride<U+001B>　\n\n　Journal des expériences -02-"
+        },
+        {
+          "id": 14,
+          "en": "　<U+0010>䅁<U+FF41>World: B<U+001B>　\n　<U+0010>䅁<U+FF41>Place: Chasm in the Rotting Land<U+001B>　\n\n　Record of Experiments -03-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : B<U+001B>　\n　<U+0010>䅁<U+FF41>Lieu : Gouffre de la Terre Putride<U+001B>　\n\n　Journal des expériences -03-"
+        },
+        {
+          "id": 15,
+          "en": "　<U+0010>䅁<U+FF41>World: B<U+001B>　\n　<U+0010>䅁<U+FF41>Place: Order's Sanctuary<U+001B>　\n\n　Dissidia -01-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : B<U+001B>　\n　<U+0010>䅁<U+FF41>Lieu : Sanctuaire de l'Ordre<U+001B>　\n\n　Dissidia -01-"
+        },
+        {
+          "id": 16,
+          "en": "　<U+0010>䅁<U+FF41>World: B<U+001B>　\n　<U+0010>䅁<U+FF41>Place: Order's Sanctuary<U+001B>　\n\n　Dissidia -02-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : B<U+001B>　\n　<U+0010>䅁<U+FF41>Lieu : Sanctuaire de l'Ordre<U+001B>　\n\n　Dissidia -02-"
+        },
+        {
+          "id": 17,
+          "en": "　<U+0010>䅁<U+FF41>World: B<U+001B>　\n　<U+0010>䅁<U+FF41>Place: Order's Sanctuary<U+001B>　\n\n　Dissidia -03-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : B<U+001B>　\n　<U+0010>䅁<U+FF41>Lieu : Sanctuaire de l'Ordre<U+001B>　\n\n　Dissidia -03-"
+        },
+        {
+          "id": 18,
+          "en": "　<U+0010>䅁<U+FF41>World: B<U+001B>　\n　<U+0010>䅁<U+FF41>Place: Order's Sanctuary<U+001B>　\n\n　Dissidia -04-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : B<U+001B>　\n　<U+0010>䅁<U+FF41>Lieu : Sanctuaire de l'Ordre<U+001B>　\n\n　Dissidia -04-"
+        },
+        {
+          "id": 20,
+          "en": "He was so small, it was hard to imagine he\nwas born with such immense powers within.\nThe state was supposed to take care of him,\nbut we decided to adopt and raise him\nas our own.\n\nOne look into those innocent eyes,\nanyone would have made the same choice.",
+          "fr": "Il était si petit qu'il était difficile d'imaginer\nqu'il portait en lui d'aussi immenses pouvoirs.\nL'État était censé s'occuper de lui,\nmais nous avons décidé de l'adopter et de l'élever\ncomme notre propre enfant.\n\nUn seul regard dans ces yeux innocents,\net n'importe qui aurait fait le même choix."
+        },
+        {
+          "id": 21,
+          "en": "The child was beginning to learn words,\nwhich he tried so hard to string together\nin order to communicate with us.\nHe called me Mama, and my husband Papa.\nHe never doubted the love between us.\n\nThe child made us smile! As we lived in fear\nunder the threat of war, he gave us such great\njoy―however fleeting it was destined to be.",
+          "fr": "L'enfant commençait à apprendre des mots,\nqu'il s'efforçait d'assembler tant bien que mal\npour communiquer avec nous.\nIl m'appelait Maman, et mon mari Papa.\nIl n'a jamais douté de l'amour qui nous unissait.\n\nCet enfant nous faisait sourire ! Alors que nous vivions\ndans la peur sous la menace de la guerre, il nous apportait\nune joie immense ― aussi éphémère fût-elle."
+        },
+        {
+          "id": 22,
+          "en": "We were painfully aware that he was not ours,\nbut that he belonged to the state. He would be\ntaken away from us one day, and we knew why.\n\nMy husband was having doubts about his latest\nassignment. His other inventions―levistones,\nairships―enriched people's lives. But not this one.\nThis was a child, and a <U+001F>h<U+0010>脁<U+FF81>tool for war<U+001B>.",
+          "fr": "Nous savions douloureusement qu'il n'était pas à nous,\nmais qu'il appartenait à l'État. Il nous serait\nretiré un jour, et nous savions pourquoi.\n\nMon mari avait des doutes sur sa dernière mission.\nSes autres inventions ― lévipierres, aéronefs ―\nenrichissaient la vie des gens. Mais pas celle-ci.\nC'était un enfant, et un <U+001F>h<U+0010>脁<U+FF81>outil de guerre<U+001B>."
+        },
+        {
+          "id": 23,
+          "en": "But calamity was upon us. The state had to arm\nitself against neighboring states who had\nweapons such as Omega and summonable monsters.\n\nHe had no choice but to continue his research\nin order to protect our peace.",
+          "fr": "Mais la calamité s'est abattue sur nous. L'État\ndevait s'armer face aux pays voisins qui possédaient\ndes armes telles qu'Oméga et des créatures invocables.\n\nIl n'avait d'autre choix que de poursuivre ses recherches\nafin de protéger notre paix."
+        },
+        {
+          "id": 25,
+          "en": "Indeed, our happiness was short-lived.\nWar had begun.\n\nThe child was taken and isolated from us by\nthe military, which decided to use him early\nto put a swift end to the war.\n\nHe had grown by then, and more than adequate as\na weapon. The problem was not with his powers.",
+          "fr": "En effet, notre bonheur fut de courte durée.\nLa guerre avait éclaté.\n\nL'enfant nous fut retiré et isolé par l'armée,\nqui décida de l'utiliser prématurément\npour mettre un terme rapide au conflit.\n\nIl avait grandi depuis, et était plus qu'apte à servir\nd'arme. Le problème ne venait pas de ses pouvoirs."
+        },
+        {
+          "id": 26,
+          "en": "The problem was he didn't follow military orders.\n\nI was soon detained by emissaries of the state.\nThe military decided to depend on his \"mother,\"\nfiguring he would have to follow my orders.\n\nThe child complied...and sealed Omega and the\nother monsters. Dwellings in the neighbor state\nwere reduced to smoldering rubble and ash...",
+          "fr": "Le problème était qu'il n'obéissait pas aux ordres de l'armée.\n\nJe fus bientôt arrêtée par des émissaires de l'État.\nL'armée décida de s'en remettre à sa « mère »,\npensant qu'il ne pourrait qu'obéir à mes ordres.\n\nL'enfant s'exécuta... et scella Oméga ainsi que les\nautres monstres. Les habitations du pays voisin\nfurent réduites en cendres et en décombres fumants..."
+        },
+        {
+          "id": 27,
+          "en": "What I saw in the aftermath was hell itself.\n\n...I had no alternative.\nIf he were not to fulfill his duty as a weapon,\nhe would be executed. I had to follow the\nmilitary's orders in order to save the child.\n\nEven at the cost of ruining countless other\nlives, <U+001F>i<U+0010>脁<U+FF81>I desperately wanted to save him<U+001B>.",
+          "fr": "Ce que j'ai vu par la suite était l'enfer même.\n\n... Je n'avais pas le choix.\nS'il n'accomplissait pas son devoir en tant qu'arme,\nil serait exécuté. Je devais suivre les ordres\nde l'armée pour sauver l'enfant.\n\nMême au prix d'innombrables autres vies brisées,\n<U+001F>i<U+0010>脁<U+FF81>je voulais désespérément le sauver<U+001B>."
+        },
+        {
+          "id": 28,
+          "en": "They wanted my cooperation a second time, but\nI resisted. My husband and I were branded as\n<U+001F>j<U+0010>脁<U+FF81>traitors<U+001B> and incarcerated deep underground.\n\nSo many lives lost because of me...\nI was overcome with grief.\nAnd then I heard about another research\nproject begun by the military.",
+          "fr": "Ils exigèrent ma coopération une seconde fois, mais\nje refusai. Mon mari et moi fûmes déclarés\n<U+001F>j<U+0010>脁<U+FF81>traîtres<U+001B> et incarcérés profondément sous terre.\n\nTant de vies perdues par ma faute...\nJ'étais accablée de chagrin.\nEt c'est alors que j'ai entendu parler d'un autre\nprojet de recherche lancé par l'armée."
+        },
+        {
+          "id": 29,
+          "en": "The research was on creating similitudes.\nThe state was seeking to create a copy of me to\ncontrol the child according to their will―and\nrepeat the tragedy.\n\nThe child's immense powers must have been\nworth their efforts.",
+          "fr": "Ces recherches portaient sur la création de doubles.\nL'État cherchait à fabriquer une copie de moi pour\ncontrôler l'enfant selon sa volonté ― et répéter\ncette tragédie.\n\nLes immenses pouvoirs de l'enfant devaient bien\nvaloir tous leurs efforts."
+        },
+        {
+          "id": 30,
+          "en": "But I could not accept it.\nHis was a synthetic life, but a life nonetheless!\nWhy did he alone have to suffer so?\n<U+001F>k<U+0010>脁<U+FF81>Why must he repeat destruction time and again?<U+001B>\n\nTime was running out. I decided to take action\nbefore their research was complete.",
+          "fr": "Mais je ne pouvais l'accepter.\nSa vie était synthétique, mais c'était une vie malgré tout !\nPourquoi devait-il souffrir ainsi, lui seul ?\n<U+001F>k<U+0010>脁<U+FF81>Pourquoi devait-il répéter cette destruction sans fin ?<U+001B>\n\nLe temps pressait. J'ai décidé d'agir\navant que leurs recherches n'aboutissent."
+        },
+        {
+          "id": 33,
+          "en": "We were incarcerated in a cave where\nmany monsters roamed.\n\nI studied the monsters' behavior and <U+001F>l<U+0010>脁<U+FF81>used<U+001B> them\nto our advantage to break out with my husband.\nRunning as fugitives, we managed to arrive at the\nlaboratory where the child was supposed to be kept.",
+          "fr": "Nous étions emprisonnés dans une caverne où\nrôdaient de nombreux monstres.\n\nJ'ai étudié le comportement des monstres et je les ai\n<U+001F>l<U+0010>脁<U+FF81>utilisés<U+001B> à notre avantage pour m'évader avec mon mari.\nEn cavale, nous avons réussi à rejoindre le laboratoire\noù l'enfant était censé être détenu."
+        },
+        {
+          "id": 34,
+          "en": "What we found was a similitude of me in the\nmaking...and <U+001F>m<U+0010>脁<U+FF81>the child who was no longer himself<U+001B>.\nHe was emaciated beyond recognition.\nAnd I saw wisps of hatred seething\ndeep inside his empty eyes.\n\nWe had no time to explain much. I only told\nhim briefly about our situation, and urged him\nto join us in our escape.",
+          "fr": "Nous y avons découvert un double de moi en cours\nde création... et <U+001F>m<U+0010>脁<U+FF81>l'enfant, qui n'était plus lui-même<U+001B>.\nIl était émacié au point d'être méconnaissable.\nEt j'ai vu des lueurs de haine bouillonner\nau fond de ses yeux vides.\n\nNous n'avions pas le temps de tout lui expliquer. Je lui\nai brièvement exposé la situation et l'ai exhorté\nà fuir avec nous."
+        },
+        {
+          "id": 35,
+          "en": "Just as my husband and I were about to escape\nwith the child in tow―I was caught by soldiers\nand shot.\nIn that instant, I think I heard the\nchild's sad cry from far away.\n\nBut at the same time, my heart was engulfed\nby a bad premonition―as the color of hatred\nin his eyes grew deeper...",
+          "fr": "Alors que mon mari et moi allions nous enfuir avec\nl'enfant ― j'ai été rattrapée par des soldats et abattue.\nÀ cet instant, j'ai cru entendre au loin\nle cri déchirant de l'enfant.\n\nMais au même moment, un sombre pressentiment\nenvahit mon cœur ― tandis que la lueur de haine\ndans ses yeux s'intensifiait..."
+        },
+        {
+          "id": 36,
+          "en": "I was right.\nIn front of the child was born a tiny rip in the\ntime-space continuum that quickly grew to an\nimmense shadow that swallowed everything...\n\nAnd that is where I lost consciousness.\nWhen I came to, the laboratory was in ruins.\nThe child and my husband were nowhere to be seen.",
+          "fr": "J'avais vu juste.\nDevant l'enfant naquit une minuscule déchirure dans\nl'espace-temps qui grandit aussitôt pour devenir une\nimmense ombre qui engloutit tout...\n\nC'est là que j'ai perdu connaissance.\nÀ mon réveil, le laboratoire n'était plus que ruines.\nL'enfant et mon mari avaient disparu."
+        },
+        {
+          "id": 37,
+          "en": "We originate from a tribe that inherits memories\nthrough ceremony. The knowledge and skills in my\nhusband were inherited as well.\nI had intended to use the teleportation device as\npart of our escape, but I decided to use it to\nreturn to my tribe. I felt the need to pass on\nmy memories even if I were to die there and then.",
+          "fr": "Nous sommes issus d'une tribu qui transmet ses souvenirs\npar un rituel. Le savoir et les compétences de mon mari\nlui avaient ainsi été légués.\nJ'avais prévu d'utiliser le téléporteur pour fuir,\nmais j'ai décidé de m'en servir pour rejoindre ma tribu.\nJe sentais qu'il me fallait transmettre mes souvenirs,\nmême si je devais mourir sur-le-champ."
+        },
+        {
+          "id": 38,
+          "en": "I arrived in the town on the Hawk's Wing, where\nmy tribe still lived in the middle of a forest.\nThey were trying to use one of my husband's\nlevistones to elevate the whole town in order to\nescape <U+001F>n<U+0010>脁<U+FF81>the shadow<U+001B> that appeared so suddenly.\n\nI told them my plight, and they understood.\nThey immediately began the ceremony of\nmemory succession...",
+          "fr": "Je suis arrivée à la Ville sur l'Aile du Faucon, où ma\ntribu vivait encore au cœur d'une forêt.\nIls tentaient d'utiliser l'une des lévipierres de mon mari\npour élever toute la ville dans les airs afin d'échapper à\n<U+001F>n<U+0010>脁<U+FF81>l'ombre<U+001B> apparue si soudainement.\n\nJe leur ai fait part de ma détresse, et ils ont compris.\nIls ont aussitôt entamé le rituel de\ntransmission des souvenirs..."
+        },
+        {
+          "id": 39,
+          "en": "　<U+0010>䅁<U+FF41>World: A<U+001B>\n　<U+0010>䅁<U+FF41>Place: Town on the Hawk's Wing<U+001B>\n\n　Inherited Memories -01-",
+          "fr": "<U+0010>䅁<U+FF41>Monde : A<U+001B>\n　<U+0010>䅁<U+FF41>Lieu : Ville sur l'Aile du Faucon<U+001B>\n\n　Souvenirs hérités -01-"
+        },
+        {
+          "id": 40,
+          "en": "\"<U+001F>e<U+0010>脁<U+FF81>Your memories have great meaning.<U+001B>\n And as you yourself have noticed,\n your story, and the recent calamity,\n are very likely closely linked.\"\n\nI don't know...\nMy story is about a scientist\nand an ordinary mother and child.",
+          "fr": "« <U+001F>e<U+0010>脁<U+FF81>Tes souvenirs ont une grande importance.<U+001B>\n Et comme tu l'as toi-même remarqué,\n ton histoire et la récente calamité\n sont très probablement étroitement liées. »\n\nJe l'ignore...\nMon histoire est celle d'un scientifique,\nd'une simple mère et de son enfant."
+        },
+        {
+          "id": 41,
+          "en": "The story I am about to tell you may lead\nthose already in the depths of despair\nto <U+001F>f<U+0010>脁<U+FF81>further confusion<U+001B>.\n\n\"We intend to lock these pages away,\n never to be read by anyone outside.\"",
+          "fr": "L'histoire que je m'apprête à vous conter risque de\nplonger ceux qui sont déjà au bord du désespoir\ndans <U+001F>f<U+0010>脁<U+FF81>une plus grande confusion<U+001B>.\n\n« Nous avons l'intention d'enfermer ces pages,\n afin qu'elles ne soient jamais lues à l'extérieur. »"
+        },
+        {
+          "id": 42,
+          "en": "\"By the time your story is excavated and\n read by understanding souls in the future,\n the story would have long become legend.\n It is only our <U+001F>g<U+0010>脁<U+FF81>duty<U+001B> to preserve our stories;\n they provide proof of a life once lived.\n\n Please, tell us your story.\n The one deeply etched into your memories...\"",
+          "fr": "« Lorsque ton récit sera exhumé et lu\n par des âmes éclairées dans le futur,\n cette histoire sera depuis longtemps devenue légende.\n Il est de notre <U+001F>g<U+0010>脁<U+FF81>devoir<U+001B> de préserver nos récits ;\n ils sont la preuve d'une vie jadis vécue.\n\n Je t'en prie, raconte-nous ton histoire.\n Celle qui est profondément gravée dans ta mémoire... »"
+        },
+        {
+          "id": 45,
+          "en": "\"So what you just told is all\n memory you have inherited?\"\n\nYes.\nMemory succession is a dying art.\nIn order to preserve this memory for a\nlonger time, I thought it best to leave it\nin writing.",
+          "fr": "« Ainsi, ce que tu viens de raconter représente\n tous les souvenirs dont tu as hérité ? »\n\nOui.\nLa transmission des souvenirs est un art en voie de disparition.\nAfin de préserver cette mémoire plus longtemps,\nj'ai jugé préférable de la consigner par écrit."
+        },
+        {
+          "id": 46,
+          "en": "\"Do you think there is any relation between\n your memory and the Four Fiends wreaking\n havoc on our world now?\"\n\nThat, I cannot say with any certainty.\nBut there are curious similarities\nas to where things happened.",
+          "fr": "« Penses-tu qu'il existe un lien entre\n tes souvenirs et les Quatre Démons qui ravagent\n actuellement notre monde ? »\n\nCela, je ne saurais l'affirmer avec certitude.\nMais il existe d'étranges similitudes\nquant aux lieux où les événements se sont produits."
+        },
+        {
+          "id": 48,
+          "en": "<U+0010>䅁<U+FF41>■Report 003<U+001B>\nWorld <U+001F>q<U+0010>脁<U+FF81>beyond \"the door to the Rift\"<U+001B>\nin ruins and had no signs of life.\n\n\"Crystal ore\" obtained in the alien world\nnow undergoing experiments at the lab.\n\nDetails of experiments undisclosed, but\nstate apparently shows keen interest.",
+          "fr": "<U+0010>䅁<U+FF41>■Rapport 003<U+001B>\nMonde <U+001F>q<U+0010>脁<U+FF81>au-delà de « la porte de la Faille »<U+001B>\nen ruines et dépourvu de tout signe de vie.\n\n« Minerai cristallin » rapporté de l'autre monde\nactuellement en cours d'expérimentation au labo.\n\nDétails des expériences confidentiels, mais\nl'État semble porter un vif intérêt au projet."
+        },
+        {
+          "id": 49,
+          "en": "<U+0010>䅁<U+FF41>■Report 019<U+001B>\nDragon discovered in alien world.\nArmed forces deployed, contact attempted.\nHalf of our troops are now dead.\n\n<U+001F>r<U+0010>脁<U+FF81>It is thought to have intelligence.<U+001B>\nBut communication remains difficult.",
+          "fr": "<U+0010>䅁<U+FF41>■Rapport 019<U+001B>\nDragon découvert dans l'autre monde.\nForces armées déployées, tentative de contact.\nLa moitié de nos troupes est désormais morte.\n\n<U+001F>r<U+0010>脁<U+FF81>On lui prête une certaine intelligence.<U+001B>\nMais la communication demeure difficile."
+        },
+        {
+          "id": 50,
+          "en": "<U+0010>䅁<U+FF41>■Notes 005<U+001B>\nAnalysis continues of \"crystal ore\"\nbrought back by exploration team.\nCultured samples show incredible growth\nspeed. Most certainly a life form, but\nno signs of its own will confirmed.\n\nPotential for military use acknowledged.\nResearch continues.",
+          "fr": "<U+0010>䅁<U+FF41>■Notes 005<U+001B>\nPoursuite de l'analyse du « minerai cristallin »\nrapporté par l'équipe d'exploration.\nLes échantillons cultivés affichent une vitesse\nde croissance prodigieuse. Forme de vie avérée,\nmais aucun signe de volonté propre confirmé.\n\nPotentiel militaire reconnu.\nLes recherches se poursuivent."
+        },
+        {
+          "id": 51,
+          "en": "<U+0010>䅁<U+FF41>■Notes 008<U+001B>\nMass-production of simulated life\nbased on crystal ore successful.\nWe name them manikins.\n\nBut <U+001F>t<U+0010>脁<U+FF81>still no sign of will<U+001B>.\nEmploying help of a capable Lufenian\nscientist to attempt transplanting\nmemory facsimiles.",
+          "fr": "<U+0010>䅁<U+FF41>■Notes 008<U+001B>\nProduction de masse d'êtres synthétiques à partir\ndu minerai cristallin réussie.\nNous les baptisons « simulacres ».\n\nMais <U+001F>t<U+0010>脁<U+FF81>toujours aucun signe de volonté<U+001B>.\nRecours à un brillant scientifique lufénien pour\ntenter de greffer des fac-similés de souvenirs."
+        },
+        {
+          "id": 52,
+          "en": "<U+0010>䅁<U+FF41>■Notes 016<U+001B>\nMemories taken from 10+ subjects used to\ngenerate lovely little monster.\n\nMethod inefficient for military use,\nbut important step in research.\n\nThermal disposal of memory subjects in\ninterest of confidentiality retention.",
+          "fr": "<U+0010>䅁<U+FF41>■Notes 016<U+001B>\nSouvenirs prélevés sur plus de 10 sujets utilisés\npour engendrer un charmant petit monstre.\n\nMéthode inefficace à des fins militaires,\nmais étape majeure dans les recherches.\n\nÉlimination thermique des sujets donneurs\npar mesure de confidentialité."
+        },
+        {
+          "id": 53,
+          "en": "<U+0010>䅁<U+FF41>■Notes 020<U+001B>\nMonster shows extraordinary potential in\nphysical and magic abilities. Growing\nmilitary interest as practical weapon\napplication.\n\nCurrently under observation at scientist's\nresidence. Hope for no confusion with\nhuman <U+001F>u<U+0010>脁<U+FF81>child<U+001B>.",
+          "fr": "<U+0010>䅁<U+FF41>■Notes 020<U+001B>\nLe monstre révèle un potentiel extraordinaire sur\nle plan physique et magique. Intérêt croissant de\nl'armée pour une application en tant qu'arme.\n\nActuellement en observation au domicile du savant.\nEspérons qu'il n'y ait aucune confusion avec\nun <U+001F>u<U+0010>脁<U+FF81>enfant<U+001B> humain."
+        },
+        {
+          "id": 55,
+          "en": "<U+0010>䅁<U+FF41>■Notes 024<U+001B>\nNever pleasant looking inside incubator.\nWhen I approach, multiple bodies take on\nmy face and come at me. They seem to\nchange form in response to any nearby\nlife-form.\n\nProposition for military use in current\nstate rejected as impractical.",
+          "fr": "<U+0010>䅁<U+FF41>■Notes 024<U+001B>\nIl n'est jamais agréable de regarder dans l'incubateur.\nQuand j'approche, plusieurs corps prennent mon\nvisage et se ruent vers moi. Ils semblent changer\nde forme au contact de toute forme de vie proche.\n\nProposition d'usage militaire en l'état\nrejetée car irréalisable."
+        },
+        {
+          "id": 56,
+          "en": "<U+0010>䅁<U+FF41>■Notes 026<U+001B>\nComplete memory removal and transplant to\nsimulated life successful for first time.\nNamed Cosmos to signify order.\n\nSubject is Lufenian female.\nStudy undisclosed to subject.\nScientist claims key to be an <U+001F>v<U+0010>脁<U+FF81>unclouded mind<U+001B>,\nbut how this can be determined is unknown.",
+          "fr": "<U+0010>䅁<U+FF41>■Notes 026<U+001B>\nExtraction complète et greffe de souvenirs sur une\nvie synthétique réussies pour la première fois.\nBaptisée Cosmos pour symboliser l'ordre.\n\nLe sujet est une femme lufénienne.\nÉtude tenue secrète vis-à-vis du sujet.\nLe savant affirme que la clé réside dans un <U+001F>v<U+0010>脁<U+FF81>esprit pur<U+001B>,\nmais la manière de le déterminer reste inconnue."
+        },
+        {
+          "id": 57,
+          "en": "<U+0010>䅁<U+FF41>■Notes 027<U+001B>\nMilitary request for dissection of subject\nrejected by scientist, who seems to have\nbecome intimately familiar with subject.\n\nPerhaps military unable to strong-arm the\nscientist since he has earned recognition\nfor creating monster. Military decided to\ncut off research funds instead.",
+          "fr": "<U+0010>䅁<U+FF41>■Notes 027<U+001B>\nDemande de dissection du sujet par l'armée rejetée\npar le scientifique, qui semble avoir tissé des\nliens étroits avec le sujet.\n\nL'armée ne peut sans doute pas faire pression sur\nlui depuis qu'il a été reconnu pour la création du\nmonstre. Elle a décidé de lui couper les vivres."
+        },
+        {
+          "id": 59,
+          "en": "<U+0010>䅁<U+FF41>■Notes 027<U+001B>\nSince funds cut off, research is at\nstandstill. We have nothing to do.\n\nWar seems to be getting worse.\n\nThe monster has grown and was supposed\nto have annihilated the other country.\nBut still no sign of peace.",
+          "fr": "<U+0010>䅁<U+FF41>■Notes 027<U+001B>\nDepuis la coupure des fonds, les recherches sont au\npoint mort. Nous n'avons rien à faire.\n\nLa guerre semble s'aggraver.\n\nLe monstre a grandi et était censé avoir\nannihilé le pays voisin.\nMais toujours aucun signe de paix."
+        },
+        {
+          "id": 60,
+          "en": "<U+0010>䅁<U+FF41>■Notes 032<U+001B>\nSuccessful memory transplant test case\nCosmos <U+001F>w<U+0010>脁<U+FF81>confiscated<U+001B> by military―to make\nher control the monster, they say.\n\nHave not seen her or the scientist\nsince <U+001F>x<U+0010>脁<U+FF81>parting ways<U+001B> with them that day.\n\nWish I had a wife as pretty as her.",
+          "fr": "<U+0010>䅁<U+FF41>■Notes 032<U+001B>\nLe sujet réussi de greffe de mémoire, Cosmos,\na été <U+001F>w<U+0010>脁<U+FF81>confisqué<U+001B> par l'armée ― pour la forcer\nà contrôler le monstre, paraît-il.\n\nJe n'ai revu ni elle ni le savant depuis\nque nous nous sommes <U+001F>x<U+0010>脁<U+FF81>séparés<U+001B> ce jour-là.\n\nJ'aimerais avoir une femme aussi jolie qu'elle."
+        },
+        {
+          "id": 61,
+          "en": "<U+0010>䅁<U+FF41>■Notes 035<U+001B>\nIncident in Melmond―scientist, monster,\nand Cosmos now missing. Rumors of military\nexecutions as part of search efforts and\nconfidentiality retention.\n\nDoor to the Rift in Onrac has vanished.\nNo connection established between the\nincidents.",
+          "fr": "<U+0010>䅁<U+FF41>■Notes 035<U+001B>\nIncident à Melmond ― le savant, le monstre et\nCosmos sont portés disparus. Rumeurs d'exécutions\nmilitaires dans le cadre des recherches et du\nmaintien du secret.\n\nLa porte de la Faille à Onrac a disparu.\nAucun lien établi entre ces incidents."
+        },
+        {
+          "id": 62,
+          "en": "I heard a voice speak to me as I laid\ndying―and that voice was my own.\n\nMy words were the only clues I had of the\nrealm in which I found myself―in which I\nassumed time has been frozen for 2000 years.\n\nThe life of endless solitude felt like a\nnightmare from which there is no waking.",
+          "fr": "J'ai entendu une voix me parler alors que j'agonisais\n― et cette voix était la mienne.\n\nMes propres mots étaient les seuls indices sur\nle monde où je me trouvais ― un monde où je pensais\nle temps figé depuis 2000 ans.\n\nCette vie de solitude infinie ressemblait à un\ncauchemar dont on ne se réveille jamais."
+        },
+        {
+          "id": 63,
+          "en": "In the present, I no longer have an interest\nin carrying my future self back to the past.\n\nBut 2000 years is excruciatingly long.\n\nAs I imagined the hatred building inside me\nthat would eventually and inevitably lead to\nmake an irreparable mistake, all I could do\nwas cower in fear.",
+          "fr": "À présent, je n'ai plus aucun désir de ramener\nmon moi futur dans le passé.\n\nMais 2000 ans représentent une éternité.\n\nEn imaginant la haine grandir en moi, qui finirait\ninévitablement par me pousser à commettre une erreur\nirréparable, je ne pouvais que trembler de peur."
+        },
+        {
+          "id": 64,
+          "en": "As I wandered, I happened upon a man who had\nlost sight of what to protect―and learned that\nthis realm was not 2000 years in the past.\n\nWith the man was a woman without warmth,\nand a giant beast curled into a ball.\nThe beast spoke; he was struggling to\ndeny his own destructive nature.\nI could not help but reach out to him.",
+          "fr": "Au fil de mon errance, j'ai croisé un homme qui ne\nsavait plus quoi protéger ― et j'ai appris que ce monde\nn'était pas 2000 ans dans le passé.\n\nAvec lui se trouvaient une femme dénuée de chaleur\net une bête géante roulée en boule.\nLa bête parlait ; elle luttait pour renier\nsa propre nature destructrice.\nJe n'ai pu m'empêcher de lui tendre la main."
+        },
+        {
+          "id": 65,
+          "en": "I often think of the start of the cycle.\n\nI as Chaos summon me from the future;\nonce summoned, I become Chaos.\n\nThis cursed cycle could not have started unless\none other than myself carried me to the past.\n\nI wonder if the truth will ever be revealed.",
+          "fr": "Je songe souvent au commencement du cycle.\n\nEn tant que Chaos, j'invoque mon moi du futur ;\nune fois invoqué, je deviens Chaos.\n\nCe cycle maudit n'aurait jamais pu débuter sans\nquelqu'un d'autre que moi pour me mener dans le passé.\n\nJe me demande si la vérité sera un jour révélée."
+        },
+        {
+          "id": 78,
+          "en": "Where the rip in time-space occurred,\nand where the Four Fiends now dwell...\nThe scenery in both locations match\nwith what remains in my memory.\n\n\"Thank you for sharing your story.\n It shall be passed on as recorded.\"",
+          "fr": "Là où la déchirure spatio-temporelle s'est produite,\net là où résident désormais les Quatre Démons...\nLes paysages de ces deux lieux correspondent\nà ce qu'il reste dans ma mémoire.\n\n« Merci d'avoir partagé ton récit.\n Il sera transmis tel qu'il a été consigné. »"
+        },
+        {
+          "id": 79,
+          "en": "Lukahn, please let me ask you one question\nbefore we finish.\nThe Warrior of Light―the one you predicted\nwould <U+001F>o<U+0010>脁<U+FF81>save the world from this calamity<U+001B>\nwith crystal in hand―is he really coming?\n\n\"I am called an oracle, but I am\n actually a historian.\"",
+          "fr": "Lukahn, permets-moi de te poser une question\navant de terminer.\nLe Guerrier de la Lumière ― celui dont tu as prédit\nqu'il <U+001F>o<U+0010>脁<U+FF81>sauverait le monde de cette calamité<U+001B>,\ncristal en main ― viendra-t-il vraiment ?\n\n« On m'appelle oracle, mais je suis\n en réalité un historien. »"
+        },
+        {
+          "id": 80,
+          "en": "\"<U+001F>p<U+0010>脁<U+FF81>History must always converge.<U+001B> I feel faint\n signs of it coming from the distant worlds.\n\n The Warrior of Light shall come indeed.\n\n And he shall liberate this world...\n no, the people of this world\n from the cycle of negativity.\"",
+          "fr": "« <U+001F>p<U+0010>脁<U+FF81>L'histoire doit toujours converger.<U+001B> J'en perçois\n les signes ténus depuis les mondes lointains.\n\n Le Guerrier de la Lumière viendra bel et bien.\n\n Et il libérera ce monde...\n non, les habitants de ce monde,\n de ce cycle de négativité. »"
+        },
+        {
+          "id": 81,
+          "en": "<U+0010>䅁<U+FF41>■Report 025<U+001B>\nWaste materials from lab increases.\nA brief view inside a tightly sealed\nbox yields a hideous figure.\n\nMotions awkward―unclear if human or not.\n\nDisposed of through the \"door to the Rift\"\nas per procedure.",
+          "fr": "<U+0010>䅁<U+FF41>■Rapport 025<U+001B>\nLes déchets provenant du labo s'accumulent.\nUn bref coup d'œil dans une caisse hermétique\nrévèle une silhouette hideuse.\n\nMouvements maladroits ― difficile de dire si c'est humain.\n\nÉliminé par « la porte de la Faille »\nconformément à la procédure."
+        },
+        {
+          "id": 82,
+          "en": "<U+0010>䅁<U+FF41>■Report 034<U+001B>\n\"Door to the Rift\" is lost.\nStrong magic? Details unknown.\n\nResearch comes to abrupt end.\nState may physically blockade Onrac region\nto mask evidence of any research.\n\nOur own lives are in jeopardy.",
+          "fr": "<U+0010>䅁<U+FF41>■Rapport 034<U+001B>\nLa « porte de la Faille » a disparu.\nPuissante magie ? Détails inconnus.\n\nArrêt brutal des recherches.\nL'État pourrait instaurer un blocus de la région\nd'Onrac pour effacer toute preuve des recherches.\n\nNos propres vies sont en danger."
+        },
+        {
+          "id": 83,
+          "en": "<U+0010>䅁<U+FF41>■Report 038<U+001B>\nState may review our worth if we can\nbring back door to the Rift and restart\nthe experiments, but clues unavailable.\n\nTo open it again requires <U+001F>s<U+0010>脁<U+FF81>tremendous force<U+001B>.\nPerhaps enough to destroy our world.",
+          "fr": "<U+0010>䅁<U+FF41>■Rapport 038<U+001B>\nL'État pourrait reconsidérer notre utilité si nous\nparvenons à rouvrir la porte de la Faille et à reprendre\nles expériences, mais nous n'avons aucune piste.\n\nLa rouvrir exige une <U+001F>s<U+0010>脁<U+FF81>force colossale<U+001B>.\nPeut-être suffisante pour détruire notre monde."
+        },
+        {
+          "id": 84,
+          "en": "<U+0010>䅁<U+FF41>■Notes 037<U+001B>\nMilitary on orders to expunge all persons\nwith any knowledge on experiments.\n\nLab is on fire as I write this. But there's\nno way I'm <U+001F>y<U+0010>脁<U+FF81>letting go<U+001B> of these documents.\nThis will be my last stand.\n\nSucks to know you're gonna be killed.",
+          "fr": "<U+0010>䅁<U+FF41>■Notes 037<U+001B>\nL'armée a reçu l'ordre d'éliminer quiconque a\nconnaissance des expériences.\n\nLe labo est en feu pendant que j'écris ceci.\nMais hors de question d'<U+001F>y<U+0010>脁<U+FF81>abandonner<U+001B> ces documents.\nCe sera mon dernier baroud d'honneur.\n\nÇa craint de savoir qu'on va se faire tuer."
+        },
+        {
+          "id": 85,
+          "en": "\"Power...I desire.\n Give unto...thy flesh and\n ...shall give unto thee...\n\n If true...were in thy possession\n ...false creation...shall be facile...\n\n <U+001F>{<U+0010>脁<U+FF81>Fight and gain power.<U+001B>\n ...offer unto me that power.\"",
+          "fr": "« Le pouvoir... je le désire.\n Cède... ta chair et\n ... te sera accordé...\n\n Si le vrai... était en ta possession\n ... la fausse création... serait aisée...\n\n <U+001F>{<U+0010>脁<U+FF81>Combats et acquiers de la puissance.<U+001B>\n ... fais-moi offrande de cette puissance. »"
+        },
+        {
+          "id": 86,
+          "en": "\"If...corpse should...offered,\n I shall ready anew...purified vessel.\n\n Stay thy efforts to obtain...\n ...great strength to distort the realms.\n\n Spend thy life in solitude here,\n or wager...glint of hope.\n ...thine to choose.\"",
+          "fr": "« Si... une dépouille est... offerte,\n je préparerai un nouveau... réceptacle purifié.\n\n Poursuis tes efforts pour obtenir...\n ... la force immense capable d'altérer les mondes.\n\n Passe ta vie dans la solitude ici,\n ou parie... sur une lueur d'espoir.\n ... à toi de choisir. »"
+        },
+        {
+          "id": 87,
+          "en": "<U+0010>䅁<U+FF41>■Record 000<U+001B>\nAgreed on pact with Shinryu.\nGave my physical being for everlasting soul.\n\nChaos and Cosmos also seem to have reached\nrespective agreements. Their souls are now\nworthy of gods.",
+          "fr": "<U+0010>䅁<U+FF41>■Archives 000<U+001B>\nPacte conclu avec Shinryu.\nJ'ai cédé mon enveloppe charnelle pour une âme éternelle.\n\nChaos et Cosmos semblent également avoir conclu\nleurs accords respectifs. Leurs âmes sont désormais\ndignes de dieux."
+        },
+        {
+          "id": 88,
+          "en": "<U+0010>䅁<U+FF41>■Record 001<U+001B>\nCosmos <U+001F>|<U+0010>脁<U+FF81>summons memories<U+001B>.\nBegins using them as her pawns.\nChaos follows suit.\n\nOne possesses mind of extreme strength.\nSuch fortitude leaves one puzzled...\nPossible deep relation with Shinryu?",
+          "fr": "<U+0010>䅁<U+FF41>■Archives 001<U+001B>\nCosmos <U+001F>|<U+0010>脁<U+FF81>invoque des souvenirs<U+001B>.\nCommence à s'en servir comme pions.\nChaos lui emboîte le pas.\n\nL'un d'eux possède un esprit d'une force extrême.\nUne telle trempe laisse perplexe...\nLien profond possible avec Shinryu ?"
+        },
+        {
+          "id": 89,
+          "en": "<U+0010>䅁<U+FF41>■Record 002<U+001B>\nThe summoned, debilitated through battle,\nare purified by Shinryu.\n\nTheir memories are returned to the state\nof when they were first summoned.\n\nThree damaged bodies, unable to withstand\npurification, have perished.",
+          "fr": "<U+0010>䅁<U+FF41>■Archives 002<U+001B>\nLes invoqués, affaiblis par les combats,\nsont purifiés par Shinryu.\n\nLeurs souvenirs sont ramenés à l'état\nde leur toute première invocation.\n\nTrois corps endommagés, incapables de supporter\nla purification, ont péri."
+        },
+        {
+          "id": 90,
+          "en": "<U+0010>䅁<U+FF41>■Record 003<U+001B>\nThe door to the Rift made its mark in this\nrealm by leaving gateways to other realms.\n\nSome among the summoned have begun taking\ncontrol of these gateways.\n\nShinryu attracts the gateways, which in turn\nare influenced by memories in the realms.",
+          "fr": "<U+0010>䅁<U+FF41>■Archives 003<U+001B>\nLa porte de la Faille a laissé son empreinte en ce\nmonde sous forme de portails vers d'autres mondes.\n\nCertains invoqués ont commencé à prendre\nle contrôle de ces portails.\n\nShinryu attire les portails, qui sont à leur tour\ninfluencés par les souvenirs des différents mondes."
+        },
+        {
+          "id": 91,
+          "en": "<U+0010>䅁<U+FF41>■Record 004<U+001B>\nA question I have never entertained\nbefore has now seized my mind.\n\nIs <U+001F>}<U+0010>脁<U+FF81>my memory<U+001B> unclouded?\n\nThere is an abundance of ore in this realm.\nIt may be worth the effort to create\nanother manikin as perfect as Cosmos.",
+          "fr": "<U+0010>䅁<U+FF41>■Archives 004<U+001B>\nUne question que je ne m'étais jamais posée\nobsède désormais mon esprit.\n\n<U+001F>}<U+0010>脁<U+FF81>Ma mémoire<U+001B> est-elle pure ?\n\nLe minerai abonde dans ce monde.\nCela vaut peut-être la peine de créer\nun autre simulacre aussi parfait que Cosmos."
+        },
+        {
+          "id": 92,
+          "en": "<U+0010>䅁<U+FF41>■Record 005<U+001B>\nAttempts at embedding my own memories to\nmanikins fail.\n\nLike the \"failures\" of my old experiments,\nthey do not retain human likeness.\n\nNo complete memory transplant could be done.",
+          "fr": "<U+0010>䅁<U+FF41>■Archives 005<U+001B>\nLes tentatives d'implantation de mes propres\nsouvenirs dans des simulacres échouent.\n\nTout comme les « ratés » de mes anciennes expériences,\nils ne conservent pas d'apparence humaine.\n\nAucune greffe complète de mémoire n'a pu être menée à bien."
+        },
+        {
+          "id": 93,
+          "en": "<U+0010>䅁<U+FF41>■Record 006<U+001B>\nMemory successfully embedded in experiment.\nConfirmed non-crystallization of body.\n\nDifficult to sense any will in its eyes,\nperhaps caused by incomplete transplant.\n\nObservation by placing it under <U+001F>~<U+0010>脁<U+FF81>battle<U+001B>\nconditions with the summoned.",
+          "fr": "<U+0010>䅁<U+FF41>■Archives 006<U+001B>\nMémoire implantée avec succès lors de l'expérience.\nNon-cristallisation du corps confirmée.\n\nDifficile de percevoir une volonté dans son regard,\npeut-être en raison d'une greffe incomplète.\n\nObservation en le plaçant dans des conditions\nde <U+001F>~<U+0010>脁<U+FF81>combat<U+001B> face aux invoqués."
+        },
+        {
+          "id": 94,
+          "en": "<U+0010>䅁<U+FF41>■Record 007<U+001B>\nManikins with transplanted memories gain\nCosmos's powers. Thereafter confirmed one\nmay lose its memory but <U+001F><U+0010>脁<U+FF81>retain its resolve<U+001B>\neven through purification.\n\nFailures disposed of near former disposal site.\nThey transform in likeness to the summoned...",
+          "fr": "<U+0010>䅁<U+FF41>■Archives 007<U+001B>\nLes simulacres dotés de souvenirs greffés acquièrent\nles pouvoirs de Cosmos. Il a ensuite été confirmé que\nl'un d'eux peut perdre la mémoire mais <U+001F> <U+0010>脁<U+FF81>garder sa volonté<U+001B>\nmême après la purification.\n\nLes ratés sont éliminés près de l'ancienne décharge.\nIls prennent l'apparence des invoqués..."
+        },
+        {
+          "id": 95,
+          "en": "<U+0010>䅁<U+FF41>■Record 008<U+001B>\nLifespans exceed that of what the\nsummoned can sustain without purification.\n\nConfirmed that not only the divine but\nall life in this realm are unaging.\n\nThe time-space continuum in this realm\nmust be warped.",
+          "fr": "<U+0010>䅁<U+FF41>■Archives 008<U+001B>\nLa longévité dépasse ce que les invoqués\npeuvent endurer sans purification.\n\nIl est confirmé que non seulement les divinités,\nmais toute forme de vie en ce monde ne vieillit pas.\n\nLe continuum espace-temps de ce monde\ndoit être altéré."
+        },
+        {
+          "id": 96,
+          "en": "What Chaos―the weapon born amidst the\nwar―brought upon the world was not peace,\nbut fear, despair...and more warfare.\n\nChaos would later lose someone precious\nbefore he was locked into an unknown world.\n\nThere he was given another order: to\ncreate a path to the door to the Rift.",
+          "fr": "Ce que Chaos ― l'arme née au cœur de la guerre ―\na apporté au monde, ce n'est pas la paix,\nmais la peur, le désespoir... et toujours plus de guerre.\n\nChaos perdra plus tard un être cher avant d'être\nenfermé dans un monde inconnu.\n\nLà, il reçut un autre ordre : tracer\nun chemin vers la porte de la Faille."
+        },
+        {
+          "id": 97,
+          "en": "<U+001F><U+0010>脁<U+FF81>Through countless battles,<U+001B>\nChaos gained immense strength.\nBut the path was not to be found.\nThe scientist Cid―who had originally\nforced him into the cycle―was losing\nhope of ever finding his way home.\n\nThen we were shown new hope―not from\ngods, but from powerless pawns.",
+          "fr": "<U+001F>€<U+0010>脁<U+FF81>Au fil d'innombrables batailles,<U+001B>\nChaos acquit une puissance immense.\nMais le chemin demeurait introuvable.\nLe savant Cid ― qui l'avait initialement\nprécipité dans le cycle ― perdait tout\nespoir de retrouver un jour le chemin de chez lui.\n\nC'est alors qu'un nouvel espoir nous apparut ― non pas\ndes dieux, mais de simples pions impuissants."
+        },
+        {
+          "id": 98,
+          "en": "In the midst of battle, pawns of discord\ndiscovered a door where the experimental\n\"failures\" had been discarded in the past.\nThey used the door to their advantage.\n\nPawns of harmony were pushed to the brink\nof extinction in the struggle against the\n\"failures.\"",
+          "fr": "Au cœur de la bataille, les pions de la discorde\ndécouvrirent une porte où les « ratés » des\nexpériences avaient autrefois été jetés.\nIls utilisèrent cette porte à leur avantage.\n\nLes pions de l'harmonie furent poussés au bord\nde l'extinction dans leur lutte contre\nles « ratés »."
+        },
+        {
+          "id": 99,
+          "en": "But <U+001F><U+0010>脁<U+FF81>they did not give up<U+001B>.\nThe few pawns that had remaining strength\ndestroyed the door to the Rift and sent the\n\"failures\" to oblivion.\n\nThat was the path that led to the Rift.\n\nCid was convinced that all hope was\nnow lost.",
+          "fr": "Mais <U+001F> <U+0010>脁<U+FF81>ils n'abandonnèrent pas<U+001B>.\nLes rares pions ayant encore des forces\ndétruisirent la porte de la Faille et précipitèrent\nles « ratés » dans le néant.\n\nTel était le chemin menant à la Faille.\n\nCid était convaincu que tout espoir était\ndésormais perdu."
+        },
+        {
+          "id": 100,
+          "en": "When he was still a child, Chaos was very\nmuch attached to his creator and his wife.\n\n<U+001F><U+0010>脁<U+FF81>He never questioned<U+001B> his love for them,\nnor his mission to gain strength.\n\nBecause that strength was to protect the\npeople from threats―to save the world.",
+          "fr": "Lorsqu'il était encore enfant, Chaos était très\nattaché à son créateur et à sa femme.\n\n<U+001F>‚<U+0010>脁<U+FF81>Il n'a jamais douté<U+001B> de son amour pour eux,\nni de sa mission de gagner en puissance.\n\nCar cette puissance devait protéger le peuple\ndes menaces ― sauver le monde."
+        },
+        {
+          "id": 101,
+          "en": "But when his powers began being used for\ndestruction, Chaos began to feel a hatred\nfor Cid.\n\nAnd when he became aware of his own demise,\nhe imprisoned his own creator into\n\"the other realm\"―of nightmares from\nwhich you can never wake.",
+          "fr": "Mais lorsque ses pouvoirs furent utilisés pour\nla destruction, Chaos commença à éprouver\nde la haine envers Cid.\n\nEt lorsqu'il prit conscience de sa propre fin,\nil emprisonna son propre créateur dans\n« l'autre monde » ― celui des cauchemars\ndont on ne peut jamais s'éveiller."
+        },
+        {
+          "id": 102,
+          "en": "The memory of \"her\" from which I derive...\nThe defeats that constitute the memory of\nthe \"goddess of harmony\"...\n\nWith all of my memories regained,\nI lighted on this land and saw a\nmost beautiful sky of blue.",
+          "fr": "Le souvenir d'« elle » dont je suis issue...\nLes défaites qui constituent la mémoire de\nla « déesse de l'harmonie »...\n\nAyant recouvré tous mes souvenirs,\nje me suis posée sur cette terre et ai contemplé\nun ciel d'azur d'une beauté absolue."
+        },
+        {
+          "id": 103,
+          "en": "<U+001F><U+0010>脁<U+FF81>This realm, long lost<U+001B> within the Rift,\nis likely destined for eventual disintegration.\n\nAll shall become a phantom, leaving nothing\nbehind―as if nothing had ever existed.\n\nAnd yet, I remain convinced―",
+          "fr": "<U+001F>ƒ<U+0010>脁<U+FF81>Ce monde, perdu depuis longtemps<U+001B> dans la Faille,\nest sans doute voué à disparaître un jour.\n\nTout deviendra fantôme, ne laissant rien\nderrière soi ― comme si rien n'avait jamais existé.\n\nEt pourtant, je demeure convaincue ―"
+        },
+        {
+          "id": 104,
+          "en": "That even after the passage of eons,\npeace in the world―once sought by the\nfather and son―can be restored again.\n\nBy the warriors who have departed from\nthis world with crystals in their hands...",
+          "fr": "Que même après le passage des éons,\nla paix dans le monde ― jadis recherchée par\nle père et le fils ― pourra être restaurée.\n\nPar les guerriers qui ont quitté ce monde,\nleurs cristaux en main..."
+        },
+        {
+          "id": 105,
+          "en": "But he was wrong from the start―ever\nsince he was a scientist.\n\nFor force never resolves anything.\nHope is realized not through force, but\nthrough passion, determination, and faith.\n\nAs this realm vanishes, I pray―that the\nwarriors return to where they belong...",
+          "fr": "Mais il avait tort depuis le début ― depuis\nl'époque où il n'était qu'un scientifique.\n\nCar la force ne résout jamais rien.\nL'espoir se concrétise non par la force, mais\npar la passion, la détermination et la foi.\n\nTandis que ce monde s'efface, je prie ― pour que les\nguerriers retournent là où est leur place..."
+        },
+        {
+          "id": 106,
+          "en": "The beast often spoke of whence he came―of\nships that used wind to sail the skies, of\nprecision machines that moved like humans.\n\nHis stories were considered \"lore\" in my realm.\nIntrigued, we told one another about ourselves\nand imagined <U+001F>z<U+0010>脁<U+FF81>where we would return<U+001B>.\n\nI shall give a name to this beast one day.",
+          "fr": "La bête parlait souvent d'où elle venait ― de\nnavires fendant les cieux grâce au vent, de\nmachines de précision se mouvant comme des humains.\n\nSes récits passaient pour des « légendes » chez moi.\nIntrigués, nous nous sommes raconté nos vies\net avons imaginé <U+001F>z<U+0010>脁<U+FF81>où nous retournerions<U+001B>.\n\nJe donnerai un nom à cette bête un jour."
+        }
+      ]
+    },
+    {
+      "sub_index": 5,
+      "count": 22,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Edit Party",
+          "fr": "Modifier l'équipe"
+        },
+        {
+          "id": 1,
+          "en": "Change Name",
+          "fr": "Changer le nom"
+        },
+        {
+          "id": 2,
+          "en": "Delete Party",
+          "fr": "Supprimer l'équipe"
+        },
+        {
+          "id": 3,
+          "en": "Undecided",
+          "fr": "Indécis"
+        },
+        {
+          "id": 4,
+          "en": "Party A",
+          "fr": "Équipe A"
+        },
+        {
+          "id": 5,
+          "en": "Party B",
+          "fr": "Équipe B"
+        },
+        {
+          "id": 6,
+          "en": "Party C",
+          "fr": "Équipe C"
+        },
+        {
+          "id": 7,
+          "en": "Party D",
+          "fr": "Équipe D"
+        },
+        {
+          "id": 8,
+          "en": "Party E",
+          "fr": "Équipe E"
+        },
+        {
+          "id": 9,
+          "en": "Load party edit menu",
+          "fr": "Charger le menu d'édition d'équipe"
+        },
+        {
+          "id": 10,
+          "en": "OK",
+          "fr": "OK"
+        },
+        {
+          "id": 11,
+          "en": "[",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "]",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "Another character has this equipped.",
+          "fr": "Un autre personnage porte déjà cet objet."
+        },
+        {
+          "id": 14,
+          "en": "Do you wish to delete this party?",
+          "fr": "Voulez-vous supprimer cette équipe ?"
+        },
+        {
+          "id": 15,
+          "en": "Rename this party?",
+          "fr": "Renommer cette équipe ?"
+        },
+        {
+          "id": 16,
+          "en": "Other players can see your party name during wireless\nplay. Avoid entering any sensitive information.",
+          "fr": "Les autres joueurs voient le nom de votre équipe\nen sans-fil. Évitez toute donnée personnelle."
+        },
+        {
+          "id": 17,
+          "en": "Rename later",
+          "fr": "Renommer plus tard"
+        },
+        {
+          "id": 18,
+          "en": "<U+001E>␁<U+001E>━Set",
+          "fr": "<U+001E>␁<U+001E>━Équiper"
+        },
+        {
+          "id": 19,
+          "en": "<U+001E>、Look",
+          "fr": "<U+001E>、Examiner"
+        },
+        {
+          "id": 20,
+          "en": "<U+001E>⸁Customization",
+          "fr": "<U+001E>⸁Personnalisation"
+        },
+        {
+          "id": 21,
+          "en": "Job Bonus Settings",
+          "fr": "Bonus de job"
+        }
+      ]
+    },
+    {
+      "sub_index": 6,
+      "count": 9,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Set A",
+          "fr": "Jeu A"
+        },
+        {
+          "id": 1,
+          "en": "Set B",
+          "fr": "Jeu B"
+        },
+        {
+          "id": 2,
+          "en": "Set C",
+          "fr": "Jeu C"
+        },
+        {
+          "id": 3,
+          "en": "Set D",
+          "fr": "Jeu D"
+        },
+        {
+          "id": 4,
+          "en": "Set E",
+          "fr": "Jeu E"
+        },
+        {
+          "id": 5,
+          "en": "Lv 20",
+          "fr": "Niv. 20"
+        },
+        {
+          "id": 6,
+          "en": "Lv 50",
+          "fr": "Niv. 50"
+        },
+        {
+          "id": 7,
+          "en": "Lv 100",
+          "fr": "Niv. 100"
+        },
+        {
+          "id": 8,
+          "en": "-",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 7,
+      "count": 35,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Freelancer",
+          "fr": "Free-lance"
+        },
+        {
+          "id": 1,
+          "en": "Warrior",
+          "fr": "Guerrier"
+        },
+        {
+          "id": 2,
+          "en": "Monk",
+          "fr": "Moine"
+        },
+        {
+          "id": 3,
+          "en": "Thief",
+          "fr": "Voleur"
+        },
+        {
+          "id": 4,
+          "en": "Dark Knight",
+          "fr": "Chevalier noir"
+        },
+        {
+          "id": 5,
+          "en": "Dragoon",
+          "fr": "Chevalier dragon"
+        },
+        {
+          "id": 6,
+          "en": "White Mage",
+          "fr": "Mage blanc"
+        },
+        {
+          "id": 7,
+          "en": "Black Mage",
+          "fr": "Mage noir"
+        },
+        {
+          "id": 8,
+          "en": "Summoner",
+          "fr": "Invocateur"
+        },
+        {
+          "id": 9,
+          "en": "Mime",
+          "fr": "Mime"
+        },
+        {
+          "id": 10,
+          "en": "Knight",
+          "fr": "Chevalier"
+        },
+        {
+          "id": 11,
+          "en": "Samurai",
+          "fr": "Samouraï"
+        },
+        {
+          "id": 12,
+          "en": "Berserker",
+          "fr": "Berserker"
+        },
+        {
+          "id": 13,
+          "en": "Mystic Knight",
+          "fr": "Lame-mage"
+        },
+        {
+          "id": 14,
+          "en": "Ninja",
+          "fr": "Ninja"
+        },
+        {
+          "id": 15,
+          "en": "Sage",
+          "fr": "Sage"
+        },
+        {
+          "id": 16,
+          "en": "FL",
+          "fr": "FL"
+        },
+        {
+          "id": 17,
+          "en": "WR",
+          "fr": "GR"
+        },
+        {
+          "id": 18,
+          "en": "MO",
+          "fr": "MO"
+        },
+        {
+          "id": 19,
+          "en": "TF",
+          "fr": "VO"
+        },
+        {
+          "id": 20,
+          "en": "DK",
+          "fr": "CN"
+        },
+        {
+          "id": 21,
+          "en": "DG",
+          "fr": "CD"
+        },
+        {
+          "id": 22,
+          "en": "WM",
+          "fr": "MB"
+        },
+        {
+          "id": 23,
+          "en": "BM",
+          "fr": "MN"
+        },
+        {
+          "id": 24,
+          "en": "SM",
+          "fr": "IN"
+        },
+        {
+          "id": 25,
+          "en": "MM",
+          "fr": "MI"
+        },
+        {
+          "id": 26,
+          "en": "KN",
+          "fr": "CH"
+        },
+        {
+          "id": 27,
+          "en": "SA",
+          "fr": "SA"
+        },
+        {
+          "id": 28,
+          "en": "BR",
+          "fr": "BR"
+        },
+        {
+          "id": 29,
+          "en": "MK",
+          "fr": "LM"
+        },
+        {
+          "id": 30,
+          "en": "NJ",
+          "fr": "NJ"
+        },
+        {
+          "id": 31,
+          "en": "SG",
+          "fr": "SG"
+        },
+        {
+          "id": 32,
+          "en": "(",
+          "fr": ""
+        },
+        {
+          "id": 33,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 34,
+          "en": ")",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 8,
+      "count": 16,
+      "entries": [
+        {
+          "id": 0,
+          "en": "FL: No Bonus Effects",
+          "fr": "NI : Aucun effet bonus"
+        },
+        {
+          "id": 1,
+          "en": "WR: ATK +3",
+          "fr": "GR : ATQ +3"
+        },
+        {
+          "id": 2,
+          "en": "MO: Physical Attack Power x 1.5",
+          "fr": "MN : Puissance d'attaque physique x 1,5"
+        },
+        {
+          "id": 3,
+          "en": "TF: Initial EX & Assist Gauge +50%",
+          "fr": "VL : Jauge EX et Soutien initiale +50 %"
+        },
+        {
+          "id": 4,
+          "en": "DK: ATK +5 & DEF -3",
+          "fr": "CN : ATQ +5 et DÉF -3"
+        },
+        {
+          "id": 5,
+          "en": "DG: Jump Boost & Drain 10% HP",
+          "fr": "CD : Saut amélioré et Drain 10 % PV"
+        },
+        {
+          "id": 6,
+          "en": "WM: Bravery Recovery x 2",
+          "fr": "MB : Récupération de Bravoure x 2"
+        },
+        {
+          "id": 7,
+          "en": "BM: Magic Attack Power x 1.5",
+          "fr": "MN : Puissance d'attaque magique x 1,5"
+        },
+        {
+          "id": 8,
+          "en": "SM: Summonstone Use +1",
+          "fr": "IV : Utilisation de Chimérite +1"
+        },
+        {
+          "id": 9,
+          "en": "MM: Add foe's advanced job effect",
+          "fr": "MM : Ajoute l'effet de job avancé de l'ennemi"
+        },
+        {
+          "id": 10,
+          "en": "KN: ATK +2 & DEF +2\n<U+0010>ā<U+FF81>Warrior + White Mage<U+001B> to unlock.",
+          "fr": "CH : ATQ +2 et DÉF +2\n<U+0010>Ä<U+FF81>Guerrier + Mage blanc<U+001B> pour débloquer."
+        },
+        {
+          "id": 11,
+          "en": "SA: Iai Strike with first strike\n<U+0010>ā<U+FF81>Warrior + Dragoon<U+001B> to unlock.",
+          "fr": "SM : Frappe Iai dès le premier coup\n<U+0010>Ä<U+FF81>Guerrier + Chevalier dragon<U+001B> pour débloquer."
+        },
+        {
+          "id": 12,
+          "en": "BR: Initial Bravery x 2\n<U+0010>ā<U+FF81>Monk + Dark Knight<U+001B> to unlock.",
+          "fr": "BS : Bravoure initiale x 2\n<U+0010>Ä<U+FF81>Moine + Chevalier noir<U+001B> pour débloquer."
+        },
+        {
+          "id": 13,
+          "en": "MK: Damage 1/2, attacks x2 when in critical\n<U+0010>ā<U+FF81>Black Mage + Dark Knight<U+001B> to unlock.",
+          "fr": "CM : Dégâts 1/2, attaques x2 en état critique\n<U+0010>Ä<U+FF81>Mage noir + Chevalier noir<U+001B> pour débloquer."
+        },
+        {
+          "id": 14,
+          "en": "NJ: Assist Gauge filled and depletes slowly\n<U+0010>ā<U+FF81>Warrior + Monk + Thief<U+001B> to unlock.",
+          "fr": "NJ : Jauge de Soutien pleine et se vide lentement\n<U+0010>ā<U+FF81>Guerrier + Moine + Voleur<U+001B> pour débloquer."
+        },
+        {
+          "id": 15,
+          "en": "SG: EX Gauge Increase x 2\n<U+0010>ā<U+FF81>WM + BM + SM<U+001B> to unlock.",
+          "fr": "SG : Gain de jauge EX x 2\n<U+0010>ā<U+FF81>MB + MN + IV<U+001B> pour débloquer."
+        }
+      ]
+    },
+    {
+      "sub_index": 9,
+      "count": 26,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Normal",
+          "fr": "Normal"
+        },
+        {
+          "id": 1,
+          "en": "Alt 1",
+          "fr": "Tenue alt. 1"
+        },
+        {
+          "id": 2,
+          "en": "Normal",
+          "fr": "Normal"
+        },
+        {
+          "id": 3,
+          "en": "Alt 1",
+          "fr": "Tenue alt. 1"
+        },
+        {
+          "id": 4,
+          "en": "Alt 2",
+          "fr": "Tenue alt. 2"
+        },
+        {
+          "id": 5,
+          "en": "DLC 1",
+          "fr": "DLC 1"
+        },
+        {
+          "id": 6,
+          "en": "DLC 2",
+          "fr": "DLC 2"
+        },
+        {
+          "id": 7,
+          "en": "DLC 3",
+          "fr": "DLC 3"
+        },
+        {
+          "id": 8,
+          "en": "DLC 4",
+          "fr": "DLC 4"
+        },
+        {
+          "id": 9,
+          "en": "DLC 5",
+          "fr": "DLC 5"
+        },
+        {
+          "id": 10,
+          "en": "DLC 6",
+          "fr": "DLC 6"
+        },
+        {
+          "id": 11,
+          "en": "DLC 7",
+          "fr": "DLC 7"
+        },
+        {
+          "id": 12,
+          "en": "DLC 8",
+          "fr": "DLC 8"
+        },
+        {
+          "id": 13,
+          "en": "DLC 9",
+          "fr": "DLC 9"
+        },
+        {
+          "id": 14,
+          "en": "Alt 2",
+          "fr": "Tenue alt. 2"
+        },
+        {
+          "id": 15,
+          "en": "DLC 1",
+          "fr": "DLC 1"
+        },
+        {
+          "id": 16,
+          "en": "DLC 2",
+          "fr": "DLC 2"
+        },
+        {
+          "id": 17,
+          "en": "DLC 3",
+          "fr": "DLC 3"
+        },
+        {
+          "id": 18,
+          "en": "DLC 4",
+          "fr": "DLC 4"
+        },
+        {
+          "id": 19,
+          "en": "DLC 5",
+          "fr": "DLC 5"
+        },
+        {
+          "id": 20,
+          "en": "DLC 6",
+          "fr": "DLC 6"
+        },
+        {
+          "id": 21,
+          "en": "DLC 7",
+          "fr": "DLC 7"
+        },
+        {
+          "id": 22,
+          "en": "DLC 8",
+          "fr": "DLC 8"
+        },
+        {
+          "id": 23,
+          "en": "DLC 9",
+          "fr": "DLC 9"
+        },
+        {
+          "id": 24,
+          "en": "――",
+          "fr": ""
+        },
+        {
+          "id": 25,
+          "en": "――",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 10,
+      "count": 122,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Play as this character?",
+          "fr": "Incarner ce personnage ?"
+        },
+        {
+          "id": 1,
+          "en": "Fight against this character?",
+          "fr": "Affronter ce personnage ?"
+        },
+        {
+          "id": 2,
+          "en": "Check abilities and equipment?",
+          "fr": "Vérifier compétences et équipement ?"
+        },
+        {
+          "id": 3,
+          "en": "???",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "<U+001E>、All Random",
+          "fr": "<U+001E>、Tout aléatoire"
+        },
+        {
+          "id": 5,
+          "en": "<U+001E>☁<U+001E>✁Random",
+          "fr": "<U+001E>☁<U+001E>✁Aléatoire"
+        },
+        {
+          "id": 6,
+          "en": "<U+001E>⸁Customization",
+          "fr": "<U+001E>⸁Personnalisation"
+        },
+        {
+          "id": 7,
+          "en": "Warrior of Light",
+          "fr": "Guerrier de la Lumière"
+        },
+        {
+          "id": 8,
+          "en": "Garland",
+          "fr": "Garland"
+        },
+        {
+          "id": 9,
+          "en": "Firion",
+          "fr": "Firion"
+        },
+        {
+          "id": 10,
+          "en": "The Emperor",
+          "fr": "L'Empereur"
+        },
+        {
+          "id": 11,
+          "en": "Onion Knight",
+          "fr": "Chevalier Oignon"
+        },
+        {
+          "id": 12,
+          "en": "Cloud of Darkness",
+          "fr": "Nuage des Ténèbres"
+        },
+        {
+          "id": 13,
+          "en": "Cecil Harvey",
+          "fr": "Cécil Harvey"
+        },
+        {
+          "id": 14,
+          "en": "Golbez",
+          "fr": "Golbez"
+        },
+        {
+          "id": 15,
+          "en": "Bartz Klauser",
+          "fr": "Bartz Klauser"
+        },
+        {
+          "id": 16,
+          "en": "Exdeath",
+          "fr": "Exdeath"
+        },
+        {
+          "id": 17,
+          "en": "Terra Branford",
+          "fr": "Terra Branford"
+        },
+        {
+          "id": 18,
+          "en": "Kefka Palazzo",
+          "fr": "Kefka Palazzo"
+        },
+        {
+          "id": 19,
+          "en": "Cloud Strife",
+          "fr": "Cloud Strife"
+        },
+        {
+          "id": 20,
+          "en": "Sephiroth",
+          "fr": "Séphiroth"
+        },
+        {
+          "id": 21,
+          "en": "Squall Leonhart",
+          "fr": "Squall Leonhart"
+        },
+        {
+          "id": 22,
+          "en": "Ultimecia",
+          "fr": "Ultimecia"
+        },
+        {
+          "id": 23,
+          "en": "Zidane Tribal",
+          "fr": "Djidane Tribal"
+        },
+        {
+          "id": 24,
+          "en": "Kuja",
+          "fr": "Kuja"
+        },
+        {
+          "id": 25,
+          "en": "Tidus",
+          "fr": "Tidus"
+        },
+        {
+          "id": 26,
+          "en": "Jecht",
+          "fr": "Jecht"
+        },
+        {
+          "id": 27,
+          "en": "Shantotto",
+          "fr": "Shantotto"
+        },
+        {
+          "id": 28,
+          "en": "Gabranth",
+          "fr": "Gabranth"
+        },
+        {
+          "id": 29,
+          "en": "Enter Battle",
+          "fr": "Lancer le combat"
+        },
+        {
+          "id": 30,
+          "en": "Random",
+          "fr": "Aléatoire"
+        },
+        {
+          "id": 31,
+          "en": "<U+001E>、Default",
+          "fr": "<U+001E>、Par défaut"
+        },
+        {
+          "id": 32,
+          "en": "<U+001E>、Even",
+          "fr": "<U+001E>、Équilibré"
+        },
+        {
+          "id": 33,
+          "en": "/",
+          "fr": ""
+        },
+        {
+          "id": 34,
+          "en": "Enter battle.",
+          "fr": "Lancer le combat."
+        },
+        {
+          "id": 35,
+          "en": "Select a stage.",
+          "fr": "Choisissez une arène."
+        },
+        {
+          "id": 36,
+          "en": "Set your opponent's strength.",
+          "fr": "Réglez la force de l'ennemi."
+        },
+        {
+          "id": 37,
+          "en": "Set your opponent's level.",
+          "fr": "Réglez le niveau de l'ennemi."
+        },
+        {
+          "id": 38,
+          "en": "Select your opponent's behavior.",
+          "fr": "Choisissez le comportement de l'ennemi."
+        },
+        {
+          "id": 39,
+          "en": "Set match rules.",
+          "fr": "Réglez les conditions du match."
+        },
+        {
+          "id": 40,
+          "en": "This is your opponent's behavior.",
+          "fr": "Voici le comportement de votre adversaire."
+        },
+        {
+          "id": 41,
+          "en": "Disconnect and return to lobby?",
+          "fr": "Se déconnecter et revenir au salon ?"
+        },
+        {
+          "id": 42,
+          "en": "Network connection disconnected.\nReturning to the lobby.",
+          "fr": "Connexion réseau interrompue.\nRetour au salon."
+        },
+        {
+          "id": 43,
+          "en": "Select a difficulty",
+          "fr": "Choisissez une difficulté"
+        },
+        {
+          "id": 44,
+          "en": "Normal",
+          "fr": "Normal"
+        },
+        {
+          "id": 45,
+          "en": "Hard",
+          "fr": "Difficile"
+        },
+        {
+          "id": 46,
+          "en": "A basic mode anyone can handle.\nPerfect for those just starting out.",
+          "fr": "Un mode de base accessible à tous.\nIdéal pour bien débuter."
+        },
+        {
+          "id": 47,
+          "en": "A mode aimed at pros familiar with the game.\nIf you find Normal mode a breeze, give this a\ntry.",
+          "fr": "Un mode destiné aux joueurs aguerris.\nEssayez-le si le Mode Normal vous semble\ntrop facile."
+        },
+        {
+          "id": 48,
+          "en": "Standard controls",
+          "fr": "Commandes standard"
+        },
+        {
+          "id": 49,
+          "en": "Technical controls",
+          "fr": "Commandes techniques"
+        },
+        {
+          "id": 50,
+          "en": "<U+001E>␁<U+001E>━Set",
+          "fr": "<U+001E>␁<U+001E>━Équiper"
+        },
+        {
+          "id": 51,
+          "en": "<U+001E>、Look",
+          "fr": "<U+001E>、Examiner"
+        },
+        {
+          "id": 52,
+          "en": "<U+001E>⸁Customization",
+          "fr": "<U+001E>⸁Personnalisation"
+        },
+        {
+          "id": 53,
+          "en": "A selectable character is chosen at random.",
+          "fr": "Un personnage jouable est choisi au hasard."
+        },
+        {
+          "id": 54,
+          "en": "<U+001E>老: One slot random\n<U+001E>、: All Random",
+          "fr": "<U+001E>老 : Un emplacement aléatoire\n<U+001E>、 : Tout aléatoire"
+        },
+        {
+          "id": 55,
+          "en": "Select this to allow players to\nfreely choose a character to use.",
+          "fr": "Choisissez ceci pour laisser les joueurs\nsélectionner librement leur personnage."
+        },
+        {
+          "id": 56,
+          "en": "<U+001E>老: Reset highlighted slot\n<U+001E>、: Reset all slots",
+          "fr": "<U+001E>老 : Réinitialiser l'emplacement\n<U+001E>、 : Réinitialiser tous les emplacements"
+        },
+        {
+          "id": 57,
+          "en": "Kain Highwind",
+          "fr": "Kaïn Highwind"
+        },
+        {
+          "id": 58,
+          "en": "Tifa Lockhart",
+          "fr": "Tifa Lockhart"
+        },
+        {
+          "id": 59,
+          "en": "Laguna Loire",
+          "fr": "Laguna Loire"
+        },
+        {
+          "id": 60,
+          "en": "Yuna",
+          "fr": "Yuna"
+        },
+        {
+          "id": 61,
+          "en": "Vaan",
+          "fr": "Vaan"
+        },
+        {
+          "id": 62,
+          "en": "Lightning",
+          "fr": "Lightning"
+        },
+        {
+          "id": 63,
+          "en": "Prishe",
+          "fr": "Prishe"
+        },
+        {
+          "id": 64,
+          "en": "Gilgamesh",
+          "fr": "Gilgamesh"
+        },
+        {
+          "id": 65,
+          "en": "Chaos",
+          "fr": "Chaos"
+        },
+        {
+          "id": 66,
+          "en": "False Hero",
+          "fr": "Faux héros"
+        },
+        {
+          "id": 67,
+          "en": "False Stalwart",
+          "fr": "Faux paladin"
+        },
+        {
+          "id": 68,
+          "en": "Imitation Liegeman",
+          "fr": "Vassal factice"
+        },
+        {
+          "id": 69,
+          "en": "Imitation Despot",
+          "fr": "Despote factice"
+        },
+        {
+          "id": 70,
+          "en": "Counterfeit Youth",
+          "fr": "Jouvenceau contrefait"
+        },
+        {
+          "id": 71,
+          "en": "Counterfeit Wraith",
+          "fr": "Spectre contrefait"
+        },
+        {
+          "id": 72,
+          "en": "Delusory Knight",
+          "fr": "Chevalier illusoire"
+        },
+        {
+          "id": 73,
+          "en": "Delusory Warlock",
+          "fr": "Sorcier illusoire"
+        },
+        {
+          "id": 74,
+          "en": "Fallacious Wanderer",
+          "fr": "Vagabond trompeur"
+        },
+        {
+          "id": 75,
+          "en": "Fallacious Tree",
+          "fr": "Arbre trompeur"
+        },
+        {
+          "id": 76,
+          "en": "Phantasmal Girl",
+          "fr": "Fille chimérique"
+        },
+        {
+          "id": 77,
+          "en": "Phantasmal Harlequin",
+          "fr": "Arlequin chimérique"
+        },
+        {
+          "id": 78,
+          "en": "Imaginary Soldier",
+          "fr": "Soldat imaginaire"
+        },
+        {
+          "id": 79,
+          "en": "Imaginary Champion",
+          "fr": "Champion imaginaire"
+        },
+        {
+          "id": 80,
+          "en": "Transient Lion",
+          "fr": "Lion éphémère"
+        },
+        {
+          "id": 81,
+          "en": "Transient Witch",
+          "fr": "Sorcière éphémère"
+        },
+        {
+          "id": 82,
+          "en": "Capricious Thief",
+          "fr": "Voleur capricieux"
+        },
+        {
+          "id": 83,
+          "en": "Capricious Reaper",
+          "fr": "Faucheur capricieux"
+        },
+        {
+          "id": 84,
+          "en": "Ephemeral Vision",
+          "fr": "Vision fugace"
+        },
+        {
+          "id": 85,
+          "en": "Ephemeral Phantom",
+          "fr": "Fantôme fugace"
+        },
+        {
+          "id": 86,
+          "en": "Lady of Antiquity",
+          "fr": "Dame de l'Antiquité"
+        },
+        {
+          "id": 87,
+          "en": "Warrior of Antiquity",
+          "fr": "Guerrier de l'Antiquité"
+        },
+        {
+          "id": 88,
+          "en": "Delusory Dragoon",
+          "fr": "Chevalier dragon illusoire"
+        },
+        {
+          "id": 89,
+          "en": "Imaginary Brawler",
+          "fr": "Combattante imaginaire"
+        },
+        {
+          "id": 90,
+          "en": "Transient Gunner",
+          "fr": "Tireur éphémère"
+        },
+        {
+          "id": 91,
+          "en": "Ephemeral Summoner",
+          "fr": "Invokeuse fugace"
+        },
+        {
+          "id": 92,
+          "en": "Idle Sky Pirate",
+          "fr": "Pirate du ciel oisif"
+        },
+        {
+          "id": 93,
+          "en": "Fleeting Flash",
+          "fr": "Éclair fugitif"
+        },
+        {
+          "id": 94,
+          "en": "Horror of Antiquity",
+          "fr": "Horreur de l'Antiquité"
+        },
+        {
+          "id": 95,
+          "en": "Fallacious Giant",
+          "fr": "Géant trompeur"
+        },
+        {
+          "id": 96,
+          "en": "1-on-1",
+          "fr": "1 contre 1"
+        },
+        {
+          "id": 97,
+          "en": "Party",
+          "fr": "Équipe"
+        },
+        {
+          "id": 98,
+          "en": "Select a battle method.",
+          "fr": "Choisissez un mode de combat."
+        },
+        {
+          "id": 99,
+          "en": "Tournament",
+          "fr": "Tournoi"
+        },
+        {
+          "id": 100,
+          "en": "Round-Robin",
+          "fr": "Duel tournant"
+        },
+        {
+          "id": 101,
+          "en": "A mode where the same character battles\nuntil they are defeated. Defeat the\nopposing team's captain to attain victory.",
+          "fr": "Un mode où chaque personnage combat jusqu'à\nsa défaite. Battez le capitaine de l'équipe\nadverse pour remporter la victoire."
+        },
+        {
+          "id": 102,
+          "en": "A mode where each character participates\nin battle. The team with more victories wins.",
+          "fr": "Un mode où chaque personnage prend part\nau combat. L'équipe comptant le plus de\nvictoires l'emporte."
+        },
+        {
+          "id": 103,
+          "en": "Cannot change party roster.\n*Party can be repositioned at any time.",
+          "fr": "Impossible de modifier la composition.\n*L'ordre de l'équipe reste modifiable à tout moment."
+        },
+        {
+          "id": 104,
+          "en": "Please create a party.\n*Party roster cannot be changed in a gateway.",
+          "fr": "Veuillez former une équipe.\n*La composition ne peut être modifiée dans un Portail."
+        },
+        {
+          "id": 105,
+          "en": "Please choose a member. A party can\nconsist of one or more members.",
+          "fr": "Veuillez choisir un membre. Une équipe peut\ncompter un ou plusieurs combattants."
+        },
+        {
+          "id": 106,
+          "en": "Create a party to fight.\n*Set CPU strength and levels on the next screen.",
+          "fr": "Formez une équipe pour combattre.\n*Réglez la force et le niveau de l'IA à l'écran suivant."
+        },
+        {
+          "id": 107,
+          "en": "Please create a party.\n*All character slots must be filled.",
+          "fr": "Veuillez former une équipe.\n*Tous les emplacements doivent être remplis."
+        },
+        {
+          "id": 108,
+          "en": "OK",
+          "fr": "OK"
+        },
+        {
+          "id": 109,
+          "en": "Close the window to have settings reflected.",
+          "fr": "Fermez la fenêtre pour appliquer les réglages."
+        },
+        {
+          "id": 110,
+          "en": "<U+0010>膁<U+FF01>You cannot select this as\nit exceeds the level cap.<U+001B>",
+          "fr": "<U+0010>膁<U+FF01>Sélection impossible :\nce choix dépasse la limite de niveau.<U+001B>"
+        },
+        {
+          "id": 111,
+          "en": "Select which form of Chaos to face.",
+          "fr": "Choisissez quelle forme de Chaos affronter."
+        },
+        {
+          "id": 112,
+          "en": "1st Form",
+          "fr": "1re forme"
+        },
+        {
+          "id": 113,
+          "en": "2nd Form",
+          "fr": "2e forme"
+        },
+        {
+          "id": 114,
+          "en": "Final Form",
+          "fr": "Forme finale"
+        },
+        {
+          "id": 115,
+          "en": "<U+001E>ⴁJob Settings",
+          "fr": "<U+001E>ⴁRéglages des jobs"
+        },
+        {
+          "id": 116,
+          "en": "<U+001E>⸁Edit Party",
+          "fr": "<U+001E>⸁Modifier l'équipe"
+        },
+        {
+          "id": 117,
+          "en": "<U+001E>ⰁView Ruleset",
+          "fr": "<U+001E>ⰁVoir les règles"
+        },
+        {
+          "id": 118,
+          "en": "<U+001E>、Swap format",
+          "fr": "<U+001E>、Changer de format"
+        },
+        {
+          "id": 119,
+          "en": "Remove selected character from party\nand return to Battle Setup menu.",
+          "fr": "Retirer le personnage sélectionné de l'équipe\net revenir au menu Configuration de combat."
+        },
+        {
+          "id": 120,
+          "en": "――",
+          "fr": ""
+        },
+        {
+          "id": 121,
+          "en": "Feral Chaos",
+          "fr": "Chaos Sauvage"
+        }
+      ]
+    },
+    {
+      "sub_index": 11,
+      "count": 75,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Old Chaos Shrine (Ω)",
+          "fr": "Ancien Sanctuaire du Chaos (Ω)"
+        },
+        {
+          "id": 1,
+          "en": "Pandaemonium (Ω)",
+          "fr": "Pandaemonium (Ω)"
+        },
+        {
+          "id": 2,
+          "en": "World of Darkness (Ω)",
+          "fr": "Monde des Ténèbres (Ω)"
+        },
+        {
+          "id": 3,
+          "en": "Lunar Subterrane (Ω)",
+          "fr": "Souterrain Lunaire (Ω)"
+        },
+        {
+          "id": 4,
+          "en": "The Rift (Ω)",
+          "fr": "La Faille (Ω)"
+        },
+        {
+          "id": 5,
+          "en": "Kefka's Tower (Ω)",
+          "fr": "Tour de Kefka (Ω)"
+        },
+        {
+          "id": 6,
+          "en": "Planet's Core (Ω)",
+          "fr": "Cœur de la Planète (Ω)"
+        },
+        {
+          "id": 7,
+          "en": "Ultimecia's Castle (Ω)",
+          "fr": "Château d'Ultimecia (Ω)"
+        },
+        {
+          "id": 8,
+          "en": "Crystal World (Ω)",
+          "fr": "Monde de Cristal (Ω)"
+        },
+        {
+          "id": 9,
+          "en": "Dream's End (Ω)",
+          "fr": "Fin du Rêve (Ω)"
+        },
+        {
+          "id": 10,
+          "en": "Edge of Madness (Ω)",
+          "fr": "Confins de la Folie (Ω)"
+        },
+        {
+          "id": 11,
+          "en": "Order's Sanctuary (Ω)",
+          "fr": "Sanctuaire de l'Ordre (Ω)"
+        },
+        {
+          "id": 12,
+          "en": "Old Chaos Shrine",
+          "fr": "Ancien Sanctuaire du Chaos"
+        },
+        {
+          "id": 13,
+          "en": "Pandaemonium",
+          "fr": "Pandaemonium"
+        },
+        {
+          "id": 14,
+          "en": "World of Darkness",
+          "fr": "Monde des Ténèbres"
+        },
+        {
+          "id": 15,
+          "en": "Lunar Subterrane",
+          "fr": "Souterrain Lunaire"
+        },
+        {
+          "id": 16,
+          "en": "The Rift",
+          "fr": "La Faille"
+        },
+        {
+          "id": 17,
+          "en": "Kefka's Tower",
+          "fr": "Tour de Kefka"
+        },
+        {
+          "id": 18,
+          "en": "Planet's Core",
+          "fr": "Cœur de la Planète"
+        },
+        {
+          "id": 19,
+          "en": "Ultimecia's Castle",
+          "fr": "Château d'Ultimecia"
+        },
+        {
+          "id": 20,
+          "en": "Crystal World",
+          "fr": "Monde de Cristal"
+        },
+        {
+          "id": 21,
+          "en": "Dream's End",
+          "fr": "Fin du Rêve"
+        },
+        {
+          "id": 22,
+          "en": "Edge of Madness",
+          "fr": "Confins de la Folie"
+        },
+        {
+          "id": 23,
+          "en": "Order's Sanctuary",
+          "fr": "Sanctuaire de l'Ordre"
+        },
+        {
+          "id": 24,
+          "en": "Empyreal Paradox (Ω)",
+          "fr": "Paradoxe Empyréen (Ω)"
+        },
+        {
+          "id": 25,
+          "en": "Sky Fortress Bahamut (Ω)",
+          "fr": "Forteresse volante Bahamut (Ω)"
+        },
+        {
+          "id": 26,
+          "en": "Orphan's Cradle (Ω)",
+          "fr": "Berceau d'Orphan (Ω)"
+        },
+        {
+          "id": 27,
+          "en": "Empyreal Paradox",
+          "fr": "Paradoxe Empyréen"
+        },
+        {
+          "id": 28,
+          "en": "Sky Fortress Bahamut",
+          "fr": "Forteresse volante Bahamut"
+        },
+        {
+          "id": 29,
+          "en": "Orphan's Cradle",
+          "fr": "Berceau d'Orphan"
+        },
+        {
+          "id": 30,
+          "en": "Pandaemonium - Top Floor",
+          "fr": "Pandaemonium - Dernier étage"
+        },
+        {
+          "id": 31,
+          "en": "Crystal Tower",
+          "fr": "Tour de Cristal"
+        },
+        {
+          "id": 32,
+          "en": "Phantom Train",
+          "fr": "Train Fantôme"
+        },
+        {
+          "id": 33,
+          "en": "M.S. Prima Vista",
+          "fr": "Prima Vista"
+        },
+        {
+          "id": 34,
+          "en": "Old Chaos Shrine (Ω)",
+          "fr": "Ancien Sanctuaire du Chaos (Ω)"
+        },
+        {
+          "id": 35,
+          "en": "Pandaemonium (Ω)",
+          "fr": "Pandaemonium (Ω)"
+        },
+        {
+          "id": 36,
+          "en": "World of Darkness (Ω)",
+          "fr": "Monde des Ténèbres (Ω)"
+        },
+        {
+          "id": 37,
+          "en": "Lunar Subterrane (Ω)",
+          "fr": "Souterrain Lunaire (Ω)"
+        },
+        {
+          "id": 38,
+          "en": "The Rift (Ω)",
+          "fr": "La Faille (Ω)"
+        },
+        {
+          "id": 39,
+          "en": "Kefka's Tower (Ω)",
+          "fr": "Tour de Kefka (Ω)"
+        },
+        {
+          "id": 40,
+          "en": "Planet's Core (Ω)",
+          "fr": "Cœur de la Planète (Ω)"
+        },
+        {
+          "id": 41,
+          "en": "Ultimecia's Castle (Ω)",
+          "fr": "Château d'Ultimecia (Ω)"
+        },
+        {
+          "id": 42,
+          "en": "Crystal World (Ω)",
+          "fr": "Monde de Cristal (Ω)"
+        },
+        {
+          "id": 43,
+          "en": "Dream's End (Ω)",
+          "fr": "Fin du Rêve (Ω)"
+        },
+        {
+          "id": 44,
+          "en": "Empyreal Paradox (Ω)",
+          "fr": "Paradoxe Empyréen (Ω)"
+        },
+        {
+          "id": 45,
+          "en": "Sky Fortress Bahamut (Ω)",
+          "fr": "Forteresse volante Bahamut (Ω)"
+        },
+        {
+          "id": 46,
+          "en": "Orphan's Cradle (Ω)",
+          "fr": "Berceau d'Orphan (Ω)"
+        },
+        {
+          "id": 47,
+          "en": "Edge of Madness (Ω)",
+          "fr": "Confins de la Folie (Ω)"
+        },
+        {
+          "id": 48,
+          "en": "Order's Sanctuary (Ω)",
+          "fr": "Sanctuaire de l'Ordre (Ω)"
+        },
+        {
+          "id": 49,
+          "en": "Old Chaos Shrine",
+          "fr": "Ancien Sanctuaire du Chaos"
+        },
+        {
+          "id": 50,
+          "en": "Pandaemonium",
+          "fr": "Pandaemonium"
+        },
+        {
+          "id": 51,
+          "en": "World of Darkness",
+          "fr": "Monde des Ténèbres"
+        },
+        {
+          "id": 52,
+          "en": "Lunar Subterrane",
+          "fr": "Souterrain Lunaire"
+        },
+        {
+          "id": 53,
+          "en": "The Rift",
+          "fr": "La Faille"
+        },
+        {
+          "id": 54,
+          "en": "Kefka's Tower",
+          "fr": "Tour de Kefka"
+        },
+        {
+          "id": 55,
+          "en": "Planet's Core",
+          "fr": "Cœur de la Planète"
+        },
+        {
+          "id": 56,
+          "en": "Ultimecia's Castle",
+          "fr": "Château d'Ultimecia"
+        },
+        {
+          "id": 57,
+          "en": "Crystal World",
+          "fr": "Monde de Cristal"
+        },
+        {
+          "id": 58,
+          "en": "Dream's End",
+          "fr": "Fin du Rêve"
+        },
+        {
+          "id": 59,
+          "en": "Empyreal Paradox",
+          "fr": "Paradoxe Empyréen"
+        },
+        {
+          "id": 60,
+          "en": "Sky Fortress Bahamut",
+          "fr": "Forteresse volante Bahamut"
+        },
+        {
+          "id": 61,
+          "en": "Orphan's Cradle",
+          "fr": "Berceau d'Orphan"
+        },
+        {
+          "id": 62,
+          "en": "Edge of Madness",
+          "fr": "Confins de la Folie"
+        },
+        {
+          "id": 63,
+          "en": "Order's Sanctuary",
+          "fr": "Sanctuaire de l'Ordre"
+        },
+        {
+          "id": 64,
+          "en": "Phantom Train",
+          "fr": "Train Fantôme"
+        },
+        {
+          "id": 65,
+          "en": "M.S. Prima Vista",
+          "fr": "Prima Vista"
+        },
+        {
+          "id": 66,
+          "en": "Crystal Tower",
+          "fr": "Tour de Cristal"
+        },
+        {
+          "id": 67,
+          "en": "Pandaemonium - Top Floor",
+          "fr": "Pandaemonium - Dernier étage"
+        },
+        {
+          "id": 68,
+          "en": "Cornelia Plains",
+          "fr": "Plaines de Cornélia"
+        },
+        {
+          "id": 69,
+          "en": "Ancient Volcano Ring - Gulg",
+          "fr": "Cercle du Mont Gulg"
+        },
+        {
+          "id": 70,
+          "en": "Elven Snowfields",
+          "fr": "Plaines enneigées des Elfes"
+        },
+        {
+          "id": 71,
+          "en": "Melmond Fens",
+          "fr": "Marais de Melmond"
+        },
+        {
+          "id": 72,
+          "en": "Mirage Sandsea",
+          "fr": "Mer de sable des mirages"
+        },
+        {
+          "id": 73,
+          "en": "Bahamut Isles",
+          "fr": "Îles Bahamut"
+        },
+        {
+          "id": 74,
+          "en": "Land of Discord",
+          "fr": "Terre de la Discorde"
+        }
+      ]
+    },
+    {
+      "sub_index": 12,
+      "count": 21,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Story Mode",
+          "fr": "Mode Histoire"
+        },
+        {
+          "id": 1,
+          "en": "◆What is Story Mode?",
+          "fr": "◆Qu'est-ce que le Mode Histoire ?"
+        },
+        {
+          "id": 2,
+          "en": "◆Difficulty Settings",
+          "fr": "◆Paramètres de difficulté"
+        },
+        {
+          "id": 3,
+          "en": "◆Skills",
+          "fr": "◆Compétences"
+        },
+        {
+          "id": 4,
+          "en": "◆Moogle Shop",
+          "fr": "◆Boutique Mog"
+        },
+        {
+          "id": 5,
+          "en": "◆Breakable Accessories",
+          "fr": "◆Accessoires cassables"
+        },
+        {
+          "id": 6,
+          "en": "◆Items",
+          "fr": "◆Objets"
+        },
+        {
+          "id": 7,
+          "en": "◆The Story Continues",
+          "fr": "◆L'histoire continue"
+        },
+        {
+          "id": 8,
+          "en": "◆The Thirteenth Cycle",
+          "fr": "◆Le treizième cycle"
+        },
+        {
+          "id": 9,
+          "en": "◆Reports",
+          "fr": "◆Rapports"
+        },
+        {
+          "id": 10,
+          "en": "◆An Untold Tale",
+          "fr": "◆Un récit inédit"
+        },
+        {
+          "id": 11,
+          "en": "I see your destiny clearly... Allow me, Minwu,\nto guide you through the entrance to Story Mode.\n\nProgressing through Story Mode unlocks more paths. \nPress <U+001E>⨁<U+001E>⬁ to scroll through and press <U+001E>㄁\nto select a story. Then select a card to\nproceed.\n\nThere is no need to rush.",
+          "fr": "Je vois clairement votre destinée... Permettez-moi, Minwu,\nde vous guider à l'entrée du Mode Histoire.\n\nProgresser dans le Mode Histoire débloque d'autres voies.\nPressez <U+001E>⨁<U+001E>⬁ pour faire défiler et sur <U+001E>㄁\npour choisir une histoire. Sélectionnez ensuite une carte\npour continuer.\n\nInutile de vous presser."
+        },
+        {
+          "id": 12,
+          "en": "You can choose the difficulty setting of opponents\nin Story Mode to your liking.\n\nThese settings can be changed at any time from\n<U+0010>膁<U+FF01>Data Config<U+001B> or <U+0010>膁<U+FF01>Options<U+001B>.\n\nThe <U+0010>脁<U+FF81>items you receive and events seen<U+001B>\nwill remain the same regardless of the difficulty setting.\nSelect the difficulty best suited to your tastes.",
+          "fr": "Vous pouvez régler la difficulté des adversaires\ndans le Mode Histoire à votre convenance.\n\nCes paramètres sont modifiables à tout moment dans\n<U+0010>膁<U+FF01>Config. données<U+001B> ou <U+0010>膁<U+FF01>Options<U+001B>.\n\nLes <U+0010>脁<U+FF81>objets obtenus et les scènes vues<U+001B>\nrestent identiques quel que soit le niveau de difficulté.\nChoisissez la difficulté qui vous convient le mieux."
+        },
+        {
+          "id": 13,
+          "en": "The door to a new tale, a <U+0010>膁<U+FF01>Report<U+001B>, has been added.\n\nScroll through the pages with <U+001E>⨁<U+001E>⬁, and\nif you see a term in <U+0010>脁<U+FF81>aqua<U+001B> font, press <U+001E>、.\nDoing so will unlock a new path to further adventure.\n\nWhen you've gained enough reports, use <U+001E>Ⰱ<U+001E>ⴁ to switch\nbetween reports.",
+          "fr": "La porte vers un nouveau récit, un <U+0010>膁<U+FF01>Rapport<U+001B>, a été ajoutée.\n\nFaites défiler les pages avec <U+001E>⨁<U+001E>⬁, et si vous\nvoyez un terme en police <U+0010>脁<U+FF81>bleu clair<U+001B>, appuyez sur <U+001E>、.\nCela ouvrira une nouvelle voie vers d'autres aventures.\n\nUne fois plusieurs rapports obtenus, utilisez <U+001E>Ⰱ<U+001E>ⴁ\npour passer de l'un à l'autre."
+        },
+        {
+          "id": 14,
+          "en": "Travel the world with a <U+0010>脁<U+FF81>party of your choosing<U+001B>,\nregardless of affiliation, within <U+0010>膁<U+FF01>An Untold Tale<U+001B>.\n\nThe foes are of immense strength. <U+0010>膁<U+FF01>Skills to weaken\nenemies<U+001B>, found within Moogle Shops, and <U+0010>膁<U+FF01>100%\nbreakable accessories<U+001B> will be vital in your journey.\n\nIf you aim to be the <U+0010>脁<U+FF81>best<U+001B>, this is a path you must\ntraverse.",
+          "fr": "Parcourez le monde avec l'<U+0010>脁<U+FF81>équipe de votre choix<U+001B>,\nsans distinction de camp, dans <U+0010>膁<U+FF01>Un récit inédit<U+001B>.\n\nLes ennemis sont redoutables. Les <U+0010>膁<U+FF01>compétences affaiblissant\nles ennemis<U+001B> des Boutiques Mog et les <U+0010>膁<U+FF01>accessoires cassables\nà 100 %<U+001B> seront cruciaux pour votre périple.\n\nSi vous visez l'<U+0010>脁<U+FF81>excellence<U+001B>, cette voie est incontournable."
+        },
+        {
+          "id": 15,
+          "en": "You may encounter large armies of enemies and\nbe at a disadvantage on your journey.\n\nThat is where the <U+0010>膁<U+FF01>skills<U+001B> you\nobtain in the world map come in handy.\n\nYou may only hold up to <U+0010>脁<U+FF81>five<U+001B> skills\nat a time, but generous use of them will make your\njourney an easier one.",
+          "fr": "Vous croiserez parfois de vastes armées ennemies et\nserez en infériorité lors de votre périple.\n\nC'est là que les <U+0010>膁<U+FF01>compétences<U+001B> obtenues sur\nla carte du monde s'avèrent précieuses.\n\nVous ne pouvez en détenir que <U+0010>脁<U+FF81>cinq<U+001B> à la fois,\nmais les utiliser sans retenue facilitera grandement\nvotre voyage."
+        },
+        {
+          "id": 16,
+          "en": "I see you have been saving up some KP, but have\nyou put thought into how to use it?\n\nI suggest you obtain a <U+0010>膁<U+FF01>Rosetta Stone<U+001B>.\nTrade them in at the <U+0010>脁<U+FF81>shop in the Customization Menu<U+001B>\nto increase your accessory slots.\n\nUse the Rosetta Stones to fully realize the potential\nof your accessories.",
+          "fr": "Je vois que vous avez économisé quelques PK, mais\navez-vous réfléchi à la manière de les dépenser ?\n\nJe vous conseille d'obtenir une <U+0010>膁<U+FF01>Pierre de Rosette<U+001B>.\nÉchangez-la à la <U+0010>脁<U+FF81>boutique du menu Personnalisation<U+001B>\npour augmenter vos emplacements d'accessoires.\n\nUtilisez les Pierres de Rosette pour exploiter tout le\npotentiel de vos accessoires."
+        },
+        {
+          "id": 17,
+          "en": "I have a suggestion if you are able to defeat the\nmanikins easily, but have trouble against bosses.\n\nYou must own several <U+0010>脁<U+FF81>100% breakable accessories<U+001B>\nby now. Equip these to <U+0010>脁<U+FF81>greatly increase your\npowers for one battle<U+001B>.\n\nIt is fine to <U+0010>脁<U+FF81>sell them for gil<U+001B> if you are confident in your\nskills. Defeating stronger foes requires preparation.",
+          "fr": "J'ai un conseil si vous vainquez aisément les simulacres,\nmais peinez face aux boss.\n\nVous devez posséder plusieurs <U+0010>脁<U+FF81>accessoires cassables à 100 %<U+001B>\nà présent. Équipez-les pour <U+0010>脁<U+FF81>accroître grandement votre\npuissance le temps d'un combat<U+001B>.\n\nVous pouvez les <U+0010>脁<U+FF81>vendre contre des gils<U+001B> si vous avez confiance\nen vos talents. Vaincre de puissants ennemis exige préparation."
+        },
+        {
+          "id": 18,
+          "en": "You've now reached a point where you need to be\nproperly equipped to progress further.\n\nHead to the <U+0010>膁<U+FF01>Shop<U+001B> once you've earned plenty of gil.\nIf you seek advice on what to purchase, I would advise\n<U+0010>脁<U+FF81>something for the right hand (ATK) or left hand (DEF)<U+001B>.\n\nYou can rearrange the order of items in the shop based\non stats by pressing <U+001E>⸁. Use this tool well.",
+          "fr": "Vous avez atteint un stade où un équipement adéquat\nest indispensable pour progresser davantage.\n\nRendez-vous à la <U+0010>膁<U+FF01>Boutique<U+001B> une fois bien pourvu en gils.\nSi vous cherchez conseil sur quoi acheter, je recommande\n<U+0010>脁<U+FF81>un équipement de main droite (ATQ) ou gauche (DÉF)<U+001B>.\n\nVous pouvez trier les articles de la boutique selon leurs\nstats avec <U+001E>⸁. Servez-vous-en à bon escient."
+        },
+        {
+          "id": 19,
+          "en": "I hope you have enjoyed your journey.\nI have disclosed all I know to you.\n\n<U+0010>脁<U+FF81>Skills, difficulty settings, Moogle Shop,\nbreakable accessories, and items...<U+001B>\n\nDo not let that knowledge go to waste, and\novercome all obstacles in your path.",
+          "fr": "J'espère que vous avez apprécié votre voyage.\nJe vous ai révélé tout ce que je sais.\n\n<U+0010>脁<U+FF81>Compétences, paramètres de difficulté, Boutique Mog,\naccessoires cassables et objets...<U+001B>\n\nNe laissez pas ce savoir se perdre et surmontez\ntous les obstacles sur votre chemin."
+        },
+        {
+          "id": 20,
+          "en": "<U+0010>脁<U+FF81>Equipment<U+001B> becomes vital in the thirteenth cycle.\n\nYou should be able to hold your own against stronger\nfoes with the proper equipment. <U+0010>脁<U+FF81>Take the time to\nreview your equipment on occasion.<U+001B>\n\nBefore you go, remember to head over to the <U+0010>膁<U+FF01>original\nrules<U+001B> section within the Data Config menu\nfor some more advice.",
+          "fr": "L'<U+0010>脁<U+FF81>équipement<U+001B> devient capital dans le treizième cycle.\n\nVous devriez pouvoir tenir tête aux ennemis coriaces\navec le bon équipement. <U+0010>脁<U+FF81>Prenez le temps de vérifier\nvotre équipement de temps à autre.<U+001B>\n\nAvant de partir, pensez à consulter la section <U+0010>膁<U+FF01>règles\noriginales<U+001B> dans le menu Config. données\npour obtenir d'autres conseils."
+        }
+      ]
+    }
+  ]
+}

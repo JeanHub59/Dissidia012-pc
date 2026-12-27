@@ -1,0 +1,1825 @@
+{
+  "hash": "0x8A2A580F",
+  "type": "mess",
+  "subtable_count": 7,
+  "total_strings": 355,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 161,
+      "entries": [
+        {
+          "id": 0,
+          "en": "<U+001E>、Calendar",
+          "fr": "<U+001E>、Calendrier"
+        },
+        {
+          "id": 1,
+          "en": "<U+001E>␁<U+001E>━Set",
+          "fr": "<U+001E>␁<U+001E>━Équiper"
+        },
+        {
+          "id": 2,
+          "en": "<U+001E>ⴁEquipment",
+          "fr": "<U+001E>ⴁÉquipement"
+        },
+        {
+          "id": 3,
+          "en": "<U+001E>ⰁSummons",
+          "fr": "<U+001E>ⰁInvocations"
+        },
+        {
+          "id": 4,
+          "en": "<U+001E>、Command chart",
+          "fr": "<U+001E>、Liste des commandes"
+        },
+        {
+          "id": 5,
+          "en": "<U+001E>⸁Sort",
+          "fr": "<U+001E>⸁Trier"
+        },
+        {
+          "id": 6,
+          "en": "<U+001E>老Enable",
+          "fr": "<U+001E>老Activer"
+        },
+        {
+          "id": 7,
+          "en": "<U+001E>老Disable",
+          "fr": "<U+001E>老Désactiver"
+        },
+        {
+          "id": 8,
+          "en": "<U+001E>ⴁAccessories",
+          "fr": "<U+001E>ⴁAccessoires"
+        },
+        {
+          "id": 9,
+          "en": "<U+001E>ⰁAbilities",
+          "fr": "<U+001E>ⰁCompétences"
+        },
+        {
+          "id": 10,
+          "en": "<U+001E>、Characters",
+          "fr": "<U+001E>、Personnages"
+        },
+        {
+          "id": 11,
+          "en": "<U+001E>、Details",
+          "fr": "<U+001E>、Détails"
+        },
+        {
+          "id": 12,
+          "en": "<U+001E>ⴁSummons",
+          "fr": "<U+001E>ⴁInvocations"
+        },
+        {
+          "id": 13,
+          "en": "<U+001E>ⰁEquipment",
+          "fr": "<U+001E>ⰁÉquipement"
+        },
+        {
+          "id": 14,
+          "en": "<U+001E>ⴁAbilities",
+          "fr": "<U+001E>ⴁCompétences"
+        },
+        {
+          "id": 15,
+          "en": "<U+001E>ⰁAccessories",
+          "fr": "<U+001E>ⰁAccessoires"
+        },
+        {
+          "id": 16,
+          "en": "<U+001E>ⴁChange Play Plan",
+          "fr": "<U+001E>ⴁPlan de jeu"
+        },
+        {
+          "id": 17,
+          "en": "<U+001E>、Mognet",
+          "fr": "<U+001E>、Mog-Poste"
+        },
+        {
+          "id": 18,
+          "en": "<U+001E>⸁Look",
+          "fr": "<U+001E>⸁Tenue"
+        },
+        {
+          "id": 19,
+          "en": "<U+001E>脁Back",
+          "fr": "<U+001E>脁Retour"
+        },
+        {
+          "id": 20,
+          "en": "<U+001E>老Set order",
+          "fr": "<U+001E>老Définir l'ordre"
+        },
+        {
+          "id": 21,
+          "en": "<U+001E>、Confirm",
+          "fr": "<U+001E>、Confirmer"
+        },
+        {
+          "id": 22,
+          "en": "<U+001E>老Close",
+          "fr": "<U+001E>老Fermer"
+        },
+        {
+          "id": 23,
+          "en": "<U+001E>ⰁBattle tips",
+          "fr": "<U+001E>ⰁAstuces de combat"
+        },
+        {
+          "id": 24,
+          "en": "<U+001E>老Next",
+          "fr": "<U+001E>老Suivant"
+        },
+        {
+          "id": 25,
+          "en": "<U+001E>老Close",
+          "fr": "<U+001E>老Fermer"
+        },
+        {
+          "id": 26,
+          "en": "<U+001E>脁Close",
+          "fr": "<U+001E>脁Fermer"
+        },
+        {
+          "id": 27,
+          "en": "Equip",
+          "fr": "Équiper"
+        },
+        {
+          "id": 28,
+          "en": "Unequip",
+          "fr": "Retirer"
+        },
+        {
+          "id": 29,
+          "en": "Remove All",
+          "fr": "Tout retirer"
+        },
+        {
+          "id": 30,
+          "en": "Optimize",
+          "fr": "Optimiser"
+        },
+        {
+          "id": 31,
+          "en": "AP (descending)",
+          "fr": "PC (décroissant)"
+        },
+        {
+          "id": 32,
+          "en": "AP (ascending)",
+          "fr": "PC (croissant)"
+        },
+        {
+          "id": 33,
+          "en": "Equipped",
+          "fr": "Équipé"
+        },
+        {
+          "id": 34,
+          "en": "Default",
+          "fr": "Par défaut"
+        },
+        {
+          "id": 35,
+          "en": "Rank (descending)",
+          "fr": "Rang (décroissant)"
+        },
+        {
+          "id": 36,
+          "en": "Rank (ascending)",
+          "fr": "Rang (croissant)"
+        },
+        {
+          "id": 37,
+          "en": "Basic",
+          "fr": "Base"
+        },
+        {
+          "id": 38,
+          "en": "Booster",
+          "fr": "Boost"
+        },
+        {
+          "id": 39,
+          "en": "Special",
+          "fr": "Spécial"
+        },
+        {
+          "id": 40,
+          "en": "Trade",
+          "fr": "Échange"
+        },
+        {
+          "id": 41,
+          "en": "Equip Level (descending)",
+          "fr": "Niv. requis (décroissant)"
+        },
+        {
+          "id": 42,
+          "en": "Equip Level (ascending)",
+          "fr": "Niv. requis (croissant)"
+        },
+        {
+          "id": 43,
+          "en": "Stats (descending)",
+          "fr": "Attributs (décroissant)"
+        },
+        {
+          "id": 44,
+          "en": "Stats (ascending)",
+          "fr": "Attributs (croissant)"
+        },
+        {
+          "id": 45,
+          "en": "Category",
+          "fr": "Catégorie"
+        },
+        {
+          "id": 46,
+          "en": "Disable all currently enabled abilities?",
+          "fr": "Désactiver toutes les compétences actives ?"
+        },
+        {
+          "id": 47,
+          "en": "Return abilities to their default arrangement?",
+          "fr": "Rétablir la configuration par défaut des compétences ?"
+        },
+        {
+          "id": 48,
+          "en": "Remove all currently equipped accessories?",
+          "fr": "Retirer tous les accessoires équipés ?"
+        },
+        {
+          "id": 49,
+          "en": "Remove all equipment?",
+          "fr": "Retirer tout l'équipement ?"
+        },
+        {
+          "id": 50,
+          "en": "Optimize equipment?",
+          "fr": "Optimiser l'équipement ?"
+        },
+        {
+          "id": 51,
+          "en": "/",
+          "fr": ""
+        },
+        {
+          "id": 52,
+          "en": "Offensive Abilities",
+          "fr": "Compétences offensives"
+        },
+        {
+          "id": 53,
+          "en": "<U+001E>⼁Bravery Attacks",
+          "fr": "<U+001E>⼁Attaques de bravoure"
+        },
+        {
+          "id": 54,
+          "en": "<U+001E>、HP Attacks",
+          "fr": "<U+001E>、Attaques PV"
+        },
+        {
+          "id": 55,
+          "en": "Basic Abilities",
+          "fr": "Compétences de base"
+        },
+        {
+          "id": 56,
+          "en": "Actions",
+          "fr": "Actions"
+        },
+        {
+          "id": 57,
+          "en": "Support",
+          "fr": "Soutien"
+        },
+        {
+          "id": 58,
+          "en": "Extra",
+          "fr": "Extra"
+        },
+        {
+          "id": 59,
+          "en": "Default",
+          "fr": "Par défaut"
+        },
+        {
+          "id": 60,
+          "en": "List",
+          "fr": "Liste"
+        },
+        {
+          "id": 61,
+          "en": "<U+0011>UBranching from <U+0013><U+0011>d",
+          "fr": "<U+0011>UDérivé de <U+0013><U+0011>d"
+        },
+        {
+          "id": 63,
+          "en": "AP",
+          "fr": "PC"
+        },
+        {
+          "id": 64,
+          "en": "Disable",
+          "fr": "Désactiver"
+        },
+        {
+          "id": 65,
+          "en": "<U+001E>⼁",
+          "fr": ""
+        },
+        {
+          "id": 66,
+          "en": "<U+001E>、",
+          "fr": ""
+        },
+        {
+          "id": 79,
+          "en": "Dark Knight",
+          "fr": "Chevalier noir"
+        },
+        {
+          "id": 80,
+          "en": "Paladin",
+          "fr": "Paladin"
+        },
+        {
+          "id": 81,
+          "en": "Normal",
+          "fr": "Normal"
+        },
+        {
+          "id": 82,
+          "en": "EX Mode",
+          "fr": "Mode EX"
+        },
+        {
+          "id": 83,
+          "en": "<U+FF08>",
+          "fr": ""
+        },
+        {
+          "id": 84,
+          "en": "<U+FF09>",
+          "fr": ""
+        },
+        {
+          "id": 85,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 86,
+          "en": "-",
+          "fr": ""
+        },
+        {
+          "id": 87,
+          "en": "Equip Level",
+          "fr": "Niv. requis"
+        },
+        {
+          "id": 88,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 89,
+          "en": "Ⅰ",
+          "fr": ""
+        },
+        {
+          "id": 90,
+          "en": "Ⅱ",
+          "fr": ""
+        },
+        {
+          "id": 91,
+          "en": "Ⅲ",
+          "fr": ""
+        },
+        {
+          "id": 92,
+          "en": "Ⅳ",
+          "fr": ""
+        },
+        {
+          "id": 93,
+          "en": "Ⅴ",
+          "fr": ""
+        },
+        {
+          "id": 94,
+          "en": "Ⅵ",
+          "fr": ""
+        },
+        {
+          "id": 95,
+          "en": "Ⅶ",
+          "fr": ""
+        },
+        {
+          "id": 96,
+          "en": "Ⅷ",
+          "fr": ""
+        },
+        {
+          "id": 97,
+          "en": "Ⅸ",
+          "fr": ""
+        },
+        {
+          "id": 98,
+          "en": "Ⅹ",
+          "fr": ""
+        },
+        {
+          "id": 99,
+          "en": "<U+0011>PSword<U+0011>d",
+          "fr": "<U+0011>PÉpée<U+0011>d"
+        },
+        {
+          "id": 100,
+          "en": "<U+0011>PDagger<U+0011>d",
+          "fr": "<U+0011>PDague<U+0011>d"
+        },
+        {
+          "id": 101,
+          "en": "<U+0011>PGreatsword<U+0011>d",
+          "fr": "<U+0011>PÉpée longue<U+0011>d"
+        },
+        {
+          "id": 102,
+          "en": "<U+0011>PKatana<U+0011>d",
+          "fr": "<U+0011>PKatana<U+0011>d"
+        },
+        {
+          "id": 103,
+          "en": "<U+0011>PSpear<U+0011>d",
+          "fr": "<U+0011>PLance<U+0011>d"
+        },
+        {
+          "id": 104,
+          "en": "<U+0011>PAxe<U+0011>d",
+          "fr": "<U+0011>PHache<U+0011>d"
+        },
+        {
+          "id": 105,
+          "en": "<U+0011>PRod<U+0011>d",
+          "fr": "<U+0011>PSceptre<U+0011>d"
+        },
+        {
+          "id": 106,
+          "en": "<U+0011>PStaff<U+0011>d",
+          "fr": "<U+0011>PBâton<U+0011>d"
+        },
+        {
+          "id": 107,
+          "en": "<U+0011>PThrown<U+0011>d",
+          "fr": "<U+0011>PArme de jet<U+0011>d"
+        },
+        {
+          "id": 108,
+          "en": "<U+0011>PGrappling<U+0011>d",
+          "fr": "<U+0011>PGriffes / Poings<U+0011>d"
+        },
+        {
+          "id": 109,
+          "en": "<U+0011>PInstrument<U+0011>d",
+          "fr": "<U+0011>PInstrument<U+0011>d"
+        },
+        {
+          "id": 110,
+          "en": "<U+0011>PParrying<U+0011>d",
+          "fr": "<U+0011>PArme de parade<U+0011>d"
+        },
+        {
+          "id": 111,
+          "en": "<U+0011>PShield<U+0011>d",
+          "fr": "<U+0011>PBouclier<U+0011>d"
+        },
+        {
+          "id": 112,
+          "en": "<U+0011>PBangle<U+0011>d",
+          "fr": "<U+0011>PBracelet<U+0011>d"
+        },
+        {
+          "id": 113,
+          "en": "<U+0011>PGauntlet<U+0011>d",
+          "fr": "<U+0011>PGantelet<U+0011>d"
+        },
+        {
+          "id": 114,
+          "en": "<U+0011>PHat<U+0011>d",
+          "fr": "<U+0011>PChapeau<U+0011>d"
+        },
+        {
+          "id": 115,
+          "en": "<U+0011>PHairpin<U+0011>d",
+          "fr": "<U+0011>PBarrette<U+0011>d"
+        },
+        {
+          "id": 116,
+          "en": "<U+0011>PHelm<U+0011>d",
+          "fr": "<U+0011>PCasque<U+0011>d"
+        },
+        {
+          "id": 117,
+          "en": "<U+0011>PClothing<U+0011>d",
+          "fr": "<U+0011>PVêtement<U+0011>d"
+        },
+        {
+          "id": 118,
+          "en": "<U+0011>PRobe<U+0011>d",
+          "fr": "<U+0011>PRobe<U+0011>d"
+        },
+        {
+          "id": 119,
+          "en": "<U+0011>PLight Armor<U+0011>d",
+          "fr": "<U+0011>PArmure légère<U+0011>d"
+        },
+        {
+          "id": 120,
+          "en": "<U+0011>PHeavy Armor<U+0011>d",
+          "fr": "<U+0011>PArmure lourde<U+0011>d"
+        },
+        {
+          "id": 121,
+          "en": "<U+0011>PExclusive<U+0011>d",
+          "fr": "<U+0011>PExclusif<U+0011>d"
+        },
+        {
+          "id": 122,
+          "en": "<U+0011>PSpecial<U+0011>d",
+          "fr": "<U+0011>PSpécial<U+0011>d"
+        },
+        {
+          "id": 123,
+          "en": "<U+0011>PMachine<U+0011>d",
+          "fr": "<U+0011>PMachine<U+0011>d"
+        },
+        {
+          "id": 124,
+          "en": "<U+0011>PRibbon<U+0011>d",
+          "fr": "<U+0011>PRuban<U+0011>d"
+        },
+        {
+          "id": 125,
+          "en": "Can be equipped by:",
+          "fr": "Équipable par :"
+        },
+        {
+          "id": 126,
+          "en": "HP",
+          "fr": "PV"
+        },
+        {
+          "id": 127,
+          "en": "CP",
+          "fr": "CP"
+        },
+        {
+          "id": 128,
+          "en": "BRV",
+          "fr": "BRV"
+        },
+        {
+          "id": 129,
+          "en": "ATK",
+          "fr": "ATQ"
+        },
+        {
+          "id": 130,
+          "en": "DEF",
+          "fr": "DÉF"
+        },
+        {
+          "id": 131,
+          "en": "LUK",
+          "fr": "CHA"
+        },
+        {
+          "id": 132,
+          "en": "x",
+          "fr": "x"
+        },
+        {
+          "id": 133,
+          "en": "Can't Equip",
+          "fr": "Équipement impossible"
+        },
+        {
+          "id": 134,
+          "en": "→",
+          "fr": ""
+        },
+        {
+          "id": 135,
+          "en": "Maximum <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nyou may equip: <U+0013>",
+          "fr": "Maximum de <U+0010>Ɓ<U+FF01><U+0013><U+001B>\néquipables : <U+0013>"
+        },
+        {
+          "id": 136,
+          "en": "Maximum <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nyou may equip: <U+0013>",
+          "fr": "Maximum de <U+0010>Ɓ<U+FF01><U+0013><U+001B>\néquipables : <U+0013>"
+        },
+        {
+          "id": 137,
+          "en": "You only have\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> x <U+0013>",
+          "fr": "Vous n'avez que\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> x <U+0013>"
+        },
+        {
+          "id": 138,
+          "en": "C",
+          "fr": "C"
+        },
+        {
+          "id": 139,
+          "en": "Set reserves",
+          "fr": "Gérer la réserve"
+        },
+        {
+          "id": 140,
+          "en": "Clear reserves",
+          "fr": "Vider la réserve"
+        },
+        {
+          "id": 141,
+          "en": "Select an order for your Summonstones.",
+          "fr": "Choisissez l'ordre de vos Chimérites."
+        },
+        {
+          "id": 142,
+          "en": "Is this the order you want?",
+          "fr": "Cet ordre vous convient-il ?"
+        },
+        {
+          "id": 143,
+          "en": "Will you change this order?",
+          "fr": "Voulez-vous modifier cet ordre ?"
+        },
+        {
+          "id": 144,
+          "en": "The current Summonstone order will be\ndiscarded. Proceed without reserves?",
+          "fr": "L'ordre actuel des Chimérites sera\nannulé. Continuer sans réserve ?"
+        },
+        {
+          "id": 145,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 146,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 147,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 148,
+          "en": "<U+0019> cannot be enabled\nat the same time as <U+0019>.\n<U+0019> was removed.",
+          "fr": "<U+0019> ne peut pas être activé\nen même temps que <U+0019>.\n<U+0019> a été retiré."
+        },
+        {
+          "id": 149,
+          "en": "This affects your CP and cannot be removed.\nPlease adjust your enabled abilities.",
+          "fr": "Cela affecte vos PC et ne peut être retiré.\nVeuillez ajuster vos compétences actives."
+        },
+        {
+          "id": 154,
+          "en": "A currently equipped accessory affects your CP &\ncannot be removed. Please adjust your abilities.",
+          "fr": "Un accessoire équipé affecte vos PC et ne\npeut être retiré. Ajustez vos compétences."
+        },
+        {
+          "id": 159,
+          "en": "You don't have any HP attacks enabled.\nPlease enable at least one HP attack in each set.",
+          "fr": "Aucune attaque PV n'est activée.\nActivez au moins une attaque PV par jeu."
+        },
+        {
+          "id": 160,
+          "en": "You cannot enable any more abilities.",
+          "fr": "Vous ne pouvez plus activer de compétences."
+        },
+        {
+          "id": 161,
+          "en": "This affects your CP and cannot be exchanged.\nPlease adjust your enabled abilities.",
+          "fr": "Cela affecte vos PC et ne peut être échangé.\nVeuillez ajuster vos compétences actives."
+        },
+        {
+          "id": 162,
+          "en": "<U+001E>Ⰱ<U+001E>ⴁChange Character",
+          "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger de perso"
+        },
+        {
+          "id": 163,
+          "en": "<U+0011>PGun<U+0011>d",
+          "fr": "<U+0011>PArbalète / Fusil<U+0011>d"
+        },
+        {
+          "id": 164,
+          "en": "<U+0011>PPole<U+0011>d",
+          "fr": "<U+0011>PBâton de combat<U+0011>d"
+        },
+        {
+          "id": 165,
+          "en": "<U+0011>PLarge Shield<U+0011>d",
+          "fr": "<U+0011>PGrand bouclier<U+0011>d"
+        },
+        {
+          "id": 166,
+          "en": "<U+0011>PHeadband<U+0011>d",
+          "fr": "<U+0011>PBandeau<U+0011>d"
+        },
+        {
+          "id": 167,
+          "en": "<U+0011>PChestplate<U+0011>d",
+          "fr": "<U+0011>PPlastron<U+0011>d"
+        },
+        {
+          "id": 168,
+          "en": "Commando",
+          "fr": "Attaquant"
+        },
+        {
+          "id": 169,
+          "en": "Ravager",
+          "fr": "Ravageur"
+        },
+        {
+          "id": 170,
+          "en": "Medic",
+          "fr": "Soigneur"
+        },
+        {
+          "id": 171,
+          "en": "Change Assist",
+          "fr": "Changer soutien"
+        },
+        {
+          "id": 172,
+          "en": "Remove Assist",
+          "fr": "Retirer soutien"
+        },
+        {
+          "id": 173,
+          "en": "<U+001E>、Default Level",
+          "fr": "<U+001E>、Niveau par défaut"
+        },
+        {
+          "id": 174,
+          "en": "<U+001E>老Confirm",
+          "fr": "<U+001E>老Confirmer"
+        },
+        {
+          "id": 175,
+          "en": "<U+001E>脁Back",
+          "fr": "<U+001E>脁Retour"
+        },
+        {
+          "id": 176,
+          "en": "Change level settings.",
+          "fr": "Modifier les réglages de niveau."
+        },
+        {
+          "id": 177,
+          "en": "Change Lv",
+          "fr": "Changer Niv."
+        },
+        {
+          "id": 178,
+          "en": "Optimize equipment after level adjustment?",
+          "fr": "Optimiser l'équipement après le changement de niveau ?"
+        },
+        {
+          "id": 179,
+          "en": "<U+001E>、Edit Party",
+          "fr": "<U+001E>、Équipe"
+        },
+        {
+          "id": 180,
+          "en": "Can only equip one ability\nbranching from <U+0019>.\n<U+0019> has been removed.",
+          "fr": "Une seule compétence dérivée\nde <U+0019> peut être équipée.\n<U+0019> a été retiré."
+        },
+        {
+          "id": 181,
+          "en": "Disabled",
+          "fr": "Désactivé"
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "count": 63,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Warrior of Light",
+          "fr": "Guerrier de la Lumière"
+        },
+        {
+          "id": 1,
+          "en": "Garland",
+          "fr": "Garland"
+        },
+        {
+          "id": 2,
+          "en": "Firion",
+          "fr": "Firion"
+        },
+        {
+          "id": 3,
+          "en": "The Emperor",
+          "fr": "L'Empereur"
+        },
+        {
+          "id": 4,
+          "en": "Onion Knight",
+          "fr": "Chevalier Oignon"
+        },
+        {
+          "id": 5,
+          "en": "Cloud of Darkness",
+          "fr": "Nuage des Ténèbres"
+        },
+        {
+          "id": 6,
+          "en": "Cecil",
+          "fr": "Cécil"
+        },
+        {
+          "id": 7,
+          "en": "Golbez",
+          "fr": "Golbez"
+        },
+        {
+          "id": 8,
+          "en": "Bartz",
+          "fr": "Bartz"
+        },
+        {
+          "id": 9,
+          "en": "Exdeath",
+          "fr": "Exdeath"
+        },
+        {
+          "id": 10,
+          "en": "Terra",
+          "fr": "Terra"
+        },
+        {
+          "id": 11,
+          "en": "Kefka",
+          "fr": "Kefka"
+        },
+        {
+          "id": 12,
+          "en": "Cloud",
+          "fr": "Cloud"
+        },
+        {
+          "id": 13,
+          "en": "Sephiroth",
+          "fr": "Séphiroth"
+        },
+        {
+          "id": 14,
+          "en": "Squall",
+          "fr": "Squall"
+        },
+        {
+          "id": 15,
+          "en": "Ultimecia",
+          "fr": "Ultimecia"
+        },
+        {
+          "id": 16,
+          "en": "Zidane",
+          "fr": "Djidane"
+        },
+        {
+          "id": 17,
+          "en": "Kuja",
+          "fr": "Kuja"
+        },
+        {
+          "id": 18,
+          "en": "Tidus",
+          "fr": "Tidus"
+        },
+        {
+          "id": 19,
+          "en": "Jecht",
+          "fr": "Jecht"
+        },
+        {
+          "id": 20,
+          "en": "Chaos",
+          "fr": "Chaos"
+        },
+        {
+          "id": 21,
+          "en": "Shantotto",
+          "fr": "Shantotto"
+        },
+        {
+          "id": 22,
+          "en": "Gabranth",
+          "fr": "Gabranth"
+        },
+        {
+          "id": 23,
+          "en": "False Hero",
+          "fr": "Faux héros"
+        },
+        {
+          "id": 24,
+          "en": "Imitation Liegeman",
+          "fr": "Vassal factice"
+        },
+        {
+          "id": 25,
+          "en": "Counterfeit Youth",
+          "fr": "Jouvenceau contrefait"
+        },
+        {
+          "id": 26,
+          "en": "Delusory Knight",
+          "fr": "Chevalier illusoire"
+        },
+        {
+          "id": 27,
+          "en": "Fallacious Wanderer",
+          "fr": "Vagabond trompeur"
+        },
+        {
+          "id": 28,
+          "en": "Phantasmal Girl",
+          "fr": "Fille chimérique"
+        },
+        {
+          "id": 29,
+          "en": "Imaginary Soldier",
+          "fr": "Soldat imaginaire"
+        },
+        {
+          "id": 30,
+          "en": "Transient Lion",
+          "fr": "Lion éphémère"
+        },
+        {
+          "id": 31,
+          "en": "Capricious Thief",
+          "fr": "Voleur capricieux"
+        },
+        {
+          "id": 32,
+          "en": "Ephemeral Vision",
+          "fr": "Vision fugace"
+        },
+        {
+          "id": 33,
+          "en": "Lady of Antiquity",
+          "fr": "Dame de l'Antiquité"
+        },
+        {
+          "id": 34,
+          "en": "False Stalwart",
+          "fr": "Faux paladin"
+        },
+        {
+          "id": 35,
+          "en": "Imitation Despot",
+          "fr": "Despote factice"
+        },
+        {
+          "id": 36,
+          "en": "Counterfeit Wraith",
+          "fr": "Spectre contrefait"
+        },
+        {
+          "id": 37,
+          "en": "Delusory Warlock",
+          "fr": "Sorcier illusoire"
+        },
+        {
+          "id": 38,
+          "en": "Fallacious Tree",
+          "fr": "Arbre trompeur"
+        },
+        {
+          "id": 39,
+          "en": "Phantasmal Harlequin",
+          "fr": "Arlequin chimérique"
+        },
+        {
+          "id": 40,
+          "en": "Imaginary Champion",
+          "fr": "Champion imaginaire"
+        },
+        {
+          "id": 41,
+          "en": "Transient Witch",
+          "fr": "Sorcière éphémère"
+        },
+        {
+          "id": 42,
+          "en": "Capricious Reaper",
+          "fr": "Faucheur capricieux"
+        },
+        {
+          "id": 43,
+          "en": "Ephemeral Phantom",
+          "fr": "Fantôme fugace"
+        },
+        {
+          "id": 44,
+          "en": "Warrior of Antiquity",
+          "fr": "Guerrier de l'Antiquité"
+        },
+        {
+          "id": 45,
+          "en": "Kain",
+          "fr": "Kaïn"
+        },
+        {
+          "id": 46,
+          "en": "Tifa",
+          "fr": "Tifa"
+        },
+        {
+          "id": 47,
+          "en": "Laguna",
+          "fr": "Laguna"
+        },
+        {
+          "id": 48,
+          "en": "Yuna",
+          "fr": "Yuna"
+        },
+        {
+          "id": 49,
+          "en": "Vaan",
+          "fr": "Vaan"
+        },
+        {
+          "id": 50,
+          "en": "Lightning",
+          "fr": "Lightning"
+        },
+        {
+          "id": 51,
+          "en": "Prishe",
+          "fr": "Prishe"
+        },
+        {
+          "id": 52,
+          "en": "Gilgamesh",
+          "fr": "Gilgamesh"
+        },
+        {
+          "id": 53,
+          "en": "Cosmos",
+          "fr": "Cosmos"
+        },
+        {
+          "id": 54,
+          "en": "Delusory Dragoon",
+          "fr": "Chevalier dragon illusoire"
+        },
+        {
+          "id": 55,
+          "en": "Imaginary Brawler",
+          "fr": "Combattante imaginaire"
+        },
+        {
+          "id": 56,
+          "en": "Transient Gunner",
+          "fr": "Tireur éphémère"
+        },
+        {
+          "id": 57,
+          "en": "Ephemeral Summoner",
+          "fr": "Invokeuse fugace"
+        },
+        {
+          "id": 58,
+          "en": "Idle Sky Pirate",
+          "fr": "Pirate du ciel oisif"
+        },
+        {
+          "id": 59,
+          "en": "Fleeting Flash",
+          "fr": "Éclair fugitif"
+        },
+        {
+          "id": 60,
+          "en": "Horror of Antiquity",
+          "fr": "Horreur de l'Antiquité"
+        },
+        {
+          "id": 61,
+          "en": "Fallacious Giant",
+          "fr": "Géant trompeur"
+        },
+        {
+          "id": 62,
+          "en": "Feral Chaos",
+          "fr": "Chaos Sauvage"
+        }
+      ]
+    },
+    {
+      "sub_index": 2,
+      "count": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "<U+001E>老Next",
+          "fr": "<U+001E>老Suivant"
+        }
+      ]
+    },
+    {
+      "sub_index": 3,
+      "count": 75,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Old Chaos Shrine (Ω)",
+          "fr": "Ancien Sanctuaire du Chaos (Ω)"
+        },
+        {
+          "id": 1,
+          "en": "Pandaemonium (Ω)",
+          "fr": "Pandaemonium (Ω)"
+        },
+        {
+          "id": 2,
+          "en": "World of Darkness (Ω)",
+          "fr": "Monde des Ténèbres (Ω)"
+        },
+        {
+          "id": 3,
+          "en": "Lunar Subterrane (Ω)",
+          "fr": "Souterrain Lunaire (Ω)"
+        },
+        {
+          "id": 4,
+          "en": "The Rift (Ω)",
+          "fr": "La Faille (Ω)"
+        },
+        {
+          "id": 5,
+          "en": "Kefka's Tower (Ω)",
+          "fr": "Tour de Kefka (Ω)"
+        },
+        {
+          "id": 6,
+          "en": "Planet's Core (Ω)",
+          "fr": "Cœur de la Planète (Ω)"
+        },
+        {
+          "id": 7,
+          "en": "Ultimecia's Castle (Ω)",
+          "fr": "Château d'Ultimecia (Ω)"
+        },
+        {
+          "id": 8,
+          "en": "Crystal World (Ω)",
+          "fr": "Monde de Cristal (Ω)"
+        },
+        {
+          "id": 9,
+          "en": "Dream's End (Ω)",
+          "fr": "Fin du Rêve (Ω)"
+        },
+        {
+          "id": 10,
+          "en": "Edge of Madness (Ω)",
+          "fr": "Confins de la Folie (Ω)"
+        },
+        {
+          "id": 11,
+          "en": "Order's Sanctuary (Ω)",
+          "fr": "Sanctuaire de l'Ordre (Ω)"
+        },
+        {
+          "id": 12,
+          "en": "Old Chaos Shrine",
+          "fr": "Ancien Sanctuaire du Chaos"
+        },
+        {
+          "id": 13,
+          "en": "Pandaemonium",
+          "fr": "Pandaemonium"
+        },
+        {
+          "id": 14,
+          "en": "World of Darkness",
+          "fr": "Monde des Ténèbres"
+        },
+        {
+          "id": 15,
+          "en": "Lunar Subterrane",
+          "fr": "Souterrain Lunaire"
+        },
+        {
+          "id": 16,
+          "en": "The Rift",
+          "fr": "La Faille"
+        },
+        {
+          "id": 17,
+          "en": "Kefka's Tower",
+          "fr": "Tour de Kefka"
+        },
+        {
+          "id": 18,
+          "en": "Planet's Core",
+          "fr": "Cœur de la Planète"
+        },
+        {
+          "id": 19,
+          "en": "Ultimecia's Castle",
+          "fr": "Château d'Ultimecia"
+        },
+        {
+          "id": 20,
+          "en": "Crystal World",
+          "fr": "Monde de Cristal"
+        },
+        {
+          "id": 21,
+          "en": "Dream's End",
+          "fr": "Fin du Rêve"
+        },
+        {
+          "id": 22,
+          "en": "Edge of Madness",
+          "fr": "Confins de la Folie"
+        },
+        {
+          "id": 23,
+          "en": "Order's Sanctuary",
+          "fr": "Sanctuaire de l'Ordre"
+        },
+        {
+          "id": 24,
+          "en": "Empyreal Paradox (Ω)",
+          "fr": "Paradoxe Empyréen (Ω)"
+        },
+        {
+          "id": 25,
+          "en": "Sky Fortress Bahamut (Ω)",
+          "fr": "Forteresse volante Bahamut (Ω)"
+        },
+        {
+          "id": 26,
+          "en": "Orphan's Cradle (Ω)",
+          "fr": "Berceau d'Orphan (Ω)"
+        },
+        {
+          "id": 27,
+          "en": "Empyreal Paradox",
+          "fr": "Paradoxe Empyréen"
+        },
+        {
+          "id": 28,
+          "en": "Sky Fortress Bahamut",
+          "fr": "Forteresse volante Bahamut"
+        },
+        {
+          "id": 29,
+          "en": "Orphan's Cradle",
+          "fr": "Berceau d'Orphan"
+        },
+        {
+          "id": 30,
+          "en": "Pandaemonium - Top Floor",
+          "fr": "Pandaemonium - Dernier étage"
+        },
+        {
+          "id": 31,
+          "en": "Crystal Tower",
+          "fr": "Tour de Cristal"
+        },
+        {
+          "id": 32,
+          "en": "Phantom Train",
+          "fr": "Train Fantôme"
+        },
+        {
+          "id": 33,
+          "en": "M.S. Prima Vista",
+          "fr": "Prima Vista"
+        },
+        {
+          "id": 34,
+          "en": "Old Chaos Shrine (Ω)",
+          "fr": "Ancien Sanctuaire du Chaos (Ω)"
+        },
+        {
+          "id": 35,
+          "en": "Pandaemonium (Ω)",
+          "fr": "Pandaemonium (Ω)"
+        },
+        {
+          "id": 36,
+          "en": "World of Darkness (Ω)",
+          "fr": "Monde des Ténèbres (Ω)"
+        },
+        {
+          "id": 37,
+          "en": "Lunar Subterrane (Ω)",
+          "fr": "Souterrain Lunaire (Ω)"
+        },
+        {
+          "id": 38,
+          "en": "The Rift (Ω)",
+          "fr": "La Faille (Ω)"
+        },
+        {
+          "id": 39,
+          "en": "Kefka's Tower (Ω)",
+          "fr": "Tour de Kefka (Ω)"
+        },
+        {
+          "id": 40,
+          "en": "Planet's Core (Ω)",
+          "fr": "Cœur de la Planète (Ω)"
+        },
+        {
+          "id": 41,
+          "en": "Ultimecia's Castle (Ω)",
+          "fr": "Château d'Ultimecia (Ω)"
+        },
+        {
+          "id": 42,
+          "en": "Crystal World (Ω)",
+          "fr": "Monde de Cristal (Ω)"
+        },
+        {
+          "id": 43,
+          "en": "Dream's End (Ω)",
+          "fr": "Fin du Rêve (Ω)"
+        },
+        {
+          "id": 44,
+          "en": "Empyreal Paradox (Ω)",
+          "fr": "Paradoxe Empyréen (Ω)"
+        },
+        {
+          "id": 45,
+          "en": "Sky Fortress Bahamut (Ω)",
+          "fr": "Forteresse volante Bahamut (Ω)"
+        },
+        {
+          "id": 46,
+          "en": "Orphan's Cradle (Ω)",
+          "fr": "Berceau d'Orphan (Ω)"
+        },
+        {
+          "id": 47,
+          "en": "Edge of Madness (Ω)",
+          "fr": "Confins de la Folie (Ω)"
+        },
+        {
+          "id": 48,
+          "en": "Order's Sanctuary (Ω)",
+          "fr": "Sanctuaire de l'Ordre (Ω)"
+        },
+        {
+          "id": 49,
+          "en": "Old Chaos Shrine",
+          "fr": "Ancien Sanctuaire du Chaos"
+        },
+        {
+          "id": 50,
+          "en": "Pandaemonium",
+          "fr": "Pandaemonium"
+        },
+        {
+          "id": 51,
+          "en": "World of Darkness",
+          "fr": "Monde des Ténèbres"
+        },
+        {
+          "id": 52,
+          "en": "Lunar Subterrane",
+          "fr": "Souterrain Lunaire"
+        },
+        {
+          "id": 53,
+          "en": "The Rift",
+          "fr": "La Faille"
+        },
+        {
+          "id": 54,
+          "en": "Kefka's Tower",
+          "fr": "Tour de Kefka"
+        },
+        {
+          "id": 55,
+          "en": "Planet's Core",
+          "fr": "Cœur de la Planète"
+        },
+        {
+          "id": 56,
+          "en": "Ultimecia's Castle",
+          "fr": "Château d'Ultimecia"
+        },
+        {
+          "id": 57,
+          "en": "Crystal World",
+          "fr": "Monde de Cristal"
+        },
+        {
+          "id": 58,
+          "en": "Dream's End",
+          "fr": "Fin du Rêve"
+        },
+        {
+          "id": 59,
+          "en": "Empyreal Paradox",
+          "fr": "Paradoxe Empyréen"
+        },
+        {
+          "id": 60,
+          "en": "Sky Fortress Bahamut",
+          "fr": "Forteresse volante Bahamut"
+        },
+        {
+          "id": 61,
+          "en": "Orphan's Cradle",
+          "fr": "Berceau d'Orphan"
+        },
+        {
+          "id": 62,
+          "en": "Edge of Madness",
+          "fr": "Confins de la Folie"
+        },
+        {
+          "id": 63,
+          "en": "Order's Sanctuary",
+          "fr": "Sanctuaire de l'Ordre"
+        },
+        {
+          "id": 64,
+          "en": "Phantom Train",
+          "fr": "Train Fantôme"
+        },
+        {
+          "id": 65,
+          "en": "M.S. Prima Vista",
+          "fr": "Prima Vista"
+        },
+        {
+          "id": 66,
+          "en": "Crystal Tower",
+          "fr": "Tour de Cristal"
+        },
+        {
+          "id": 67,
+          "en": "Pandaemonium - Top Floor",
+          "fr": "Pandaemonium - Dernier étage"
+        },
+        {
+          "id": 68,
+          "en": "Cornelia Plains",
+          "fr": "Plaines de Cornélia"
+        },
+        {
+          "id": 69,
+          "en": "Ancient Volcano Ring - Gulg",
+          "fr": "Cercle du Mont Gulg"
+        },
+        {
+          "id": 70,
+          "en": "Elven Snowfields",
+          "fr": "Plaines enneigées des Elfes"
+        },
+        {
+          "id": 71,
+          "en": "Melmond Fens",
+          "fr": "Marais de Melmond"
+        },
+        {
+          "id": 72,
+          "en": "Mirage Sandsea",
+          "fr": "Mer de sable des mirages"
+        },
+        {
+          "id": 73,
+          "en": "Bahamut Isles",
+          "fr": "Îles Bahamut"
+        },
+        {
+          "id": 74,
+          "en": "Land of Discord",
+          "fr": "Terre de la Discorde"
+        }
+      ]
+    },
+    {
+      "sub_index": 4,
+      "count": 19,
+      "entries": [
+        {
+          "id": 5,
+          "en": "Cosmos Judgment",
+          "fr": "Jugement de Cosmos"
+        },
+        {
+          "id": 6,
+          "en": "Chaos Judgment",
+          "fr": "Jugement de Chaos"
+        },
+        {
+          "id": 7,
+          "en": "Double Judgment",
+          "fr": "Double jugement"
+        },
+        {
+          "id": 8,
+          "en": "<U+0010>脁<U+FF81>AP Chance: <U+001B>",
+          "fr": "<U+0010>脁<U+FF81>Chance PC : <U+001B>"
+        },
+        {
+          "id": 9,
+          "en": "First <U+001E>、 attack over <U+0013>: <U+0010>膁<U+FF01>+1<U+001B>",
+          "fr": "1re attaque <U+001E>、 à plus de <U+0013> : <U+0010>膁<U+FF01>+1<U+001B>"
+        },
+        {
+          "id": 10,
+          "en": "First <U+001E>、 attack over <U+0013>: <U+0010>膁<U+FF01>+2<U+001B>",
+          "fr": "1re attaque <U+001E>、 à plus de <U+0013> : <U+0010>膁<U+FF01>+2<U+001B>"
+        },
+        {
+          "id": 11,
+          "en": "First <U+001E>、 attack over <U+0013>: <U+0010>膁<U+FF01>+3<U+001B>",
+          "fr": "1re attaque <U+001E>、 à plus de <U+0013> : <U+0010>膁<U+FF01>+3<U+001B>"
+        },
+        {
+          "id": 12,
+          "en": "Win within 3 minutes",
+          "fr": "Gagner en moins de 3 minutes"
+        },
+        {
+          "id": 13,
+          "en": "Win with EX Burst",
+          "fr": "Gagner avec un Exploit EX"
+        },
+        {
+          "id": 14,
+          "en": "Win with assist",
+          "fr": "Gagner avec un Soutien"
+        },
+        {
+          "id": 15,
+          "en": "Win with one blow",
+          "fr": "Gagner en un seul coup"
+        },
+        {
+          "id": 16,
+          "en": "Lose when warped",
+          "fr": "Défaite si téléportation"
+        },
+        {
+          "id": 17,
+          "en": "Lose when rushed into a wall",
+          "fr": "Défaite si Projection"
+        },
+        {
+          "id": 18,
+          "en": "Lose when foe enters EX Mode",
+          "fr": "Défaite si l'ennemi passe en Mode EX"
+        },
+        {
+          "id": 19,
+          "en": "Lose when damaged by assist",
+          "fr": "Défaite si blessé par un Soutien"
+        },
+        {
+          "id": 20,
+          "en": "Lose via bravery break",
+          "fr": "Défaite si Choc Bravoure"
+        },
+        {
+          "id": 21,
+          "en": "Lose via EX Break",
+          "fr": "Défaite si Choc EX"
+        },
+        {
+          "id": 22,
+          "en": "Lose via Assist Break",
+          "fr": "Défaite si Choc Soutien"
+        },
+        {
+          "id": 23,
+          "en": "Lose via Break",
+          "fr": "Défaite si Choc"
+        }
+      ]
+    },
+    {
+      "sub_index": 5,
+      "count": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Round <U+0013>",
+          "fr": "Manche <U+0013>"
+        }
+      ]
+    },
+    {
+      "sub_index": 6,
+      "count": 35,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Freelancer",
+          "fr": "Free-lance"
+        },
+        {
+          "id": 1,
+          "en": "Warrior",
+          "fr": "Guerrier"
+        },
+        {
+          "id": 2,
+          "en": "Monk",
+          "fr": "Moine"
+        },
+        {
+          "id": 3,
+          "en": "Thief",
+          "fr": "Voleur"
+        },
+        {
+          "id": 4,
+          "en": "Dark Knight",
+          "fr": "Chevalier noir"
+        },
+        {
+          "id": 5,
+          "en": "Dragoon",
+          "fr": "Chevalier dragon"
+        },
+        {
+          "id": 6,
+          "en": "White Mage",
+          "fr": "Mage blanc"
+        },
+        {
+          "id": 7,
+          "en": "Black Mage",
+          "fr": "Mage noir"
+        },
+        {
+          "id": 8,
+          "en": "Summoner",
+          "fr": "Invocateur"
+        },
+        {
+          "id": 9,
+          "en": "Mime",
+          "fr": "Mime"
+        },
+        {
+          "id": 10,
+          "en": "Knight",
+          "fr": "Chevalier"
+        },
+        {
+          "id": 11,
+          "en": "Samurai",
+          "fr": "Samouraï"
+        },
+        {
+          "id": 12,
+          "en": "Berserker",
+          "fr": "Berserker"
+        },
+        {
+          "id": 13,
+          "en": "Mystic Knight",
+          "fr": "Lame-mage"
+        },
+        {
+          "id": 14,
+          "en": "Ninja",
+          "fr": "Ninja"
+        },
+        {
+          "id": 15,
+          "en": "Sage",
+          "fr": "Sage"
+        },
+        {
+          "id": 16,
+          "en": "FL",
+          "fr": "FL"
+        },
+        {
+          "id": 17,
+          "en": "WR",
+          "fr": "GR"
+        },
+        {
+          "id": 18,
+          "en": "MO",
+          "fr": "MO"
+        },
+        {
+          "id": 19,
+          "en": "TF",
+          "fr": "VO"
+        },
+        {
+          "id": 20,
+          "en": "DK",
+          "fr": "CN"
+        },
+        {
+          "id": 21,
+          "en": "DG",
+          "fr": "CD"
+        },
+        {
+          "id": 22,
+          "en": "WM",
+          "fr": "MB"
+        },
+        {
+          "id": 23,
+          "en": "BM",
+          "fr": "MN"
+        },
+        {
+          "id": 24,
+          "en": "SM",
+          "fr": "IN"
+        },
+        {
+          "id": 25,
+          "en": "MM",
+          "fr": "MI"
+        },
+        {
+          "id": 26,
+          "en": "KN",
+          "fr": "CH"
+        },
+        {
+          "id": 27,
+          "en": "SA",
+          "fr": "SA"
+        },
+        {
+          "id": 28,
+          "en": "BR",
+          "fr": "BR"
+        },
+        {
+          "id": 29,
+          "en": "MK",
+          "fr": "LM"
+        },
+        {
+          "id": 30,
+          "en": "NJ",
+          "fr": "NJ"
+        },
+        {
+          "id": 31,
+          "en": "SG",
+          "fr": "SG"
+        },
+        {
+          "id": 32,
+          "en": "(",
+          "fr": ""
+        },
+        {
+          "id": 33,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 34,
+          "en": ")",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

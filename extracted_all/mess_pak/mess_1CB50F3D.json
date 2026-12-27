@@ -1,0 +1,450 @@
+{
+  "hash": "0x1CB50F3D",
+  "type": "mess",
+  "subtable_count": 2,
+  "total_strings": 86,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 70,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Story Mode",
+          "fr": "Mode Histoire"
+        },
+        {
+          "id": 1,
+          "en": "Arcade Mode",
+          "fr": "Mode Arcade"
+        },
+        {
+          "id": 2,
+          "en": "Labyrinth",
+          "fr": "Labyrinthe"
+        },
+        {
+          "id": 3,
+          "en": "Quick Battle (1-on-1)",
+          "fr": "Combat rapide (1 contre 1)"
+        },
+        {
+          "id": 4,
+          "en": "Communications Mode",
+          "fr": "Mode Communications"
+        },
+        {
+          "id": 5,
+          "en": "Online Lobby",
+          "fr": "Salon en ligne"
+        },
+        {
+          "id": 6,
+          "en": "Friend Cards",
+          "fr": "Cartes Ami"
+        },
+        {
+          "id": 7,
+          "en": "Friend Card Settings",
+          "fr": "Réglages Carte Ami"
+        },
+        {
+          "id": 8,
+          "en": "Artifacts",
+          "fr": "Artefacts"
+        },
+        {
+          "id": 9,
+          "en": "Communications",
+          "fr": "Communications"
+        },
+        {
+          "id": 10,
+          "en": "PP Catalog",
+          "fr": "Catalogue PP"
+        },
+        {
+          "id": 11,
+          "en": "Collection",
+          "fr": "Collection"
+        },
+        {
+          "id": 12,
+          "en": "Data Config",
+          "fr": "Config. données"
+        },
+        {
+          "id": 13,
+          "en": "Options",
+          "fr": "Options"
+        },
+        {
+          "id": 14,
+          "en": "Save Data",
+          "fr": "Sauvegarder"
+        },
+        {
+          "id": 15,
+          "en": "Load Data",
+          "fr": "Charger"
+        },
+        {
+          "id": 16,
+          "en": "Delete Saved Data",
+          "fr": "Effacer sauvegarde"
+        },
+        {
+          "id": 17,
+          "en": "Unlock gateways around the world map to progress through the story.",
+          "fr": "Débloquez les Portails de la carte du monde pour avancer dans l'histoire."
+        },
+        {
+          "id": 18,
+          "en": "Use preset or custom characters to run a gauntlet of battles.",
+          "fr": "Enchaînez les combats avec des personnages prédéfinis ou personnalisés."
+        },
+        {
+          "id": 19,
+          "en": "Leave the baggage behind and explore your way through a vast maze.",
+          "fr": "Laissez votre équipement de côté et explorez un vaste dédale."
+        },
+        {
+          "id": 20,
+          "en": "Engage in customizable one-on-one battles against the computer.",
+          "fr": "Livrez des duels personnalisables en 1 contre 1 face à l'ordinateur."
+        },
+        {
+          "id": 21,
+          "en": "Various modes to connect with other players.",
+          "fr": "Divers modes pour vous connecter avec d'autres joueurs."
+        },
+        {
+          "id": 22,
+          "en": "Enter a room and engage in battles against friends.",
+          "fr": "Rejoignez une salle pour affronter vos amis."
+        },
+        {
+          "id": 23,
+          "en": "View your Friend Cards and battle against ghost opponents.",
+          "fr": "Consultez vos Cartes Ami et affrontez des adversaires fantômes."
+        },
+        {
+          "id": 24,
+          "en": "Change your Friend Card info. Your message and icon can be changed.",
+          "fr": "Modifiez les infos, le message et l'icône de votre Carte Ami."
+        },
+        {
+          "id": 25,
+          "en": "View Artifact history, or rename them, changing their effects.",
+          "fr": "Consultez l'historique des Artefacts ou renommez-les pour changer leurs effets."
+        },
+        {
+          "id": 26,
+          "en": "Enter Communications Mode or import Friend Cards.",
+          "fr": "Accédez au Mode Communications ou importez des Cartes Ami."
+        },
+        {
+          "id": 27,
+          "en": "Exchange PP you've received to unlock various options and bonuses.",
+          "fr": "Échangez vos PP contre diverses options et bonus."
+        },
+        {
+          "id": 28,
+          "en": "View or add new items to your collection.",
+          "fr": "Consultez ou complétez votre collection."
+        },
+        {
+          "id": 29,
+          "en": "Change various player settings like player name, Play Plan, or Bonus Day.",
+          "fr": "Modifiez votre nom, votre Plan de jeu ou votre Jour bonus."
+        },
+        {
+          "id": 30,
+          "en": "Change control and environmental settings, or view battle tutorials.",
+          "fr": "Réglez les commandes et paramètres, ou consultez les didacticiels."
+        },
+        {
+          "id": 31,
+          "en": "Save the game.",
+          "fr": "Sauvegarder la partie."
+        },
+        {
+          "id": 32,
+          "en": "Load a previously saved game.",
+          "fr": "Charger une partie sauvegardée."
+        },
+        {
+          "id": 33,
+          "en": "Delete a previously saved game.",
+          "fr": "Supprimer une sauvegarde existante."
+        },
+        {
+          "id": 34,
+          "en": "You cannot select this yet.",
+          "fr": "Sélection impossible pour le moment."
+        },
+        {
+          "id": 35,
+          "en": "You cannot select this yet.",
+          "fr": "Sélection impossible pour le moment."
+        },
+        {
+          "id": 36,
+          "en": "<U+001E>、Calendar",
+          "fr": "<U+001E>、Calendrier"
+        },
+        {
+          "id": 37,
+          "en": "<U+001E>⸁Customization",
+          "fr": "<U+001E>⸁Personnalisation"
+        },
+        {
+          "id": 38,
+          "en": "<U+001E>、Mognet",
+          "fr": "<U+001E>、Mog-Poste"
+        },
+        {
+          "id": 39,
+          "en": "A <U+0010>膁<U+FF01>new tale<U+001B> has been added to Story Mode!",
+          "fr": "Un <U+0010>膁<U+FF01>nouveau récit<U+001B> a été ajouté au Mode Histoire !"
+        },
+        {
+          "id": 40,
+          "en": "Gained access to the <U+0010>膁<U+FF01>Labyrinth<U+001B>!",
+          "fr": "Accès au <U+0010>膁<U+FF01>Labyrinthe<U+001B> débloqué !"
+        },
+        {
+          "id": 41,
+          "en": "<U+0010>膁<U+FF01>New items<U+001B> added to the PP Catalog!",
+          "fr": "<U+0010>膁<U+FF01>Nouveaux articles<U+001B> ajoutés au Catalogue PP !"
+        },
+        {
+          "id": 42,
+          "en": "Received mail from moogles!",
+          "fr": "Vous avez reçu du courrier des Mogs !"
+        },
+        {
+          "id": 43,
+          "en": "Received <U+0010>膁<U+FF01><U+0013><U+001B>!",
+          "fr": "<U+0010>膁<U+FF01><U+0013><U+001B> obtenu !"
+        },
+        {
+          "id": 44,
+          "en": "A <U+0010>膁<U+FF01>new tale<U+001B> has been added to Story Mode!",
+          "fr": "Un <U+0010>膁<U+FF01>nouveau récit<U+001B> a été ajouté au Mode Histoire !"
+        },
+        {
+          "id": 45,
+          "en": "A <U+0010>膁<U+FF01>new tale<U+001B> has been added to Story Mode!",
+          "fr": "Un <U+0010>膁<U+FF01>nouveau récit<U+001B> a été ajouté au Mode Histoire !"
+        },
+        {
+          "id": 46,
+          "en": "A <U+0010>膁<U+FF01>new tale<U+001B> has been added to Story Mode!",
+          "fr": "Un <U+0010>膁<U+FF01>nouveau récit<U+001B> a été ajouté au Mode Histoire !"
+        },
+        {
+          "id": 47,
+          "en": "A <U+0010>膁<U+FF01>new tale<U+001B> has been added to Story Mode!",
+          "fr": "Un <U+0010>膁<U+FF01>nouveau récit<U+001B> a été ajouté au Mode Histoire !"
+        },
+        {
+          "id": 48,
+          "en": "A <U+0010>膁<U+FF01>new tale<U+001B> has been added to Story Mode!",
+          "fr": "Un <U+0010>膁<U+FF01>nouveau récit<U+001B> a été ajouté au Mode Histoire !"
+        },
+        {
+          "id": 49,
+          "en": "<U+0013>/<U+0013>/<U+0013> (<U+0013>)",
+          "fr": ""
+        },
+        {
+          "id": 50,
+          "en": "<U+0013>:<U+0013>:<U+0013>",
+          "fr": ""
+        },
+        {
+          "id": 51,
+          "en": "Sun",
+          "fr": "Dim"
+        },
+        {
+          "id": 52,
+          "en": "Mon",
+          "fr": "Lun"
+        },
+        {
+          "id": 53,
+          "en": "Tue",
+          "fr": "Mar"
+        },
+        {
+          "id": 54,
+          "en": "Wed",
+          "fr": "Mer"
+        },
+        {
+          "id": 55,
+          "en": "Thu",
+          "fr": "Jeu"
+        },
+        {
+          "id": 56,
+          "en": "Fri",
+          "fr": "Ven"
+        },
+        {
+          "id": 57,
+          "en": "Sat",
+          "fr": "Sam"
+        },
+        {
+          "id": 58,
+          "en": "Save and return to the title screen?",
+          "fr": "Sauvegarder et revenir à l'écran titre ?"
+        },
+        {
+          "id": 59,
+          "en": "Saving...\nPlease do not remove the storage\nmedia or turn off the power.",
+          "fr": "Sauvegarde en cours...\nNe retirez pas le support de stockage\net n'éteignez pas le système."
+        },
+        {
+          "id": 64,
+          "en": "Battle Mode",
+          "fr": "Mode Combat"
+        },
+        {
+          "id": 65,
+          "en": "Museum",
+          "fr": "Musée"
+        },
+        {
+          "id": 66,
+          "en": "Creation",
+          "fr": "Création"
+        },
+        {
+          "id": 67,
+          "en": "Engage in various types of battles.",
+          "fr": "Participez à différents types de combats."
+        },
+        {
+          "id": 68,
+          "en": "View various information such as cutscenes or accomplishments.",
+          "fr": "Visionnez les cinématiques et consultez vos exploits."
+        },
+        {
+          "id": 69,
+          "en": "Create and view battle replay data or original quests.",
+          "fr": "Créez et visionnez des replays ou des quêtes originales."
+        },
+        {
+          "id": 70,
+          "en": "Group Battle",
+          "fr": "Combat d'équipe"
+        },
+        {
+          "id": 71,
+          "en": "Team up with friends to take part in party battles.",
+          "fr": "Faites équipe avec vos amis pour des combats groupés."
+        },
+        {
+          "id": 72,
+          "en": "Quick Battle (Party)",
+          "fr": "Combat rapide (Équipe)"
+        },
+        {
+          "id": 73,
+          "en": "Engage in customizable party battles against the computer.",
+          "fr": "Livrez des combats d'équipe personnalisables face à l'ordinateur."
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "count": 16,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Start Menu",
+          "fr": "Menu Start"
+        },
+        {
+          "id": 1,
+          "en": "◆Welcome to DISSIDIA 012 FINAL FANTASY!",
+          "fr": "◆Bienvenue dans DISSIDIA 012 FINAL FANTASY !"
+        },
+        {
+          "id": 2,
+          "en": "◆Converting Save Data",
+          "fr": "◆Conversion des données sauvegardées"
+        },
+        {
+          "id": 3,
+          "en": "◆PP Catalog Unlocked!",
+          "fr": "◆Catalogue PP débloqué !"
+        },
+        {
+          "id": 4,
+          "en": "◆Modes Unlocked!",
+          "fr": "◆Modes débloqués !"
+        },
+        {
+          "id": 5,
+          "en": "◆New Inventory!",
+          "fr": "◆Nouvel inventaire !"
+        },
+        {
+          "id": 6,
+          "en": "◆You Got an Artifact!",
+          "fr": "◆Vous avez obtenu un Artefact !"
+        },
+        {
+          "id": 7,
+          "en": "◆For the Hardened Adventurer",
+          "fr": "◆Pour les aventuriers aguerris"
+        },
+        {
+          "id": 8,
+          "en": "This is the <U+0010>膁<U+FF01>Start Menu<U+001B>. Think of this as a\ngateway to access several different menus.\nTry out <U+0010>脁<U+FF81>Story Mode<U+001B> if you want to experience \nthe rich story, or jump into the action with \nthe <U+0010>脁<U+FF81>Battle Mode<U+001B>.\n\nMay your voyage into fantasy be a fortunate one...",
+          "fr": "Voici le <U+0010>膁<U+FF01>Menu Start<U+001B>. Considérez-le comme un\nportail donnant accès aux différents menus.\nEssayez le <U+0010>脁<U+FF81>Mode Histoire<U+001B> pour découvrir la riche\nintrigue, ou plongez dans l'action avec le\n<U+0010>脁<U+FF81>Mode Combat<U+001B>.\n\nQue votre voyage soit riche en découvertes..."
+        },
+        {
+          "id": 9,
+          "en": "Everything has been revamped for this game.\n\nWe've prepared a <U+0010>膁<U+FF01>special accessory<U+001B> for <U+0010>脁<U+FF81>players who\nhave converted their save data from the last game<U+001B>!\nWhile <U+0010>膁<U+FF01>a very special Assist Character<U+001B> will join\n<U+0010>膁<U+FF01>those who have downloaded Prologus<U+001B>!\n\nPlease take a minute to look over these items that will\nhopefully give you a slight edge in battle.",
+          "fr": "Tout a été repensé pour cet épisode.\n\nUn <U+0010>膁<U+FF01>accessoire spécial<U+001B> attend <U+0010>脁<U+FF81>les joueurs ayant\nconverti leur sauvegarde du jeu précédent<U+001B> !\nDe plus, <U+0010>膁<U+FF01>un personnage de soutien très spécial<U+001B>\nrejoindra <U+0010>膁<U+FF01>ceux qui ont téléchargé Prologus<U+001B> !\n\nJetez un œil à ces bonus qui vous donneront un\nléger avantage au combat."
+        },
+        {
+          "id": 10,
+          "en": "To summarize features carried over from the last game,\neveryone who converts their save data will have\n<U+0010>膁<U+FF01>some stock in the PP Catalog<U+001B> and\n<U+0010>膁<U+FF01>player icons<U+001B> unlocked.\n\nYou decide to either have <U+0010>脁<U+FF81>character levels\ncarried over or everyone starting from Level 1<U+001B>\nwhen you first start playing. We hope you enjoy your\nnew journey!",
+          "fr": "En résumé, toute conversion de sauvegarde du jeu\nprécédent débloque <U+0010>膁<U+FF01>des articles au Catalogue PP<U+001B>\net des <U+0010>膁<U+FF01>icônes de joueur<U+001B>.\n\nVous choisissez au départ de <U+0010>脁<U+FF81>conserver le niveau\nde vos personnages ou de repartir au niveau 1<U+001B>.\nBon voyage dans cette nouvelle aventure !"
+        },
+        {
+          "id": 11,
+          "en": "The <U+0010>膁<U+FF01>PP Catalog<U+001B> has been unlocked! You can use the\n<U+0010>膁<U+FF01>PP<U+001B> gained throughout the game to add new content!\n<U+0010>脁<U+FF81>\n + Add more playable characters and costumes\n + Boost the effectivity of calendar bonuses\n + Unlock various gameplay modes and features\n + Unlock additional friend card icons<U+001B>\n\nTake a minute to look at what's available.",
+          "fr": "Le <U+0010>膁<U+FF01>Catalogue PP<U+001B> est débloqué ! Utilisez les\n<U+0010>膁<U+FF01>PP<U+001B> gagnés en jeu pour débloquer du contenu :\n<U+0010>脁<U+FF81>\n + Nouveaux personnages jouables et tenues\n + Bonus du calendrier renforcés\n + Nouveaux modes et fonctionnalités\n + Icônes supplémentaires pour Cartes Ami<U+001B>\n\nPrenez un instant pour parcourir le catalogue."
+        },
+        {
+          "id": 12,
+          "en": "The following modes have been unlocked as you\nhave passed hope onto the future:\n<U+0010>膁<U+FF01>\n　★Story Mode: The Final Battle\n　★Battle Mode: Labyrinth\n　★Collection: Museum\n<U+001B>\nYou are free to continue progressing through the\nstory or to go exploring the expansive labyrinth!",
+          "fr": "Les modes suivants ont été débloqués grâce à\nl'espoir que vous avez transmis vers l'avenir :\n<U+0010>膁<U+FF01>\n　★Mode Histoire : L'Ultime Bataille\n　★Mode Combat : Labyrinthe\n　★Collection : Musée\n<U+001B>\nPoursuivez librement l'histoire ou partez explorer\nles profondeurs du vaste Labyrinthe !"
+        },
+        {
+          "id": 13,
+          "en": "Several new features have been unlocked in the\n<U+0010>膁<U+FF01>PP Catalog<U+001B> as well!\n<U+0010>脁<U+FF81>\n + Story Mode: An Untold Tale\n + Trade Component Drop\n + Arcade Mode: Time Attack\n<U+001B>\nUnlocking the \"Component Drop\" feature early will\nbecome especially handy later on!",
+          "fr": "Plusieurs nouveautés sont aussi disponibles au\n<U+0010>膁<U+FF01>Catalogue PP<U+001B> !\n<U+0010>脁<U+FF81>\n + Mode Histoire : Récit inédit\n + Butin de composants d'échange\n + Mode Arcade : Contre-la-montre\n<U+001B>\nDébloquer tôt le « Butin de composants » vous\nsera très utile par la suite !"
+        },
+        {
+          "id": 14,
+          "en": "You've obtained an <U+0010>膁<U+FF01>Artifact<U+001B>!\n\nArtifacts are <U+0010>膁<U+FF01>special equipment only obtainable\nthrough wireless battles<U+001B>, recognizable by <U+001E>ᐁ\nor <U+001E>ᔁ in the item name.\n\nCheck the <U+0010>脁<U+FF81>Artifacts section of the Communications\nMode menu<U+001B> for more information! Pressing <U+001E>☁<U+001E>✁\nthere will give you a detailed explanation.",
+          "fr": "Vous avez obtenu un <U+0010>膁<U+FF01>Artefact<U+001B> !\n\nLes Artefacts sont des <U+0010>膁<U+FF01>équipements spéciaux\nobtenus en sans-fil<U+001B>, reconnaissables aux icônes\n<U+001E>ᐁ ou <U+001E>ᔁ dans leur nom.\n\nConsultez la <U+0010>脁<U+FF81>section Artefacts du Mode\nCommunications<U+001B> pour en savoir plus ! Appuyez sur\n<U+001E>☁<U+001E>✁ dans ce menu pour voir les détails."
+        },
+        {
+          "id": 15,
+          "en": "The <U+0010>膁<U+FF01>Battle Information<U+001B> shown in the upper\nleft of the screen has been upgraded to Normal!\n\nFrom now on, <U+0010>脁<U+FF81>tips on advanced topics like summons\nand abilities will display<U+001B>.\n\nTo continue to see simple control explanations, go\nto the Options menu and change <U+0010>膁<U+FF01>Battle Information<U+001B>\nback to <U+0010>膁<U+FF01>Beginner<U+001B>.",
+          "fr": "Les <U+0010>膁<U+FF01>Infos de combat<U+001B> affichées en haut à gauche\nde l'écran sont passées en mode Normal !\n\nDésormais, <U+0010>脁<U+FF81>des astuces avancées sur les\ninvocations et compétences s'afficheront<U+001B>.\n\nPour revenir aux commandes de base, ouvrez les\nOptions et repassez les <U+0010>膁<U+FF01>Infos de combat<U+001B> sur <U+0010>膁<U+FF01>Débutant<U+001B>."
+        }
+      ]
+    }
+  ]
+}

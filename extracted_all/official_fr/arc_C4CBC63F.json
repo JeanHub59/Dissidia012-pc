@@ -1,0 +1,146 @@
+{
+  "type": "arc",
+  "hash": "C4CBC63F",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Firion! Are you okay?",
+          "fr": "Firion ! Tu vas bien ?"
+        },
+        {
+          "id": 1,
+          "en": "I get it now. Like father, like son.",
+          "fr": "Je comprends maintenant. Tel père, tel fils."
+        },
+        {
+          "id": 2,
+          "en": "What a resemblance.",
+          "fr": "Tu parles d'une ressemblance."
+        },
+        {
+          "id": 3,
+          "en": "Was it him?",
+          "fr": "C'était lui ?"
+        },
+        {
+          "id": 4,
+          "en": "Was my old man here?",
+          "fr": "Mon père était là ?"
+        },
+        {
+          "id": 5,
+          "en": "Until just a second ago.",
+          "fr": "Il n'y a même pas une seconde."
+        },
+        {
+          "id": 6,
+          "en": "We crossed swords, but I let him go.",
+          "fr": "On a croisé le fer, mais je l'ai laissé filer."
+        },
+        {
+          "id": 7,
+          "en": "Jecht is yours to defeat.\nI can't take that from you.",
+          "fr": "C'est à toi de le vaincre. Je n'ai pas le\ndroit de t'en priver."
+        },
+        {
+          "id": 8,
+          "en": "Come on, let's go finish this!",
+          "fr": "Allez, finissons-en !"
+        },
+        {
+          "id": 9,
+          "en": "Yeah...",
+          "fr": "Oui..."
+        },
+        {
+          "id": 10,
+          "en": "What's wrong?",
+          "fr": "Qu'est-ce qui ne va pas ?"
+        },
+        {
+          "id": 11,
+          "en": "That guy in gold... The Emperor?",
+          "fr": "Ce type habillé d'or... L'Emperor ?"
+        },
+        {
+          "id": 12,
+          "en": "He said something to me.",
+          "fr": "Il m'a dit quelque chose."
+        },
+        {
+          "id": 13,
+          "en": "\"Hatred alone will never yield the crystal.\"",
+          "fr": "« La haine seule ne pourra jamais\ngénérer le cristal. »"
+        },
+        {
+          "id": 14,
+          "en": "I wonder what that means.",
+          "fr": "Je me demande ce que ça veut dire."
+        },
+        {
+          "id": 15,
+          "en": "He uses words only as tools to deceive.",
+          "fr": "Les mots sont pour lui des outils qui lui\npermettent de tromper son monde."
+        },
+        {
+          "id": 16,
+          "en": "All you need to do is\nstay true to yourself.",
+          "fr": "Tu n'as qu'à rester fidèle à toi-même."
+        },
+        {
+          "id": 17,
+          "en": "You want to settle things with\nyour father, don't you?",
+          "fr": "Tout ce que tu veux, c'est régler ton\ndifférend avec ton père, n'est-ce pas ?"
+        },
+        {
+          "id": 18,
+          "en": "You bet I do.",
+          "fr": "Et comment !"
+        },
+        {
+          "id": 19,
+          "en": "Then hesitate no more.\nLet's go after Jecht!",
+          "fr": "Alors, n'hésite plus une seconde.\nAllons chercher Jecht !"
+        },
+        {
+          "id": 20,
+          "en": "(I wasn't hesitating.)",
+          "fr": "(Je n'hésitais pas,"
+        },
+        {
+          "id": 21,
+          "en": "(But still―)",
+          "fr": "mais il y avait..."
+        },
+        {
+          "id": 22,
+          "en": "(something didn't feel right.)",
+          "fr": " quelque chose qui n'était pas clair."
+        },
+        {
+          "id": 23,
+          "en": "(Suddenly, I felt the urge to yell.)",
+          "fr": "J'ai soudain ressenti le besoin de crier.)"
+        },
+        {
+          "id": 24,
+          "en": "Graaahhh!",
+          "fr": "Aaaaaaahhhh !"
+        },
+        {
+          "id": 25,
+          "en": "(I've waited for this for so long―)",
+          "fr": "(J'attends ça depuis tellement longtemps..."
+        },
+        {
+          "id": 26,
+          "en": "(so why am I so confused?)",
+          "fr": "Alors pourquoi je me sens si perdu ?)"
+        }
+      ]
+    }
+  ]
+}

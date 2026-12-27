@@ -1,0 +1,96 @@
+{
+  "type": "arc",
+  "hash": "6C0284B9",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "I'll get you back!",
+          "fr": "Tu me le paieras !"
+        },
+        {
+          "id": 1,
+          "en": "Terra!",
+          "fr": "Terra !"
+        },
+        {
+          "id": 2,
+          "en": "You okay?",
+          "fr": "Tu vas bien ?"
+        },
+        {
+          "id": 3,
+          "en": "You two! I'm so glad.",
+          "fr": "Vous êtes là ! Je suis si\ncontente..."
+        },
+        {
+          "id": 4,
+          "en": "Could this be...",
+          "fr": "Ce pourrait-il que ce soit... ?"
+        },
+        {
+          "id": 5,
+          "en": "my...power?",
+          "fr": "Mon... pouvoir ?"
+        },
+        {
+          "id": 6,
+          "en": "What did I tell you?",
+          "fr": "Qu'est-ce que je t'avais dit ?"
+        },
+        {
+          "id": 7,
+          "en": "I knew you'd find it.",
+          "fr": "Je savais que tu le trouverais."
+        },
+        {
+          "id": 8,
+          "en": "Thank you.",
+          "fr": "Merci."
+        },
+        {
+          "id": 9,
+          "en": "But there's no time to rest.",
+          "fr": "Mais il n'y a pas une minute\nà perdre."
+        },
+        {
+          "id": 10,
+          "en": "Remember―the others are still on their journey.",
+          "fr": "Les autres sont encore en\nroute."
+        },
+        {
+          "id": 11,
+          "en": "Yes. The real fight is yet to come.",
+          "fr": "Oui. Le véritable combat est\nencore à venir..."
+        },
+        {
+          "id": 12,
+          "en": "We'll join them. Let's go!",
+          "fr": "Nous les rejoindrons. Allons-y !"
+        },
+        {
+          "id": 13,
+          "en": "(A dream can be about the smallest things.)",
+          "fr": "(Un rêve peut consister en de\npetites choses.)"
+        },
+        {
+          "id": 14,
+          "en": "(Having a dream gives a person strength.)",
+          "fr": "(Rêver donne de la force.)"
+        },
+        {
+          "id": 15,
+          "en": "(And that strength, in turn,)",
+          "fr": "(Et cette force en retour mènera...)"
+        },
+        {
+          "id": 16,
+          "en": "(will always lead to another dream.)",
+          "fr": "(toujours à un autre rêve.)"
+        }
+      ]
+    }
+  ]
+}

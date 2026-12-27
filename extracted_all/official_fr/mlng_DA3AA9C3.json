@@ -1,0 +1,561 @@
+{
+  "type": "direct",
+  "hash": "DA3AA9C3",
+  "subtables": [
+    {
+      "sub_index": 0,
+      "entries": [
+        {
+          "id": 3,
+          "en": "Lightning...",
+          "fr": "Lightning..."
+        },
+        {
+          "id": 4,
+          "en": "I guess the rest of 'em still haven't made it back \nhere yet. The fighting out there...it's something else.",
+          "fr": "Les autres ne sont sans doute pas encore rentrés.\nLes combats là-bas ne sont pas une mince affaire."
+        },
+        {
+          "id": 5,
+          "en": "Those things, those manikins...\nthey just keep coming.",
+          "fr": "Ces choses, ces Simulacres...\nIls n'arrêtent pas d'affluer."
+        },
+        {
+          "id": 6,
+          "en": "And Kain... I don't know what he's after, but he's \nturned on us, and now he's attacking his own allies.",
+          "fr": "Et Kain... Je ne sais pas ce qu'il cherche. Il nous a\ntourné le dos et attaque ses propres alliés."
+        },
+        {
+          "id": 7,
+          "en": "I got separated from the others. \nI'm not sure they even managed to get out.",
+          "fr": "J'ai été séparée des autres.\nJe ne sais même pas s'ils ont réussi à s'en sortir."
+        },
+        {
+          "id": 9,
+          "en": "Cosmos?",
+          "fr": "Cosmos ?"
+        },
+        {
+          "id": 10,
+          "en": "It's Jecht... I felt his spirit growing weaker, \nand then...it vanished.",
+          "fr": "C'est Jecht... J'ai senti son esprit s'affaiblir,\npuis... il a disparu."
+        },
+        {
+          "id": 11,
+          "en": "Vanished? \nSo he was slain by one of Chaos's fiends.",
+          "fr": "Disparu ? L'un des monstres de Chaos\na donc eu raison de lui !"
+        },
+        {
+          "id": 12,
+          "en": "I wouldn't bet on it. They have someone \non the inside doing their work for 'em.",
+          "fr": "Je n'en suis pas si sûre. Ils ont une taupe\nqui les informe de tous nos faits et gestes..."
+        },
+        {
+          "id": 13,
+          "en": "You think...Kain did it?",
+          "fr": "Tu penses que... c'est Kain ?"
+        },
+        {
+          "id": 14,
+          "en": "Jecht's not the only one he's gotten to. \nI saw him with my own eyes.",
+          "fr": "Jecht n'est pas sa seule victime.\nJe l'ai vu faire de mes propres yeux."
+        },
+        {
+          "id": 15,
+          "en": "I saw the friend he'd already betrayed, \nand I saw him try to claim his next victim too.",
+          "fr": "J'ai vu l'ami qu'il avait déjà trahi et je l'ai\naussi vu revendiquer sa prochaine victime."
+        },
+        {
+          "id": 16,
+          "en": "You must be mistaken. \nI can sense all of the other warriors are still―",
+          "fr": "Tu dois te tromper.\nJe sens que tous les autres guerriers sont toujours..."
+        },
+        {
+          "id": 17,
+          "en": "The other warriors aren't coming!",
+          "fr": "Les autres guerriers ne vont pas venir !"
+        },
+        {
+          "id": 18,
+          "en": "Listen to me. Two of us made it out of that mess \nalive, and you're lookin' right at 'em!",
+          "fr": "Écoute-moi ! Deux d'entre nous ont réussi à sortir\nde ce bazar indemnes et ils se tiennent devant toi !"
+        },
+        {
+          "id": 19,
+          "en": "We keep taking orders from you, and we can \nforget about the crystals. We won't last that long!",
+          "fr": "Si on continue à t'obéir, on peut dire adieu\naux cristaux. On ne tiendra pas si longtemps !"
+        },
+        {
+          "id": 20,
+          "en": "Of all the stupid things to die for...",
+          "fr": "Tu parles d'une raison idiote pour mourir..."
+        },
+        {
+          "id": 21,
+          "en": "You are absolutely correct. \nWe cannot win.",
+          "fr": "Tu as tout à fait raison.\nNous ne pouvons pas gagner."
+        },
+        {
+          "id": 22,
+          "en": "No...",
+          "fr": "Non..."
+        },
+        {
+          "id": 23,
+          "en": "You too... Just like Kain, huh?",
+          "fr": "Toi aussi... Tout comme Kain, hein ?"
+        },
+        {
+          "id": 24,
+          "en": "Another traitor! \nWhat do you even want?",
+          "fr": "Un autre traître !\nMais que veux-tu, à la fin ?"
+        },
+        {
+          "id": 25,
+          "en": "I am afraid that does not concern you at present.",
+          "fr": "Désolé, mais cela ne te regarde pas pour le moment."
+        },
+        {
+          "id": 26,
+          "en": "Stop! You mustn't fight! Hear me, warriors. \nStay your blades.",
+          "fr": "Arrêtez ! Il ne faut pas vous battre !\nÉcoutez-moi, guerriers ! Rangez vos lames !"
+        },
+        {
+          "id": 27,
+          "en": "Speak. You know more than you reveal.",
+          "fr": "Parle ! Tu en sais plus que tu ne veux bien dire."
+        },
+        {
+          "id": 28,
+          "en": "My pardons. \nI meant to speak to you about Kain later.",
+          "fr": "Pardon.\nJe voulais te parler de Kain plus tard."
+        },
+        {
+          "id": 29,
+          "en": "This fight, you see... Kain and I... \n We've yielded.",
+          "fr": "Ce combat, vois-tu... Kain et moi...\nnous avons abandonné."
+        },
+        {
+          "id": 30,
+          "en": "What does that mean?",
+          "fr": "Qu'est-ce que ça veut dire ?"
+        },
+        {
+          "id": 35,
+          "en": "(It's no use... No matter how many fall, \nthere is always another wave.)",
+          "fr": "(Ça ne sert à rien... Peu importe combien tombent,\nil y en a toujours une nouvelle vague qui arrive.)"
+        },
+        {
+          "id": 36,
+          "en": "Kain!",
+          "fr": "Kain !"
+        },
+        {
+          "id": 37,
+          "en": "My friend. You're unscathed.",
+          "fr": "Mon ami. Tu es indemne."
+        },
+        {
+          "id": 38,
+          "en": "Yes... But breaks in the fighting are \nfew and far between.",
+          "fr": "Oui... Mais il y a rarement de répit\nentre les combats."
+        },
+        {
+          "id": 39,
+          "en": "I can only hope the others have fared as well.",
+          "fr": "Je ne peux qu'espérer que les autres\ns'en soient aussi sortis..."
+        },
+        {
+          "id": 40,
+          "en": "Manikins... Hm.",
+          "fr": "Les Simulacres... Mmm."
+        },
+        {
+          "id": 41,
+          "en": "What of them?",
+          "fr": "Eh bien, qu'en est-il ?"
+        },
+        {
+          "id": 42,
+          "en": "I wonder. How do you place our odds?",
+          "fr": "Qui sait. Qu'en penses-tu ?"
+        },
+        {
+          "id": 43,
+          "en": "Against numbers like these, \ndo you think we actually stand to win?",
+          "fr": "Ils sont si nombreux, penses-tu vraiment\nque nous ayons une chance de gagner ?"
+        },
+        {
+          "id": 44,
+          "en": "I cannot speak for the outcome, but we can \nfight as long as we have strength.",
+          "fr": "Je ne peux pas prédire l'avenir, mais nous pouvons\ncombattre tant que nous en sommes capables."
+        },
+        {
+          "id": 45,
+          "en": "That's one answer.",
+          "fr": "Certes."
+        },
+        {
+          "id": 46,
+          "en": "You are correct. We can fight for as long \nas we have strength, and almost certainly lose.",
+          "fr": "Tu as raison. Nous pouvons combattre tant que nous\nle pouvons... avec très peu de chances de l'emporter."
+        },
+        {
+          "id": 47,
+          "en": "But IF! IF there were a way to make winning possible,",
+          "fr": "Mais imagine ! S'il y avait un moyen de rendre\nla victoire possible..."
+        },
+        {
+          "id": 48,
+          "en": "by accepting that loss as inevitable...",
+          "fr": "en acceptant que la défaite est inévitable..."
+        },
+        {
+          "id": 49,
+          "en": "Would you be able to commit yourself \nto such a purpose?",
+          "fr": "Serais-tu capable de t'engager\nà poursuivre un tel but ?"
+        },
+        {
+          "id": 50,
+          "en": "What do you mean?",
+          "fr": "Que veux-tu dire ?"
+        },
+        {
+          "id": 51,
+          "en": "We are trapped. \nThis war is a cycle with no proper end.",
+          "fr": "Nous sommes pris au piège.\nCette guerre est un cycle infernal, sans fin."
+        },
+        {
+          "id": 52,
+          "en": "I realize it's not easy to believe.",
+          "fr": "Je me rends compte que c'est difficile à accepter."
+        },
+        {
+          "id": 53,
+          "en": "But consider. If what I've said to you is true, \nthen so is this: We'll have another chance.",
+          "fr": "Mais réfléchis un instant ! Si ce que je dis est vrai,\nalors cela signifie que nous aurons une autre chance."
+        },
+        {
+          "id": 54,
+          "en": "As long as some of our strength remains, we will be \nbrought back and provided with a chance to fight again.",
+          "fr": "Tant qu'il nous restera des forces, nous serons ranimés\net nous aurons une chance de nous battre à nouveau."
+        },
+        {
+          "id": 55,
+          "en": "You're taking down your own allies and \nputting them to sleep so they'll get revived?",
+          "fr": "Donc tu élimines tes propres alliés pour qu'ils\nsoient ensuite ranimés ?"
+        },
+        {
+          "id": 56,
+          "en": "You expect me to buy into that?",
+          "fr": "Tu crois que je vais gober ça ?"
+        },
+        {
+          "id": 57,
+          "en": "You don't think we can win, \nso you think we should just lose on purpose!?",
+          "fr": "Tu penses qu'on ne peut pas l'emporter et\ndonc, qu'il faut faire exprès de perdre ?"
+        },
+        {
+          "id": 58,
+          "en": "I do. It is our only hope of success.",
+          "fr": "Oui. C'est notre seule chance de succès."
+        },
+        {
+          "id": 59,
+          "en": "Where do you even dream up\na fairy tale like that!?",
+          "fr": "Mais où as-tu trouvé l'inspiration pour pondre\nune telle histoire ?!"
+        },
+        {
+          "id": 60,
+          "en": "Look... Even if what you're saying\nwasn't completely crazy,",
+          "fr": "Écoute... Même si ce que tu dis n'était\npas complètement dingue..."
+        },
+        {
+          "id": 61,
+          "en": "I mean...if this war isn't gonna end...",
+          "fr": "Enfin... Si cette guerre ne va jamais se terminer..."
+        },
+        {
+          "id": 62,
+          "en": "...why even fight? \nWhat in the world are we doing here?",
+          "fr": "quel est l'intérêt de combattre ?\nEt que faisons-nous ici, bon sang ?"
+        },
+        {
+          "id": 63,
+          "en": "Making the war end.",
+          "fr": "Nous mettons un terme à cette guerre."
+        },
+        {
+          "id": 64,
+          "en": "Is that not correct, Cosmos?",
+          "fr": "J'ai raison, n'est-ce pas, Cosmos ?"
+        },
+        {
+          "id": 65,
+          "en": "We are here to use the power \nCosmos has granted us, our crystals,",
+          "fr": "Nous sommes ici pour utiliser le pouvoir\nque Cosmos a nous attribué ; nos cristaux."
+        },
+        {
+          "id": 66,
+          "en": "But as matters stand, we are doomed to fail \nbefore we can even obtain them.",
+          "fr": "En l'état actuel des choses, nous sommes condamnés\nà l'échec avant même de pouvoir les obtenir."
+        },
+        {
+          "id": 67,
+          "en": "\"Manikins are merciless.\"",
+          "fr": "« Les Simulacres sont sans pitié. »"
+        },
+        {
+          "id": 68,
+          "en": "If we do not embrace the cycle, \nthe crystals will never be ours to wield.",
+          "fr": "Si nous n'embrassons pas le cycle, nous\nne pourrons jamais manier les cristaux."
+        },
+        {
+          "id": 69,
+          "en": "Not exactly uplifting.",
+          "fr": "Ce n'est pas très encourageant."
+        },
+        {
+          "id": 70,
+          "en": "We don't even have the time to consider our options.",
+          "fr": "Nous n'avons même pas le temps\nd'y réfléchir posément."
+        },
+        {
+          "id": 71,
+          "en": "It was my hope that you would journey onward, \nto face the next battle.",
+          "fr": "J'espérais que vous poursuivriez le voyage,\npour faire face au prochain combat."
+        },
+        {
+          "id": 72,
+          "en": "And you? \nWhat are you going to do?",
+          "fr": "Et toi ?\nQue vas-tu faire ?"
+        },
+        {
+          "id": 73,
+          "en": "I've sworn an oath to Kain.",
+          "fr": "J'ai prêté serment à Kain."
+        },
+        {
+          "id": 74,
+          "en": "While he puts the other warriors to sleep, \nI am to serve as his shield.",
+          "fr": "Tandis qu'il plonge les autres guerriers\ndans le sommeil, je lui sers de bouclier."
+        },
+        {
+          "id": 75,
+          "en": "Are you guys, like, brothers in arms, \nto the bitter end?",
+          "fr": "Alors, vous êtes comme des frères d'armes,\nc'est ça ? Ensemble jusqu'au bout ?"
+        },
+        {
+          "id": 76,
+          "en": "Whatever hope we have \nrests upon you and the next fight.",
+          "fr": "Tous nos espoirs reposent\nsur vous et l'issue du prochain combat."
+        },
+        {
+          "id": 77,
+          "en": "Sometimes you must lose a battle \nto win the war.",
+          "fr": "Parfois, il faut perdre un combat\npour gagner la guerre."
+        },
+        {
+          "id": 78,
+          "en": "Please try to accept this. \nThe crystals are our only hope.",
+          "fr": "Il faut essayer de l'accepter !\nLes cristaux sont notre seul espoir."
+        },
+        {
+          "id": 79,
+          "en": "You're wrong.",
+          "fr": "Tu as tort."
+        },
+        {
+          "id": 80,
+          "en": "The two of you can do whatever you want.",
+          "fr": "Vous deux, vous pouvez faire ce que vous voulez."
+        },
+        {
+          "id": 81,
+          "en": "Me...I make my own fate. \nI'll keep looking for hope until I find some.",
+          "fr": "Moi... je forge mon propre destin. \nJe ne baisserai jamais les bras, je garderai espoir..."
+        },
+        {
+          "id": 82,
+          "en": "Lightning...",
+          "fr": "Lightning..."
+        },
+        {
+          "id": 83,
+          "en": "Say your \"next battle\" were to start now. \nThere wouldn't be any fewer enemies out there.",
+          "fr": "Si votre « prochain combat » commençait à présent,\nil n'y aurait pas moins d'ennemis à affronter."
+        },
+        {
+          "id": 84,
+          "en": "And starting over fresh doesn't guarantee \nwe'd get our crystals any faster either.",
+          "fr": "Et recommencer à zéro ne garantit pas non plus\nque nous obtiendrons nos cristaux plus vite."
+        },
+        {
+          "id": 85,
+          "en": "At the very least, we might as well \ncut their numbers down first.",
+          "fr": "Nous ferions bien de réduire leur\nnombre, tout au moins pour commencer."
+        },
+        {
+          "id": 86,
+          "en": "Guess now's as good a time as any.",
+          "fr": "Eh bien, pourquoi pas maintenant ?"
+        },
+        {
+          "id": 87,
+          "en": "Just happens I've got some intel \nthat might change the whole game.",
+          "fr": "Je viens d'avoir des infos qui vont\npeut-être changer toute la donne du jeu."
+        },
+        {
+          "id": 88,
+          "en": "You wanna even our odds?",
+          "fr": "Tu veux rééquilibrer nos chances ?"
+        },
+        {
+          "id": 89,
+          "en": "Try this on: \nI know where the manikins are coming from.",
+          "fr": "Je sais d'où viennent les Simulacres."
+        },
+        {
+          "id": 90,
+          "en": "Well, more \"how to find where they come from.\" \nBut if you wanna go lookin', I'm up for it.",
+          "fr": "Enfin, disons plutôt que je sais comment trouver d'où\nils viennent... Si tu veux aller voir ça, je suis partant."
+        },
+        {
+          "id": 91,
+          "en": "You are?",
+          "fr": "Vraiment ?"
+        },
+        {
+          "id": 92,
+          "en": "You know...I'm in too.",
+          "fr": "Vous savez... Je suis partant moi aussi."
+        },
+        {
+          "id": 93,
+          "en": "I promised to help end this thing, \nand that's what I'm gonna do.",
+          "fr": "J'ai promis que j'aiderai à mettre un terme\nà ça et c'est ce que je vais faire."
+        },
+        {
+          "id": 94,
+          "en": "We've got better things to do than napping.",
+          "fr": "On a mieux à faire que de faire la sieste."
+        },
+        {
+          "id": 95,
+          "en": "Vaan...",
+          "fr": "Vaan..."
+        },
+        {
+          "id": 96,
+          "en": "I'm coming too.",
+          "fr": "Je viens, moi aussi."
+        },
+        {
+          "id": 97,
+          "en": "I can't just sleep here while you're all out fighting.\nI can't turn my back on people like that.",
+          "fr": "Je ne peux rester dormir ici, alors que vous êtes partis\ncombattre. Je ne peux tourner le dos aux autres."
+        },
+        {
+          "id": 98,
+          "en": "If I can help, then I'll keep fighting.",
+          "fr": "Si je peux aider, alors je continuerai à combattre."
+        },
+        {
+          "id": 99,
+          "en": "Yuna...",
+          "fr": "Yuna..."
+        },
+        {
+          "id": 100,
+          "en": "The road you choose is no easy one. \nYou would still walk it, knowing what you face?",
+          "fr": "La route que tu choisis n'est pas facile. Continuerais-tu\nà avancer si tu savais ce que tu vas affronter ?"
+        },
+        {
+          "id": 101,
+          "en": "Very well.",
+          "fr": "Très bien."
+        },
+        {
+          "id": 102,
+          "en": "Well then. Guess it's a date!",
+          "fr": "Bien. Alors, c'est décidé !"
+        },
+        {
+          "id": 103,
+          "en": "Looks like we've got some manikins to disassemble.",
+          "fr": "On dirait que nous avons des Simulacres à démonter."
+        },
+        {
+          "id": 104,
+          "en": "And every one of 'em wants us dead.",
+          "fr": "Et chacun d'entre eux veut notre peau."
+        },
+        {
+          "id": 105,
+          "en": "(What kind of numbers must these \nabominations have?)",
+          "fr": "(Mais combien sont-elles au juste,\nces monstruosités ?)"
+        },
+        {
+          "id": 106,
+          "en": "to bring the cycle grinding to a halt.",
+          "fr": "Pour arrêter ce cycle qui se répète sans cesse."
+        },
+        {
+          "id": 107,
+          "en": "But don't go asking me to believe in this crap.",
+          "fr": "Mais ne me demandez pas de croire à ces foutaises !"
+        },
+        {
+          "id": 108,
+          "en": "It sure can't hurt, can it? \nAnd it might just give us a shot.",
+          "fr": "Ça ne mange pas de pain...\nEt nous aurons alors peut-être une chance de gagner."
+        },
+        {
+          "id": 109,
+          "en": "I'm not givin' up now. I'm finishing what I started.",
+          "fr": "Je ne vais pas abandonner maintenant.\nJe vais terminer ce que j'ai commencé."
+        },
+        {
+          "id": 110,
+          "en": "Then I shall place my hope and trust in you.",
+          "fr": "Alors, je vais placer mon espoir et\nma confiance en vous."
+        },
+        {
+          "id": 111,
+          "en": "what's the point in getting revived so we can \nkeep fighting an endless war?",
+          "fr": "Quel est l'intérêt d'être ranimés si c'est\npour combattre dans une guerre sempiternelle ?"
+        },
+        {
+          "id": 112,
+          "en": "No sooner had Cosmos imbued us with her power \nthan the twisted warriors we came to know as \nmanikins appeared in this world.",
+          "fr": "À peine Cosmos nous avait-elle insufflé son\npouvoir, que les soldats pervertis connus sous\nle nom de Simulacres apparurent dans ce monde."
+        },
+        {
+          "id": 113,
+          "en": "An endless spring of military might, directed by \nthe forces of Chaos. For each we would slay, \ntwo more would take its place.",
+          "fr": "Une source inépuisable de puissance militaire\ndirigée par les forces de Chaos. Pour un soldat\npourfendu, deux autres venaient le remplacer."
+        },
+        {
+          "id": 114,
+          "en": "Had we so chosen, we could have battled \nuntil our last ounce of strength was drained.",
+          "fr": "Si nous avions eu le choix, nous aurions\ncombattu jusqu'à ce que notre force\nsoit épuisée par notre dernier élan."
+        },
+        {
+          "id": 115,
+          "en": "There was one thing, however, that we knew \nwe could never do: win. And the longer we \nfought, the more painfully apparent that became.",
+          "fr": "Cependant, nous savions qu'une chose nous\nétait impossible : vaincre. Et plus nous\ncombattions, plus cela devenait douloureux."
+        },
+        {
+          "id": 116,
+          "en": "We fight and fall, we are revived, \nand the process repeats.",
+          "fr": "Nous nous battons et tombons, nous sommes\nranimés et le cycle se répète."
+        },
+        {
+          "id": 117,
+          "en": "\"They know only how to deliver death and\ndestruction, from which there can be no return.\"",
+          "fr": "« Ils ne savent qu'infliger la mort et la\ndestruction et nul ne saurait y réchapper. »"
+        }
+      ]
+    }
+  ]
+}

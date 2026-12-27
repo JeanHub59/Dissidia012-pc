@@ -1,0 +1,402 @@
+[
+  {
+    "id": "S05300",
+    "fr": "[Près] Coups vifs.\nFaible puissance, départ rapide.\n<U+0010>Ł<U+FF41>Bonus : poursuite<U+001B>"
+  },
+  {
+    "id": "S05301",
+    "fr": "[Mi-dist.] Charge l'ennemi.\nEnchaînable rapidement sur un\nautre assaut si elle touche."
+  },
+  {
+    "id": "S05302",
+    "fr": "Djidane 10"
+  },
+  {
+    "id": "S05303",
+    "fr": "Djidane 11"
+  },
+  {
+    "id": "S05304",
+    "fr": "Djidane 12"
+  },
+  {
+    "id": "S05305",
+    "fr": "Djidane 13"
+  },
+  {
+    "id": "S05306",
+    "fr": "Djidane 14"
+  },
+  {
+    "id": "S05307",
+    "fr": "Djidane 15"
+  },
+  {
+    "id": "S05308",
+    "fr": "Djidane 16"
+  },
+  {
+    "id": "S05309",
+    "fr": "Djidane 17"
+  },
+  {
+    "id": "S05310",
+    "fr": "Djidane 18"
+  },
+  {
+    "id": "S05311",
+    "fr": "Djidane 19"
+  },
+  {
+    "id": "S05312",
+    "fr": "Djidane 20"
+  },
+  {
+    "id": "S05313",
+    "fr": "[Combo] Tire un laser de la lame."
+  },
+  {
+    "id": "S05314",
+    "fr": "[Près] Onde d'énergie.\nCourte portée, départ rapide."
+  },
+  {
+    "id": "S05315",
+    "fr": "[Loin] Tire une flamme rasante\nà tête chercheuse très rapide."
+  },
+  {
+    "id": "S05316",
+    "fr": "[Près] Crée un cyclone.\nCourte portée, bonne couverture.\n<U+0010>Ł<U+FF41>Bonus : absorption<U+001B>"
+  },
+  {
+    "id": "S05317",
+    "fr": "[Loin] Harcèle l'ennemi avec\ndes geysers d'eau et éclairs.\n<U+0010>Ł<U+FF41>Bonus : absorption<U+001B>"
+  },
+  {
+    "id": "S05318",
+    "fr": "[Mi-dist.] Charge énergétique.\nHauteur limitée, longue durée.\n<U+0010>Ł<U+FF41>Bonus : Projection<U+001B>"
+  },
+  {
+    "id": "S05319",
+    "fr": "Djidane 60"
+  },
+  {
+    "id": "S05320",
+    "fr": "Djidane 61"
+  },
+  {
+    "id": "S05321",
+    "fr": "Djidane 62"
+  },
+  {
+    "id": "S05322",
+    "fr": "Djidane 63"
+  },
+  {
+    "id": "S05323",
+    "fr": "Djidane 64"
+  },
+  {
+    "id": "S05324",
+    "fr": "Djidane 65"
+  },
+  {
+    "id": "S05325",
+    "fr": "Djidane 66"
+  },
+  {
+    "id": "S05326",
+    "fr": "Djidane 67"
+  },
+  {
+    "id": "S05327",
+    "fr": "Djidane 68"
+  },
+  {
+    "id": "S05328",
+    "fr": "[Près] Crée un cyclone.\nCourte portée, bonne couverture.\n<U+0010>Ł<U+FF41>Effets : poursuite, absorption<U+001B>"
+  },
+  {
+    "id": "S05329",
+    "fr": "[Près] Onde d'énergie.\nCourte portée, départ rapide.\n<U+0010>Ł<U+FF41>Bonus : poursuite<U+001B>"
+  },
+  {
+    "id": "S05330",
+    "fr": "[Près] Recule loin de l'ennemi.\nFaible mais rapide.\n<U+0010>Ł<U+FF41>Bonus : poursuite<U+001B>"
+  },
+  {
+    "id": "S05331",
+    "fr": "[Mi-dist.] Tacle chargé.\nDégâts accrus de près.\n<U+0010>Ł<U+FF41>Bonus : Projection<U+001B>"
+  },
+  {
+    "id": "S05332",
+    "fr": "[Mi-dist.] Charge aérienne.\nDégâts accrus de près.\n<U+0010>Ł<U+FF41>Bonus : Projection<U+001B>"
+  },
+  {
+    "id": "S05333",
+    "fr": "[Loin] Lance un blitzball qui\nricoche sur le décor."
+  },
+  {
+    "id": "S05334",
+    "fr": "[Loin] Tire un ballon fulgurant.\nDégâts accrus de près.\n<U+0010>Ł<U+FF41>Bonus : Projection<U+001B>"
+  },
+  {
+    "id": "S05335",
+    "fr": "[Esquive] Pivote et lance l'épée.\nEsquive au démarrage.\n<U+0010>Ł<U+FF41>Effets : poursuite, esquive<U+001B>"
+  },
+  {
+    "id": "S05336",
+    "fr": "[Esquive] Bondit puis plonge.\nEsquive au démarrage.\n<U+0010>Ł<U+FF41>Effets : poursuite, esquive<U+001B>"
+  },
+  {
+    "id": "S05337",
+    "fr": "Esquive unique au sol (mobile).\nAlternative au saut.\nPoursuite OK, annulation OK."
+  },
+  {
+    "id": "S05338",
+    "fr": "Esquive unique en l'air (mobile).\nAlternative au saut.\nPoursuite OK, annulation OK."
+  },
+  {
+    "id": "S05339",
+    "fr": "[Esquive] Recule puis charge.\nEsquive au démarrage.\n<U+0010>Ł<U+FF41>Effets : poursuite, esquive<U+001B>"
+  },
+  {
+    "id": "S05340",
+    "fr": "Tidus 15"
+  },
+  {
+    "id": "S05341",
+    "fr": "Tidus 16"
+  },
+  {
+    "id": "S05342",
+    "fr": "Tidus 17"
+  },
+  {
+    "id": "S05343",
+    "fr": "Tidus 18"
+  },
+  {
+    "id": "S05344",
+    "fr": "Tidus 19"
+  },
+  {
+    "id": "S05345",
+    "fr": "Tidus 20"
+  },
+  {
+    "id": "S05346",
+    "fr": "[Mi-dist.] Approche tournoyante.\nPerce la défense ennemie.\n<U+0010>Ł<U+FF41>Bonus : parade magique<U+001B>"
+  },
+  {
+    "id": "S05347",
+    "fr": "[Combo] Rafale d'assauts.\n<U+0010>Ł<U+FF41>Bonus : Projection<U+001B>"
+  },
+  {
+    "id": "S05348",
+    "fr": "Fonce vers l'avant.\nVise la Projection."
+  },
+  {
+    "id": "S05349",
+    "fr": "[Combo] Fonce vers l'avant en\nnageant."
+  },
+  {
+    "id": "S05350",
+    "fr": "[Près] Coup de pied puis magie.\nLent, efficace à toute altitude."
+  },
+  {
+    "id": "S05351",
+    "fr": "[Loin] Triple coup de pied.\nDépart lent, longue portée.\n<U+0010>Ł<U+FF41>Bonus : Projection<U+001B>"
+  },
+  {
+    "id": "S05352",
+    "fr": "[Mi-dist.] Fonce vers l'avant en\nnageant. Hauteur limitée,\nmais très longue charge."
+  },
+  {
+    "id": "S05353",
+    "fr": "Tidus 65"
+  },
+  {
+    "id": "S05354",
+    "fr": "Tidus 66"
+  },
+  {
+    "id": "S05355",
+    "fr": "[Mi-dist.] Approche tournoyante.\nPerce la défense ennemie.\n<U+0010>Ł<U+FF41>Effets : poursuite, parade magique<U+001B>"
+  },
+  {
+    "id": "S05356",
+    "fr": "[Combo] Fonce vers l'avant en\nnageant.\n<U+0010>Ł<U+FF41>Bonus : poursuite<U+001B>"
+  },
+  {
+    "id": "S05357",
+    "fr": "[Près] Triple coup de sceptre\nà deux mains projetant l'ennemi.\n<U+0010>Ł<U+FF41>Bonus : Projection<U+001B>"
+  },
+  {
+    "id": "S05358",
+    "fr": "[Mi-dist.] Coup tournoyant qui\nprojette l'ennemi vers l'avant.\n<U+0010>Ł<U+FF41>Bonus : poursuite<U+001B>"
+  },
+  {
+    "id": "S05359",
+    "fr": "[Spécial] Annule l'assaut ennemi.\nSans dégâts, mais instantané.\nUn autre coup libère l'ennemi."
+  },
+  {
+    "id": "S05360",
+    "fr": "[Loin] Les ténèbres rongent\nl'ennemi et volent sa Bravoure\nen continu pendant un temps."
+  },
+  {
+    "id": "S05361",
+    "fr": "[Loin] Projette des rochers.\nPuissance liée à la Bravoure."
+  },
+  {
+    "id": "S05362",
+    "fr": "[Loin] Tire une sphère de feu.\nPuissance liée à la Bravoure."
+  },
+  {
+    "id": "S05363",
+    "fr": "[Mi-dist.] Foudroie l'ennemi.\nPuissance liée à la Bravoure."
+  },
+  {
+    "id": "S05364",
+    "fr": "[Loin] Engloutit sous les flots.\nPuissance liée à la Bravoure."
+  },
+  {
+    "id": "S05365",
+    "fr": "[Loin] Assaille de vents violents.\nPuissance liée à la Bravoure."
+  },
+  {
+    "id": "S05366",
+    "fr": "[Loin] Lance des éclats de glace.\nPuissance liée à la Bravoure."
+  },
+  {
+    "id": "S05367",
+    "fr": "[Loin] Projette des rochers.\n<U+0010>Ł<U+FF41>Bonus : poursuite<U+001B>"
+  },
+  {
+    "id": "S05368",
+    "fr": "Lance des éclats de glace.\n<U+0010>Ł<U+FF41>Bonus : poursuite<U+001B>"
+  },
+  {
+    "id": "S05369",
+    "fr": "[Près] Large coup d'épée.\nCombo modifiable selon le timing.\n<U+0010>Ł<U+FF41>Effets : poursuite / Projection<U+001B>"
+  },
+  {
+    "id": "S05370",
+    "fr": "[Mi-dist.] Coup d'épée ascendant.\nCombo modifiable selon le timing.\n<U+0010>Ł<U+FF41>Effets : poursuite / Projection<U+001B>"
+  },
+  {
+    "id": "S05371",
+    "fr": "[Mi-dist.] Estoc ultra-rapide.\nHauteur limitée, bonne portée.\n<U+0010>Ł<U+FF41>Bonus : Projection<U+001B>"
+  },
+  {
+    "id": "S05372",
+    "fr": "[Mi-dist.] Coup d'épée ascendant.\nFaible précision, départ vif."
+  },
+  {
+    "id": "S05373",
+    "fr": "[Mi-dist.] Coup à deux lames.\nRapproche ; hauteur limitée.\n<U+0010>Ł<U+FF41>Bonus : Projection<U+001B>"
+  },
+  {
+    "id": "S05374",
+    "fr": "[Piqué] Puissant coup de hache.\nIdéal depuis les airs.\n<U+0010>Ł<U+FF41>Bonus : Projection<U+001B>"
+  },
+  {
+    "id": "S05375",
+    "fr": "[Mi-dist.] Fouette avec sa chaîne.\nPeu précis, mais toute altitude.\n<U+0010>Ł<U+FF41>Bonus : poursuite<U+001B>"
+  },
+  {
+    "id": "S05376",
+    "fr": "[Ascension] Estoc ascendant.\nIdéal depuis le bas.\n<U+0010>Ł<U+FF41>Bonus : poursuite<U+001B>"
+  },
+  {
+    "id": "S05377",
+    "fr": "[Loin] Fait tomber des éclairs\nà tête chercheuse sur l'ennemi."
+  },
+  {
+    "id": "S05378",
+    "fr": "Garland 10"
+  },
+  {
+    "id": "S05379",
+    "fr": "Garland 11"
+  },
+  {
+    "id": "S05380",
+    "fr": "Garland 12"
+  },
+  {
+    "id": "S05381",
+    "fr": "Garland 13"
+  },
+  {
+    "id": "S05382",
+    "fr": "Garland 14"
+  },
+  {
+    "id": "S05383",
+    "fr": "Garland 15"
+  },
+  {
+    "id": "S05384",
+    "fr": "Garland 16"
+  },
+  {
+    "id": "S05385",
+    "fr": "Garland 17"
+  },
+  {
+    "id": "S05386",
+    "fr": "Garland 18"
+  },
+  {
+    "id": "S05387",
+    "fr": "Garland 19"
+  },
+  {
+    "id": "S05388",
+    "fr": "Garland 20"
+  },
+  {
+    "id": "S05389",
+    "fr": "[Loin] Tire plusieurs boules de feu\nqui pourchassent l'ennemi."
+  },
+  {
+    "id": "S05390",
+    "fr": "[Près] Fend le sol à la hache.\nVole la Bravoure, puis les PV.\n<U+0010>Ł<U+FF41>Bonus : Projection<U+001B>"
+  },
+  {
+    "id": "S05391",
+    "fr": "[Mi-dist.] Lance l'épée-chaîne.\nHauteur limitée, très précis."
+  },
+  {
+    "id": "S05392",
+    "fr": "[Près] Invoque une tornade.\nLente, mais à tête chercheuse.\n<U+0010>Ł<U+FF41>Bonus : absorption<U+001B>"
+  },
+  {
+    "id": "S05393",
+    "fr": "[Mi-dist.] Frappe à l'épée lourde,\nprovoquant une vaste explosion.\n<U+0010>Ł<U+FF41>Bonus : Projection<U+001B>"
+  },
+  {
+    "id": "S05394",
+    "fr": "Garland 56"
+  },
+  {
+    "id": "S05395",
+    "fr": "Garland 57"
+  },
+  {
+    "id": "S05396",
+    "fr": "Garland 58"
+  },
+  {
+    "id": "S05397",
+    "fr": "Garland 59"
+  },
+  {
+    "id": "S05398",
+    "fr": "Garland 60"
+  },
+  {
+    "id": "S05399",
+    "fr": "Garland 61"
+  }
+]

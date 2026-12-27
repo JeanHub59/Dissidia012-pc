@@ -1,0 +1,21 @@
+{
+  "type": "arc",
+  "hash": "73BD220F",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "I have only one goal.\nI won't allow for distractions.",
+          "fr": "Je n'ai qu'un seul but.\nLes distractions ne m'intéressent pas."
+        },
+        {
+          "id": 1,
+          "en": "Can you carve out your path―\nwithout the help of others?",
+          "fr": "Peux-tu vraiment te frayer un chemin\ntout seul ?"
+        }
+      ]
+    }
+  ]
+}

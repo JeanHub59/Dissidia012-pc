@@ -1,0 +1,402 @@
+[
+  {
+    "id": "S02800",
+    "fr": "Débloque la tenue alternative\n« Toge d'ébène » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02801",
+    "fr": "Débloque la tenue alternative\n« Collants zébrés » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02802",
+    "fr": "Débloque la tenue alternative\n« Turban prétentieux » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02803",
+    "fr": "Débloque la tenue alternative\n« Bourreau » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02804",
+    "fr": "Débloque la tenue alternative\n« Manteau sur mesure » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02805",
+    "fr": "Débloque la tenue alternative\n« Robe d'onyx » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02806",
+    "fr": "Débloque la tenue alternative\n« Dépouille d'Edea » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02807",
+    "fr": "Débloque la tenue alternative\n« Boléro lapis » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02808",
+    "fr": "Débloque la tenue alternative\n« Boléro achromatique » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02809",
+    "fr": "Débloque la tenue alternative\n« Tenue de tournoi » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02810",
+    "fr": "Débloque la tenue alternative\n« Tenue des Abes » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02811",
+    "fr": "Débloque la tenue alternative\n« Manteau d'enchanteur » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02812",
+    "fr": "Débloque la tenue alternative\n« Cape noire » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02813",
+    "fr": "Débloque la tenue alternative\n« Armure d'acier sombre » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02814",
+    "fr": "Débloque la tenue alternative\n« Tenue de capitaine » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02815",
+    "fr": "Débloque la tenue alternative\n« Corsage modifié + » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02816",
+    "fr": "Débloque la tenue alternative\n« Haut Magna » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02817",
+    "fr": "Débloque les personnages « Niv. 50 » dans les\noptions prédéfinies en Modes Arcade et Com."
+  },
+  {
+    "id": "S02818",
+    "fr": "Débloque les personnages « Niv. 100 » dans les\noptions prédéfinies en Modes Arcade et Com."
+  },
+  {
+    "id": "S02819",
+    "fr": "Débloque la tenue alternative\n« Discorde de jade » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02820",
+    "fr": "Ajoute des icônes de joueur sur le thème\ndes anciens épisodes Final Fantasy."
+  },
+  {
+    "id": "S02821",
+    "fr": "Ajoute des icônes de joueur basées\nsur des thèmes spécifiques."
+  },
+  {
+    "id": "S02822",
+    "fr": "Ajoute des icônes de joueur sur le thème\ndes tenues d'avatar."
+  },
+  {
+    "id": "S02823",
+    "fr": "Ajoute des icônes de joueur inspirées des\ntitres jadis décernés aux héros légendaires."
+  },
+  {
+    "id": "S02824",
+    "fr": "Débloque l'option d'affronter l'ennemi ultime\n<U+0010>ā<U+FF81>plus tôt<U+001B> dans le Mode Histoire."
+  },
+  {
+    "id": "S02825",
+    "fr": "Débloque la tenue alternative\n« Cape rouge spéciale » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 1 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02826",
+    "fr": "Débloque la tenue alternative\n« Armure d'acier spéciale » pour <U+0013>.\n<U+0010>ā<U+FF81>Choisissez « Tenue alt. 2 » pour l'équiper.<U+001B>"
+  },
+  {
+    "id": "S02827",
+    "fr": "Aléatoire"
+  },
+  {
+    "id": "S02828",
+    "fr": "Extrême"
+  },
+  {
+    "id": "S02829",
+    "fr": "Prudent"
+  },
+  {
+    "id": "S02830",
+    "fr": "Minimal"
+  },
+  {
+    "id": "S02831",
+    "fr": "Très faible"
+  },
+  {
+    "id": "S02832",
+    "fr": "Faible (Actions)"
+  },
+  {
+    "id": "S02833",
+    "fr": "Faible (Équipement)"
+  },
+  {
+    "id": "S02834",
+    "fr": "Moyen"
+  },
+  {
+    "id": "S02835",
+    "fr": "Élevé (Équipement)"
+  },
+  {
+    "id": "S02836",
+    "fr": "Élevé (Actions)"
+  },
+  {
+    "id": "S02837",
+    "fr": "Très élevé"
+  },
+  {
+    "id": "S02838",
+    "fr": "Maximum"
+  },
+  {
+    "id": "S02839",
+    "fr": "Chaotique"
+  },
+  {
+    "id": "S02840",
+    "fr": "Variable"
+  },
+  {
+    "id": "S02841",
+    "fr": "Némésis"
+  },
+  {
+    "id": "S02842",
+    "fr": "Sans foi ni loi"
+  },
+  {
+    "id": "S02843",
+    "fr": "Jugement de Cosmos"
+  },
+  {
+    "id": "S02844",
+    "fr": "Jugement de Chaos"
+  },
+  {
+    "id": "S02845",
+    "fr": "Double jugement"
+  },
+  {
+    "id": "S02846",
+    "fr": "Choisissez un point de départ."
+  },
+  {
+    "id": "S02847",
+    "fr": "<U+0010>Ł<U+FF41>Force : <U+001B>"
+  },
+  {
+    "id": "S02848",
+    "fr": "<U+0010>Ł<U+FF41>Règles : <U+001B>"
+  },
+  {
+    "id": "S02849",
+    "fr": "x<U+0013>"
+  },
+  {
+    "id": "S02850",
+    "fr": "Série : <U+0013> Points : <U+0013>"
+  },
+  {
+    "id": "S02851",
+    "fr": "Match n° <U+0013>"
+  },
+  {
+    "id": "S02852",
+    "fr": "victoires d'affilée"
+  },
+  {
+    "id": "S02853",
+    "fr": "points"
+  },
+  {
+    "id": "S02854",
+    "fr": "Utiliser"
+  },
+  {
+    "id": "S02855",
+    "fr": "Actif"
+  },
+  {
+    "id": "S02856",
+    "fr": "Mage bleu"
+  },
+  {
+    "id": "S02857",
+    "fr": "Mage temporel"
+  },
+  {
+    "id": "S02858",
+    "fr": "Chimiste"
+  },
+  {
+    "id": "S02859",
+    "fr": "[Apprentissage]\nLes cartes Job sont tirées plus souvent."
+  },
+  {
+    "id": "S02860",
+    "fr": "[Magie blanche]\nRestaure tous les PV du personnage 1."
+  },
+  {
+    "id": "S02861",
+    "fr": "[Passages secrets]\nLes cartes Trésor sont tirées plus souvent."
+  },
+  {
+    "id": "S02862",
+    "fr": "[Garde]\nAugmente la main de 1 carte."
+  },
+  {
+    "id": "S02863",
+    "fr": "[Mirage]\nLa Chance de tirage reste intacte\naprès une défaite au combat."
+  },
+  {
+    "id": "S02864",
+    "fr": "[Magie noire]\nLes cartes Combat secret\nsont tirées plus souvent."
+  },
+  {
+    "id": "S02865",
+    "fr": "[Sort double]\nLes cartes Trésor coûtent moitié prix."
+  },
+  {
+    "id": "S02866",
+    "fr": "[Magie temporelle]\nAugmente la Chance de tirage de 1."
+  },
+  {
+    "id": "S02867",
+    "fr": "[Animaux]\nOctroie davantage de médailles\nen cas de victoire."
+  },
+  {
+    "id": "S02868",
+    "fr": "[Pharmacologie]\nSoigne les altérations et empêche\nl'apparition des cartes qui les infligent."
+  },
+  {
+    "id": "S02869",
+    "fr": "[Magilame]\nLes cartes Équipe sont tirées plus souvent."
+  },
+  {
+    "id": "S02870",
+    "fr": "[Concentration]\nLes ennemis des prochaines cartes\nCombat tirées sont au niveau Minimal."
+  },
+  {
+    "id": "S02871",
+    "fr": "[Saut]\nLa nouvelle main inclura un Chevalier dragon."
+  },
+  {
+    "id": "S02872",
+    "fr": "[Invocation]\nLes prochaines cartes tirées\nsont des cartes Trésor ou Job."
+  },
+  {
+    "id": "S02873",
+    "fr": "[Iainuki]\nDéfausse toutes les cartes Boss\nou Équipe de la main."
+  },
+  {
+    "id": "S02874",
+    "fr": "[Mimétisme]\nDéclenche aléatoirement l'effet\nd'autres cartes Job."
+  },
+  {
+    "id": "S02875",
+    "fr": "[Mini] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nLes PV ne se régénèrent pas après un combat."
+  },
+  {
+    "id": "S02876",
+    "fr": "[Crapaud] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nAucune carte Trésor n'est tirée."
+  },
+  {
+    "id": "S02877",
+    "fr": "[Kappa] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nAnnule l'effet des cartes Job."
+  },
+  {
+    "id": "S02878",
+    "fr": "[Porc] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nRéduit de moitié la valeur des médailles gagnées."
+  },
+  {
+    "id": "S02879",
+    "fr": "Les cartes Job apparaissent plus souvent !"
+  },
+  {
+    "id": "S02880",
+    "fr": "PV entièrement restaurés !"
+  },
+  {
+    "id": "S02881",
+    "fr": "Les cartes Trésor apparaissent plus souvent !"
+  },
+  {
+    "id": "S02882",
+    "fr": "Taille de la main augmentée !"
+  },
+  {
+    "id": "S02883",
+    "fr": "La Chance de tirage ne baissera pas !"
+  },
+  {
+    "id": "S02884",
+    "fr": "Les cartes Combat secret apparaissent plus souvent !"
+  },
+  {
+    "id": "S02885",
+    "fr": "Cartes Trésor à moitié prix !"
+  },
+  {
+    "id": "S02886",
+    "fr": "La Chance de tirage a augmenté !"
+  },
+  {
+    "id": "S02887",
+    "fr": "Plus de médailles gagnées via les cartes Combat !"
+  },
+  {
+    "id": "S02888",
+    "fr": "Altérations d'état guéries !"
+  },
+  {
+    "id": "S02889",
+    "fr": "Les cartes Équipe apparaissent plus souvent !"
+  },
+  {
+    "id": "S02890",
+    "fr": "Les cartes Combat en main sont de niveau Minimal !"
+  },
+  {
+    "id": "S02891",
+    "fr": "Le Chevalier dragon réapparaît !"
+  },
+  {
+    "id": "S02892",
+    "fr": "Des cartes Trésor et Job arrivent !"
+  },
+  {
+    "id": "S02893",
+    "fr": "Cartes Boss et Équipe défaussées !"
+  },
+  {
+    "id": "S02894",
+    "fr": "Pouvoirs du Mime activés !"
+  },
+  {
+    "id": "S02895",
+    "fr": "Les PV ne récupéreront pas après le combat !"
+  },
+  {
+    "id": "S02896",
+    "fr": "Aucune carte Trésor ne sera tirée !"
+  },
+  {
+    "id": "S02897",
+    "fr": "Effets des cartes Job annulés !"
+  },
+  {
+    "id": "S02898",
+    "fr": "Vous recevez deux fois moins de médailles !"
+  },
+  {
+    "id": "S02899",
+    "fr": "<U+0010>膁<U+FF01><U+0013><U+001B> obtenu !"
+  }
+]

@@ -1,0 +1,492 @@
+[
+  {
+    "id": "P3_EXTRA_000",
+    "en": "Warrior of Light",
+    "fr": "Guerrier de la Lumière"
+  },
+  {
+    "id": "P3_EXTRA_001",
+    "en": "Garland",
+    "fr": "Garland"
+  },
+  {
+    "id": "P3_EXTRA_002",
+    "en": "Firion",
+    "fr": "Firion"
+  },
+  {
+    "id": "P3_EXTRA_003",
+    "en": "The Emperor",
+    "fr": "L'Empereur"
+  },
+  {
+    "id": "P3_EXTRA_004",
+    "en": "Onion Knight",
+    "fr": "Chevalier Oignon"
+  },
+  {
+    "id": "P3_EXTRA_005",
+    "en": "Cloud of Darkness",
+    "fr": "Nuage des Ténèbres"
+  },
+  {
+    "id": "P3_EXTRA_006",
+    "en": "Cecil",
+    "fr": "Cécil"
+  },
+  {
+    "id": "P3_EXTRA_007",
+    "en": "Golbez",
+    "fr": "Golbez"
+  },
+  {
+    "id": "P3_EXTRA_008",
+    "en": "Bartz",
+    "fr": "Bartz"
+  },
+  {
+    "id": "P3_EXTRA_009",
+    "en": "Exdeath",
+    "fr": "Exdeath"
+  },
+  {
+    "id": "P3_EXTRA_010",
+    "en": "Terra",
+    "fr": "Terra"
+  },
+  {
+    "id": "P3_EXTRA_011",
+    "en": "Kefka",
+    "fr": "Kefka"
+  },
+  {
+    "id": "P3_EXTRA_012",
+    "en": "Cloud",
+    "fr": "Cloud"
+  },
+  {
+    "id": "P3_EXTRA_013",
+    "en": "Sephiroth",
+    "fr": "Séphiroth"
+  },
+  {
+    "id": "P3_EXTRA_014",
+    "en": "Squall",
+    "fr": "Squall"
+  },
+  {
+    "id": "P3_EXTRA_015",
+    "en": "Ultimecia",
+    "fr": "Ultimecia"
+  },
+  {
+    "id": "P3_EXTRA_016",
+    "en": "Zidane",
+    "fr": "Djidane"
+  },
+  {
+    "id": "P3_EXTRA_017",
+    "en": "Kuja",
+    "fr": "Kuja"
+  },
+  {
+    "id": "P3_EXTRA_018",
+    "en": "Tidus",
+    "fr": "Tidus"
+  },
+  {
+    "id": "P3_EXTRA_019",
+    "en": "Jecht",
+    "fr": "Jecht"
+  },
+  {
+    "id": "P3_EXTRA_020",
+    "en": "Chaos",
+    "fr": "Chaos"
+  },
+  {
+    "id": "P3_EXTRA_021",
+    "en": "Shantotto",
+    "fr": "Shantotto"
+  },
+  {
+    "id": "P3_EXTRA_022",
+    "en": "Gabranth",
+    "fr": "Gabranth"
+  },
+  {
+    "id": "P3_EXTRA_023",
+    "en": "False Hero",
+    "fr": "Faux Héros"
+  },
+  {
+    "id": "P3_EXTRA_024",
+    "en": "Imitation Liegeman",
+    "fr": "Vassal factice"
+  },
+  {
+    "id": "P3_EXTRA_025",
+    "en": "Counterfeit Youth",
+    "fr": "Jeune homme contrefait"
+  },
+  {
+    "id": "P3_EXTRA_026",
+    "en": "Delusory Knight",
+    "fr": "Chevalier illusoire"
+  },
+  {
+    "id": "P3_EXTRA_027",
+    "en": "Fallacious Wanderer",
+    "fr": "Vagabond fallacieux"
+  },
+  {
+    "id": "P3_EXTRA_028",
+    "en": "Phantasmal Girl",
+    "fr": "Jeune fille fantasmagorique"
+  },
+  {
+    "id": "P3_EXTRA_029",
+    "en": "Imaginary Soldier",
+    "fr": "Soldat imaginaire"
+  },
+  {
+    "id": "P3_EXTRA_030",
+    "en": "Transient Lion",
+    "fr": "Lion éphémère"
+  },
+  {
+    "id": "P3_EXTRA_031",
+    "en": "Capricious Thief",
+    "fr": "Voleur capricieux"
+  },
+  {
+    "id": "P3_EXTRA_032",
+    "en": "Ephemeral Vision",
+    "fr": "Vision fugace"
+  },
+  {
+    "id": "P3_EXTRA_033",
+    "en": "Lady of Antiquity",
+    "fr": "Dame de l'Antiquité"
+  },
+  {
+    "id": "P3_EXTRA_034",
+    "en": "False Stalwart",
+    "fr": "Faux Vaillant"
+  },
+  {
+    "id": "P3_EXTRA_035",
+    "en": "Imitation Despot",
+    "fr": "Despote factice"
+  },
+  {
+    "id": "P3_EXTRA_036",
+    "en": "Counterfeit Wraith",
+    "fr": "Spectre contrefait"
+  },
+  {
+    "id": "P3_EXTRA_037",
+    "en": "Delusory Warlock",
+    "fr": "Sorcier illusoire"
+  },
+  {
+    "id": "P3_EXTRA_038",
+    "en": "Fallacious Tree",
+    "fr": "Arbre fallacieux"
+  },
+  {
+    "id": "P3_EXTRA_039",
+    "en": "Phantasmal Harlequin",
+    "fr": "Arlequin fantasmagorique"
+  },
+  {
+    "id": "P3_EXTRA_040",
+    "en": "Imaginary Champion",
+    "fr": "Champion imaginaire"
+  },
+  {
+    "id": "P3_EXTRA_041",
+    "en": "Transient Witch",
+    "fr": "Sorcière éphémère"
+  },
+  {
+    "id": "P3_EXTRA_042",
+    "en": "Capricious Reaper",
+    "fr": "Faucheur capricieux"
+  },
+  {
+    "id": "P3_EXTRA_043",
+    "en": "Ephemeral Phantom",
+    "fr": "Fantôme fugace"
+  },
+  {
+    "id": "P3_EXTRA_044",
+    "en": "Warrior of Antiquity",
+    "fr": "Guerrier de l'Antiquité"
+  },
+  {
+    "id": "P3_EXTRA_045",
+    "en": "Kain",
+    "fr": "Kaïn"
+  },
+  {
+    "id": "P3_EXTRA_046",
+    "en": "Tifa",
+    "fr": "Tifa"
+  },
+  {
+    "id": "P3_EXTRA_047",
+    "en": "Laguna",
+    "fr": "Laguna"
+  },
+  {
+    "id": "P3_EXTRA_048",
+    "en": "Yuna",
+    "fr": "Yuna"
+  },
+  {
+    "id": "P3_EXTRA_049",
+    "en": "Vaan",
+    "fr": "Vaan"
+  },
+  {
+    "id": "P3_EXTRA_050",
+    "en": "Lightning",
+    "fr": "Lightning"
+  },
+  {
+    "id": "P3_EXTRA_051",
+    "en": "Prishe",
+    "fr": "Prishe"
+  },
+  {
+    "id": "P3_EXTRA_052",
+    "en": "Gilgamesh",
+    "fr": "Gilgamesh"
+  },
+  {
+    "id": "P3_EXTRA_053",
+    "en": "Cosmos",
+    "fr": "Cosmos"
+  },
+  {
+    "id": "P3_EXTRA_054",
+    "en": "Delusory Dragoon",
+    "fr": "Chevalier dragon illusoire"
+  },
+  {
+    "id": "P3_EXTRA_055",
+    "en": "Imaginary Brawler",
+    "fr": "Bagarreuse imaginaire"
+  },
+  {
+    "id": "P3_EXTRA_056",
+    "en": "Transient Gunner",
+    "fr": "Tireur éphémère"
+  },
+  {
+    "id": "P3_EXTRA_057",
+    "en": "Ephemeral Summoner",
+    "fr": "Invokeuse fugace"
+  },
+  {
+    "id": "P3_EXTRA_058",
+    "en": "Idle Sky Pirate",
+    "fr": "Pirate du ciel oisif"
+  },
+  {
+    "id": "P3_EXTRA_059",
+    "en": "Fleeting Flash",
+    "fr": "Éclair fugitif"
+  },
+  {
+    "id": "P3_EXTRA_060",
+    "en": "Horror of Antiquity",
+    "fr": "Horreur de l'Antiquité"
+  },
+  {
+    "id": "P3_EXTRA_061",
+    "en": "Fallacious Giant",
+    "fr": "Géant fallacieux"
+  },
+  {
+    "id": "P3_EXTRA_062",
+    "en": "Feral Chaos",
+    "fr": "Chaos sauvage"
+  },
+  {
+    "id": "P3_EXTRA_063",
+    "en": "Win without taking HP damage",
+    "fr": "Gagner sans subir de dégâts PV"
+  },
+  {
+    "id": "P3_EXTRA_064",
+    "en": "Avoid HP attacks for 20 seconds",
+    "fr": "Éviter les attaques PV pendant 20 s"
+  },
+  {
+    "id": "P3_EXTRA_065",
+    "en": "Avoid HP attacks for 60 seconds",
+    "fr": "Éviter les attaques PV pendant 60 s"
+  },
+  {
+    "id": "P3_EXTRA_066",
+    "en": "Win without taking damage",
+    "fr": "Gagner sans subir de dégâts"
+  },
+  {
+    "id": "P3_EXTRA_067",
+    "en": "Win without taking damage (KP+2)",
+    "fr": "Gagner sans subir de dégâts (KP+2)"
+  },
+  {
+    "id": "P3_EXTRA_068",
+    "en": "Avoid all damage for 30 seconds",
+    "fr": "Éviter tout dégât pendant 30 s"
+  },
+  {
+    "id": "P3_EXTRA_069",
+    "en": "Avoid all damage for 60 seconds",
+    "fr": "Éviter tout dégât pendant 60 s"
+  },
+  {
+    "id": "P3_EXTRA_070",
+    "en": "BRV Break within 10 sec",
+    "fr": "Bravoure brisée en moins de 10 s"
+  },
+  {
+    "id": "P3_EXTRA_071",
+    "en": "Wall Rush within 10 seconds",
+    "fr": "Projection murale en moins de 10 s"
+  },
+  {
+    "id": "P3_EXTRA_072",
+    "en": "HP attack within 10 seconds",
+    "fr": "Attaque PV en moins de 10 s"
+  },
+  {
+    "id": "P3_EXTRA_073",
+    "en": "EX Burst within 10 seconds",
+    "fr": "EX Burst en moins de 10 s"
+  },
+  {
+    "id": "P3_EXTRA_074",
+    "en": "Battlegen within 10 seconds",
+    "fr": "Matériau obtenu en moins de 10 s"
+  },
+  {
+    "id": "P3_EXTRA_075",
+    "en": "Critical hit within 10 seconds",
+    "fr": "Coup critique en moins de 10 s"
+  },
+  {
+    "id": "P3_EXTRA_076",
+    "en": "Win battle",
+    "fr": "Remporter le combat"
+  },
+  {
+    "id": "P3_EXTRA_077",
+    "en": "Win battle (KP+2)",
+    "fr": "Remporter le combat (KP+2)"
+  },
+  {
+    "id": "P3_EXTRA_078",
+    "en": "Win battle (KP+3)",
+    "fr": "Remporter le combat (KP+3)"
+  },
+  {
+    "id": "P3_EXTRA_079",
+    "en": "Win within 10 seconds",
+    "fr": "Gagner en moins de 10 s"
+  },
+  {
+    "id": "P3_EXTRA_080",
+    "en": "Win within 20 seconds",
+    "fr": "Gagner en moins de 20 s"
+  },
+  {
+    "id": "P3_EXTRA_081",
+    "en": "Win within 20 seconds (KP+2)",
+    "fr": "Gagner en moins de 20 s (KP+2)"
+  },
+  {
+    "id": "P3_EXTRA_082",
+    "en": "Win within 30 seconds",
+    "fr": "Gagner en moins de 30 s"
+  },
+  {
+    "id": "P3_EXTRA_083",
+    "en": "Booster acc. multiplier ≧ 8x (KP+1)",
+    "fr": "Multiplicateur d'acc. ≧ 8x (KP+1)"
+  },
+  {
+    "id": "P3_EXTRA_084",
+    "en": "Keep foe from getting EX Cores",
+    "fr": "Empêcher l'ennemi de prendre des EX Cores"
+  },
+  {
+    "id": "P3_EXTRA_085",
+    "en": "Keep foe's booster acc. multiplier at 1.0 (KP+1)",
+    "fr": "Maintenir le multiplicateur ennemi à 1,0 (KP+1)"
+  },
+  {
+    "id": "P3_EXTRA_086",
+    "en": "BRV Break within 30 sec",
+    "fr": "Bravoure brisée en moins de 30 s"
+  },
+  {
+    "id": "P3_EXTRA_087",
+    "en": "Wall Rush within 30 seconds",
+    "fr": "Projection murale en moins de 30 s"
+  },
+  {
+    "id": "P3_EXTRA_088",
+    "en": "HP attack within 30 seconds",
+    "fr": "Attaque PV en moins de 30 s"
+  },
+  {
+    "id": "P3_EXTRA_089",
+    "en": "EX Burst within 30 seconds",
+    "fr": "EX Burst en moins de 30 s"
+  },
+  {
+    "id": "P3_EXTRA_090",
+    "en": "Battlegen within 30 seconds",
+    "fr": "Matériau obtenu en moins de 30 s"
+  },
+  {
+    "id": "P3_EXTRA_091",
+    "en": "Critical hit within 30 seconds",
+    "fr": "Coup critique en moins de 30 s"
+  },
+  {
+    "id": "P3_EXTRA_092",
+    "en": "Win within 60 seconds",
+    "fr": "Gagner en moins de 60 s"
+  },
+  {
+    "id": "P3_EXTRA_093",
+    "en": "Win within 90 seconds",
+    "fr": "Gagner en moins de 90 s"
+  },
+  {
+    "id": "P3_EXTRA_094",
+    "en": "BRV Break within 60 sec",
+    "fr": "Bravoure brisée en moins de 60 s"
+  },
+  {
+    "id": "P3_EXTRA_095",
+    "en": "BRV Break within 90 sec",
+    "fr": "Bravoure brisée en moins de 90 s"
+  },
+  {
+    "id": "P3_EXTRA_096",
+    "en": "Win within 5 seconds",
+    "fr": "Gagner en moins de 5 s"
+  },
+  {
+    "id": "P3_EXTRA_097",
+    "en": "None",
+    "fr": "Aucun"
+  }
+]

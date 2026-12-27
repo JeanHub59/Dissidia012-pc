@@ -1,0 +1,402 @@
+[
+  {
+    "id": "U0161",
+    "en": "<TAG:1000410101ff>Defense<TAG:1b00>+3%",
+    "fr": "<TAG:1000410101ff>Défense<TAG:1b00>+3%"
+  },
+  {
+    "id": "U0162",
+    "en": "<TAG:1000410101ff>LUK<TAG:1b00>+1",
+    "fr": "<TAG:1000410101ff>CHA<TAG:1b00>+1"
+  },
+  {
+    "id": "U0163",
+    "en": "<TAG:1000410101ff>HP<TAG:1b00>+100",
+    "fr": "<TAG:1000410101ff>PV<TAG:1b00>+100"
+  },
+  {
+    "id": "U0164",
+    "en": "<TAG:1000410101ff>BRV<TAG:1b00>+20",
+    "fr": "<TAG:1000410101ff>BRV<TAG:1b00>+20"
+  },
+  {
+    "id": "U0165",
+    "en": "<TAG:1000410101ff>Initial EX Force<TAG:1b00>+10%\n<TAG:1000410101ff>Assist Gauge Duration<TAG:1b00>-10%",
+    "fr": "<TAG:1000410101ff>Force EX initiale<TAG:1b00>+10%\n<TAG:1000410101ff>Durée jauge de Soutien<TAG:1b00>-10%"
+  },
+  {
+    "id": "U0166",
+    "en": "<TAG:1000410101ff>Regen<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Récup<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0167",
+    "en": "<TAG:1000410101ff>Damage<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Dégâts<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0168",
+    "en": "<TAG:1000410101ff>Defense<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Défense<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0169",
+    "en": "<TAG:1000410101ff>LUK<TAG:1b00>+2",
+    "fr": "<TAG:1000410101ff>CHA<TAG:1b00>+2"
+  },
+  {
+    "id": "U0170",
+    "en": "<TAG:1000410101ff>HP<TAG:1b00>+300",
+    "fr": "<TAG:1000410101ff>PV<TAG:1b00>+300"
+  },
+  {
+    "id": "U0171",
+    "en": "<TAG:1000410101ff>BRV<TAG:1b00>+60",
+    "fr": "<TAG:1000410101ff>BRV<TAG:1b00>+60"
+  },
+  {
+    "id": "U0172",
+    "en": "<TAG:1000410101ff>Initial EX Force<TAG:1b00>+20%\n<TAG:1000410101ff>Assist Gauge Duration<TAG:1b00>-20%",
+    "fr": "<TAG:1000410101ff>Force EX initiale<TAG:1b00>+20%\n<TAG:1000410101ff>Durée jauge de Soutien<TAG:1b00>-20%"
+  },
+  {
+    "id": "U0173",
+    "en": "<TAG:1000410101ff>Regen<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Récup<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0174",
+    "en": "<TAG:1000410101ff>EX Force Absorption<TAG:1b00>+10%\n<TAG:1000410101ff>Assist Gauge Duration<TAG:1b00>-10%",
+    "fr": "<TAG:1000410101ff>Absorption Force EX<TAG:1b00>+10%\n<TAG:1000410101ff>Durée jauge de Soutien<TAG:1b00>-10%"
+  },
+  {
+    "id": "U0175",
+    "en": "<TAG:1000410101ff>CP<TAG:1b00>+15",
+    "fr": "<TAG:1000410101ff>PC<TAG:1b00>+15"
+  },
+  {
+    "id": "U0176",
+    "en": "<TAG:1000410101ff>CP<TAG:1b00>+30",
+    "fr": "<TAG:1000410101ff>PC<TAG:1b00>+30"
+  },
+  {
+    "id": "U0177",
+    "en": "<TAG:1000410101ff>BRV Boost on Quickmove<TAG:1b00>+2%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure pas rapide<TAG:1b00>+2%"
+  },
+  {
+    "id": "U0178",
+    "en": "<TAG:1000410101ff>Initial HP<TAG:1b00>-90%",
+    "fr": "<TAG:1000410101ff>PV initiaux<TAG:1b00>-90%"
+  },
+  {
+    "id": "U0179",
+    "en": "<TAG:1000410101ff>Absorb EX Force during attacks\u001b",
+    "fr": "<TAG:1000410101ff>Absorbe Force EX en attaquant\u001b"
+  },
+  {
+    "id": "U0180",
+    "en": "<TAG:1000410101ff>Absorb EX Force on Summon<TAG:1b00>\n<TAG:1000410101ff>Summon Recharge<TAG:1b00>+2",
+    "fr": "<TAG:1000410101ff>Absorbe Force EX à l'Invocation<TAG:1b00>\n<TAG:1000410101ff>Recharge d'Invocation<TAG:1b00>+2"
+  },
+  {
+    "id": "U0181",
+    "en": "<TAG:1000410101ff>Experience Value<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Expérience<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0182",
+    "en": "<TAG:1000410101ff>Extra HP to BRV\u001b",
+    "fr": "<TAG:1000410101ff>Extra PV to BRV\u001b"
+  },
+  {
+    "id": "U0183",
+    "en": "<TAG:1000410101ff>EX Core & EX Force to BRV\u001b",
+    "fr": "<TAG:1000410101ff>EX Core et Force EX en BRV\u001b"
+  },
+  {
+    "id": "U0184",
+    "en": "<TAG:1000410101ff>Eye for an Eye<TAG:1b00>\nAdd bravery to damage when\nreflecting a magical HP attack",
+    "fr": "<TAG:1000410101ff>Œil pour œil<TAG:1b00>\nAjoute la Bravoure aux dégâts en\nrenvoyant une attaque PV magique"
+  },
+  {
+    "id": "U0185",
+    "en": "<TAG:1000410101ff>Bonecrusher<TAG:1b00>\nBRV increases by 20% of\nmax HP when near death",
+    "fr": "<TAG:1000410101ff>Brise-os<TAG:1b00>\nBRV +20 % des PV max à l'agonie"
+  },
+  {
+    "id": "U0186",
+    "en": "<TAG:1000410101ff>BRV Last Chance<TAG:1b00>\nCan endure one attack that\nwould inflict Break with 0 BRV.",
+    "fr": "<TAG:1000410101ff>Dernière chance BRV<TAG:1b00>\nSurvit à un coup causant un Bris\navec 0 BRV."
+  },
+  {
+    "id": "U0187",
+    "en": "<TAG:1000410101ff>BRV Combo Chance<TAG:1b00>\nCan endure one combo that\nwould inflict Break with 0 BRV",
+    "fr": "<TAG:1000410101ff>Chance combo BRV<TAG:1b00>\nSurvit à un combo causant un Bris\navec 0 BRV"
+  },
+  {
+    "id": "U0188",
+    "en": "<TAG:1000410101ff>No Chance<TAG:1b00>\nDisables opponent's 'Chance'\neffects once.",
+    "fr": "<TAG:1000410101ff>Aucune chance<TAG:1b00>\nAnnule une fois les effets\n« Chance » de l'adversaire."
+  },
+  {
+    "id": "U0189",
+    "en": "<TAG:1000410101ff>Absorb EX Force\nwhen taking damage\u001b",
+    "fr": "<TAG:1000410101ff>Absorbe Force EX\nen subissant des dégâts\u001b"
+  },
+  {
+    "id": "U0190",
+    "en": "<TAG:1000410101ff>Tolerance<TAG:1b00>\n4% chance that any damage\nreceived will be for 1 HP.",
+    "fr": "<TAG:1000410101ff>Tolérance<TAG:1b00>\n4 % de chance de réduire les\ndégâts reçus à 1 PV."
+  },
+  {
+    "id": "U0191",
+    "en": "<TAG:1000410101ff>Warp Defense<TAG:1b00>+50%\n<TAG:1000410101ff>Banish Trap Defense<TAG:1b00>+100%",
+    "fr": "<TAG:1000410101ff>Warp Défense<TAG:1b00>+50%\n<TAG:1000410101ff>Banish Trap Défense<TAG:1b00>+100%"
+  },
+  {
+    "id": "U0192",
+    "en": "<TAG:1000410101ff>EX Mode Duration<TAG:1b00>+15%\n<TAG:1000410101ff>EX Force Absorption<TAG:1b00>-20%",
+    "fr": "<TAG:1000410101ff>Durée Mode EX<TAG:1b00>+15%\n<TAG:1000410101ff>Absorption Force EX<TAG:1b00>-20%"
+  },
+  {
+    "id": "U0193",
+    "en": "<TAG:1000410101ff>EX Revenge Duration<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Durée Vengeance EX<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0194",
+    "en": "<TAG:1000410101ff>EX Mode Duration<TAG:1b00>+10%\n<TAG:1000410101ff>EX Mode Damage<TAG:1b00>-10%",
+    "fr": "<TAG:1000410101ff>Durée Mode EX<TAG:1b00>+10%\n<TAG:1000410101ff>Dégâts Mode EX<TAG:1b00>-10%"
+  },
+  {
+    "id": "U0195",
+    "en": "<TAG:1000410101ff>EX Revenge Duration<TAG:1b00>+15%",
+    "fr": "<TAG:1000410101ff>Durée Vengeance EX<TAG:1b00>+15%"
+  },
+  {
+    "id": "U0196",
+    "en": "<TAG:1000410101ff>EX Mode Damage<TAG:1b00>+20%\n<TAG:1000410101ff>EX Mode Duration<TAG:1b00>-30%",
+    "fr": "<TAG:1000410101ff>Dégâts Mode EX<TAG:1b00>+20%\n<TAG:1000410101ff>Durée Mode EX<TAG:1b00>-30%"
+  },
+  {
+    "id": "U0197",
+    "en": "<TAG:1000410101ff>EX Revenge Damage<TAG:1b00>+30%\n<TAG:1000410101ff>EX Core Absorption<TAG:1b00>-30%",
+    "fr": "<TAG:1000410101ff>Dégâts Vengeance EX<TAG:1b00>+30%\n<TAG:1000410101ff>Absorption EX Core<TAG:1b00>-30%"
+  },
+  {
+    "id": "U0198",
+    "en": "<TAG:1000410101ff>EX Core Absorption<TAG:1b00>+15%\n<TAG:1000410101ff>Assist Gauge Charge<TAG:1b00>-15%",
+    "fr": "<TAG:1000410101ff>Absorption EX Core<TAG:1b00>+15%\n<TAG:1000410101ff>Charge jauge de Soutien<TAG:1b00>-15%"
+  },
+  {
+    "id": "U0199",
+    "en": "<TAG:1000410101ff>Initial Assist Charge<TAG:1b00>+40%\n<TAG:1000410101ff>EX Force Absorption<TAG:1b00>-30%",
+    "fr": "<TAG:1000410101ff>Charge de Soutien initiale<TAG:1b00>+40%\n<TAG:1000410101ff>Absorption Force EX<TAG:1b00>-30%"
+  },
+  {
+    "id": "U0200",
+    "en": "<TAG:1000410101ff>Regen<TAG:1b00>+10%\n<TAG:1000410101ff>BRV Recovery<TAG:1b00>+50%",
+    "fr": "<TAG:1000410101ff>Récup<TAG:1b00>+10%\n<TAG:1000410101ff>Récupération Bravoure<TAG:1b00>+50%"
+  },
+  {
+    "id": "U0201",
+    "en": "<TAG:1000410101ff>Wall Rush Defense<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Défense projection<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0202",
+    "en": "<TAG:1000410101ff>Wall Rush Damage<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Dégâts projection<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0203",
+    "en": "<TAG:1000410101ff>Always Absorb EX Force<TAG:1b00>\n<TAG:1000410101ff>Assist Gauge Charge<TAG:1b00>-30%",
+    "fr": "<TAG:1000410101ff>Absorption Force EX permanente<TAG:1b00>\n<TAG:1000410101ff>Charge jauge de Soutien<TAG:1b00>-30%"
+  },
+  {
+    "id": "U0204",
+    "en": "<TAG:1000410101ff>EX Intake Range<TAG:1b00>+3m\n<TAG:1000410101ff>EX Force & Core Absorption<TAG:1b00>+25%\n<TAG:1000410101ff>Assist Gauge Freeze\u001b",
+    "fr": "<TAG:1000410101ff>Portée d'attraction EX<TAG:1b00>+3 m\n<TAG:1000410101ff>Absorption Force & EX Core<TAG:1b00>+25%\n<TAG:1000410101ff>Jauge de Soutien figée\u001b"
+  },
+  {
+    "id": "U0205",
+    "en": "<TAG:1000410101ff>Initial EX Force<TAG:1b00>+20%\n<TAG:1000410101ff>Initial Assist Charge<TAG:1b00>+20%\n<TAG:1000410101ff>Initial Bravery<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Force EX initiale<TAG:1b00>+20%\n<TAG:1000410101ff>Charge de Soutien initiale<TAG:1b00>+20%\n<TAG:1000410101ff>Bravoure initiale<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0206",
+    "en": "<TAG:1000410101ff>Initial Bravery<TAG:1b00>+50%",
+    "fr": "<TAG:1000410101ff>Bravoure initiale<TAG:1b00>+50%"
+  },
+  {
+    "id": "U0207",
+    "en": "<TAG:1000410101ff>Gil<TAG:1b00>+20%\n<TAG:1000410101ff>AP<TAG:1b00>+100%\n<TAG:1000410101ff>PP<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Gil<TAG:1b00>+20%\n<TAG:1000410101ff>PA<TAG:1b00>+100%\n<TAG:1000410101ff>PP<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0208",
+    "en": "<TAG:1000410101ff>Physical Damage<TAG:1b00>+3%\n<TAG:1000410101ff>Wall Rush BRV Damage<TAG:1b00>+40%\n<TAG:1000410101ff>Chase BRV Damage<TAG:1b00>+7%",
+    "fr": "<TAG:1000410101ff>Dégâts physiques<TAG:1b00>+3%\n<TAG:1000410101ff>Dégâts Bravoure projection<TAG:1b00>+40%\n<TAG:1000410101ff>Dégâts Bravoure poursuite<TAG:1b00>+7%"
+  },
+  {
+    "id": "U0209",
+    "en": "<TAG:1000410101ff>Magic Damage<TAG:1b00>+3%\n<TAG:1000410101ff>Wall Rush BRV Damage<TAG:1b00>+40%\n<TAG:1000410101ff>Chase BRV Damage<TAG:1b00>+7%",
+    "fr": "<TAG:1000410101ff>Dégâts magiques<TAG:1b00>+3%\n<TAG:1000410101ff>Dégâts Bravoure projection<TAG:1b00>+40%\n<TAG:1000410101ff>Dégâts Bravoure poursuite<TAG:1b00>+7%"
+  },
+  {
+    "id": "U0210",
+    "en": "<TAG:1000410101ff>LUK<TAG:1b00>+10\n<TAG:1000410101ff>EX Core Appearance Boost\u001b",
+    "fr": "<TAG:1000410101ff>CHA<TAG:1b00>+10\n<TAG:1000410101ff>Apparition EX Core +\u001b"
+  },
+  {
+    "id": "U0211",
+    "en": "<TAG:1000410101ff>BRV Boost on Dodge<TAG:1b00>+3%\n<TAG:1000410101ff>BRV Boost on Block<TAG:1b00>+5%\n<TAG:1000410101ff>BRV Boost on Quickmove<TAG:1b00>+1%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure esquive<TAG:1b00>+3%\n<TAG:1000410101ff>Bonus Bravoure garde<TAG:1b00>+5%\n<TAG:1000410101ff>Bonus Bravoure pas rapide<TAG:1b00>+1%"
+  },
+  {
+    "id": "U0212",
+    "en": "<TAG:1000410101ff>Initial Assist Charge<TAG:1b00>+40%\n<TAG:1000410101ff>Assist Gauge Duration<TAG:1b00>+50%\n<TAG:1000410101ff>EX Force Absorption<TAG:1b00>-40%",
+    "fr": "<TAG:1000410101ff>Charge de Soutien initiale<TAG:1b00>+40%\n<TAG:1000410101ff>Durée jauge de Soutien<TAG:1b00>+50%\n<TAG:1000410101ff>Absorption Force EX<TAG:1b00>-40%"
+  },
+  {
+    "id": "U0213",
+    "en": "<TAG:1000410101ff>AST Gauge Charge on HP attack<TAG:1b00>\n<TAG:1000410101ff>EX Force Absorption Disabled<TAG:1b00>\n<TAG:1000410101ff>EX Gauge Freeze\u001b",
+    "fr": "<TAG:1000410101ff>Charge Soutien sur attaque PV<TAG:1b00>\n<TAG:1000410101ff>Absorption Force EX bloquée<TAG:1b00>\n<TAG:1000410101ff>Jauge EX figée\u001b"
+  },
+  {
+    "id": "U0214",
+    "en": "<TAG:1000410101ff>EX Break Chance<TAG:1b00>\nEndure one EX Break.",
+    "fr": "<TAG:1000410101ff>Chance Bris EX<TAG:1b00>\nSurvit à un Bris EX."
+  },
+  {
+    "id": "U0215",
+    "en": "<TAG:1000410101ff>Assist Armor<TAG:1b00>\nAssist Character endures one\nattack from opponent.",
+    "fr": "<TAG:1000410101ff>Armure de Soutien<TAG:1b00>\nLe personnage de Soutien encaisse\nune attaque ennemie."
+  },
+  {
+    "id": "U0216",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>AST Charge on damage<TAG:1b00>+15%\n<TAG:1000410101ff>EX Intake Range<TAG:1b00>-1m",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Charge Soutien sur dégâts<TAG:1b00>+15%\n<TAG:1000410101ff>Portée d'attraction EX<TAG:1b00>-1 m"
+  },
+  {
+    "id": "U0217",
+    "en": "<TAG:1e00010a><TAG:1000410141ff>Right after battle starts<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>2.5 times<TAG:1b00>\n※After 15 seconds, <TAG:1000010181ff>0.5 times\u001b",
+    "fr": "<TAG:1e00010a><TAG:1000410141ff>Right after battle starts<TAG:1b00>\n　　Effet : <TAG:1000010181ff>2.5 fois<TAG:1b00>\n※After 15 seconds, <TAG:1000010181ff>0.5 fois\u001b"
+  },
+  {
+    "id": "U0218",
+    "en": "<TAG:1e000103><TAG:1000410141ff>HP is 1<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>3 times<TAG:1b00>\n※When over 1% HP, <TAG:1000010181ff>0.5 times\u001b",
+    "fr": "<TAG:1e000103><TAG:1000410141ff>HP is 1<TAG:1b00>\n　　Effet : <TAG:1000010181ff>3 fois<TAG:1b00>\n※When over 1% HP, <TAG:1000010181ff>0.5 fois\u001b"
+  },
+  {
+    "id": "U0219",
+    "en": "<TAG:1000410101ff>BRV<TAG:1b00>+40\n<TAG:1000410101ff>HP<TAG:1b00>+200\n<TAG:1000410101ff>LUK<TAG:1b00>+1",
+    "fr": "<TAG:1000410101ff>BRV<TAG:1b00>+40\n<TAG:1000410101ff>PV<TAG:1b00>+200\n<TAG:1000410101ff>CHA<TAG:1b00>+1"
+  },
+  {
+    "id": "U0220",
+    "en": "<TAG:1000410101ff>Last Chance<TAG:1b00>\n<TAG:1000410101ff>Drop Rate<TAG:1b00>+75%\n<TAG:1000810101ff>Breaks upon use\u001b",
+    "fr": "<TAG:1000410101ff>Dernière chance<TAG:1b00>\n<TAG:1000410101ff>Taux de butin<TAG:1b00>+75%\n<TAG:1000810101ff>Se brise à l'usage\u001b"
+  },
+  {
+    "id": "U0221",
+    "en": "A stone necessary for warriors\nto strengthen themselves.\nTry asking at the shop.",
+    "fr": "Une pierre indispensable aux\nguerriers pour se renforcer.\nRenseignez-vous à la boutique."
+  },
+  {
+    "id": "U0222",
+    "en": "An extremely precious metal.\nIt sparkles of silver and has\nstrength surpassing steel.",
+    "fr": "Un métal extrêmement précieux\naux reflets argentés et plus\nrésistant que l'acier."
+  },
+  {
+    "id": "U0223",
+    "en": "An ancient metal, dense and\nheavy. Its brilliance can\nentrance even demons.",
+    "fr": "Un métal ancien, dense et lourd.\nSon éclat peut fasciner même\nles démons."
+  },
+  {
+    "id": "U0224",
+    "en": "A super-hard crystal that\ncan cut through anything.",
+    "fr": "Un cristal ultra-dur capable de\ntout trancher."
+  },
+  {
+    "id": "U0225",
+    "en": "This sliver holds the\npower of the crystal...\nPerhaps too much of it.",
+    "fr": "Cet éclat renferme le pouvoir\ndu cristal... Peut-être même\nun peu trop."
+  },
+  {
+    "id": "U0226",
+    "en": "A legendary metal of unrivaled\nhardness.",
+    "fr": "Un métal légendaire d'une dureté\ninégalée."
+  },
+  {
+    "id": "U0227",
+    "en": "A crystallized tear of a\nlegendary dragon. Its glow\ncaptivates all who gaze upon it.",
+    "fr": "Larme cristallisée d'un dragon\nlégendaire. Sa lueur captive\nquiconque la contemple."
+  },
+  {
+    "id": "U0228",
+    "en": "The tear cried when the giant\nwho had protected a shrine in\na forest had fallen.",
+    "fr": "Larme versée à la chute du géant\nqui protégeait un sanctuaire\nau cœur de la forêt."
+  },
+  {
+    "id": "U0229",
+    "en": "A jewel holding the spirit of\na samurai who had protected his\nmaster honorably.",
+    "fr": "Joyau renfermant l'âme d'un\nsamouraï ayant protégé son\nmaître avec honneur."
+  },
+  {
+    "id": "U0230",
+    "en": "It is written:\n\"The way of the knight is to\ndefend others.\"",
+    "fr": "Il est écrit :\n« La voie du chevalier est de\ndéfendre autrui. »"
+  },
+  {
+    "id": "U0231",
+    "en": "It is written:\n\"Attack without doubt, do\nso and you will understand.\"",
+    "fr": "Il est écrit :\n« Frappe sans hésiter, et tu\ncomprendras. »"
+  },
+  {
+    "id": "U0232",
+    "en": "It is written:\n\"The pen is mightier than the\nsword.\"",
+    "fr": "Il est écrit :\n« La plume est plus forte que\nl'épée. »"
+  },
+  {
+    "id": "U0233",
+    "en": "It is written:\n\"Never attack an ally.\"",
+    "fr": "Il est écrit :\n« N'attaque jamais un allié. »"
+  },
+  {
+    "id": "U0234",
+    "en": "It is written:\n\"Attacking head-on is the\nway of the warrior.\"",
+    "fr": "Il est écrit :\n« Attaquer de front est la\nvoie du guerrier. »"
+  },
+  {
+    "id": "U0235",
+    "en": "It is written:\n\"Don't forget to have fun.\"",
+    "fr": "Il est écrit :\n« N'oublie pas de t'amuser. »"
+  },
+  {
+    "id": "U0236",
+    "en": "It is written:\n\"The secrets of the heart\nare the ultimate knowledge.\"",
+    "fr": "Il est écrit :\n« Les secrets du cœur sont le\nsavoir suprême. »"
+  },
+  {
+    "id": "U0237",
+    "en": "<TAG:1000410101ff>LUK<TAG:1b00>+3",
+    "fr": "<TAG:1000410101ff>CHA<TAG:1b00>+3"
+  },
+  {
+    "id": "U0238",
+    "en": "A hollow component that drifts\nthrough Order's Sanctuary.",
+    "fr": "Un composant creux qui dérive\ndans le Sanctuaire de l'Ordre."
+  },
+  {
+    "id": "U0239",
+    "en": "This sliver-like component rests\nin the Old Chaos Shrine.",
+    "fr": "Ce fragment repose dans le\nTemple du Chaos."
+  },
+  {
+    "id": "U0240",
+    "en": "Hidden in Pandaemonium,\nthis component houses souls.",
+    "fr": "Caché dans Pandaemonium,\nce composant abrite des âmes."
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "S03400",
+    "fr": "Commandes techniques"
+  },
+  {
+    "id": "S03401",
+    "fr": "Un personnage jouable est choisi au hasard."
+  },
+  {
+    "id": "S03402",
+    "fr": "<U+001E>老 : Un emplacement aléatoire\n<U+001E>、 : Tout aléatoire"
+  },
+  {
+    "id": "S03403",
+    "fr": "Choisissez ceci pour laisser les joueurs\nsélectionner librement leur personnage."
+  },
+  {
+    "id": "S03404",
+    "fr": "<U+001E>老 : Réinitialiser l'emplacement\n<U+001E>、 : Réinitialiser tous les emplacements"
+  },
+  {
+    "id": "S03405",
+    "fr": "Un mode où chaque personnage combat jusqu'à\nsa défaite. Battez le capitaine de l'équipe\nadverse pour remporter la victoire."
+  },
+  {
+    "id": "S03406",
+    "fr": "Un mode où chaque personnage prend part\nau combat. L'équipe comptant le plus de\nvictoires l'emporte."
+  },
+  {
+    "id": "S03407",
+    "fr": "Impossible de modifier la composition.\n*L'ordre de l'équipe reste modifiable à tout moment."
+  },
+  {
+    "id": "S03408",
+    "fr": "Veuillez former une équipe.\n*La composition ne peut être modifiée dans un Portail."
+  },
+  {
+    "id": "S03409",
+    "fr": "Veuillez choisir un membre. Une équipe peut\ncompter un ou plusieurs combattants."
+  },
+  {
+    "id": "S03410",
+    "fr": "Formez une équipe pour combattre.\n*Réglez la force et le niveau de l'IA à l'écran suivant."
+  },
+  {
+    "id": "S03411",
+    "fr": "Veuillez former une équipe.\n*Tous les emplacements doivent être remplis."
+  },
+  {
+    "id": "S03412",
+    "fr": "Fermez la fenêtre pour appliquer les réglages."
+  },
+  {
+    "id": "S03413",
+    "fr": "<U+0010>膁<U+FF01>Sélection impossible :\nce choix dépasse la limite de niveau.<U+001B>"
+  },
+  {
+    "id": "S03414",
+    "fr": "Choisissez quelle forme de Chaos affronter."
+  },
+  {
+    "id": "S03415",
+    "fr": "1re forme"
+  },
+  {
+    "id": "S03416",
+    "fr": "2e forme"
+  },
+  {
+    "id": "S03417",
+    "fr": "Forme finale"
+  },
+  {
+    "id": "S03418",
+    "fr": "<U+001E>ⴁRéglages des jobs"
+  },
+  {
+    "id": "S03419",
+    "fr": "<U+001E>⸁Modifier l'équipe"
+  },
+  {
+    "id": "S03420",
+    "fr": "<U+001E>ⰁVoir les règles"
+  },
+  {
+    "id": "S03421",
+    "fr": "<U+001E>、Changer de format"
+  },
+  {
+    "id": "S03422",
+    "fr": "Retirer le personnage sélectionné de l'équipe\net revenir au menu Configuration de combat."
+  },
+  {
+    "id": "S03423",
+    "fr": "Manche <U+0013>"
+  },
+  {
+    "id": "S03424",
+    "fr": "Aucun score"
+  },
+  {
+    "id": "S03425",
+    "fr": "Menu Personnalisation"
+  },
+  {
+    "id": "S03426",
+    "fr": "◆Introduction"
+  },
+  {
+    "id": "S03427",
+    "fr": "◆Consulter ses statistiques"
+  },
+  {
+    "id": "S03428",
+    "fr": "◆Chocobos et bonus d'EXP"
+  },
+  {
+    "id": "S03429",
+    "fr": "◆Chocobos et plans de jeu"
+  },
+  {
+    "id": "S03430",
+    "fr": "◆Chocobos : quand il est content"
+  },
+  {
+    "id": "S03431",
+    "fr": "◆Chocobos : quand il est bruyant"
+  },
+  {
+    "id": "S03432",
+    "fr": "◇Équiper des compétences"
+  },
+  {
+    "id": "S03433",
+    "fr": "◇Équiper des objets"
+  },
+  {
+    "id": "S03434",
+    "fr": "◇Équiper des accessoires"
+  },
+  {
+    "id": "S03435",
+    "fr": "◇Équiper des invocations"
+  },
+  {
+    "id": "S03436",
+    "fr": "◇Génération"
+  },
+  {
+    "id": "S03437",
+    "fr": "◇Exploits"
+  },
+  {
+    "id": "S03438",
+    "fr": "◇Boutiques"
+  },
+  {
+    "id": "S03439",
+    "fr": "Bienvenue dans le <U+0010>膁<U+FF01>Menu Personnalisation<U+001B>.\nJe suis votre guide, une statue de pierre sans nom.\n\nDès que vous voyez <U+0015>␹ en <U+0010>脁<U+FF81>bas à droite de\nl'écran<U+001B>, appuyez sur <U+001E>☁<U+001E>✁ pour <U+0010>脁<U+FF81>ouvrir l'aide<U+001B>.\n\nLorsque l'<U+0010>脁<U+FF81>icône change de couleur<U+001B>, cela indique\n<U+0010>膁<U+FF01>de nouvelles infos<U+001B> à lire. Pensez à consulter\n<U+0015>⌑ de temps à autre."
+  },
+  {
+    "id": "S03440",
+    "fr": "Voici comment lire vos statistiques.\nPuissent ces infos vous servir au combat.\n\n<U+0010>膁<U+FF01>★PV (points de vie)<U+001B>\n　Tombés à 0, le combat est perdu.\n　<U+0010>脁<U+FF81>Diminue selon les dégâts d'attaques PV<U+001B>.\n<U+0010>膁<U+FF01>★BRV (points de Bravoure)<U+001B>\n　La <U+0010>脁<U+FF81>Bravoure initiale<U+001B> du personnage.\n　Détermine <U+0010>脁<U+FF81>les dégâts des attaques PV<U+001B>."
+  },
+  {
+    "id": "S03441",
+    "fr": "<U+0010>膁<U+FF01>★ATQ (puissance d'attaque)<U+001B>\n　Influe sur <U+0010>脁<U+FF81>les dégâts d'attaques Bravoure<U+001B>.\n<U+0010>膁<U+FF01>★DÉF (puissance défensive)<U+001B>\n　Réduit <U+0010>脁<U+FF81>les dégâts d'attaques Bravoure reçus<U+001B>.\n<U+0010>膁<U+FF01>★PC (points de capacité)<U+001B>\n　Requis pour <U+0010>脁<U+FF81>activer des compétences<U+001B>.\n<U+0010>膁<U+FF01>★CHA (chance)<U+001B>\n　Influe sur <U+0010>脁<U+FF81>le butin et la Génération<U+001B>."
+  },
+  {
+    "id": "S03442",
+    "fr": "Moi... connaître langage Chocobo.\n\nEn bas à droite, Chocobo être là.\n<U+0010>脁<U+FF81>Toi faire un combat, Chocobo faire un pas.<U+001B>\n\nChocobo <U+0010>脁<U+FF81>trouver légume Gysahl<U+001B>, toi <U+0010>脁<U+FF81>gagner EXP<U+001B>.\nÇa s'appeler <U+0010>膁<U+FF01>Bonus d'EXP<U+001B>.\nChocobo <U+0010>脁<U+FF81>trouver coffre<U+001B>, toi <U+0010>脁<U+FF81>prendre trésor<U+001B>."
+  },
+  {
+    "id": "S03443",
+    "fr": "Coffre trop loin marcher ?\nTrésor pas plaire ?\nChanger <U+0010>膁<U+FF01>Plan de jeu<U+001B>, toi content.\n\n<U+0010>膁<U+FF01>Plan de jeu<U+001B> demander au début :\n<U+0010>脁<U+FF81>« Quel genre de joueur es-tu ? »<U+001B>\n\nToi vouloir changer Plan de jeu, ce menu.\nToi aller dans <U+0010>膁<U+FF01>Plan de jeu<U+001B>."
+  },
+  {
+    "id": "S03444",
+    "fr": "Chocobo marcher un jour.\nFin du jour, Chocobo dormir.\nRéveil, recommencer chemin depuis début.\n\n<U+0010>脁<U+FF81>Coffre trouvé au bout du chemin.\nLongueur chemin, ça être<U+001B> <U+0010>膁<U+FF01>Plan de jeu<U+001B>.\n\nOccasionnel, <U+0010>脁<U+FF81>chemin court, petit trésor<U+001B>.\nAcharné, <U+0010>脁<U+FF81>chemin long, gros trésor<U+001B>."
+  },
+  {
+    "id": "S03445",
+    "fr": "Chocobo content, lui dire « ♪ ».\nComme trouver légume Gysahl.\nChocobo dire <U+0010>脁<U+FF81>« ♪ »<U+001B> toi <U+0010>脁<U+FF81>plus d'EXP<U+001B>.\n\nChocobo content quand voler.\n\nToi <U+0010>脁<U+FF81>faire plus combats<U+001B>.\nChocobo <U+0010>脁<U+FF81>être plus content<U+001B>."
+  },
+  {
+    "id": "S03446",
+    "fr": "<U+0010>脁<U+FF81>Chocobo bruyant ?<U+001B>\nChocobo pas vouloir gêner.\n\nChanger <U+0010>膁<U+FF01>Options<U+001B>.\nChocobo plus là.\n\nAide Chocobo, c'est tout.\nMoi fini. Enfin..."
+  },
+  {
+    "id": "S03447",
+    "fr": "On dirait que vous avez appris une nouvelle\ncompétence.\n\nMais aussi utile soit-elle, elle ne sert à rien\nsans l'équiper dans <U+0010>膁<U+FF01>Compétences<U+001B>.\n\nPour en savoir plus, ouvrez Compétences et\nappuyez sur <U+001E>☁<U+001E>✁. QUELQU'UN brûle d'envie de\ntout vous expliquer..."
+  },
+  {
+    "id": "S03448",
+    "fr": "Hmm ? Vous avez <U+0010>脁<U+FF81>obtenu un objet<U+001B>, n'est-ce pas !?\n\nQuoi ? Vous ne savez pas comment l'équiper ?\nRien ne vaut une démonstration !\n\nAllez d'abord dans le menu <U+0010>膁<U+FF01>Équipement<U+001B> !\n\nSi vous êtes toujours perdu, pressez <U+001E>☁<U+001E>✁ !"
+  },
+  {
+    "id": "S03449",
+    "fr": "Vous avez <U+0010>脁<U+FF81>trouvé un accessoire !<U+001B> Bien joué !\n\nIl existe de nombreux types d'accessoires,\nchacun doté d'effets différents.\n\nEn cas de souci pour l'équiper, appuyez sur\n<U+001E>☁<U+001E>✁ dans le <U+0010>膁<U+FF01>menu Accessoires<U+001B> !"
+  },
+  {
+    "id": "S03450",
+    "fr": "Vous avez dû obtenir une <U+0010>膁<U+FF01>Chimérite<U+001B>, non ?\nCes pierres permettent d'invoquer des créatures\nalliées pour vous aider au combat.\n\nPressez <U+001E>☁<U+001E>✁ dans le <U+0010>膁<U+FF01>menu Invocations<U+001B>\npour découvrir toutes les créatures prêtes à\nvous prêter main-forte."
+  },
+  {
+    "id": "S03451",
+    "fr": "Je vois que vous avez découvert la <U+0010>膁<U+FF01>Génération<U+001B>.\n\nLa PSICOM supervisera votre débriefing sur les\n<U+0010>脁<U+FF81>bases de la Génération<U+001B>. L'usage que vous en\nferez ne dépendra que de vous.\n\nAllez sur l'écran Génération et appuyez sur\n<U+001E>☁<U+001E>✁ pour plus de détails."
+  },
+  {
+    "id": "S03452",
+    "fr": "Hahaaa ! C'est moi, Biggs, rescapé de la vague\nde licenciements de cet opus ! <U+0010>脁<U+FF81>À bas la Purge !\nQue la Triade guerrière foudroie ces—<U+001B>\n\n... Hum. Je me suis emporté. Bref, bravo pour\nvotre premier <U+0010>膁<U+FF01>exploit<U+001B> !\n\nOuvrez Exploits dans le menu et pressez <U+001E>☁<U+001E>✁.\nNous vous expliquerons tout dans le détail."
+  },
+  {
+    "id": "S03453",
+    "fr": "Hé ! Paraît qu'une nouvelle boutique a ouvert !\nBonne nouvelle, non ?\n\nHm ? Déçu que je ne sois pas Rikku ?\n\nT'en fais pas, Rikku est gonflée à bloc pour tout\nt'expliquer. Appuie bien sur <U+001E>☁<U+001E>✁ une fois\ndans la boutique."
+  },
+  {
+    "id": "S03454",
+    "fr": "Compétences"
+  },
+  {
+    "id": "S03455",
+    "fr": "◆Compétences : Les bases"
+  },
+  {
+    "id": "S03456",
+    "fr": "◆Compétences offensives : Au sol"
+  },
+  {
+    "id": "S03457",
+    "fr": "◆Compétences offensives : En l'air"
+  },
+  {
+    "id": "S03458",
+    "fr": "◆Compétences de base"
+  },
+  {
+    "id": "S03459",
+    "fr": "◆À propos des PC"
+  },
+  {
+    "id": "S03460",
+    "fr": "◆Maîtriser les compétences"
+  },
+  {
+    "id": "S03461",
+    "fr": "◆Compétences dérivées"
+  },
+  {
+    "id": "S03462",
+    "fr": "◆Tableau des commandes"
+  },
+  {
+    "id": "S03463",
+    "fr": "◇Icônes du tableau des commandes"
+  },
+  {
+    "id": "S03464",
+    "fr": "Je suis Balthier, le héros de cette histoire.\nParlons des compétences, un élément essentiel\nde ce jeu...<U+0010>脁<U+FF81>\nVous apprenez des compétences en montant de\nniveau, mais il faut les équiper pour s'en servir<U+001B>.\n\nPour varier vos attaques et vous déplacer avec\naisance, équipez toutes celles que vous gagnez."
+  },
+  {
+    "id": "S03465",
+    "fr": "Sachez que je privilégie les compétences d'attaque.\n\nVous connaissez la différence, n'est-ce pas ?\nLes attaques Bravoure (<U+001E>⼁) dérobent la Bravoure\nadverse, tandis que les attaques PV (<U+001E>、) blessent.\n\nChaque compétence va dans son emplacement dédié.\nVérifiez <U+0015>⌑ à chaque nouvel apprentissage et\nne vous compliquez pas inutilement la vie."
+  },
+  {
+    "id": "S03466",
+    "fr": "<U+0010>膁<U+FF01>COMP. SOL<U+001B> régit les attaques au sol. Les\ncommandes varient selon l'emplacement choisi.\nÀ vous de personnaliser cela :<U+0010>脁<U+FF81>\n　<U+001E>⼁ Appuyer sur la touche\n　<U+0015>⌡<U+001E>⼁ Stick vers l'ennemi + touche\n　<U+0015>⌤<U+001E>⼁ Stick à l'opposé + touche<U+001B>\nInterrogez Fran sur les airs : rares sont les\nViéras assez aimables pour vous instruire."
+  },
+  {
+    "id": "S03467",
+    "fr": "Rares sont aussi les pirates du ciel qui donnent\ndes leçons sans jamais combattre.\n\n<U+0010>膁<U+FF01>COMP. AIR<U+001B> gère les attaques aériennes. Les\ncommandes se ressemblent, sans être identiques :<U+0010>脁<U+FF81>\n\n　<U+001E>⼁ Appuyer sur la touche\n　<U+0015>⌱ Stick vers le haut + touche\n　<U+0015>⌳ Stick vers le bas + touche<U+001B>"
+  },
+  {
+    "id": "S03468",
+    "fr": "Si vous débutez au combat, <U+0010>脁<U+FF81>évitez les attaques\ndemandant d'incliner le stick vers le haut ou\nl'ennemi ; privilégiez le bas ou l'arrière<U+001B>.\nSi vous <U+0010>脁<U+FF81>désactivez le verrouillage par erreur,\nles attaques directionnelles au stick deviennent\ninutilisables<U+001B>.\n\n... Que d'élèves aujourd'hui."
+  },
+  {
+    "id": "S03469",
+    "fr": "Des élèves ? Plutôt des curieux.\n\nVoyons les <U+0010>膁<U+FF01>compétences de base<U+001B>, qui regroupent\ntoutes les aptitudes hors attaques.\n\nD'abord les <U+0010>膁<U+FF01>compétences d'action<U+001B>, comme la\n<U+0010>脁<U+FF81>récupération et la garde<U+001B>. Les plus essentielles\nsont déjà équipées au départ, inutile de vous\nen soucier pour l'instant."
+  },
+  {
+    "id": "S03470",
+    "fr": "Viennent ensuite les <U+0010>膁<U+FF01>compétences de soutien<U+001B>.\n\nElles offrent des effets pratiques et discrets,\ncomme la <U+0010>脁<U+FF81>récupération automatique<U+001B>.\n\nRecommandées aux chatons peu doués au combat."
+  },
+  {
+    "id": "S03471",
+    "fr": "Enfin, il existe les <U+0010>膁<U+FF01>compétences spéciales<U+001B>.\nDes talents qui <U+0010>脁<U+FF81>éveillent vos envies<U+001B> — comme\nune femme pleine de mystères.\n\nElles exigent une certaine capacité pour être\nacquises. Vous n'avez peut-être pas l'étoffe.\n\nMoi ? Je vous ai déjà dit que j'étais le héros\nde l'histoire. L'auriez-vous oublié ?"
+  },
+  {
+    "id": "S03472",
+    "fr": "Le héros des didacticiels... C'est original.\n\nIl est bon de savoir ce qui est possible, mais\nessentiel de connaître ses limites.\n\nEn vérité, <U+0010>脁<U+FF81>il faut des PC pour équiper des\ncompétences<U+001B>. Si vous manquez de PC, vos\nnouvelles aptitudes resteront inutilisables."
+  },
+  {
+    "id": "S03473",
+    "fr": "<U+0010>脁<U+FF81>Vous gagnez des PC en montant de niveau<U+001B>, mais\nsi vous êtes pressé, retirez les compétences\ninutilisées.\n\nVous trouverez aussi des accessoires augmentant\nvos PC, mais l'idéal reste de maîtriser vos\ncompétences.\n\nSur ce, la parole revient à monsieur Vedette."
+  },
+  {
+    "id": "S03474",
+    "fr": "Pardonnez-moi, mais je suis fort occupé.\nFaisons bref — je n'ai qu'un seul corps.\n\nIl faut <U+0010>脁<U+FF81>accumuler des PC pour maîtriser une\ncompétence<U+001B>. La maîtrise réduit son coût en PC\net peut même en débloquer une nouvelle.\n\n<U+0010>脁<U+FF81>On gagne des PC en remportant des combats,\nuniquement pour les compétences équipées<U+001B>. Clair ?"
+  },
+  {
+    "id": "S03475",
+    "fr": "Il existe des astuces pour gagner plus de PC.\n\nL'une d'elles consiste à <U+0010>脁<U+FF81>remplir la condition\nde<U+001B> <U+0010>膁<U+FF01>Chance PC<U+001B> affichée en début de duel.\n\nVous pouvez aussi <U+0010>脁<U+FF81>équiper la même attaque\ndans deux emplacements pour doubler vos gains<U+001B>,\nou trois pour les tripler. À tenter si vous\navez assez de PC."
+  },
+  {
+    "id": "S03476",
+    "fr": "Parlons enfin des <U+0010>膁<U+FF01>compétences dérivées<U+001B>.\n\nCertaines attaques peuvent être immédiatement\n<U+0010>脁<U+FF81>suivies d'une compétence dérivée<U+001B>.\n\nLes assauts sont plus redoutables en enchaînant\nune attaque Bravoure rapide vers une attaque PV\n— mais vous le saviez déjà, n'est-ce pas ?"
+  },
+  {
+    "id": "S03477",
+    "fr": "<U+0010>脁<U+FF81>La plupart des compétences dérivées s'apprennent\nen maîtrisant l'attaque d'origine<U+001B>.\n\nLorsqu'une compétence maîtrisée en débloque une\nnouvelle, <U+0015>⊋ apparaît à côté de son nom.\n\nN'oubliez pas d'appuyer sur <U+001E>老 pour afficher\nle « E », sinon elle n'est pas équipée."
+  },
+  {
+    "id": "S03478",
+    "fr": "Fran, n'oubliez-vous pas le <U+0010>膁<U+FF01>tableau des commandes<U+001B> ?\n\n<U+0010>脁<U+FF81>Pressez <U+001E>、 sur l'écran des attaques pour\nafficher les enchaînements de la compétence<U+001B>.\n\nLes manipulations varient : marteler la touche,\nviser le bon timing ou maintenir et relâcher.\n\nPrenez le temps de les mémoriser."
+  },
+  {
+    "id": "S03479",
+    "fr": "... Voilà qui conclut le chapitre des compétences.\n\nLa personnalisation sert à façonner un guerrier\nsur mesure. Réfléchissez-y ici avant de le\nregretter sur le champ de bataille.\n\nSur ce, je file faire ce qui me plaît.\nJe vous conseille d'en faire autant."
+  },
+  {
+    "id": "S03480",
+    "fr": "Voici le tableau des commandes... au cas où\nnotre héros aurait manqué de précision.\n\n<U+0015>≛ … L'attaque brise la garde\n<U+0015>≙ … L'attaque bloque d'autres assauts\n<U+0015>≚ … L'attaque rend invincible\n<U+0015>≜ … L'attaque attire l'ennemi\n<U+0015>≝ … L'attaque détruit les éléments du décor"
+  },
+  {
+    "id": "S03481",
+    "fr": "<U+0015>≔ … Loin de l'ennemi\n<U+0015>≕ … Près de l'ennemi\n<U+0015>≞ … Adversaire plus haut en altitude\n<U+0015>≡ … Adversaire plus bas en altitude\n\n<U+0015>≢ … Avec une BRV élevée\n<U+0015>≣ … Avec une BRV normale\n<U+0015>≤ … Avec une BRV faible"
+  },
+  {
+    "id": "S03482",
+    "fr": "<U+0015>≋ … Stick vers le haut\n<U+0015>≌ … Stick vers le bas\n<U+0015>≖ … Stick vers l'ennemi\n<U+0015>≗ … Stick à l'opposé de l'ennemi\n<U+0015>≘ … Exige un timing précis\n<U+0015>≑ … Réussit si l'attaque est bloquée\n<U+0015>≍ … Marteler la touche\n<U+0015>≎ … Maintenir la touche enfoncée\n<U+0015>⍒ … Maintenir la touche, puis relâcher"
+  },
+  {
+    "id": "S03483",
+    "fr": "<U+0015>≁ … <U+001E>⼁ au sol / faible\n<U+0015>≂ … <U+001E>⼁ au sol / moyen\n<U+0015>≃ … <U+001E>⼁ au sol / fort\n\n<U+0015>≄ … <U+001E>⼁ en l'air / faible\n<U+0015>≅ … <U+001E>⼁ en l'air / moyen\n<U+0015>≆ … <U+001E>⼁ en l'air / fort"
+  },
+  {
+    "id": "S03484",
+    "fr": "<U+0015>≇ … Appuyer sur <U+001E>⼁ au sol\n<U+0015>≈ … Appuyer sur <U+001E>⼁ en l'air\n\n<U+0015>≉ … Appuyer sur <U+001E>、 au sol\n<U+0015>≊ … Appuyer sur <U+001E>、 en l'air\n\n<U+0015>⊍ … Appuyer sur <U+001E>㄁ au sol\n<U+0015>⊎ … Appuyer sur <U+001E>㄁ en l'air"
+  },
+  {
+    "id": "S03485",
+    "fr": "<U+0015>⊒ … Appuyer sur <U+001E>⸁ en l'air\n\n<U+0015>⊂ … Une commande supplémentaire\n<U+0015>⊃ … Deux commandes supplémentaires\n\n<U+0015>⊇ … En Mode EX uniquement\n<U+0015>⊆ … Lors d'un changement d'arme\n<U+0015>⎄ … Enchaînement forcé"
+  },
+  {
+    "id": "S03486",
+    "fr": "Équipement"
+  },
+  {
+    "id": "S03487",
+    "fr": "◆Bases de l'équipement"
+  },
+  {
+    "id": "S03488",
+    "fr": "◆Restrictions par catégorie"
+  },
+  {
+    "id": "S03489",
+    "fr": "◆Restrictions par niveau"
+  },
+  {
+    "id": "S03490",
+    "fr": "◆Équipement exclusif"
+  },
+  {
+    "id": "S03491",
+    "fr": "◆Effets spéciaux"
+  },
+  {
+    "id": "S03492",
+    "fr": "Quoi ? Vous voulez tout savoir sur les objets ?\nNous l'avons déjà vu dans l'épisode précédent !\n\n　<U+0010>膁<U+FF01><U+001E>ᘁ (arme) : Augmente surtout l'attaque\n　<U+001E>ᜁ (mains) : Augmente surtout la défense\n　<U+001E>᠁ (tête) : Augmente surtout la Bravoure\n　<U+001E>ᤁ (corps) : Augmente surtout les PV<U+001B>\n\nAuriez-vous déjà oublié ces fondamentaux ?"
+  },
+  {
+    "id": "S03493",
+    "fr": "Ne me dites pas qu'il faut vous rappeler que\n<U+0010>脁<U+FF81>les objets s'achètent en boutique avec des gils<U+001B>,\nou qu'<U+0010>脁<U+FF81>un même objet peut équiper tout le monde<U+001B> !\n\nOseriez-vous ignorer l'absurdité de chausser des\nbottes à vos mains ?\n\nDans ce cas, vous n'êtes pas digne de manier ces\npièces ! Je n'ai rien à apprendre à un rustre !"
+  },
+  {
+    "id": "S03494",
+    "fr": "Un instant, Steiner !\nNous devons tendre la main à ceux qui en ont\nbesoin. Faut-il une raison pour aider autrui ?\n\nPermettez-moi d'expliquer les <U+0010>膁<U+FF01>restrictions\nd'équipement<U+001B>.\n\nSélectionnez un objet et appuyez sur <U+001E>、 pour\nvoir la liste des personnages pouvant le porter."
+  },
+  {
+    "id": "S03495",
+    "fr": "En effet, <U+0010>脁<U+FF81>tout le monde ne peut pas équiper\ntous les objets<U+001B>.\n\nSoyez donc vigilant dans les boutiques.\nConsultez les <U+0010>脁<U+FF81>Astuces de combat<U+001B> dans le\n<U+0010>膁<U+FF01>Menu Personnalisation<U+001B> pour en savoir plus."
+  },
+  {
+    "id": "S03496",
+    "fr": "Pardonnez-moi, Votre Altesse !\nBien sûr ! Secourir les humbles est chevaleresque !\n\nAinsi donc, vous connaissez désormais les limites\nd'équipement. En tant que chevalier, je peux\néquiper toutes les épées —\n\n... sauf cette maudite Excalibur !?"
+  },
+  {
+    "id": "S03497",
+    "fr": "Comment ? Mon niveau serait insuffisant !?\n<U+0010>脁<U+FF81>\nMais bien sûr ! J'avais oublié que certains\néquipements exigent le niveau 30, 60, 90 ou 100.\n<U+001B>\nNul besoin de s'inquiéter ! Il suffit de s'entraîner\net de gagner des niveaux. Le jour viendra où vous\n(et moi) pourrez brandir n'importe quelle lame !"
+  },
+  {
+    "id": "S03498",
+    "fr": "Steiner... Je suis navrée de vous l'apprendre,\nmais même vous ne pouvez brandir certaines épées.\n\nL'<U+0010>膁<U+FF01>équipement exclusif<U+001B> <U+0010>脁<U+FF81>est réservé à un\npersonnage précis<U+001B>. Modeste au départ, il devient\nredoutable une fois amélioré par échange.\n\nSi vous en trouvez un, gardez-le précieusement !"
+  },
+  {
+    "id": "S03499",
+    "fr": "Votre perspicacité est sans égale, Votre Altesse !\nJ'ai si honte de mon ignorance...\nLaissez-moi au moins expliquer les effets\nspéciaux des équipements !\n\n<U+0010>脁<U+FF81>Certains objets possèdent des effets proches des\naccessoires<U+001B>. Vérifiez toujours leurs propriétés\navant de les équiper, et <U+0010>膁<U+FF01>consultez le manuel\ndes Accessoires<U+001B> pour plus de détails."
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "type": "arc",
+  "hash": "AE6AE201",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Something bothering you?",
+          "fr": "Quelque chose t'ennuie ?"
+        },
+        {
+          "id": 1,
+          "en": "The winds have stopped.",
+          "fr": "Les vents se sont arrêtés."
+        },
+        {
+          "id": 2,
+          "en": "I can't feel the enemies' moves―",
+          "fr": "Je ne ressens plus les\nmouvements des ennemis..."
+        },
+        {
+          "id": 3,
+          "en": "or the presence of our friends.",
+          "fr": "ni la présence de nos amis."
+        },
+        {
+          "id": 4,
+          "en": "This has never happened before...",
+          "fr": "C'est la première fois que ça arrive..."
+        },
+        {
+          "id": 5,
+          "en": "But don't worry about me!\nI feel fine, so―",
+          "fr": "Mais ne t'inquiète pas !\nJe me sens bien, alors..."
+        },
+        {
+          "id": 6,
+          "en": "I'll protect you.",
+          "fr": "Je te protégerai."
+        },
+        {
+          "id": 7,
+          "en": "What?",
+          "fr": "Comment ?"
+        },
+        {
+          "id": 8,
+          "en": "I'll always protect you, Terra.\nThat's a promise.",
+          "fr": "Je te protégerai toujours, Terra.\nJe te le promets."
+        },
+        {
+          "id": 9,
+          "en": "Is something funny?",
+          "fr": "Qu'est-ce qui te fait rire ?"
+        },
+        {
+          "id": 10,
+          "en": "I've just―",
+          "fr": "Rien."
+        },
+        {
+          "id": 11,
+          "en": "always thought of you as something of a rascal.",
+          "fr": "J'ai toujours d'abord vu en\ntoi ton côté canaille."
+        },
+        {
+          "id": 12,
+          "en": "Since when did you become so knightly?",
+          "fr": "Depuis quand t'es-tu découvert\ncette âme chevaleresque ?"
+        },
+        {
+          "id": 13,
+          "en": "So...you don't remember anything.",
+          "fr": "Donc... Tu ne te souviens de rien..."
+        },
+        {
+          "id": 14,
+          "en": "Huh?",
+          "fr": "Pardon ?"
+        },
+        {
+          "id": 15,
+          "en": "Nothing. Never mind.",
+          "fr": "Rien. Ne fais pas attention."
+        },
+        {
+          "id": 16,
+          "en": "Come on, we should get going.",
+          "fr": "Allez, on devrait y aller."
+        },
+        {
+          "id": 17,
+          "en": "(Ever since I woke up,)",
+          "fr": "(Depuis mon réveil, j'ai le sentiment...)"
+        },
+        {
+          "id": 18,
+          "en": "(it feels like I've forgotten something important.)",
+          "fr": "(d'avoir oublié quelque chose\nd'important...)"
+        },
+        {
+          "id": 19,
+          "en": "(But I can't remember―)",
+          "fr": "(Mais je ne peux me rappeler...)"
+        },
+        {
+          "id": 20,
+          "en": "(what it could have been.)",
+          "fr": "(de quoi il s'agit ni la raison...)"
+        },
+        {
+          "id": 21,
+          "en": "(Or even why I was asleep...)",
+          "fr": "(pour laquelle je dormais...)"
+        },
+        {
+          "id": 22,
+          "en": "Terra, are you coming?",
+          "fr": "Terra, tu viens ?"
+        },
+        {
+          "id": 23,
+          "en": "Oh― Yes.",
+          "fr": "Euh, oui."
+        },
+        {
+          "id": 24,
+          "en": "(But I know it will come back to me.)",
+          "fr": "(Mais je sais que ça va me revenir.)"
+        },
+        {
+          "id": 25,
+          "en": "(And maybe then, I can find\nthe way to the crystal...)",
+          "fr": "(Et peut-être alors pourrais-je\ntrouver la trace du cristal...)"
+        }
+      ]
+    }
+  ]
+}

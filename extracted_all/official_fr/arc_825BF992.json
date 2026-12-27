@@ -1,0 +1,71 @@
+{
+  "type": "arc",
+  "hash": "825BF992",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "That was just what I needed―\nto work out some of the kinks!",
+          "fr": "C'était exactement ce dont j'avais besoin...\nUn peu d'entraînement !"
+        },
+        {
+          "id": 1,
+          "en": "What's that guy MADE of?",
+          "fr": "(Tss-tss)\nIl a bouffé du lion ou quoi ?"
+        },
+        {
+          "id": 2,
+          "en": "Squall!",
+          "fr": "Squall !"
+        },
+        {
+          "id": 3,
+          "en": "Zidane, I owe you one.",
+          "fr": "Djidane, je te dois une fière chandelle."
+        },
+        {
+          "id": 4,
+          "en": "Ah, it's okay...",
+          "fr": "Non, c'est bon..."
+        },
+        {
+          "id": 5,
+          "en": "Wait a minute! Nothing's okay!\nWe got trouble! Big trouble!",
+          "fr": "Minute ! Rien ne va plus ! Une tuile\nvient de nous tomber dessus !"
+        },
+        {
+          "id": 6,
+          "en": "Bartz! Bartz got caught!",
+          "fr": "Bartz ! Bartz a été pris !"
+        },
+        {
+          "id": 7,
+          "en": "Never thought\nBartz would fall for a trap.",
+          "fr": "Je n'aurais jamais cru que Bartz puisse\ntomber dans un piège."
+        },
+        {
+          "id": 8,
+          "en": "It's my fault.\nWe got too caught up in our race.",
+          "fr": "C'est de ma faute. On était tellement\nabsorbés par notre course."
+        },
+        {
+          "id": 9,
+          "en": "Stay sharp.\nYou seem to be one of their targets.",
+          "fr": "Reste vigilant.\nTu m'as l'air d'être l'une de leurs cibles."
+        },
+        {
+          "id": 10,
+          "en": "Yeah, maybe. But I'm not losing sight of\nMY target! I'm rescuing Bartz right away.",
+          "fr": "Ce n'est pas ma plus grande préoccupation.\nJe dois sauver Bartz immédiatement !"
+        },
+        {
+          "id": 11,
+          "en": "He's gotta be at the end of this light...",
+          "fr": "Il doit se trouver là d'où vient cette lueur..."
+        }
+      ]
+    }
+  ]
+}

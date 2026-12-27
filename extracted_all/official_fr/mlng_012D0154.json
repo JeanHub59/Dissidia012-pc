@@ -1,0 +1,411 @@
+{
+  "type": "direct",
+  "hash": "012D0154",
+  "subtables": [
+    {
+      "sub_index": 0,
+      "entries": [
+        {
+          "id": 0,
+          "en": "(The manikins' numbers are growing, day by day.)",
+          "fr": "(Le nombre de Simulacres grandit de jour en jour.)"
+        },
+        {
+          "id": 1,
+          "en": "(I need to hide the others away.)",
+          "fr": "(Je dois cacher les autres.)"
+        },
+        {
+          "id": 2,
+          "en": "(Golbez...)",
+          "fr": "(Golbez...)"
+        },
+        {
+          "id": 3,
+          "en": "(I believe what you told me. I will trust your words.)",
+          "fr": "(Je te crois. Je te ferai confiance.)"
+        },
+        {
+          "id": 4,
+          "en": "(Soldiers who take our forms... \nWhat foul magic is this?)",
+          "fr": "(Des soldats qui prennent nos formes...\nQuelle magie démoniaque est-ce là ?)"
+        },
+        {
+          "id": 5,
+          "en": "I see the manikins have begun \nto take their toll.",
+          "fr": "Je vois que les Simulacres ont commencé\nà faire des ravages."
+        },
+        {
+          "id": 6,
+          "en": "Golbez...",
+          "fr": "Golbez..."
+        },
+        {
+          "id": 7,
+          "en": "Fear not, I have not come to fight you.",
+          "fr": "N'aie crainte, je ne suis pas venu pour te combattre."
+        },
+        {
+          "id": 8,
+          "en": "My purpose this day is merely \none of observation.",
+          "fr": "Je suis là en observateur, c'est tout..."
+        },
+        {
+          "id": 9,
+          "en": "To see how you fare, against \nthe endless horde you face.",
+          "fr": "Pour voir comment tu gères la situation face\nà cette horde inépuisable que tu dois affronter."
+        },
+        {
+          "id": 10,
+          "en": "I trust you've seen.",
+          "fr": "J'imagine que tu as déjà pu l'observer."
+        },
+        {
+          "id": 11,
+          "en": "Who could have imagined I'd greet the end here, \nin this foreign world.",
+          "fr": "Qui aurait pu imaginer que je voie ma fin arriver\nici, dans ce monde étranger."
+        },
+        {
+          "id": 12,
+          "en": "Tell me one thing.",
+          "fr": "Dis-moi..."
+        },
+        {
+          "id": 13,
+          "en": "If Chaos triumphs, this place will be destroyed.",
+          "fr": "Si Chaos triomphe, cet endroit sera détruit."
+        },
+        {
+          "id": 14,
+          "en": "What victory will bring about is the end of fighting. \nNot of the world itself.",
+          "fr": "La victoire signera la fin des combats.\nPas la fin du monde lui-même."
+        },
+        {
+          "id": 15,
+          "en": "What purpose is there in explaining the truth \nto people doomed to disappear?",
+          "fr": "Quel est l'intérêt d'expliquer la vérité\nà ceux qui sont condamnés à disparaître ?"
+        },
+        {
+          "id": 16,
+          "en": "Disappear? \nYou know something.",
+          "fr": "Disparaître ?\nTu sais quelque chose."
+        },
+        {
+          "id": 17,
+          "en": "This war of the gods is endless. \nIt has been repeated countless times already.",
+          "fr": "Cette guerre des dieux est sans fin.\nElle s'est répétée de nombreuses fois."
+        },
+        {
+          "id": 18,
+          "en": "Let me be clear: \nthe safety of this world is assured.",
+          "fr": "Je vais être clair :\nla sécurité de ce monde est assurée."
+        },
+        {
+          "id": 19,
+          "en": "It must go on―because the war will.",
+          "fr": "Cela doit continuer, parce que la guerre\nva se poursuivre."
+        },
+        {
+          "id": 20,
+          "en": "You do not believe me, do you?",
+          "fr": "Tu ne me crois pas, n'est-ce pas ?"
+        },
+        {
+          "id": 21,
+          "en": "Had you expected otherwise?",
+          "fr": "T'attendais-tu à autre chose ?"
+        },
+        {
+          "id": 22,
+          "en": "I suppose not. \nWith no memories, it would seem absurd.",
+          "fr": "Je suppose que non.\nN'ayant plus de souvenirs, ce serait absurde."
+        },
+        {
+          "id": 23,
+          "en": "Explain.",
+          "fr": "Explique-toi !"
+        },
+        {
+          "id": 24,
+          "en": "You were bested in battle, \nand revived to fight anew.",
+          "fr": "Tu as été vaincu au combat et\nréanimé pour combattre de nouveau."
+        },
+        {
+          "id": 25,
+          "en": "The process of your revival required \nyour memories be purged.",
+          "fr": "Le processus de réanimation exigeait\nque tes souvenirs soient effacés."
+        },
+        {
+          "id": 26,
+          "en": "You've forgotten that the cycle repeats itself, \nand thus you mistrust my words.",
+          "fr": "Tu as oublié que le cycle se répète\net ainsi, tu te méfies de mes paroles."
+        },
+        {
+          "id": 27,
+          "en": "Look to your deeper memories, \nand you will see the proof of what I say.",
+          "fr": "Cherche dans tes souvenirs les plus profonds\net tu trouveras la preuve de ce que j'avance !"
+        },
+        {
+          "id": 28,
+          "en": "What deeper memories?",
+          "fr": "Quels profonds souvenirs ?"
+        },
+        {
+          "id": 29,
+          "en": "Those who are summoned to this world \narrive with almost no recollection of their past.",
+          "fr": "Ceux qui ont été invoqués en ce monde ne\nconservent que des bribes de leur passé."
+        },
+        {
+          "id": 30,
+          "en": "But you―you remember Cecil and I. \nYou have memories of our homeworld.",
+          "fr": "Mais toi... Tu te souviens de Cecil et de moi.\nTu as des souvenirs de notre monde."
+        },
+        {
+          "id": 31,
+          "en": "The more that you fight, \nthe more those memories will return.",
+          "fr": "Plus tu combattras, plus ces souvenirs\nreviendront."
+        },
+        {
+          "id": 32,
+          "en": "That you have already remembered so much...\nthat is proof that you―",
+          "fr": "Tu t'es déjà souvenu de beaucoup de choses...\nC'est la preuve que tu..."
+        },
+        {
+          "id": 33,
+          "en": "Kain!",
+          "fr": "Kain !"
+        },
+        {
+          "id": 34,
+          "en": "Cecil!?",
+          "fr": "Cecil ?!"
+        },
+        {
+          "id": 35,
+          "en": "My brother, Cecil, is the same as you.",
+          "fr": "Mon frère Cecil est exactement comme toi."
+        },
+        {
+          "id": 36,
+          "en": "When we are first called here, \nwe do not even remember those closest to us.",
+          "fr": "Quand nous sommes arrivés ici pour la première fois,\nnous ne nous souvenions même pas de nos proches."
+        },
+        {
+          "id": 37,
+          "en": "Kain, are you all right!?",
+          "fr": "Kain, tu vas bien ?!"
+        },
+        {
+          "id": 38,
+          "en": "See for yourself. \nThe truth is there if you seek it.",
+          "fr": "Vois par toi-même. La vérité est à\nportée de main si tu la cherches."
+        },
+        {
+          "id": 39,
+          "en": "Missed... \nKain! Are you hurt?",
+          "fr": "Raté...\nKain ! Es-tu blessé ?"
+        },
+        {
+          "id": 40,
+          "en": "No... I'm fine.",
+          "fr": "Non... Je vais bien."
+        },
+        {
+          "id": 41,
+          "en": "Good.",
+          "fr": "Ouf."
+        },
+        {
+          "id": 42,
+          "en": "We should go. \nIt's best we all stay together.",
+          "fr": "Nous devrions y aller.\nIl vaut mieux que nous restions groupés."
+        },
+        {
+          "id": 43,
+          "en": "Cecil... Have you―",
+          "fr": "Cecil... As-tu... ?"
+        },
+        {
+          "id": 44,
+          "en": "Your memory. \nIt still hasn't returned, has it?",
+          "fr": "Ta mémoire.\nTu ne l'as toujours pas recouvrée, n'est-ce pas ?"
+        },
+        {
+          "id": 45,
+          "en": "No.",
+          "fr": "Non."
+        },
+        {
+          "id": 46,
+          "en": "But I have begun remembering you...\nbit by bit, the more we fight.",
+          "fr": "Mais je commence à me souvenir de toi...\nPetit à petit, à mesure que nous combattons."
+        },
+        {
+          "id": 47,
+          "en": "It's the same for you, right? The more you fight, \nthe more the pieces fit themselves together?",
+          "fr": "C'est la même chose pour toi, non ? Plus tu combats,\nplus les pièces du puzzle se mettent en place ?"
+        },
+        {
+          "id": 48,
+          "en": "Don't worry. As long as we keep fighting, our memories \nwill come back eventually. We'll be all right.",
+          "fr": "Ne t'inquiète pas ! Si nous continuons à nous battre,\nnos souvenirs finiront par revenir. Ça va aller."
+        },
+        {
+          "id": 56,
+          "en": "Kain! But...why―?",
+          "fr": "Kain ! Mais... Pourquoi ?"
+        },
+        {
+          "id": 57,
+          "en": "Firion... Forgive me.",
+          "fr": "Firion... Pardonne-moi !"
+        },
+        {
+          "id": 58,
+          "en": "Our hope must live on, for the next battle.",
+          "fr": "Notre espoir doit vivre, pour le prochain combat."
+        },
+        {
+          "id": 59,
+          "en": "You fell your friends, and yet you refuse \nto sell yourself to their enemies.",
+          "fr": "Tu as trahi tes amis et pourtant, tu\nrefuses de te vendre à leurs ennemis."
+        },
+        {
+          "id": 60,
+          "en": "You again.",
+          "fr": "Encore toi."
+        },
+        {
+          "id": 61,
+          "en": "Tell me now... \nWhere do you mean to take that warrior?",
+          "fr": "Alors, dis-moi...\nOù comptes-tu emmener ce guerrier ?"
+        },
+        {
+          "id": 62,
+          "en": "What is it to you?",
+          "fr": "Qu'est-ce que ça peut te faire ?"
+        },
+        {
+          "id": 63,
+          "en": "I've no intention of revealing my allies' location.",
+          "fr": "Je n'ai nullement l'intention de\nrévéler où se trouvent mes alliés."
+        },
+        {
+          "id": 64,
+          "en": "Impressive. You fight well.",
+          "fr": "Impressionnant. Tu sais te battre."
+        },
+        {
+          "id": 65,
+          "en": "To leave the friend behind,",
+          "fr": "Laisser un ami derrière soi..."
+        },
+        {
+          "id": 66,
+          "en": "I had other plans.",
+          "fr": "J'avais d'autres projets."
+        },
+        {
+          "id": 67,
+          "en": "So you choose to fight. \nYou will not endure for long.",
+          "fr": "Alors, tu choisis de te battre.\nTu ne subiras pas ça trop longtemps."
+        },
+        {
+          "id": 68,
+          "en": "Then again, perhaps you will find some \npeace when you are gone for good and all.",
+          "fr": "Et puis, peut-être trouveras-tu un peu de\npaix, une fois que tu seras parti pour de bon."
+        },
+        {
+          "id": 69,
+          "en": "It is far too late for you to win.",
+          "fr": "Il est beaucoup trop tard pour que\ntu puisses gagner."
+        },
+        {
+          "id": 70,
+          "en": "Do you take me for a fool?",
+          "fr": "Tu me prends pour un idiot ?"
+        },
+        {
+          "id": 71,
+          "en": "Abominations! Can you hear me?",
+          "fr": "Monstruosités ! M'entendez-vous ?"
+        },
+        {
+          "id": 72,
+          "en": "If you are aware of the world around you, \nyou'd best rue the day you came here.",
+          "fr": "Si vous avez conscience du monde qui vous entoure,\nvous devriez regretter le jour de votre venue."
+        },
+        {
+          "id": 73,
+          "en": "I'm about to teach you pathetic mockeries",
+          "fr": "Je vais vous enseigner, pathétiques copies..."
+        },
+        {
+          "id": 74,
+          "en": "Is that truly what you seek to bring about?",
+          "fr": "Est-ce vraiment ce que tu cherches à réaliser ?"
+        },
+        {
+          "id": 76,
+          "en": "You wish to deliver the felling stroke for me?",
+          "fr": "Tu veux lui infliger le coup fatal pour moi ?"
+        },
+        {
+          "id": 77,
+          "en": "Follow me as you will. You'll learn nothing.",
+          "fr": "Suis-moi si tu veux ! Tu n'apprendras rien."
+        },
+        {
+          "id": 78,
+          "en": "I almost wish we could continue.",
+          "fr": "Je souhaiterais presque que\nnous puissions continuer."
+        },
+        {
+          "id": 79,
+          "en": "or to stay and perish with him...",
+          "fr": "ou rester et périr avec lui..."
+        },
+        {
+          "id": 80,
+          "en": "You're mistaken if you think \ndolls can defeat me.",
+          "fr": "Tu te trompes si tu crois que\ndes pantins peuvent me vaincre."
+        },
+        {
+          "id": 81,
+          "en": "I'm well aware of our position.",
+          "fr": "Je suis bien conscient de notre situation."
+        },
+        {
+          "id": 82,
+          "en": "Do you even have minds of your own?",
+          "fr": "Avez-vous même une cervelle à vous ?"
+        },
+        {
+          "id": 83,
+          "en": "the difference between you and a real man!",
+          "fr": "la différence entre un homme véritable et vous !"
+        },
+        {
+          "id": 84,
+          "en": "(Rest will have to come later.)",
+          "fr": "(Le repos, ce sera pour plus tard.)"
+        },
+        {
+          "id": 85,
+          "en": "As the fight wears on, \nour old memories return.",
+          "fr": "Alors que le combat s'éternise,\nnos vieux souvenirs refont surface."
+        },
+        {
+          "id": 86,
+          "en": "A vague clue, \nbut that much seems to be certain.",
+          "fr": "Un vague indice, mais qui\ns'avère être des plus certains."
+        },
+        {
+          "id": 87,
+          "en": "More importantly, it is the sole proof \nwe have as to this war's unending nature.",
+          "fr": "Et qui plus est, c'est l'unique preuve que nous\navons quant au caractère sempiternel de cette guerre."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "type": "arc",
+  "hash": "136F4CF8",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Where am I?",
+          "fr": "Où suis-je ?"
+        },
+        {
+          "id": 1,
+          "en": "So now...where is that mouse you caught?",
+          "fr": "Alors... Où est donc ce gibier\nque tu as attrapé ?"
+        },
+        {
+          "id": 2,
+          "en": "Hmmm? Well, now, this is odd.\nHe was here just a minute ago...",
+          "fr": "Tiens ? Voilà qui est étrange.\nIl était là, il n'y a pas une minute..."
+        },
+        {
+          "id": 3,
+          "en": "Anyway, the one I'm after is Zidane.",
+          "fr": "De toute façon, c'est Djidane\nque je cherche."
+        },
+        {
+          "id": 4,
+          "en": "I didn't even ask you to do this.\nNow you've made it harder to catch him.",
+          "fr": "Je ne t'avais rien demandé. À cause de toi,\nil est maintenant plus difficile de l'attraper."
+        },
+        {
+          "id": 5,
+          "en": "But it looked like fun!\nNo fair hogging it all!",
+          "fr": "Je n'ai pas pu résister ! Et puis, c'est \npas juste que tu t'accapares tout!"
+        },
+        {
+          "id": 6,
+          "en": "Though I suppose it would be foolish\nto let this mouse go to waste...",
+          "fr": "Cela dit, ce serait dommage\nqu'un tel gibier soit gâché..."
+        },
+        {
+          "id": 7,
+          "en": "(Huh, so that trap was supposed to be for Zidane.)",
+          "fr": "(Mmm, ainsi ce piège avait été tendu pour Djidane..."
+        },
+        {
+          "id": 8,
+          "en": "(Good thing they didn't catch him,)",
+          "fr": "Heureusement qu'ils ne l'ont pas attrapé,"
+        },
+        {
+          "id": 9,
+          "en": "(but who are they to call me a mouse!?)",
+          "fr": "mais comment osent-ils me traiter de gibier ?!)"
+        },
+        {
+          "id": 10,
+          "en": "(I wonder what those guys are talking about over there.)",
+          "fr": "(Je me demande de quoi ils parlent.)"
+        },
+        {
+          "id": 11,
+          "en": "A brilliant plan!\nAnd I know the perfect one to carry it out.",
+          "fr": "Quel plan génial ! Et je sais exactement\nà qui le confier."
+        },
+        {
+          "id": 12,
+          "en": "He uses the Void―",
+          "fr": "Quelqu'un qui utilise le Void."
+        },
+        {
+          "id": 13,
+          "en": "Might as well take a look around.\nWith any luck, I just might find my crystal!",
+          "fr": "Je vais faire un tour. Avec un peu de\nchance, je trouverai mon cristal !"
+        },
+        {
+          "id": 14,
+          "en": "Everyone's skills are gonna come in handy!",
+          "fr": "Toute aide sera la bienvenue !"
+        }
+      ]
+    }
+  ]
+}

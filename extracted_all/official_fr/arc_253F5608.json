@@ -1,0 +1,81 @@
+{
+  "type": "arc",
+  "hash": "253F5608",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Hey...",
+          "fr": "Eh..."
+        },
+        {
+          "id": 1,
+          "en": "Alright! The crystal!",
+          "fr": "Hourra ! Le cristal !"
+        },
+        {
+          "id": 2,
+          "en": "Mwa-hahahaha!\nIt seems the worm has finally slunk in.",
+          "fr": "Mouah ha ha ! On dirait que la\nvermine a enfin réussi à s'infiltrer."
+        },
+        {
+          "id": 3,
+          "en": "Exdeath!\nSorry, but I haven't got time to deal with you now.",
+          "fr": "Exdeath... ! Navré, mais je n'ai\npas de temps à te consacrer."
+        },
+        {
+          "id": 4,
+          "en": "Me and Zidane...",
+          "fr": "Djidane et moi..."
+        },
+        {
+          "id": 5,
+          "en": "we've got a race on!",
+          "fr": "... avons quelque chose sur le feu !"
+        },
+        {
+          "id": 6,
+          "en": "Hrg. Must you even slip away from conversation?",
+          "fr": "Pff. Tu fuis même les conversations ?"
+        },
+        {
+          "id": 7,
+          "en": "I'm in a hurry.\nWe can play later, okay?",
+          "fr": "Je suis pressé. On fera mumuse\nune prochaine fois !"
+        },
+        {
+          "id": 8,
+          "en": "Here's a nice souvenir...",
+          "fr": "Voici un petit souvenir..."
+        },
+        {
+          "id": 9,
+          "en": "My! You're the consummate actor.",
+          "fr": "Ma parole, tu es un acteur incomparable..."
+        },
+        {
+          "id": 10,
+          "en": "Shallow cleverness.",
+          "fr": "Ton humour laisse à désirer."
+        },
+        {
+          "id": 11,
+          "en": "You're the second one to tell me that.",
+          "fr": "Tu es la deuxième personne\nà me dire ça."
+        },
+        {
+          "id": 12,
+          "en": "At the very least, be thankful.",
+          "fr": "Tu pourrais au moins être reconnaissant."
+        },
+        {
+          "id": 13,
+          "en": "With this, we should both be on\nthe way to getting what we want.",
+          "fr": "Grâce à cela, nous devrions tous les\ndeux obtenir ce que nous voulons."
+        }
+      ]
+    }
+  ]
+}

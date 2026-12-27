@@ -1,0 +1,402 @@
+[
+  {
+    "id": "U0241",
+    "en": "Sealed in the World of Darkness,\nthis component houses an evil\nspirit.",
+    "fr": "Scellé dans le Monde des Ténèbres,\nce composant renferme un esprit\nmaléfique."
+  },
+  {
+    "id": "U0242",
+    "en": "This celestial component can be\nscraped from the Lunar\nSubterrane.",
+    "fr": "Ce composant céleste s'extrait\ndes profondeurs du Souterrain\nlunaire."
+  },
+  {
+    "id": "U0243",
+    "en": "This fragmented component once\nfloated in The Rift.",
+    "fr": "Ce composant fragmenté dérivait\njadis dans la Faille."
+  },
+  {
+    "id": "U0244",
+    "en": "A scrap-like component once\nkept in Kefka's Tower.",
+    "fr": "Un débris conservé autrefois\ndans la Tour de Kefka."
+  },
+  {
+    "id": "U0245",
+    "en": "A spherical component said\nto be at the Planet's Core.",
+    "fr": "Un composant sphérique qui se\ntrouverait au Cœur de la Planète."
+  },
+  {
+    "id": "U0246",
+    "en": "A crooked component found\nin Ultimecia's Castle.",
+    "fr": "Un composant tordu trouvé dans\nle Château d'Ultimecia."
+  },
+  {
+    "id": "U0247",
+    "en": "Starstuff that appears in the\nCrystal World.",
+    "fr": "Poussière d'étoile apparaissant\ndans le Monde de Cristal."
+  },
+  {
+    "id": "U0248",
+    "en": "A shimmering component\nthat forms at Dream's End.",
+    "fr": "Un composant chatoyant qui se\nforme au Bout du Rêve."
+  },
+  {
+    "id": "U0249",
+    "en": "The first component, found\nat the Edge of Madness.",
+    "fr": "Le premier composant, trouvé aux\nConfins de la Folie."
+  },
+  {
+    "id": "U0250",
+    "en": "A broken component that\nlands in the Empyreal\nParadox.",
+    "fr": "Un composant brisé qui échoue\ndans le Paradoxe empyréen."
+  },
+  {
+    "id": "U0251",
+    "en": "A sword-shaped component\nfloating within Sky Fortress\nBahamut.",
+    "fr": "Un composant en forme d'épée\nflottant dans la Forteresse\nvolante Bahamut."
+  },
+  {
+    "id": "U0252",
+    "en": "A life-giving component that\ncan be harvested in Orphan's\nCradle.",
+    "fr": "Un composant vivifiant récolté\ndans le Berceau d'Orphan."
+  },
+  {
+    "id": "U0253",
+    "en": "A hollow component that drifts\nthrough the top floor of\nPandaemonium.",
+    "fr": "Un composant creux dérivant au\nsommet de Pandaemonium."
+  },
+  {
+    "id": "U0254",
+    "en": "This ominous component can be\nscraped from the Crystal Tower.",
+    "fr": "Ce composant sinistre s'extrait\nde la Tour de Cristal."
+  },
+  {
+    "id": "U0255",
+    "en": "A component of lingering\naffection drifting in the\nPhantom Train.",
+    "fr": "Un composant empreint de tendresse\nerrant dans le Train Fantôme."
+  },
+  {
+    "id": "U0256",
+    "en": "This silver component forms\nat M.S. Prima Vista.",
+    "fr": "Ce composant argenté se forme\nà bord du Prima Vista."
+  },
+  {
+    "id": "U0257",
+    "en": "Looks like some kind of recipe.\nBetter take it to a shop!",
+    "fr": "On dirait une sorte de recette.\nMieux vaut l'apporter en boutique !"
+  },
+  {
+    "id": "U0258",
+    "en": "The extracted eye of the\nfirst high-speed weapon.",
+    "fr": "L'œil extrait de la toute\npremière arme à haute vitesse."
+  },
+  {
+    "id": "U0259",
+    "en": "A portal created by an\nancient civilization to\nteleport adventurers.",
+    "fr": "Un portail créé par une ancienne\ncivilisation pour téléporter\nles aventuriers."
+  },
+  {
+    "id": "U0260",
+    "en": "A wild rose found along paths.\nSomeone must be caring for it...",
+    "fr": "Une rose sauvage poussant au bord\ndes sentiers. Quelqu'un doit en\nprendre soin..."
+  },
+  {
+    "id": "U0261",
+    "en": "An infertile egg...",
+    "fr": "Un œuf stérile..."
+  },
+  {
+    "id": "U0262",
+    "en": "All who hear this song awaken.",
+    "fr": "Quiconque entend ce chant s'éveille."
+  },
+  {
+    "id": "U0263",
+    "en": "A small snack great for\npleasing an empty stomach.",
+    "fr": "Un petit en-cas idéal pour\ncalmer un estomac vide."
+  },
+  {
+    "id": "U0264",
+    "en": "An antique ring that caused a\ntragedy and sought by all who\ngaze upon it.",
+    "fr": "Un anneau ancien source d'une\ntragédie, convoité par tous ceux\nqui posent les yeux dessus."
+  },
+  {
+    "id": "U0265",
+    "en": "Used to reach people far away,\nit causes one's voice to dim\nwhen eaten.",
+    "fr": "Permet de joindre des proches au\nloin, mais éteint la voix si on\nle mange."
+  },
+  {
+    "id": "U0266",
+    "en": "Proof of slaying a dragon god,\nfound within a chest...",
+    "fr": "Preuve de la défaite d'un dieu\ndragon, trouvée dans un coffre..."
+  },
+  {
+    "id": "U0267",
+    "en": "Proof of defeating a\nwandering ancient weapon.",
+    "fr": "Preuve de la défaite d'une arme\nancienne errante."
+  },
+  {
+    "id": "U0268",
+    "en": "A quick critter,\ndifficult to catch.",
+    "fr": "Une petite créature vive et\ndifficile à attraper."
+  },
+  {
+    "id": "U0269",
+    "en": "The bell of a cat who had\nbeen surrounded by seafood.",
+    "fr": "Le grelot d'un chat jadis entouré\nde fruits de mer."
+  },
+  {
+    "id": "U0270",
+    "en": "Got it down to 53 seconds...",
+    "fr": "Descendu jusqu'à 53 secondes..."
+  },
+  {
+    "id": "U0271",
+    "en": "Please show your ID.",
+    "fr": "Veuillez présenter votre pièce\nd'identité."
+  },
+  {
+    "id": "U0272",
+    "en": "The first issue of a\nlegendary magazine,\nnow out of print.",
+    "fr": "Le premier numéro d'un magazine\nlégendaire, désormais épuisé."
+  },
+  {
+    "id": "U0273",
+    "en": "No way I'd ever carry\nthat thing around.",
+    "fr": "Jamais je ne me promènerais\navec un truc pareil."
+  },
+  {
+    "id": "U0274",
+    "en": "A map detailing the riches\nof a man who conquered all.",
+    "fr": "Une carte détaillant les richesses\nd'un homme qui a tout conquis."
+  },
+  {
+    "id": "U0275",
+    "en": "It is written:\n\"Don't read this till you beat\nthe game.\"",
+    "fr": "Il est écrit :\n« Ne lis pas ceci avant d'avoir\nterminé le jeu. »"
+  },
+  {
+    "id": "U0276",
+    "en": "Not a crystal...",
+    "fr": "Ce n'est pas un cristal..."
+  },
+  {
+    "id": "U0277",
+    "en": "\"Updyehat Dusa uv Ytjahdina\"\nis written in ominous letters.",
+    "fr": "« Updyehat Dusa uv Ytjahdina »\nest inscrit en lettres sinistres."
+  },
+  {
+    "id": "U0278",
+    "en": "A material necessary to\nmake airships soar.",
+    "fr": "Un matériau indispensable pour\nfaire voler les aéronefs."
+  },
+  {
+    "id": "U0279",
+    "en": "A gem sent by the Dynast-King.",
+    "fr": "Une gemme envoyée par le\nRoi-Dynaste."
+  },
+  {
+    "id": "U0280",
+    "en": "Just a pebble.\nDon't throw this at people\nor tuck it in a snowball!",
+    "fr": "Juste un caillou.\nNe le lancez pas sur les gens et\nne le cachez pas dans une boule\nde neige !"
+  },
+  {
+    "id": "U0281",
+    "en": "Very heavy, as if filled with the\nweight of someone's memories.\n<TAG:1000010181ff><TAG:11005a00>Trade: accessories<TAG:11006400>\u001b",
+    "fr": "Très lourd, comme chargé du poids\ndes souvenirs de quelqu'un.\n<TAG:1000010181ff><TAG:11005a00>Échange : accessoires<TAG:11006400>\u001b"
+  },
+  {
+    "id": "U0282",
+    "en": "Just a look causes excitement.\n<TAG:1000010181ff><TAG:11005a00>Trade: accessories<TAG:11006400>\u001b",
+    "fr": "Un simple regard suffit à susciter\nl'excitation.\n<TAG:1000010181ff><TAG:11005a00>Échange : accessoires<TAG:11006400>\u001b"
+  },
+  {
+    "id": "U0283",
+    "en": "Different every time it is read.\n<TAG:1000010181ff><TAG:11005a00>Trade: accessories<TAG:11006400>\u001b",
+    "fr": "Différent à chaque lecture.\n<TAG:1000010181ff><TAG:11005a00>Échange : accessoires<TAG:11006400>\u001b"
+  },
+  {
+    "id": "U0284",
+    "en": "Something left by a river bank.\n<TAG:1000010181ff><TAG:11005a00>Trade: accessories<TAG:11006400>\u001b",
+    "fr": "Quelque chose abandonné au bord\nd'une rivière.\n<TAG:1000010181ff><TAG:11005a00>Échange : accessoires<TAG:11006400>\u001b"
+  },
+  {
+    "id": "U0285",
+    "en": "Its pages are completely blank.\n<TAG:1000010181ff><TAG:11005a00>Trade: accessories<TAG:11006400>\u001b",
+    "fr": "Ses pages sont entièrement vierges.\n<TAG:1000010181ff><TAG:11005a00>Échange : accessoires<TAG:11006400>\u001b"
+  },
+  {
+    "id": "U0286",
+    "en": "Read this and be moved to the\npoint of being speechless.\n<TAG:1000010181ff><TAG:11005a00>Trade: accessories<TAG:11006400>\u001b",
+    "fr": "Lisez ceci et soyez ému au point\nd'en perdre la parole.\n<TAG:1000010181ff><TAG:11005a00>Échange : accessoires<TAG:11006400>\u001b"
+  },
+  {
+    "id": "U0287",
+    "en": "Trivia that may be useful in the\nfuture is written here.\n<TAG:1000010181ff><TAG:11005a00>Trade: accessories<TAG:11006400>\u001b",
+    "fr": "Des anecdotes qui pourraient être\nutiles à l'avenir y sont écrites.\n<TAG:1000010181ff><TAG:11005a00>Échange : accessoires<TAG:11006400>\u001b"
+  },
+  {
+    "id": "U0288",
+    "en": "Diary of a legendary adventurer\nand all his travels.",
+    "fr": "Journal d'un aventurier légendaire\nrelatant tous ses voyages."
+  },
+  {
+    "id": "U0289",
+    "en": "It seems to have been\nneglected for some time.",
+    "fr": "Il semble avoir été négligé\ndepuis un certain temps."
+  },
+  {
+    "id": "U0290",
+    "en": "A material with pristine luster.",
+    "fr": "Un matériau à l'éclat immaculé."
+  },
+  {
+    "id": "U0291",
+    "en": "A semi-hard ore.",
+    "fr": "Un minerai semi-dur."
+  },
+  {
+    "id": "U0292",
+    "en": "A hard but malleable material\nloved by moogles.",
+    "fr": "Un matériau dur mais malléable\ntrès apprécié des mogs."
+  },
+  {
+    "id": "U0293",
+    "en": "Surprisingly hot material\nonce used to heat pots.",
+    "fr": "Matériau étonnamment chaud jadis\nutilisé pour chauffer les marmites."
+  },
+  {
+    "id": "U0294",
+    "en": "An ore found on the sacred\nmountain. Cannot be\ndestroyed by human hands.",
+    "fr": "Un minerai trouvé sur la montagne\nsacrée. Indestructible de main\nd'homme."
+  },
+  {
+    "id": "U0295",
+    "en": "Glimmers with an eerie black\nsheen.",
+    "fr": "Brille d'un inquiétant reflet noir."
+  },
+  {
+    "id": "U0296",
+    "en": "An ingot of smelted brass.",
+    "fr": "Un lingot de laiton fondu."
+  },
+  {
+    "id": "U0297",
+    "en": "An amassment of magic.",
+    "fr": "Un concentré de magie."
+  },
+  {
+    "id": "U0298",
+    "en": "Material found in any desert.",
+    "fr": "Matériau présent dans tous les\ndéserts."
+  },
+  {
+    "id": "U0299",
+    "en": "Contains some pebbles.",
+    "fr": "Contient quelques cailloux."
+  },
+  {
+    "id": "U0300",
+    "en": "How pitiful to be transformed\ninto a pebble...",
+    "fr": "Quel triste sort d'être changé\nen simple caillou..."
+  },
+  {
+    "id": "U0301",
+    "en": "The powdered remains of a\npetrified gargoyle.",
+    "fr": "Les restes réduits en poudre\nd'une gargouille pétrifiée."
+  },
+  {
+    "id": "U0302",
+    "en": "The soul remains in the stone.\nIt slightly moves at night.",
+    "fr": "L'âme demeure dans la pierre.\nElle bouge légèrement la nuit."
+  },
+  {
+    "id": "U0303",
+    "en": "Scraped while the monster\nwas sleeping peacefully.",
+    "fr": "Prélevé pendant que le monstre\ndormait paisiblement."
+  },
+  {
+    "id": "U0304",
+    "en": "Do not stare at this directly.",
+    "fr": "Ne fixez pas ceci directement."
+  },
+  {
+    "id": "U0305",
+    "en": "Get too close and you'll get\ndizzy.",
+    "fr": "Approchez trop près et vous aurez\nle vertige."
+  },
+  {
+    "id": "U0306",
+    "en": "Pulled with a string while\nit was wobbling.",
+    "fr": "Arrachée avec une ficelle alors\nqu'elle branlait."
+  },
+  {
+    "id": "U0307",
+    "en": "Its adult teeth never regrow...",
+    "fr": "Ses dents définitives ne\nrepoussent jamais..."
+  },
+  {
+    "id": "U0308",
+    "en": "Careful handling this, it's been\ncoated with poison.",
+    "fr": "À manipuler avec précaution,\nc'est enduit de poison."
+  },
+  {
+    "id": "U0309",
+    "en": "A sharp claw.",
+    "fr": "Une griffe acérée."
+  },
+  {
+    "id": "U0310",
+    "en": "It's actually made of stone...",
+    "fr": "C'est en fait constitué de pierre..."
+  },
+  {
+    "id": "U0311",
+    "en": "The heads are common,\nbut its fangs are rare.",
+    "fr": "Les têtes sont courantes, mais\nses crocs sont rares."
+  },
+  {
+    "id": "U0312",
+    "en": "A large horn holding many\npowers.",
+    "fr": "Une grande corne renfermant\nde nombreux pouvoirs."
+  },
+  {
+    "id": "U0313",
+    "en": "It takes years to\nbe replaced...",
+    "fr": "Il faut des années avant qu'elle\nne repousse..."
+  },
+  {
+    "id": "U0314",
+    "en": "It's small enough\nto fit in a chest.",
+    "fr": "Assez petit pour tenir dans\nun coffre."
+  },
+  {
+    "id": "U0315",
+    "en": "That's cruel of you to\nmash that...",
+    "fr": "C'est cruel de l'avoir écrasé\nainsi..."
+  },
+  {
+    "id": "U0316",
+    "en": "It's not a matter of\nbeing mature or not.",
+    "fr": "Ce n'est pas une question de\nmaturité."
+  },
+  {
+    "id": "U0317",
+    "en": "A bone, nothing more.",
+    "fr": "Un os, rien de plus."
+  },
+  {
+    "id": "U0318",
+    "en": "Definitely just a bone.",
+    "fr": "Vraiment juste un simple os."
+  },
+  {
+    "id": "U0319",
+    "en": "It has a strange bend in it.",
+    "fr": "Il présente une étrange courbure."
+  },
+  {
+    "id": "U0320",
+    "en": "A spore of foul stench\nis stuck onto it.",
+    "fr": "Une spore nauséabonde y est\ncollée."
+  }
+]

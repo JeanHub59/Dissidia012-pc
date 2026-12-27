@@ -1,0 +1,402 @@
+[
+  {
+    "id": "S05900",
+    "fr": "　★Équipement\n　　　Armes : presque toutes sauf instruments\n　　　Armures : armes de parade, boucliers, bracelets,\n　　　　　　　　chapeaux, heaumes, bandeaux, habits,\n　　　　　　　　armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : puissantes au changement d'arme\n　　　PV : peu nombreuses mais maniables"
+  },
+  {
+    "id": "S05901",
+    "fr": "<U+0010>膁<U+FF01>◆Gabranth<U+001B>\n　★Profil\n　　　Une fois en Mode EX, rien ne l'arrête !\n　　　Bon courage pour remplir sa jauge EX ! Il a\n　　　désormais un coup Bravoure aérien à distance.\n\n　　　Il porte l'armure du coup monté contre Basch.\n　　　Ça... ravive trop de mauvais souvenirs..."
+  },
+  {
+    "id": "S05902",
+    "fr": "　★Équipement\n　　　Armes : épées, dagues, épées lourdes, haches,\n　　　　　　　fusils\n　　　Armures : boucliers, gantelets, pavois,\n　　　　　　　　heaumes, armures légères/lourdes\n\n　★Attaques\n　　　Bravoure : connaît presque tout dès le début\n　　　PV : connaît presque tout dès le début"
+  },
+  {
+    "id": "S05903",
+    "fr": "<U+0010>膁<U+FF01>◆Lightning<U+001B>\n　★Profil\n　　　Une guerrière équilibrée qui change de rôle\n　　　(quoi que ça veuille dire) selon la distance\n　　　qui la sépare de l'ennemi...\n\n　　　J'aurais l'air plus mature si je changeais\n　　　de nom moi aussi ?"
+  },
+  {
+    "id": "S05904",
+    "fr": "　★Équipement\n　　　Armes : épées, dagues, épées lourdes, katanas,\n　　　　　　　fusils\n　　　Armures : armes de parade, boucliers, bracelets,\n　　　　　　　　gantelets, chapeaux, heaumes, bandeaux,\n　　　　　　　　rubans, habits, armures légères,\n　　　　　　　　plastrons"
+  },
+  {
+    "id": "S05905",
+    "fr": "<U+0010>膁<U+FF01>◆Gilgamesh<U+001B>\n　★Profil\n　　　Impossible de prévoir l'arme que ce hurluberlu\n　　　va sortir ; il faut de la chance pour qu'il\n　　　soit efficace...\n\n　　　Impossible de le détester avec ses maladresses."
+  },
+  {
+    "id": "S05906",
+    "fr": "　★Équipement\n　　　Armes : épées, dagues, épées lourdes, katanas,\n　　　　　　　lances, haches, armes de jet\n　　　Armures : armes de parade, boucliers, gantelets,\n　　　　　　　　pavois, heaumes, armures légères,\n　　　　　　　　armures lourdes, plastrons"
+  },
+  {
+    "id": "S05907",
+    "fr": "Commençons par ces deux épées.\n\n　<U+0010>膁<U+FF01>★Excalibur<U+001B>\n　　　Épée à lame orange ornée d'un soleil sur la\n　　　garde. Double les dégâts infligés.\n\n　<U+0010>膁<U+FF01>★Excalipoor<U+001B>\n　　　Version bleue d'Excalibur, mais c'est un faux !\n　　　N'inflige que 1 dégât."
+  },
+  {
+    "id": "S05908",
+    "fr": "Les armes suivantes facilitent grandement l'attaque.\n\n　<U+0010>膁<U+FF01>★Naginata<U+001B>\n　　　Lance à longue hampe offrant la plus grande\n　　　portée de tout son arsenal.\n\n　<U+0010>膁<U+FF01>★Masamune<U+001B>\n　　　Sabre japonais à lame courbée.\n　　　Fait apparaître beaucoup de Force EX."
+  },
+  {
+    "id": "S05909",
+    "fr": "Ces armes offrent d'excellents effets bonus !\n\n　<U+0010>膁<U+FF01>★Lame Genji<U+001B>\n　　　Épée d'argent à lame épaisse qui vide la\n　　　jauge EX de l'adversaire."
+  },
+  {
+    "id": "S05910",
+    "fr": "Et enfin, ses deux dernières armes !\n\n　<U+0010>膁<U+FF01>★Hache d'armes<U+001B>\n　　　Petite mais lourde hache à une main.\n　　　Dégâts variables, mais énormes avec de\n　　　la chance."
+  },
+  {
+    "id": "S05911",
+    "fr": "<U+0010>膁<U+FF01>◆Chaos sauvage<U+001B>\n　★Profil\n　　　Il sait presque tout faire et frappe fort,\n　　　mais ses coups coûtent cher en PC. Le\n　　　personnaliser demande un vrai talent.\n\n　　　Incroyable ! Chaos sauvage est jouable !?\n　　　Le voir courir à quatre pattes est presque\n　　　mignon."
+  },
+  {
+    "id": "S05912",
+    "fr": "　★Équipement\n　　　Armes : épées lourdes, haches, armes de pugilat\n　　　Armures : gantelets, pavois, heaumes,\n　　　　　　　　armures lourdes\n\n　★Attaques\n　　　Bravoure : assauts féroces à toute distance\n　　　PV : attaques puissantes et variées"
+  },
+  {
+    "id": "S05913",
+    "fr": "Choisissez votre priorité, puis personnalisez\nselon vos goûts. Moi, je préfère miser sur le\nSoutien : j'aime être bien entourée !"
+  },
+  {
+    "id": "S05914",
+    "fr": "　★Attaques\n　　　Bravoure : plusieurs débloquées par maîtrise\n　　　PV : apprend des attaques dérivées de combos"
+  },
+  {
+    "id": "S05915",
+    "fr": "　★Attaques\n　　　Bravoure : apprend une variété de combos\n　　　PV : uniquement de près à mi-distance"
+  },
+  {
+    "id": "S05916",
+    "fr": "　★Attaques\n　　　Bravoure : répertoire varié et équilibré\n　　　PV : bon équilibre mi-distance et longue portée"
+  },
+  {
+    "id": "S05917",
+    "fr": "　★Attaques\n　　　Bravoure : dégâts selon l'arme tirée\n　　　PV : bon assortiment d'attaques variées\n\nOh, je dois aussi présenter les armes de ce type !"
+  },
+  {
+    "id": "S05918",
+    "fr": "　<U+0010>膁<U+FF01>★Zantetsuken<U+001B>\n　　　Sabre courbé à lame bleu profond.\n　　　Déclenche parfois Frappe Iai pour infliger\n　　　un Choc Bravoure instantané."
+  },
+  {
+    "id": "S05919",
+    "fr": "　<U+0010>膁<U+FF01>★Couteau poulet ?<U+001B>\n　　　Dague en forme de poulet qui caquette...\n　　　Plus vos PV sont bas, plus elle frappe fort !\n　　　Si ce bonus vous rappelle un autre couteau,\n　　　vous faites sûrement erreur."
+  },
+  {
+    "id": "S05920",
+    "fr": "Boutique"
+  },
+  {
+    "id": "S05921",
+    "fr": "<U+0010>膁<U+FF01>Nouvel arrivage<U+001B> en boutique !"
+  },
+  {
+    "id": "S05922",
+    "fr": "<U+0010>膁<U+FF01>Nouveaux objets<U+001B> créables par Génération !"
+  },
+  {
+    "id": "S05923",
+    "fr": "Plan de jeu réinitialisé !"
+  },
+  {
+    "id": "S05924",
+    "fr": "Vous obtenez : <U+0010>膁<U+FF01><U+0018><U+001B>."
+  },
+  {
+    "id": "S05925",
+    "fr": "Vous obtenez : <U+0010>膁<U+FF01><U+001A><U+001B>."
+  },
+  {
+    "id": "S05926",
+    "fr": "Vous obtenez <U+0010>膁<U+FF01><U+0013> PL><U+001B>"
+  },
+  {
+    "id": "S05927",
+    "fr": "Vous obtenez <U+0010>膁<U+FF01><U+0013> gils<U+001B>."
+  },
+  {
+    "id": "S05928",
+    "fr": "Le chocobo a trouvé un <U+0010>膁<U+FF01>coffre au trésor<U+001B> !"
+  },
+  {
+    "id": "S05929",
+    "fr": "<U+0010>膁<U+FF01>Nouveaux exploits<U+001B> ajoutés !"
+  },
+  {
+    "id": "S05930",
+    "fr": "Exploit réussi : <U+0010>膁<U+FF01><U+0013><U+001B> !"
+  },
+  {
+    "id": "S05931",
+    "fr": "Icône de joueur obtenue : <U+0010>膁<U+FF01><U+0013><U+001B>"
+  },
+  {
+    "id": "S05932",
+    "fr": "<U+0010>膁<U+FF01>Nouvelle astuce de combat<U+001B> obtenue !"
+  },
+  {
+    "id": "S05933",
+    "fr": "Copier configurations"
+  },
+  {
+    "id": "S05934",
+    "fr": "Sélectionnez la configuration à copier."
+  },
+  {
+    "id": "S05935",
+    "fr": "Sélectionnez la configuration de destination."
+  },
+  {
+    "id": "S05936",
+    "fr": "<U+0013> copié vers <U+0013>."
+  },
+  {
+    "id": "S05937",
+    "fr": "Plan de jeu"
+  },
+  {
+    "id": "S05938",
+    "fr": "Acheter"
+  },
+  {
+    "id": "S05939",
+    "fr": "Vendre"
+  },
+  {
+    "id": "S05940",
+    "fr": "Possédés"
+  },
+  {
+    "id": "S05941",
+    "fr": "Cet équipement est actuellement porté.\nLe vendre quand même ?"
+  },
+  {
+    "id": "S05942",
+    "fr": "Cet accessoire est actuellement porté.\nLe vendre quand même ?"
+  },
+  {
+    "id": "S05943",
+    "fr": "Cet objet affecte vos PC et ne peut être vendu.\nAjustez vos compétences."
+  },
+  {
+    "id": "S05944",
+    "fr": "Voulez-vous l'équiper maintenant ?"
+  },
+  {
+    "id": "S05945",
+    "fr": "Équipement mis en place."
+  },
+  {
+    "id": "S05946",
+    "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger catégorie"
+  },
+  {
+    "id": "S05947",
+    "fr": "Vous pouvez obtenir ces objets par échange."
+  },
+  {
+    "id": "S05948",
+    "fr": "Accepter cet échange ?"
+  },
+  {
+    "id": "S05949",
+    "fr": "Cet équipement est actuellement porté.\nL'échanger quand même ?"
+  },
+  {
+    "id": "S05950",
+    "fr": "GILS <U+0013>"
+  },
+  {
+    "id": "S05951",
+    "fr": "Emplacement d'accessoire gagné !"
+  },
+  {
+    "id": "S05952",
+    "fr": "Compétence apprise : <U+0019> !"
+  },
+  {
+    "id": "S05953",
+    "fr": "<U+0010>?<U+FF01>Niveau augment? de <U+0013> ! (<U+0013>?<U+0013>)"
+  },
+  {
+    "id": "S05954",
+    "fr": "Compétence apprise : <U+0010>脁<U+FF81><U+0019><U+001B> !"
+  },
+  {
+    "id": "S05955",
+    "fr": "Emplacements pleins.\nChoisissez une compétence à remplacer."
+  },
+  {
+    "id": "S05956",
+    "fr": "Nouvel <U+0010>膁<U+FF01>objet limité<U+001B> en boutique !"
+  },
+  {
+    "id": "S05957",
+    "fr": "Mes règles"
+  },
+  {
+    "id": "S05958",
+    "fr": "Règles prédéfinies"
+  },
+  {
+    "id": "S05959",
+    "fr": "Dernière mise à jour : <U+0013>"
+  },
+  {
+    "id": "S05960",
+    "fr": "Modifier"
+  },
+  {
+    "id": "S05961",
+    "fr": "Affecter aux combats"
+  },
+  {
+    "id": "S05962",
+    "fr": "Rétablir les réglages par défaut ?"
+  },
+  {
+    "id": "S05963",
+    "fr": "Supprimer cette règle ?"
+  },
+  {
+    "id": "S05964",
+    "fr": "Désactiver cette catégorie"
+  },
+  {
+    "id": "S05965",
+    "fr": "<U+001E>、Défaut (Tout)"
+  },
+  {
+    "id": "S05966",
+    "fr": "Bonus du calendrier"
+  },
+  {
+    "id": "S05967",
+    "fr": "Aucune règle"
+  },
+  {
+    "id": "S05968",
+    "fr": "Sans nom"
+  },
+  {
+    "id": "S05969",
+    "fr": "Désactiver tous les bonus calendrier"
+  },
+  {
+    "id": "S05970",
+    "fr": "Désactiver tous les artéfacts"
+  },
+  {
+    "id": "S05971",
+    "fr": "<U+001E>、Rétablir par défaut"
+  },
+  {
+    "id": "S05972",
+    "fr": "Désactiver toutes les entrées de cette catégorie ?"
+  },
+  {
+    "id": "S05973",
+    "fr": "Activer toutes les entrées de cette catégorie ?"
+  },
+  {
+    "id": "S05974",
+    "fr": "<U+001E>、Tout désactiver"
+  },
+  {
+    "id": "S05975",
+    "fr": "<U+001E>、Tout activer"
+  },
+  {
+    "id": "S05976",
+    "fr": "Retirer du mode sans fil"
+  },
+  {
+    "id": "S05977",
+    "fr": "Emplacement bonus"
+  },
+  {
+    "id": "S05978",
+    "fr": "Gain de niveau"
+  },
+  {
+    "id": "S05979",
+    "fr": "<U+001E> Port des machines"
+  },
+  {
+    "id": "S05980",
+    "fr": "<U+001E> Tenue de danseuse"
+  },
+  {
+    "id": "S05981",
+    "fr": "<U+001E> Bonus Mode RPG"
+  },
+  {
+    "id": "S05982",
+    "fr": "<U+001E> Tenue de peltaste"
+  },
+  {
+    "id": "S05983",
+    "fr": "<U+001E> Tenue d'hoplite"
+  },
+  {
+    "id": "S05984",
+    "fr": "<U+001E> Tenue de mage"
+  },
+  {
+    "id": "S05985",
+    "fr": "<U+001E> Tenue de rôdeur"
+  },
+  {
+    "id": "S05986",
+    "fr": "<U+001E> Tenue de chevalier"
+  },
+  {
+    "id": "S05987",
+    "fr": "<U+001E> Tenue de voleur"
+  },
+  {
+    "id": "S05988",
+    "fr": "<U+001E> Tenue de fantassin"
+  },
+  {
+    "id": "S05989",
+    "fr": "<U+001E> Tenue de barde"
+  },
+  {
+    "id": "S05990",
+    "fr": "<U+001E> Tenue de cavalier"
+  },
+  {
+    "id": "S05991",
+    "fr": "<U+001E> Tenue d'évocateur"
+  },
+  {
+    "id": "S05992",
+    "fr": "Ajoute 1 emplacement d'accessoire"
+  },
+  {
+    "id": "S05993",
+    "fr": "Ajoute 1 niveau"
+  },
+  {
+    "id": "S05994",
+    "fr": "Impossible d'en apprendre davantage !"
+  },
+  {
+    "id": "S05995",
+    "fr": "Impossible d'ajouter d'autres emplacements !"
+  },
+  {
+    "id": "S05996",
+    "fr": "Impossible d'acheter d'autres niveaux !"
+  },
+  {
+    "id": "S05997",
+    "fr": "<U+001E> Renforce le Mode RPG"
+  },
+  {
+    "id": "S05998",
+    "fr": "<U+001E> Permet de porter les tenues de danseuse"
+  },
+  {
+    "id": "S05999",
+    "fr": "<U+001E> Permet d'utiliser les machines"
+  }
+]

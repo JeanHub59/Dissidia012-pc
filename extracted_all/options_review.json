@@ -1,0 +1,857 @@
+[
+  {
+    "idx": 0,
+    "en": "None",
+    "fr": "Aucun"
+  },
+  {
+    "idx": 1,
+    "en": "<U+001E>☁<U+001E>✁Default",
+    "fr": "<U+001E>☁<U+001E>✁Défaut"
+  },
+  {
+    "idx": 3,
+    "en": "<U+001E>老Close",
+    "fr": "<U+001E>老Fermer"
+  },
+  {
+    "idx": 4,
+    "en": "<U+001E>老Next",
+    "fr": "<U+001E>老Suivant"
+  },
+  {
+    "idx": 5,
+    "en": "<U+001E>脁Back",
+    "fr": "<U+001E>脁Retour"
+  },
+  {
+    "idx": 6,
+    "en": "Return all settings to their defaults?",
+    "fr": "Rétablir tous les paramètres par défaut ?"
+  },
+  {
+    "idx": 7,
+    "en": "Battle Tutorials",
+    "fr": "Didacticiels de combat"
+  },
+  {
+    "idx": 8,
+    "en": "1: Bravery Attacks and HP Attacks",
+    "fr": "1 : Attaques de Bravoure et attaques PV"
+  },
+  {
+    "idx": 9,
+    "en": "3: Bravery Assist Attack",
+    "fr": "3 : Attaque de Soutien de Bravoure"
+  },
+  {
+    "idx": 10,
+    "en": "28: Basics of RPG Mode Battles",
+    "fr": "28 : Bases des combats en mode RPG"
+  },
+  {
+    "idx": 11,
+    "en": "23: Assist Change Types",
+    "fr": "23 : Types de changement de Soutien"
+  },
+  {
+    "idx": 12,
+    "en": "6: The Ability \"Free Air Dash\"",
+    "fr": "6 : La compétence « Ruée aérienne libre »"
+  },
+  {
+    "idx": 13,
+    "en": "2: EX Mode and EX Burst",
+    "fr": "2 : Mode EX et Fureur EX"
+  },
+  {
+    "idx": 14,
+    "en": "4: HP Assist Attack",
+    "fr": "4 : Attaque de Soutien PV"
+  },
+  {
+    "idx": 15,
+    "en": "30: RPG Mode Battles: Defending",
+    "fr": "30 : Combats en mode RPG : Défense"
+  },
+  {
+    "idx": 16,
+    "en": "29: RPG Mode Battles: Moving & EX",
+    "fr": "29 : Combats en mode RPG : Déplacement et EX"
+  },
+  {
+    "idx": 17,
+    "en": "10: Using Bravery Attacks",
+    "fr": "10 : Utiliser les attaques de Bravoure"
+  },
+  {
+    "idx": 18,
+    "en": "7: Evasion",
+    "fr": "7 : Esquive"
+  },
+  {
+    "idx": 19,
+    "en": "11: Wall Rush Damage",
+    "fr": "11 : Dégâts de ruée murale"
+  },
+  {
+    "idx": 20,
+    "en": "9: Gaining <U+001E>℁EXP",
+    "fr": "9 : Gagner de l'<U+001E>℁EXP"
+  },
+  {
+    "idx": 21,
+    "en": "13: The Joy of EX",
+    "fr": "13 : Les joies du Mode EX"
+  },
+  {
+    "idx": 22,
+    "en": "5: Quickmove",
+    "fr": "5 : Esquive éclair"
+  },
+  {
+    "idx": 24,
+    "en": "12: Switching Lock-On Targets",
+    "fr": "12 : Changer de cible verrouillée"
+  },
+  {
+    "idx": 25,
+    "en": "16: Chase Sequences",
+    "fr": "16 : Séquences de poursuite"
+  },
+  {
+    "idx": 26,
+    "en": "31: Stage Bravery",
+    "fr": "31 : Bravoure de l'arène"
+  },
+  {
+    "idx": 27,
+    "en": "27: Battle Information",
+    "fr": "27 : Informations de combat"
+  },
+  {
+    "idx": 28,
+    "en": "14: How Bravery Affects HP Attacks",
+    "fr": "14 : Influence de la Bravoure sur les attaques PV"
+  },
+  {
+    "idx": 29,
+    "en": "8: Blocking",
+    "fr": "8 : Garde"
+  },
+  {
+    "idx": 30,
+    "en": "19: Defending Against EX Bursts",
+    "fr": "19 : Se défendre contre une Fureur EX"
+  },
+  {
+    "idx": 31,
+    "en": "20: Assist Charge and Assist Lock",
+    "fr": "20 : Charge de Soutien et Verrou de Soutien"
+  },
+  {
+    "idx": 32,
+    "en": "15: Booster Accessories",
+    "fr": "15 : Accessoires amplificateurs"
+  },
+  {
+    "idx": 33,
+    "en": "21: Combo with Assist Attacks",
+    "fr": "21 : Enchaîner avec une attaque de Soutien"
+  },
+  {
+    "idx": 34,
+    "en": "18: EX Revenge",
+    "fr": "18 : Contre EX"
+  },
+  {
+    "idx": 35,
+    "en": "17: Bravery Attack Critical Hits",
+    "fr": "17 : Coups critiques des attaques de Bravoure"
+  },
+  {
+    "idx": 37,
+    "en": "26: EX Break & Assist Break",
+    "fr": "26 : Brise-EX et Brise-Soutien"
+  },
+  {
+    "idx": 38,
+    "en": "25: Block Break",
+    "fr": "25 : Brise-Garde"
+  },
+  {
+    "idx": 39,
+    "en": "22: Assist Change",
+    "fr": "22 : Changement de Soutien"
+  },
+  {
+    "idx": 40,
+    "en": "32: Cosmos Judgment",
+    "fr": "32 : Jugement de Cosmos"
+  },
+  {
+    "idx": 41,
+    "en": "33: Chaos Judgment",
+    "fr": "33 : Jugement de Chaos"
+  },
+  {
+    "idx": 42,
+    "en": "You may view old battle tutorials.\nSelect the tutorial you wish to see with <U+001E>⨁<U+001E>⬁.\nConfirm with <U+001E>老.",
+    "fr": "Vous pouvez revoir d'anciens didacticiels de combat.\nSélectionnez le didacticiel souhaité avec <U+001E>⨁<U+001E>⬁.\nConfirmez avec <U+001E>老."
+  },
+  {
+    "idx": 43,
+    "en": "Camera: Vertical Control",
+    "fr": "Caméra : axe vertical"
+  },
+  {
+    "idx": 44,
+    "en": "Normal",
+    "fr": "Normal"
+  },
+  {
+    "idx": 45,
+    "en": "Inverse",
+    "fr": "Inversé"
+  },
+  {
+    "idx": 46,
+    "en": "Set camera vertical axis control.\n<U+0010>脁<U+FF81>Normal:<U+001B> <U+001E>⠁ look from above <U+001E>⤁ look from below\n<U+0010>脁<U+FF81>Inverse:<U+001B> <U+001E>⤁ look from above <U+001E>⠁ look from below",
+    "fr": "Définit le contrôle de l'axe vertical de la caméra.\n<U+0010>脁<U+FF81>Normal :<U+001B> <U+001E>⠁ vue du dessus, <U+001E>⤁ vue du dessous\n<U+0010>脁<U+FF81>Inversé :<U+001B> <U+001E>⤁ vue du dessus, <U+001E>⠁ vue du dessous"
+  },
+  {
+    "idx": 47,
+    "en": "Camera: Horizontal Control",
+    "fr": "Caméra : axe horizontal"
+  },
+  {
+    "idx": 48,
+    "en": "Normal",
+    "fr": "Normal"
+  },
+  {
+    "idx": 49,
+    "en": "Inverse",
+    "fr": "Inversé"
+  },
+  {
+    "idx": 50,
+    "en": "Set camera horizontal axis control.\n<U+0010>脁<U+FF81>Normal:<U+001B> <U+001E>⨁ look leftwards <U+001E>⬁ look rightwards\n<U+0010>脁<U+FF81>Inverse:<U+001B> <U+001E>⬁ look leftwards <U+001E>⨁ look rightwards",
+    "fr": "Définit le contrôle de l'axe horizontal de la caméra.\n<U+0010>脁<U+FF81>Normal :<U+001B> <U+001E>⨁ regarder à gauche, <U+001E>⬁ à droite\n<U+0010>脁<U+FF81>Inversé :<U+001B> <U+001E>⬁ regarder à gauche, <U+001E>⨁ à droite"
+  },
+  {
+    "idx": 51,
+    "en": "Camera Auto-Follow",
+    "fr": "Suivi auto de la caméra"
+  },
+  {
+    "idx": 52,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 53,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 54,
+    "en": "Set camera to automatically follow the character.\n<U+0010>脁<U+FF81>On:<U+001B> Camera follows character\n<U+0010>脁<U+FF81>Off:<U+001B> Camera is static",
+    "fr": "Active le suivi automatique du personnage par la caméra.\n<U+0010>脁<U+FF81>Oui :<U+001B> La caméra suit le personnage\n<U+0010>脁<U+FF81>Non :<U+001B> La caméra reste fixe"
+  },
+  {
+    "idx": 55,
+    "en": "Character Control",
+    "fr": "Commandes du personnage"
+  },
+  {
+    "idx": 56,
+    "en": "Analog Stick",
+    "fr": "Stick analogique"
+  },
+  {
+    "idx": 57,
+    "en": "Directional Buttons",
+    "fr": "Touches directionnelles"
+  },
+  {
+    "idx": 58,
+    "en": "Set controls for character control and camera.\n<U+0010>脁<U+FF81>Analog Stick:<U+001B> Move character with analog stick\n<U+0010>脁<U+FF81>Directional Buttons:<U+001B> Move character with <U+001E>ȁ\n<U+0010>膁<U+FF01>*In-game explanations refer to use of the analog stick.<U+001B>",
+    "fr": "Définit les commandes du personnage et de la caméra.\n<U+0010>脁<U+FF81>Stick analogique :<U+001B> Déplacer avec le stick analogique\n<U+0010>脁<U+FF81>Touches directionnelles :<U+001B> Déplacer avec <U+001E>ȁ\n<U+0010>膁<U+FF01>*Les explications en jeu supposent l'usage du stick.<U+001B>"
+  },
+  {
+    "idx": 59,
+    "en": "Camera Sensitivity",
+    "fr": "Sensibilité de la caméra"
+  },
+  {
+    "idx": 60,
+    "en": "Slow",
+    "fr": "Lente"
+  },
+  {
+    "idx": 61,
+    "en": "Normal",
+    "fr": "Normale"
+  },
+  {
+    "idx": 62,
+    "en": "Fast",
+    "fr": "Rapide"
+  },
+  {
+    "idx": 63,
+    "en": "Set speed of camera movement.\n(Slow - Normal - Fast)",
+    "fr": "Définit la vitesse de rotation de la caméra.\n(Lente - Normale - Rapide)"
+  },
+  {
+    "idx": 64,
+    "en": "Quickmove Indicator",
+    "fr": "Indicateur d'Esquive éclair"
+  },
+  {
+    "idx": 65,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 66,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 67,
+    "en": "Display arrows indicating where Quickmove is possible.",
+    "fr": "Affiche les flèches indiquant où l'Esquive éclair est possible."
+  },
+  {
+    "idx": 68,
+    "en": "Lock-on Cursor Display",
+    "fr": "Curseur de verrouillage"
+  },
+  {
+    "idx": 69,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 70,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 71,
+    "en": "Display a cursor that locks onto opponent.",
+    "fr": "Affiche un curseur qui se verrouille sur l'adversaire."
+  },
+  {
+    "idx": 72,
+    "en": "Target Indicator",
+    "fr": "Indicateur de cible"
+  },
+  {
+    "idx": 73,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 74,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 75,
+    "en": "Display arrows indicating the opponent's location.",
+    "fr": "Affiche des flèches indiquant la position de l'adversaire."
+  },
+  {
+    "idx": 76,
+    "en": "Lock-on at Battle Start",
+    "fr": "Verrouillage en début de combat"
+  },
+  {
+    "idx": 77,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 78,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 79,
+    "en": "Lock onto opponents when matches begin.",
+    "fr": "Verrouille automatiquement l'adversaire au début du combat."
+  },
+  {
+    "idx": 80,
+    "en": "Movie at Battle Start",
+    "fr": "Cinématique de début de combat"
+  },
+  {
+    "idx": 81,
+    "en": "Short",
+    "fr": "Courte"
+  },
+  {
+    "idx": 82,
+    "en": "Long",
+    "fr": "Longue"
+  },
+  {
+    "idx": 83,
+    "en": "Random",
+    "fr": "Aléatoire"
+  },
+  {
+    "idx": 84,
+    "en": "Set the length of battle intro movies.\n<U+0010>脁<U+FF81>Short:<U+001B> Intros are short\n<U+0010>脁<U+FF81>Long:<U+001B> Intros are extended\n<U+0010>脁<U+FF81>Random:<U+001B> Both short and long intros play",
+    "fr": "Définit la durée des cinématiques d'entrée en combat.\n<U+0010>脁<U+FF81>Courte :<U+001B> Les intros sont courtes\n<U+0010>脁<U+FF81>Longue :<U+001B> Les intros sont longues\n<U+0010>脁<U+FF81>Aléatoire :<U+001B> Alterne entre intros courtes et longues"
+  },
+  {
+    "idx": 85,
+    "en": "Battle Information",
+    "fr": "Informations de combat"
+  },
+  {
+    "idx": 86,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 87,
+    "en": "Beginner",
+    "fr": "Débutant"
+  },
+  {
+    "idx": 88,
+    "en": "Normal",
+    "fr": "Normal"
+  },
+  {
+    "idx": 89,
+    "en": "Set what information is displayed during battle.\n<U+0010>脁<U+FF81>Beginner:<U+001B> Tips aimed at helping beginners\n<U+0010>脁<U+FF81>Normal:<U+001B> Information helpful to skilled players\n<U+0010>脁<U+FF81>Off:<U+001B> Nothing will be displayed",
+    "fr": "Définit les informations affichées pendant le combat.\n<U+0010>脁<U+FF81>Débutant :<U+001B> Conseils destinés aux débutants\n<U+0010>脁<U+FF81>Normal :<U+001B> Informations utiles aux joueurs confirmés\n<U+0010>脁<U+FF81>Non :<U+001B> Aucune information affichée"
+  },
+  {
+    "idx": 90,
+    "en": "BGM",
+    "fr": "Musique (BGM)"
+  },
+  {
+    "idx": 91,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 92,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 93,
+    "en": "Turn background music on or off.",
+    "fr": "Active ou désactive la musique de fond."
+  },
+  {
+    "idx": 94,
+    "en": "SFX",
+    "fr": "Effets sonores (SFX)"
+  },
+  {
+    "idx": 95,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 96,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 97,
+    "en": "Turn sound effects on or off.",
+    "fr": "Active ou désactive les effets sonores."
+  },
+  {
+    "idx": 98,
+    "en": "Voice",
+    "fr": "Voix"
+  },
+  {
+    "idx": 99,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 100,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 101,
+    "en": "Turn character voices on or off.",
+    "fr": "Active ou désactive les voix des personnages."
+  },
+  {
+    "idx": 102,
+    "en": "Subtitles",
+    "fr": "Sous-titres"
+  },
+  {
+    "idx": 103,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 104,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 105,
+    "en": "Turn cutscene subtitles on or off.",
+    "fr": "Active ou désactive les sous-titres des cinématiques."
+  },
+  {
+    "idx": 106,
+    "en": "Battle Style",
+    "fr": "Style de combat"
+  },
+  {
+    "idx": 107,
+    "en": "Action-style",
+    "fr": "Style Action"
+  },
+  {
+    "idx": 108,
+    "en": "RPG Mode",
+    "fr": "Mode RPG"
+  },
+  {
+    "idx": 109,
+    "en": "Set method of battling. Those unaccustomed to\naction games may wish to try using RPG Mode.\n<U+0010>脁<U+FF81>Action-style:<U+001B> Freely control character\n<U+0010>脁<U+FF81>RPG Mode:<U+001B> Control character through a list of commands",
+    "fr": "Définit le style de combat. Les joueurs peu habitués\naux jeux d'action peuvent essayer le Mode RPG.\n<U+0010>脁<U+FF81>Style Action :<U+001B> Contrôle libre du personnage\n<U+0010>脁<U+FF81>Mode RPG :<U+001B> Contrôle via une liste de commandes"
+  },
+  {
+    "idx": 110,
+    "en": "Skip All Cutscenes",
+    "fr": "Passer toutes les scènes"
+  },
+  {
+    "idx": 111,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 112,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 113,
+    "en": "Turning this on will automatically skip all skippable\ncutscenes in Story Mode.\n<U+0010>膁<U+FF01>*Set to off, cutscenes can still be skipped with <U+001E>☁<U+001E>✁<U+001B>.",
+    "fr": "Active le passage automatique des cinématiques\nen Mode Histoire.\n<U+0010>膁<U+FF01>*Si désactivé, appuyez sur <U+001E>☁<U+001E>✁<U+001B> pour passer.<U+001B>"
+  },
+  {
+    "idx": 114,
+    "en": "Save Battle Replays",
+    "fr": "Sauvegarder les ralentis"
+  },
+  {
+    "idx": 115,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 116,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 117,
+    "en": "When set to on, pressing <U+001E>、 at the end of a battle allows\nthe battle's <U+0010>脁<U+FF81>replay data<U+001B> to be saved. Replays may be\nviewed by selecting <U+0010>脁<U+FF81>Battle Replay<U+001B> in the <U+0010>脁<U+FF81>Creation<U+001B> menu.\nThere, you may also edit your saved replay data.",
+    "fr": "Si activé, appuyer sur <U+001E>、 à la fin d'un combat permet\nd'enregistrer les <U+0010>脁<U+FF81>données de ralenti<U+001B>. Visionnez-les via\n<U+0010>脁<U+FF81>Ralenti de combat<U+001B> dans le menu <U+0010>脁<U+FF81>Création<U+001B>."
+  },
+  {
+    "idx": 118,
+    "en": "Data Management",
+    "fr": "Gestion des données"
+  },
+  {
+    "idx": 119,
+    "en": "Save",
+    "fr": "Sauvegarder"
+  },
+  {
+    "idx": 120,
+    "en": "Delete",
+    "fr": "Supprimer"
+  },
+  {
+    "idx": 121,
+    "en": "Save or delete game data.\nChoose to either save or delete, then press <U+001E>老.",
+    "fr": "Sauvegarder ou supprimer les données de jeu.\nChoisissez une action, puis appuyez sur <U+001E>老."
+  },
+  {
+    "idx": 122,
+    "en": "Data Install",
+    "fr": "Installation des données"
+  },
+  {
+    "idx": 123,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 124,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 125,
+    "en": "Turning this on will decrease load times by using the\ndata installed onto the storage media in addition to\nthe data from the game disc.",
+    "fr": "Réduit les temps de chargement en utilisant les\ndonnées installées sur le support de stockage\nen plus des données du disque de jeu."
+  },
+  {
+    "idx": 126,
+    "en": "<U+0010>脁<U+FF81>Installing data<U+001B> to the storage media will\ndecrease load times.\nInstall data by selecting <U+0010>脁<U+FF81>DATA INSTALL<U+001B> from the\n<U+0010>脁<U+FF81>\"EXTRAS\"<U+001B> option within the title menu.",
+    "fr": "<U+0010>脁<U+FF81>Installer les données<U+001B> réduit les temps de chargement.\nInstallez-les en sélectionnant <U+0010>脁<U+FF81>DATA INSTALL<U+001B>\ndans l'option <U+0010>脁<U+FF81>« EXTRAS »<U+001B> du menu titre."
+  },
+  {
+    "idx": 127,
+    "en": "Play Plan Notification",
+    "fr": "Notifications de Plan de jeu"
+  },
+  {
+    "idx": 128,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 129,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 130,
+    "en": "Turn on or off the notifications of Play Plan bonuses\nthat display after battles.",
+    "fr": "Active ou désactive les notifications de bonus\ndu Plan de jeu affichées après les combats."
+  },
+  {
+    "idx": 131,
+    "en": "Battle Voice Subtitles",
+    "fr": "Sous-titres des voix en combat"
+  },
+  {
+    "idx": 132,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 133,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 134,
+    "en": "Turn subtitles for battle voices on or off.",
+    "fr": "Active ou désactive les sous-titres des voix en combat."
+  },
+  {
+    "idx": 135,
+    "en": "Battle Voices",
+    "fr": "Voix en combat"
+  },
+  {
+    "idx": 136,
+    "en": "English",
+    "fr": "Anglais"
+  },
+  {
+    "idx": 137,
+    "en": "Japanese",
+    "fr": "Japonais"
+  },
+  {
+    "idx": 138,
+    "en": "Set language of the battle voices.\n<U+0010>膁<U+FF01>*Event voices are not changed<U+001B>",
+    "fr": "Définit la langue des voix en combat.\n<U+0010>膁<U+FF01>*Les voix des cinématiques ne changent pas<U+001B>"
+  },
+  {
+    "idx": 139,
+    "en": "Story Mode CPU Strength",
+    "fr": "Niveau de l'IA (Mode Histoire)"
+  },
+  {
+    "idx": 140,
+    "en": "Normal",
+    "fr": "Normal"
+  },
+  {
+    "idx": 141,
+    "en": "Strong",
+    "fr": "Coriace"
+  },
+  {
+    "idx": 142,
+    "en": "Moderate",
+    "fr": "Modéré"
+  },
+  {
+    "idx": 143,
+    "en": "Set CPU opponent's behavior.\n<U+0010>脁<U+FF81>Normal:<U+001B> For players seeking fair yet fun battles\n<U+0010>脁<U+FF81>Strong:<U+001B> For players seeking to overcome any obstacle\n<U+0010>脁<U+FF81>Moderate:<U+001B> For players seeking to enjoy a gentle journey",
+    "fr": "Définit le comportement de l'adversaire IA.\n<U+0010>脁<U+FF81>Normal :<U+001B> Pour des combats équilibrés et amusants\n<U+0010>脁<U+FF81>Coriace :<U+001B> Pour surmonter tous les obstacles\n<U+0010>脁<U+FF81>Modéré :<U+001B> Pour profiter d'une aventure en douceur"
+  },
+  {
+    "idx": 144,
+    "en": "Subtitle Language",
+    "fr": "Langue des sous-titres"
+  },
+  {
+    "idx": 145,
+    "en": "English",
+    "fr": "Anglais"
+  },
+  {
+    "idx": 146,
+    "en": "Japanese",
+    "fr": "Japonais"
+  },
+  {
+    "idx": 147,
+    "en": "French",
+    "fr": "Français"
+  },
+  {
+    "idx": 148,
+    "en": "German",
+    "fr": "Allemand"
+  },
+  {
+    "idx": 149,
+    "en": "Italian",
+    "fr": "Italien"
+  },
+  {
+    "idx": 150,
+    "en": "Spanish",
+    "fr": "Espagnol"
+  },
+  {
+    "idx": 151,
+    "en": "Set language for subtitles.",
+    "fr": "Définit la langue des sous-titres."
+  },
+  {
+    "idx": 152,
+    "en": "Korean",
+    "fr": "Coréen"
+  },
+  {
+    "idx": 153,
+    "en": "Camera Angle Lock",
+    "fr": "Verrouillage de l'angle caméra"
+  },
+  {
+    "idx": 154,
+    "en": "On",
+    "fr": "Oui"
+  },
+  {
+    "idx": 155,
+    "en": "Off",
+    "fr": "Non"
+  },
+  {
+    "idx": 156,
+    "en": "Set camera angle.\n<U+0010>脁<U+FF81>On:<U+001B> Camera constantly has character in-frame\n<U+0010>脁<U+FF81>Off:<U+001B> Camera constantly has opponent in-frame",
+    "fr": "Définit l'angle de la caméra.\n<U+0010>脁<U+FF81>Oui :<U+001B> Garde toujours le personnage à l'écran\n<U+0010>脁<U+FF81>Non :<U+001B> Garde toujours l'adversaire à l'écran"
+  },
+  {
+    "idx": 157,
+    "en": "Chinese",
+    "fr": "Chinois"
+  },
+  {
+    "idx": 158,
+    "en": "24: Banish Traps",
+    "fr": "24 : Dissiper les pièges"
+  },
+  {
+    "idx": 159,
+    "en": "34: Stage Info: Old Chaos Shrine",
+    "fr": "34 : Infos arène : Temple du Chaos"
+  },
+  {
+    "idx": 160,
+    "en": "35: Stage Info: Pandaemonium",
+    "fr": "35 : Infos arène : Pandémonium"
+  },
+  {
+    "idx": 161,
+    "en": "36: Stage Info: World of Darkness",
+    "fr": "36 : Infos arène : Monde des Ténèbres"
+  },
+  {
+    "idx": 162,
+    "en": "37: Stage Info: Lunar Subterrane",
+    "fr": "37 : Infos arène : Souterrain lunaire"
+  },
+  {
+    "idx": 163,
+    "en": "38: Stage Info: The Rift",
+    "fr": "38 : Infos arène : La Faille"
+  },
+  {
+    "idx": 164,
+    "en": "39: Stage Info: Kefka's Tower",
+    "fr": "39 : Infos arène : Tour de Kefka"
+  },
+  {
+    "idx": 165,
+    "en": "40: Stage Info: Planet's Core",
+    "fr": "40 : Infos arène : Cœur de la Planète"
+  },
+  {
+    "idx": 166,
+    "en": "41: Stage Info: Ultimecia's Castle",
+    "fr": "41 : Infos arène : Château d'Ultimecia"
+  },
+  {
+    "idx": 167,
+    "en": "42: Stage Info: Crystal World",
+    "fr": "42 : Infos arène : Monde de Cristal"
+  },
+  {
+    "idx": 168,
+    "en": "43: Stage Info: Dream's End",
+    "fr": "43 : Infos arène : Bout du Rêve"
+  },
+  {
+    "idx": 169,
+    "en": "44: Stage Info: Order's Sanctuary",
+    "fr": "44 : Infos arène : Sanctuaire de l'Ordre"
+  },
+  {
+    "idx": 170,
+    "en": "45: Stage Info: Edge of Madness",
+    "fr": "45 : Infos arène : Confins de la Folie"
+  },
+  {
+    "idx": 171,
+    "en": "46: Stage Info: Empyreal Paradox",
+    "fr": "46 : Infos arène : Paradoxe empyréen"
+  },
+  {
+    "idx": 172,
+    "en": "47: Stage Info: Sky Fortress Bahamut",
+    "fr": "47 : Infos arène : Forteresse volante Bahamut"
+  },
+  {
+    "idx": 173,
+    "en": "48: Stage Info: Orphan's Cradle",
+    "fr": "48 : Infos arène : Berceau d'Orphan"
+  }
+]

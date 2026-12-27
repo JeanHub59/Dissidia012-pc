@@ -1,0 +1,201 @@
+{
+  "type": "arc",
+  "hash": "EFB2C069",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "What's wrong?",
+          "fr": "Qu'est-ce qui ne va pas ?"
+        },
+        {
+          "id": 1,
+          "en": "I'm afraid of my powers.",
+          "fr": "J'ai peur de mes pouvoirs."
+        },
+        {
+          "id": 2,
+          "en": "I want to go and help him, but \nif I were to lose control again―",
+          "fr": "J'ai envie d'aller l'aider, mais j'ai peur\nde perdre à nouveau le contrôle..."
+        },
+        {
+          "id": 3,
+          "en": "Everybody has doubts.",
+          "fr": "On a tous nos craintes."
+        },
+        {
+          "id": 4,
+          "en": "Not many people can keep going\nwithout a second thought.",
+          "fr": "Peu de personnes peuvent avancer\navec une assurance totale."
+        },
+        {
+          "id": 5,
+          "en": "What's that?",
+          "fr": "Qu'est-ce que c'est que ça ?"
+        },
+        {
+          "id": 6,
+          "en": "It's Firion's \"dream.\"",
+          "fr": "C'est le « rêve » de Firion."
+        },
+        {
+          "id": 7,
+          "en": "Dream?",
+          "fr": "Son rêve ?"
+        },
+        {
+          "id": 8,
+          "en": "\"A world full of wild roses.\"",
+          "fr": "« Un monde rempli de roses sauvages. »"
+        },
+        {
+          "id": 9,
+          "en": "That's what he wishes for.",
+          "fr": "C'est ce qu'il souhaite\npar-dessus tout."
+        },
+        {
+          "id": 10,
+          "en": "He says he'll keep fighting",
+          "fr": "Il a dit qu'il se battrait"
+        },
+        {
+          "id": 11,
+          "en": "until he can make it come true.",
+          "fr": "jusqu'à ce que son rêve soit réalisé."
+        },
+        {
+          "id": 12,
+          "en": "Must be nice to be that simple.",
+          "fr": "J'aimerais avoir un rêve aussi simple."
+        },
+        {
+          "id": 13,
+          "en": "He's an earnest man, isn't he?",
+          "fr": "C'est quelqu'un de pur et\nd'authentique, n'est-ce pas ?"
+        },
+        {
+          "id": 14,
+          "en": "And you, Cloud... What's your dream?",
+          "fr": "Et toi, Cloud ? Quel est ton rêve ?"
+        },
+        {
+          "id": 15,
+          "en": "I've lost mine.",
+          "fr": "Je l'ai perdu."
+        },
+        {
+          "id": 16,
+          "en": "What?",
+          "fr": "Comment ?"
+        },
+        {
+          "id": 17,
+          "en": "And what about yourself?",
+          "fr": "Et toi ?"
+        },
+        {
+          "id": 18,
+          "en": "I...I'm not sure.",
+          "fr": "Je... Je ne suis pas sûre."
+        },
+        {
+          "id": 19,
+          "en": "I've never given much thought about\nwhat the future really means.",
+          "fr": "Je n'ai jamais vraiment beaucoup\npensé au futur, à son sens."
+        },
+        {
+          "id": 20,
+          "en": "Because when I thought about what\nlay ahead, it only frightened me.",
+          "fr": "Tout simplement parce que\ncela me faisait peur."
+        },
+        {
+          "id": 21,
+          "en": "But...now...",
+          "fr": "Mais à présent..."
+        },
+        {
+          "id": 22,
+          "en": "Say, how about we share the dream?",
+          "fr": "Et si nous partagions le rêve de Firion ?"
+        },
+        {
+          "id": 23,
+          "en": "Share it?",
+          "fr": "Le partager ?"
+        },
+        {
+          "id": 24,
+          "en": "The world full of wild roses?",
+          "fr": "Ce monde rempli de roses ?"
+        },
+        {
+          "id": 25,
+          "en": "Yes. But it won't just be wild roses.",
+          "fr": "Oui. Mais il n'y aura pas\nque des roses."
+        },
+        {
+          "id": 26,
+          "en": "There would be all kinds of flowers.",
+          "fr": "Il y aura toutes sortes de fleurs."
+        },
+        {
+          "id": 27,
+          "en": "My favorite flower, and\nmy friend's favorite, too...",
+          "fr": "Ma fleur préférée et celles de\nmes amis également..."
+        },
+        {
+          "id": 28,
+          "en": "After hearing his dreams, I can\nsee a future that doesn't scare me.",
+          "fr": "Maintenant que je connais son rêve,\nle futur ne me fait plus peur."
+        },
+        {
+          "id": 29,
+          "en": "I've never felt this way before...",
+          "fr": "C'est la première fois que\nje ressens cela..."
+        },
+        {
+          "id": 30,
+          "en": "But that's a world I'd like to\nlive in―with all of you.",
+          "fr": "J'aimerais vivre dans ce monde,\navec vous tous."
+        },
+        {
+          "id": 31,
+          "en": "We still have our doubts, I'm sure―",
+          "fr": "Nous aurons encore des\ndoutes bien sûr..."
+        },
+        {
+          "id": 32,
+          "en": "but if we hold on to that dream,\nour hearts will never waver.",
+          "fr": "Mais si nous croyons en ce rêve,\nnos cœurs ne faibliront pas."
+        },
+        {
+          "id": 33,
+          "en": "Because our favorite flowers\nwould be there, too.",
+          "fr": "Parce que nos fleurs préférées\ny seront également."
+        },
+        {
+          "id": 34,
+          "en": "Not an easy dream to realize.",
+          "fr": "Ce n'est pas un rêve\nfacile à réaliser."
+        },
+        {
+          "id": 35,
+          "en": "But it doesn't sound that bad.",
+          "fr": "Mais cela ne m'a pas l'air pour\nautant si compliqué."
+        },
+        {
+          "id": 36,
+          "en": "Then we know where to start.",
+          "fr": "Alors, nous savons par où commencer."
+        },
+        {
+          "id": 37,
+          "en": "Let's find him.",
+          "fr": "Allons le chercher !"
+        }
+      ]
+    }
+  ]
+}

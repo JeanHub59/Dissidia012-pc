@@ -1,0 +1,46 @@
+{
+  "type": "arc",
+  "hash": "840A1702",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Looks like you finally got it.",
+          "fr": "Je vois que tu as enfin réussi à l'avoir."
+        },
+        {
+          "id": 1,
+          "en": "Is everyone all right?",
+          "fr": "Tout le monde... va bien ?"
+        },
+        {
+          "id": 2,
+          "en": "Of course! It was a piece of cake.",
+          "fr": "Bien sûr ! C'était du gâteau."
+        },
+        {
+          "id": 3,
+          "en": "So now we all have our crystals.\nWe should get going!",
+          "fr": "Maintenant que nous avons tous nos cristaux,\nnous ferions bien de nous mettre en route !"
+        },
+        {
+          "id": 4,
+          "en": "Yes. Let us hurry.\nCosmos is waiting.",
+          "fr": "Oui. Dépêchons-nous !\nCosmos nous attend."
+        },
+        {
+          "id": 5,
+          "en": "(No matter how many times darkness\nthreatens to swallow the world―)",
+          "fr": "(Peu importe le nombre de fois où les\nténèbres menaceront d'engloutir le monde..."
+        },
+        {
+          "id": 6,
+          "en": "(the light will always be with us.)",
+          "fr": "la lumière nous accompagnera toujours.)"
+        }
+      ]
+    }
+  ]
+}

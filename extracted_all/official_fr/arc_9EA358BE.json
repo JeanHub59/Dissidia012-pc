@@ -1,0 +1,76 @@
+{
+  "type": "arc",
+  "hash": "9EA358BE",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Your resolve to end the conflict\nis most impressive.",
+          "fr": "Ta volonté de mettre un terme à ce\nconflit est tout à fait impressionnante."
+        },
+        {
+          "id": 1,
+          "en": "But will you still be as determined\nafter you know the truth?",
+          "fr": "Mais seras-tu tout aussi déterminé une fois que\ntu auras appris la vérité ?"
+        },
+        {
+          "id": 2,
+          "en": "Where could he have gone?",
+          "fr": "Où a-t-il bien pu passer ?"
+        },
+        {
+          "id": 3,
+          "en": "Looks like it's my turn now...",
+          "fr": "On dirait que c'est mon tour maintenant..."
+        },
+        {
+          "id": 4,
+          "en": "You...",
+          "fr": "Toi..."
+        },
+        {
+          "id": 5,
+          "en": "Garland!",
+          "fr": "Garland !"
+        },
+        {
+          "id": 6,
+          "en": "Why are you so surprised?",
+          "fr": "Pourquoi es-tu aussi surpris ?"
+        },
+        {
+          "id": 7,
+          "en": "As long as you live, I will\nkeep coming back to life.",
+          "fr": "Tant que tu vivras, je ne cesserai de revenir\nà la vie."
+        },
+        {
+          "id": 8,
+          "en": "That is the destiny this world\nhas chosen for us.",
+          "fr": "C'est le destin que ce monde a choisi pour nous."
+        },
+        {
+          "id": 9,
+          "en": "What does that mean?",
+          "fr": "Qu'est-ce que cela signifie ?"
+        },
+        {
+          "id": 10,
+          "en": "If the truth behind the conflict is\nwhat you seek...come find me.",
+          "fr": "Si ce que tu cherches est bien la vérité qui se\ncache derrière ce conflit, viens me voir."
+        },
+        {
+          "id": 11,
+          "en": "Wait!",
+          "fr": "Attends !"
+        },
+        {
+          "id": 12,
+          "en": "The truth behind the conflict?",
+          "fr": "La vérité qui se cache derrière ce conflit ?"
+        }
+      ]
+    }
+  ]
+}

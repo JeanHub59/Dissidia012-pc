@@ -1,0 +1,402 @@
+[
+  {
+    "id": "U0001",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Damage<TAG:1b00>+3%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Dégâts<TAG:1b00>+3%"
+  },
+  {
+    "id": "U0002",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Damage<TAG:1b00>+5%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Dégâts<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0003",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Physical Damage<TAG:1b00>+7%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Dégâts physiques<TAG:1b00>+7%"
+  },
+  {
+    "id": "U0004",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Magic Damage<TAG:1b00>+7%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Dégâts magiques<TAG:1b00>+7%"
+  },
+  {
+    "id": "U0005",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Physical Defense<TAG:1b00>+3%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Défense physique<TAG:1b00>+3%"
+  },
+  {
+    "id": "U0006",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Magic Defense<TAG:1b00>+3%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Défense magique<TAG:1b00>+3%"
+  },
+  {
+    "id": "U0007",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Wall Rush Defense<TAG:1b00>+5%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Défense projection<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0008",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Wall Rush Defense<TAG:1b00>+10%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Défense projection<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0009",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Defense<TAG:1b00>+2%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Défense<TAG:1b00>+2%"
+  },
+  {
+    "id": "U0010",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Wall Rush BRV Damage<TAG:1b00>+40%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Dégâts Bravoure projection<TAG:1b00>+40%"
+  },
+  {
+    "id": "U0011",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Wall Rush HP Damage<TAG:1b00>+10%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Dégâts PV projection<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0012",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Wall Rush BRV Defense<TAG:1b00>+20%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Défense Bravoure projection<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0013",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Wall Rush HP Defense<TAG:1b00>+10%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Défense PV projection<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0014",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Chase BRV Damage<TAG:1b00>+5%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Dégâts Bravoure poursuite<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0015",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Chase BRV Defense<TAG:1b00>+5%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Défense Bravoure poursuite<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0016",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Foe's Critical Hit Rate<TAG:1b00>-2%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Taux critique ennemi<TAG:1b00>-2%"
+  },
+  {
+    "id": "U0017",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>BRV Boost on Stage\nDestruction<TAG:1b00>+2%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Bonus Bravoure destruction\ndu décor<TAG:1b00>+2%"
+  },
+  {
+    "id": "U0018",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Stage Defense<TAG:1b00>+10%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Défense décor<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0019",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>EX Intake Range<TAG:1b00>+1m\n<TAG:1000410101ff>Assist Gauge Charge<TAG:1b00>-20%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Portée d'attraction EX<TAG:1b00>+1 m\n<TAG:1000410101ff>Charge jauge de Soutien<TAG:1b00>-20%"
+  },
+  {
+    "id": "U0020",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>EX Force Absorption<TAG:1b00>+10%\n<TAG:1000410101ff>Assist Gauge Charge<TAG:1b00>-20%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Absorption Force EX<TAG:1b00>+10%\n<TAG:1000410101ff>Charge jauge de Soutien<TAG:1b00>-20%"
+  },
+  {
+    "id": "U0021",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>EX Core Absorption<TAG:1b00>+10%\n<TAG:1000410101ff>Assist Gauge Duration<TAG:1b00>-30%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Absorption EX Core<TAG:1b00>+10%\n<TAG:1000410101ff>Durée jauge de Soutien<TAG:1b00>-30%"
+  },
+  {
+    "id": "U0022",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>EX Mode Duration<TAG:1b00>+5%\n<TAG:1000410101ff>Assist Gauge Duration<TAG:1b00>-10%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Durée Mode EX<TAG:1b00>+5%\n<TAG:1000410101ff>Durée jauge de Soutien<TAG:1b00>-10%"
+  },
+  {
+    "id": "U0023",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>EX Core Appearance Boost<TAG:1b00>\n<TAG:1000410101ff>EX Force Absorption<TAG:1b00>-10%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Apparition EX Core +<TAG:1b00>\n<TAG:1000410101ff>Absorption Force EX<TAG:1b00>-10%"
+  },
+  {
+    "id": "U0024",
+    "en": "<TAG:1000410101ff>EX Revenge Duration<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Durée Vengeance EX<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0025",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Assist Gauge Duration<TAG:1b00>+10%\n<TAG:1000410101ff>EX Force Absorption<TAG:1b00>-20%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Durée jauge de Soutien<TAG:1b00>+10%\n<TAG:1000410101ff>Absorption Force EX<TAG:1b00>-20%"
+  },
+  {
+    "id": "U0026",
+    "en": "<TAG:1000410101ff>Free Assist<TAG:1b00>\n5% chance AST Gauge does not\ndrain when using an AST Attack.",
+    "fr": "<TAG:1000410101ff>Soutien gratuit<TAG:1b00>\n5 % de chance que la jauge Soutien\nne baisse pas en attaque Soutien."
+  },
+  {
+    "id": "U0027",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>BRV Boost on Dodge<TAG:1b00>+2%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Bonus Bravoure esquive<TAG:1b00>+2%"
+  },
+  {
+    "id": "U0028",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>BRV Boost on Block<TAG:1b00>+2%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Bonus Bravoure garde<TAG:1b00>+2%"
+  },
+  {
+    "id": "U0029",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>BRV Recovery<TAG:1b00>+30%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Récupération Bravoure<TAG:1b00>+30%"
+  },
+  {
+    "id": "U0030",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Magic Counter Strength<TAG:1b00>+20%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Puissance contre-magie<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0031",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Regen<TAG:1b00>+5%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Récup<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0032",
+    "en": "<TAG:1000410101ff>LUK<TAG:1b00>+4\n<TAG:1000410101ff>Summon Recharge<TAG:1b00>+1",
+    "fr": "<TAG:1000410101ff>CHA<TAG:1b00>+4\n<TAG:1000410101ff>Recharge d'Invocation<TAG:1b00>+1"
+  },
+  {
+    "id": "U0033",
+    "en": "<TAG:1000410101ff>LUK<TAG:1b00>+8\n<TAG:1000410101ff>Summon Recharge<TAG:1b00>+2",
+    "fr": "<TAG:1000410101ff>CHA<TAG:1b00>+8\n<TAG:1000410101ff>Recharge d'Invocation<TAG:1b00>+2"
+  },
+  {
+    "id": "U0034",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Battlegen Rate<TAG:1b00>+50%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Taux de matériaux<TAG:1b00>+50%"
+  },
+  {
+    "id": "U0035",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>EX Gauge Depletion<TAG:1b00>+1%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Baisse jauge EX<TAG:1b00>+1%"
+  },
+  {
+    "id": "U0036",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Assist Gauge Depletion<TAG:1b00>+5%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Baisse jauge de Soutien<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0037",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Last Chance<TAG:1b00>+6%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Dernière chance<TAG:1b00>+6%"
+  },
+  {
+    "id": "U0038",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Iai Strike<TAG:1b00>+1%\n<TAG:1000410101ff>Defense<TAG:1b00>-20%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Frappe Iai<TAG:1b00>+1%\n<TAG:1000410101ff>Défense<TAG:1b00>-20%"
+  },
+  {
+    "id": "U0039",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>EX Iai Strike<TAG:1b00>+2%\n<TAG:1000410101ff>Defense<TAG:1b00>-10%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Frappe Iai EX<TAG:1b00>+2%\n<TAG:1000410101ff>Défense<TAG:1b00>-10%"
+  },
+  {
+    "id": "U0040",
+    "en": "<TAG:1000010181ff>Basic Accessory<TAG:1b00>\n<TAG:1000410101ff>Assist Iai Strike<TAG:1b00>+2%\n<TAG:1000410101ff>Defense<TAG:1b00>-10%",
+    "fr": "<TAG:1000010181ff>Accessoire de base<TAG:1b00>\n<TAG:1000410101ff>Frappe Iai Soutien<TAG:1b00>+2%\n<TAG:1000410101ff>Défense<TAG:1b00>-10%"
+  },
+  {
+    "id": "U0041",
+    "en": "<TAG:1e000103><TAG:1000410141ff>When your HP is 100%<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000103><TAG:1000410141ff>When your HP is 100%<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0042",
+    "en": "<TAG:1e000103><TAG:1000410141ff>When your HP is\nabove 10000<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
+    "fr": "<TAG:1e000103><TAG:1000410141ff>When your HP is\nabove 10000<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+  },
+  {
+    "id": "U0043",
+    "en": "<TAG:1e000103><TAG:1000410141ff>When you have 1 HP<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000103><TAG:1000410141ff>When you have 1 HP<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0044",
+    "en": "<TAG:1e000103><TAG:1000410141ff>When you are near death<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000103><TAG:1000410141ff>When you are near death<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0045",
+    "en": "<TAG:1e000103><TAG:1000410141ff>When you are in\ndanger of losing in 1 hit<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000103><TAG:1000410141ff>When you are in\ndanger of losing in 1 hit<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0046",
+    "en": "<TAG:1e000103><TAG:1000410141ff>When HP gap between you\nand foe is at least 3000 points<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000103><TAG:1000410141ff>When HP gap between you\nand foe is at least 3000 points<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0047",
+    "en": "<TAG:1e000103><TAG:1000410141ff>When your HP is\na prime number<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000103><TAG:1000410141ff>When your HP is\na prime number<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0048",
+    "en": "<TAG:1e000104><TAG:1000410141ff>When your BRV is its base\nvalue or higher<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
+    "fr": "<TAG:1e000104><TAG:1000410141ff>When your BRV is its base\nvalue or higher<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+  },
+  {
+    "id": "U0049",
+    "en": "<TAG:1e000104><TAG:1000410141ff>When your BRV is its base\nvalue or lower<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
+    "fr": "<TAG:1e000104><TAG:1000410141ff>When your BRV is its base\nvalue or lower<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+  },
+  {
+    "id": "U0050",
+    "en": "<TAG:1e000104><TAG:1000410141ff>When you are\nsuffering from Break<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000104><TAG:1000410141ff>When you are\nsuffering from Break<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0051",
+    "en": "<TAG:1e000104><TAG:1000410141ff>When you have a\nchance to win<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000104><TAG:1000410141ff>When you have a\nchance to win<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0052",
+    "en": "<TAG:1e000104><TAG:1000410141ff>When BRV gap between you\nand foe is at least 3000 points<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000104><TAG:1000410141ff>When BRV gap between you\nand foe is at least 3000 points<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0053",
+    "en": "<TAG:1e000104><TAG:1000410141ff>When you haven't\ntaken BRV damage<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
+    "fr": "<TAG:1e000104><TAG:1000410141ff>When you haven't\ntaken BRV damage<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+  },
+  {
+    "id": "U0054",
+    "en": "<TAG:1e000104><TAG:1000410141ff>When your BRV is 0<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
+    "fr": "<TAG:1e000104><TAG:1000410141ff>When your BRV is 0<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+  },
+  {
+    "id": "U0055",
+    "en": "<TAG:1e000104><TAG:1000410141ff>When your BRV is\na prime number<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
+    "fr": "<TAG:1e000104><TAG:1000410141ff>When your BRV is\na prime number<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+  },
+  {
+    "id": "U0056",
+    "en": "<TAG:1e000105><TAG:1000410141ff>When your EX Gauge\nis full<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
+    "fr": "<TAG:1e000105><TAG:1000410141ff>When your EX Gauge\nis full<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+  },
+  {
+    "id": "U0057",
+    "en": "<TAG:1e000105><TAG:1000410141ff>When your EX Gauge\nis empty<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000105><TAG:1000410141ff>When your EX Gauge\nis empty<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0058",
+    "en": "<TAG:1e000105><TAG:1000410141ff>When EX Core is present<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000105><TAG:1000410141ff>When EX Core is present<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0059",
+    "en": "<TAG:1e000105><TAG:1000410141ff>While you are in EX\nRevenge<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
+    "fr": "<TAG:1e000105><TAG:1000410141ff>While you are in EX\nRevenge<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+  },
+  {
+    "id": "U0060",
+    "en": "<TAG:1e000106><TAG:1000410141ff>When your Assist Gauge\nis full<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
+    "fr": "<TAG:1e000106><TAG:1000410141ff>When your Assist Gauge\nis full<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+  },
+  {
+    "id": "U0061",
+    "en": "<TAG:1e000106><TAG:1000410141ff>When your Assist Gauge\nis empty<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000106><TAG:1000410141ff>When your Assist Gauge\nis empty<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0062",
+    "en": "<TAG:1e000105><TAG:1000410141ff>When your EX & Assist\nGauges are full<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000105><TAG:1000410141ff>When your EX & Assist\nGauges are full<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0063",
+    "en": "<TAG:1e00010b><TAG:1000410141ff>Once you have used\na summon<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
+    "fr": "<TAG:1e00010b><TAG:1000410141ff>Once you have used\na summon<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+  },
+  {
+    "id": "U0064",
+    "en": "<TAG:1e00010b><TAG:1000410141ff>When you have not yet\nused a summon<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
+    "fr": "<TAG:1e00010b><TAG:1000410141ff>When you have not yet\nused a summon<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+  },
+  {
+    "id": "U0065",
+    "en": "<TAG:1e000108><TAG:1000410141ff>While performing\na BRV attack<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
+    "fr": "<TAG:1e000108><TAG:1000410141ff>While performing\na BRV attack<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+  },
+  {
+    "id": "U0066",
+    "en": "<TAG:1e000108><TAG:1000410141ff>While performing\nan HP attack<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
+    "fr": "<TAG:1e000108><TAG:1000410141ff>While performing\nan HP attack<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+  },
+  {
+    "id": "U0067",
+    "en": "<TAG:1e000108><TAG:1000410141ff>While taking damage<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
+    "fr": "<TAG:1e000108><TAG:1000410141ff>While taking damage<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+  },
+  {
+    "id": "U0068",
+    "en": "<TAG:1e000108><TAG:1000410141ff>While blocking<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
+    "fr": "<TAG:1e000108><TAG:1000410141ff>While blocking<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+  },
+  {
+    "id": "U0069",
+    "en": "<TAG:1e000108><TAG:1000410141ff>While evading<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
+    "fr": "<TAG:1e000108><TAG:1000410141ff>While evading<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+  },
+  {
+    "id": "U0070",
+    "en": "<TAG:1e000108><TAG:1000410141ff>During Quickmove<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
+    "fr": "<TAG:1e000108><TAG:1000410141ff>During Quickmove<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+  },
+  {
+    "id": "U0071",
+    "en": "<TAG:1e000108><TAG:1000410141ff>While performing a chase\nattack<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
+    "fr": "<TAG:1e000108><TAG:1000410141ff>While performing a chase\nattack<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+  },
+  {
+    "id": "U0072",
+    "en": "<TAG:1e000105><TAG:1000410141ff>While you are in EX Mode<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
+    "fr": "<TAG:1e000105><TAG:1000410141ff>While you are in EX Mode<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+  },
+  {
+    "id": "U0073",
+    "en": "<TAG:1e000106><TAG:1000410141ff>While performing an\nAssist Attack<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
+    "fr": "<TAG:1e000106><TAG:1000410141ff>While performing an\nAssist Attack<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+  },
+  {
+    "id": "U0074",
+    "en": "<TAG:1e000108><TAG:1000410141ff>While you are\nstaggering<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000108><TAG:1000410141ff>While you are\nstaggering<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0075",
+    "en": "<TAG:1e000106><TAG:1000410141ff>While Assist Gauge\nis locked<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
+    "fr": "<TAG:1e000106><TAG:1000410141ff>While Assist Gauge\nis locked<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+  },
+  {
+    "id": "U0076",
+    "en": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nperformed a BRV attack<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
+    "fr": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nperformed a BRV attack<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+  },
+  {
+    "id": "U0077",
+    "en": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nperformed an HP attack<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
+    "fr": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nperformed an HP attack<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+  },
+  {
+    "id": "U0078",
+    "en": "<TAG:1e000109><TAG:1000410141ff>While near opponent<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
+    "fr": "<TAG:1e000109><TAG:1000410141ff>While near opponent<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+  },
+  {
+    "id": "U0079",
+    "en": "<TAG:1e000109><TAG:1000410141ff>While far from opponent<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
+    "fr": "<TAG:1e000109><TAG:1000410141ff>While far from opponent<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+  },
+  {
+    "id": "U0080",
+    "en": "<TAG:1e00010a><TAG:1000410141ff>30 seconds after battle starts<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
+    "fr": "<TAG:1e00010a><TAG:1000410141ff>30 seconds after battle starts<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+  }
+]

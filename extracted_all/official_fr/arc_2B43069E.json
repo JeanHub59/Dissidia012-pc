@@ -1,0 +1,106 @@
+{
+  "type": "arc",
+  "hash": "2B43069E",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Do you think I don't notice your presence?",
+          "fr": "Tu crois que je n'ai pas remarqué ta\nprésence ?"
+        },
+        {
+          "id": 1,
+          "en": "Why not just show yourself?",
+          "fr": "Pourquoi ne te montres-tu pas ?"
+        },
+        {
+          "id": 2,
+          "en": "Impressive.",
+          "fr": "Impressionnant."
+        },
+        {
+          "id": 3,
+          "en": "Ultimecia...",
+          "fr": "Ultimecia..."
+        },
+        {
+          "id": 4,
+          "en": "Where are you headed?",
+          "fr": "Où vas-tu comme ça ?"
+        },
+        {
+          "id": 5,
+          "en": "Might you still be in search of your precious crystal?",
+          "fr": "Es-tu toujours en quête de ton précieux cristal ?"
+        },
+        {
+          "id": 6,
+          "en": "The crystals are indeed our goal.",
+          "fr": "Nous recherchons en effet\nsans relâche les cristaux."
+        },
+        {
+          "id": 7,
+          "en": "I do not intend to stop until I find mine.",
+          "fr": "Je ne m'arrêterai pas tant que\nje n'aurai pas trouvé le mien."
+        },
+        {
+          "id": 8,
+          "en": "Why don't you just give up?",
+          "fr": "Tu devrais abandonner."
+        },
+        {
+          "id": 9,
+          "en": "The crystals are nothing more than\nthe fabrication of a fallen goddess.",
+          "fr": "Les cristaux ne sont rien d'autre que\nles créations d'une déesse déchue."
+        },
+        {
+          "id": 10,
+          "en": "To so willingly risk your life over\nsuch things is beyond ridiculous.",
+          "fr": "Risquer ta vie pour ces babioles\nest tout simplement ridicule."
+        },
+        {
+          "id": 11,
+          "en": "Are you finished talking?",
+          "fr": "C'est bon, tu as fini ?"
+        },
+        {
+          "id": 12,
+          "en": "What?",
+          "fr": "Quoi ?"
+        },
+        {
+          "id": 13,
+          "en": "If you have no business with me, you should leave now.",
+          "fr": "Si tu n'as rien de plus à me dire,\ntu ferais mieux de partir."
+        },
+        {
+          "id": 14,
+          "en": "The world's time runs short.",
+          "fr": "Le monde attend."
+        },
+        {
+          "id": 15,
+          "en": "There is not a moment to waste with the likes of you.",
+          "fr": "Et il n'y a pas une minute à perdre...\nsurtout avec quelqu'un de ton espèce."
+        },
+        {
+          "id": 16,
+          "en": "You are bold for one so young...",
+          "fr": "De bien grands mots pour quelqu'un\nd'aussi jeune..."
+        },
+        {
+          "id": 17,
+          "en": "Then have it your way.",
+          "fr": "Comme tu voudras."
+        },
+        {
+          "id": 18,
+          "en": "It is time for you to face the harshness of reality!",
+          "fr": "Il est temps que tu regardes\nla dure réalité en face !"
+        }
+      ]
+    }
+  ]
+}

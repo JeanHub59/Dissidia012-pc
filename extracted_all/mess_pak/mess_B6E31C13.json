@@ -1,0 +1,2737 @@
+{
+  "hash": "0xB6E31C13",
+  "type": "mess",
+  "subtable_count": 9,
+  "total_strings": 535,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 161,
+      "entries": [
+        {
+          "id": 0,
+          "en": "<U+001E>、Calendar",
+          "fr": "<U+001E>、Calendrier"
+        },
+        {
+          "id": 1,
+          "en": "<U+001E>␁<U+001E>━Set",
+          "fr": "<U+001E>␁<U+001E>━Équiper"
+        },
+        {
+          "id": 2,
+          "en": "<U+001E>ⴁEquipment",
+          "fr": "<U+001E>ⴁÉquipement"
+        },
+        {
+          "id": 3,
+          "en": "<U+001E>ⰁSummons",
+          "fr": "<U+001E>ⰁInvocations"
+        },
+        {
+          "id": 4,
+          "en": "<U+001E>、Command chart",
+          "fr": "<U+001E>、Liste des commandes"
+        },
+        {
+          "id": 5,
+          "en": "<U+001E>⸁Sort",
+          "fr": "<U+001E>⸁Trier"
+        },
+        {
+          "id": 6,
+          "en": "<U+001E>老Enable",
+          "fr": "<U+001E>老Activer"
+        },
+        {
+          "id": 7,
+          "en": "<U+001E>老Disable",
+          "fr": "<U+001E>老Désactiver"
+        },
+        {
+          "id": 8,
+          "en": "<U+001E>ⴁAccessories",
+          "fr": "<U+001E>ⴁAccessoires"
+        },
+        {
+          "id": 9,
+          "en": "<U+001E>ⰁAbilities",
+          "fr": "<U+001E>ⰁCompétences"
+        },
+        {
+          "id": 10,
+          "en": "<U+001E>、Characters",
+          "fr": "<U+001E>、Personnages"
+        },
+        {
+          "id": 11,
+          "en": "<U+001E>、Details",
+          "fr": "<U+001E>、Détails"
+        },
+        {
+          "id": 12,
+          "en": "<U+001E>ⴁSummons",
+          "fr": "<U+001E>ⴁInvocations"
+        },
+        {
+          "id": 13,
+          "en": "<U+001E>ⰁEquipment",
+          "fr": "<U+001E>ⰁÉquipement"
+        },
+        {
+          "id": 14,
+          "en": "<U+001E>ⴁAbilities",
+          "fr": "<U+001E>ⴁCompétences"
+        },
+        {
+          "id": 15,
+          "en": "<U+001E>ⰁAccessories",
+          "fr": "<U+001E>ⰁAccessoires"
+        },
+        {
+          "id": 16,
+          "en": "<U+001E>ⴁChange Play Plan",
+          "fr": "<U+001E>ⴁPlan de jeu"
+        },
+        {
+          "id": 17,
+          "en": "<U+001E>、Mognet",
+          "fr": "<U+001E>、Mog-Poste"
+        },
+        {
+          "id": 18,
+          "en": "<U+001E>⸁Look",
+          "fr": "<U+001E>⸁Tenue"
+        },
+        {
+          "id": 19,
+          "en": "<U+001E>脁Back",
+          "fr": "<U+001E>脁Retour"
+        },
+        {
+          "id": 20,
+          "en": "<U+001E>老Set order",
+          "fr": "<U+001E>老Définir l'ordre"
+        },
+        {
+          "id": 21,
+          "en": "<U+001E>、Confirm",
+          "fr": "<U+001E>、Confirmer"
+        },
+        {
+          "id": 22,
+          "en": "<U+001E>老Close",
+          "fr": "<U+001E>老Fermer"
+        },
+        {
+          "id": 23,
+          "en": "<U+001E>ⰁBattle tips",
+          "fr": "<U+001E>ⰁAstuces de combat"
+        },
+        {
+          "id": 24,
+          "en": "<U+001E>老Next",
+          "fr": "<U+001E>老Suivant"
+        },
+        {
+          "id": 25,
+          "en": "<U+001E>老Close",
+          "fr": "<U+001E>老Fermer"
+        },
+        {
+          "id": 26,
+          "en": "<U+001E>脁Close",
+          "fr": "<U+001E>脁Fermer"
+        },
+        {
+          "id": 27,
+          "en": "Equip",
+          "fr": "Équiper"
+        },
+        {
+          "id": 28,
+          "en": "Unequip",
+          "fr": "Retirer"
+        },
+        {
+          "id": 29,
+          "en": "Remove All",
+          "fr": "Tout retirer"
+        },
+        {
+          "id": 30,
+          "en": "Optimize",
+          "fr": "Optimiser"
+        },
+        {
+          "id": 31,
+          "en": "AP (descending)",
+          "fr": "PC (décroissant)"
+        },
+        {
+          "id": 32,
+          "en": "AP (ascending)",
+          "fr": "PC (croissant)"
+        },
+        {
+          "id": 33,
+          "en": "Equipped",
+          "fr": "Équipé"
+        },
+        {
+          "id": 34,
+          "en": "Default",
+          "fr": "Par défaut"
+        },
+        {
+          "id": 35,
+          "en": "Rank (descending)",
+          "fr": "Rang (décroissant)"
+        },
+        {
+          "id": 36,
+          "en": "Rank (ascending)",
+          "fr": "Rang (croissant)"
+        },
+        {
+          "id": 37,
+          "en": "Basic",
+          "fr": "Base"
+        },
+        {
+          "id": 38,
+          "en": "Booster",
+          "fr": "Boost"
+        },
+        {
+          "id": 39,
+          "en": "Special",
+          "fr": "Spécial"
+        },
+        {
+          "id": 40,
+          "en": "Trade",
+          "fr": "Échange"
+        },
+        {
+          "id": 41,
+          "en": "Equip Level (descending)",
+          "fr": "Niv. requis (décroissant)"
+        },
+        {
+          "id": 42,
+          "en": "Equip Level (ascending)",
+          "fr": "Niv. requis (croissant)"
+        },
+        {
+          "id": 43,
+          "en": "Stats (descending)",
+          "fr": "Attributs (décroissant)"
+        },
+        {
+          "id": 44,
+          "en": "Stats (ascending)",
+          "fr": "Attributs (croissant)"
+        },
+        {
+          "id": 45,
+          "en": "Category",
+          "fr": "Catégorie"
+        },
+        {
+          "id": 46,
+          "en": "Disable all currently enabled abilities?",
+          "fr": "Désactiver toutes les compétences actives ?"
+        },
+        {
+          "id": 47,
+          "en": "Return abilities to their default arrangement?",
+          "fr": "Rétablir la configuration par défaut des compétences ?"
+        },
+        {
+          "id": 48,
+          "en": "Remove all currently equipped accessories?",
+          "fr": "Retirer tous les accessoires équipés ?"
+        },
+        {
+          "id": 49,
+          "en": "Remove all equipment?",
+          "fr": "Retirer tout l'équipement ?"
+        },
+        {
+          "id": 50,
+          "en": "Optimize equipment?",
+          "fr": "Optimiser l'équipement ?"
+        },
+        {
+          "id": 51,
+          "en": "/",
+          "fr": ""
+        },
+        {
+          "id": 52,
+          "en": "Offensive Abilities",
+          "fr": "Compétences offensives"
+        },
+        {
+          "id": 53,
+          "en": "<U+001E>⼁Bravery Attacks",
+          "fr": "<U+001E>⼁Attaques de bravoure"
+        },
+        {
+          "id": 54,
+          "en": "<U+001E>、HP Attacks",
+          "fr": "<U+001E>、Attaques PV"
+        },
+        {
+          "id": 55,
+          "en": "Basic Abilities",
+          "fr": "Compétences de base"
+        },
+        {
+          "id": 56,
+          "en": "Actions",
+          "fr": "Actions"
+        },
+        {
+          "id": 57,
+          "en": "Support",
+          "fr": "Soutien"
+        },
+        {
+          "id": 58,
+          "en": "Extra",
+          "fr": "Extra"
+        },
+        {
+          "id": 59,
+          "en": "Default",
+          "fr": "Par défaut"
+        },
+        {
+          "id": 60,
+          "en": "List",
+          "fr": "Liste"
+        },
+        {
+          "id": 61,
+          "en": "<U+0011>UBranching from <U+0013><U+0011>d",
+          "fr": "<U+0011>UDérivé de <U+0013><U+0011>d"
+        },
+        {
+          "id": 63,
+          "en": "AP",
+          "fr": "PC"
+        },
+        {
+          "id": 64,
+          "en": "Disable",
+          "fr": "Désactiver"
+        },
+        {
+          "id": 65,
+          "en": "<U+001E>⼁",
+          "fr": ""
+        },
+        {
+          "id": 66,
+          "en": "<U+001E>、",
+          "fr": ""
+        },
+        {
+          "id": 79,
+          "en": "Dark Knight",
+          "fr": "Chevalier noir"
+        },
+        {
+          "id": 80,
+          "en": "Paladin",
+          "fr": "Paladin"
+        },
+        {
+          "id": 81,
+          "en": "Normal",
+          "fr": "Normal"
+        },
+        {
+          "id": 82,
+          "en": "EX Mode",
+          "fr": "Mode EX"
+        },
+        {
+          "id": 83,
+          "en": "<U+FF08>",
+          "fr": ""
+        },
+        {
+          "id": 84,
+          "en": "<U+FF09>",
+          "fr": ""
+        },
+        {
+          "id": 85,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 86,
+          "en": "-",
+          "fr": ""
+        },
+        {
+          "id": 87,
+          "en": "Equip Level",
+          "fr": "Niv. requis"
+        },
+        {
+          "id": 88,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 89,
+          "en": "Ⅰ",
+          "fr": ""
+        },
+        {
+          "id": 90,
+          "en": "Ⅱ",
+          "fr": ""
+        },
+        {
+          "id": 91,
+          "en": "Ⅲ",
+          "fr": ""
+        },
+        {
+          "id": 92,
+          "en": "Ⅳ",
+          "fr": ""
+        },
+        {
+          "id": 93,
+          "en": "Ⅴ",
+          "fr": ""
+        },
+        {
+          "id": 94,
+          "en": "Ⅵ",
+          "fr": ""
+        },
+        {
+          "id": 95,
+          "en": "Ⅶ",
+          "fr": ""
+        },
+        {
+          "id": 96,
+          "en": "Ⅷ",
+          "fr": ""
+        },
+        {
+          "id": 97,
+          "en": "Ⅸ",
+          "fr": ""
+        },
+        {
+          "id": 98,
+          "en": "Ⅹ",
+          "fr": ""
+        },
+        {
+          "id": 99,
+          "en": "<U+0011>PSword<U+0011>d",
+          "fr": "<U+0011>PÉpée<U+0011>d"
+        },
+        {
+          "id": 100,
+          "en": "<U+0011>PDagger<U+0011>d",
+          "fr": "<U+0011>PDague<U+0011>d"
+        },
+        {
+          "id": 101,
+          "en": "<U+0011>PGreatsword<U+0011>d",
+          "fr": "<U+0011>PÉpée longue<U+0011>d"
+        },
+        {
+          "id": 102,
+          "en": "<U+0011>PKatana<U+0011>d",
+          "fr": "<U+0011>PKatana<U+0011>d"
+        },
+        {
+          "id": 103,
+          "en": "<U+0011>PSpear<U+0011>d",
+          "fr": "<U+0011>PLance<U+0011>d"
+        },
+        {
+          "id": 104,
+          "en": "<U+0011>PAxe<U+0011>d",
+          "fr": "<U+0011>PHache<U+0011>d"
+        },
+        {
+          "id": 105,
+          "en": "<U+0011>PRod<U+0011>d",
+          "fr": "<U+0011>PSceptre<U+0011>d"
+        },
+        {
+          "id": 106,
+          "en": "<U+0011>PStaff<U+0011>d",
+          "fr": "<U+0011>PBâton<U+0011>d"
+        },
+        {
+          "id": 107,
+          "en": "<U+0011>PThrown<U+0011>d",
+          "fr": "<U+0011>PArme de jet<U+0011>d"
+        },
+        {
+          "id": 108,
+          "en": "<U+0011>PGrappling<U+0011>d",
+          "fr": "<U+0011>PGriffes / Poings<U+0011>d"
+        },
+        {
+          "id": 109,
+          "en": "<U+0011>PInstrument<U+0011>d",
+          "fr": "<U+0011>PInstrument<U+0011>d"
+        },
+        {
+          "id": 110,
+          "en": "<U+0011>PParrying<U+0011>d",
+          "fr": "<U+0011>PArme de parade<U+0011>d"
+        },
+        {
+          "id": 111,
+          "en": "<U+0011>PShield<U+0011>d",
+          "fr": "<U+0011>PBouclier<U+0011>d"
+        },
+        {
+          "id": 112,
+          "en": "<U+0011>PBangle<U+0011>d",
+          "fr": "<U+0011>PBracelet<U+0011>d"
+        },
+        {
+          "id": 113,
+          "en": "<U+0011>PGauntlet<U+0011>d",
+          "fr": "<U+0011>PGantelet<U+0011>d"
+        },
+        {
+          "id": 114,
+          "en": "<U+0011>PHat<U+0011>d",
+          "fr": "<U+0011>PChapeau<U+0011>d"
+        },
+        {
+          "id": 115,
+          "en": "<U+0011>PHairpin<U+0011>d",
+          "fr": "<U+0011>PBarrette<U+0011>d"
+        },
+        {
+          "id": 116,
+          "en": "<U+0011>PHelm<U+0011>d",
+          "fr": "<U+0011>PCasque<U+0011>d"
+        },
+        {
+          "id": 117,
+          "en": "<U+0011>PClothing<U+0011>d",
+          "fr": "<U+0011>PVêtement<U+0011>d"
+        },
+        {
+          "id": 118,
+          "en": "<U+0011>PRobe<U+0011>d",
+          "fr": "<U+0011>PRobe<U+0011>d"
+        },
+        {
+          "id": 119,
+          "en": "<U+0011>PLight Armor<U+0011>d",
+          "fr": "<U+0011>PArmure légère<U+0011>d"
+        },
+        {
+          "id": 120,
+          "en": "<U+0011>PHeavy Armor<U+0011>d",
+          "fr": "<U+0011>PArmure lourde<U+0011>d"
+        },
+        {
+          "id": 121,
+          "en": "<U+0011>PExclusive<U+0011>d",
+          "fr": "<U+0011>PExclusif<U+0011>d"
+        },
+        {
+          "id": 122,
+          "en": "<U+0011>PSpecial<U+0011>d",
+          "fr": "<U+0011>PSpécial<U+0011>d"
+        },
+        {
+          "id": 123,
+          "en": "<U+0011>PMachine<U+0011>d",
+          "fr": "<U+0011>PMachine<U+0011>d"
+        },
+        {
+          "id": 124,
+          "en": "<U+0011>PRibbon<U+0011>d",
+          "fr": "<U+0011>PRuban<U+0011>d"
+        },
+        {
+          "id": 125,
+          "en": "Can be equipped by:",
+          "fr": "Équipable par :"
+        },
+        {
+          "id": 126,
+          "en": "HP",
+          "fr": "PV"
+        },
+        {
+          "id": 127,
+          "en": "CP",
+          "fr": "CP"
+        },
+        {
+          "id": 128,
+          "en": "BRV",
+          "fr": "BRV"
+        },
+        {
+          "id": 129,
+          "en": "ATK",
+          "fr": "ATQ"
+        },
+        {
+          "id": 130,
+          "en": "DEF",
+          "fr": "DÉF"
+        },
+        {
+          "id": 131,
+          "en": "LUK",
+          "fr": "CHA"
+        },
+        {
+          "id": 132,
+          "en": "x",
+          "fr": "x"
+        },
+        {
+          "id": 133,
+          "en": "Can't Equip",
+          "fr": "Équipement impossible"
+        },
+        {
+          "id": 134,
+          "en": "→",
+          "fr": ""
+        },
+        {
+          "id": 135,
+          "en": "Maximum <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nyou may equip: <U+0013>",
+          "fr": "Maximum de <U+0010>Ɓ<U+FF01><U+0013><U+001B>\néquipables : <U+0013>"
+        },
+        {
+          "id": 136,
+          "en": "Maximum <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nyou may equip: <U+0013>",
+          "fr": "Maximum de <U+0010>Ɓ<U+FF01><U+0013><U+001B>\néquipables : <U+0013>"
+        },
+        {
+          "id": 137,
+          "en": "You only have\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> x <U+0013>",
+          "fr": "Vous n'avez que\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> x <U+0013>"
+        },
+        {
+          "id": 138,
+          "en": "C",
+          "fr": "C"
+        },
+        {
+          "id": 139,
+          "en": "Set reserves",
+          "fr": "Gérer la réserve"
+        },
+        {
+          "id": 140,
+          "en": "Clear reserves",
+          "fr": "Vider la réserve"
+        },
+        {
+          "id": 141,
+          "en": "Select an order for your Summonstones.",
+          "fr": "Choisissez l'ordre de vos Chimérites."
+        },
+        {
+          "id": 142,
+          "en": "Is this the order you want?",
+          "fr": "Cet ordre vous convient-il ?"
+        },
+        {
+          "id": 143,
+          "en": "Will you change this order?",
+          "fr": "Voulez-vous modifier cet ordre ?"
+        },
+        {
+          "id": 144,
+          "en": "The current Summonstone order will be\ndiscarded. Proceed without reserves?",
+          "fr": "L'ordre actuel des Chimérites sera\nannulé. Continuer sans réserve ?"
+        },
+        {
+          "id": 145,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 146,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 147,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 148,
+          "en": "<U+0019> cannot be enabled\nat the same time as <U+0019>.\n<U+0019> was removed.",
+          "fr": "<U+0019> ne peut pas être activé\nen même temps que <U+0019>.\n<U+0019> a été retiré."
+        },
+        {
+          "id": 149,
+          "en": "This affects your CP and cannot be removed.\nPlease adjust your enabled abilities.",
+          "fr": "Cela affecte vos PC et ne peut être retiré.\nVeuillez ajuster vos compétences actives."
+        },
+        {
+          "id": 154,
+          "en": "A currently equipped accessory affects your CP &\ncannot be removed. Please adjust your abilities.",
+          "fr": "Un accessoire équipé affecte vos PC et ne\npeut être retiré. Ajustez vos compétences."
+        },
+        {
+          "id": 159,
+          "en": "You don't have any HP attacks enabled.\nPlease enable at least one HP attack in each set.",
+          "fr": "Aucune attaque PV n'est activée.\nActivez au moins une attaque PV par jeu."
+        },
+        {
+          "id": 160,
+          "en": "You cannot enable any more abilities.",
+          "fr": "Vous ne pouvez plus activer de compétences."
+        },
+        {
+          "id": 161,
+          "en": "This affects your CP and cannot be exchanged.\nPlease adjust your enabled abilities.",
+          "fr": "Cela affecte vos PC et ne peut être échangé.\nVeuillez ajuster vos compétences actives."
+        },
+        {
+          "id": 162,
+          "en": "<U+001E>Ⰱ<U+001E>ⴁChange Character",
+          "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger de perso"
+        },
+        {
+          "id": 163,
+          "en": "<U+0011>PGun<U+0011>d",
+          "fr": "<U+0011>PArbalète / Fusil<U+0011>d"
+        },
+        {
+          "id": 164,
+          "en": "<U+0011>PPole<U+0011>d",
+          "fr": "<U+0011>PBâton de combat<U+0011>d"
+        },
+        {
+          "id": 165,
+          "en": "<U+0011>PLarge Shield<U+0011>d",
+          "fr": "<U+0011>PGrand bouclier<U+0011>d"
+        },
+        {
+          "id": 166,
+          "en": "<U+0011>PHeadband<U+0011>d",
+          "fr": "<U+0011>PBandeau<U+0011>d"
+        },
+        {
+          "id": 167,
+          "en": "<U+0011>PChestplate<U+0011>d",
+          "fr": "<U+0011>PPlastron<U+0011>d"
+        },
+        {
+          "id": 168,
+          "en": "Commando",
+          "fr": "Attaquant"
+        },
+        {
+          "id": 169,
+          "en": "Ravager",
+          "fr": "Ravageur"
+        },
+        {
+          "id": 170,
+          "en": "Medic",
+          "fr": "Soigneur"
+        },
+        {
+          "id": 171,
+          "en": "Change Assist",
+          "fr": "Changer soutien"
+        },
+        {
+          "id": 172,
+          "en": "Remove Assist",
+          "fr": "Retirer soutien"
+        },
+        {
+          "id": 173,
+          "en": "<U+001E>、Default Level",
+          "fr": "<U+001E>、Niveau par défaut"
+        },
+        {
+          "id": 174,
+          "en": "<U+001E>老Confirm",
+          "fr": "<U+001E>老Confirmer"
+        },
+        {
+          "id": 175,
+          "en": "<U+001E>脁Back",
+          "fr": "<U+001E>脁Retour"
+        },
+        {
+          "id": 176,
+          "en": "Change level settings.",
+          "fr": "Modifier les réglages de niveau."
+        },
+        {
+          "id": 177,
+          "en": "Change Lv",
+          "fr": "Changer Niv."
+        },
+        {
+          "id": 178,
+          "en": "Optimize equipment after level adjustment?",
+          "fr": "Optimiser l'équipement après le changement de niveau ?"
+        },
+        {
+          "id": 179,
+          "en": "<U+001E>、Edit Party",
+          "fr": "<U+001E>、Équipe"
+        },
+        {
+          "id": 180,
+          "en": "Can only equip one ability\nbranching from <U+0019>.\n<U+0019> has been removed.",
+          "fr": "Une seule compétence dérivée\nde <U+0019> peut être équipée.\n<U+0019> a été retiré."
+        },
+        {
+          "id": 181,
+          "en": "Disabled",
+          "fr": "Désactivé"
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "count": 118,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Customize attacks and passive abilities.",
+          "fr": "Personnaliser les attaques et compétences passives."
+        },
+        {
+          "id": 1,
+          "en": "Equip weapons and armor.",
+          "fr": "Équiper des armes et des armures."
+        },
+        {
+          "id": 2,
+          "en": "Equip accessories.",
+          "fr": "Équiper des accessoires."
+        },
+        {
+          "id": 3,
+          "en": "Equip summoned beasts.",
+          "fr": "Équiper des Chimérites."
+        },
+        {
+          "id": 4,
+          "en": "View special abilities and moves performed during EX Mode.",
+          "fr": "Voir les compétences spéciales et attaques en Mode EX."
+        },
+        {
+          "id": 5,
+          "en": "View list of prizes available through Battlegen.",
+          "fr": "Voir la liste des objets obtenables par Génération."
+        },
+        {
+          "id": 6,
+          "en": "View list of accomplishments.",
+          "fr": "Voir la liste des exploits."
+        },
+        {
+          "id": 7,
+          "en": "Purchase items and accessories.",
+          "fr": "Acheter des objets et des accessoires."
+        },
+        {
+          "id": 8,
+          "en": "Configure game options.",
+          "fr": "Configurer les options du jeu."
+        },
+        {
+          "id": 9,
+          "en": "Set abilities to <U+001E>⼁ and <U+001E>、.",
+          "fr": "Attribuer des compétences à <U+001E>⼁ et <U+001E>、."
+        },
+        {
+          "id": 10,
+          "en": "Attacks that take opponents' bravery.",
+          "fr": "Attaques volant la Bravoure de l'ennemi."
+        },
+        {
+          "id": 11,
+          "en": "While on the ground, press <U+001E>⼁ with <U+001E>ሁ neutral.",
+          "fr": "Au sol, appuyez sur <U+001E>⼁ avec <U+001E>ሁ au neutre."
+        },
+        {
+          "id": 14,
+          "en": "While in midair, press <U+001E>⼁ with <U+001E>ሁ neutral.",
+          "fr": "Dans les airs, appuyez sur <U+001E>⼁ avec <U+001E>ሁ au neutre."
+        },
+        {
+          "id": 17,
+          "en": "Moves that combo after other attacks.",
+          "fr": "Attaques enchaînables après d'autres coups."
+        },
+        {
+          "id": 18,
+          "en": "Attacks that damage opponents' HP.",
+          "fr": "Attaques infligeant des dégâts aux PV ennemis."
+        },
+        {
+          "id": 19,
+          "en": "While on the ground, press <U+001E>、 with <U+001E>ሁ neutral.",
+          "fr": "Au sol, appuyez sur <U+001E>、 avec <U+001E>ሁ au neutre."
+        },
+        {
+          "id": 22,
+          "en": "While in midair, press <U+001E>、 with <U+001E>ሁ neutral.",
+          "fr": "Dans les airs, appuyez sur <U+001E>、 avec <U+001E>ሁ au neutre."
+        },
+        {
+          "id": 23,
+          "en": "While in midair, press <U+001E>、 + <U+001E>ሁ towards foe.",
+          "fr": "Dans les airs, appuyez sur <U+001E>、 + <U+001E>ሁ vers l'ennemi."
+        },
+        {
+          "id": 24,
+          "en": "While in midair, press <U+001E>、 + <U+001E>ሁ away from foe.",
+          "fr": "Dans les airs, appuyez sur <U+001E>、 + <U+001E>ሁ à l'opposé."
+        },
+        {
+          "id": 25,
+          "en": "Enable various non-attack abilities.",
+          "fr": "Activer diverses compétences hors attaque."
+        },
+        {
+          "id": 26,
+          "en": "Abilities triggered by button presses.",
+          "fr": "Compétences déclenchées par une touche."
+        },
+        {
+          "id": 27,
+          "en": "Passive abilities that are always active.",
+          "fr": "Compétences passives toujours actives."
+        },
+        {
+          "id": 28,
+          "en": "Abilities triggered in certain circumstances.",
+          "fr": "Compétences déclenchées sous certaines conditions."
+        },
+        {
+          "id": 29,
+          "en": "Select an ability to enable.",
+          "fr": "Choisissez une compétence à activer."
+        },
+        {
+          "id": 30,
+          "en": "Return all abilities to the game defaults.",
+          "fr": "Rétablir toutes les compétences par défaut."
+        },
+        {
+          "id": 31,
+          "en": "Disable all currently set abilities.",
+          "fr": "Désactiver toutes les compétences actives."
+        },
+        {
+          "id": 32,
+          "en": "View all known abilities.",
+          "fr": "Afficher toutes les compétences apprises."
+        },
+        {
+          "id": 33,
+          "en": "Sort abilities by type.",
+          "fr": "Trier les compétences par type."
+        },
+        {
+          "id": 34,
+          "en": "Sort by AP (descending).",
+          "fr": "Trier par PC (décroissant)."
+        },
+        {
+          "id": 35,
+          "en": "Sort by AP (ascending).",
+          "fr": "Trier par PC (croissant)."
+        },
+        {
+          "id": 36,
+          "en": "Sort the enabled abilities at the top.",
+          "fr": "Afficher les compétences actives en haut."
+        },
+        {
+          "id": 37,
+          "en": "Equip items.",
+          "fr": "Équiper des objets."
+        },
+        {
+          "id": 38,
+          "en": "Equip items that mainly raise attack.",
+          "fr": "Équiper des objets augmentant surtout l'attaque."
+        },
+        {
+          "id": 39,
+          "en": "Equip items that mainly raise defense.",
+          "fr": "Équiper des objets augmentant surtout la défense."
+        },
+        {
+          "id": 40,
+          "en": "Equip items that mainly raise bravery.",
+          "fr": "Équiper des objets augmentant surtout la Bravoure."
+        },
+        {
+          "id": 41,
+          "en": "Equip items that mainly increase HP.",
+          "fr": "Équiper des objets augmentant surtout les PV."
+        },
+        {
+          "id": 42,
+          "en": "Select an item to equip.",
+          "fr": "Choisissez un objet à équiper."
+        },
+        {
+          "id": 43,
+          "en": "Sort by equipment type.",
+          "fr": "Trier par type d'équipement."
+        },
+        {
+          "id": 44,
+          "en": "Sort by equipment level (descending).",
+          "fr": "Trier par niveau requis (décroissant)."
+        },
+        {
+          "id": 45,
+          "en": "Sort by equipment level (ascending).",
+          "fr": "Trier par niveau requis (croissant)."
+        },
+        {
+          "id": 46,
+          "en": "Sort by equipment stats (descending).",
+          "fr": "Trier par attributs (décroissant)."
+        },
+        {
+          "id": 47,
+          "en": "Sort by equipment stats (ascending).",
+          "fr": "Trier par attributs (croissant)."
+        },
+        {
+          "id": 48,
+          "en": "Remove currently equipped items.",
+          "fr": "Retirer l'équipement actuel."
+        },
+        {
+          "id": 49,
+          "en": "Select something to unequip.",
+          "fr": "Choisissez un objet à retirer."
+        },
+        {
+          "id": 50,
+          "en": "Remove all currently equipped items.",
+          "fr": "Retirer tout l'équipement actuel."
+        },
+        {
+          "id": 51,
+          "en": "Automatically equip the items with the highest stats.",
+          "fr": "Équiper automatiquement les meilleurs objets."
+        },
+        {
+          "id": 52,
+          "en": "Equip accessories.",
+          "fr": "Équiper des accessoires."
+        },
+        {
+          "id": 53,
+          "en": "Equip something to this slot.",
+          "fr": "Équiper un objet dans cet emplacement."
+        },
+        {
+          "id": 54,
+          "en": "Select an accessory to equip.",
+          "fr": "Choisissez un accessoire à équiper."
+        },
+        {
+          "id": 55,
+          "en": "Sort accessories by type.",
+          "fr": "Trier les accessoires par type."
+        },
+        {
+          "id": 56,
+          "en": "Sort accessories by rank (descending).",
+          "fr": "Trier les accessoires par rang (décroissant)."
+        },
+        {
+          "id": 57,
+          "en": "Sort accessories by rank (ascending).",
+          "fr": "Trier les accessoires par rang (croissant)."
+        },
+        {
+          "id": 58,
+          "en": "Sort basic accessories at the top.",
+          "fr": "Afficher les accessoires de base en haut."
+        },
+        {
+          "id": 59,
+          "en": "Sort booster accessories at the top.",
+          "fr": "Afficher les accessoires boost en haut."
+        },
+        {
+          "id": 60,
+          "en": "Sort special accessories at the top.",
+          "fr": "Afficher les accessoires spéciaux en haut."
+        },
+        {
+          "id": 61,
+          "en": "Sort trade accessories at the top.",
+          "fr": "Afficher les accessoires d'échange en haut."
+        },
+        {
+          "id": 62,
+          "en": "Remove currently equipped accessories.",
+          "fr": "Retirer les accessoires équipés."
+        },
+        {
+          "id": 63,
+          "en": "Select an accessory to remove.",
+          "fr": "Choisissez un accessoire à retirer."
+        },
+        {
+          "id": 64,
+          "en": "Remove all currently equipped accessories.",
+          "fr": "Retirer tous les accessoires équipés."
+        },
+        {
+          "id": 65,
+          "en": "Equip Summonstones.",
+          "fr": "Équiper des Chimérites."
+        },
+        {
+          "id": 66,
+          "en": "Select a Summonstone to equip.",
+          "fr": "Choisissez une Chimérite à équiper."
+        },
+        {
+          "id": 67,
+          "en": "Remove currently equipped Summonstones.",
+          "fr": "Retirer les Chimérites équipées."
+        },
+        {
+          "id": 68,
+          "en": "Set reserves to auto-equip while Summonstones charge.",
+          "fr": "Définir l'équipement auto pendant la recharge."
+        },
+        {
+          "id": 69,
+          "en": "Press <U+001E>老 to set the order.",
+          "fr": "Pressez <U+001E>老 pour définir l'ordre."
+        },
+        {
+          "id": 70,
+          "en": "Disable automatic Summonstone equipping.",
+          "fr": "Désactiver l'équipement auto des Chimérites."
+        },
+        {
+          "id": 71,
+          "en": "View the character's EX Burst moves.",
+          "fr": "Voir les Exploits EX du personnage."
+        },
+        {
+          "id": 72,
+          "en": "View special effects gained while in EX Mode.",
+          "fr": "Voir les effets spéciaux du Mode EX."
+        },
+        {
+          "id": 73,
+          "en": "View conditions to generate Battlegen prizes.",
+          "fr": "Voir les conditions de Génération d'objets."
+        },
+        {
+          "id": 74,
+          "en": "Sort by prize type.",
+          "fr": "Trier par type de récompense."
+        },
+        {
+          "id": 75,
+          "en": "Sort by target needed to generate prize.",
+          "fr": "Trier par cible requise."
+        },
+        {
+          "id": 76,
+          "en": "Sort by action needed to generate prize.",
+          "fr": "Trier par action requise."
+        },
+        {
+          "id": 77,
+          "en": "Sort by likelihood of prize generation.",
+          "fr": "Trier par probabilité d'obtention."
+        },
+        {
+          "id": 78,
+          "en": "View details of accomplishments.",
+          "fr": "Voir le détail des exploits."
+        },
+        {
+          "id": 79,
+          "en": "Sort by new items + by type.",
+          "fr": "Trier par nouveauté et par type."
+        },
+        {
+          "id": 80,
+          "en": "Sort by accomplishment number.",
+          "fr": "Trier par numéro d'exploit."
+        },
+        {
+          "id": 81,
+          "en": "Sort by progress.",
+          "fr": "Trier par progression."
+        },
+        {
+          "id": 82,
+          "en": "Sort by reward.",
+          "fr": "Trier par récompense."
+        },
+        {
+          "id": 83,
+          "en": "Sort by conditions.",
+          "fr": "Trier par condition."
+        },
+        {
+          "id": 84,
+          "en": "Purchase items.",
+          "fr": "Acheter des objets."
+        },
+        {
+          "id": 85,
+          "en": "Select an item to purchase.",
+          "fr": "Choisissez un objet à acheter."
+        },
+        {
+          "id": 86,
+          "en": "How many would you like?",
+          "fr": "Combien en voulez-vous ?"
+        },
+        {
+          "id": 87,
+          "en": "Sell items.",
+          "fr": "Vendre des objets."
+        },
+        {
+          "id": 88,
+          "en": "Select an item to sell.",
+          "fr": "Choisissez un objet à vendre."
+        },
+        {
+          "id": 89,
+          "en": "How many would you like to sell?",
+          "fr": "Combien voulez-vous en vendre ?"
+        },
+        {
+          "id": 90,
+          "en": "You cannot select this yet.",
+          "fr": "Sélection impossible pour le moment."
+        },
+        {
+          "id": 91,
+          "en": "You cannot view missions yet.",
+          "fr": "Consultation des missions impossible pour le moment."
+        },
+        {
+          "id": 92,
+          "en": "The shop is not open yet.",
+          "fr": "La boutique n'est pas encore ouverte."
+        },
+        {
+          "id": 93,
+          "en": "Select an assist character to summon in battle.",
+          "fr": "Choisissez un personnage de soutien à invoquer."
+        },
+        {
+          "id": 94,
+          "en": "Change a character's level.",
+          "fr": "Modifier le niveau d'un personnage."
+        },
+        {
+          "id": 95,
+          "en": "View hints and tips related to battles.",
+          "fr": "Voir les astuces et conseils de combat."
+        },
+        {
+          "id": 96,
+          "en": "Configures Play Plan options.",
+          "fr": "Configure les options du Plan de jeu."
+        },
+        {
+          "id": 97,
+          "en": "Opens the Calendar/Mognet menu.",
+          "fr": "Ouvre le menu Calendrier / Mog-Poste."
+        },
+        {
+          "id": 98,
+          "en": "Sets an assist character.",
+          "fr": "Définit un personnage de soutien."
+        },
+        {
+          "id": 99,
+          "en": "Remove currently selected assist.",
+          "fr": "Retirer le soutien sélectionné."
+        },
+        {
+          "id": 100,
+          "en": "Select an assist character.",
+          "fr": "Choisissez un personnage de soutien."
+        },
+        {
+          "id": 102,
+          "en": "Change your level.",
+          "fr": "Modifier votre niveau."
+        },
+        {
+          "id": 103,
+          "en": "Select a character to customize.",
+          "fr": "Choisissez un personnage à personnaliser."
+        },
+        {
+          "id": 104,
+          "en": "Sort by disabled items.",
+          "fr": "Trier par objets désactivés."
+        },
+        {
+          "id": 105,
+          "en": "Sort by disabled accessories.",
+          "fr": "Trier par accessoires désactivés."
+        },
+        {
+          "id": 106,
+          "en": "Displays assist character information.",
+          "fr": "Affiche les infos du personnage de soutien."
+        },
+        {
+          "id": 107,
+          "en": "No assist character selected.",
+          "fr": "Aucun personnage de soutien sélectionné."
+        },
+        {
+          "id": 108,
+          "en": "Configure game options here.",
+          "fr": "Configurer les options du jeu."
+        },
+        {
+          "id": 109,
+          "en": "You cannot adjust level settings at this time.",
+          "fr": "Réglage du niveau impossible pour le moment."
+        },
+        {
+          "id": 111,
+          "en": "Press <U+001E>老 and <U+001E>ȁ to change ability button settings.",
+          "fr": "Pressez <U+001E>老 et <U+001E>ȁ pour modifier les touches."
+        },
+        {
+          "id": 118,
+          "en": "The chocobo will rest while you are in the Labyrinth.",
+          "fr": "Le chocobo se repose tant que vous êtes au Labyrinthe."
+        },
+        {
+          "id": 119,
+          "en": "Cannot receive bonuses or letters in the Labyrinth.",
+          "fr": "Bonus et courriers indisponibles dans le Labyrinthe."
+        },
+        {
+          "id": 120,
+          "en": "Adjusts battle system and balance settings.",
+          "fr": "Ajuste le système et l'équilibrage des combats."
+        },
+        {
+          "id": 121,
+          "en": "Disables selected items.",
+          "fr": "Désactive les objets sélectionnés."
+        },
+        {
+          "id": 122,
+          "en": "Disables selected accessories.",
+          "fr": "Désactive les accessoires sélectionnés."
+        },
+        {
+          "id": 123,
+          "en": "Disables selected Summonstones.",
+          "fr": "Désactive les Chimérites sélectionnées."
+        },
+        {
+          "id": 124,
+          "en": "Disables selected battle settings.",
+          "fr": "Désactive les réglages de combat sélectionnés."
+        },
+        {
+          "id": 125,
+          "en": "This is a confirmation screen.\nPreset rules cannot be altered.",
+          "fr": "Écran de confirmation.\nLes règles prédéfinies sont non modifiables."
+        },
+        {
+          "id": 126,
+          "en": "While on the ground, press <U+001E>⼁ + <U+001E>ሁ towards foe.",
+          "fr": "Au sol, appuyez sur <U+001E>⼁ + <U+001E>ሁ vers l'ennemi."
+        },
+        {
+          "id": 127,
+          "en": "While on the ground, press <U+001E>⼁ + <U+001E>ሁ away from foe.",
+          "fr": "Au sol, appuyez sur <U+001E>⼁ + <U+001E>ሁ à l'opposé."
+        },
+        {
+          "id": 128,
+          "en": "While in midair, press <U+001E>⼁ + <U+001E>ሁ towards foe.",
+          "fr": "Dans les airs, appuyez sur <U+001E>⼁ + <U+001E>ሁ vers l'ennemi."
+        },
+        {
+          "id": 129,
+          "en": "While in midair, press <U+001E>⼁ + <U+001E>ሁ away from foe.",
+          "fr": "Dans les airs, appuyez sur <U+001E>⼁ + <U+001E>ሁ à l'opposé."
+        },
+        {
+          "id": 130,
+          "en": "While on the ground, press <U+001E>、 + <U+001E>ሁ towards foe.",
+          "fr": "Au sol, appuyez sur <U+001E>、 + <U+001E>ሁ vers l'ennemi."
+        },
+        {
+          "id": 131,
+          "en": "While on the ground, press <U+001E>、 + <U+001E>ሁ away from foe.",
+          "fr": "Au sol, appuyez sur <U+001E>、 + <U+001E>ሁ à l'opposé."
+        }
+      ]
+    },
+    {
+      "sub_index": 2,
+      "count": 51,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Buy",
+          "fr": "Acheter"
+        },
+        {
+          "id": 1,
+          "en": "Sell",
+          "fr": "Vendre"
+        },
+        {
+          "id": 2,
+          "en": "Held",
+          "fr": "Possédés"
+        },
+        {
+          "id": 3,
+          "en": "/",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "x",
+          "fr": "x"
+        },
+        {
+          "id": 5,
+          "en": "　",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "This gear is currently equipped.\nSell anyway?",
+          "fr": "Cet équipement est actuellement porté.\nLe vendre quand même ?"
+        },
+        {
+          "id": 7,
+          "en": "This accessory is currently equipped.\nSell anyway?",
+          "fr": "Cet accessoire est actuellement porté.\nLe vendre quand même ?"
+        },
+        {
+          "id": 8,
+          "en": "This affects your CP and cannot be sold.\nPlease adjust your abilities.",
+          "fr": "Cet objet affecte vos PC et ne peut être vendu.\nAjustez vos compétences."
+        },
+        {
+          "id": 9,
+          "en": "Will you equip this now?",
+          "fr": "Voulez-vous l'équiper maintenant ?"
+        },
+        {
+          "id": 10,
+          "en": "Gear equipped.",
+          "fr": "Équipement mis en place."
+        },
+        {
+          "id": 11,
+          "en": "<U+001E>␁<U+001E>━Set",
+          "fr": "<U+001E>␁<U+001E>━Équiper"
+        },
+        {
+          "id": 12,
+          "en": "<U+001E>Ⰱ<U+001E>ⴁSwitch category",
+          "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger catégorie"
+        },
+        {
+          "id": 13,
+          "en": "<U+001E>、Characters",
+          "fr": "<U+001E>、Personnages"
+        },
+        {
+          "id": 14,
+          "en": "<U+001E>⸁Sort",
+          "fr": "<U+001E>⸁Trier"
+        },
+        {
+          "id": 15,
+          "en": "You can trade for these items.",
+          "fr": "Vous pouvez obtenir ces objets par échange."
+        },
+        {
+          "id": 16,
+          "en": "Accept this trade?",
+          "fr": "Accepter cet échange ?"
+        },
+        {
+          "id": 17,
+          "en": "This gear is currently equipped.\nTrade it anyway?",
+          "fr": "Cet équipement est actuellement porté.\nL'échanger quand même ?"
+        },
+        {
+          "id": 18,
+          "en": "<U+FF08>",
+          "fr": ""
+        },
+        {
+          "id": 19,
+          "en": "<U+FF09>",
+          "fr": ""
+        },
+        {
+          "id": 20,
+          "en": "GIL <U+0013>",
+          "fr": "GILS <U+0013>"
+        },
+        {
+          "id": 21,
+          "en": "Gained an accessory slot!",
+          "fr": "Emplacement d'accessoire gagné !"
+        },
+        {
+          "id": 22,
+          "en": "Learned <U+0019>!",
+          "fr": "Compétence apprise : <U+0019> !"
+        },
+        {
+          "id": 23,
+          "en": "<U+0010>膁<U+FF01>Level increased by <U+0013>! (<U+0013>→<U+0013>)",
+          "fr": "<U+0010>?<U+FF01>Niveau augment? de <U+0013> ! (<U+0013>?<U+0013>)"
+        },
+        {
+          "id": 24,
+          "en": "Learned <U+0010>脁<U+FF81><U+0019><U+001B>!",
+          "fr": "Compétence apprise : <U+0010>脁<U+FF81><U+0019><U+001B> !"
+        },
+        {
+          "id": 25,
+          "en": "Skill slots full.\nSelect a skill to discard.",
+          "fr": "Emplacements pleins.\nChoisissez une compétence à remplacer."
+        },
+        {
+          "id": 26,
+          "en": "New <U+0010>膁<U+FF01>Limited Item<U+001B> in the shop!",
+          "fr": "Nouvel <U+0010>膁<U+FF01>objet limité<U+001B> en boutique !"
+        },
+        {
+          "id": 27,
+          "en": "My Rules",
+          "fr": "Mes règles"
+        },
+        {
+          "id": 28,
+          "en": "Preset Rules",
+          "fr": "Règles prédéfinies"
+        },
+        {
+          "id": 30,
+          "en": "Last Update: <U+0013>",
+          "fr": "Dernière mise à jour : <U+0013>"
+        },
+        {
+          "id": 31,
+          "en": "Edit",
+          "fr": "Modifier"
+        },
+        {
+          "id": 32,
+          "en": "Change Name",
+          "fr": "Changer le nom"
+        },
+        {
+          "id": 33,
+          "en": "Assign to Battles",
+          "fr": "Affecter aux combats"
+        },
+        {
+          "id": 34,
+          "en": "Delete",
+          "fr": "Supprimer"
+        },
+        {
+          "id": 35,
+          "en": "Return category settings to default?",
+          "fr": "Rétablir les réglages par défaut ?"
+        },
+        {
+          "id": 36,
+          "en": "Delete this rule?",
+          "fr": "Supprimer cette règle ?"
+        },
+        {
+          "id": 37,
+          "en": "Disable this category",
+          "fr": "Désactiver cette catégorie"
+        },
+        {
+          "id": 38,
+          "en": "<U+001E>、Default (All)",
+          "fr": "<U+001E>、Défaut (Tout)"
+        },
+        {
+          "id": 39,
+          "en": "Calendar Bonus",
+          "fr": "Bonus du calendrier"
+        },
+        {
+          "id": 40,
+          "en": "Artifacts",
+          "fr": "Artefacts"
+        },
+        {
+          "id": 41,
+          "en": "No Rule",
+          "fr": "Aucune règle"
+        },
+        {
+          "id": 42,
+          "en": "No Name",
+          "fr": "Sans nom"
+        },
+        {
+          "id": 43,
+          "en": "Disable this category",
+          "fr": "Désactiver cette catégorie"
+        },
+        {
+          "id": 44,
+          "en": "Disable all calendar bonuses",
+          "fr": "Désactiver tous les bonus calendrier"
+        },
+        {
+          "id": 45,
+          "en": "Disable all artifacts",
+          "fr": "Désactiver tous les artéfacts"
+        },
+        {
+          "id": 46,
+          "en": "<U+001E>、Return to default",
+          "fr": "<U+001E>、Rétablir par défaut"
+        },
+        {
+          "id": 47,
+          "en": "Disable all entries in this category?",
+          "fr": "Désactiver toutes les entrées de cette catégorie ?"
+        },
+        {
+          "id": 48,
+          "en": "Enable all entries in this category?",
+          "fr": "Activer toutes les entrées de cette catégorie ?"
+        },
+        {
+          "id": 49,
+          "en": "<U+001E>、Disable All",
+          "fr": "<U+001E>、Tout désactiver"
+        },
+        {
+          "id": 50,
+          "en": "<U+001E>、Enable All",
+          "fr": "<U+001E>、Tout activer"
+        },
+        {
+          "id": 51,
+          "en": "Remove from Wireless",
+          "fr": "Retirer du mode sans fil"
+        }
+      ]
+    },
+    {
+      "sub_index": 3,
+      "count": 15,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Extra Slot",
+          "fr": "Emplacement bonus"
+        },
+        {
+          "id": 1,
+          "en": "Level Up",
+          "fr": "Gain de niveau"
+        },
+        {
+          "id": 24,
+          "en": "<U+001E> Use Machines",
+          "fr": "<U+001E> Port des machines"
+        },
+        {
+          "id": 25,
+          "en": "<U+001E> Dancer's Garb",
+          "fr": "<U+001E> Tenue de danseuse"
+        },
+        {
+          "id": 26,
+          "en": "<U+001E> RPG Mode Boost",
+          "fr": "<U+001E> Bonus Mode RPG"
+        },
+        {
+          "id": 27,
+          "en": "<U+001E> Peltast's Gear",
+          "fr": "<U+001E> Tenue de peltaste"
+        },
+        {
+          "id": 28,
+          "en": "<U+001E> Hopelite's Gear",
+          "fr": "<U+001E> Tenue d'hoplite"
+        },
+        {
+          "id": 29,
+          "en": "<U+001E> Mage's Gear",
+          "fr": "<U+001E> Tenue de mage"
+        },
+        {
+          "id": 30,
+          "en": "<U+001E> Ranger's Gear",
+          "fr": "<U+001E> Tenue de rôdeur"
+        },
+        {
+          "id": 31,
+          "en": "<U+001E> Knight's Gear",
+          "fr": "<U+001E> Tenue de chevalier"
+        },
+        {
+          "id": 32,
+          "en": "<U+001E> Thief's Gear",
+          "fr": "<U+001E> Tenue de voleur"
+        },
+        {
+          "id": 33,
+          "en": "<U+001E> Infantry Gear",
+          "fr": "<U+001E> Tenue de fantassin"
+        },
+        {
+          "id": 34,
+          "en": "<U+001E> Bard's Gear",
+          "fr": "<U+001E> Tenue de barde"
+        },
+        {
+          "id": 35,
+          "en": "<U+001E> Cavalier's Gear",
+          "fr": "<U+001E> Tenue de cavalier"
+        },
+        {
+          "id": 36,
+          "en": "<U+001E> Evoker's Gear",
+          "fr": "<U+001E> Tenue d'évocateur"
+        }
+      ]
+    },
+    {
+      "sub_index": 4,
+      "count": 18,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Adds 1 accessory slot",
+          "fr": "Ajoute 1 emplacement d'accessoire"
+        },
+        {
+          "id": 1,
+          "en": "Adds 1 level",
+          "fr": "Ajoute 1 niveau"
+        },
+        {
+          "id": 27,
+          "en": "Cannot learn anything else!",
+          "fr": "Impossible d'en apprendre davantage !"
+        },
+        {
+          "id": 28,
+          "en": "Cannot gain any more slots!",
+          "fr": "Impossible d'ajouter d'autres emplacements !"
+        },
+        {
+          "id": 29,
+          "en": "Cannot purchase any more levels!",
+          "fr": "Impossible d'acheter d'autres niveaux !"
+        },
+        {
+          "id": 52,
+          "en": "<U+001E> Strengthens RPG Mode",
+          "fr": "<U+001E> Renforce le Mode RPG"
+        },
+        {
+          "id": 53,
+          "en": "<U+001E> Enables dancer's garb use",
+          "fr": "<U+001E> Permet de porter les tenues de danseuse"
+        },
+        {
+          "id": 54,
+          "en": "<U+001E> Enables machine use",
+          "fr": "<U+001E> Permet d'utiliser les machines"
+        },
+        {
+          "id": 55,
+          "en": "<U+001E> Enables sword, dagger,\ngreatsword, katana use",
+          "fr": "<U+001E> Permet d'équiper épées, dagues,\népées lourdes et katanas"
+        },
+        {
+          "id": 56,
+          "en": "<U+001E> Enables spear, axe, grappling\nweapon use",
+          "fr": "<U+001E> Permet d'équiper lances, haches\net armes de pugilat"
+        },
+        {
+          "id": 57,
+          "en": "<U+001E> Enables rod, staff, pole use",
+          "fr": "<U+001E> Permet d'équiper sceptres, bâtons\net lances longues"
+        },
+        {
+          "id": 58,
+          "en": "<U+001E> Enables thrown weapon,\ninstrument, gun use",
+          "fr": "<U+001E> Permet d'équiper armes de jet,\ninstruments et fusils"
+        },
+        {
+          "id": 59,
+          "en": "<U+001E> Enables shield, large shield\nuse",
+          "fr": "<U+001E> Permet d'équiper boucliers\net pavois"
+        },
+        {
+          "id": 60,
+          "en": "<U+001E> Enables bangle, gauntlet,\nparrying weapon use",
+          "fr": "<U+001E> Permet d'équiper bracelets,\ngantelets et armes de parade"
+        },
+        {
+          "id": 61,
+          "en": "<U+001E> Enables helm, hat use",
+          "fr": "<U+001E> Permet d'équiper heaumes\net chapeaux"
+        },
+        {
+          "id": 62,
+          "en": "<U+001E> Enables hairpin, headband\nuse",
+          "fr": "<U+001E> Permet d'équiper épingles\net bandeaux"
+        },
+        {
+          "id": 63,
+          "en": "<U+001E> Enables light armor, heavy\narmor, chestplate use",
+          "fr": "<U+001E> Permet d'équiper armures légères,\narmures lourdes et plastrons"
+        },
+        {
+          "id": 64,
+          "en": "<U+001E> Enables clothing, robe use",
+          "fr": "<U+001E> Permet d'équiper habits\net robes"
+        }
+      ]
+    },
+    {
+      "sub_index": 5,
+      "count": 12,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Shop",
+          "fr": "Boutique"
+        },
+        {
+          "id": 1,
+          "en": "◆Buying and Selling Items",
+          "fr": "◆Acheter et vendre des objets"
+        },
+        {
+          "id": 2,
+          "en": "◆Trading",
+          "fr": "◆Échanges"
+        },
+        {
+          "id": 3,
+          "en": "◆The \"Etc.\" Category",
+          "fr": "◆La catégorie « Divers »"
+        },
+        {
+          "id": 4,
+          "en": "◆Stocking Items",
+          "fr": "◆Approvisionner la boutique"
+        },
+        {
+          "id": 5,
+          "en": "Heya! How ya doing? It's merriest of the merry, Rikku!\nAnd I'm ready to tell ya all about the Shop Menu!\n\nSimply put, the <U+0010>膁<U+FF01>shop<U+001B> is where <U+0010>脁<U+FF81>you use gil to buy\nor sell items and accessories!<U+001B>\n\nHuuuh? You don't know how to look at a category\nbesides weapons? That's simple! <U+0010>脁<U+FF81>Press <U+001E>Ⰱ or <U+001E>ⴁ\nto switch categories!<U+001B>",
+          "fr": "Coucou ! Ça va ? C'est Rikku, toujours de bonne\nhumeur ! Je vais tout t'expliquer sur la Boutique !\n\nEn bref, la <U+0010>膁<U+FF01>boutique<U+001B> permet d'<U+0010>脁<U+FF81>acheter ou vendre\ndes objets et accessoires avec des gils !<U+001B>\n\nHein ? Tu sais pas changer de catégorie après\nles armes ? Facile ! <U+0010>脁<U+FF81>Presse <U+001E>Ⰱ ou <U+001E>ⴁ !<U+001B>"
+        },
+        {
+          "id": 6,
+          "en": "Oh yeah! <U+0010>膁<U+FF01>Summonstones<U+001B> and <U+0010>膁<U+FF01>artifacts<U+001B>\n<U+0010>脁<U+FF81>don't show up in the list<U+001B>.\n\nYou can't go selling a Summonstone, right?\nAnd artifacts are sold in the Artifacts menu.\n\nThat just about covers the basics! But before I forget,\nlook out for <U+0010>膁<U+FF01>special sale days<U+001B> to save some gil!",
+          "fr": "Ah oui ! Les <U+0010>膁<U+FF01>Chimérites<U+001B> et les <U+0010>膁<U+FF01>artéfacts<U+001B>\n<U+0010>脁<U+FF81>n'apparaissent pas dans la liste<U+001B>.\n\nOn ne vend pas une Chimérite, pas vrai ?\nEt les artéfacts se vendent dans leur menu dédié.\n\nVoilà les bases ! Et avant que j'oublie, guette\nles <U+0010>膁<U+FF01>jours de soldes<U+001B> pour économiser tes gils !"
+        },
+        {
+          "id": 7,
+          "en": "Hey, wanna know the secret about those items with\n<U+0015>␒ tags?\n\nYou might've noticed, but these are items you can't\njust buy. They're <U+0010>膁<U+FF01>trade goods<U+001B>! Besides using gil,\nyou'll need to <U+0010>脁<U+FF81>trade in some of your accessories or\nitems to purchase<U+001B> these goods. That make sense?",
+          "fr": "Tu veux connaître le secret des objets portant\nle symbole <U+0015>␒ ?\n\nTu l'as sûrement vu, on ne peut pas juste les\nacheter : ce sont des <U+0010>膁<U+FF01>objets d'échange<U+001B> ! En plus\ndes gils, il faut <U+0010>脁<U+FF81>troquer certains accessoires\nou objets<U+001B> pour les obtenir. Compris ?"
+        },
+        {
+          "id": 8,
+          "en": "That item you think is a piece of junk just might be a\ntrade good! Use <U+001E>老 to see if that item's worth\nsomething!\n\nRemember, you can always check out items or\naccessories that you can't buy to see what you'll\nneed to trade in!",
+          "fr": "Ce truc que tu prends pour un déchet est peut-\nêtre un matériau d'échange ! Presse <U+001E>老 pour\nvoir s'il a de la valeur !\n\nEt pense à inspecter les pièces bloquées pour\nvoir quels ingrédients il te faut réunir !"
+        },
+        {
+          "id": 9,
+          "en": "<U+0010>膁<U+FF01><U+0015>∑ category<U+001B> items <U+0010>脁<U+FF81>make your character even\nstronger<U+001B>!\n\nThese sweeet items can boost your inventory or level.\n\nOne more thing! <U+0010>脁<U+FF81>If you wanna give another\ncharacter a boost, make sure you're using them before\nentering the shop<U+001B> or else they won't get any\nstronger!",
+          "fr": "Les objets de la <U+0010>膁<U+FF01>catégorie <U+0015>∑<U+001B> <U+0010>脁<U+FF81>renforcent\nencore plus ton personnage<U+001B> !\n\nCes super objets augmentent tes emplacements\nou ton niveau.\n\nUn détail : <U+0010>脁<U+FF81>sélectionne le héros voulu avant\nd'entrer en boutique<U+001B>, sinon c'est un autre qui\nen profitera !"
+        },
+        {
+          "id": 10,
+          "en": "Alrighty, so here's what the different items can do!\n\n　<U+0010>膁<U+FF01>Extra Slots<U+001B>\n　　<U+0010>脁<U+FF81>Increases accessory slots by 1<U+001B>.\n　<U+0010>膁<U+FF01>Enable Equipment<U+001B>\n　　<U+0010>脁<U+FF81>Lets your character equip things they normally\n　　couldn't<U+001B>.\n\nNow go make the strongest character out there!",
+          "fr": "Allez, voici l'effet de ces objets spéciaux !\n\n　<U+0010>膁<U+FF01>Emplacements bonus<U+001B>\n　　<U+0010>脁<U+FF81>Ajoute 1 emplacement d'accessoire<U+001B>.\n　<U+0010>膁<U+FF01>Autorisation d'équipement<U+001B>\n　　<U+0010>脁<U+FF81>Permet de porter des pièces normalement\n　　inaccessibles<U+001B>.\n\nÀ toi de forger le guerrier ultime !"
+        },
+        {
+          "id": 11,
+          "en": "Now let's go over <U+0010>膁<U+FF01>when new stock<U+001B> becomes available.\n\nOne way <U+0010>脁<U+FF81>is to save up a certain amount of gil<U+001B>, while\nanother way is to <U+0010>脁<U+FF81>get new trade items and accessories<U+001B>!\nSo new stock'll appear depending on what you do!\n\n<U+0010>脁<U+FF81>Saving up your gil and getting new items or accessories<U+001B>\nis the quickest way to get your shop fully stocked!",
+          "fr": "Voyons maintenant <U+0010>膁<U+FF01>comment débloquer de\nnouveaux articles<U+001B>.\n\nIl faut soit <U+0010>脁<U+FF81>économiser un certain montant de\ngils<U+001B>, soit <U+0010>脁<U+FF81>obtenir de nouveaux matériaux et\naccessoires<U+001B> !\n\n<U+0010>脁<U+FF81>Amasser des gils et collecter du butin<U+001B> est le\nmoyen le plus rapide de remplir les rayons !"
+        }
+      ]
+    },
+    {
+      "sub_index": 6,
+      "count": 74,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Auto Berserk explanation",
+          "fr": "Explication Auto-Furie"
+        },
+        {
+          "id": 1,
+          "en": "Auto Reraise explanation",
+          "fr": "Explication Auto-Auréole"
+        },
+        {
+          "id": 2,
+          "en": "Auto Regen explanation",
+          "fr": "Explication Auto-Récup"
+        },
+        {
+          "id": 3,
+          "en": "Auto Hold explanation",
+          "fr": "Explication Auto-Blocage"
+        },
+        {
+          "id": 4,
+          "en": "Auto Copy explanation",
+          "fr": "Explication Auto-Copie"
+        },
+        {
+          "id": 5,
+          "en": "Auto Dispel explanation",
+          "fr": "Explication Auto-Dissipation"
+        },
+        {
+          "id": 6,
+          "en": "Berserk explanation",
+          "fr": "Explication Furie"
+        },
+        {
+          "id": 7,
+          "en": "Reraise explanation",
+          "fr": "Explication Auréole"
+        },
+        {
+          "id": 8,
+          "en": "Regen explanation",
+          "fr": "Explication Récup"
+        },
+        {
+          "id": 9,
+          "en": "Hold explanation",
+          "fr": "Explication Blocage"
+        },
+        {
+          "id": 10,
+          "en": "Copy explanation",
+          "fr": "Explication Copie"
+        },
+        {
+          "id": 11,
+          "en": "Dispel explanation",
+          "fr": "Explication Dissipation"
+        },
+        {
+          "id": 12,
+          "en": "Temper explanation",
+          "fr": "Explication Trempe"
+        },
+        {
+          "id": 13,
+          "en": "Bubble explanation",
+          "fr": "Explication Bulle"
+        },
+        {
+          "id": 14,
+          "en": "Bravery shielded for a time.\nDuration longer than Auto.",
+          "fr": "Bravoure protégée un moment.\nDurée plus longue qu'en Auto."
+        },
+        {
+          "id": 15,
+          "en": "Bravery shielded for a time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when BRV = 50% base value.<U+0011>d<U+001B>",
+          "fr": "Bravoure protégée un moment.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si BRV = 50 % valeur de base.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 16,
+          "en": "Protected from Break for a time.\nBRV is restored to base value.\nDuration longer than Auto.",
+          "fr": "Protégé du Choc Bravoure un moment.\nBRV restaurée à sa valeur de base.\nDurée plus longue qu'en Auto."
+        },
+        {
+          "id": 17,
+          "en": "Protected from Break for a time.\nBRV is restored to base value.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when BRV = 50% base value.<U+0011>d<U+001B>",
+          "fr": "Protégé du Choc Bravoure un moment.\nBRV restaurée à sa valeur de base.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si BRV = 50 % valeur de base.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 18,
+          "en": "Bravery frozen for a short time.\nDuration is shorter than Auto, but\ncan be devastating if timed right.",
+          "fr": "Bravoure figée un court instant.\nDurée plus courte qu'en Auto, mais\nredoutable au bon moment."
+        },
+        {
+          "id": 19,
+          "en": "Bravery frozen for a short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when stage bravery gained.<U+0011>d<U+001B>",
+          "fr": "Bravoure figée un court instant.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de Bravoure d'arène.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 20,
+          "en": "Bravery rises for a short time.\nMore effective than Auto.",
+          "fr": "La Bravoure augmente un court instant.\nPlus efficace qu'en Auto."
+        },
+        {
+          "id": 21,
+          "en": "Bravery rises for a short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when BRV = 50% base value.<U+0011>d<U+001B>",
+          "fr": "La Bravoure augmente un court instant.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si BRV = 50 % valeur de base.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 22,
+          "en": "Opponent's bravery prevented\nfrom rising for a short time.\nDuration longer than Auto.",
+          "fr": "Empêche la Bravoure adverse\nd'augmenter un court instant.\nDurée plus longue qu'en Auto."
+        },
+        {
+          "id": 23,
+          "en": "Opponent's bravery prevented\nfrom rising for a short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto summon when foe's BRV = 0.<U+0011>d<U+001B>",
+          "fr": "Empêche la Bravoure adverse\nd'augmenter un court instant.\n<U+0010>Ł<U+FF41><U+0011>ZInvocation auto si BRV ennemie = 0.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 24,
+          "en": "Opponent's bravery halved for a\nshort time. Base bravery halved.\nDuration longer than Auto.",
+          "fr": "Bravoure adverse réduite de moitié\nun court instant. BRV de base divisée par 2.\nDurée plus longue qu'en Auto."
+        },
+        {
+          "id": 25,
+          "en": "Opponent's bravery halved for a\nshort time. Base bravery halved.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe gains stage BRV.<U+0011>d<U+001B>",
+          "fr": "Bravoure adverse réduite de moitié\nun court instant. BRV de base divisée par 2.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de BRV d'arène ennemi.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 26,
+          "en": "Opponent's summons sealed for\na short time. Duration longer\nthan Auto.",
+          "fr": "Scelle les invocations adverses\nun court instant. Durée plus longue\nqu'en Auto."
+        },
+        {
+          "id": 27,
+          "en": "Opponent's summons sealed for\na short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe gains stage bravery.<U+0011>d<U+001B>",
+          "fr": "Scelle les invocations adverses\nun court instant.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de Bravoure d'arène ennemi.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 28,
+          "en": "Opponent's bravery decreases\nfor a short period of time.\nMore effective than Auto.",
+          "fr": "La Bravoure adverse diminue\npendant un court instant.\nPlus efficace qu'en Auto."
+        },
+        {
+          "id": 29,
+          "en": "Opponent's bravery decreases\nfor a short period of time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe gains stage bravery.<U+0011>d<U+001B>",
+          "fr": "La Bravoure adverse diminue\npendant un court instant.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de Bravoure d'arène ennemi.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 30,
+          "en": "Copies opponent's bravery.",
+          "fr": "Copie la Bravoure de l'ennemi."
+        },
+        {
+          "id": 31,
+          "en": "Copies opponent's bravery.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe's BRV = 3x base.<U+0011>d<U+001B>",
+          "fr": "Copie la Bravoure de l'ennemi.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si BRV ennemie = 3x valeur de base.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 32,
+          "en": "Matches opponent's bravery to\nyours.",
+          "fr": "Aligne la Bravoure de l'ennemi\nsur la vôtre."
+        },
+        {
+          "id": 33,
+          "en": "Matches opponent's bravery to\nyours.\n<U+0010>Ł<U+FF41><U+0011>ZAuto summon when bravery = 0.<U+0011>d<U+001B>",
+          "fr": "Aligne la Bravoure de l'ennemi\nsur la vôtre.\n<U+0010>Ł<U+FF41><U+0011>ZInvocation auto si Bravoure = 0.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 34,
+          "en": "50% chance of inflicting Break.",
+          "fr": "50 % de chances d'infliger un Choc Bravoure."
+        },
+        {
+          "id": 35,
+          "en": "50% chance of inflicting Break.\n<U+0010>Ł<U+FF41><U+0011>ZAuto summon when near death.<U+0011>d<U+001B>",
+          "fr": "50 % de chances d'infliger un Choc Bravoure.\n<U+0010>Ł<U+FF41><U+0011>ZInvocation auto en état critique.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 36,
+          "en": "Bravery boosted to 150%.",
+          "fr": "Bravoure augmentée à 150 %."
+        },
+        {
+          "id": 37,
+          "en": "Bravery boosted to 150%.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when stage bravery gained.<U+0011>d<U+001B>",
+          "fr": "Bravoure augmentée à 150 %.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de Bravoure d'arène.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 38,
+          "en": "Opponent's bravery falls to 0\nafter a set period of time.",
+          "fr": "La Bravoure de l'ennemi tombe à 0\nau bout d'un certain temps."
+        },
+        {
+          "id": 39,
+          "en": "Opponent's bravery frozen\nafter a set period of time.",
+          "fr": "La Bravoure de l'ennemi est figée\nau bout d'un certain temps."
+        },
+        {
+          "id": 40,
+          "en": "Opponent's bravery switched\nwith yours after a set period\nof time.",
+          "fr": "La Bravoure de l'ennemi est échangée\navec la vôtre au bout d'un certain\ntemps."
+        },
+        {
+          "id": 41,
+          "en": "Bravery tripled after a set\nperiod of time.",
+          "fr": "Bravoure triplée au bout d'un\ncertain temps."
+        },
+        {
+          "id": 42,
+          "en": "When opponent calls a summon,\ntheir bravery falls to 0.",
+          "fr": "Quand l'ennemi invoque,\nsa Bravoure tombe à 0."
+        },
+        {
+          "id": 43,
+          "en": "When opponent calls a summon,\ntheir bravery is frozen.",
+          "fr": "Quand l'ennemi invoque,\nsa Bravoure est figée."
+        },
+        {
+          "id": 44,
+          "en": "When opponent calls a summon,\ntheir bravery swaps with yours.",
+          "fr": "Quand l'ennemi invoque,\nsa Bravoure s'échange avec la vôtre."
+        },
+        {
+          "id": 45,
+          "en": "When opponent calls a summon,\nyour bravery is tripled.",
+          "fr": "Quand l'ennemi invoque,\nvotre Bravoure est triplée."
+        },
+        {
+          "id": 46,
+          "en": "For a period of time, bravery\ntripled when you take HP\ndamage.",
+          "fr": "Pendant un certain temps, Bravoure\ntriplée quand vous subissez des\ndégâts PV."
+        },
+        {
+          "id": 47,
+          "en": "For a period of time, absorb\ndouble the opponent's bravery\nwhen you take HP damage.",
+          "fr": "Pendant un certain temps, absorbe\nle double de la Bravoure adverse\nquand vous subissez des dégâts PV."
+        },
+        {
+          "id": 48,
+          "en": "For a period of time, when you\ndeal HP damage, opponent's\nbravery is halved.",
+          "fr": "Pendant un certain temps, quand vous\ninfligez des dégâts PV, la Bravoure\nadverse est réduite de moitié."
+        },
+        {
+          "id": 49,
+          "en": "Will either seal summons,\ninduce a summon, or destroy\nopponent's Summonstone.",
+          "fr": "Scelle les invocations, force une\ninvocation ou détruit la Chimérite\nde l'ennemi."
+        },
+        {
+          "id": 50,
+          "en": "Both fighters' bravery values\nare randomly shuffled.",
+          "fr": "Les valeurs de Bravoure des deux\ncombattants sont mélangées."
+        },
+        {
+          "id": 51,
+          "en": "Who knows what will happen...",
+          "fr": "Qui sait ce qui va se passer..."
+        },
+        {
+          "id": 52,
+          "en": "After a set period of time,\nopponent takes BRV damage\ncorresponding to your bravery.",
+          "fr": "Au bout d'un certain temps,\nl'ennemi subit des dégâts BRV\néquivalents à votre Bravoure."
+        },
+        {
+          "id": 53,
+          "en": "One digit of the opponent's\nbravery is blown away.",
+          "fr": "Un chiffre de la Bravoure de\nl'ennemi est soufflé."
+        },
+        {
+          "id": 54,
+          "en": "Opponent cannot see bravery\nfor a short period.",
+          "fr": "L'adversaire ne peut plus voir la\nBravoure pendant un court instant."
+        },
+        {
+          "id": 55,
+          "en": "After a set period of time,\nopponent loses bravery equal\nto the HP damage you take.",
+          "fr": "Au bout d'un certain temps,\nl'ennemi perd autant de Bravoure\nque les dégâts PV que vous subissez."
+        },
+        {
+          "id": 56,
+          "en": "Inflicts Break if opponent's\nbravery is a multiple of 5.",
+          "fr": "Inflige un Choc Bravoure si la\nBravoure adverse est un multiple de 5."
+        },
+        {
+          "id": 57,
+          "en": "Opponent's bravery is\nreduced by 1000.",
+          "fr": "La Bravoure de l'ennemi est\nréduite de 1000."
+        },
+        {
+          "id": 58,
+          "en": "Constantly reduces foe's\nbravery. The closer you are,\nthe greater the reduction.",
+          "fr": "Réduit constamment la Bravoure\nadverse. Plus vous êtes proche,\nplus la réduction est forte."
+        },
+        {
+          "id": 59,
+          "en": "Bravery doubled, but\nafterwards, quickly falls.",
+          "fr": "Bravoure doublée, mais\nchute rapidement par la suite."
+        },
+        {
+          "id": 60,
+          "en": "Bravery halved, but\nafterwards, quickly rises.",
+          "fr": "Bravoure réduite de moitié, mais\naugmente rapidement par la suite."
+        },
+        {
+          "id": 61,
+          "en": "For a short period, recover BRV\nto base value more quickly.",
+          "fr": "Pendant un court instant, récupère\nla BRV de base plus rapidement."
+        },
+        {
+          "id": 62,
+          "en": "A strike with the strongest of\nswords triples your bravery.\nBut if you're unlucky...",
+          "fr": "Un coup de la plus puissante des\népées triple votre Bravoure.\nMais si la chance vous fuit..."
+        },
+        {
+          "id": 63,
+          "en": "Focuses a massive energy beam\nat the foe, inflicting Break\nafter a set period of time.",
+          "fr": "Concentre un rayon d'énergie massif\nsur l'ennemi, infligeant un Choc\nBravoure après un certain temps."
+        },
+        {
+          "id": 64,
+          "en": "For a short period, opponent's\nbravery severely decreases.",
+          "fr": "Pendant un court instant, la Bravoure\nde l'ennemi diminue fortement."
+        },
+        {
+          "id": 65,
+          "en": "Constantly reduces foe's\nBRV. The farther you are,\nthe greater the reduction.",
+          "fr": "Réduit constamment la BRV\nadverse. Plus vous êtes loin,\nplus la réduction est forte."
+        },
+        {
+          "id": 66,
+          "en": "Cancels opponent's Break status.",
+          "fr": "Annule l'état Choc Bravoure\nde l'ennemi."
+        },
+        {
+          "id": 67,
+          "en": "Transfers 30% of both\nfighters' bravery to stage\nbravery.",
+          "fr": "Transfère 30 % de la Bravoure\ndes deux combattants vers la\nBravoure d'arène."
+        },
+        {
+          "id": 68,
+          "en": "Nullifies active summon effects.",
+          "fr": "Annule les effets d'invocation\nen cours."
+        },
+        {
+          "id": 69,
+          "en": "For a short period, receive stage\nbravery after suffering an Assist\nBreak or EX Break.",
+          "fr": "Pendant un court instant, octroie la\nBravoure d'arène après avoir subi\nun Choc Soutien ou un Choc EX."
+        },
+        {
+          "id": 70,
+          "en": "Inflicts Break if opponent's\nbravery value is 9999.",
+          "fr": "Inflige un Choc Bravoure si la\nBravoure adverse vaut 9999."
+        },
+        {
+          "id": 71,
+          "en": "Doubles stage bravery and\ndoubles base bravery for a set\nperiod.",
+          "fr": "Double la Bravoure d'arène et\ndouble la Bravoure de base pendant\nun certain temps."
+        },
+        {
+          "id": 72,
+          "en": "Resets stage bravery to 0.",
+          "fr": "Réinitialise la Bravoure d'arène à 0."
+        },
+        {
+          "id": 73,
+          "en": "One of the four Fiends's powers\nare activated at random.",
+          "fr": "Active aléatoirement le pouvoir\nde l'un des Quatre Démons."
+        }
+      ]
+    },
+    {
+      "sub_index": 7,
+      "count": 53,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Initial Stage Bravery",
+          "fr": "Bravoure de zone initiale"
+        },
+        {
+          "id": 1,
+          "en": "Stage Bravery Recovery Time",
+          "fr": "Récupération Bravoure de zone"
+        },
+        {
+          "id": 2,
+          "en": "Banish Trap Damage",
+          "fr": "Dégâts piège Bannissement"
+        },
+        {
+          "id": 3,
+          "en": "Warp Damage",
+          "fr": "Dégâts de téléportation"
+        },
+        {
+          "id": 4,
+          "en": "Critical Hit Rate",
+          "fr": "Taux de coups critiques"
+        },
+        {
+          "id": 5,
+          "en": "Critical Damage",
+          "fr": "Dégâts critiques"
+        },
+        {
+          "id": 6,
+          "en": "EX Core Appearance Rate",
+          "fr": "Apparition des EX Cores"
+        },
+        {
+          "id": 7,
+          "en": "EX Core Absorption",
+          "fr": "Absorption des EX Cores"
+        },
+        {
+          "id": 8,
+          "en": "EX Force Absorption",
+          "fr": "Absorption de Force EX"
+        },
+        {
+          "id": 9,
+          "en": "EX Mode Duration",
+          "fr": "Durée du Mode EX"
+        },
+        {
+          "id": 10,
+          "en": "Wall Rush Damage",
+          "fr": "Dégâts de Projection"
+        },
+        {
+          "id": 11,
+          "en": "Bravery Bonus",
+          "fr": "Bonus de Bravoure"
+        },
+        {
+          "id": 12,
+          "en": "Stage bravery at start of battle\nchanges based on set percentage.\n<U+0010>Ɓ<U+FF01>Does not apply to Story Mode<U+001B>",
+          "fr": "Modifie la Bravoure de zone initiale\nselon le pourcentage défini.\n<U+0010>Ɓ<U+FF01>Sans effet en Mode Histoire<U+001B>"
+        },
+        {
+          "id": 13,
+          "en": "Time required for stage bravery\nto recover changes based on set\npercentage.",
+          "fr": "Modifie le temps de récupération\nde la Bravoure de zone selon le\npourcentage défini."
+        },
+        {
+          "id": 14,
+          "en": "Damage received when caught in\nBanish Traps changes based on set\npercentage.",
+          "fr": "Modifie les dégâts subis dans les\npièges Bannissement selon le\npourcentage défini."
+        },
+        {
+          "id": 15,
+          "en": "Damage received when warped from\nBanish Traps changes based on set\npercentage.",
+          "fr": "Modifie les dégâts subis lors d'une\ntéléportation de piège selon le\npourcentage défini."
+        },
+        {
+          "id": 16,
+          "en": "Set critical hit rate chances.\nThe higher the number the more\nlikely critical hits occur, while\nsetting this to 0 disables critical hits.",
+          "fr": "Définit le taux de coups critiques.\nPlus la valeur est élevée, plus ils\nsont fréquents ; à 0, ils sont\ndésactivés."
+        },
+        {
+          "id": 17,
+          "en": "Set damage inflicted as a percentage\nwhen critical hits connect.\n<U+0010>Ɓ<U+FF01>Does not apply to Story Mode<U+001B>",
+          "fr": "Définit les dégâts infligés (%)\nlors des coups critiques.\n<U+0010>Ɓ<U+FF01>Sans effet en Mode Histoire<U+001B>"
+        },
+        {
+          "id": 18,
+          "en": "Select one of four settings\nfor frequency of EX Cores appearing.\nSelecting 0 will make none appear.",
+          "fr": "Choisissez l'un des quatre réglages\nde fréquence des EX Cores.\nÀ 0, aucun EX Core n'apparaît."
+        },
+        {
+          "id": 19,
+          "en": "Set how much the EX Gauge rises\nwhen an EX Core is obtained.\nSelecting 0 will make the gauge\nremain static.",
+          "fr": "Définit le gain de Jauge EX lors\nde la prise d'un EX Core.\nÀ 0, la jauge reste fixe."
+        },
+        {
+          "id": 20,
+          "en": "EX Point Multiplier (Force)\nSet how much the EX Gauge rises when\nEX Force is absorbed. Selecting 0\nwill make the gauge remain static.",
+          "fr": "Multiplicateur EX (Force)\nDéfinit le gain de Jauge EX lors de\nl'absorption de Force EX. À 0,\nla jauge reste fixe."
+        },
+        {
+          "id": 21,
+          "en": "Set duration of EX Mode in seconds.\nDoes not include boost via equipment.",
+          "fr": "Définit la durée du Mode EX (en s).\nN'inclut pas les bonus d'équipement."
+        },
+        {
+          "id": 22,
+          "en": "Select how much additional damage (%)\nis inflicted upon receiving Wall Rush\ndamage.",
+          "fr": "Définit les dégâts supplémentaires (%)\ninfligés lors d'une Projection."
+        },
+        {
+          "id": 23,
+          "en": "Select a percentage to increase\ninitial bravery by. Selecting +\nincreases, and - decreases bravery.\n<U+0010>Ɓ<U+FF01>Does not affect Story Mode<U+001B>",
+          "fr": "Définit le modificateur (%) de la\nBravoure initiale. + l'augmente,\n- la diminue.\n<U+0010>Ɓ<U+FF01>Sans effet en Mode Histoire<U+001B>"
+        },
+        {
+          "id": 24,
+          "en": "Official",
+          "fr": "Officielle"
+        },
+        {
+          "id": 25,
+          "en": "Off. (Skill)",
+          "fr": "Off. (Talent)"
+        },
+        {
+          "id": 26,
+          "en": "EX-Centric",
+          "fr": "Axe EX"
+        },
+        {
+          "id": 27,
+          "en": "AST-Centric",
+          "fr": "Axe Assaut"
+        },
+        {
+          "id": 28,
+          "en": "BRV-Centric",
+          "fr": "Axe Bravoure"
+        },
+        {
+          "id": 29,
+          "en": "Stage Bravery",
+          "fr": "Bravoure de zone"
+        },
+        {
+          "id": 30,
+          "en": "Assist Break Rate",
+          "fr": "Taux Choc d'assaut"
+        },
+        {
+          "id": 31,
+          "en": "EX Break Rate",
+          "fr": "Taux Choc EX"
+        },
+        {
+          "id": 32,
+          "en": "Select either 100 or 0.\nSelecting 0 will disable receiving\nstage bravery upon breaking opponent.",
+          "fr": "Choisissez 100 ou 0.\nÀ 0, le gain de Bravoure de zone\naprès un Choc est désactivé."
+        },
+        {
+          "id": 33,
+          "en": "Select either 100 or 0.\nSelecting 0 will disable Assist Breaks.",
+          "fr": "Choisissez 100 ou 0.\nÀ 0, les Chocs d'assaut sont\ndésactivés."
+        },
+        {
+          "id": 34,
+          "en": "Select either 100 or 0.\nSelecting 0 will disable EX Breaks.",
+          "fr": "Choisissez 100 ou 0.\nÀ 0, les Chocs EX sont\ndésactivés."
+        },
+        {
+          "id": 35,
+          "en": "EX Revenge Duration",
+          "fr": "Durée Vengeance EX"
+        },
+        {
+          "id": 36,
+          "en": "Assist Gauge Charge (Attack)",
+          "fr": "Charge Jauge d'assaut (Attaque)"
+        },
+        {
+          "id": 37,
+          "en": "Assist Gauge Charge (Hit)",
+          "fr": "Charge Jauge d'assaut (Impact)"
+        },
+        {
+          "id": 38,
+          "en": "Assist Lock Duration",
+          "fr": "Durée Blocage d'assaut"
+        },
+        {
+          "id": 39,
+          "en": "Assist Gauge Depletion Rate",
+          "fr": "Baisse de la Jauge d'assaut"
+        },
+        {
+          "id": 40,
+          "en": "EX Damage from Assist Attack",
+          "fr": "Dégâts EX par attaque d'assaut"
+        },
+        {
+          "id": 41,
+          "en": "Set a percentage by which the Assist\nGauge increases by when using an attack.",
+          "fr": "Définit le gain (%) de Jauge d'assaut\nlors du lancement d'une attaque."
+        },
+        {
+          "id": 42,
+          "en": "Set a percentage by which the Assist\nGauge increases by when an attack\nconnects.",
+          "fr": "Définit le gain (%) de Jauge d'assaut\nlorsqu'une attaque touche."
+        },
+        {
+          "id": 43,
+          "en": "Sets how long an Assist Lock lasts\nvia percentage.\nSelecting 0 dissolves an Assist Lock\nimmediately.",
+          "fr": "Définit la durée (%) d'un Blocage\nd'assaut.\nÀ 0, le blocage est annulé\nimmédiatement."
+        },
+        {
+          "id": 44,
+          "en": "Set how quickly the Assist Gauge\ndepletes by (%).\nSelecting 0 will disable depletion\nof the gauge.",
+          "fr": "Définit la vitesse de baisse (%) de\nla Jauge d'assaut.\nÀ 0, la jauge ne baisse pas."
+        },
+        {
+          "id": 45,
+          "en": "Set how much the EX Gauge depletes by\n(%) when an Assist Attack connects.",
+          "fr": "Définit la baisse (%) de Jauge EX\nlorsqu'une attaque d'assaut touche."
+        },
+        {
+          "id": 46,
+          "en": "Set duration of EX Revenge in seconds.\nDoes not include boost via equipment.",
+          "fr": "Définit la durée de la Vengeance EX\n(en s). N'inclut pas les bonus\nd'équipement."
+        },
+        {
+          "id": 47,
+          "en": "Standard rule for Group Battles with breakable\naccessories and powerful Summonstones disabled.",
+          "fr": "Règle standard pour les combats d'équipe : accessoires\nfragiles et Chimérites puissantes désactivés."
+        },
+        {
+          "id": 48,
+          "en": "A technical rule for those who wish to focus\non skilled action battles.",
+          "fr": "Règle technique destinée à ceux qui privilégient\ndes duels basés sur la maîtrise pure."
+        },
+        {
+          "id": 49,
+          "en": "A rule making EX Force easier to absorb and EX Mode last longer.",
+          "fr": "Règle facilitant l'absorption de Force EX et prolongeant le Mode EX."
+        },
+        {
+          "id": 50,
+          "en": "A rule focused on the use of support by making the\nAssist Gauge fill more rapidly and deplete slower.",
+          "fr": "Règle axée sur le soutien : la Jauge d'assaut se\nremplit plus vite et se vide plus lentement."
+        },
+        {
+          "id": 51,
+          "en": "A dynamic rule that makes bravery stats change rapidly.",
+          "fr": "Règle dynamique faisant varier rapidement la Bravoure."
+        },
+        {
+          "id": 52,
+          "en": "Choose original battle rules of your own design.",
+          "fr": "Choisissez des règles de combat personnalisées."
+        }
+      ]
+    },
+    {
+      "sub_index": 8,
+      "count": 33,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Data Config",
+          "fr": "Config. données"
+        },
+        {
+          "id": 1,
+          "en": "◆Play Plan and Bonus Day",
+          "fr": "◆Plan de jeu et Jour bonus"
+        },
+        {
+          "id": 2,
+          "en": "◆Party Basics",
+          "fr": "◆Bases des équipes"
+        },
+        {
+          "id": 3,
+          "en": "◆Party: Job Bonuses",
+          "fr": "◆Équipe : bonus de job"
+        },
+        {
+          "id": 4,
+          "en": "◆Friend Card Basics",
+          "fr": "◆Bases des Cartes Ami"
+        },
+        {
+          "id": 5,
+          "en": "◆Friend Cards: Ghosts",
+          "fr": "◆Cartes Ami : fantômes"
+        },
+        {
+          "id": 6,
+          "en": "◆Original Rule Basics",
+          "fr": "◆Bases des règles persos"
+        },
+        {
+          "id": 7,
+          "en": "◆Configuring the Original Rules",
+          "fr": "◆Configurer les règles persos"
+        },
+        {
+          "id": 8,
+          "en": "◆Party: Job Icons",
+          "fr": "◆Équipe : icônes de job"
+        },
+        {
+          "id": 9,
+          "en": "You remember choosing a <U+0010>膁<U+FF01>Play Plan<U+001B> and <U+0010>膁<U+FF01>Bonus Day<U+001B>,\nright? <U+0010>脁<U+FF81>What sort of gamer are you? Which day of the\nweek do you play the most?<U+001B> Remember?\n\nBe sure to drop on by if you want to change any of\nthose settings, 'cause there are times you want to\nchange things up during a journey, right?\n\nHm? You want to know why I asked about that stuff?",
+          "fr": "Vous vous souvenez avoir choisi un <U+0010>膁<U+FF01>Plan de jeu<U+001B>\net un <U+0010>膁<U+FF01>Jour bonus<U+001B> ? <U+0010>脁<U+FF81>Quel genre de joueur êtes-vous ?\nQuel jour de la semaine jouez-vous le plus ?<U+001B>\n\nRepassez par ici si vous souhaitez changer ces\nréglages : on a parfois envie de varier en cours\nde route, non ?\n\nHm ? Vous voulez savoir à quoi ça sert ?"
+        },
+        {
+          "id": 10,
+          "en": "See the Chocobo in the lower right of the <U+0010>脁<U+FF81>Customization\nMenu<U+001B>? The path it takes and the treasures it'll dig up\nfor you depends on which <U+0010>膁<U+FF01>Play Plan<U+001B> you selected.\n\nNow the <U+0010>膁<U+FF01>Bonus Day<U+001B> is a <U+0010>脁<U+FF81>day where you can get all kinds\nof bonuses<U+001B>, 'cause you want to be able to rack up the\ngil on a day you spend time playing!\n\nThat's about all I have to tell you. It's been helpful, no?",
+          "fr": "Vous voyez le Chocobo en bas à droite du <U+0010>脁<U+FF81>menu\nPersonnalisation<U+001B> ? Son trajet et les trésors qu'il\ndéterre dépendent du <U+0010>膁<U+FF01>Plan de jeu<U+001B> choisi.\n\nQuant au <U+0010>膁<U+FF01>Jour bonus<U+001B>, c'est un <U+0010>脁<U+FF81>jour offrant divers\nbonus<U+001B> pour amasser un maximum de gils les jours\noù vous avez le temps de jouer !\n\nVoilà tout ce qu'il faut savoir. Utile, non ?"
+        },
+        {
+          "id": 11,
+          "en": "Hey, let me do some explaining too! I want to prove\nmyself you know!\n\nThe <U+0010>膁<U+FF01>Party screen<U+001B> allows you to <U+0010>脁<U+FF81>select characters in\nyour party when you take part in wireless party battles\nor free battles<U+001B>. <U+0010>脁<U+FF81>You can't use locked characters<U+001B>, so if\nyou want to use those Chaos guys, be sure to unlock\nthem from the <U+0010>膁<U+FF01>PP Catalog<U+001B> first.",
+          "fr": "Hé, laissez-moi expliquer aussi ! Je veux faire\nmes preuves, moi aussi !\n\nL'<U+0010>膁<U+FF01>écran Équipe<U+001B> permet de <U+0010>脁<U+FF81>choisir vos combattants\npour les matchs d'équipe sans-fil ou libres<U+001B>.\n<U+0010>脁<U+FF81>Les persos verrouillés sont indisponibles<U+001B> : pensez\nà les débloquer dans le <U+0010>膁<U+FF01>Catalogue PP<U+001B> d'abord."
+        },
+        {
+          "id": 12,
+          "en": "Once you've set up your party, you need to choose\na <U+0010>膁<U+FF01>job bonus<U+001B> for each character.\n\nThese bonuses slightly alter your character's stats.\n\nEach job has a unique attribute, like <U+0010>脁<U+FF81>increased attack\npower for Warriors or increased physical attacks\nfor Monks<U+001B>, just to name a few.",
+          "fr": "Une fois votre équipe formée, choisissez un\n<U+0010>膁<U+FF01>bonus de job<U+001B> pour chaque personnage.\n\nCes bonus modifient légèrement vos attributs.\n\nChaque job a un effet propre, comme <U+0010>脁<U+FF81>un bonus\nd'attaque pour les Guerriers ou des coups\nphysiques renforcés pour les Moines<U+001B>."
+        },
+        {
+          "id": 13,
+          "en": "Even better, you'll create <U+0010>膁<U+FF01>advanced jobs<U+001B> by meeting\ncertain conditions during party battles!\n\nSee those job bonuses that you can't select and are\ngreyed out, like the Knight or Samurai? Those are\nadvanced jobs.\n\nNow let's get to the down and dirty on how to create\nthese jobs.",
+          "fr": "Mieux encore, vous pouvez créer des <U+0010>膁<U+FF01>jobs avancés<U+001B>\nen remplissant certaines conditions en duel !\n\nVous voyez les bonus de job grisés, comme\nChevalier ou Samouraï ? Ce sont des jobs avancés.\n\nVoyons tout de suite comment les débloquer."
+        },
+        {
+          "id": 14,
+          "en": "Once you've highlighted an advanced job, a combination\nlike <U+0010>脁<U+FF81>(WR+WM)<U+001B> or <U+0010>脁<U+FF81>(WM+BM+SM)<U+001B> is shown.\nRemember these combinations when you're choosing\na job.\n\nOnce a character's battle concludes, their <U+0010>脁<U+FF81>job powers<U+001B>\nare transferred.",
+          "fr": "En sélectionnant un job avancé, une formule\ncomme <U+0010>脁<U+FF81>(GR+MB)<U+001B> ou <U+0010>脁<U+FF81>(MB+MN+IN)<U+001B> s'affiche.\nRetenez bien ces combinaisons lors du choix.\n\nÀ la fin du duel d'un combattant, ses <U+0010>脁<U+FF81>pouvoirs\nde job<U+001B> sont transmis."
+        },
+        {
+          "id": 15,
+          "en": "<U+0010>脁<U+FF81>Transferred job powers have\ndistinct combinations<U+001B> and if <U+0010>脁<U+FF81>one\nof your party members can win the fight<U+001B>, an\n<U+0010>膁<U+FF01>advanced job<U+001B> is created.\n\nOnce you get an advanced job, the advanced job\nbonus will be effective until you lose a battle.\nIt's quite easy, so give it a shot!",
+          "fr": "<U+0010>脁<U+FF81>Les pouvoirs transmis forment des\ncombinaisons précises<U+001B> et si <U+0010>脁<U+FF81>l'un des membres\nde votre équipe remporte le duel<U+001B>, un <U+0010>膁<U+FF01>job avancé<U+001B>\nest créé.\n\nUne fois obtenu, ce bonus reste actif jusqu'à\nune défaite. C'est tout simple, essayez !"
+        },
+        {
+          "id": 16,
+          "en": "How should I talk in this attire?\n\nWhatever! Let's talk about <U+0010>膁<U+FF01>Friend Cards<U+001B>! You can\n<U+0010>脁<U+FF81>view a friend's information or fight their ghost\ncharacter<U+001B> using these cards.\n\nThey can generally be received from people you've\nmet in the <U+0010>膁<U+FF01>Online Lobby<U+001B>, but you can get them through\n<U+0010>膁<U+FF01>Card Exchange<U+001B>, too!",
+          "fr": "Comment dois-je parler dans cette tenue ?\n\nPeu importe ! Parlons des <U+0010>膁<U+FF01>Cartes Ami<U+001B> ! Elles\npermettent de <U+0010>脁<U+FF81>voir les infos d'un ami ou d'affronter\nson fantôme<U+001B>.\n\nOn les obtient dans le <U+0010>膁<U+FF01>Salon en ligne<U+001B>, mais\naussi via l'<U+0010>膁<U+FF01>Échange de cartes<U+001B> !"
+        },
+        {
+          "id": 17,
+          "en": "And when you get someone's card, they'll get your\ncard, so you'll want to set up your card here.\n\n<U+0010>膁<U+FF01>Name<U+001B> refers to your <U+0010>脁<U+FF81>player name<U+001B>. Remember to\ncheck out the <U+0010>脁<U+FF81>PP Catalog<U+001B> if you want more <U+0010>膁<U+FF01>icons<U+001B>\nto select from. You can also enter up to <U+0010>脁<U+FF81>75 characters\non three lines<U+001B> in the <U+0010>膁<U+FF01>Message<U+001B> section.\n\nWe'll go over <U+0010>脁<U+FF81>ghost players and original rules<U+001B> next.",
+          "fr": "Quand vous recevez une carte, l'autre joueur\nre?oit la v?tre : pensez ? configurer la v?tre ici.\n\n<U+0010>?<U+FF01>Nom<U+001B> d?finit votre <U+0010>?<U+FF81>nom de joueur<U+001B>. Consultez le\n<U+0010>?<U+FF81>Catalogue PP<U+001B> pour d?bloquer plus d'<U+0010>?<U+FF01>ic?nes<U+001B>.\nEntrez jusqu'? <U+0010>?<U+FF81>75 caract?res sur trois lignes<U+001B>\ndans la section <U+0010>?<U+FF01>Message<U+001B>.\n\nPassons maintenant aux <U+0010>?<U+FF81>fant?mes et r?gles persos<U+001B>."
+        },
+        {
+          "id": 18,
+          "en": "First we'll go over the <U+0010>膁<U+FF01>ghosts<U+001B> attached to Friend Cards.\n\n<U+0010>膁<U+FF01>Ghost players<U+001B> <U+0010>脁<U+FF81>reflect the card-bearer's own fighting\nstyle<U+001B>, so it kind of feels like you're fighting against your\nfriend when they're not around.\n\nThe big difference this time is that you can now <U+0010>脁<U+FF81>fight<U+001B>\nagainst a <U+0010>膁<U+FF01>party<U+001B> <U+0010>脁<U+FF81>consisting of the ghosts\nyou've collected<U+001B>!",
+          "fr": "Voyons d'abord les <U+0010>膁<U+FF01>fantômes<U+001B> liés aux Cartes Ami.\n\nLes <U+0010>膁<U+FF01>joueurs fantômes<U+001B> <U+0010>脁<U+FF81>reproduisent le style de\ncombat de leur propriétaire<U+001B>, comme si vous\naffrontiez votre ami en son absence.\n\nNouveauté : vous pouvez désormais <U+0010>脁<U+FF81>affronter<U+001B>\nune <U+0010>膁<U+FF01>équipe<U+001B> <U+0010>脁<U+FF81>composée des fantômes récoltés<U+001B> !"
+        },
+        {
+          "id": 19,
+          "en": "<U+0010>脁<U+FF81>If someone you've exchanged Friend Cards with has\nbattled your ghost<U+001B>, the next time you meet them\nyou'll <U+0010>脁<U+FF81>receive<U+001B> some <U+0010>膁<U+FF01>gil and PP<U+001B> as a bonus!\n\nThis is called a <U+0010>膁<U+FF01>Friend Reward<U+001B> bonus.\n\nHead over to the <U+0010>膁<U+FF01>PP Catalog<U+001B> if you want to get\neven better rewards.",
+          "fr": "<U+0010>脁<U+FF81>Si un joueur ayant reçu votre Carte Ami affronte\nvotre fantôme<U+001B>, vous <U+0010>脁<U+FF81>recevrez<U+001B> des <U+0010>膁<U+FF01>gils et PP<U+001B>\nen bonus lors de votre prochaine rencontre !\n\nC'est ce qu'on appelle une <U+0010>膁<U+FF01>Récompense d'ami<U+001B>.\n\nRendez-vous au <U+0010>膁<U+FF01>Catalogue PP<U+001B> pour améliorer ces\nrécompenses."
+        },
+        {
+          "id": 20,
+          "en": "Besides upgrading bonuses, you can use the <U+0010>膁<U+FF01>PP\nCatalog<U+001B> to <U+0010>脁<U+FF81>unlock the ability to Battlegen\naccessories a ghost has equipped<U+001B>!\n\nOn top of that, you can also <U+0010>脁<U+FF81>purchase more icons to use\non your Friend Card<U+001B> from the <U+0010>膁<U+FF01>PP Catalog<U+001B>.",
+          "fr": "Outre l'am?lioration des bonus, le <U+0010>?<U+FF01>Catalogue PP<U+001B>\npermet de <U+0010>?<U+FF81>d?bloquer la G?n?ration sur les\naccessoires ?quip?s par un fant?me<U+001B> !\n\nVous pouvez aussi y <U+0010>?<U+FF81>acheter de nouvelles ic?nes<U+001B>\npour personnaliser votre <U+0010>?<U+FF01>Carte Ami<U+001B>."
+        },
+        {
+          "id": 21,
+          "en": "If you've been saving up those PP, be sure to grab some\nof those icons you've been eyeing.\n\nWhat else is there... Oh, that's right!\nI need to tell you how to set a ghost to your\nFriend Card!",
+          "fr": "Si vous avez économisé des PP, offrez-vous donc\nles icônes qui vous font de l'œil.\n\nQuoi d'autre... Ah, oui !\nJe dois vous expliquer comment associer un\nfantôme à votre Carte Ami !"
+        },
+        {
+          "id": 22,
+          "en": "Ghost players are avatars of their owners, <U+0010>脁<U+FF81>their\nbattle strategies and strength depend on their\nexperiences<U+001B> in the game.\n\nSo the only thing you need to choose is which character\nand which setup you want your ghost to use.\n\nIt's more strategy-oriented than the <U+0010>膁<U+FF01>party<U+001B> where you\nonly select your party members and their job bonuses!",
+          "fr": "Les fantômes sont les reflets de leur joueur : <U+0010>脁<U+FF81>leur\nstratégie et leur force dépendent de leur expérience<U+001B>\ndans le jeu.\n\nIl vous suffit donc de choisir le personnage et\nl'équipement que votre fantôme utilisera.\n\nC'est plus stratégique que le mode <U+0010>膁<U+FF01>Équipe<U+001B>, où l'on\nchoisit juste les membres et leurs bonus de job !"
+        },
+        {
+          "id": 23,
+          "en": "Now I'll discuss the <U+0010>膁<U+FF01>original rules<U+001B> with you.\n\n<U+0010>膁<U+FF01>Original rules<U+001B> are simply <U+0010>脁<U+FF81>settings you choose to\nbalance out battles and other rules<U+001B>.\n\nThe signature of original rules is that you can <U+0010>脁<U+FF81>change\nthe various conditions and parameters in battle<U+001B> so that\n<U+0010>脁<U+FF81>critical hits occur frequently or equipment bonuses\nare ineffective, requiring players to rely on their skills<U+001B>.",
+          "fr": "Parlons maintenant des <U+0010>膁<U+FF01>règles personnalisées<U+001B>.\n\nLes <U+0010>膁<U+FF01>règles persos<U+001B> sont des <U+0010>脁<U+FF81>paramètres permettant\nd'équilibrer les duels et conditions de jeu<U+001B>.\n\nVous pouvez ainsi <U+0010>脁<U+FF81>modifier les règles du combat<U+001B>\npour rendre <U+0010>脁<U+FF81>les coups critiques fréquents ou\ndésactiver l'équipement, misant tout sur le talent<U+001B>."
+        },
+        {
+          "id": 24,
+          "en": "The original rules you choose are <U+0010>脁<U+FF81>generally\nused in all battles<U+001B> except in Arcade Mode.\n\nBut they <U+0010>脁<U+FF81>are ineffective in some gateways<U+001B>\nin <U+0010>膁<U+FF01>Story Mode<U+001B>, and even if they are\neffective, <U+0010>脁<U+FF81>only battle balancing is used\nwhile Active/Inactive Settings don't count<U+001B>,\nso keep that in mind when you're playing.",
+          "fr": "Les règles persos choisies <U+0010>脁<U+FF81>s'appliquent à tous les\ncombats<U+001B>, sauf en Mode Arcade.\n\nElles sont toutefois <U+0010>脁<U+FF81>inactives dans certains Portails<U+001B>\ndu <U+0010>膁<U+FF01>Mode Histoire<U+001B>, et même lorsqu'elles sont\nactives, <U+0010>脁<U+FF81>seul l'équilibrage s'applique (les objets\nActivés/Désactivés sont ignorés)<U+001B>."
+        },
+        {
+          "id": 25,
+          "en": "I forgot to mention that original rules are <U+0010>脁<U+FF81>also\neffective in online matches<U+001B>.\n\nThe only thing is that since there's another player\ninvolved, <U+0010>脁<U+FF81>you'll both have to agree on\nthe rules for them to be used<U+001B>. So be sure\nto talk it over with your opponent.",
+          "fr": "J'oubliais : les règles persos sont <U+0010>脁<U+FF81>aussi actives\ndans les matchs en ligne<U+001B>.\n\nComme vous affrontez un autre joueur, <U+0010>脁<U+FF81>vous devez\ntous deux accepter ces règles<U+001B> pour qu'elles\ns'appliquent. Pensez à en discuter avant !"
+        },
+        {
+          "id": 26,
+          "en": "There are two major types of original rules.\n\n　<U+0010>膁<U+FF01>★Game Balance Settings<U+001B>\n　　Adjust stage bravery, critical hit rate,\n　　or EX Core appearance rate stats.\n　<U+0010>膁<U+FF01>★Enable/Disable Settings<U+001B>\n　　Select whether items and accessories are\n　　ineffective or not.",
+          "fr": "Il existe deux grandes catégories de règles persos.\n\n　<U+0010>膁<U+FF01>★Réglages d'équilibrage<U+001B>\n　　Ajuste la Bravoure de zone, les critiques\n　　ou l'apparition des EX Cores.\n　<U+0010>膁<U+FF01>★Réglages Activer/Désactiver<U+001B>\n　　Définit si les objets et accessoires sont\n　　actifs ou non."
+        },
+        {
+          "id": 27,
+          "en": "<U+0010>脁<U+FF81>After highlighting the stat you want to adjust,\npress <U+001E>㄁ and use the <U+001E>ȁ to change the stat.<U+001B>\n\nDon't understand what the stats represent?\n\nIt's easier to try it out than for me to explain.\nTry using the <U+0010>膁<U+FF01>preset rules<U+001B> first to get an\nidea of what the stats represent.",
+          "fr": "<U+0010>脁<U+FF81>Sélectionnez le paramètre à ajuster, appuyez\nsur <U+001E>㄁ et utilisez <U+001E>ȁ pour le modifier.<U+001B>\n\nVous ne voyez pas à quoi correspondent ces valeurs ?\n\nLe plus simple est encore d'essayer ! Testez\nd'abord les <U+0010>膁<U+FF01>règles prédéfinies<U+001B> pour vous en\nfaire une idée."
+        },
+        {
+          "id": 28,
+          "en": "Now we'll go over the Active/Inactive Settings.\nSimply <U+0010>脁<U+FF81>highlight a parameter you want to change,\nthen press <U+001E>㄁ to toggle the parameter on or off<U+001B>.\n\nRemember that you can <U+0010>脁<U+FF81>only change the settings for\nindividual items and accessories in your possession<U+001B>.\n\nEven if you have <U+0010>脁<U+FF81>a CP-boosting accessory<U+001B>, you <U+0010>脁<U+FF81>can't\ntoggle this accessory's effects on or off<U+001B>.",
+          "fr": "Passons aux réglages Activer/Désactiver.\n<U+0010>脁<U+FF81>Sélectionnez un élément, puis appuyez sur <U+001E>㄁\npour l'activer ou le désactiver<U+001B>.\n\nVous ne pouvez <U+0010>脁<U+FF81>modifier que les objets et\naccessoires déjà en votre possession<U+001B>.\n\nMême si vous possédez <U+0010>脁<U+FF81>un accessoire bonus PC<U+001B>,\nil est <U+0010>脁<U+FF81>impossible de désactiver son effet<U+001B>."
+        },
+        {
+          "id": 29,
+          "en": "Greetings! It's now my turn to inform you of what the\nvarious job icons represent.\n\n<U+0010>膁<U+FF01>★Basic Jobs (part 1)<U+001B>\n<U+0015>∜<U+0010>脁<U+FF81>Freelancer<U+001B>: No bonus effects\n<U+0015>∝<U+0010>脁<U+FF81>Warrior<U+001B>: ATK +3\n<U+0015>∞<U+0010>脁<U+FF81>Monk<U+001B>: Physical attack x 1.5\n<U+0015>∡<U+0010>脁<U+FF81>Thief<U+001B>: Initial EX & Assist Gauge +50%\n<U+0015>∢<U+0010>脁<U+FF81>Dark Knight<U+001B>: ATK +5, DEF -3",
+          "fr": "Salutations ! À mon tour de vous présenter la\nsignification des différentes icônes de job.\n\n<U+0010>膁<U+FF01>★Jobs de base (1/2)<U+001B>\n<U+0015>∜<U+0010>脁<U+FF81>Free-lance<U+001B> : aucun effet bonus\n<U+0015>∝<U+0010>脁<U+FF81>Guerrier<U+001B> : ATQ +3\n<U+0015>∞<U+0010>脁<U+FF81>Moine<U+001B> : attaque physique x 1,5\n<U+0015>∡<U+0010>脁<U+FF81>Voleur<U+001B> : Jauges EX et Assaut initiales +50 %\n<U+0015>∢<U+0010>脁<U+FF81>Chevalier noir<U+001B> : ATQ +5, DÉF -3"
+        },
+        {
+          "id": 30,
+          "en": "<U+0010>膁<U+FF01>★Basic Jobs (part 2)<U+001B>\n<U+0015>∣<U+0010>脁<U+FF81>Dragoon<U+001B>: Jump Boost & Lancet (Drain 10% HP)\n<U+0015>∤<U+0010>脁<U+FF81>White Mage<U+001B>: Bravery recovery x 2\n<U+0015>∥<U+0010>脁<U+FF81>Black Mage<U+001B>: Magic attack x 1.5\n<U+0015>∦<U+0010>脁<U+FF81>Summoner<U+001B>: Summon use +1\n<U+0015>∧<U+0010>脁<U+FF81>Mime<U+001B>: Add opponent's advanced job bonus",
+          "fr": "<U+0010>膁<U+FF01>★Jobs de base (2/2)<U+001B>\n<U+0015>∣<U+0010>脁<U+FF81>Chevalier dragon<U+001B> : Saut + et Dracochoc (10 % PV)\n<U+0015>∤<U+0010>脁<U+FF81>Mage blanc<U+001B> : récupération Bravoure x 2\n<U+0015>∥<U+0010>脁<U+FF81>Mage noir<U+001B> : attaque magique x 1,5\n<U+0015>∦<U+0010>脁<U+FF81>Invocateur<U+001B> : utilisation d'invocation +1\n<U+0015>∧<U+0010>脁<U+FF81>Mime<U+001B> : copie le bonus avancé de l'ennemi"
+        },
+        {
+          "id": 31,
+          "en": "<U+0010>膁<U+FF01>★Advanced Jobs (part 1)<U+001B>\n<U+0015>∨<U+0010>脁<U+FF81>Knight<U+001B>: WR+WM\n　　ATK +2, DEF +2\n<U+0015>∩<U+0010>脁<U+FF81>Samurai<U+001B>: WR+DG\n　　Iai Strike on first strike (Break opponent's BRV)\n<U+0015>∪<U+0010>脁<U+FF81>Berserker<U+001B>: MO+DK\n　　Initial Bravery x 2\n<U+0015>∫<U+0010>脁<U+FF81>Mystic Knight<U+001B>: BM+DK\n　　All damage 1/2, attacks x 2 while in critical condition",
+          "fr": "<U+0010>膁<U+FF01>★Jobs avancés (1/2)<U+001B>\n<U+0015>∨<U+0010>脁<U+FF81>Chevalier<U+001B> : GR+MB\n　　ATQ +2, DÉF +2\n<U+0015>∩<U+0010>脁<U+FF81>Samouraï<U+001B> : GR+CD\n　　Frappe Iaï au premier coup (Choc Bravoure)\n<U+0015>∪<U+0010>脁<U+FF81>Berserker<U+001B> : MO+CN\n　　Bravoure initiale x 2\n<U+0015>∫<U+0010>脁<U+FF81>Lame-mage<U+001B> : MN+CN\n　　Dégâts subis /2, attaque x 2 en état critique"
+        },
+        {
+          "id": 32,
+          "en": "<U+0010>膁<U+FF01>★Advanced Jobs (part 2)<U+001B>\n<U+0015>∬<U+0010>脁<U+FF81>Ninja<U+001B>: WR+MO+TF\n　　Assist Gauge completely filled and depletes at a\n　　slower rate\n<U+0015>∭<U+0010>脁<U+FF81>Sage<U+001B>: WM+BM+SM\n　　EX Gauge fills twice as fast",
+          "fr": "<U+0010>膁<U+FF01>★Jobs avancés (2/2)<U+001B>\n<U+0015>∬<U+0010>脁<U+FF81>Ninja<U+001B> : GR+MO+VO\n　　Jauge d'assaut pleine au départ et baisse\n　　plus lentement\n<U+0015>∭<U+0010>脁<U+FF81>Sage<U+001B> : MB+MN+IN\n　　Jauge EX remplie deux fois plus vite"
+        }
+      ]
+    }
+  ]
+}

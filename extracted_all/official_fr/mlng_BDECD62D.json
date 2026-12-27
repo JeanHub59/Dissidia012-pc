@@ -1,0 +1,301 @@
+{
+  "type": "direct",
+  "hash": "BDECD62D",
+  "subtables": [
+    {
+      "sub_index": 0,
+      "entries": [
+        {
+          "id": 0,
+          "en": "An entire world turned into nothing more than \na battlefield for the gods... \nHarmony, Discord: two armies of hand-chosen soldiers, \nsummoned to this universe to fight as their tools.",
+          "fr": "Tout un monde livré aux dieux tel un vulgaire\nchamp de bataille... L'harmonie et la discorde :\ndeux armées de soldats triés sur le volet ; des\npions appelés en cet univers pour y combattre."
+        },
+        {
+          "id": 1,
+          "en": "We arrive in this place with no memories of our past\nand no means of returning home ― helpless servants to\nthe powers that brought us here. That's what I found\nmyself, when the goddess of Harmony called on me.",
+          "fr": "Nous arrivons en ce lieu sans aucun souvenir de notre\npassé ; des serviteurs impuissants face aux pouvoirs\nqui nous ont amenés ici. C'est ce que j'ai moi-même\nappris lorsque la déesse de l'harmonie m'a appelée."
+        },
+        {
+          "id": 2,
+          "en": "Fighting is the only thing that this world knows. \nThe only hope that any of us have lies in finding a way \nto win. So that's what I meant to do. That's why I kept \nfighting, even though it wasn't my battle to begin with.",
+          "fr": "Combattre est la seule chose que ce monde connaisse.\nL'unique espoir de chacun d'entre nous est de trouver\nun moyen de vaincre. C'était mon but. Voilà pourquoi\nj'ai continué à me battre même si à l'origine ce combat\nn'était pas le mien."
+        },
+        {
+          "id": 3,
+          "en": "Hey, um...uh...Lightning, was it?",
+          "fr": "Eh, hum... euh... Lightning, c'est ça ?"
+        },
+        {
+          "id": 4,
+          "en": "What?",
+          "fr": "Quoi ?"
+        },
+        {
+          "id": 5,
+          "en": "No need to get your belts in a bunch.",
+          "fr": "Pas la peine de s'énerver !"
+        },
+        {
+          "id": 6,
+          "en": "None of us are here 'cause we wanna be.",
+          "fr": "Aucun d'entre nous n'est ici par envie."
+        },
+        {
+          "id": 7,
+          "en": "None of us are here 'cause we wanna be? \nNo really.",
+          "fr": "Aucun d'entre nous n'est ici par envie ?\nVraiment ?"
+        },
+        {
+          "id": 8,
+          "en": "So you'd say that's a good enough reason for some \nstranger to go putting their nose in my business?",
+          "fr": "Et ça te semble être une raison suffisante pour\nqu'un étranger mette son nez dans mes affaires ?"
+        },
+        {
+          "id": 9,
+          "en": "Well, ya know, it's not really wrong what he's sayin'.",
+          "fr": "Eh bien, tu sais, c'est pas vraiment faux ce qu'il dit."
+        },
+        {
+          "id": 10,
+          "en": "\"Jecht,\" wasn't it?",
+          "fr": "« Jecht », c'est bien ça ?"
+        },
+        {
+          "id": 11,
+          "en": "So you want to say that I'm wrong, is that it Jecht?",
+          "fr": "Donc, tu insinues que j'ai tort, c'est bien ça, Jecht ?"
+        },
+        {
+          "id": 12,
+          "en": "Whoa, let's not go throwin' folks onto the fire now! \nRight, err...?",
+          "fr": "Ouah ! On ne va pas attiser le feu maintenant !\nPas vrai, euh... ?"
+        },
+        {
+          "id": 13,
+          "en": "Kain.",
+          "fr": "Kain."
+        },
+        {
+          "id": 14,
+          "en": "Right, I mean tell her Kain, \nwe can't be gettin' off to a start like this, can we?",
+          "fr": "Ah oui. Donc, dis-lui, Kain ! On peut pas\ncommencer sur ce genre de bases, si ?"
+        },
+        {
+          "id": 15,
+          "en": "Lightning... \nI agree with what you said. To a point.",
+          "fr": "Lightning...\nJe suis d'accord avec toi. Jusqu'à un certain point..."
+        },
+        {
+          "id": 16,
+          "en": "We do not yet know each other's strengths. How, then,\ncould we trust one another enough to join sides?",
+          "fr": "On ne connaît pas encore nos forces respectives.\nComment se faire assez confiance pour s'allier ?"
+        },
+        {
+          "id": 17,
+          "en": "So how is this:",
+          "fr": "Alors, que dis-tu de ça :"
+        },
+        {
+          "id": 18,
+          "en": "we travel alongside him, \nand judge his ability with our own eyes.",
+          "fr": "Nous voyageons à ses côtés et nous jugeons\nde ses capacités de nos propres yeux."
+        },
+        {
+          "id": 19,
+          "en": "What?",
+          "fr": "Quoi ?"
+        },
+        {
+          "id": 20,
+          "en": "That's, well, I mean that's an interesting idea, but, uh―",
+          "fr": "Eh bien, c'est... une idée intéressante, mais, euh..."
+        },
+        {
+          "id": 21,
+          "en": "Should anything happen, we'll be there to intervene.",
+          "fr": "Et s'il se passe quoi que ce soit, nous interviendrons !"
+        },
+        {
+          "id": 22,
+          "en": "If that proves to be the decisive battle, \nwell, the victor will be decided then.",
+          "fr": "Si ce combat s'avère décisif, alors,\nle vainqueur se démarquera clairement."
+        },
+        {
+          "id": 23,
+          "en": "This \"we\" of yours...\nI take it you're including me?",
+          "fr": "Dans ce « nous »...\nJe suppose que tu m'inclus... ?"
+        },
+        {
+          "id": 24,
+          "en": "Don't be getting ahead of yourself. \nI don't remember anyone putting you in charge.",
+          "fr": "Ne t'emballe pas. Je ne me souviens pas\nque l'on t'ait remis les commandes."
+        },
+        {
+          "id": 25,
+          "en": "You fear to face the challenge? \nIs that it?",
+          "fr": "Tu as peur de relever le défi ?\nC'est ça ?"
+        },
+        {
+          "id": 26,
+          "en": "I've seen nothing to tell me if you've the skill \nto match that arrogance,",
+          "fr": "Je ne vois rien indiquant que tu aies les\naptitudes qui justifient ton arrogance."
+        },
+        {
+          "id": 27,
+          "en": "or if it's simply a bluff.",
+          "fr": "À moins que ce ne soit que du bluff..."
+        },
+        {
+          "id": 28,
+          "en": "Give me a reason to believe.",
+          "fr": "Donne-moi une raison d'y croire."
+        },
+        {
+          "id": 29,
+          "en": "On your guard! The enemy comes!",
+          "fr": "En garde ! L'ennemi approche !"
+        },
+        {
+          "id": 30,
+          "en": "We are victorious, thanks to you. \nMy pardons.",
+          "fr": "Nous sommes victorieux, grâce à toi.\nPardonne-moi !"
+        },
+        {
+          "id": 31,
+          "en": "For what? You would've been just fine without me. \nYou didn't need help.",
+          "fr": "Pourquoi ? Tu te serais très bien débrouillé\nsans moi. Tu n'avais pas besoin d'aide."
+        },
+        {
+          "id": 32,
+          "en": "Having you to guard my back was the reason \nI could fight the way I did.",
+          "fr": "Si j'ai pu me battre de la sorte, c'est parce\nque tu as couvert mes arrières."
+        },
+        {
+          "id": 33,
+          "en": "Still, being able to fight together is a luxury we may \nnot always have. We must stay vigilant. Even you.",
+          "fr": "Pouvoir se battre ensemble est un luxe que l'on n'aura\npeut-être pas toujours. Restons vigilants. Même toi."
+        },
+        {
+          "id": 34,
+          "en": "As long as we remain focused on our goal, \neach of our victories will bring us one step closer.",
+          "fr": "Tant que nous ne perdrons pas notre objectif de\nvue, chaque victoire nous fera avancer un peu plus."
+        },
+        {
+          "id": 35,
+          "en": "You must never forget that.",
+          "fr": "Tu ne dois jamais oublier ça."
+        },
+        {
+          "id": 36,
+          "en": "I fear there may still be enemies lurking near.",
+          "fr": "J'ai peur qu'il y ait encore des ennemis\nrôdant dans le coin..."
+        },
+        {
+          "id": 37,
+          "en": "I will scout the perimeter. You wait here, \nfor Kain and the others.",
+          "fr": "Je vais partir en reconnaissance.\nAttends ici Kain et les autres."
+        },
+        {
+          "id": 38,
+          "en": "Who died and made you Primarch?",
+          "fr": "Qui a décidé que tu commandais ?"
+        },
+        {
+          "id": 39,
+          "en": "It may not be long before we're forced to fight again. \nYou should rest a little, while you can.",
+          "fr": "Nous allons peut-être devoir combattre à nouveau d'ici\npeu. Tu devrais te reposer tant que tu le peux."
+        },
+        {
+          "id": 40,
+          "en": "Still haven't figured out if you're trying to be thoughtful \nor just run the show, but...",
+          "fr": "Je n'ai toujours pas compris si tu essaies d'être\ngentille ou de nous donner des ordres, mais..."
+        },
+        {
+          "id": 41,
+          "en": "guess that's just how you are.",
+          "fr": "J'imagine que c'est ta manière d'être."
+        },
+        {
+          "id": 42,
+          "en": "Jecht. Kain. \nGuess you're alright, then.",
+          "fr": "Jecht. Kain.\nBon, vous allez bien, on dirait."
+        },
+        {
+          "id": 43,
+          "en": "Learn anything?",
+          "fr": "Tu as appris quelque chose ?"
+        },
+        {
+          "id": 44,
+          "en": "The whole righteous act still doesn't sit right.",
+          "fr": "Je n'ai toujours pas confiance en lui..."
+        },
+        {
+          "id": 45,
+          "en": "But, uh...he does have the skill to back up his talk.",
+          "fr": "Mais, bon... j'admets qu'il est aussi doué\nqu'il le prétend."
+        },
+        {
+          "id": 46,
+          "en": "So your impression has...turned favorable?",
+          "fr": "Donc tu as... changé d'avis ?"
+        },
+        {
+          "id": 47,
+          "en": "Hmm. Wouldn't go that far. \nHe's not the kind of person I can see myself liking.",
+          "fr": "Mmm. Je n'irais pas jusque-là. Je ne pense\npas pouvoir vraiment l'apprécier un jour..."
+        },
+        {
+          "id": 48,
+          "en": "But at least I got to see what he's capable of, \nand you guys too.",
+          "fr": "Mais au moins, j'ai vu de quoi il était capable\net vous aussi."
+        },
+        {
+          "id": 49,
+          "en": "So, for your suggestion...you have my thanks.",
+          "fr": "Merci... pour ta suggestion."
+        },
+        {
+          "id": 50,
+          "en": "Hmph. I wanted to know as well.",
+          "fr": "Mmm. Moi aussi, je voulais savoir..."
+        },
+        {
+          "id": 51,
+          "en": "Just exactly what you were capable of.",
+          "fr": "ce dont tu étais exactement capable."
+        },
+        {
+          "id": 52,
+          "en": "And I take it ya weren't let down",
+          "fr": "Et j'imagine que tu n'as pas été déçu..."
+        },
+        {
+          "id": 53,
+          "en": "by what you saw then, were ya?",
+          "fr": "par ce que tu as vu, pas vrai ?"
+        },
+        {
+          "id": 54,
+          "en": "If I had been, I wouldn't be here.",
+          "fr": "Si je l'avais été, je ne serais pas ici."
+        },
+        {
+          "id": 55,
+          "en": "",
+          "fr": "　"
+        },
+        {
+          "id": 56,
+          "en": "Now the very seams that bind this world \nhave begun to come undone.\nIt is but a matter of time before the curtain falls.",
+          "fr": "Les coutures de ce monde commencent à\nse défaire. Ce n'est qu'une question\nde temps avant que le rideau ne tombe."
+        },
+        {
+          "id": 57,
+          "en": "Yet there are some on our stage who possess the\nstrength to defy divine destiny.\nWho can say how this final act will unfold?",
+          "fr": "Il en existe pourtant d'autres sur notre scène\nqui détiennent la force de braver le destin divin. \nQui peut dire comment ce dernier acte se déroulera ?"
+        }
+      ]
+    }
+  ]
+}

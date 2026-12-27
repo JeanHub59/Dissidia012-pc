@@ -1,0 +1,106 @@
+{
+  "type": "arc",
+  "hash": "A954CA4A",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Whatcha doin' out here?",
+          "fr": "Que fais-tu ici ?"
+        },
+        {
+          "id": 1,
+          "en": "I was just thinking about what my brother said.",
+          "fr": "J'étais en train de réfléchir à\nce que mon frère m'a dit."
+        },
+        {
+          "id": 2,
+          "en": "You mean that thing about\n\"the secret of the crystal\"?",
+          "fr": "Tu veux dire, à propos du\n« secret du cristal » ?"
+        },
+        {
+          "id": 3,
+          "en": "The same.",
+          "fr": "Oui."
+        },
+        {
+          "id": 4,
+          "en": "I wish I knew what he was trying to tell me...",
+          "fr": "Si seulement je savais ce\nqu'il a voulu dire par là."
+        },
+        {
+          "id": 5,
+          "en": "Then why don't you just go ask him?",
+          "fr": "Et si tu allais simplement lui demander ?"
+        },
+        {
+          "id": 6,
+          "en": "What?",
+          "fr": "Pardon ?"
+        },
+        {
+          "id": 7,
+          "en": "That's what you really want to do, isn't it?",
+          "fr": "Tu veux savoir, non ?"
+        },
+        {
+          "id": 8,
+          "en": "Yes. When I think about the risks my brother\nmust have taken to come see me, I―",
+          "fr": "Oui. Et quand je pense aux risques que mon\nfrère a dû prendre pour venir me voir, je..."
+        },
+        {
+          "id": 9,
+          "en": "Save it, Cecil!\nYou want to see him. That's all that counts!",
+          "fr": "Allez Cecil ! Tu as envie de le voir !\nC'est tout ce qui compte !"
+        },
+        {
+          "id": 10,
+          "en": "But Firion was concerned that―",
+          "fr": "Mais Firion disait que..."
+        },
+        {
+          "id": 11,
+          "en": "Who cares what Firion says?",
+          "fr": "Firion peut toujours causer..."
+        },
+        {
+          "id": 12,
+          "en": "All that matters is that you come back in one piece!",
+          "fr": "Tout ce qui compte, c'est que tu\nreviennes en un seul morceau !"
+        },
+        {
+          "id": 13,
+          "en": "Let me worry about Firion, okay?\nJust hurry up and go already!",
+          "fr": "Je me charge de Firion, d'accord ?\nDépêche-toi et vas-y !"
+        },
+        {
+          "id": 14,
+          "en": "Truly? Are you sure?",
+          "fr": "Vraiment ? Tu es sûr ?"
+        },
+        {
+          "id": 15,
+          "en": "Try listening to your friends more often!",
+          "fr": "Écoute tes amis plus souvent !"
+        },
+        {
+          "id": 16,
+          "en": "Thank you. I'll not be long.\nYou've my word on it.",
+          "fr": "Merci. Je ne serai pas long.\nPromis."
+        },
+        {
+          "id": 17,
+          "en": "Family...",
+          "fr": "Ah, les histoires de famille..."
+        },
+        {
+          "id": 18,
+          "en": "So...how will I explain this one?",
+          "fr": "Bon, alors maintenant, comment\nje vais expliquer ça, moi ?"
+        }
+      ]
+    }
+  ]
+}

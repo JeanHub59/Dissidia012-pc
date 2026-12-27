@@ -1,0 +1,2989 @@
+{
+  "hash": "0x8AAEAC98",
+  "type": "mess",
+  "subtable_count": 6,
+  "total_strings": 589,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 225,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Select a start point.",
+          "fr": "Choisissez un point de départ."
+        },
+        {
+          "id": 6,
+          "en": "<U+0013>-<U+0013>",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "/",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Lv <U+0013>",
+          "fr": "Niv. <U+0013>"
+        },
+        {
+          "id": 10,
+          "en": "<U+0010>Ł<U+FF41>Strength: <U+001B>",
+          "fr": "<U+0010>Ł<U+FF41>Force : <U+001B>"
+        },
+        {
+          "id": 11,
+          "en": "<U+0010>Ł<U+FF41>Ruleset: <U+001B>",
+          "fr": "<U+0010>Ł<U+FF41>Règles : <U+001B>"
+        },
+        {
+          "id": 12,
+          "en": "x<U+0013>",
+          "fr": "x<U+0013>"
+        },
+        {
+          "id": 13,
+          "en": "Chain: <U+0013>  Points: <U+0013>",
+          "fr": "Série : <U+0013> Points : <U+0013>"
+        },
+        {
+          "id": 14,
+          "en": "Match #<U+0013>",
+          "fr": "Match n° <U+0013>"
+        },
+        {
+          "id": 15,
+          "en": "win chain",
+          "fr": "victoires d'affilée"
+        },
+        {
+          "id": 16,
+          "en": "points",
+          "fr": "points"
+        },
+        {
+          "id": 17,
+          "en": "Use",
+          "fr": "Utiliser"
+        },
+        {
+          "id": 18,
+          "en": "Active",
+          "fr": "Actif"
+        },
+        {
+          "id": 19,
+          "en": "Blue Mage",
+          "fr": "Mage bleu"
+        },
+        {
+          "id": 20,
+          "en": "White Mage",
+          "fr": "Mage blanc"
+        },
+        {
+          "id": 21,
+          "en": "Thief",
+          "fr": "Voleur"
+        },
+        {
+          "id": 22,
+          "en": "Knight",
+          "fr": "Chevalier"
+        },
+        {
+          "id": 23,
+          "en": "Ninja",
+          "fr": "Ninja"
+        },
+        {
+          "id": 24,
+          "en": "Black Mage",
+          "fr": "Mage noir"
+        },
+        {
+          "id": 25,
+          "en": "Red Mage",
+          "fr": "Mage rouge"
+        },
+        {
+          "id": 26,
+          "en": "Time Mage",
+          "fr": "Mage temporel"
+        },
+        {
+          "id": 27,
+          "en": "Ranger",
+          "fr": "Chasseur"
+        },
+        {
+          "id": 28,
+          "en": "Chemist",
+          "fr": "Chimiste"
+        },
+        {
+          "id": 29,
+          "en": "Mystic Knight",
+          "fr": "Lame-mage"
+        },
+        {
+          "id": 30,
+          "en": "Monk",
+          "fr": "Moine"
+        },
+        {
+          "id": 31,
+          "en": "Dragoon",
+          "fr": "Chevalier dragon"
+        },
+        {
+          "id": 32,
+          "en": "Summoner",
+          "fr": "Invocateur"
+        },
+        {
+          "id": 33,
+          "en": "Samurai",
+          "fr": "Samouraï"
+        },
+        {
+          "id": 34,
+          "en": "Mime",
+          "fr": "Mime"
+        },
+        {
+          "id": 35,
+          "en": "Mini",
+          "fr": "Mini"
+        },
+        {
+          "id": 36,
+          "en": "Toad",
+          "fr": "Crapaud"
+        },
+        {
+          "id": 37,
+          "en": "Imp",
+          "fr": "Kappa"
+        },
+        {
+          "id": 38,
+          "en": "Pig",
+          "fr": "Porcelet"
+        },
+        {
+          "id": 39,
+          "en": "[Learning]\nJob Cards are drawn more often.",
+          "fr": "[Apprentissage]\nLes cartes Job sont tirées plus souvent."
+        },
+        {
+          "id": 40,
+          "en": "[White Magic]\nCompletely restores character 1's HP.",
+          "fr": "[Magie blanche]\nRestaure tous les PV du personnage 1."
+        },
+        {
+          "id": 41,
+          "en": "[Find Passages]\nTreasure Cards are drawn more often.",
+          "fr": "[Passages secrets]\nLes cartes Trésor sont tirées plus souvent."
+        },
+        {
+          "id": 42,
+          "en": "[Guard]\nHand increases by 1.",
+          "fr": "[Garde]\nAugmente la main de 1 carte."
+        },
+        {
+          "id": 43,
+          "en": "[Mirage]\nCard Luck remains unchanged\nafter losing a battle.",
+          "fr": "[Mirage]\nLa Chance de tirage reste intacte\naprès une défaite au combat."
+        },
+        {
+          "id": 44,
+          "en": "[Black Magic]\nSecret Battle Cards\nare drawn more often.",
+          "fr": "[Magie noire]\nLes cartes Combat secret\nsont tirées plus souvent."
+        },
+        {
+          "id": 45,
+          "en": "[Chainspell]\nTreasure Cards cost half price.",
+          "fr": "[Sort double]\nLes cartes Trésor coûtent moitié prix."
+        },
+        {
+          "id": 46,
+          "en": "[Time Magic]\nCard Luck increases by 1.",
+          "fr": "[Magie temporelle]\nAugmente la Chance de tirage de 1."
+        },
+        {
+          "id": 47,
+          "en": "[Animals]\nReceive more medals\nwhen a battle is won.",
+          "fr": "[Animaux]\nOctroie davantage de médailles\nen cas de victoire."
+        },
+        {
+          "id": 48,
+          "en": "[Pharmacology]\nClears status ailments and prevents\ncards inflicting them from appearing.",
+          "fr": "[Pharmacologie]\nSoigne les altérations et empêche\nl'apparition des cartes qui les infligent."
+        },
+        {
+          "id": 49,
+          "en": "[Spellblade]\nParty Cards are drawn more often.",
+          "fr": "[Magilame]\nLes cartes Équipe sont tirées plus souvent."
+        },
+        {
+          "id": 50,
+          "en": "[Focus]\nThe opponents in the next drawn\nBattle Cards are Weakest strength.",
+          "fr": "[Concentration]\nLes ennemis des prochaines cartes\nCombat tirées sont au niveau Minimal."
+        },
+        {
+          "id": 51,
+          "en": "[Jump]\nNew Hand will include a Dragoon.",
+          "fr": "[Saut]\nLa nouvelle main inclura un Chevalier dragon."
+        },
+        {
+          "id": 52,
+          "en": "[Summon]\nThe next cards drawn\nare Treasure or Job Cards.",
+          "fr": "[Invocation]\nLes prochaines cartes tirées\nsont des cartes Trésor ou Job."
+        },
+        {
+          "id": 53,
+          "en": "[Iainuki]\nDiscards any Boss or Party\nBattle Cards in the Hand.",
+          "fr": "[Iainuki]\nDéfausse toutes les cartes Boss\nou Équipe de la main."
+        },
+        {
+          "id": 54,
+          "en": "[Mimic]\nEffects of other Job Cards\nrandomly occur.",
+          "fr": "[Mimétisme]\nDéclenche aléatoirement l'effet\nd'autres cartes Job."
+        },
+        {
+          "id": 55,
+          "en": "[Mini] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nHP does not replenish after battle.",
+          "fr": "[Mini] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nLes PV ne se régénèrent pas après un combat."
+        },
+        {
+          "id": 56,
+          "en": "[Toad] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nTreasure Cards are not drawn.",
+          "fr": "[Crapaud] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nAucune carte Trésor n'est tirée."
+        },
+        {
+          "id": 57,
+          "en": "[Imp] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nEffects of Job Cards are nullified.",
+          "fr": "[Kappa] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nAnnule l'effet des cartes Job."
+        },
+        {
+          "id": 58,
+          "en": "[Pig] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nValue of awarded medals is halved.",
+          "fr": "[Porc] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nRéduit de moitié la valeur des médailles gagnées."
+        },
+        {
+          "id": 59,
+          "en": "<U+001E>⸁Customization",
+          "fr": "<U+001E>⸁Personnalisation"
+        },
+        {
+          "id": 61,
+          "en": "Job Cards are drawn more often!",
+          "fr": "Les cartes Job apparaissent plus souvent !"
+        },
+        {
+          "id": 62,
+          "en": "HP completely refilled!",
+          "fr": "PV entièrement restaurés !"
+        },
+        {
+          "id": 63,
+          "en": "Treasure Cards are drawn more often!",
+          "fr": "Les cartes Trésor apparaissent plus souvent !"
+        },
+        {
+          "id": 64,
+          "en": "Hand has increased!",
+          "fr": "Taille de la main augmentée !"
+        },
+        {
+          "id": 65,
+          "en": "Card Luck will not decrease!",
+          "fr": "La Chance de tirage ne baissera pas !"
+        },
+        {
+          "id": 66,
+          "en": "Secret Battle Cards are drawn more often!",
+          "fr": "Les cartes Combat secret apparaissent plus souvent !"
+        },
+        {
+          "id": 67,
+          "en": "Treasure Cards half off!",
+          "fr": "Cartes Trésor à moitié prix !"
+        },
+        {
+          "id": 68,
+          "en": "Card Luck has risen!",
+          "fr": "La Chance de tirage a augmenté !"
+        },
+        {
+          "id": 69,
+          "en": "More medals received from Battle Cards!",
+          "fr": "Plus de médailles gagnées via les cartes Combat !"
+        },
+        {
+          "id": 70,
+          "en": "Status ailments cleared!",
+          "fr": "Altérations d'état guéries !"
+        },
+        {
+          "id": 71,
+          "en": "Party Cards are drawn more often!",
+          "fr": "Les cartes Équipe apparaissent plus souvent !"
+        },
+        {
+          "id": 72,
+          "en": "Battle Cards in the Hand are Weakest strength!",
+          "fr": "Les cartes Combat en main sont de niveau Minimal !"
+        },
+        {
+          "id": 73,
+          "en": "Dragoon reappears!",
+          "fr": "Le Chevalier dragon réapparaît !"
+        },
+        {
+          "id": 74,
+          "en": "Treasure and Job Cards are coming up!",
+          "fr": "Des cartes Trésor et Job arrivent !"
+        },
+        {
+          "id": 75,
+          "en": "Boss & Party Cards are discarded!",
+          "fr": "Cartes Boss et Équipe défaussées !"
+        },
+        {
+          "id": 76,
+          "en": "Mime powers activated!",
+          "fr": "Pouvoirs du Mime activés !"
+        },
+        {
+          "id": 77,
+          "en": "HP won't recover after battle!",
+          "fr": "Les PV ne récupéreront pas après le combat !"
+        },
+        {
+          "id": 78,
+          "en": "Treasure Cards won't be drawn!",
+          "fr": "Aucune carte Trésor ne sera tirée !"
+        },
+        {
+          "id": 79,
+          "en": "Job Card effects nullified!",
+          "fr": "Effets des cartes Job annulés !"
+        },
+        {
+          "id": 80,
+          "en": "Receive half as many medals!",
+          "fr": "Vous recevez deux fois moins de médailles !"
+        },
+        {
+          "id": 81,
+          "en": "Obtained <U+0010>膁<U+FF01><U+0018><U+001B>!",
+          "fr": "<U+0010>膁<U+FF01><U+0018><U+001B> obtenu !"
+        },
+        {
+          "id": 82,
+          "en": "Obtained <U+0010>膁<U+FF01><U+001A><U+001B>!",
+          "fr": "<U+0010>膁<U+FF01><U+001A><U+001B> obtenu !"
+        },
+        {
+          "id": 83,
+          "en": "Obtained <U+0010>膁<U+FF01><U+0013><U+001B>!",
+          "fr": "<U+0010>膁<U+FF01><U+0013><U+001B> obtenu !"
+        },
+        {
+          "id": 84,
+          "en": "<U+0010>膁<U+FF01><U+0013><U+001B> activated!",
+          "fr": "<U+0010>膁<U+FF01><U+0013><U+001B> activé !"
+        },
+        {
+          "id": 85,
+          "en": "It's not very effective...",
+          "fr": "Ce n'est pas très efficace..."
+        },
+        {
+          "id": 86,
+          "en": "<U+0013> no longer in effect.",
+          "fr": "<U+0013> n'est plus actif."
+        },
+        {
+          "id": 87,
+          "en": "Discarding Hand―you don't have enough medals.",
+          "fr": "Défausse de la main — vous n'avez pas assez de médailles."
+        },
+        {
+          "id": 88,
+          "en": "Begin battle.",
+          "fr": "Lancer le combat."
+        },
+        {
+          "id": 89,
+          "en": "Begin boss battle (this card cannot be discarded).",
+          "fr": "Affronter le boss (carte non défaussable)."
+        },
+        {
+          "id": 90,
+          "en": "Begin secret battle (high medal reward).",
+          "fr": "Lancer un combat secret (forte récompense en médailles)."
+        },
+        {
+          "id": 91,
+          "en": "You may purchase this treasure with medals.",
+          "fr": "Vous pouvez acheter ce trésor avec des médailles."
+        },
+        {
+          "id": 92,
+          "en": "This card could have many benefits...",
+          "fr": "Cette carte pourrait avoir bien des avantages..."
+        },
+        {
+          "id": 93,
+          "en": "Exit labyrinth and tally medals.",
+          "fr": "Quitter le Labyrinthe et compter les médailles."
+        },
+        {
+          "id": 94,
+          "en": "This will exit the Labyrinth and show your results.\nYour medals will be converted to PP. Proceed?",
+          "fr": "Ceci met fin au Labyrinthe et affiche vos résultats.\nVos médailles seront converties en PP. Continuer ?"
+        },
+        {
+          "id": 95,
+          "en": "You cannot play any of these cards...\nDiscard your Hand?",
+          "fr": "Vous ne pouvez jouer aucune de ces cartes...\nDéfausser votre main ?"
+        },
+        {
+          "id": 96,
+          "en": "<U+0013> <U+0013>F",
+          "fr": "<U+0013> Ét. <U+0013>"
+        },
+        {
+          "id": 97,
+          "en": "Player",
+          "fr": "Joueur"
+        },
+        {
+          "id": 98,
+          "en": "Tent",
+          "fr": "Tente"
+        },
+        {
+          "id": 99,
+          "en": "Cottage",
+          "fr": "Pavillon"
+        },
+        {
+          "id": 100,
+          "en": "Start",
+          "fr": "Départ"
+        },
+        {
+          "id": 101,
+          "en": "Goal",
+          "fr": "Sortie"
+        },
+        {
+          "id": 102,
+          "en": "Berserker",
+          "fr": "Berserker"
+        },
+        {
+          "id": 103,
+          "en": "Bard",
+          "fr": "Barde"
+        },
+        {
+          "id": 104,
+          "en": "Geomancer",
+          "fr": "Géomancien"
+        },
+        {
+          "id": 105,
+          "en": "Dancer",
+          "fr": "Danseuse"
+        },
+        {
+          "id": 106,
+          "en": "Beastmaster",
+          "fr": "Dresseur"
+        },
+        {
+          "id": 107,
+          "en": "Freelancer",
+          "fr": "Free-lance"
+        },
+        {
+          "id": 108,
+          "en": "Petrify",
+          "fr": "Pétrification"
+        },
+        {
+          "id": 109,
+          "en": "[Berserk]\nEX Gauge fills quickly after battle.",
+          "fr": "[Furie]\nLa jauge EX se remplit vite après un combat."
+        },
+        {
+          "id": 110,
+          "en": "[Sing]\nRevives KO'd characters.",
+          "fr": "[Chant]\nRanime les personnages K.O."
+        },
+        {
+          "id": 111,
+          "en": "[Find Pits]\n<U+001E>ᄁ items are kept upon exiting.",
+          "fr": "[Détection]\nLes objets <U+001E>ᄁ sont conservés à la sortie."
+        },
+        {
+          "id": 112,
+          "en": "[Dance]\nUnlocks all locked doors in the hand,\nexcept for gold doors.",
+          "fr": "[Danse]\nDéverrouille toutes les portes en main,\nsauf les portes dorées."
+        },
+        {
+          "id": 113,
+          "en": "[Catch]\nThe next Battle Cards all become\nMaximum strength cards.",
+          "fr": "[Capture]\nLes prochaines cartes Combat tirées\nsont toutes au niveau Maximum."
+        },
+        {
+          "id": 114,
+          "en": "[Freelancer]\nClears out all cards on the screen.",
+          "fr": "[Free-lance]\nDéfausse toutes les cartes à l'écran."
+        },
+        {
+          "id": 115,
+          "en": "[Petrify] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nHand decreases by 1.",
+          "fr": "[Pétrification] (<U+0010>Ł<U+FF41>Altération d'état<U+001B>)\nRéduit la main de 1 carte."
+        },
+        {
+          "id": 116,
+          "en": "A memento of <U+0013>",
+          "fr": "Un souvenir de <U+0013>"
+        },
+        {
+          "id": 117,
+          "en": "<U+0010>Ł<U+FF41>Date: <U+001B>",
+          "fr": "<U+0010>Ł<U+FF41>Date : <U+001B>"
+        },
+        {
+          "id": 118,
+          "en": "<U+0010>Ł<U+FF41>Entered:<U+001B>",
+          "fr": "<U+0010>Ł<U+FF41>Entrée : <U+001B>"
+        },
+        {
+          "id": 119,
+          "en": "Have this character join.",
+          "fr": "Recruter ce personnage."
+        },
+        {
+          "id": 120,
+          "en": "<U+0010>Ł<U+FF41>Unlock: <U+001B>",
+          "fr": "<U+0010>Ł<U+FF41>Débloquer : <U+001B>"
+        },
+        {
+          "id": 121,
+          "en": "Win battle",
+          "fr": "Remporter le combat"
+        },
+        {
+          "id": 122,
+          "en": "Floor <U+0013>",
+          "fr": "Étage <U+0013>"
+        },
+        {
+          "id": 123,
+          "en": "Goal",
+          "fr": "Sortie"
+        },
+        {
+          "id": 124,
+          "en": "Exit the labyrinth",
+          "fr": "Quitter le Labyrinthe"
+        },
+        {
+          "id": 125,
+          "en": "Shiny Medal",
+          "fr": "Médaille brillante"
+        },
+        {
+          "id": 126,
+          "en": "Tributes for the god of battle.\nExchange them in the labyrinth.",
+          "fr": "Offrandes pour le dieu de la guerre.\nÀ échanger dans le Labyrinthe."
+        },
+        {
+          "id": 127,
+          "en": "\"Find Pits\" ability in effect.\n<U+001E>ᄁ items can be kept.",
+          "fr": "Compétence « Détection » active.\nLes objets <U+001E>ᄁ peuvent être conservés."
+        },
+        {
+          "id": 128,
+          "en": "<U+001E>␁<U+001E>━Map",
+          "fr": "<U+001E>␁<U+001E>━Carte"
+        },
+        {
+          "id": 129,
+          "en": "<U+001E>␁<U+001E>━Close",
+          "fr": "<U+001E>␁<U+001E>━Fermer"
+        },
+        {
+          "id": 130,
+          "en": "<U+001E>Ⰱ<U+001E>ⴁSwitch Display",
+          "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger d'affichage"
+        },
+        {
+          "id": 131,
+          "en": "EX Gauge increases after each battle!",
+          "fr": "La jauge EX augmente après chaque combat !"
+        },
+        {
+          "id": 132,
+          "en": "Party member has been revived!",
+          "fr": "Un membre de l'équipe a été ranimé !"
+        },
+        {
+          "id": 133,
+          "en": "<U+001E>ᄁ items can be kept!",
+          "fr": "Les objets <U+001E>ᄁ peuvent être conservés !"
+        },
+        {
+          "id": 134,
+          "en": "Locked doors have been unlocked!",
+          "fr": "Les portes verrouillées sont ouvertes !"
+        },
+        {
+          "id": 135,
+          "en": "Maximum Battle Cards are coming up!",
+          "fr": "Des cartes Combat Maximum arrivent !"
+        },
+        {
+          "id": 136,
+          "en": "Hand discarded!",
+          "fr": "Main défaussée !"
+        },
+        {
+          "id": 137,
+          "en": "Hand has decreased!",
+          "fr": "Taille de la main réduite !"
+        },
+        {
+          "id": 138,
+          "en": "Unlocked a new start point!",
+          "fr": "Nouveau point de départ débloqué !"
+        },
+        {
+          "id": 139,
+          "en": "Obtain tent (this card cannot be discarded).",
+          "fr": "Obtenir une tente (carte non défaussable)."
+        },
+        {
+          "id": 140,
+          "en": "Obtaining cottage (this card cannot be discarded).",
+          "fr": "Obtenir un pavillon (carte non défaussable)."
+        },
+        {
+          "id": 141,
+          "en": "Have this character join the party or as an Assist.",
+          "fr": "Recruter ce personnage en équipe ou en soutien."
+        },
+        {
+          "id": 142,
+          "en": "Begin party battle (this card cannot be discarded).",
+          "fr": "Lancer un combat d'équipe (carte non défaussable)."
+        },
+        {
+          "id": 143,
+          "en": "Moving to another floor (this card cannot be discarded).",
+          "fr": "Changer d'étage (carte non défaussable)."
+        },
+        {
+          "id": 144,
+          "en": "Exit the labyrinth.",
+          "fr": "Quitter le Labyrinthe."
+        },
+        {
+          "id": 145,
+          "en": "Receive medals.",
+          "fr": "Recevoir des médailles."
+        },
+        {
+          "id": 146,
+          "en": "Exiting the labyrinth.\nPitching a tent will store your prizes.\n<U+0010>Ɓ<U+FF01>*Unrecovered tent will be discarded.\nThe current tent will be saved if a new one is not pitched.<U+001B>",
+          "fr": "Sortie du Labyrinthe.\nMonter une tente conserve vos gains.\n<U+0010>Ɓ<U+FF01>*Une tente non récupérée sera perdue.\nLa tente actuelle reste sauve si aucune autre n'est montée.<U+001B>"
+        },
+        {
+          "id": 147,
+          "en": "Pitch a tent and exit.",
+          "fr": "Monter une tente et quitter."
+        },
+        {
+          "id": 148,
+          "en": "Exit without pitching a tent.",
+          "fr": "Quitter sans monter de tente."
+        },
+        {
+          "id": 149,
+          "en": "Cancel",
+          "fr": "Annuler"
+        },
+        {
+          "id": 150,
+          "en": "Keep <U+001E>ᄁ item and exit the labyrinth.\nBuild a cottage to save your prizes.\n<U+0010>Ɓ<U+FF01>*Unrecovered cottages will be discarded.\nCurrent cottage will be saved if a new one is not created.<U+001B>",
+          "fr": "Garder l'objet <U+001E>ᄁ et quitter le Labyrinthe.\nBâtir un pavillon conserve vos gains.\n<U+0010>Ɓ<U+FF01>*Un pavillon non récupéré sera perdu.\nLe pavillon actuel reste sauf si aucun autre n'est bâti.<U+001B>"
+        },
+        {
+          "id": 151,
+          "en": "Build a cottage and exit.",
+          "fr": "Bâtir un pavillon et quitter."
+        },
+        {
+          "id": 152,
+          "en": "Exit without building a cottage.",
+          "fr": "Quitter sans bâtir de pavillon."
+        },
+        {
+          "id": 153,
+          "en": "Cancel",
+          "fr": "Annuler"
+        },
+        {
+          "id": 154,
+          "en": "Have character join as a party member or Assist.\nUp to 5 characters can join your party.",
+          "fr": "Recruter en équipe ou en soutien.\nVotre équipe peut compter jusqu'à 5 membres."
+        },
+        {
+          "id": 155,
+          "en": "Add to party",
+          "fr": "Ajouter à l'équipe"
+        },
+        {
+          "id": 156,
+          "en": "Set as Assist",
+          "fr": "Définir en soutien"
+        },
+        {
+          "id": 157,
+          "en": "Cancel",
+          "fr": "Annuler"
+        },
+        {
+          "id": 158,
+          "en": "<U+0013> times",
+          "fr": "<U+0013> fois"
+        },
+        {
+          "id": 159,
+          "en": "Cloister of Heroes",
+          "fr": "Cloître des Héros"
+        },
+        {
+          "id": 160,
+          "en": "Cloister of Beginnings",
+          "fr": "Cloître des Origines"
+        },
+        {
+          "id": 161,
+          "en": "Cloister of Encounters",
+          "fr": "Cloître des Rencontres"
+        },
+        {
+          "id": 162,
+          "en": "Cloister of Jobs",
+          "fr": "Cloître des Jobs"
+        },
+        {
+          "id": 163,
+          "en": "Cloister of Adventure",
+          "fr": "Cloître de l'Aventure"
+        },
+        {
+          "id": 164,
+          "en": "Cloister of Affection",
+          "fr": "Cloître de l'Affection"
+        },
+        {
+          "id": 165,
+          "en": "Cloister of Agony",
+          "fr": "Cloître de l'Agonie"
+        },
+        {
+          "id": 166,
+          "en": "Cloister of Greed",
+          "fr": "Cloître de l'Avarice"
+        },
+        {
+          "id": 167,
+          "en": "Cloister of Inquiry",
+          "fr": "Cloître de l'Enquête"
+        },
+        {
+          "id": 168,
+          "en": "Pinhole Galleria",
+          "fr": "Galerie du Judas"
+        },
+        {
+          "id": 169,
+          "en": "Cloister of Mirages",
+          "fr": "Cloître des Mirages"
+        },
+        {
+          "id": 170,
+          "en": "Cloister of Hidden Keys",
+          "fr": "Cloître des Clés cachées"
+        },
+        {
+          "id": 171,
+          "en": "Cloister of Demise",
+          "fr": "Cloître du Trépas"
+        },
+        {
+          "id": 172,
+          "en": "Galleria of Repose \"1\"",
+          "fr": "Galerie du Repos « 1 »"
+        },
+        {
+          "id": 173,
+          "en": "Galleria of Repose \"2\"",
+          "fr": "Galerie du Repos « 2 »"
+        },
+        {
+          "id": 174,
+          "en": "Galleria of Repose \"3\"",
+          "fr": "Galerie du Repos « 3 »"
+        },
+        {
+          "id": 175,
+          "en": "Obtained <U+0010>膁<U+FF01><U+001D><U+001B>",
+          "fr": "<U+0010>膁<U+FF01><U+001D><U+001B> obtenu !"
+        },
+        {
+          "id": 176,
+          "en": "<U+0010>膁<U+FF01><U+0013><U+001B> has joined the party!",
+          "fr": "<U+0010>膁<U+FF01><U+0013><U+001B> a rejoint l'équipe !"
+        },
+        {
+          "id": 177,
+          "en": "<U+0010>膁<U+FF01><U+0013><U+001B> has joined as an Assist!",
+          "fr": "<U+0010>膁<U+FF01><U+0013><U+001B> a rejoint en soutien !"
+        },
+        {
+          "id": 178,
+          "en": "Obtained rare item: <U+0010>膁<U+FF01>Tent<U+001B>!",
+          "fr": "Objet rare obtenu : <U+0010>膁<U+FF01>Tente<U+001B> !"
+        },
+        {
+          "id": 179,
+          "en": "Obtained rare item: <U+0010>膁<U+FF01>Cottage<U+001B>!",
+          "fr": "Objet rare obtenu : <U+0010>膁<U+FF01>Pavillon<U+001B> !"
+        },
+        {
+          "id": 180,
+          "en": "Entered <U+0010>膁<U+FF01><U+0013><U+001B>!",
+          "fr": "Entrée dans : <U+0010>膁<U+FF01><U+0013><U+001B> !"
+        },
+        {
+          "id": 181,
+          "en": "Battle Card has changed.",
+          "fr": "La carte Combat a changé."
+        },
+        {
+          "id": 182,
+          "en": "Win a battle with a\nmultiplier ≧ <U+0013>x",
+          "fr": "Gagner un combat avec un\nmultiplicateur ≧ x<U+0013>"
+        },
+        {
+          "id": 183,
+          "en": "Win without taking HP\ndamage",
+          "fr": "Gagner sans subir de\ndégâts aux PV"
+        },
+        {
+          "id": 184,
+          "en": "Win without taking damage",
+          "fr": "Gagner sans subir aucun dégât"
+        },
+        {
+          "id": 185,
+          "en": "Win against a Boss Battle\nCard",
+          "fr": "Vaincre une carte\nCombat de Boss"
+        },
+        {
+          "id": 186,
+          "en": "Win against a Party Battle\nCard",
+          "fr": "Vaincre une carte\nCombat d'équipe"
+        },
+        {
+          "id": 187,
+          "en": "Win against a Chaos Battle\nCard",
+          "fr": "Vaincre une carte\nCombat de Chaos"
+        },
+        {
+          "id": 188,
+          "en": "Defeat an enemy at\nleast <U+0013> levels higher.",
+          "fr": "Vaincre un ennemi ayant au\nmoins <U+0013> niveaux de plus"
+        },
+        {
+          "id": 189,
+          "en": "Earn at least <U+0013> medals\nin a single battle",
+          "fr": "Gagner au moins <U+0013> médailles\nen un seul combat"
+        },
+        {
+          "id": 190,
+          "en": "Equip <U+001E>ᄁ item?\n<U+0010>Ɓ<U+FF01>*Equipped items will be lost\nunless you reach the goal or use \"Find Pits\"!<U+001B>",
+          "fr": "Équiper l'objet <U+001E>ᄁ ?\n<U+0010>Ɓ<U+FF01>*Les objets équipés sont perdus\nsauf si vous atteignez la sortie ou utilisez « Détection » !<U+001B>"
+        },
+        {
+          "id": 191,
+          "en": "Enter the Labyrinth",
+          "fr": "Entrer dans le Labyrinthe"
+        },
+        {
+          "id": 192,
+          "en": "Equip",
+          "fr": "Équiper"
+        },
+        {
+          "id": 193,
+          "en": "Cancel",
+          "fr": "Annuler"
+        },
+        {
+          "id": 194,
+          "en": "Cloister of Duels \"1\"",
+          "fr": "Cloître des Duels « 1 »"
+        },
+        {
+          "id": 195,
+          "en": "<U+0010>膁<U+FF01><U+0013> Floor <U+0013><U+001B>",
+          "fr": "<U+0010>膁<U+FF01><U+0013> Étage <U+0013><U+001B>"
+        },
+        {
+          "id": 196,
+          "en": "Cloister of Duels \"2\"",
+          "fr": "Cloître des Duels « 2 »"
+        },
+        {
+          "id": 197,
+          "en": "Cloister of Duels \"3\"",
+          "fr": "Cloître des Duels « 3 »"
+        },
+        {
+          "id": 198,
+          "en": "Cloister of Duels \"4\"",
+          "fr": "Cloître des Duels « 4 »"
+        },
+        {
+          "id": 199,
+          "en": "Cloister of Rivals \"1\"",
+          "fr": "Cloître des Rivaux « 1 »"
+        },
+        {
+          "id": 200,
+          "en": "Cloister of Rivals \"2\"",
+          "fr": "Cloître des Rivaux « 2 »"
+        },
+        {
+          "id": 201,
+          "en": "Cloister of Rivals \"3\"",
+          "fr": "Cloître des Rivaux « 3 »"
+        },
+        {
+          "id": 202,
+          "en": "Galleria of Speed \"1\"",
+          "fr": "Galerie de la Célérité « 1 »"
+        },
+        {
+          "id": 203,
+          "en": "Galleria of Speed \"2\"",
+          "fr": "Galerie de la Célérité « 2 »"
+        },
+        {
+          "id": 204,
+          "en": "Galleria of Speed \"3\"",
+          "fr": "Galerie de la Célérité « 3 »"
+        },
+        {
+          "id": 205,
+          "en": "Remaining Cards: <U+0013> Cards",
+          "fr": "Cartes restantes : <U+0013> cartes"
+        },
+        {
+          "id": 206,
+          "en": "Unlocked",
+          "fr": "Débloqué"
+        },
+        {
+          "id": 207,
+          "en": "Locked",
+          "fr": "Verrouillé"
+        },
+        {
+          "id": 208,
+          "en": "???",
+          "fr": ""
+        },
+        {
+          "id": 209,
+          "en": "<U+001E>Ⰱ<U+001E>ⴁScroll page",
+          "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger de page"
+        },
+        {
+          "id": 210,
+          "en": "<U+001E>、+<U+001E>⨁<U+001E>⬁Jump to Start",
+          "fr": "<U+001E>、+<U+001E>⨁<U+001E>⬁Retour au départ"
+        },
+        {
+          "id": 211,
+          "en": "???",
+          "fr": ""
+        },
+        {
+          "id": 212,
+          "en": "Begin battle with Chaos (this card cannot be discarded).",
+          "fr": "Affronter Chaos (carte non défaussable)."
+        },
+        {
+          "id": 213,
+          "en": "Temp: Basic Floor for Debug",
+          "fr": "Temp: Basic Floor for Debug"
+        },
+        {
+          "id": 214,
+          "en": "Temp: Locked Doors for Debug",
+          "fr": "Temp: Locked Doors for Debug"
+        },
+        {
+          "id": 215,
+          "en": "Temp:",
+          "fr": "Temp:"
+        },
+        {
+          "id": 216,
+          "en": "Temp: Endless for Debug",
+          "fr": "Temp: Endless for Debug"
+        },
+        {
+          "id": 217,
+          "en": "Temp:",
+          "fr": "Temp:"
+        },
+        {
+          "id": 218,
+          "en": "Select a battle method.",
+          "fr": "Choisissez un mode de combat."
+        },
+        {
+          "id": 219,
+          "en": "Tournament",
+          "fr": "Tournoi"
+        },
+        {
+          "id": 220,
+          "en": "Round-Robin",
+          "fr": "Duel tournant"
+        },
+        {
+          "id": 221,
+          "en": "Cancel",
+          "fr": "Annuler"
+        },
+        {
+          "id": 222,
+          "en": "Won against the Party Battle Card!",
+          "fr": "Victoire contre la carte Combat d'équipe !"
+        },
+        {
+          "id": 223,
+          "en": "Lost against the Party Battle Card...",
+          "fr": "Défaite contre la carte Combat d'équipe..."
+        },
+        {
+          "id": 224,
+          "en": "Drew against the Party Battle Card",
+          "fr": "Égalité contre la carte Combat d'équipe"
+        },
+        {
+          "id": 225,
+          "en": "Returned to <U+0010>Ɓ<U+FF01><U+0013> Floor <U+0013><U+001B>...",
+          "fr": "Retour à : <U+0010>Ɓ<U+FF01><U+0013> Étage <U+0013><U+001B>..."
+        },
+        {
+          "id": 226,
+          "en": "<U+0010>Ɓ<U+FF01>HP is not replenished after battles here!<U+001B>",
+          "fr": "<U+0010>Ɓ<U+FF01>Les PV ne se régénèrent pas après les combats ici !<U+001B>"
+        },
+        {
+          "id": 227,
+          "en": "<U+0010>Ɓ<U+FF01>A character with increased CP via accessories is present.\nEither switch to a SET without a CP boosting accessory or unequip\nthe accessory to enter the Labyrinth.<U+001B>\nEntering the Labyrinth with this accessory equipped will\nreset the character's customization to their default.",
+          "fr": "<U+0010>Ɓ<U+FF01>Un personnage porte un accessoire augmentant ses PC.\nChoisissez un SET sans cet accessoire ou retirez-le pour entrer.<U+001B>\nEntrer dans le Labyrinthe avec cet accessoire réinitialisera\nles compétences du personnage par défaut."
+        },
+        {
+          "id": 228,
+          "en": "Return to Character Select screen.",
+          "fr": "Revenir à la sélection des personnages."
+        },
+        {
+          "id": 229,
+          "en": "Enter the Labyrinth.",
+          "fr": "Entrer dans le Labyrinthe."
+        },
+        {
+          "id": 230,
+          "en": "Cancel",
+          "fr": "Annuler"
+        },
+        {
+          "id": 231,
+          "en": "Reset CP-boosted character's abilities to\ninitial ability settings?",
+          "fr": "Réinitialiser les compétences du personnage\naux réglages initiaux ?"
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "count": 63,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Warrior of Light",
+          "fr": "Guerrier de la Lumière"
+        },
+        {
+          "id": 1,
+          "en": "Garland",
+          "fr": "Garland"
+        },
+        {
+          "id": 2,
+          "en": "Firion",
+          "fr": "Firion"
+        },
+        {
+          "id": 3,
+          "en": "The Emperor",
+          "fr": "L'Empereur"
+        },
+        {
+          "id": 4,
+          "en": "Onion Knight",
+          "fr": "Chevalier Oignon"
+        },
+        {
+          "id": 5,
+          "en": "Cloud of Darkness",
+          "fr": "Nuage des Ténèbres"
+        },
+        {
+          "id": 6,
+          "en": "Cecil",
+          "fr": "Cécil"
+        },
+        {
+          "id": 7,
+          "en": "Golbez",
+          "fr": "Golbez"
+        },
+        {
+          "id": 8,
+          "en": "Bartz",
+          "fr": "Bartz"
+        },
+        {
+          "id": 9,
+          "en": "Exdeath",
+          "fr": "Exdeath"
+        },
+        {
+          "id": 10,
+          "en": "Terra",
+          "fr": "Terra"
+        },
+        {
+          "id": 11,
+          "en": "Kefka",
+          "fr": "Kefka"
+        },
+        {
+          "id": 12,
+          "en": "Cloud",
+          "fr": "Cloud"
+        },
+        {
+          "id": 13,
+          "en": "Sephiroth",
+          "fr": "Séphiroth"
+        },
+        {
+          "id": 14,
+          "en": "Squall",
+          "fr": "Squall"
+        },
+        {
+          "id": 15,
+          "en": "Ultimecia",
+          "fr": "Ultimecia"
+        },
+        {
+          "id": 16,
+          "en": "Zidane",
+          "fr": "Djidane"
+        },
+        {
+          "id": 17,
+          "en": "Kuja",
+          "fr": "Kuja"
+        },
+        {
+          "id": 18,
+          "en": "Tidus",
+          "fr": "Tidus"
+        },
+        {
+          "id": 19,
+          "en": "Jecht",
+          "fr": "Jecht"
+        },
+        {
+          "id": 20,
+          "en": "Chaos",
+          "fr": "Chaos"
+        },
+        {
+          "id": 21,
+          "en": "Shantotto",
+          "fr": "Shantotto"
+        },
+        {
+          "id": 22,
+          "en": "Gabranth",
+          "fr": "Gabranth"
+        },
+        {
+          "id": 23,
+          "en": "False Hero",
+          "fr": "Faux héros"
+        },
+        {
+          "id": 24,
+          "en": "Imitation Liegeman",
+          "fr": "Vassal factice"
+        },
+        {
+          "id": 25,
+          "en": "Counterfeit Youth",
+          "fr": "Jouvenceau contrefait"
+        },
+        {
+          "id": 26,
+          "en": "Delusory Knight",
+          "fr": "Chevalier illusoire"
+        },
+        {
+          "id": 27,
+          "en": "Fallacious Wanderer",
+          "fr": "Vagabond trompeur"
+        },
+        {
+          "id": 28,
+          "en": "Phantasmal Girl",
+          "fr": "Fille chimérique"
+        },
+        {
+          "id": 29,
+          "en": "Imaginary Soldier",
+          "fr": "Soldat imaginaire"
+        },
+        {
+          "id": 30,
+          "en": "Transient Lion",
+          "fr": "Lion éphémère"
+        },
+        {
+          "id": 31,
+          "en": "Capricious Thief",
+          "fr": "Voleur capricieux"
+        },
+        {
+          "id": 32,
+          "en": "Ephemeral Vision",
+          "fr": "Vision fugace"
+        },
+        {
+          "id": 33,
+          "en": "Lady of Antiquity",
+          "fr": "Dame de l'Antiquité"
+        },
+        {
+          "id": 34,
+          "en": "False Stalwart",
+          "fr": "Faux paladin"
+        },
+        {
+          "id": 35,
+          "en": "Imitation Despot",
+          "fr": "Despote factice"
+        },
+        {
+          "id": 36,
+          "en": "Counterfeit Wraith",
+          "fr": "Spectre contrefait"
+        },
+        {
+          "id": 37,
+          "en": "Delusory Warlock",
+          "fr": "Sorcier illusoire"
+        },
+        {
+          "id": 38,
+          "en": "Fallacious Tree",
+          "fr": "Arbre trompeur"
+        },
+        {
+          "id": 39,
+          "en": "Phantasmal Harlequin",
+          "fr": "Arlequin chimérique"
+        },
+        {
+          "id": 40,
+          "en": "Imaginary Champion",
+          "fr": "Champion imaginaire"
+        },
+        {
+          "id": 41,
+          "en": "Transient Witch",
+          "fr": "Sorcière éphémère"
+        },
+        {
+          "id": 42,
+          "en": "Capricious Reaper",
+          "fr": "Faucheur capricieux"
+        },
+        {
+          "id": 43,
+          "en": "Ephemeral Phantom",
+          "fr": "Fantôme fugace"
+        },
+        {
+          "id": 44,
+          "en": "Warrior of Antiquity",
+          "fr": "Guerrier de l'Antiquité"
+        },
+        {
+          "id": 45,
+          "en": "Kain",
+          "fr": "Kaïn"
+        },
+        {
+          "id": 46,
+          "en": "Tifa",
+          "fr": "Tifa"
+        },
+        {
+          "id": 47,
+          "en": "Laguna",
+          "fr": "Laguna"
+        },
+        {
+          "id": 48,
+          "en": "Yuna",
+          "fr": "Yuna"
+        },
+        {
+          "id": 49,
+          "en": "Vaan",
+          "fr": "Vaan"
+        },
+        {
+          "id": 50,
+          "en": "Lightning",
+          "fr": "Lightning"
+        },
+        {
+          "id": 51,
+          "en": "Prishe",
+          "fr": "Prishe"
+        },
+        {
+          "id": 52,
+          "en": "Gilgamesh",
+          "fr": "Gilgamesh"
+        },
+        {
+          "id": 53,
+          "en": "Cosmos",
+          "fr": "Cosmos"
+        },
+        {
+          "id": 54,
+          "en": "Delusory Dragoon",
+          "fr": "Chevalier dragon illusoire"
+        },
+        {
+          "id": 55,
+          "en": "Imaginary Brawler",
+          "fr": "Combattante imaginaire"
+        },
+        {
+          "id": 56,
+          "en": "Transient Gunner",
+          "fr": "Tireur éphémère"
+        },
+        {
+          "id": 57,
+          "en": "Ephemeral Summoner",
+          "fr": "Invokeuse fugace"
+        },
+        {
+          "id": 58,
+          "en": "Idle Sky Pirate",
+          "fr": "Pirate du ciel oisif"
+        },
+        {
+          "id": 59,
+          "en": "Fleeting Flash",
+          "fr": "Éclair fugitif"
+        },
+        {
+          "id": 60,
+          "en": "Horror of Antiquity",
+          "fr": "Horreur de l'Antiquité"
+        },
+        {
+          "id": 61,
+          "en": "Fallacious Giant",
+          "fr": "Géant trompeur"
+        },
+        {
+          "id": 62,
+          "en": "Feral Chaos",
+          "fr": "Chaos Sauvage"
+        }
+      ]
+    },
+    {
+      "sub_index": 2,
+      "count": 28,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Auto",
+          "fr": "Auto"
+        },
+        {
+          "id": 4,
+          "en": "Random",
+          "fr": "Aléatoire"
+        },
+        {
+          "id": 5,
+          "en": "Tactician",
+          "fr": "Tacticien"
+        },
+        {
+          "id": 6,
+          "en": "Valiant",
+          "fr": "Vaillant"
+        },
+        {
+          "id": 7,
+          "en": "Survivor",
+          "fr": "Survivant"
+        },
+        {
+          "id": 8,
+          "en": "Cautious",
+          "fr": "Prudent"
+        },
+        {
+          "id": 9,
+          "en": "Calm",
+          "fr": "Calme"
+        },
+        {
+          "id": 10,
+          "en": "Extreme",
+          "fr": "Extrême"
+        },
+        {
+          "id": 11,
+          "en": "Conservative",
+          "fr": "Prudent"
+        },
+        {
+          "id": 12,
+          "en": "Vicious",
+          "fr": "Féroce"
+        },
+        {
+          "id": 13,
+          "en": "Minimal",
+          "fr": "Minimal"
+        },
+        {
+          "id": 14,
+          "en": "Very Low",
+          "fr": "Très faible"
+        },
+        {
+          "id": 15,
+          "en": "Low (Actions)",
+          "fr": "Faible (Actions)"
+        },
+        {
+          "id": 16,
+          "en": "Low (Equipment)",
+          "fr": "Faible (Équipement)"
+        },
+        {
+          "id": 17,
+          "en": "Average",
+          "fr": "Moyen"
+        },
+        {
+          "id": 18,
+          "en": "High (Equipment)",
+          "fr": "Élevé (Équipement)"
+        },
+        {
+          "id": 19,
+          "en": "High (Actions)",
+          "fr": "Élevé (Actions)"
+        },
+        {
+          "id": 20,
+          "en": "Very High",
+          "fr": "Très élevé"
+        },
+        {
+          "id": 21,
+          "en": "Maximum",
+          "fr": "Maximum"
+        },
+        {
+          "id": 22,
+          "en": "Chaotic",
+          "fr": "Chaotique"
+        },
+        {
+          "id": 23,
+          "en": "Varying",
+          "fr": "Variable"
+        },
+        {
+          "id": 24,
+          "en": "Nemesis",
+          "fr": "Némésis"
+        },
+        {
+          "id": 25,
+          "en": "Lawless",
+          "fr": "Sans foi ni loi"
+        },
+        {
+          "id": 26,
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "id": 27,
+          "en": "Cosmos Judgment",
+          "fr": "Jugement de Cosmos"
+        },
+        {
+          "id": 28,
+          "en": "Chaos Judgment",
+          "fr": "Jugement de Chaos"
+        },
+        {
+          "id": 29,
+          "en": "Double Judgment",
+          "fr": "Double jugement"
+        },
+        {
+          "id": 30,
+          "en": "Random",
+          "fr": "Aléatoire"
+        }
+      ]
+    },
+    {
+      "sub_index": 3,
+      "count": 74,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Auto Berserk explanation",
+          "fr": "Explication Auto-Furie"
+        },
+        {
+          "id": 1,
+          "en": "Auto Reraise explanation",
+          "fr": "Explication Auto-Auréole"
+        },
+        {
+          "id": 2,
+          "en": "Auto Regen explanation",
+          "fr": "Explication Auto-Récup"
+        },
+        {
+          "id": 3,
+          "en": "Auto Hold explanation",
+          "fr": "Explication Auto-Blocage"
+        },
+        {
+          "id": 4,
+          "en": "Auto Copy explanation",
+          "fr": "Explication Auto-Copie"
+        },
+        {
+          "id": 5,
+          "en": "Auto Dispel explanation",
+          "fr": "Explication Auto-Dissipation"
+        },
+        {
+          "id": 6,
+          "en": "Berserk explanation",
+          "fr": "Explication Furie"
+        },
+        {
+          "id": 7,
+          "en": "Reraise explanation",
+          "fr": "Explication Auréole"
+        },
+        {
+          "id": 8,
+          "en": "Regen explanation",
+          "fr": "Explication Récup"
+        },
+        {
+          "id": 9,
+          "en": "Hold explanation",
+          "fr": "Explication Blocage"
+        },
+        {
+          "id": 10,
+          "en": "Copy explanation",
+          "fr": "Explication Copie"
+        },
+        {
+          "id": 11,
+          "en": "Dispel explanation",
+          "fr": "Explication Dissipation"
+        },
+        {
+          "id": 12,
+          "en": "Temper explanation",
+          "fr": "Explication Trempe"
+        },
+        {
+          "id": 13,
+          "en": "Bubble explanation",
+          "fr": "Explication Bulle"
+        },
+        {
+          "id": 14,
+          "en": "Bravery shielded for a time.\nDuration longer than Auto.",
+          "fr": "Bravoure protégée un moment.\nDurée plus longue qu'en Auto."
+        },
+        {
+          "id": 15,
+          "en": "Bravery shielded for a time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when BRV = 50% base value.<U+0011>d<U+001B>",
+          "fr": "Bravoure protégée un moment.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si BRV = 50 % valeur de base.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 16,
+          "en": "Protected from Break for a time.\nBRV is restored to base value.\nDuration longer than Auto.",
+          "fr": "Protégé du Choc Bravoure un moment.\nBRV restaurée à sa valeur de base.\nDurée plus longue qu'en Auto."
+        },
+        {
+          "id": 17,
+          "en": "Protected from Break for a time.\nBRV is restored to base value.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when BRV = 50% base value.<U+0011>d<U+001B>",
+          "fr": "Protégé du Choc Bravoure un moment.\nBRV restaurée à sa valeur de base.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si BRV = 50 % valeur de base.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 18,
+          "en": "Bravery frozen for a short time.\nDuration is shorter than Auto, but\ncan be devastating if timed right.",
+          "fr": "Bravoure figée un court instant.\nDurée plus courte qu'en Auto, mais\nredoutable au bon moment."
+        },
+        {
+          "id": 19,
+          "en": "Bravery frozen for a short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when stage bravery gained.<U+0011>d<U+001B>",
+          "fr": "Bravoure figée un court instant.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de Bravoure d'arène.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 20,
+          "en": "Bravery rises for a short time.\nMore effective than Auto.",
+          "fr": "La Bravoure augmente un court instant.\nPlus efficace qu'en Auto."
+        },
+        {
+          "id": 21,
+          "en": "Bravery rises for a short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when BRV = 50% base value.<U+0011>d<U+001B>",
+          "fr": "La Bravoure augmente un court instant.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si BRV = 50 % valeur de base.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 22,
+          "en": "Opponent's bravery prevented\nfrom rising for a short time.\nDuration longer than Auto.",
+          "fr": "Empêche la Bravoure adverse\nd'augmenter un court instant.\nDurée plus longue qu'en Auto."
+        },
+        {
+          "id": 23,
+          "en": "Opponent's bravery prevented\nfrom rising for a short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto summon when foe's BRV = 0.<U+0011>d<U+001B>",
+          "fr": "Empêche la Bravoure adverse\nd'augmenter un court instant.\n<U+0010>Ł<U+FF41><U+0011>ZInvocation auto si BRV ennemie = 0.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 24,
+          "en": "Opponent's bravery halved for a\nshort time. Base bravery halved.\nDuration longer than Auto.",
+          "fr": "Bravoure adverse réduite de moitié\nun court instant. BRV de base divisée par 2.\nDurée plus longue qu'en Auto."
+        },
+        {
+          "id": 25,
+          "en": "Opponent's bravery halved for a\nshort time. Base bravery halved.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe gains stage BRV.<U+0011>d<U+001B>",
+          "fr": "Bravoure adverse réduite de moitié\nun court instant. BRV de base divisée par 2.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de BRV d'arène ennemi.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 26,
+          "en": "Opponent's summons sealed for\na short time. Duration longer\nthan Auto.",
+          "fr": "Scelle les invocations adverses\nun court instant. Durée plus longue\nqu'en Auto."
+        },
+        {
+          "id": 27,
+          "en": "Opponent's summons sealed for\na short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe gains stage bravery.<U+0011>d<U+001B>",
+          "fr": "Scelle les invocations adverses\nun court instant.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de Bravoure d'arène ennemi.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 28,
+          "en": "Opponent's bravery decreases\nfor a short period of time.\nMore effective than Auto.",
+          "fr": "La Bravoure adverse diminue\npendant un court instant.\nPlus efficace qu'en Auto."
+        },
+        {
+          "id": 29,
+          "en": "Opponent's bravery decreases\nfor a short period of time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe gains stage bravery.<U+0011>d<U+001B>",
+          "fr": "La Bravoure adverse diminue\npendant un court instant.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de Bravoure d'arène ennemi.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 30,
+          "en": "Copies opponent's bravery.",
+          "fr": "Copie la Bravoure de l'ennemi."
+        },
+        {
+          "id": 31,
+          "en": "Copies opponent's bravery.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe's BRV = 3x base.<U+0011>d<U+001B>",
+          "fr": "Copie la Bravoure de l'ennemi.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si BRV ennemie = 3x valeur de base.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 32,
+          "en": "Matches opponent's bravery to\nyours.",
+          "fr": "Aligne la Bravoure de l'ennemi\nsur la vôtre."
+        },
+        {
+          "id": 33,
+          "en": "Matches opponent's bravery to\nyours.\n<U+0010>Ł<U+FF41><U+0011>ZAuto summon when bravery = 0.<U+0011>d<U+001B>",
+          "fr": "Aligne la Bravoure de l'ennemi\nsur la vôtre.\n<U+0010>Ł<U+FF41><U+0011>ZInvocation auto si Bravoure = 0.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 34,
+          "en": "50% chance of inflicting Break.",
+          "fr": "50 % de chances d'infliger un Choc Bravoure."
+        },
+        {
+          "id": 35,
+          "en": "50% chance of inflicting Break.\n<U+0010>Ł<U+FF41><U+0011>ZAuto summon when near death.<U+0011>d<U+001B>",
+          "fr": "50 % de chances d'infliger un Choc Bravoure.\n<U+0010>Ł<U+FF41><U+0011>ZInvocation auto en état critique.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 36,
+          "en": "Bravery boosted to 150%.",
+          "fr": "Bravoure augmentée à 150 %."
+        },
+        {
+          "id": 37,
+          "en": "Bravery boosted to 150%.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when stage bravery gained.<U+0011>d<U+001B>",
+          "fr": "Bravoure augmentée à 150 %.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de Bravoure d'arène.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 38,
+          "en": "Opponent's bravery falls to 0\nafter a set period of time.",
+          "fr": "La Bravoure de l'ennemi tombe à 0\nau bout d'un certain temps."
+        },
+        {
+          "id": 39,
+          "en": "Opponent's bravery frozen\nafter a set period of time.",
+          "fr": "La Bravoure de l'ennemi est figée\nau bout d'un certain temps."
+        },
+        {
+          "id": 40,
+          "en": "Opponent's bravery switched\nwith yours after a set period\nof time.",
+          "fr": "La Bravoure de l'ennemi est échangée\navec la vôtre au bout d'un certain\ntemps."
+        },
+        {
+          "id": 41,
+          "en": "Bravery tripled after a set\nperiod of time.",
+          "fr": "Bravoure triplée au bout d'un\ncertain temps."
+        },
+        {
+          "id": 42,
+          "en": "When opponent calls a summon,\ntheir bravery falls to 0.",
+          "fr": "Quand l'ennemi invoque,\nsa Bravoure tombe à 0."
+        },
+        {
+          "id": 43,
+          "en": "When opponent calls a summon,\ntheir bravery is frozen.",
+          "fr": "Quand l'ennemi invoque,\nsa Bravoure est figée."
+        },
+        {
+          "id": 44,
+          "en": "When opponent calls a summon,\ntheir bravery swaps with yours.",
+          "fr": "Quand l'ennemi invoque,\nsa Bravoure s'échange avec la vôtre."
+        },
+        {
+          "id": 45,
+          "en": "When opponent calls a summon,\nyour bravery is tripled.",
+          "fr": "Quand l'ennemi invoque,\nvotre Bravoure est triplée."
+        },
+        {
+          "id": 46,
+          "en": "For a period of time, bravery\ntripled when you take HP\ndamage.",
+          "fr": "Pendant un certain temps, Bravoure\ntriplée quand vous subissez des\ndégâts PV."
+        },
+        {
+          "id": 47,
+          "en": "For a period of time, absorb\ndouble the opponent's bravery\nwhen you take HP damage.",
+          "fr": "Pendant un certain temps, absorbe\nle double de la Bravoure adverse\nquand vous subissez des dégâts PV."
+        },
+        {
+          "id": 48,
+          "en": "For a period of time, when you\ndeal HP damage, opponent's\nbravery is halved.",
+          "fr": "Pendant un certain temps, quand vous\ninfligez des dégâts PV, la Bravoure\nadverse est réduite de moitié."
+        },
+        {
+          "id": 49,
+          "en": "Will either seal summons,\ninduce a summon, or destroy\nopponent's Summonstone.",
+          "fr": "Scelle les invocations, force une\ninvocation ou détruit la Chimérite\nde l'ennemi."
+        },
+        {
+          "id": 50,
+          "en": "Both fighters' bravery values\nare randomly shuffled.",
+          "fr": "Les valeurs de Bravoure des deux\ncombattants sont mélangées."
+        },
+        {
+          "id": 51,
+          "en": "Who knows what will happen...",
+          "fr": "Qui sait ce qui va se passer..."
+        },
+        {
+          "id": 52,
+          "en": "After a set period of time,\nopponent takes BRV damage\ncorresponding to your bravery.",
+          "fr": "Au bout d'un certain temps,\nl'ennemi subit des dégâts BRV\néquivalents à votre Bravoure."
+        },
+        {
+          "id": 53,
+          "en": "One digit of the opponent's\nbravery is blown away.",
+          "fr": "Un chiffre de la Bravoure de\nl'ennemi est soufflé."
+        },
+        {
+          "id": 54,
+          "en": "Opponent cannot see bravery\nfor a short period.",
+          "fr": "L'adversaire ne peut plus voir la\nBravoure pendant un court instant."
+        },
+        {
+          "id": 55,
+          "en": "After a set period of time,\nopponent loses bravery equal\nto the HP damage you take.",
+          "fr": "Au bout d'un certain temps,\nl'ennemi perd autant de Bravoure\nque les dégâts PV que vous subissez."
+        },
+        {
+          "id": 56,
+          "en": "Inflicts Break if opponent's\nbravery is a multiple of 5.",
+          "fr": "Inflige un Choc Bravoure si la\nBravoure adverse est un multiple de 5."
+        },
+        {
+          "id": 57,
+          "en": "Opponent's bravery is\nreduced by 1000.",
+          "fr": "La Bravoure de l'ennemi est\nréduite de 1000."
+        },
+        {
+          "id": 58,
+          "en": "Constantly reduces foe's\nbravery. The closer you are,\nthe greater the reduction.",
+          "fr": "Réduit constamment la Bravoure\nadverse. Plus vous êtes proche,\nplus la réduction est forte."
+        },
+        {
+          "id": 59,
+          "en": "Bravery doubled, but\nafterwards, quickly falls.",
+          "fr": "Bravoure doublée, mais\nchute rapidement par la suite."
+        },
+        {
+          "id": 60,
+          "en": "Bravery halved, but\nafterwards, quickly rises.",
+          "fr": "Bravoure réduite de moitié, mais\naugmente rapidement par la suite."
+        },
+        {
+          "id": 61,
+          "en": "For a short period, recover BRV\nto base value more quickly.",
+          "fr": "Pendant un court instant, récupère\nla BRV de base plus rapidement."
+        },
+        {
+          "id": 62,
+          "en": "A strike with the strongest of\nswords triples your bravery.\nBut if you're unlucky...",
+          "fr": "Un coup de la plus puissante des\népées triple votre Bravoure.\nMais si la chance vous fuit..."
+        },
+        {
+          "id": 63,
+          "en": "Focuses a massive energy beam\nat the foe, inflicting Break\nafter a set period of time.",
+          "fr": "Concentre un rayon d'énergie massif\nsur l'ennemi, infligeant un Choc\nBravoure après un certain temps."
+        },
+        {
+          "id": 64,
+          "en": "For a short period, opponent's\nbravery severely decreases.",
+          "fr": "Pendant un court instant, la Bravoure\nde l'ennemi diminue fortement."
+        },
+        {
+          "id": 65,
+          "en": "Constantly reduces foe's\nBRV. The farther you are,\nthe greater the reduction.",
+          "fr": "Réduit constamment la BRV\nadverse. Plus vous êtes loin,\nplus la réduction est forte."
+        },
+        {
+          "id": 66,
+          "en": "Cancels opponent's Break status.",
+          "fr": "Annule l'état Choc Bravoure\nde l'ennemi."
+        },
+        {
+          "id": 67,
+          "en": "Transfers 30% of both\nfighters' bravery to stage\nbravery.",
+          "fr": "Transfère 30 % de la Bravoure\ndes deux combattants vers la\nBravoure d'arène."
+        },
+        {
+          "id": 68,
+          "en": "Nullifies active summon effects.",
+          "fr": "Annule les effets d'invocation\nen cours."
+        },
+        {
+          "id": 69,
+          "en": "For a short period, receive stage\nbravery after suffering an Assist\nBreak or EX Break.",
+          "fr": "Pendant un court instant, octroie la\nBravoure d'arène après avoir subi\nun Choc Soutien ou un Choc EX."
+        },
+        {
+          "id": 70,
+          "en": "Inflicts Break if opponent's\nbravery value is 9999.",
+          "fr": "Inflige un Choc Bravoure si la\nBravoure adverse vaut 9999."
+        },
+        {
+          "id": 71,
+          "en": "Doubles stage bravery and\ndoubles base bravery for a set\nperiod.",
+          "fr": "Double la Bravoure d'arène et\ndouble la Bravoure de base pendant\nun certain temps."
+        },
+        {
+          "id": 72,
+          "en": "Resets stage bravery to 0.",
+          "fr": "Réinitialise la Bravoure d'arène à 0."
+        },
+        {
+          "id": 73,
+          "en": "One of the four Fiends's powers\nare activated at random.",
+          "fr": "Active aléatoirement le pouvoir\nde l'un des Quatre Démons."
+        }
+      ]
+    },
+    {
+      "sub_index": 4,
+      "count": 38,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Labyrinth",
+          "fr": "Labyrinthe"
+        },
+        {
+          "id": 1,
+          "en": "◆What Is the Labyrinth",
+          "fr": "◆Qu'est-ce que le Labyrinthe ?"
+        },
+        {
+          "id": 2,
+          "en": "◆Basic Flow",
+          "fr": "◆Déroulement de base"
+        },
+        {
+          "id": 3,
+          "en": "◆Battles & Party",
+          "fr": "◆Combats et équipe"
+        },
+        {
+          "id": 4,
+          "en": "◆Medals & Treasure Chests",
+          "fr": "◆Médailles et coffres"
+        },
+        {
+          "id": 5,
+          "en": "◆Doors, Goals, and Tents",
+          "fr": "◆Portes, sorties et tentes"
+        },
+        {
+          "id": 6,
+          "en": "◆Card Luck & Level Adjustment",
+          "fr": "◆Chance des cartes et ajustement de niveau"
+        },
+        {
+          "id": 7,
+          "en": "◆Job Cards (One-Time Use)",
+          "fr": "◆Cartes de job (usage unique)"
+        },
+        {
+          "id": 8,
+          "en": "◆Job Cards (Ongoing Effects)",
+          "fr": "◆Cartes de job (effets continus)"
+        },
+        {
+          "id": 9,
+          "en": "◆Job Cards (Status Ailments)",
+          "fr": "◆Cartes de job (altérations d'état)"
+        },
+        {
+          "id": 10,
+          "en": "Off with your equipment... <U+0010>脁<U+FF81>All of your items\nand accessories are now in my possession<U+001B>...\n\nTravel alone... <U+0010>脁<U+FF81>I will not allow any retries<U+001B>...\n<U+0010>膁<U+FF01>Seek the right card<U+001B> for allies and equipment...\n\n<U+0010>脁<U+FF81>Once you enter, you cannot save until you exit<U+001B>...\nHow far down can the likes of you go? Savor the\ndepths to which the <U+0010>膁<U+FF01>labyrinths<U+001B> can take you!",
+          "fr": "Bas l'équipement... <U+0010>脁<U+FF81>Tous vos objets et accessoires\nsont désormais en ma possession<U+001B>...\n\nVoyagez seul... <U+0010>脁<U+FF81>Je n'autoriserai aucun essai<U+001B>...\n<U+0010>膁<U+FF01>Cherchez la bonne carte<U+001B> pour vos alliés et votre équipement...\n\n<U+0010>脁<U+FF81>Une fois entré, impossible de sauvegarder avant de sortir<U+001B>...\nJusqu'où les gens de votre espèce peuvent-ils descendre ?\nSavourez les profondeurs que vous réservent les <U+0010>膁<U+FF01>labyrinthes<U+001B> !"
+        },
+        {
+          "id": 11,
+          "en": "Kakakaka! Is that supposed to be an explanation of\nthe Labyrinth? I will not be as ungainly as Scarmiglione.\n\nAs the bag of rotten flesh said, you are entering a maze\nwhere you <U+0010>脁<U+FF81>fight without the use of your items or\naccessories, nor with the aid of a party or assist\ncharacters!<U+001B> First, bring up the <U+0010>脁<U+FF81>map<U+001B> to select the\nstarting point and <U+0010>脁<U+FF81>enter a corridor<U+001B>.",
+          "fr": "Kakakaka ! C'est censé être une explication du\nLabyrinthe ? Je ne serai pas aussi maladroit que Scarmiglione.\n\nComme l'a dit ce sac de chair pourrie, vous entrez dans\nun dédale où vous <U+0010>脁<U+FF81>combattez sans vos objets ni vos\naccessoires, et sans l'aide d'une équipe ni de personnages\nde Soutien<U+001B> ! D'abord, affichez la <U+0010>脁<U+FF81>carte<U+001B> pour choisir\nle point de départ et <U+0010>脁<U+FF81>entrer dans un couloir<U+001B>."
+        },
+        {
+          "id": 12,
+          "en": "Have you noticed the cards upon your entry?\nThis <U+0010>脁<U+FF81>maze's paths are made of those cards<U+001B>.\n\nSelect a card within the blue square, known as your\n<U+0010>脁<U+FF81>Hand<U+001B>. You'll see that any cards you did not select\nwill be discarded, with new ones appearing in your hand\nas you progress forward with each card. The basics of\nthe Labyrinth consists of <U+0010>脁<U+FF81>selecting cards and\nattempting to reach the depths of this maze<U+001B>!",
+          "fr": "Avez-vous remarqué les cartes à votre entrée ?\nLes <U+0010>脁<U+FF81>chemins de ce dédale sont faits de ces cartes<U+001B>.\n\nChoisissez une carte dans le carré bleu, appelé votre\n<U+0010>脁<U+FF81>Main<U+001B>. Les cartes non choisies seront défaussées,\net de nouvelles apparaîtront en main à mesure que vous\navancez. Le principe du Labyrinthe consiste à <U+0010>脁<U+FF81>choisir\ndes cartes pour tenter d'atteindre ses profondeurs<U+001B> !"
+        },
+        {
+          "id": 13,
+          "en": "Now here's a list of the icons you'll see on the map.<U+0010>脁<U+FF81>\n<U+0015>∕: Corridor start point\n<U+0015>∙: Player's current location\n<U+0015>√: Doors leading to other floors\n<U+0015>∛: Doors with conditions to unlock\n<U+0015>∜: Doors with unknown unlocking conditions\n<U+0015>∖: Tent\n<U+0015>∗: Cottage\n<U+0015>∘: Goal within the corridor<U+001B>",
+          "fr": "Voici la liste des icônes visibles sur la carte.<U+0010>脁<U+FF81>\n<U+0015>∕ : Point de départ du couloir\n<U+0015>∙ : Position actuelle du joueur\n<U+0015>√ : Portes menant à d'autres étages\n<U+0015>∛ : Portes à ouvrir sous conditions\n<U+0015>∜ : Portes aux conditions d'ouverture inconnues\n<U+0015>∖ : Tente\n<U+0015>∗ : Pavillon\n<U+0015>∘ : Sortie du couloir<U+001B>"
+        },
+        {
+          "id": 14,
+          "en": "Read the following entries if you want to know\nwhat all this means, 'cause I'm not speaking!\n\nYou'll probably explore the maze several times\nand forget which doors you've opened or where you\nplaced a tent. If so, press <U+001E>␁<U+001E>━. 'Cause doing so\n<U+0010>脁<U+FF81>allows you to bring up the map while you're\nexploring the maze<U+001B>.",
+          "fr": "Lisez les entrées suivantes si vous voulez savoir\nce que tout cela signifie, car je ne dirai plus rien !\n\nVous explorerez sûrement le dédale plusieurs fois\net oublierez quelles portes vous avez ouvertes ou où\nvous avez posé une tente. Appuyez alors sur <U+001E>␁<U+001E>━,\ncar cela <U+0010>脁<U+FF81>permet d'afficher la carte pendant\nl'exploration du dédale<U+001B>."
+        },
+        {
+          "id": 15,
+          "en": "Kakaka... Thought you could save your progress\nthrough Options and restart from there?\n\n<U+0010>脁<U+FF81>Powering down is equivalent to being annihilated<U+001B>.\nAll you have gained or brought in <U+0010>脁<U+FF81>will be lost<U+001B>!\nJust be glad you won't be crushed by the walls!\n\nIf you don't like that, just behave and select<U+0010>膁<U+FF01>\nEXIT<U+001B>! You can <U+0010>脁<U+FF81>pitch a tent and save your records<U+001B>.",
+          "fr": "Kakaka... Vous pensiez sauvegarder via les Options\net reprendre à partir de là ?\n\n<U+0010>脁<U+FF81>Éteindre la console équivaut à une annihilation<U+001B>.\nTout ce que vous avez gagné ou apporté <U+0010>脁<U+FF81>sera perdu<U+001B> !\nEstimez-vous heureux de ne pas finir broyé par les murs !\n\nSi ça ne vous plaît pas, soyez sage et choisissez<U+0010>膁<U+FF01>\nQUITTER<U+001B> ! Vous pourrez <U+0010>脁<U+FF81>monter une tente et sauver vos exploits<U+001B>."
+        },
+        {
+          "id": 16,
+          "en": "Like I said, this maze consists of <U+0010>脁<U+FF81>Battle Cards<U+001B>.\nWinning a battle will earn you <U+0010>脁<U+FF81>medals<U+001B>.\n\nYou'll need these precious medals to purchase\ntreasures, as that's the only way to strengthen\nyourself here.\n\n<U+0010>脁<U+FF81>Your wounds are slightly healed when you win a battle<U+001B>,\nbut there might be times when you are not healed at all!",
+          "fr": "Comme je l'ai dit, ce dédale est fait de <U+0010>脁<U+FF81>cartes Combat<U+001B>.\nRemporter un combat vous rapporte des <U+0010>脁<U+FF81>médailles<U+001B>.\n\nVous aurez besoin de ces précieuses médailles pour acheter\ndes trésors, seul moyen de vous renforcer ici.\n\n<U+0010>脁<U+FF81>Vos blessures guérissent un peu après une victoire<U+001B>,\nmais il arrivera que vous ne soyez pas soigné du tout !"
+        },
+        {
+          "id": 17,
+          "en": "Just to warn you, there are cards that trigger battles\nagainst multiple enemies. These are called <U+0010>脁<U+FF81>Party\nBattle Cards<U+001B>! If you leave these <U+0010>脁<U+FF81>Party Battle Cards<U+001B>\nbe, they'll remain in your hand until you select to\nengage them.\n\nWhen you engage in battles within the Labyrinth,\n<U+0010>脁<U+FF81>you won't be able to flee<U+001B>! Once you decide\nto engage, you'd better fight till the bitter end.",
+          "fr": "Je vous préviens, certaines cartes déclenchent des combats\ncontre plusieurs ennemis : les <U+0010>脁<U+FF81>cartes Combat d'équipe<U+001B> !\nSi vous laissez ces <U+0010>脁<U+FF81>cartes Combat d'équipe<U+001B> de côté,\nelles resteront en main jusqu'à ce que vous les engagiez.\n\nDans les combats du Labyrinthe, <U+0010>脁<U+FF81>impossible de fuir<U+001B> !\nUne fois le combat engagé, battez-vous jusqu'au bout."
+        },
+        {
+          "id": 18,
+          "en": "Your opponents aren't the only ones who can form\na party. The <U+0010>脁<U+FF81>Party Cards<U+001B> allow you to gain allies\nto join your journey, for lonely guys like me...\n\nWhen you select these cards, you can have the\ncharacter depicted on the card either <U+0010>脁<U+FF81>join your\nparty<U+001B> or <U+0010>脁<U+FF81>provide support as an Assist Character<U+001B>.\n\nAsk Barbariccia if you want more details!",
+          "fr": "Vos ennemis ne sont pas les seuls à pouvoir former une équipe.\nLes <U+0010>脁<U+FF81>cartes Équipe<U+001B> vous permettent de recruter des alliés,\npour les pauvres solitaires dans mon genre...\n\nEn les choisissant, le personnage illustré sur la carte peut\nsoit <U+0010>脁<U+FF81>rejoindre votre équipe<U+001B>, soit <U+0010>脁<U+FF81>vous appuyer en tant\nque personnage de Soutien<U+001B>.\n\nDemandez à Barbariccia si vous voulez plus de détails !"
+        },
+        {
+          "id": 19,
+          "en": "Don't you dare address me in such a manner, Cagnazzo!\n\nNow then... You can use <U+0010>脁<U+FF81>medals you've gained<U+001B>\nin the Labyrinth through cards or battles to <U+0010>脁<U+FF81>purchase\na Treasure Card and gain its item or accessory to\nassist you<U+001B>.\n\nAnd you're in luck, since <U+0010>脁<U+FF81>items in the Labyrinth can\nbe equipped by a character regardless of their level<U+001B>.",
+          "fr": "Ne t'avise plus de m'interpeller ainsi, Cagnazzo !\n\nBien... Vous pouvez dépenser les <U+0010>脁<U+FF81>médailles obtenues<U+001B>\ndans le Labyrinthe via des cartes ou des combats pour\n<U+0010>脁<U+FF81>acheter une carte Trésor et obtenir son objet ou accessoire<U+001B>.\n\nPar chance, <U+0010>脁<U+FF81>les objets du Labyrinthe peuvent être équipés\nquel que soit le niveau du personnage<U+001B>."
+        },
+        {
+          "id": 20,
+          "en": "Items and accessories gained in the Labyrinth\ngenerally <U+0010>脁<U+FF81>cannot be removed from the Labyrinth<U+001B>.\n\nBut <U+0010>脁<U+FF81>items with the <U+001E>ᄁ icon<U+001B> are different. These items\ncan be taken with you on your departure and used in\nother game modes when you reach the goal.\n\nI'll go over the goal in my next entry, so be sure to\ncome back.",
+          "fr": "Les objets et accessoires obtenus dans le Labyrinthe\n<U+0010>脁<U+FF81>ne peuvent généralement pas en être sortis<U+001B>.\n\nMais les <U+0010>脁<U+FF81>objets portant l'icône <U+001E>ᄁ<U+001B> font exception. Vous\npouvez les emporter en quittant les lieux et les utiliser\ndans d'autres modes dès que vous atteignez une sortie.\n\nJ'aborderai la sortie dans ma prochaine entrée, revenez donc."
+        },
+        {
+          "id": 21,
+          "en": "You'll encounter <U+0010>脁<U+FF81>Door Cards<U+001B> during your journey.\nSelecting a Door Card takes you to another corridor.\n\nSome Door Cards are locked―<U+0010>脁<U+FF81>which open when certain\nconditions are met<U+001B>. But, some <U+0010>脁<U+FF81>doors do not disclose\nthese conditions<U+001B>.\n\nMost conditions deal with fighting in some manner.\nBe courageous and you may open many paths.",
+          "fr": "Vous trouverez des <U+0010>脁<U+FF81>cartes Porte<U+001B> durant votre périple.\nChoisir une carte Porte vous mène à un autre couloir.\n\nCertaines cartes Porte sont verrouillées et <U+0010>脁<U+FF81>s'ouvrent sous\ncertaines conditions<U+001B>. Mais certaines <U+0010>脁<U+FF81>portes ne dévoilent\npas ces conditions<U+001B>.\n\nLa plupart impliquent de combattre d'une manière ou d'une autre.\nSoyez brave et vous ouvrirez bien des voies."
+        },
+        {
+          "id": 22,
+          "en": "You can find the <U+0010>脁<U+FF81>Goal<U+001B> at the end of a corridor. Reaching\na goal allows you to exit the Labyrinth and <U+0010>脁<U+FF81>take back\nany items with the <U+001E>ᄁ icon<U+001B>. Items with this icon can\nbe used in other game modes as well.\n\nIf you're lucky enough to have gained one of these\nitems, you'll <U+0010>脁<U+FF81>have access to them from the start of your\nnext journey within the Labyrinth<U+001B>, but you have to\nreach a goal to retain these items.",
+          "fr": "Vous trouverez la <U+0010>脁<U+FF81>Sortie<U+001B> au bout d'un couloir. L'atteindre\npermet de quitter le Labyrinthe et d'<U+0010>脁<U+FF81>emporter tout objet\nportant l'icône <U+001E>ᄁ<U+001B>, utilisable aussi dans d'autres modes.\n\nSi vous avez la chance d'en obtenir un, vous <U+0010>脁<U+FF81>y aurez\naccès dès le début de votre prochaine expédition dans\nle Labyrinthe<U+001B>, à condition d'atteindre une sortie."
+        },
+        {
+          "id": 23,
+          "en": "Items other than those with the <U+001E>ᄁ icon\nare stored using the <U+0010>脁<U+FF81>Cottage Card<U+001B>\nupon reaching a goal.\n\nAlthough you <U+0010>脁<U+FF81>never know where these are\nplaced<U+001B>, the contents will be useful when you\nfind the cottage the next time you're in the Labyrinth.",
+          "fr": "Les objets sans l'icône <U+001E>ᄁ sont entreposés\nà l'aide de la <U+0010>脁<U+FF81>carte Pavillon<U+001B>\nlorsque vous atteignez une sortie.\n\nBien que vous <U+0010>脁<U+FF81>ignoriez où ils sont placés<U+001B>,\nleur contenu vous sera utile lorsque vous trouverez\nle pavillon lors d'une prochaine exploration."
+        },
+        {
+          "id": 24,
+          "en": "There is another way of saving your equipment.\n<U+0010>脁<U+FF81>Leave a tent card upon exiting the labyrinth<U+001B>.\n<U+0010>脁<U+FF81>Return to the same place, and you gain everything back<U+001B>.\n\nYou know by now there is no autosave in the\nlabyrinth, but <U+0010>脁<U+FF81>your possessions will be saved\non the spot<U+001B> if you recover a cottage or a tent.\n\nJust don't let your entire party be KO'd. Hehehe...",
+          "fr": "Il existe un autre moyen de sauver votre équipement.\n<U+0010>脁<U+FF81>Laissez une carte Tente en quittant le Labyrinthe<U+001B>.\n<U+0010>脁<U+FF81>Revenez au même endroit, et vous récupérerez tout<U+001B>.\n\nVous savez qu'il n'y a pas de sauvegarde automatique ici,\nmais <U+0010>脁<U+FF81>vos biens seront sauvegardés sur-le-champ<U+001B>\nsi vous retrouvez un pavillon ou une tente.\n\nÉvitez juste que toute votre équipe finisse K.O. Héhéhé..."
+        },
+        {
+          "id": 25,
+          "en": "I respect men like you. Men with courage.\nNow, allow me to explain what <U+0010>脁<U+FF81>Card Luck<U+001B> is.\n\nThe <U+0010>膁<U+FF01>Card Luck<U+001B> <U+0015>∑ increases when you are\nvictorious in battle. You shall be endowed\nwith better cards the higher this number is.\n\nIt seems that facing <U+0010>脁<U+FF81>stronger opponents\nincreases the <U+0015>∑ more rapidly<U+001B>.",
+          "fr": "Je respecte les hommes tels que vous. Les braves.\nPermettez-moi à présent d'expliquer la <U+0010>脁<U+FF81>Chance des cartes<U+001B>.\n\nLa <U+0010>膁<U+FF01>Chance des cartes<U+001B> <U+0015>∑ augmente à chaque victoire.\nPlus ce nombre est élevé, meilleures seront les cartes\nqui vous seront accordées.\n\nAffronter des <U+0010>脁<U+FF81>adversaires plus forts augmente\nle <U+0015>∑ plus rapidement<U+001B>."
+        },
+        {
+          "id": 26,
+          "en": "Here is a special tip, the <U+0010>脁<U+FF81>greater the\ndifference between you and your opponent's levels,\nthe more medals can be obtained<U+001B>. So, <U+0010>脁<U+FF81>if you wish\nto gain a large number of medals quickly, it is\nbest to set your level low<U+001B>.\n\nObviously only those of great skill and strength\nshould attempt this, but I look forward to your\ndisplay of human courage.",
+          "fr": "Voici un conseil précieux : plus <U+0010>脁<U+FF81>l'écart de niveau\nentre vous et votre adversaire est grand, plus vous\nobtiendrez de médailles<U+001B>. Ainsi, <U+0010>脁<U+FF81>si vous souhaitez\namasser vite de nombreuses médailles, réglez votre\nniveau au plus bas<U+001B>.\n\nSeuls les combattants d'exception devraient s'y risquer,\nmais j'ai hâte de voir votre courage humain à l'œuvre."
+        },
+        {
+          "id": 27,
+          "en": "...Job Cards possess many useful effects to\nassist exploring the Labyrinth...\nRetrieving Job Card data...\n\n<U+0010>脁<U+FF81>★Consumable Job Cards<U+001B>\n　<U+0010>膁<U+FF01>White Mage: White Magic<U+001B>\n　　Completely restores character 1's HP.\n　<U+0010>膁<U+FF01>Bard: Sing<U+001B>\n　　Revives KO'd party members.",
+          "fr": "... Les cartes de job possèdent de nombreux effets\nutiles à l'exploration du Labyrinthe...\nRécupération des données de cartes de job...\n\n<U+0010>脁<U+FF81>★Cartes de job à usage unique<U+001B>\n　<U+0010>膁<U+FF01>Mage blanc : Magie blanche<U+001B>\n　　Restaure entièrement les PV du personnage 1.\n　<U+0010>膁<U+FF01>Barde : Chant<U+001B>\n　　Réanime les alliés K.O."
+        },
+        {
+          "id": 28,
+          "en": "　<U+0010>膁<U+FF01>Monk: Focus<U+001B>\n　　The next Battle Cards are Minimal strength.\n　<U+0010>膁<U+FF01>Beastmaster: Catch<U+001B>\n　　The next Battle Cards are Maximum strength.\n　　Medals obtained are doubled.\n　<U+0010>膁<U+FF01>Summoner: Summon<U+001B>\n　　The next set of cards shown become\n　　Treasure or Job Cards.",
+          "fr": "<U+0010>膁<U+FF01>Moine : Concentration<U+001B>\n　　Les prochaines cartes Combat sont de force minimale.\n　<U+0010>膁<U+FF01>Dresseur : Capture<U+001B>\n　　Les prochaines cartes Combat sont de force maximale.\n　　Les médailles obtenues sont doublées.\n　<U+0010>膁<U+FF01>Invocateur : Invocation<U+001B>\n　　Les prochaines cartes tirées deviennent\n　　des cartes Trésor ou Job."
+        },
+        {
+          "id": 29,
+          "en": "　<U+0010>膁<U+FF01>Dancer: Dance<U+001B>\n　　Locked doors in Hand become unlocked, but\n　　doors with unknown conditions remain locked.\n　<U+0010>膁<U+FF01>Samurai: Iainuki<U+001B>\n　　Discards any Boss or Party Battle Cards.\n　<U+0010>膁<U+FF01>Dragoon: Jump<U+001B>\n　　A Dragoon Card will appear again in your Hand.\n　　Effects are nullified if only one Card is\n　　available in your hand.",
+          "fr": "<U+0010>膁<U+FF01>Danseur : Danse<U+001B>\n　　Déverrouille les portes en main, sauf celles\n　　aux conditions d'ouverture inconnues.\n　<U+0010>膁<U+FF01>Samouraï : Iainuki<U+001B>\n　　Défausse toutes les cartes Boss ou Combat d'équipe.\n　<U+0010>膁<U+FF01>Chevalier dragon : Saut<U+001B>\n　　Une carte Chevalier dragon revient dans votre main.\n　　Sans effet s'il ne reste qu'une carte en main."
+        },
+        {
+          "id": 30,
+          "en": "　<U+0010>膁<U+FF01>Freelancer<U+001B>\n　　All visible cards are discarded, except for\n　　<U+0010>脁<U+FF81>Door, Boss, Party Battle, Tent,\n　　Cottage, Goal, and Chaos<U+001B> Cards.\n　<U+0010>膁<U+FF01>Mime: Mimic<U+001B>\n　　A random Job Card goes into effect.",
+          "fr": "<U+0010>膁<U+FF01>Free-lance<U+001B>\n　　Défausse toutes les cartes visibles, sauf les cartes\n　　<U+0010>脁<U+FF81>Porte, Boss, Combat d'équipe, Tente,\n　　Pavillon, Sortie et Chaos<U+001B>.\n　<U+0010>膁<U+FF01>Mime : Imitation<U+001B>\n　　Active l'effet d'une carte de job aléatoire."
+        },
+        {
+          "id": 31,
+          "en": "<U+0010>脁<U+FF81>★Ongoing Job Cards<U+001B>\n　<U+0010>膁<U+FF01>Thief: Find Passages<U+001B>\n　　Treasure Cards are drawn more often.\n　<U+0010>膁<U+FF01>Mystic Knight: Spellblade<U+001B>\n　　Party Cards are drawn more often.\n　<U+0010>膁<U+FF01>Blue Mage: Learning<U+001B>\n　　Job Cards are drawn more often.\n　<U+0010>膁<U+FF01>Black Mage: Black Magic<U+001B>\n　　Secret Battle Cards are drawn more often.",
+          "fr": "<U+0010>脁<U+FF81>★Cartes de job à effet continu<U+001B>\n　<U+0010>膁<U+FF01>Voleur : Passages secrets<U+001B>\n　　Les cartes Trésor apparaissent plus souvent.\n　<U+0010>膁<U+FF01>Chevalier mystique : Lame sorcière<U+001B>\n　　Les cartes Équipe apparaissent plus souvent.\n　<U+0010>膁<U+FF01>Mage bleu : Apprentissage<U+001B>\n　　Les cartes de job apparaissent plus souvent.\n　<U+0010>膁<U+FF01>Mage noir : Magie noire<U+001B>\n　　Les cartes Combat secret apparaissent plus souvent."
+        },
+        {
+          "id": 32,
+          "en": "　<U+0010>膁<U+FF01>Red Mage: Chainspell<U+001B>\n　　Treasure Cards cost half price. (Does not stack)\n　<U+0010>膁<U+FF01>Time Mage: Time Magic<U+001B>\n　　Card Luck increases by 1.\n　<U+0010>膁<U+FF01>Ninja: Mirage<U+001B>\n　　Card Luck does not decrease after a loss.",
+          "fr": "<U+0010>膁<U+FF01>Mage rouge : Sort double<U+001B>\n　　Cartes Trésor à moitié prix. (Non cumulable)\n　<U+0010>膁<U+FF01>Chronomancien : Magie temporelle<U+001B>\n　　Augmente la Chance des cartes de 1.\n　<U+0010>膁<U+FF01>Ninja : Mirage<U+001B>\n　　La Chance des cartes ne baisse pas après une défaite."
+        },
+        {
+          "id": 33,
+          "en": "　<U+0010>膁<U+FF01>Ranger: Animals<U+001B>\n　　Receive more medals from victories.\n　<U+0010>膁<U+FF01>Berserker: Berserk<U+001B>\n　　EX Gauge fills quickly after every battle.\n　　Increases after card is selected.\n　<U+0010>膁<U+FF01>Knight: Guard<U+001B>\n　　Can hold 1 more card in the Hand.",
+          "fr": "<U+0010>膁<U+FF01>Rôdeur : Animaux<U+001B>\n　　Obtenez plus de médailles lors des victoires.\n　<U+0010>膁<U+FF01>Berserker : Furie<U+001B>\n　　La jauge EX se remplit vite après chaque combat.\n　　Augmente après le choix d'une carte.\n　<U+0010>膁<U+FF01>Chevalier : Garde<U+001B>\n　　Permet de détenir 1 carte de plus en main."
+        },
+        {
+          "id": 34,
+          "en": "　<U+0010>膁<U+FF01>Chemist: Pharmacology<U+001B>\n　　1: Currently held status ailments are cleared.\n　　2: Status Ailment Cards don't appear.\n　<U+0010>膁<U+FF01>Geomancer: Find Pits<U+001B>\n　　<U+001E>ᄁ items are kept upon exiting.",
+          "fr": "<U+0010>膁<U+FF01>Alchimiste : Pharmacologie<U+001B>\n　　1 : Dissipe les altérations d'état actives.\n　　2 : Empêche les cartes Altération d'état d'apparaître.\n　<U+0010>膁<U+FF01>Géomancien : Pièges cachés<U+001B>\n　　Les objets <U+001E>ᄁ sont conservés en quittant les lieux."
+        },
+        {
+          "id": 35,
+          "en": "<U+0010>脁<U+FF81>★Status Ailment Job Cards<U+001B>\n　<U+0010>膁<U+FF01>Pig (One-Use)<U+001B>\n　　Value of medals rewarded is halved.\n　<U+0010>膁<U+FF01>Petrify (Ongoing)<U+001B>\n　　Hand decreases by 1.\n　<U+0010>膁<U+FF01>Mini (Ongoing)<U+001B>\n　　HP does not replenish after battle.",
+          "fr": "<U+0010>脁<U+FF81>★Cartes de job d'altération d'état<U+001B>\n　<U+0010>膁<U+FF01>Porcelet (usage unique)<U+001B>\n　　Divise par deux la valeur des médailles gagnées.\n　<U+0010>膁<U+FF01>Pétrification (effet continu)<U+001B>\n　　Réduit la taille de la main de 1.\n　<U+0010>膁<U+FF01>Mini (effet continu)<U+001B>\n　　Les PV ne se régénèrent pas après un combat."
+        },
+        {
+          "id": 36,
+          "en": "　<U+0010>膁<U+FF01>Toad (Ongoing)<U+001B>\n　　Treasure Cards are not drawn.\n　<U+0010>膁<U+FF01>Imp (Ongoing)<U+001B>\n　　Nullifies effects of Job Cards.\n　　<U+0010>脁<U+FF81>Cancelled by a Chemist's \"Pharmacology\"!<U+001B>",
+          "fr": "<U+0010>膁<U+FF01>Crapaud (effet continu)<U+001B>\n　　Aucune carte Trésor n'est tirée.\n　<U+0010>膁<U+FF01>Kappa (effet continu)<U+001B>\n　　Annule les effets des cartes de job.\n　　<U+0010>脁<U+FF81>Dissipé par « Pharmacologie » de l'Alchimiste !<U+001B>"
+        },
+        {
+          "id": 37,
+          "en": "Ah, what the heck. I'll give you one more piece of advice.\nYour <U+0010>脁<U+FF81>adventures in the maze will come to an\nend when all your characters are KO'd<U+001B>, regardless\nof whether you're using a single character or in a party.\n\nYou <U+0010>脁<U+FF81>won't be able to take back anything you've\ngained<U+001B> when your entire party falls.\n\nAlright Barbaricia, take care of the rest!",
+          "fr": "Bah, après tout, je vais te donner un dernier conseil.\nVotre <U+0010>脁<U+FF81>aventure dans le dédale prend fin lorsque\ntous vos personnages sont K.O.<U+001B>, que vous soyez\nseul ou en équipe.\n\nVous <U+0010>脁<U+FF81>ne pourrez rien emporter de ce que vous avez\ngagné<U+001B> si toute votre équipe succombe.\n\nAllez Barbariccia, occupe-toi du reste !"
+        }
+      ]
+    },
+    {
+      "sub_index": 5,
+      "count": 161,
+      "entries": [
+        {
+          "id": 0,
+          "en": "<U+001E>、Calendar",
+          "fr": "<U+001E>、Calendrier"
+        },
+        {
+          "id": 1,
+          "en": "<U+001E>␁<U+001E>━Set",
+          "fr": "<U+001E>␁<U+001E>━Équiper"
+        },
+        {
+          "id": 2,
+          "en": "<U+001E>ⴁEquipment",
+          "fr": "<U+001E>ⴁÉquipement"
+        },
+        {
+          "id": 3,
+          "en": "<U+001E>ⰁSummons",
+          "fr": "<U+001E>ⰁInvocations"
+        },
+        {
+          "id": 4,
+          "en": "<U+001E>、Command chart",
+          "fr": "<U+001E>、Liste des commandes"
+        },
+        {
+          "id": 5,
+          "en": "<U+001E>⸁Sort",
+          "fr": "<U+001E>⸁Trier"
+        },
+        {
+          "id": 6,
+          "en": "<U+001E>老Enable",
+          "fr": "<U+001E>老Activer"
+        },
+        {
+          "id": 7,
+          "en": "<U+001E>老Disable",
+          "fr": "<U+001E>老Désactiver"
+        },
+        {
+          "id": 8,
+          "en": "<U+001E>ⴁAccessories",
+          "fr": "<U+001E>ⴁAccessoires"
+        },
+        {
+          "id": 9,
+          "en": "<U+001E>ⰁAbilities",
+          "fr": "<U+001E>ⰁCompétences"
+        },
+        {
+          "id": 10,
+          "en": "<U+001E>、Characters",
+          "fr": "<U+001E>、Personnages"
+        },
+        {
+          "id": 11,
+          "en": "<U+001E>、Details",
+          "fr": "<U+001E>、Détails"
+        },
+        {
+          "id": 12,
+          "en": "<U+001E>ⴁSummons",
+          "fr": "<U+001E>ⴁInvocations"
+        },
+        {
+          "id": 13,
+          "en": "<U+001E>ⰁEquipment",
+          "fr": "<U+001E>ⰁÉquipement"
+        },
+        {
+          "id": 14,
+          "en": "<U+001E>ⴁAbilities",
+          "fr": "<U+001E>ⴁCompétences"
+        },
+        {
+          "id": 15,
+          "en": "<U+001E>ⰁAccessories",
+          "fr": "<U+001E>ⰁAccessoires"
+        },
+        {
+          "id": 16,
+          "en": "<U+001E>ⴁChange Play Plan",
+          "fr": "<U+001E>ⴁPlan de jeu"
+        },
+        {
+          "id": 17,
+          "en": "<U+001E>、Mognet",
+          "fr": "<U+001E>、Mog-Poste"
+        },
+        {
+          "id": 18,
+          "en": "<U+001E>⸁Look",
+          "fr": "<U+001E>⸁Tenue"
+        },
+        {
+          "id": 19,
+          "en": "<U+001E>脁Back",
+          "fr": "<U+001E>脁Retour"
+        },
+        {
+          "id": 20,
+          "en": "<U+001E>老Set order",
+          "fr": "<U+001E>老Définir l'ordre"
+        },
+        {
+          "id": 21,
+          "en": "<U+001E>、Confirm",
+          "fr": "<U+001E>、Confirmer"
+        },
+        {
+          "id": 22,
+          "en": "<U+001E>老Close",
+          "fr": "<U+001E>老Fermer"
+        },
+        {
+          "id": 23,
+          "en": "<U+001E>ⰁBattle tips",
+          "fr": "<U+001E>ⰁAstuces de combat"
+        },
+        {
+          "id": 24,
+          "en": "<U+001E>老Next",
+          "fr": "<U+001E>老Suivant"
+        },
+        {
+          "id": 25,
+          "en": "<U+001E>老Close",
+          "fr": "<U+001E>老Fermer"
+        },
+        {
+          "id": 26,
+          "en": "<U+001E>脁Close",
+          "fr": "<U+001E>脁Fermer"
+        },
+        {
+          "id": 27,
+          "en": "Equip",
+          "fr": "Équiper"
+        },
+        {
+          "id": 28,
+          "en": "Unequip",
+          "fr": "Retirer"
+        },
+        {
+          "id": 29,
+          "en": "Remove All",
+          "fr": "Tout retirer"
+        },
+        {
+          "id": 30,
+          "en": "Optimize",
+          "fr": "Optimiser"
+        },
+        {
+          "id": 31,
+          "en": "AP (descending)",
+          "fr": "PC (décroissant)"
+        },
+        {
+          "id": 32,
+          "en": "AP (ascending)",
+          "fr": "PC (croissant)"
+        },
+        {
+          "id": 33,
+          "en": "Equipped",
+          "fr": "Équipé"
+        },
+        {
+          "id": 34,
+          "en": "Default",
+          "fr": "Par défaut"
+        },
+        {
+          "id": 35,
+          "en": "Rank (descending)",
+          "fr": "Rang (décroissant)"
+        },
+        {
+          "id": 36,
+          "en": "Rank (ascending)",
+          "fr": "Rang (croissant)"
+        },
+        {
+          "id": 37,
+          "en": "Basic",
+          "fr": "Base"
+        },
+        {
+          "id": 38,
+          "en": "Booster",
+          "fr": "Boost"
+        },
+        {
+          "id": 39,
+          "en": "Special",
+          "fr": "Spécial"
+        },
+        {
+          "id": 40,
+          "en": "Trade",
+          "fr": "Échange"
+        },
+        {
+          "id": 41,
+          "en": "Equip Level (descending)",
+          "fr": "Niv. requis (décroissant)"
+        },
+        {
+          "id": 42,
+          "en": "Equip Level (ascending)",
+          "fr": "Niv. requis (croissant)"
+        },
+        {
+          "id": 43,
+          "en": "Stats (descending)",
+          "fr": "Attributs (décroissant)"
+        },
+        {
+          "id": 44,
+          "en": "Stats (ascending)",
+          "fr": "Attributs (croissant)"
+        },
+        {
+          "id": 45,
+          "en": "Category",
+          "fr": "Catégorie"
+        },
+        {
+          "id": 46,
+          "en": "Disable all currently enabled abilities?",
+          "fr": "Désactiver toutes les compétences actives ?"
+        },
+        {
+          "id": 47,
+          "en": "Return abilities to their default arrangement?",
+          "fr": "Rétablir la configuration par défaut des compétences ?"
+        },
+        {
+          "id": 48,
+          "en": "Remove all currently equipped accessories?",
+          "fr": "Retirer tous les accessoires équipés ?"
+        },
+        {
+          "id": 49,
+          "en": "Remove all equipment?",
+          "fr": "Retirer tout l'équipement ?"
+        },
+        {
+          "id": 50,
+          "en": "Optimize equipment?",
+          "fr": "Optimiser l'équipement ?"
+        },
+        {
+          "id": 51,
+          "en": "/",
+          "fr": ""
+        },
+        {
+          "id": 52,
+          "en": "Offensive Abilities",
+          "fr": "Compétences offensives"
+        },
+        {
+          "id": 53,
+          "en": "<U+001E>⼁Bravery Attacks",
+          "fr": "<U+001E>⼁Attaques de bravoure"
+        },
+        {
+          "id": 54,
+          "en": "<U+001E>、HP Attacks",
+          "fr": "<U+001E>、Attaques PV"
+        },
+        {
+          "id": 55,
+          "en": "Basic Abilities",
+          "fr": "Compétences de base"
+        },
+        {
+          "id": 56,
+          "en": "Actions",
+          "fr": "Actions"
+        },
+        {
+          "id": 57,
+          "en": "Support",
+          "fr": "Soutien"
+        },
+        {
+          "id": 58,
+          "en": "Extra",
+          "fr": "Extra"
+        },
+        {
+          "id": 59,
+          "en": "Default",
+          "fr": "Par défaut"
+        },
+        {
+          "id": 60,
+          "en": "List",
+          "fr": "Liste"
+        },
+        {
+          "id": 61,
+          "en": "<U+0011>UBranching from <U+0013><U+0011>d",
+          "fr": "<U+0011>UDérivé de <U+0013><U+0011>d"
+        },
+        {
+          "id": 63,
+          "en": "AP",
+          "fr": "PC"
+        },
+        {
+          "id": 64,
+          "en": "Disable",
+          "fr": "Désactiver"
+        },
+        {
+          "id": 65,
+          "en": "<U+001E>⼁",
+          "fr": ""
+        },
+        {
+          "id": 66,
+          "en": "<U+001E>、",
+          "fr": ""
+        },
+        {
+          "id": 79,
+          "en": "Dark Knight",
+          "fr": "Chevalier noir"
+        },
+        {
+          "id": 80,
+          "en": "Paladin",
+          "fr": "Paladin"
+        },
+        {
+          "id": 81,
+          "en": "Normal",
+          "fr": "Normal"
+        },
+        {
+          "id": 82,
+          "en": "EX Mode",
+          "fr": "Mode EX"
+        },
+        {
+          "id": 83,
+          "en": "<U+FF08>",
+          "fr": ""
+        },
+        {
+          "id": 84,
+          "en": "<U+FF09>",
+          "fr": ""
+        },
+        {
+          "id": 85,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 86,
+          "en": "-",
+          "fr": ""
+        },
+        {
+          "id": 87,
+          "en": "Equip Level",
+          "fr": "Niv. requis"
+        },
+        {
+          "id": 88,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 89,
+          "en": "Ⅰ",
+          "fr": ""
+        },
+        {
+          "id": 90,
+          "en": "Ⅱ",
+          "fr": ""
+        },
+        {
+          "id": 91,
+          "en": "Ⅲ",
+          "fr": ""
+        },
+        {
+          "id": 92,
+          "en": "Ⅳ",
+          "fr": ""
+        },
+        {
+          "id": 93,
+          "en": "Ⅴ",
+          "fr": ""
+        },
+        {
+          "id": 94,
+          "en": "Ⅵ",
+          "fr": ""
+        },
+        {
+          "id": 95,
+          "en": "Ⅶ",
+          "fr": ""
+        },
+        {
+          "id": 96,
+          "en": "Ⅷ",
+          "fr": ""
+        },
+        {
+          "id": 97,
+          "en": "Ⅸ",
+          "fr": ""
+        },
+        {
+          "id": 98,
+          "en": "Ⅹ",
+          "fr": ""
+        },
+        {
+          "id": 99,
+          "en": "<U+0011>PSword<U+0011>d",
+          "fr": "<U+0011>PÉpée<U+0011>d"
+        },
+        {
+          "id": 100,
+          "en": "<U+0011>PDagger<U+0011>d",
+          "fr": "<U+0011>PDague<U+0011>d"
+        },
+        {
+          "id": 101,
+          "en": "<U+0011>PGreatsword<U+0011>d",
+          "fr": "<U+0011>PÉpée longue<U+0011>d"
+        },
+        {
+          "id": 102,
+          "en": "<U+0011>PKatana<U+0011>d",
+          "fr": "<U+0011>PKatana<U+0011>d"
+        },
+        {
+          "id": 103,
+          "en": "<U+0011>PSpear<U+0011>d",
+          "fr": "<U+0011>PLance<U+0011>d"
+        },
+        {
+          "id": 104,
+          "en": "<U+0011>PAxe<U+0011>d",
+          "fr": "<U+0011>PHache<U+0011>d"
+        },
+        {
+          "id": 105,
+          "en": "<U+0011>PRod<U+0011>d",
+          "fr": "<U+0011>PSceptre<U+0011>d"
+        },
+        {
+          "id": 106,
+          "en": "<U+0011>PStaff<U+0011>d",
+          "fr": "<U+0011>PBâton<U+0011>d"
+        },
+        {
+          "id": 107,
+          "en": "<U+0011>PThrown<U+0011>d",
+          "fr": "<U+0011>PArme de jet<U+0011>d"
+        },
+        {
+          "id": 108,
+          "en": "<U+0011>PGrappling<U+0011>d",
+          "fr": "<U+0011>PGriffes / Poings<U+0011>d"
+        },
+        {
+          "id": 109,
+          "en": "<U+0011>PInstrument<U+0011>d",
+          "fr": "<U+0011>PInstrument<U+0011>d"
+        },
+        {
+          "id": 110,
+          "en": "<U+0011>PParrying<U+0011>d",
+          "fr": "<U+0011>PArme de parade<U+0011>d"
+        },
+        {
+          "id": 111,
+          "en": "<U+0011>PShield<U+0011>d",
+          "fr": "<U+0011>PBouclier<U+0011>d"
+        },
+        {
+          "id": 112,
+          "en": "<U+0011>PBangle<U+0011>d",
+          "fr": "<U+0011>PBracelet<U+0011>d"
+        },
+        {
+          "id": 113,
+          "en": "<U+0011>PGauntlet<U+0011>d",
+          "fr": "<U+0011>PGantelet<U+0011>d"
+        },
+        {
+          "id": 114,
+          "en": "<U+0011>PHat<U+0011>d",
+          "fr": "<U+0011>PChapeau<U+0011>d"
+        },
+        {
+          "id": 115,
+          "en": "<U+0011>PHairpin<U+0011>d",
+          "fr": "<U+0011>PBarrette<U+0011>d"
+        },
+        {
+          "id": 116,
+          "en": "<U+0011>PHelm<U+0011>d",
+          "fr": "<U+0011>PCasque<U+0011>d"
+        },
+        {
+          "id": 117,
+          "en": "<U+0011>PClothing<U+0011>d",
+          "fr": "<U+0011>PVêtement<U+0011>d"
+        },
+        {
+          "id": 118,
+          "en": "<U+0011>PRobe<U+0011>d",
+          "fr": "<U+0011>PRobe<U+0011>d"
+        },
+        {
+          "id": 119,
+          "en": "<U+0011>PLight Armor<U+0011>d",
+          "fr": "<U+0011>PArmure légère<U+0011>d"
+        },
+        {
+          "id": 120,
+          "en": "<U+0011>PHeavy Armor<U+0011>d",
+          "fr": "<U+0011>PArmure lourde<U+0011>d"
+        },
+        {
+          "id": 121,
+          "en": "<U+0011>PExclusive<U+0011>d",
+          "fr": "<U+0011>PExclusif<U+0011>d"
+        },
+        {
+          "id": 122,
+          "en": "<U+0011>PSpecial<U+0011>d",
+          "fr": "<U+0011>PSpécial<U+0011>d"
+        },
+        {
+          "id": 123,
+          "en": "<U+0011>PMachine<U+0011>d",
+          "fr": "<U+0011>PMachine<U+0011>d"
+        },
+        {
+          "id": 124,
+          "en": "<U+0011>PRibbon<U+0011>d",
+          "fr": "<U+0011>PRuban<U+0011>d"
+        },
+        {
+          "id": 125,
+          "en": "Can be equipped by:",
+          "fr": "Équipable par :"
+        },
+        {
+          "id": 126,
+          "en": "HP",
+          "fr": "PV"
+        },
+        {
+          "id": 127,
+          "en": "CP",
+          "fr": "CP"
+        },
+        {
+          "id": 128,
+          "en": "BRV",
+          "fr": "BRV"
+        },
+        {
+          "id": 129,
+          "en": "ATK",
+          "fr": "ATQ"
+        },
+        {
+          "id": 130,
+          "en": "DEF",
+          "fr": "DÉF"
+        },
+        {
+          "id": 131,
+          "en": "LUK",
+          "fr": "CHA"
+        },
+        {
+          "id": 132,
+          "en": "x",
+          "fr": "x"
+        },
+        {
+          "id": 133,
+          "en": "Can't Equip",
+          "fr": "Équipement impossible"
+        },
+        {
+          "id": 134,
+          "en": "→",
+          "fr": ""
+        },
+        {
+          "id": 135,
+          "en": "Maximum <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nyou may equip: <U+0013>",
+          "fr": "Maximum de <U+0010>Ɓ<U+FF01><U+0013><U+001B>\néquipables : <U+0013>"
+        },
+        {
+          "id": 136,
+          "en": "Maximum <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nyou may equip: <U+0013>",
+          "fr": "Maximum de <U+0010>Ɓ<U+FF01><U+0013><U+001B>\néquipables : <U+0013>"
+        },
+        {
+          "id": 137,
+          "en": "You only have\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> x <U+0013>",
+          "fr": "Vous n'avez que\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> x <U+0013>"
+        },
+        {
+          "id": 138,
+          "en": "C",
+          "fr": "C"
+        },
+        {
+          "id": 139,
+          "en": "Set reserves",
+          "fr": "Gérer la réserve"
+        },
+        {
+          "id": 140,
+          "en": "Clear reserves",
+          "fr": "Vider la réserve"
+        },
+        {
+          "id": 141,
+          "en": "Select an order for your Summonstones.",
+          "fr": "Choisissez l'ordre de vos Chimérites."
+        },
+        {
+          "id": 142,
+          "en": "Is this the order you want?",
+          "fr": "Cet ordre vous convient-il ?"
+        },
+        {
+          "id": 143,
+          "en": "Will you change this order?",
+          "fr": "Voulez-vous modifier cet ordre ?"
+        },
+        {
+          "id": 144,
+          "en": "The current Summonstone order will be\ndiscarded. Proceed without reserves?",
+          "fr": "L'ordre actuel des Chimérites sera\nannulé. Continuer sans réserve ?"
+        },
+        {
+          "id": 145,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 146,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 147,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 148,
+          "en": "<U+0019> cannot be enabled\nat the same time as <U+0019>.\n<U+0019> was removed.",
+          "fr": "<U+0019> ne peut pas être activé\nen même temps que <U+0019>.\n<U+0019> a été retiré."
+        },
+        {
+          "id": 149,
+          "en": "This affects your CP and cannot be removed.\nPlease adjust your enabled abilities.",
+          "fr": "Cela affecte vos PC et ne peut être retiré.\nVeuillez ajuster vos compétences actives."
+        },
+        {
+          "id": 154,
+          "en": "A currently equipped accessory affects your CP &\ncannot be removed. Please adjust your abilities.",
+          "fr": "Un accessoire équipé affecte vos PC et ne\npeut être retiré. Ajustez vos compétences."
+        },
+        {
+          "id": 159,
+          "en": "You don't have any HP attacks enabled.\nPlease enable at least one HP attack in each set.",
+          "fr": "Aucune attaque PV n'est activée.\nActivez au moins une attaque PV par jeu."
+        },
+        {
+          "id": 160,
+          "en": "You cannot enable any more abilities.",
+          "fr": "Vous ne pouvez plus activer de compétences."
+        },
+        {
+          "id": 161,
+          "en": "This affects your CP and cannot be exchanged.\nPlease adjust your enabled abilities.",
+          "fr": "Cela affecte vos PC et ne peut être échangé.\nVeuillez ajuster vos compétences actives."
+        },
+        {
+          "id": 162,
+          "en": "<U+001E>Ⰱ<U+001E>ⴁChange Character",
+          "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger de perso"
+        },
+        {
+          "id": 163,
+          "en": "<U+0011>PGun<U+0011>d",
+          "fr": "<U+0011>PArbalète / Fusil<U+0011>d"
+        },
+        {
+          "id": 164,
+          "en": "<U+0011>PPole<U+0011>d",
+          "fr": "<U+0011>PBâton de combat<U+0011>d"
+        },
+        {
+          "id": 165,
+          "en": "<U+0011>PLarge Shield<U+0011>d",
+          "fr": "<U+0011>PGrand bouclier<U+0011>d"
+        },
+        {
+          "id": 166,
+          "en": "<U+0011>PHeadband<U+0011>d",
+          "fr": "<U+0011>PBandeau<U+0011>d"
+        },
+        {
+          "id": 167,
+          "en": "<U+0011>PChestplate<U+0011>d",
+          "fr": "<U+0011>PPlastron<U+0011>d"
+        },
+        {
+          "id": 168,
+          "en": "Commando",
+          "fr": "Attaquant"
+        },
+        {
+          "id": 169,
+          "en": "Ravager",
+          "fr": "Ravageur"
+        },
+        {
+          "id": 170,
+          "en": "Medic",
+          "fr": "Soigneur"
+        },
+        {
+          "id": 171,
+          "en": "Change Assist",
+          "fr": "Changer soutien"
+        },
+        {
+          "id": 172,
+          "en": "Remove Assist",
+          "fr": "Retirer soutien"
+        },
+        {
+          "id": 173,
+          "en": "<U+001E>、Default Level",
+          "fr": "<U+001E>、Niveau par défaut"
+        },
+        {
+          "id": 174,
+          "en": "<U+001E>老Confirm",
+          "fr": "<U+001E>老Confirmer"
+        },
+        {
+          "id": 175,
+          "en": "<U+001E>脁Back",
+          "fr": "<U+001E>脁Retour"
+        },
+        {
+          "id": 176,
+          "en": "Change level settings.",
+          "fr": "Modifier les réglages de niveau."
+        },
+        {
+          "id": 177,
+          "en": "Change Lv",
+          "fr": "Changer Niv."
+        },
+        {
+          "id": 178,
+          "en": "Optimize equipment after level adjustment?",
+          "fr": "Optimiser l'équipement après le changement de niveau ?"
+        },
+        {
+          "id": 179,
+          "en": "<U+001E>、Edit Party",
+          "fr": "<U+001E>、Équipe"
+        },
+        {
+          "id": 180,
+          "en": "Can only equip one ability\nbranching from <U+0019>.\n<U+0019> has been removed.",
+          "fr": "Une seule compétence dérivée\nde <U+0019> peut être équipée.\n<U+0019> a été retiré."
+        },
+        {
+          "id": 181,
+          "en": "Disabled",
+          "fr": "Désactivé"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "type": "arc",
+  "hash": "6A9B24F6",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "You truly think that you can save this world?",
+          "fr": "Tu penses vraiment pouvoir sauver le monde ?"
+        },
+        {
+          "id": 1,
+          "en": "That is precisely our mission.",
+          "fr": "C'est précisément ce en quoi consiste\nnotre mission."
+        },
+        {
+          "id": 2,
+          "en": "Our hopes have not been crushed yet.",
+          "fr": "Nos espoirs n'ont pas encore été réduits à\nnéant."
+        },
+        {
+          "id": 3,
+          "en": "What a fool.",
+          "fr": "Imbécile !"
+        },
+        {
+          "id": 4,
+          "en": "What you hope for is nothing but an illusion.",
+          "fr": "Tu fondes tes espoirs sur des chimères."
+        },
+        {
+          "id": 5,
+          "en": "Pursue it, and it will run.\nYou may draw near, but never obtain it.",
+          "fr": "Tu t'approcheras peut-être de ce\nbut, mais tu ne l'atteindras jamais."
+        },
+        {
+          "id": 6,
+          "en": "What?",
+          "fr": "Comment ?"
+        },
+        {
+          "id": 7,
+          "en": "Eventually, you will see...\nthe truth behind this conflict...",
+          "fr": "Un jour enfin tu apercevras...\nla vérité cachée derrière ce conflit..."
+        },
+        {
+          "id": 8,
+          "en": "and the world will betray you!",
+          "fr": "et le monde te trahira !"
+        },
+        {
+          "id": 9,
+          "en": "No matter what becomes of the world...",
+          "fr": "Peu importe ce qu'il peut advenir du monde..."
+        },
+        {
+          "id": 10,
+          "en": "the light will always be with us.",
+          "fr": "la lumière, elle, ne nous\nabandonnera pas."
+        },
+        {
+          "id": 12,
+          "en": "　",
+          "fr": "　"
+        }
+      ]
+    }
+  ]
+}

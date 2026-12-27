@@ -1,0 +1,46 @@
+{
+  "type": "arc",
+  "hash": "64E77460",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Are you with Chaos, too?\nYou're not taking this crystal from me.",
+          "fr": "Tu es avec Chaos, toi aussi ?\nTu ne m'enlèveras pas ce cristal."
+        },
+        {
+          "id": 1,
+          "en": "You've no hope as it is.",
+          "fr": "Tu es plein d'illusions."
+        },
+        {
+          "id": 2,
+          "en": "One does not find the crystal\nsimply by looking for it.",
+          "fr": "Ce n'est pas parce qu'on cherche le cristal\nqu'on va forcément le trouver."
+        },
+        {
+          "id": 3,
+          "en": "Give me a break.\nYou guys were the ones holding on to it!",
+          "fr": "Arrête ton cirque. C'est vous autres\nqui comptiez dessus !"
+        },
+        {
+          "id": 4,
+          "en": "The purity of a heart that only sees\nthings as they are on the surface",
+          "fr": "La pureté d'un cœur qui ne voit que\nles apparences peut s'avérer être"
+        },
+        {
+          "id": 5,
+          "en": "can also turn poisonous!",
+          "fr": "un poison destructeur !"
+        },
+        {
+          "id": 6,
+          "en": "What!? Hold on!",
+          "fr": "Hein ?! Minute !"
+        }
+      ]
+    }
+  ]
+}

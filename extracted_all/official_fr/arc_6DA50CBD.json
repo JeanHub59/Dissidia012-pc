@@ -1,0 +1,76 @@
+{
+  "type": "arc",
+  "hash": "6DA50CBD",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Crystals...have the power\nto break through despair, huh?",
+          "fr": "Les cristaux ont le pouvoir de...\nchasser le désespoir, c'est ça ?"
+        },
+        {
+          "id": 1,
+          "en": "I wonder what they look like.",
+          "fr": "Je me demande à quoi ils ressemblent."
+        },
+        {
+          "id": 2,
+          "en": "Do you think we can find them?",
+          "fr": "Tu penses qu'on peut les trouver ?"
+        },
+        {
+          "id": 3,
+          "en": "What if we do find them,\nbut we still can't save the world?",
+          "fr": "Et si on les trouve, mais qu'on ne peut\nsauver le monde pour autant ?"
+        },
+        {
+          "id": 4,
+          "en": "Gods always have a habit of\nsounding pretentious, don't they?",
+          "fr": "Les dieux ont l'habitude de se montrer\nprétentieux, n'est-ce pas ?"
+        },
+        {
+          "id": 5,
+          "en": "There's no proof that Cosmos is telling the truth,\nbut we don't know that she's wrong, either.",
+          "fr": "Nous n'avons aucune preuve que\nCosmos dit la vérité ni qu'elle ment."
+        },
+        {
+          "id": 6,
+          "en": "Anyway, our only choice is to believe\nand move forward.",
+          "fr": "Il ne nous reste plus qu'à garder la foi\ndans notre voie et avancer."
+        },
+        {
+          "id": 7,
+          "en": "Let's start with what we can do.",
+          "fr": "Commençons par ce qu'il est déjà\npossible de faire à présent."
+        },
+        {
+          "id": 8,
+          "en": "Mm-hmm... You're right.",
+          "fr": "Mmm... Tu as raison."
+        },
+        {
+          "id": 9,
+          "en": "Standing around here isn't going to give us\nany answers. Come on, let's get moving.",
+          "fr": "Rester planté là ne nous aidera pas\nà trouver des solutions. Il faut avancer."
+        },
+        {
+          "id": 10,
+          "en": "You don't need to worry.",
+          "fr": "Tu n'as pas à t'inquiéter."
+        },
+        {
+          "id": 11,
+          "en": "I'm gonna figure this all out.",
+          "fr": "Je vais m'occuper de tout cela."
+        },
+        {
+          "id": 12,
+          "en": "　",
+          "fr": "　"
+        }
+      ]
+    }
+  ]
+}

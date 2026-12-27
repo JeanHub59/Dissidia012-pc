@@ -1,0 +1,106 @@
+{
+  "type": "arc",
+  "hash": "A016B297",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "What does an aimless tool of war want with me?",
+          "fr": "Que peut bien me vouloir un vulgaire pion ?"
+        },
+        {
+          "id": 1,
+          "en": "I am not just a tool.\nI fight in order to make my dream come true!",
+          "fr": "Je ne suis pas qu'un pion. Je me bats pour\nréaliser mon rêve."
+        },
+        {
+          "id": 2,
+          "en": "Wild roses? You shouldn't risk your life\nover such a worthless dream.",
+          "fr": "Un monde plein de roses ? Tu ne devrais\npas risquer ta vie pour un rêve aussi ridicule."
+        },
+        {
+          "id": 3,
+          "en": "You don't even have the strength to take hold of it.",
+          "fr": "Tu n'as même pas le cran qu'il faut pour le\nréaliser."
+        },
+        {
+          "id": 4,
+          "en": "What's the matter? Are you done dreaming?",
+          "fr": "Qu'est-ce qui ne va pas ?\nTu as fini de rêver ?"
+        },
+        {
+          "id": 5,
+          "en": "We won't let it end!",
+          "fr": "Nous ne permettrons pas que tu\nabandonnes ton rêve !"
+        },
+        {
+          "id": 6,
+          "en": "You guys!?",
+          "fr": "Les gars, c'est vous ?!"
+        },
+        {
+          "id": 7,
+          "en": "You've gone far enough on your own.",
+          "fr": "Tu as déjà fait un grand bout de chemin par\ntoi-même."
+        },
+        {
+          "id": 8,
+          "en": "A friend's dream is our dream...",
+          "fr": "Le rêve d'un ami est notre rêve à nous\naussi..."
+        },
+        {
+          "id": 9,
+          "en": "We'll defend it together!",
+          "fr": "Nous allons nous battre ensemble pour lui !"
+        },
+        {
+          "id": 10,
+          "en": "The time has come...",
+          "fr": "L'heure est venue..."
+        },
+        {
+          "id": 11,
+          "en": "Firion! Come to where I am!\nCome and show me your will!",
+          "fr": "Viens jusqu'à moi, Firion !\nEt montre-moi la force de ta volonté !"
+        },
+        {
+          "id": 12,
+          "en": "Cecil and Terra should be joining us soon, but―",
+          "fr": "Cecil et Terra vont bientôt nous rejoindre..."
+        },
+        {
+          "id": 13,
+          "en": "You're going alone, aren't you?",
+          "fr": "Mais tu y vas seul, non ?"
+        },
+        {
+          "id": 14,
+          "en": "I must settle this.",
+          "fr": "Il faut que je règle ça."
+        },
+        {
+          "id": 15,
+          "en": "How did you―",
+          "fr": "Comment as-tu... ?"
+        },
+        {
+          "id": 16,
+          "en": "Show us the rest of your dream.",
+          "fr": "Montre-nous tout de ton rêve !"
+        },
+        {
+          "id": 17,
+          "en": "That's right! We'll all be waiting for you.",
+          "fr": "Nous t'attendrons tous !"
+        },
+        {
+          "id": 18,
+          "en": "I'll be back!",
+          "fr": "À tout à l'heure !"
+        }
+      ]
+    }
+  ]
+}

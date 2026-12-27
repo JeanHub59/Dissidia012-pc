@@ -1,0 +1,471 @@
+{
+  "type": "direct",
+  "hash": "482066D9",
+  "subtables": [
+    {
+      "sub_index": 0,
+      "entries": [
+        {
+          "id": 3,
+          "en": "Oh my. It appears there are survivors.",
+          "fr": "Mince. On dirait qu'il y a des survivants."
+        },
+        {
+          "id": 4,
+          "en": "Ultimecia.",
+          "fr": "Ultimecia."
+        },
+        {
+          "id": 5,
+          "en": "How wonderful! I'd just been \nsearching for someone to fight.",
+          "fr": "Merveilleux ! Je cherchais justement\nquelqu'un à combattre."
+        },
+        {
+          "id": 6,
+          "en": "There are so few of you left.",
+          "fr": "Il reste si peu d'entre vous."
+        },
+        {
+          "id": 7,
+          "en": "Really? Same problem here.\nI guess this is our lucky day.",
+          "fr": "Vraiment ? Pareil pour moi.\nOn dirait que c'est notre jour de chance."
+        },
+        {
+          "id": 8,
+          "en": "It's been a while since I've \nfought anything but manikins.",
+          "fr": "Cela fait un moment que je n'ai rien\ncombattu d'autre que des Simulacres."
+        },
+        {
+          "id": 9,
+          "en": "You wish to challenge me? \nYou are quite the curious girl, aren't you?",
+          "fr": "Tu veux me défier ?\nTu es plutôt curieuse comme fille, toi alors."
+        },
+        {
+          "id": 10,
+          "en": "Interesting.",
+          "fr": "Intéressant."
+        },
+        {
+          "id": 11,
+          "en": "I'd thought Cosmos's stragglers \nwould be deep in despair,",
+          "fr": "Je pensais que les traînards de Cosmos\nauraient sombré dans le désespoir."
+        },
+        {
+          "id": 12,
+          "en": "having lost so many of their friends.",
+          "fr": "Vu qu'ils ont perdu tant d'amis."
+        },
+        {
+          "id": 13,
+          "en": "Yet here you are defiant. \nI can remedy that.",
+          "fr": "Pourtant, tu es là et me provoques.\nJe peux arranger ça."
+        },
+        {
+          "id": 15,
+          "en": "This ends now!",
+          "fr": "Qu'on en finisse !"
+        },
+        {
+          "id": 17,
+          "en": "It seems we are not alone!",
+          "fr": "On dirait que nous ne sommes pas seules !"
+        },
+        {
+          "id": 18,
+          "en": "Kain!",
+          "fr": "Kain !"
+        },
+        {
+          "id": 19,
+          "en": "You're safe.",
+          "fr": "Tu es en sécurité."
+        },
+        {
+          "id": 20,
+          "en": "I'm fine―thank goodness, you are too!",
+          "fr": "Je vais bien ! Et heureusement, toi aussi !"
+        },
+        {
+          "id": 21,
+          "en": "Delighted to see the traitor to your cause? \nOh you poor child.",
+          "fr": "Tu es ravie de voir celui qui a trahi ta cause ?\nOh, ma pauvre chérie."
+        },
+        {
+          "id": 22,
+          "en": "Traitor?",
+          "fr": "Traître ?"
+        },
+        {
+          "id": 23,
+          "en": "Oh I'm sorry, had you thought him your savior? \nIf I were you, I'd be more worried about him than me.",
+          "fr": "Oh, je suis désolée, tu croyais qu'il venait te sauver ?\nÀ ta place, je serais plus inquiète pour lui que moi."
+        },
+        {
+          "id": 24,
+          "en": "Isn't that so?",
+          "fr": "N'est-ce pas ?"
+        },
+        {
+          "id": 25,
+          "en": "What're you talking about? \nYou're not making sense.",
+          "fr": "De quoi parles-tu ?\nÇa n'a pas de sens."
+        },
+        {
+          "id": 26,
+          "en": "Look at that fallen warrior behind you.\nSurely even you won't dismiss evidence like that.",
+          "fr": "Regarde ce guerrier à terre derrière toi ! Même toi,\ntu ne peux ignorer une telle preuve."
+        },
+        {
+          "id": 27,
+          "en": "Behind me?",
+          "fr": "Derrière moi ?"
+        },
+        {
+          "id": 28,
+          "en": "Zidane!",
+          "fr": "Djidane !"
+        },
+        {
+          "id": 29,
+          "en": "Do you want to know what befell him? \nAsk your knight in shining armor.",
+          "fr": "Tu veux savoir ce qui lui est arrivé ?\nDemande à ton chevalier blanc !"
+        },
+        {
+          "id": 30,
+          "en": "Zidane!",
+          "fr": "Djidane !"
+        },
+        {
+          "id": 31,
+          "en": "Wait!",
+          "fr": "Attends !"
+        },
+        {
+          "id": 32,
+          "en": "Wait!? He's hurt, we have to help him!",
+          "fr": "Que j'attende ?! Il est blessé, nous devons l'aider !"
+        },
+        {
+          "id": 33,
+          "en": "No!",
+          "fr": "Non !"
+        },
+        {
+          "id": 34,
+          "en": "What!?",
+          "fr": "Quoi ?!"
+        },
+        {
+          "id": 35,
+          "en": "Kain! Zidane!",
+          "fr": "Kain ! Djidane !"
+        },
+        {
+          "id": 36,
+          "en": "What...what just happened? \nWhat's going on?",
+          "fr": "Que... Qu'est-ce que c'était ?\nQu'est-ce qu'il se passe ?"
+        },
+        {
+          "id": 37,
+          "en": "Just...hafta find Kain to talk.",
+          "fr": "Je dois trouver Kain\net lui parler."
+        },
+        {
+          "id": 38,
+          "en": "Kain!",
+          "fr": "Kain !"
+        },
+        {
+          "id": 39,
+          "en": "Oh good. I found you!",
+          "fr": "Ah, super. Je t'ai trouvé !"
+        },
+        {
+          "id": 40,
+          "en": "Kain? \nWhat's wrong, are you hurt?",
+          "fr": "Kain ?\nQu'y a-t-il ? Tu es blessé ?"
+        },
+        {
+          "id": 42,
+          "en": "The manikins will be upon us soon. \nReturn to Cosmos.",
+          "fr": "Les Simulacres vont bientôt nous tomber\ndessus. Va retrouver Cosmos !"
+        },
+        {
+          "id": 43,
+          "en": "What about you?",
+          "fr": "Et toi ?"
+        },
+        {
+          "id": 44,
+          "en": "Sparing thoughts for a traitor?",
+          "fr": "Tu t'inquiètes pour un traître ?"
+        },
+        {
+          "id": 45,
+          "en": "Stop it!",
+          "fr": "Arrête !"
+        },
+        {
+          "id": 46,
+          "en": "You know I trust you.",
+          "fr": "Tu sais que je te fais confiance."
+        },
+        {
+          "id": 47,
+          "en": "All this time you've been helping us, and then \nyou just up and change sides? Yeah, right!",
+          "fr": "Tu nous as aidés pendant tout ce temps et puis\nd'un coup, tu changes de camp ? Ouais, c'est ça..."
+        },
+        {
+          "id": 48,
+          "en": "I mean...even if you hadn't helped me out before, \nI still wouldn't fall for that.",
+          "fr": "Franchement... Même si tu ne m'avais pas aidée\navant, je ne marcherais pas."
+        },
+        {
+          "id": 49,
+          "en": "We're friends. Aren't we?",
+          "fr": "Nous sommes amis, non ?"
+        },
+        {
+          "id": 50,
+          "en": "Just tell me. What happened?",
+          "fr": "Dis-moi ! Que s'est-il passé ?"
+        },
+        {
+          "id": 51,
+          "en": "Where's Zidane?",
+          "fr": "Où est Djidane ?"
+        },
+        {
+          "id": 52,
+          "en": "Why... Why did you...point your weapon at me?",
+          "fr": "Pourquoi... ?\nPourquoi as-tu... pointé ton arme vers moi ?"
+        },
+        {
+          "id": 53,
+          "en": "Forgive me, that's not for you to know.",
+          "fr": "Pardonne-moi ! Tu n'as pas à le savoir."
+        },
+        {
+          "id": 54,
+          "en": "Well, I guess I'll just have to tag along.",
+          "fr": "Eh bien alors, je vais devoir te suivre."
+        },
+        {
+          "id": 55,
+          "en": "What?",
+          "fr": "Quoi ?"
+        },
+        {
+          "id": 56,
+          "en": "No choice. I used my potion.",
+          "fr": "Pas le choix. J'ai utilisé ma potion."
+        },
+        {
+          "id": 57,
+          "en": "Girl like me...who knows if I could make it \nback to Cosmos all alone?",
+          "fr": "Une fille comme moi... Qui sait si je\npourrais rejoindre Cosmos toute seule..."
+        },
+        {
+          "id": 58,
+          "en": "But as long as I have a friend along, \nI'll be ok. Right?",
+          "fr": "Mais tant que j'aurais un ami à mes côtés,\ntout ira bien, n'est-ce pas ?"
+        },
+        {
+          "id": 59,
+          "en": "Tifa...",
+          "fr": "Tifa..."
+        },
+        {
+          "id": 60,
+          "en": "Listen.",
+          "fr": "Écoute !"
+        },
+        {
+          "id": 61,
+          "en": "I trust you. We're friends.",
+          "fr": "J'ai confiance en toi. Nous sommes amis."
+        },
+        {
+          "id": 62,
+          "en": "So no matter how hard we fight, we can't win.",
+          "fr": "Alors, peu importe notre ardeur au combat,\nnous ne pouvons pas vaincre."
+        },
+        {
+          "id": 63,
+          "en": "Getting these crystals sure is a pain.",
+          "fr": "Obtenir ces cristaux est une vraie plaie."
+        },
+        {
+          "id": 64,
+          "en": "Then we might've had a chance at actually \nending things this time around.",
+          "fr": "Alors, nous aurions peut-être une chance\nde mettre fin au conflit ce coup-ci."
+        },
+        {
+          "id": 65,
+          "en": "Don't dwell on it.",
+          "fr": "Ne te préoccupe pas pour autant."
+        },
+        {
+          "id": 66,
+          "en": "When you wake, you won't remember \nthe things we've had to endure.",
+          "fr": "À ton réveil, tu ne te souviendras pas\ndes choses que nous avons dû endurer."
+        },
+        {
+          "id": 67,
+          "en": "And when you have your crystal, \nyou'll have no more reason to despair.",
+          "fr": "Et une fois que tu auras ton cristal,\ntu n'auras plus de raisons de désespérer."
+        },
+        {
+          "id": 68,
+          "en": "I guess not.",
+          "fr": "Probablement pas."
+        },
+        {
+          "id": 69,
+          "en": "Well then, I guess we better go \nfind everyone else!",
+          "fr": "Eh bien, nous ferions mieux d'aller\nchercher tous les autres !"
+        },
+        {
+          "id": 70,
+          "en": "What?",
+          "fr": "Quoi ?"
+        },
+        {
+          "id": 71,
+          "en": "You thought I'd let you go alone?",
+          "fr": "Tu pensais que j'allais te laisser partir seul ?"
+        },
+        {
+          "id": 72,
+          "en": "I'm still not really sure what you're doing is right, \nputting everyone to sleep and all.",
+          "fr": "Je ne suis pas convaincue que ce que tu fais est bien ;\nplonger tout le monde dans le sommeil et tout et tout."
+        },
+        {
+          "id": 73,
+          "en": "But you do, and you're going to \nkeep on doing it, right?",
+          "fr": "Mais tu le fais et tu vas continuer à\nle faire, n'est-ce pas ?"
+        },
+        {
+          "id": 74,
+          "en": "Well then...I am too.",
+          "fr": "Eh bien... Moi aussi."
+        },
+        {
+          "id": 75,
+          "en": "I don't...I don't want anyone else to get hurt.",
+          "fr": "Je ne... Je ne veux pas que d'autres souffrent."
+        },
+        {
+          "id": 76,
+          "en": "It's not fair.",
+          "fr": "Ce n'est pas juste."
+        },
+        {
+          "id": 77,
+          "en": "I mean getting summoned here...forced to \nfight...disappearing...everything.",
+          "fr": "Je veux dire... Être invoqué ici, forcé\nde combattre, disparaître, tout ça."
+        },
+        {
+          "id": 78,
+          "en": "We're not just a bunch of faceless soldiers.",
+          "fr": "Nous ne sommes pas des soldats\nlambda."
+        },
+        {
+          "id": 79,
+          "en": "We could well fall along the way, \nand never see an end to this war.",
+          "fr": "Nous pourrions ainsi tomber en chemin\net ne jamais voir la fin de cette guerre."
+        },
+        {
+          "id": 80,
+          "en": "You're still going. You know what we're \nup against, but you're not backing down.",
+          "fr": "Tu le fais bien, toi. Tu sais ce à quoi nous\ndevons nous mesurer, mais tu ne recules pas."
+        },
+        {
+          "id": 81,
+          "en": "I can make no promise you'll survive.",
+          "fr": "Je ne peux te promettre que tu survivras."
+        },
+        {
+          "id": 82,
+          "en": "I know.",
+          "fr": "Je sais."
+        },
+        {
+          "id": 83,
+          "en": "Have you found anyone else?",
+          "fr": "As-tu trouvé quelqu'un d'autre ?"
+        },
+        {
+          "id": 84,
+          "en": "I wish they'd just show up already.",
+          "fr": "Si seulement on les avait déjà..."
+        },
+        {
+          "id": 85,
+          "en": "I mean, come on! \nYou look like you're ready to fall over.",
+          "fr": "Vraiment ! On dirait que tu peux t'écrouler\nà tout moment."
+        },
+        {
+          "id": 86,
+          "en": "You believe in yourself, and you're\ngonna go as far as you can.",
+          "fr": "Tu crois en toi et tu vas aller\naussi loin que tu le peux."
+        },
+        {
+          "id": 87,
+          "en": "We're friends, and we've been \nthrough a lot together.",
+          "fr": "Nous sommes amis et nous avons traversé\nbeaucoup de choses ensemble."
+        },
+        {
+          "id": 88,
+          "en": "You'd still go?",
+          "fr": "Et pourtant, tu veux toujours continuer ?"
+        },
+        {
+          "id": 89,
+          "en": "What are you―",
+          "fr": "Qu'es-tu... ?"
+        },
+        {
+          "id": 90,
+          "en": "I wanna help you fight, so I can help \nkeep everyone safe.",
+          "fr": "Je veux t'aider à combattre, \nà protéger tout le monde."
+        },
+        {
+          "id": 91,
+          "en": "It's not as though...I do not\nconsider all of you my allies.",
+          "fr": "Ce n'est pas comme si... Je ne vous\nconsidérais pas tous comme mes alliés."
+        },
+        {
+          "id": 92,
+          "en": "Huh?",
+          "fr": "Hein ?"
+        },
+        {
+          "id": 93,
+          "en": "I bear grim news. I did not wish to\nworry you with such news, as comrades.",
+          "fr": "Je suis porteur de sinistres nouvelles. Je\nne voulais pas inquiéter une amie comme toi."
+        },
+        {
+          "id": 94,
+          "en": "However, as a warrior summoned to this realm,\nyou should know the truth and what awaits.",
+          "fr": "En tant que guerrière invoquée en ce lieu, tu devrais\nsavoir la vérité et ce qu'il va se passer."
+        },
+        {
+          "id": 95,
+          "en": "The truth...and what's about to occur?",
+          "fr": "La vérité... et ce qu'il va se passer ?"
+        },
+        {
+          "id": 96,
+          "en": "I shall talk if you so wish...\nYou'll―forget eventually.",
+          "fr": "Je vais t'expliquer si tu le veux...\nTu oublieras tout ça, au final."
+        },
+        {
+          "id": 97,
+          "en": "I don't completely understand, but fine.\nTell me what you know.",
+          "fr": "Je ne comprends pas tout, mais très bien.\nDis-moi ce que tu sais !"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "type": "arc",
+  "hash": "E88CE822",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "I should return to my friends. \nBut―",
+          "fr": "Je ferais mieux de retourner auprès\nde mes amis. Mais..."
+        },
+        {
+          "id": 1,
+          "en": "Brother! You came!",
+          "fr": "Frère ! Tu es venu !"
+        },
+        {
+          "id": 2,
+          "en": "To set you on the proper path.",
+          "fr": "Uniquement pour te remettre sur\nle droit chemin."
+        },
+        {
+          "id": 3,
+          "en": "What?",
+          "fr": "Quoi ?"
+        },
+        {
+          "id": 4,
+          "en": "You cling to the skirts of your companions.\nIs that the sign of a strong will?",
+          "fr": "Tu es accroché aux jupes de tes amis.\nTu crois faire preuve de volonté ?"
+        },
+        {
+          "id": 5,
+          "en": "The crystal will never shine on those\nwho always depend on others.",
+          "fr": "Le cristal n'irradiera jamais pour\nceux qui dépendent des autres."
+        },
+        {
+          "id": 6,
+          "en": "You must act alone to accomplish\nthe goal you have been given.",
+          "fr": "Tu dois agir seul pour accomplir\nla mission qui t'a été donnée."
+        },
+        {
+          "id": 7,
+          "en": "But I cannot abandon my friends if they are in need!",
+          "fr": "Mais je ne peux abandonner mes amis,\ns'ils sont dans le besoin !"
+        },
+        {
+          "id": 8,
+          "en": "All I want is for us to look for our crystals together!",
+          "fr": "Tout ce que je souhaite, c'est que nous\ncherchions les cristaux ensemble."
+        },
+        {
+          "id": 9,
+          "en": "So I see. In that case―",
+          "fr": "Très bien, je vois. Dans ce cas..."
+        },
+        {
+          "id": 10,
+          "en": "What are you―",
+          "fr": "Arg... Mais qu'est-ce... ?"
+        },
+        {
+          "id": 11,
+          "en": "Now do you see? The bonds between\npeople are unreliably fragile.",
+          "fr": "Les liens entre les êtres\nsont très fragiles."
+        },
+        {
+          "id": 12,
+          "en": "The friendship you believe in\nis nothing but an illusion.",
+          "fr": "L'amitié en laquelle tu crois\nn'est qu'une illusion."
+        },
+        {
+          "id": 13,
+          "en": "Brother...",
+          "fr": "Frère..."
+        }
+      ]
+    }
+  ]
+}

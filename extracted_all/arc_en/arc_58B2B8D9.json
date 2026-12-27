@@ -1,0 +1,81 @@
+{
+  "hash": "0x58B2B8D9",
+  "subtables": [
+    {
+      "sub_index": 12,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Obtained all Licenses!",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Powered Up!",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Quickening",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Red Spiral",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "White Whorl",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Pyroclasm",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Mist Charge",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Luminescence",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Luminescence",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Luminescence",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Cataclysm",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "Torrent",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "Inferno",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "Windburst",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

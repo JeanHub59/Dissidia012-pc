@@ -1,0 +1,2247 @@
+{
+  "hash": "0x5452CE8F",
+  "type": "mess",
+  "subtable_count": 4,
+  "total_strings": 443,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 161,
+      "entries": [
+        {
+          "id": 0,
+          "en": "<U+001E>、Calendar",
+          "fr": "<U+001E>、Calendrier"
+        },
+        {
+          "id": 1,
+          "en": "<U+001E>␁<U+001E>━Set",
+          "fr": "<U+001E>␁<U+001E>━Équiper"
+        },
+        {
+          "id": 2,
+          "en": "<U+001E>ⴁEquipment",
+          "fr": "<U+001E>ⴁÉquipement"
+        },
+        {
+          "id": 3,
+          "en": "<U+001E>ⰁSummons",
+          "fr": "<U+001E>ⰁInvocations"
+        },
+        {
+          "id": 4,
+          "en": "<U+001E>、Command chart",
+          "fr": "<U+001E>、Liste des commandes"
+        },
+        {
+          "id": 5,
+          "en": "<U+001E>⸁Sort",
+          "fr": "<U+001E>⸁Trier"
+        },
+        {
+          "id": 6,
+          "en": "<U+001E>老Enable",
+          "fr": "<U+001E>老Activer"
+        },
+        {
+          "id": 7,
+          "en": "<U+001E>老Disable",
+          "fr": "<U+001E>老Désactiver"
+        },
+        {
+          "id": 8,
+          "en": "<U+001E>ⴁAccessories",
+          "fr": "<U+001E>ⴁAccessoires"
+        },
+        {
+          "id": 9,
+          "en": "<U+001E>ⰁAbilities",
+          "fr": "<U+001E>ⰁCompétences"
+        },
+        {
+          "id": 10,
+          "en": "<U+001E>、Characters",
+          "fr": "<U+001E>、Personnages"
+        },
+        {
+          "id": 11,
+          "en": "<U+001E>、Details",
+          "fr": "<U+001E>、Détails"
+        },
+        {
+          "id": 12,
+          "en": "<U+001E>ⴁSummons",
+          "fr": "<U+001E>ⴁInvocations"
+        },
+        {
+          "id": 13,
+          "en": "<U+001E>ⰁEquipment",
+          "fr": "<U+001E>ⰁÉquipement"
+        },
+        {
+          "id": 14,
+          "en": "<U+001E>ⴁAbilities",
+          "fr": "<U+001E>ⴁCompétences"
+        },
+        {
+          "id": 15,
+          "en": "<U+001E>ⰁAccessories",
+          "fr": "<U+001E>ⰁAccessoires"
+        },
+        {
+          "id": 16,
+          "en": "<U+001E>ⴁChange Play Plan",
+          "fr": "<U+001E>ⴁPlan de jeu"
+        },
+        {
+          "id": 17,
+          "en": "<U+001E>、Mognet",
+          "fr": "<U+001E>、Mog-Poste"
+        },
+        {
+          "id": 18,
+          "en": "<U+001E>⸁Look",
+          "fr": "<U+001E>⸁Tenue"
+        },
+        {
+          "id": 19,
+          "en": "<U+001E>脁Back",
+          "fr": "<U+001E>脁Retour"
+        },
+        {
+          "id": 20,
+          "en": "<U+001E>老Set order",
+          "fr": "<U+001E>老Définir l'ordre"
+        },
+        {
+          "id": 21,
+          "en": "<U+001E>、Confirm",
+          "fr": "<U+001E>、Confirmer"
+        },
+        {
+          "id": 22,
+          "en": "<U+001E>老Close",
+          "fr": "<U+001E>老Fermer"
+        },
+        {
+          "id": 23,
+          "en": "<U+001E>ⰁBattle tips",
+          "fr": "<U+001E>ⰁAstuces de combat"
+        },
+        {
+          "id": 24,
+          "en": "<U+001E>老Next",
+          "fr": "<U+001E>老Suivant"
+        },
+        {
+          "id": 25,
+          "en": "<U+001E>老Close",
+          "fr": "<U+001E>老Fermer"
+        },
+        {
+          "id": 26,
+          "en": "<U+001E>脁Close",
+          "fr": "<U+001E>脁Fermer"
+        },
+        {
+          "id": 27,
+          "en": "Equip",
+          "fr": "Équiper"
+        },
+        {
+          "id": 28,
+          "en": "Unequip",
+          "fr": "Retirer"
+        },
+        {
+          "id": 29,
+          "en": "Remove All",
+          "fr": "Tout retirer"
+        },
+        {
+          "id": 30,
+          "en": "Optimize",
+          "fr": "Optimiser"
+        },
+        {
+          "id": 31,
+          "en": "AP (descending)",
+          "fr": "PC (décroissant)"
+        },
+        {
+          "id": 32,
+          "en": "AP (ascending)",
+          "fr": "PC (croissant)"
+        },
+        {
+          "id": 33,
+          "en": "Equipped",
+          "fr": "Équipé"
+        },
+        {
+          "id": 34,
+          "en": "Default",
+          "fr": "Par défaut"
+        },
+        {
+          "id": 35,
+          "en": "Rank (descending)",
+          "fr": "Rang (décroissant)"
+        },
+        {
+          "id": 36,
+          "en": "Rank (ascending)",
+          "fr": "Rang (croissant)"
+        },
+        {
+          "id": 37,
+          "en": "Basic",
+          "fr": "Base"
+        },
+        {
+          "id": 38,
+          "en": "Booster",
+          "fr": "Boost"
+        },
+        {
+          "id": 39,
+          "en": "Special",
+          "fr": "Spécial"
+        },
+        {
+          "id": 40,
+          "en": "Trade",
+          "fr": "Échange"
+        },
+        {
+          "id": 41,
+          "en": "Equip Level (descending)",
+          "fr": "Niv. requis (décroissant)"
+        },
+        {
+          "id": 42,
+          "en": "Equip Level (ascending)",
+          "fr": "Niv. requis (croissant)"
+        },
+        {
+          "id": 43,
+          "en": "Stats (descending)",
+          "fr": "Attributs (décroissant)"
+        },
+        {
+          "id": 44,
+          "en": "Stats (ascending)",
+          "fr": "Attributs (croissant)"
+        },
+        {
+          "id": 45,
+          "en": "Category",
+          "fr": "Catégorie"
+        },
+        {
+          "id": 46,
+          "en": "Disable all currently enabled abilities?",
+          "fr": "Désactiver toutes les compétences actives ?"
+        },
+        {
+          "id": 47,
+          "en": "Return abilities to their default arrangement?",
+          "fr": "Rétablir la configuration par défaut des compétences ?"
+        },
+        {
+          "id": 48,
+          "en": "Remove all currently equipped accessories?",
+          "fr": "Retirer tous les accessoires équipés ?"
+        },
+        {
+          "id": 49,
+          "en": "Remove all equipment?",
+          "fr": "Retirer tout l'équipement ?"
+        },
+        {
+          "id": 50,
+          "en": "Optimize equipment?",
+          "fr": "Optimiser l'équipement ?"
+        },
+        {
+          "id": 51,
+          "en": "/",
+          "fr": ""
+        },
+        {
+          "id": 52,
+          "en": "Offensive Abilities",
+          "fr": "Compétences offensives"
+        },
+        {
+          "id": 53,
+          "en": "<U+001E>⼁Bravery Attacks",
+          "fr": "<U+001E>⼁Attaques de bravoure"
+        },
+        {
+          "id": 54,
+          "en": "<U+001E>、HP Attacks",
+          "fr": "<U+001E>、Attaques PV"
+        },
+        {
+          "id": 55,
+          "en": "Basic Abilities",
+          "fr": "Compétences de base"
+        },
+        {
+          "id": 56,
+          "en": "Actions",
+          "fr": "Actions"
+        },
+        {
+          "id": 57,
+          "en": "Support",
+          "fr": "Soutien"
+        },
+        {
+          "id": 58,
+          "en": "Extra",
+          "fr": "Extra"
+        },
+        {
+          "id": 59,
+          "en": "Default",
+          "fr": "Par défaut"
+        },
+        {
+          "id": 60,
+          "en": "List",
+          "fr": "Liste"
+        },
+        {
+          "id": 61,
+          "en": "<U+0011>UBranching from <U+0013><U+0011>d",
+          "fr": "<U+0011>UDérivé de <U+0013><U+0011>d"
+        },
+        {
+          "id": 63,
+          "en": "AP",
+          "fr": "PC"
+        },
+        {
+          "id": 64,
+          "en": "Disable",
+          "fr": "Désactiver"
+        },
+        {
+          "id": 65,
+          "en": "<U+001E>⼁",
+          "fr": ""
+        },
+        {
+          "id": 66,
+          "en": "<U+001E>、",
+          "fr": ""
+        },
+        {
+          "id": 79,
+          "en": "Dark Knight",
+          "fr": "Chevalier noir"
+        },
+        {
+          "id": 80,
+          "en": "Paladin",
+          "fr": "Paladin"
+        },
+        {
+          "id": 81,
+          "en": "Normal",
+          "fr": "Normal"
+        },
+        {
+          "id": 82,
+          "en": "EX Mode",
+          "fr": "Mode EX"
+        },
+        {
+          "id": 83,
+          "en": "<U+FF08>",
+          "fr": ""
+        },
+        {
+          "id": 84,
+          "en": "<U+FF09>",
+          "fr": ""
+        },
+        {
+          "id": 85,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 86,
+          "en": "-",
+          "fr": ""
+        },
+        {
+          "id": 87,
+          "en": "Equip Level",
+          "fr": "Niv. requis"
+        },
+        {
+          "id": 88,
+          "en": "+",
+          "fr": ""
+        },
+        {
+          "id": 89,
+          "en": "Ⅰ",
+          "fr": ""
+        },
+        {
+          "id": 90,
+          "en": "Ⅱ",
+          "fr": ""
+        },
+        {
+          "id": 91,
+          "en": "Ⅲ",
+          "fr": ""
+        },
+        {
+          "id": 92,
+          "en": "Ⅳ",
+          "fr": ""
+        },
+        {
+          "id": 93,
+          "en": "Ⅴ",
+          "fr": ""
+        },
+        {
+          "id": 94,
+          "en": "Ⅵ",
+          "fr": ""
+        },
+        {
+          "id": 95,
+          "en": "Ⅶ",
+          "fr": ""
+        },
+        {
+          "id": 96,
+          "en": "Ⅷ",
+          "fr": ""
+        },
+        {
+          "id": 97,
+          "en": "Ⅸ",
+          "fr": ""
+        },
+        {
+          "id": 98,
+          "en": "Ⅹ",
+          "fr": ""
+        },
+        {
+          "id": 99,
+          "en": "<U+0011>PSword<U+0011>d",
+          "fr": "<U+0011>PÉpée<U+0011>d"
+        },
+        {
+          "id": 100,
+          "en": "<U+0011>PDagger<U+0011>d",
+          "fr": "<U+0011>PDague<U+0011>d"
+        },
+        {
+          "id": 101,
+          "en": "<U+0011>PGreatsword<U+0011>d",
+          "fr": "<U+0011>PÉpée longue<U+0011>d"
+        },
+        {
+          "id": 102,
+          "en": "<U+0011>PKatana<U+0011>d",
+          "fr": "<U+0011>PKatana<U+0011>d"
+        },
+        {
+          "id": 103,
+          "en": "<U+0011>PSpear<U+0011>d",
+          "fr": "<U+0011>PLance<U+0011>d"
+        },
+        {
+          "id": 104,
+          "en": "<U+0011>PAxe<U+0011>d",
+          "fr": "<U+0011>PHache<U+0011>d"
+        },
+        {
+          "id": 105,
+          "en": "<U+0011>PRod<U+0011>d",
+          "fr": "<U+0011>PSceptre<U+0011>d"
+        },
+        {
+          "id": 106,
+          "en": "<U+0011>PStaff<U+0011>d",
+          "fr": "<U+0011>PBâton<U+0011>d"
+        },
+        {
+          "id": 107,
+          "en": "<U+0011>PThrown<U+0011>d",
+          "fr": "<U+0011>PArme de jet<U+0011>d"
+        },
+        {
+          "id": 108,
+          "en": "<U+0011>PGrappling<U+0011>d",
+          "fr": "<U+0011>PGriffes / Poings<U+0011>d"
+        },
+        {
+          "id": 109,
+          "en": "<U+0011>PInstrument<U+0011>d",
+          "fr": "<U+0011>PInstrument<U+0011>d"
+        },
+        {
+          "id": 110,
+          "en": "<U+0011>PParrying<U+0011>d",
+          "fr": "<U+0011>PArme de parade<U+0011>d"
+        },
+        {
+          "id": 111,
+          "en": "<U+0011>PShield<U+0011>d",
+          "fr": "<U+0011>PBouclier<U+0011>d"
+        },
+        {
+          "id": 112,
+          "en": "<U+0011>PBangle<U+0011>d",
+          "fr": "<U+0011>PBracelet<U+0011>d"
+        },
+        {
+          "id": 113,
+          "en": "<U+0011>PGauntlet<U+0011>d",
+          "fr": "<U+0011>PGantelet<U+0011>d"
+        },
+        {
+          "id": 114,
+          "en": "<U+0011>PHat<U+0011>d",
+          "fr": "<U+0011>PChapeau<U+0011>d"
+        },
+        {
+          "id": 115,
+          "en": "<U+0011>PHairpin<U+0011>d",
+          "fr": "<U+0011>PBarrette<U+0011>d"
+        },
+        {
+          "id": 116,
+          "en": "<U+0011>PHelm<U+0011>d",
+          "fr": "<U+0011>PCasque<U+0011>d"
+        },
+        {
+          "id": 117,
+          "en": "<U+0011>PClothing<U+0011>d",
+          "fr": "<U+0011>PVêtement<U+0011>d"
+        },
+        {
+          "id": 118,
+          "en": "<U+0011>PRobe<U+0011>d",
+          "fr": "<U+0011>PRobe<U+0011>d"
+        },
+        {
+          "id": 119,
+          "en": "<U+0011>PLight Armor<U+0011>d",
+          "fr": "<U+0011>PArmure légère<U+0011>d"
+        },
+        {
+          "id": 120,
+          "en": "<U+0011>PHeavy Armor<U+0011>d",
+          "fr": "<U+0011>PArmure lourde<U+0011>d"
+        },
+        {
+          "id": 121,
+          "en": "<U+0011>PExclusive<U+0011>d",
+          "fr": "<U+0011>PExclusif<U+0011>d"
+        },
+        {
+          "id": 122,
+          "en": "<U+0011>PSpecial<U+0011>d",
+          "fr": "<U+0011>PSpécial<U+0011>d"
+        },
+        {
+          "id": 123,
+          "en": "<U+0011>PMachine<U+0011>d",
+          "fr": "<U+0011>PMachine<U+0011>d"
+        },
+        {
+          "id": 124,
+          "en": "<U+0011>PRibbon<U+0011>d",
+          "fr": "<U+0011>PRuban<U+0011>d"
+        },
+        {
+          "id": 125,
+          "en": "Can be equipped by:",
+          "fr": "Équipable par :"
+        },
+        {
+          "id": 126,
+          "en": "HP",
+          "fr": "PV"
+        },
+        {
+          "id": 127,
+          "en": "CP",
+          "fr": "CP"
+        },
+        {
+          "id": 128,
+          "en": "BRV",
+          "fr": "BRV"
+        },
+        {
+          "id": 129,
+          "en": "ATK",
+          "fr": "ATQ"
+        },
+        {
+          "id": 130,
+          "en": "DEF",
+          "fr": "DÉF"
+        },
+        {
+          "id": 131,
+          "en": "LUK",
+          "fr": "CHA"
+        },
+        {
+          "id": 132,
+          "en": "x",
+          "fr": "x"
+        },
+        {
+          "id": 133,
+          "en": "Can't Equip",
+          "fr": "Équipement impossible"
+        },
+        {
+          "id": 134,
+          "en": "→",
+          "fr": ""
+        },
+        {
+          "id": 135,
+          "en": "Maximum <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nyou may equip: <U+0013>",
+          "fr": "Maximum de <U+0010>Ɓ<U+FF01><U+0013><U+001B>\néquipables : <U+0013>"
+        },
+        {
+          "id": 136,
+          "en": "Maximum <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nyou may equip: <U+0013>",
+          "fr": "Maximum de <U+0010>Ɓ<U+FF01><U+0013><U+001B>\néquipables : <U+0013>"
+        },
+        {
+          "id": 137,
+          "en": "You only have\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> x <U+0013>",
+          "fr": "Vous n'avez que\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> x <U+0013>"
+        },
+        {
+          "id": 138,
+          "en": "C",
+          "fr": "C"
+        },
+        {
+          "id": 139,
+          "en": "Set reserves",
+          "fr": "Gérer la réserve"
+        },
+        {
+          "id": 140,
+          "en": "Clear reserves",
+          "fr": "Vider la réserve"
+        },
+        {
+          "id": 141,
+          "en": "Select an order for your Summonstones.",
+          "fr": "Choisissez l'ordre de vos Chimérites."
+        },
+        {
+          "id": 142,
+          "en": "Is this the order you want?",
+          "fr": "Cet ordre vous convient-il ?"
+        },
+        {
+          "id": 143,
+          "en": "Will you change this order?",
+          "fr": "Voulez-vous modifier cet ordre ?"
+        },
+        {
+          "id": 144,
+          "en": "The current Summonstone order will be\ndiscarded. Proceed without reserves?",
+          "fr": "L'ordre actuel des Chimérites sera\nannulé. Continuer sans réserve ?"
+        },
+        {
+          "id": 145,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 146,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 147,
+          "en": "This ability affects your equipment.\nRemove all equipment?",
+          "fr": "Cette compétence affecte l'équipement.\nRetirer tout l'équipement ?"
+        },
+        {
+          "id": 148,
+          "en": "<U+0019> cannot be enabled\nat the same time as <U+0019>.\n<U+0019> was removed.",
+          "fr": "<U+0019> ne peut pas être activé\nen même temps que <U+0019>.\n<U+0019> a été retiré."
+        },
+        {
+          "id": 149,
+          "en": "This affects your CP and cannot be removed.\nPlease adjust your enabled abilities.",
+          "fr": "Cela affecte vos PC et ne peut être retiré.\nVeuillez ajuster vos compétences actives."
+        },
+        {
+          "id": 154,
+          "en": "A currently equipped accessory affects your CP &\ncannot be removed. Please adjust your abilities.",
+          "fr": "Un accessoire équipé affecte vos PC et ne\npeut être retiré. Ajustez vos compétences."
+        },
+        {
+          "id": 159,
+          "en": "You don't have any HP attacks enabled.\nPlease enable at least one HP attack in each set.",
+          "fr": "Aucune attaque PV n'est activée.\nActivez au moins une attaque PV par jeu."
+        },
+        {
+          "id": 160,
+          "en": "You cannot enable any more abilities.",
+          "fr": "Vous ne pouvez plus activer de compétences."
+        },
+        {
+          "id": 161,
+          "en": "This affects your CP and cannot be exchanged.\nPlease adjust your enabled abilities.",
+          "fr": "Cela affecte vos PC et ne peut être échangé.\nVeuillez ajuster vos compétences actives."
+        },
+        {
+          "id": 162,
+          "en": "<U+001E>Ⰱ<U+001E>ⴁChange Character",
+          "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger de perso"
+        },
+        {
+          "id": 163,
+          "en": "<U+0011>PGun<U+0011>d",
+          "fr": "<U+0011>PArbalète / Fusil<U+0011>d"
+        },
+        {
+          "id": 164,
+          "en": "<U+0011>PPole<U+0011>d",
+          "fr": "<U+0011>PBâton de combat<U+0011>d"
+        },
+        {
+          "id": 165,
+          "en": "<U+0011>PLarge Shield<U+0011>d",
+          "fr": "<U+0011>PGrand bouclier<U+0011>d"
+        },
+        {
+          "id": 166,
+          "en": "<U+0011>PHeadband<U+0011>d",
+          "fr": "<U+0011>PBandeau<U+0011>d"
+        },
+        {
+          "id": 167,
+          "en": "<U+0011>PChestplate<U+0011>d",
+          "fr": "<U+0011>PPlastron<U+0011>d"
+        },
+        {
+          "id": 168,
+          "en": "Commando",
+          "fr": "Attaquant"
+        },
+        {
+          "id": 169,
+          "en": "Ravager",
+          "fr": "Ravageur"
+        },
+        {
+          "id": 170,
+          "en": "Medic",
+          "fr": "Soigneur"
+        },
+        {
+          "id": 171,
+          "en": "Change Assist",
+          "fr": "Changer soutien"
+        },
+        {
+          "id": 172,
+          "en": "Remove Assist",
+          "fr": "Retirer soutien"
+        },
+        {
+          "id": 173,
+          "en": "<U+001E>、Default Level",
+          "fr": "<U+001E>、Niveau par défaut"
+        },
+        {
+          "id": 174,
+          "en": "<U+001E>老Confirm",
+          "fr": "<U+001E>老Confirmer"
+        },
+        {
+          "id": 175,
+          "en": "<U+001E>脁Back",
+          "fr": "<U+001E>脁Retour"
+        },
+        {
+          "id": 176,
+          "en": "Change level settings.",
+          "fr": "Modifier les réglages de niveau."
+        },
+        {
+          "id": 177,
+          "en": "Change Lv",
+          "fr": "Changer Niv."
+        },
+        {
+          "id": 178,
+          "en": "Optimize equipment after level adjustment?",
+          "fr": "Optimiser l'équipement après le changement de niveau ?"
+        },
+        {
+          "id": 179,
+          "en": "<U+001E>、Edit Party",
+          "fr": "<U+001E>、Équipe"
+        },
+        {
+          "id": 180,
+          "en": "Can only equip one ability\nbranching from <U+0019>.\n<U+0019> has been removed.",
+          "fr": "Une seule compétence dérivée\nde <U+0019> peut être équipée.\n<U+0019> a été retiré."
+        },
+        {
+          "id": 181,
+          "en": "Disabled",
+          "fr": "Désactivé"
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "count": 118,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Customize attacks and passive abilities.",
+          "fr": "Personnaliser les attaques et compétences passives."
+        },
+        {
+          "id": 1,
+          "en": "Equip weapons and armor.",
+          "fr": "Équiper des armes et des armures."
+        },
+        {
+          "id": 2,
+          "en": "Equip accessories.",
+          "fr": "Équiper des accessoires."
+        },
+        {
+          "id": 3,
+          "en": "Equip summoned beasts.",
+          "fr": "Équiper des Chimérites."
+        },
+        {
+          "id": 4,
+          "en": "View special abilities and moves performed during EX Mode.",
+          "fr": "Voir les compétences spéciales et attaques en Mode EX."
+        },
+        {
+          "id": 5,
+          "en": "View list of prizes available through Battlegen.",
+          "fr": "Voir la liste des objets obtenables par Génération."
+        },
+        {
+          "id": 6,
+          "en": "View list of accomplishments.",
+          "fr": "Voir la liste des exploits."
+        },
+        {
+          "id": 7,
+          "en": "Purchase items and accessories.",
+          "fr": "Acheter des objets et des accessoires."
+        },
+        {
+          "id": 8,
+          "en": "Configure game options.",
+          "fr": "Configurer les options du jeu."
+        },
+        {
+          "id": 9,
+          "en": "Set abilities to <U+001E>⼁ and <U+001E>、.",
+          "fr": "Attribuer des compétences à <U+001E>⼁ et <U+001E>、."
+        },
+        {
+          "id": 10,
+          "en": "Attacks that take opponents' bravery.",
+          "fr": "Attaques volant la Bravoure de l'ennemi."
+        },
+        {
+          "id": 11,
+          "en": "While on the ground, press <U+001E>⼁ with <U+001E>ሁ neutral.",
+          "fr": "Au sol, appuyez sur <U+001E>⼁ avec <U+001E>ሁ au neutre."
+        },
+        {
+          "id": 14,
+          "en": "While in midair, press <U+001E>⼁ with <U+001E>ሁ neutral.",
+          "fr": "Dans les airs, appuyez sur <U+001E>⼁ avec <U+001E>ሁ au neutre."
+        },
+        {
+          "id": 17,
+          "en": "Moves that combo after other attacks.",
+          "fr": "Attaques enchaînables après d'autres coups."
+        },
+        {
+          "id": 18,
+          "en": "Attacks that damage opponents' HP.",
+          "fr": "Attaques infligeant des dégâts aux PV ennemis."
+        },
+        {
+          "id": 19,
+          "en": "While on the ground, press <U+001E>、 with <U+001E>ሁ neutral.",
+          "fr": "Au sol, appuyez sur <U+001E>、 avec <U+001E>ሁ au neutre."
+        },
+        {
+          "id": 22,
+          "en": "While in midair, press <U+001E>、 with <U+001E>ሁ neutral.",
+          "fr": "Dans les airs, appuyez sur <U+001E>、 avec <U+001E>ሁ au neutre."
+        },
+        {
+          "id": 23,
+          "en": "While in midair, press <U+001E>、 + <U+001E>ሁ towards foe.",
+          "fr": "Dans les airs, appuyez sur <U+001E>、 + <U+001E>ሁ vers l'ennemi."
+        },
+        {
+          "id": 24,
+          "en": "While in midair, press <U+001E>、 + <U+001E>ሁ away from foe.",
+          "fr": "Dans les airs, appuyez sur <U+001E>、 + <U+001E>ሁ à l'opposé."
+        },
+        {
+          "id": 25,
+          "en": "Enable various non-attack abilities.",
+          "fr": "Activer diverses compétences hors attaque."
+        },
+        {
+          "id": 26,
+          "en": "Abilities triggered by button presses.",
+          "fr": "Compétences déclenchées par une touche."
+        },
+        {
+          "id": 27,
+          "en": "Passive abilities that are always active.",
+          "fr": "Compétences passives toujours actives."
+        },
+        {
+          "id": 28,
+          "en": "Abilities triggered in certain circumstances.",
+          "fr": "Compétences déclenchées sous certaines conditions."
+        },
+        {
+          "id": 29,
+          "en": "Select an ability to enable.",
+          "fr": "Choisissez une compétence à activer."
+        },
+        {
+          "id": 30,
+          "en": "Return all abilities to the game defaults.",
+          "fr": "Rétablir toutes les compétences par défaut."
+        },
+        {
+          "id": 31,
+          "en": "Disable all currently set abilities.",
+          "fr": "Désactiver toutes les compétences actives."
+        },
+        {
+          "id": 32,
+          "en": "View all known abilities.",
+          "fr": "Afficher toutes les compétences apprises."
+        },
+        {
+          "id": 33,
+          "en": "Sort abilities by type.",
+          "fr": "Trier les compétences par type."
+        },
+        {
+          "id": 34,
+          "en": "Sort by AP (descending).",
+          "fr": "Trier par PC (décroissant)."
+        },
+        {
+          "id": 35,
+          "en": "Sort by AP (ascending).",
+          "fr": "Trier par PC (croissant)."
+        },
+        {
+          "id": 36,
+          "en": "Sort the enabled abilities at the top.",
+          "fr": "Afficher les compétences actives en haut."
+        },
+        {
+          "id": 37,
+          "en": "Equip items.",
+          "fr": "Équiper des objets."
+        },
+        {
+          "id": 38,
+          "en": "Equip items that mainly raise attack.",
+          "fr": "Équiper des objets augmentant surtout l'attaque."
+        },
+        {
+          "id": 39,
+          "en": "Equip items that mainly raise defense.",
+          "fr": "Équiper des objets augmentant surtout la défense."
+        },
+        {
+          "id": 40,
+          "en": "Equip items that mainly raise bravery.",
+          "fr": "Équiper des objets augmentant surtout la Bravoure."
+        },
+        {
+          "id": 41,
+          "en": "Equip items that mainly increase HP.",
+          "fr": "Équiper des objets augmentant surtout les PV."
+        },
+        {
+          "id": 42,
+          "en": "Select an item to equip.",
+          "fr": "Choisissez un objet à équiper."
+        },
+        {
+          "id": 43,
+          "en": "Sort by equipment type.",
+          "fr": "Trier par type d'équipement."
+        },
+        {
+          "id": 44,
+          "en": "Sort by equipment level (descending).",
+          "fr": "Trier par niveau requis (décroissant)."
+        },
+        {
+          "id": 45,
+          "en": "Sort by equipment level (ascending).",
+          "fr": "Trier par niveau requis (croissant)."
+        },
+        {
+          "id": 46,
+          "en": "Sort by equipment stats (descending).",
+          "fr": "Trier par attributs (décroissant)."
+        },
+        {
+          "id": 47,
+          "en": "Sort by equipment stats (ascending).",
+          "fr": "Trier par attributs (croissant)."
+        },
+        {
+          "id": 48,
+          "en": "Remove currently equipped items.",
+          "fr": "Retirer l'équipement actuel."
+        },
+        {
+          "id": 49,
+          "en": "Select something to unequip.",
+          "fr": "Choisissez un objet à retirer."
+        },
+        {
+          "id": 50,
+          "en": "Remove all currently equipped items.",
+          "fr": "Retirer tout l'équipement actuel."
+        },
+        {
+          "id": 51,
+          "en": "Automatically equip the items with the highest stats.",
+          "fr": "Équiper automatiquement les meilleurs objets."
+        },
+        {
+          "id": 52,
+          "en": "Equip accessories.",
+          "fr": "Équiper des accessoires."
+        },
+        {
+          "id": 53,
+          "en": "Equip something to this slot.",
+          "fr": "Équiper un objet dans cet emplacement."
+        },
+        {
+          "id": 54,
+          "en": "Select an accessory to equip.",
+          "fr": "Choisissez un accessoire à équiper."
+        },
+        {
+          "id": 55,
+          "en": "Sort accessories by type.",
+          "fr": "Trier les accessoires par type."
+        },
+        {
+          "id": 56,
+          "en": "Sort accessories by rank (descending).",
+          "fr": "Trier les accessoires par rang (décroissant)."
+        },
+        {
+          "id": 57,
+          "en": "Sort accessories by rank (ascending).",
+          "fr": "Trier les accessoires par rang (croissant)."
+        },
+        {
+          "id": 58,
+          "en": "Sort basic accessories at the top.",
+          "fr": "Afficher les accessoires de base en haut."
+        },
+        {
+          "id": 59,
+          "en": "Sort booster accessories at the top.",
+          "fr": "Afficher les accessoires boost en haut."
+        },
+        {
+          "id": 60,
+          "en": "Sort special accessories at the top.",
+          "fr": "Afficher les accessoires spéciaux en haut."
+        },
+        {
+          "id": 61,
+          "en": "Sort trade accessories at the top.",
+          "fr": "Afficher les accessoires d'échange en haut."
+        },
+        {
+          "id": 62,
+          "en": "Remove currently equipped accessories.",
+          "fr": "Retirer les accessoires équipés."
+        },
+        {
+          "id": 63,
+          "en": "Select an accessory to remove.",
+          "fr": "Choisissez un accessoire à retirer."
+        },
+        {
+          "id": 64,
+          "en": "Remove all currently equipped accessories.",
+          "fr": "Retirer tous les accessoires équipés."
+        },
+        {
+          "id": 65,
+          "en": "Equip Summonstones.",
+          "fr": "Équiper des Chimérites."
+        },
+        {
+          "id": 66,
+          "en": "Select a Summonstone to equip.",
+          "fr": "Choisissez une Chimérite à équiper."
+        },
+        {
+          "id": 67,
+          "en": "Remove currently equipped Summonstones.",
+          "fr": "Retirer les Chimérites équipées."
+        },
+        {
+          "id": 68,
+          "en": "Set reserves to auto-equip while Summonstones charge.",
+          "fr": "Définir l'équipement auto pendant la recharge."
+        },
+        {
+          "id": 69,
+          "en": "Press <U+001E>老 to set the order.",
+          "fr": "Pressez <U+001E>老 pour définir l'ordre."
+        },
+        {
+          "id": 70,
+          "en": "Disable automatic Summonstone equipping.",
+          "fr": "Désactiver l'équipement auto des Chimérites."
+        },
+        {
+          "id": 71,
+          "en": "View the character's EX Burst moves.",
+          "fr": "Voir les Exploits EX du personnage."
+        },
+        {
+          "id": 72,
+          "en": "View special effects gained while in EX Mode.",
+          "fr": "Voir les effets spéciaux du Mode EX."
+        },
+        {
+          "id": 73,
+          "en": "View conditions to generate Battlegen prizes.",
+          "fr": "Voir les conditions de Génération d'objets."
+        },
+        {
+          "id": 74,
+          "en": "Sort by prize type.",
+          "fr": "Trier par type de récompense."
+        },
+        {
+          "id": 75,
+          "en": "Sort by target needed to generate prize.",
+          "fr": "Trier par cible requise."
+        },
+        {
+          "id": 76,
+          "en": "Sort by action needed to generate prize.",
+          "fr": "Trier par action requise."
+        },
+        {
+          "id": 77,
+          "en": "Sort by likelihood of prize generation.",
+          "fr": "Trier par probabilité d'obtention."
+        },
+        {
+          "id": 78,
+          "en": "View details of accomplishments.",
+          "fr": "Voir le détail des exploits."
+        },
+        {
+          "id": 79,
+          "en": "Sort by new items + by type.",
+          "fr": "Trier par nouveauté et par type."
+        },
+        {
+          "id": 80,
+          "en": "Sort by accomplishment number.",
+          "fr": "Trier par numéro d'exploit."
+        },
+        {
+          "id": 81,
+          "en": "Sort by progress.",
+          "fr": "Trier par progression."
+        },
+        {
+          "id": 82,
+          "en": "Sort by reward.",
+          "fr": "Trier par récompense."
+        },
+        {
+          "id": 83,
+          "en": "Sort by conditions.",
+          "fr": "Trier par condition."
+        },
+        {
+          "id": 84,
+          "en": "Purchase items.",
+          "fr": "Acheter des objets."
+        },
+        {
+          "id": 85,
+          "en": "Select an item to purchase.",
+          "fr": "Choisissez un objet à acheter."
+        },
+        {
+          "id": 86,
+          "en": "How many would you like?",
+          "fr": "Combien en voulez-vous ?"
+        },
+        {
+          "id": 87,
+          "en": "Sell items.",
+          "fr": "Vendre des objets."
+        },
+        {
+          "id": 88,
+          "en": "Select an item to sell.",
+          "fr": "Choisissez un objet à vendre."
+        },
+        {
+          "id": 89,
+          "en": "How many would you like to sell?",
+          "fr": "Combien voulez-vous en vendre ?"
+        },
+        {
+          "id": 90,
+          "en": "You cannot select this yet.",
+          "fr": "Sélection impossible pour le moment."
+        },
+        {
+          "id": 91,
+          "en": "You cannot view missions yet.",
+          "fr": "Consultation des missions impossible pour le moment."
+        },
+        {
+          "id": 92,
+          "en": "The shop is not open yet.",
+          "fr": "La boutique n'est pas encore ouverte."
+        },
+        {
+          "id": 93,
+          "en": "Select an assist character to summon in battle.",
+          "fr": "Choisissez un personnage de soutien à invoquer."
+        },
+        {
+          "id": 94,
+          "en": "Change a character's level.",
+          "fr": "Modifier le niveau d'un personnage."
+        },
+        {
+          "id": 95,
+          "en": "View hints and tips related to battles.",
+          "fr": "Voir les astuces et conseils de combat."
+        },
+        {
+          "id": 96,
+          "en": "Configures Play Plan options.",
+          "fr": "Configure les options du Plan de jeu."
+        },
+        {
+          "id": 97,
+          "en": "Opens the Calendar/Mognet menu.",
+          "fr": "Ouvre le menu Calendrier / Mog-Poste."
+        },
+        {
+          "id": 98,
+          "en": "Sets an assist character.",
+          "fr": "Définit un personnage de soutien."
+        },
+        {
+          "id": 99,
+          "en": "Remove currently selected assist.",
+          "fr": "Retirer le soutien sélectionné."
+        },
+        {
+          "id": 100,
+          "en": "Select an assist character.",
+          "fr": "Choisissez un personnage de soutien."
+        },
+        {
+          "id": 102,
+          "en": "Change your level.",
+          "fr": "Modifier votre niveau."
+        },
+        {
+          "id": 103,
+          "en": "Select a character to customize.",
+          "fr": "Choisissez un personnage à personnaliser."
+        },
+        {
+          "id": 104,
+          "en": "Sort by disabled items.",
+          "fr": "Trier par objets désactivés."
+        },
+        {
+          "id": 105,
+          "en": "Sort by disabled accessories.",
+          "fr": "Trier par accessoires désactivés."
+        },
+        {
+          "id": 106,
+          "en": "Displays assist character information.",
+          "fr": "Affiche les infos du personnage de soutien."
+        },
+        {
+          "id": 107,
+          "en": "No assist character selected.",
+          "fr": "Aucun personnage de soutien sélectionné."
+        },
+        {
+          "id": 108,
+          "en": "Configure game options here.",
+          "fr": "Configurer les options du jeu."
+        },
+        {
+          "id": 109,
+          "en": "You cannot adjust level settings at this time.",
+          "fr": "Réglage du niveau impossible pour le moment."
+        },
+        {
+          "id": 111,
+          "en": "Press <U+001E>老 and <U+001E>ȁ to change ability button settings.",
+          "fr": "Pressez <U+001E>老 et <U+001E>ȁ pour modifier les touches."
+        },
+        {
+          "id": 118,
+          "en": "The chocobo will rest while you are in the Labyrinth.",
+          "fr": "Le chocobo se repose tant que vous êtes au Labyrinthe."
+        },
+        {
+          "id": 119,
+          "en": "Cannot receive bonuses or letters in the Labyrinth.",
+          "fr": "Bonus et courriers indisponibles dans le Labyrinthe."
+        },
+        {
+          "id": 120,
+          "en": "Adjusts battle system and balance settings.",
+          "fr": "Ajuste le système et l'équilibrage des combats."
+        },
+        {
+          "id": 121,
+          "en": "Disables selected items.",
+          "fr": "Désactive les objets sélectionnés."
+        },
+        {
+          "id": 122,
+          "en": "Disables selected accessories.",
+          "fr": "Désactive les accessoires sélectionnés."
+        },
+        {
+          "id": 123,
+          "en": "Disables selected Summonstones.",
+          "fr": "Désactive les Chimérites sélectionnées."
+        },
+        {
+          "id": 124,
+          "en": "Disables selected battle settings.",
+          "fr": "Désactive les réglages de combat sélectionnés."
+        },
+        {
+          "id": 125,
+          "en": "This is a confirmation screen.\nPreset rules cannot be altered.",
+          "fr": "Écran de confirmation.\nLes règles prédéfinies sont non modifiables."
+        },
+        {
+          "id": 126,
+          "en": "While on the ground, press <U+001E>⼁ + <U+001E>ሁ towards foe.",
+          "fr": "Au sol, appuyez sur <U+001E>⼁ + <U+001E>ሁ vers l'ennemi."
+        },
+        {
+          "id": 127,
+          "en": "While on the ground, press <U+001E>⼁ + <U+001E>ሁ away from foe.",
+          "fr": "Au sol, appuyez sur <U+001E>⼁ + <U+001E>ሁ à l'opposé."
+        },
+        {
+          "id": 128,
+          "en": "While in midair, press <U+001E>⼁ + <U+001E>ሁ towards foe.",
+          "fr": "Dans les airs, appuyez sur <U+001E>⼁ + <U+001E>ሁ vers l'ennemi."
+        },
+        {
+          "id": 129,
+          "en": "While in midair, press <U+001E>⼁ + <U+001E>ሁ away from foe.",
+          "fr": "Dans les airs, appuyez sur <U+001E>⼁ + <U+001E>ሁ à l'opposé."
+        },
+        {
+          "id": 130,
+          "en": "While on the ground, press <U+001E>、 + <U+001E>ሁ towards foe.",
+          "fr": "Au sol, appuyez sur <U+001E>、 + <U+001E>ሁ vers l'ennemi."
+        },
+        {
+          "id": 131,
+          "en": "While on the ground, press <U+001E>、 + <U+001E>ሁ away from foe.",
+          "fr": "Au sol, appuyez sur <U+001E>、 + <U+001E>ሁ à l'opposé."
+        }
+      ]
+    },
+    {
+      "sub_index": 2,
+      "count": 82,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Oversoul",
+          "fr": "Surâme"
+        },
+        {
+          "id": 1,
+          "en": "Fervid Blazer",
+          "fr": "Brûlure ardente"
+        },
+        {
+          "id": 2,
+          "en": "Ninjutsu",
+          "fr": "Ninjutsu"
+        },
+        {
+          "id": 3,
+          "en": "Spellbook",
+          "fr": "Grimoire"
+        },
+        {
+          "id": 4,
+          "en": "Face Shift",
+          "fr": "Changement de forme"
+        },
+        {
+          "id": 5,
+          "en": "Master Mime",
+          "fr": "Maître Mime"
+        },
+        {
+          "id": 6,
+          "en": "Riot Blade",
+          "fr": "Lame furieuse"
+        },
+        {
+          "id": 7,
+          "en": "Omnislash",
+          "fr": "Omnislash"
+        },
+        {
+          "id": 8,
+          "en": "Renzokuken",
+          "fr": "Renzokuken"
+        },
+        {
+          "id": 9,
+          "en": "Reverse Gaia",
+          "fr": "Gaïa inversé"
+        },
+        {
+          "id": 10,
+          "en": "Blitz Ace",
+          "fr": "As du blitz"
+        },
+        {
+          "id": 11,
+          "en": "Soul of Chaos",
+          "fr": "Âme du Chaos"
+        },
+        {
+          "id": 12,
+          "en": "Absolute Dominion",
+          "fr": "Domination absolue"
+        },
+        {
+          "id": 13,
+          "en": "Ultra Particle Beam",
+          "fr": "Rayon ultra-particulaire"
+        },
+        {
+          "id": 14,
+          "en": "Twin Moon",
+          "fr": "Lune jumelle"
+        },
+        {
+          "id": 15,
+          "en": "Power of the Void",
+          "fr": "Pouvoir du Néant"
+        },
+        {
+          "id": 16,
+          "en": "Light of Judgment",
+          "fr": "Lumière du jugement"
+        },
+        {
+          "id": 17,
+          "en": "Super Nova",
+          "fr": "Supernova"
+        },
+        {
+          "id": 18,
+          "en": "Time Compression",
+          "fr": "Compression temporelle"
+        },
+        {
+          "id": 19,
+          "en": "Final Requiem",
+          "fr": "Ultime Requiem"
+        },
+        {
+          "id": 20,
+          "en": "Blitz King",
+          "fr": "Roi du blitz"
+        },
+        {
+          "id": 21,
+          "en": "Play Rough",
+          "fr": "Jeu brutal"
+        },
+        {
+          "id": 22,
+          "en": "Quickening",
+          "fr": "Impulsion"
+        },
+        {
+          "id": 23,
+          "en": "Regen",
+          "fr": "Récup"
+        },
+        {
+          "id": 24,
+          "en": "Mirror Attack",
+          "fr": "Attaque miroir"
+        },
+        {
+          "id": 25,
+          "en": "Protect",
+          "fr": "Bouclier"
+        },
+        {
+          "id": 26,
+          "en": "Light's Blessing",
+          "fr": "Bénédiction de lumière"
+        },
+        {
+          "id": 27,
+          "en": "Blood Weapon",
+          "fr": "Lame sanglante"
+        },
+        {
+          "id": 28,
+          "en": "Dual Wield",
+          "fr": "Ambidextrie"
+        },
+        {
+          "id": 29,
+          "en": "Sage's Wisdom",
+          "fr": "Sagesse de l'érudit"
+        },
+        {
+          "id": 30,
+          "en": "Proteus",
+          "fr": "Protée"
+        },
+        {
+          "id": 31,
+          "en": "Inner Strength",
+          "fr": "Force intérieure"
+        },
+        {
+          "id": 32,
+          "en": "Goblin Punch",
+          "fr": "Coup de Gobelin"
+        },
+        {
+          "id": 33,
+          "en": "Glide",
+          "fr": "Planer"
+        },
+        {
+          "id": 34,
+          "en": "Chainspell",
+          "fr": "Sort double"
+        },
+        {
+          "id": 35,
+          "en": "Ultima Weapon <U+0011>P(CRUSH)<U+0011>d",
+          "fr": "Ultima Arma <U+0011>P(BRI)<U+0011>d"
+        },
+        {
+          "id": 36,
+          "en": "Ultima Weapon <U+0011>P(ATK)<U+0011>d",
+          "fr": "Ultima Arma <U+0011>P(ATQ)<U+0011>d"
+        },
+        {
+          "id": 37,
+          "en": "Lionheart <U+0011>P(RANGE)<U+0011>d",
+          "fr": "Lionheart <U+0011>P(POR)<U+0011>d"
+        },
+        {
+          "id": 38,
+          "en": "Lionheart <U+0011>P(HIT)<U+0011>d",
+          "fr": "Lionheart <U+0011>P(PRÉ)<U+0011>d"
+        },
+        {
+          "id": 39,
+          "en": "Aerial Jump",
+          "fr": "Saut aérien"
+        },
+        {
+          "id": 40,
+          "en": "Dodge Jump",
+          "fr": "Saut esquive"
+        },
+        {
+          "id": 41,
+          "en": "Mirror Dash",
+          "fr": "Ruée miroir"
+        },
+        {
+          "id": 42,
+          "en": "Caladbolg <U+0011>P(ATK)<U+0011>d",
+          "fr": "Caladbolg <U+0011>P(ATQ)<U+0011>d"
+        },
+        {
+          "id": 43,
+          "en": "Caladbolg <U+0011>P(DODGE)<U+0011>d",
+          "fr": "Caladbolg <U+0011>P(ESQ)<U+0011>d"
+        },
+        {
+          "id": 44,
+          "en": "Indomitable Resolve",
+          "fr": "Volonté indomptable"
+        },
+        {
+          "id": 45,
+          "en": "Blood Magic",
+          "fr": "Magie sanglante"
+        },
+        {
+          "id": 46,
+          "en": "Null Particle Beam",
+          "fr": "Rayon nul-particulaire"
+        },
+        {
+          "id": 47,
+          "en": "Black Fang",
+          "fr": "Croc noir"
+        },
+        {
+          "id": 48,
+          "en": "Speed Guard",
+          "fr": "Garde éclair"
+        },
+        {
+          "id": 49,
+          "en": "Glide",
+          "fr": "Planer"
+        },
+        {
+          "id": 50,
+          "en": "Exhilarating Magic",
+          "fr": "Magie exaltante"
+        },
+        {
+          "id": 51,
+          "en": "Glide",
+          "fr": "Planer"
+        },
+        {
+          "id": 52,
+          "en": "Heartless Angel",
+          "fr": "Ange sans cœur"
+        },
+        {
+          "id": 53,
+          "en": "Time Crush",
+          "fr": "Écrasement temporel"
+        },
+        {
+          "id": 54,
+          "en": "Hyper Glide",
+          "fr": "Hyper-vol"
+        },
+        {
+          "id": 55,
+          "en": "Auto Magic",
+          "fr": "Magie auto"
+        },
+        {
+          "id": 56,
+          "en": "Full Combo",
+          "fr": "Combo intégral"
+        },
+        {
+          "id": 57,
+          "en": "Manafont",
+          "fr": "Source de mana"
+        },
+        {
+          "id": 58,
+          "en": "Stray's Tenacity",
+          "fr": "Ténacité du vagabond"
+        },
+        {
+          "id": 59,
+          "en": "Gestalt Drive",
+          "fr": "Mode Symbiose"
+        },
+        {
+          "id": 60,
+          "en": "Quickening",
+          "fr": "Impulsion"
+        },
+        {
+          "id": 61,
+          "en": "Desperado",
+          "fr": "Desperado"
+        },
+        {
+          "id": 62,
+          "en": "To the Farplane",
+          "fr": "Vers l'Au-delà"
+        },
+        {
+          "id": 63,
+          "en": "Dragoon's Pride",
+          "fr": "Fierté de chevalier dragon"
+        },
+        {
+          "id": 64,
+          "en": "Final Heaven",
+          "fr": "Paradis ultime"
+        },
+        {
+          "id": 65,
+          "en": "The Five Lights",
+          "fr": "Les Cinq Lumières"
+        },
+        {
+          "id": 66,
+          "en": "The Greatest Sword",
+          "fr": "L'Épée suprême"
+        },
+        {
+          "id": 67,
+          "en": "Regnum Dei",
+          "fr": "Regnum Dei"
+        },
+        {
+          "id": 68,
+          "en": "Critical Boost",
+          "fr": "Bonus critique"
+        },
+        {
+          "id": 69,
+          "en": "Omega Weapon",
+          "fr": "Oméga Arma"
+        },
+        {
+          "id": 70,
+          "en": "Grav-con Unit",
+          "fr": "Unité grav-con"
+        },
+        {
+          "id": 71,
+          "en": "Free Switch",
+          "fr": "Changement libre"
+        },
+        {
+          "id": 72,
+          "en": "Zodiak",
+          "fr": "Zodiak"
+        },
+        {
+          "id": 73,
+          "en": "A Faerie's Miracle",
+          "fr": "Miracle féerique"
+        },
+        {
+          "id": 74,
+          "en": "Double Summons",
+          "fr": "Double invocation"
+        },
+        {
+          "id": 75,
+          "en": "Lancet",
+          "fr": "Dracochoc"
+        },
+        {
+          "id": 76,
+          "en": "Premium Heart",
+          "fr": "Cœur suprême"
+        },
+        {
+          "id": 77,
+          "en": "Hundred Fists",
+          "fr": "Cent poings"
+        },
+        {
+          "id": 78,
+          "en": "Octo-Break",
+          "fr": "Octo-choc"
+        },
+        {
+          "id": 79,
+          "en": "Divine Might",
+          "fr": "Puissance divine"
+        },
+        {
+          "id": 80,
+          "en": "Brutal",
+          "fr": "Brutal"
+        },
+        {
+          "id": 81,
+          "en": "Jamming",
+          "fr": "Brouillage"
+        }
+      ]
+    },
+    {
+      "sub_index": 3,
+      "count": 82,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Sharp, repeated strikes like\nflashes of light.\n<U+001E>⠁<U+001E>⤁<U+001E>⨁<U+001E>⬁\nEach directional button\ncorresponds to one attack.",
+          "fr": "Coups vifs et répétés tels des\néclairs de lumière.\n<U+001E>⠁<U+001E>⤁<U+001E>⨁<U+001E>⬁\nChaque touche directionnelle\ncorrespond à une attaque."
+        },
+        {
+          "id": 1,
+          "en": "A chain of attacks releasing the\npower of his weapons. Damage\ndealt adds to his own HP.\nEnter the commands that\ndisplay before the attack.",
+          "fr": "Enchaînement libérant le pouvoir\nde ses armes. Les dégâts infligés\ns'ajoutent à ses propres PV.\nEntrez les commandes affichées\navant l'attaque."
+        },
+        {
+          "id": 2,
+          "en": "Throw the ninja's strongest\nweapon―the shuriken.\nFind and select \"Shuriken\"\nfrom the menu that displays.",
+          "fr": "Lance l'arme ultime du ninja :\nle shuriken.\nCherchez et sélectionnez\n« Shuriken » dans le menu."
+        },
+        {
+          "id": 3,
+          "en": "Cast the sage's strongest\nspell―Holy.\nFind and select \"Holy\"\nfrom the menu that displays.",
+          "fr": "Lance le sort suprême du sage :\nMiracle.\nCherchez et sélectionnez\n« Miracle » dans le menu."
+        },
+        {
+          "id": 4,
+          "en": "A chain of attacks combining\nthe power of light and darkness.\nEnter the commands that\nappear on both sides of the\nscreen at the same time.",
+          "fr": "Enchaînement unissant les forces\nde la lumière et des ténèbres.\nEntrez simultanément les touches\naffichées des deux côtés."
+        },
+        {
+          "id": 5,
+          "en": "Adds the strength of his allies\nto his own job abilities for a\nseries of masterful blows.\n<U+001E>⠁<U+001E>⤁<U+001E>⨁<U+001E>⬁―each directional\nbutton corresponds to 1 hit.",
+          "fr": "Allie la force de ses alliés à\nses compétences de jobs pour une\nsérie de coups magistrale.\n<U+001E>⠁<U+001E>⤁<U+001E>⨁<U+001E>⬁ — chaque direction\ncorrespond à 1 coup."
+        },
+        {
+          "id": 6,
+          "en": "Power is focused in both hands\nand fired as countless blades.\nRepeatedly press <U+001E>⨁ and <U+001E>⼁\nto raise the gauges on the left\nand right.",
+          "fr": "Concentre son énergie dans ses\nmains et tire une pluie de lames.\nMartelez <U+001E>⨁ et <U+001E>⼁ pour remplir\nles jauges de gauche et droite."
+        },
+        {
+          "id": 7,
+          "en": "An attack slicing the opponent\nover and over.\nRepeatedly press <U+001E>⼁ to raise the\ngauge.",
+          "fr": "Lacère l'ennemi d'une pluie\nde coups d'épée.\nMartelez <U+001E>⼁ pour remplir la\njauge."
+        },
+        {
+          "id": 8,
+          "en": "A flurry of attacks ending in one\nshattering blow.\nWatch your timing and press <U+001E>ⴁ\nwhen the cursor is in the frame.",
+          "fr": "Rafale d'attaques conclue par\nun coup dévastateur.\nPressez <U+001E>ⴁ au bon moment\nquand le curseur est dans le cadre."
+        },
+        {
+          "id": 9,
+          "en": "A chain of attacks that grows\nfaster with each blow.\nRepeatedly press <U+001E>⼁ to increase\nthe number of hits.",
+          "fr": "Enchaînement d'attaques de plus\nen plus rapide à chaque coup.\nMartelez <U+001E>⼁ pour augmenter le\nnombre de coups."
+        },
+        {
+          "id": 10,
+          "en": "A flurry of attacks leading to a\nmagnificent shot.\nWatch your timing and press <U+001E>⼁\nwhen the cursor hits the center.",
+          "fr": "Rafale d'attaques menant à un\ntir spectaculaire.\nPressez <U+001E>⼁ au bon moment\nquand le curseur atteint le centre."
+        },
+        {
+          "id": 11,
+          "en": "An attack terrible enough to\nshake the heavens.\nRepeatedly press <U+001E>⼁ to add\nstrength to the attack.",
+          "fr": "Assaut titanesque capable de\nfaire trembler les cieux.\nMartelez <U+001E>⼁ pour renforcer\nl'attaque."
+        },
+        {
+          "id": 12,
+          "en": "An attack that takes over\nthe opponent's mind.\nAbsorbs HP damage dealt.\nEnter the commands that\ndisplay on the screen.",
+          "fr": "Attaque prenant le contrôle de\nl'esprit adverse.\nAbsorbe les dégâts PV infligés.\nEntrez les commandes affichées."
+        },
+        {
+          "id": 13,
+          "en": "A particle beam that leaves only\ndust in its wake.\nFill the gauge by pressing <U+001E>⼁.\nRelease when it reaches 120%.",
+          "fr": "Faisceau de particules réduisant\ntout en poussière.\nRemplissez la jauge avec <U+001E>⼁ et\nrelâchez à 120 %."
+        },
+        {
+          "id": 14,
+          "en": "Casts a powerful spell along\nwith a Shadow Dragon.\nEnter the commands that\nappear on both sides of the\nscreen at the same time.",
+          "fr": "Lance un puissant sort aux côtés\nd'un Dragon des ombres.\nEntrez simultanément les touches\naffichées des deux côtés."
+        },
+        {
+          "id": 15,
+          "en": "At his command, all is absorbed\nby the darkness and returned to\nthe Void.\nPress <U+001E>⼁ to deplete the gauge.\nRelease when it reaches 0.",
+          "fr": "Sur son ordre, tout est aspiré\npar les ténèbres vers le Néant.\nPressez <U+001E>⼁ pour vider la\njauge et relâchez à 0."
+        },
+        {
+          "id": 16,
+          "en": "A light comes from the heavens,\ncleansing all in its wake.\nMemorize the commands that\ndisplay then enter them in order.",
+          "fr": "Une lumière céleste s'abat pour\ntout purifier sur son passage.\nMémorisez les commandes affichées\net entrez-les dans l'ordre."
+        },
+        {
+          "id": 17,
+          "en": "A blast of such despair that it\ncan send destruction even into\nother dimensions.\nRepeatedly press <U+001E>⼁\nto raise the gauge.",
+          "fr": "Explosion de désespoir capable\nde détruire d'autres dimensions.\nMartelez <U+001E>⼁ pour remplir la\njauge."
+        },
+        {
+          "id": 18,
+          "en": "A flurry of attacks ending in one\ncrushing blow.\nWatch your timing and press <U+001E>⼁\nwhen the cursor is in the frame.",
+          "fr": "Rafale d'attaques conclue par\nun coup écrasant.\nPressez <U+001E>⼁ au bon moment\nquand le curseur est dans le cadre."
+        },
+        {
+          "id": 19,
+          "en": "A chain of attacks that grows\nstronger with each blow.\nRepeatedly press <U+001E>⼁ to increase\nthe strength of each hit.",
+          "fr": "Enchaînement d'attaques de plus\nen plus puissant à chaque coup.\nMartelez <U+001E>⼁ pour renforcer\nchaque impact."
+        },
+        {
+          "id": 20,
+          "en": "A flurry of attacks leading to a\nsplendidly impressive shot.\nWatch your timing and press <U+001E>⼁\nwhen the cursor hits the center.",
+          "fr": "Rafale d'attaques menant à un\ntir d'une puissance grandiose.\nPressez <U+001E>⼁ au bon moment\nquand le curseur atteint le centre."
+        },
+        {
+          "id": 21,
+          "en": "A flurry of attacks leading to a\nblast of terribly strong magic.\nSelect spells from the menu.\nFire-Water-Thunder-Earth-Wind-\nIce order deals maximal damage.",
+          "fr": "Rafale d'attaques suivie d'un\ncataclysme magique.\nChoisissez les sorts dans l'ordre\nFeu-Eau-Foudre-Terre-Vent-Glace\npour un maximum de dégâts."
+        },
+        {
+          "id": 22,
+          "en": "Blows embodying wrath itself.\nShuffle options with <U+001E>ⴁ.\nPress <U+001E>老 to select moves to\nuse.",
+          "fr": "Coups incarnant la colère pure.\nFaites défiler avec <U+001E>ⴁ.\nPressez <U+001E>老 pour choisir\nles techniques à utiliser."
+        },
+        {
+          "id": 23,
+          "en": "[Always active while in EX Mode]\nVigor and stamina recover\nlittle by little, restoring HP.",
+          "fr": "[Toujours actif en Mode EX]\nLa vigueur et l'endurance se\nrégénèrent, restaurant les PV."
+        },
+        {
+          "id": 24,
+          "en": "[Active while attacking]\nA wall of light appears while\nattacking, repelling weak\nmagical attacks.",
+          "fr": "[Actif pendant une attaque]\nUn mur de lumière repousse les\nattaques magiques faibles."
+        },
+        {
+          "id": 25,
+          "en": "[Always active while in EX Mode]\nAn aura of light covers the body,\nraising defense.",
+          "fr": "[Toujours actif en Mode EX]\nUne aura lumineuse enveloppe le\ncorps et augmente la défense."
+        },
+        {
+          "id": 26,
+          "en": "[Activates when combo hits]\nSwords of light appear,\ndealing additional damage.",
+          "fr": "[S'active lorsqu'un combo touche]\nDes épées de lumière surgissent\net infligent des dégâts bonus."
+        },
+        {
+          "id": 27,
+          "en": "[Activates when HP attack hits]\nAbsorbs HP equivalent to\ndamage dealt.",
+          "fr": "[S'active lors d'une attaque PV]\nAbsorbe des PV équivalents aux\ndégâts infligés."
+        },
+        {
+          "id": 28,
+          "en": "[Job changes to Ninja when\nperforming a physical attack]\nAttacks move faster than the\neye can see to snatch a greater\namount of bravery.",
+          "fr": "[Passe en Ninja lors d'une\nattaque physique]\nFrappe plus vite que l'éclair\npour dérober plus de Bravoure."
+        },
+        {
+          "id": 29,
+          "en": "[Job changes to Sage when\nperforming a magic attack]\nReleases sealed mystic power,\nmaking spells stronger.",
+          "fr": "[Passe en Sage lors d'une\nattaque magique]\nLibère un pouvoir mystique qui\nrenforce les sorts."
+        },
+        {
+          "id": 30,
+          "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nBridles light and darkness to\ninstantly change jobs without\nattacking.",
+          "fr": "[<U+0010>Ł<U+FF41>Activer avec <U+001E>ⴁ+<U+001E>、<U+001B>]\nMaîtrise lumière et ténèbres\npour changer de job sans attaquer."
+        },
+        {
+          "id": 31,
+          "en": "[Always active while in EX Mode]\nEach attack is 1.5 times as\npowerful.",
+          "fr": "[Toujours actif en Mode EX]\nChaque attaque est 1,5 fois plus\npuissante."
+        },
+        {
+          "id": 32,
+          "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nAttack bravery, then perform an\nHP attack. If you are the same\nlevel as the foe, your power\nmassively increases.",
+          "fr": "[<U+0010>Ł<U+FF41>Activer avec <U+001E>ⴁ+<U+001E>、<U+001B>]\nAttaque de Bravoure suivie d'une\nattaque PV. Puissance décuplée\nà niveau égal avec l'ennemi."
+        },
+        {
+          "id": 33,
+          "en": "[<U+0010>Ł<U+FF41>Activate by holding <U+001E>㄁ in midair<U+001B>]\nUses the esper power hidden\nwithin to move freely through\nthe air.",
+          "fr": "[<U+0010>Ł<U+FF41>Maintenir <U+001E>㄁ dans les airs<U+001B>]\nUtilise son pouvoir d'Esper pour\nse déplacer librement en vol."
+        },
+        {
+          "id": 34,
+          "en": "[<U+0010>Ł<U+FF41>Cast, then press <U+001E>⼁ or <U+001E>、\nto activate<U+001B>]\nEmbraces the spirit of a magus\nto raise magical power and cast\nthe same spell again.",
+          "fr": "[<U+0010>Ł<U+FF41>Lancer un sort, puis <U+001E>⼁ ou <U+001E>、<U+001B>]\nInvoque l'esprit d'un archimage\npour relancer le même sort avec\nune puissance accrue."
+        },
+        {
+          "id": 35,
+          "en": "[Always active while in EX Mode]\nEach attack becomes even\nheavier, crushing all attempts at\nblocking.",
+          "fr": "[Toujours actif en Mode EX]\nChaque coup devient plus lourd et\nbrise toute tentative de garde."
+        },
+        {
+          "id": 36,
+          "en": "[Always active while in EX Mode]\nThe higher the user's HP,\nthe sharper the weapon's blade.",
+          "fr": "[Toujours actif en Mode EX]\nPlus les PV sont élevés, plus\nla lame est acérée."
+        },
+        {
+          "id": 37,
+          "en": "[Always active while in EX Mode]\nTransfers the heart of a lion to\nthe weapon, increasing its range.",
+          "fr": "[Toujours actif en Mode EX]\nInsuffle le cœur d'un lion dans\nl'arme et accroît sa portée."
+        },
+        {
+          "id": 38,
+          "en": "[Always active while in EX Mode]\nPushes the weapon's specs to\nthe limit, increasing the force\nof each blast.",
+          "fr": "[Toujours actif en Mode EX]\nPousse l'arme à ses limites et\nrenforce chaque tir."
+        },
+        {
+          "id": 39,
+          "en": "[Always active while in EX Mode]\nDormant potential is unlocked,\nenabling nimble leaps to be\nperformed while in midair.",
+          "fr": "[Toujours actif en Mode EX]\nLibère un potentiel latent pour\neffectuer des bonds aériens."
+        },
+        {
+          "id": 40,
+          "en": "[Always active while in EX Mode]\nGrants invincibility for the period\nbetween touching the ground\nand leaping into the air.",
+          "fr": "[Toujours actif en Mode EX]\nRend invincible entre le contact\nau sol et le saut suivant."
+        },
+        {
+          "id": 41,
+          "en": "[Active while running]\nTop running speed increases,\ndeflecting weak magical attacks.",
+          "fr": "[Actif en courant]\nAugmente la vitesse de pointe et\ndévie les magies faibles."
+        },
+        {
+          "id": 42,
+          "en": "[Always active while in EX Mode]\nThe higher the user's HP,\nthe sharper the weapon's blade.",
+          "fr": "[Toujours actif en Mode EX]\nPlus les PV sont élevés, plus\nla lame est acérée."
+        },
+        {
+          "id": 43,
+          "en": "[Always active while in EX Mode]\nThe period of invincibility\nbetween dodging and attacking\nincreases.",
+          "fr": "[Toujours actif en Mode EX]\nProlonge l'invincibilité entre\nune esquive et une attaque."
+        },
+        {
+          "id": 44,
+          "en": "[Active while attacking]\nEven while taking damage,\nattacks can be performed\nwithout flinching.",
+          "fr": "[Actif pendant une attaque]\nPermet d'attaquer sans broncher\nmême en subissant des dégâts."
+        },
+        {
+          "id": 45,
+          "en": "[Activates when HP attack hits]\nAbsorbs HP equivalent to\ndamage dealt.",
+          "fr": "[S'active lors d'une attaque PV]\nAbsorbe des PV équivalents aux\ndégâts infligés."
+        },
+        {
+          "id": 46,
+          "en": "[Always active while in EX Mode]\nThe recovery time after all\nattacks can be cancelled by\nperforming an HP attack.",
+          "fr": "[Toujours actif en Mode EX]\nAnnule la récupération de toute\nattaque par une attaque PV."
+        },
+        {
+          "id": 47,
+          "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nBreaks opponent in one hit.\nCan only gain stage bravery.",
+          "fr": "[<U+0010>Ł<U+FF41>Activer avec <U+001E>ⴁ+<U+001E>、<U+001B>]\nInflige un Choc Bravoure en un\ncoup. Seule la Bravoure de\nl'arène peut être gagnée."
+        },
+        {
+          "id": 48,
+          "en": "[Always active while in EX Mode]\nTime necessary to block an\nattack decreases.\nCounterattack chance increases.",
+          "fr": "[Toujours actif en Mode EX]\nRéduit le temps de garde et\naugmente les chances de contre."
+        },
+        {
+          "id": 49,
+          "en": "[<U+0010>Ł<U+FF41>Activate by holding <U+001E>㄁ in midair<U+001B>]\nIncreases the magus power\nwithin to move freely through\nthe air.",
+          "fr": "[<U+0010>Ł<U+FF41>Maintenir <U+001E>㄁ dans les airs<U+001B>]\nAccroît son pouvoir magique pour\nse déplacer librement en vol."
+        },
+        {
+          "id": 50,
+          "en": "[Always active while in EX Mode]\nAll spells become more chaotic―\nmultiple projectiles, magic\nrebounds, and other\nunpredictable effects.",
+          "fr": "[Toujours actif en Mode EX]\nRend tous les sorts chaotiques :\nprojectiles multiples, rebonds\net effets imprévisibles."
+        },
+        {
+          "id": 51,
+          "en": "[<U+0010>Ł<U+FF41>Activate by holding <U+001E>㄁ in midair<U+001B>]\nDraws spiritual energy within\nto move freely through the air.",
+          "fr": "[<U+0010>Ł<U+FF41>Maintenir <U+001E>㄁ dans les airs<U+001B>]\nPuise dans son énergie vitale\npour voler librement dans les airs."
+        },
+        {
+          "id": 52,
+          "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nBravery cannot be gained,\nbut opponent's bravery falls to 1.",
+          "fr": "[<U+0010>Ł<U+FF41>Activer avec <U+001E>ⴁ+<U+001E>、<U+001B>]\nEmpêche de gagner de la Bravoure,\nmais réduit celle de l'ennemi à 1."
+        },
+        {
+          "id": 53,
+          "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nOpponent's movements are\ncompletely frozen for a set\ntime. However, this has a long\ncasting time.",
+          "fr": "[<U+0010>Ł<U+FF41>Activer avec <U+001E>ⴁ+<U+001E>、<U+001B>]\nFige totalement l'ennemi un\ncertain temps, mais demande une\nlongue incantation."
+        },
+        {
+          "id": 54,
+          "en": "[<U+0010>Ł<U+FF41>Activate by holding <U+001E>㄁ in midair<U+001B>]\nMaintains altitude longer than\nthe normal Glide.",
+          "fr": "[<U+0010>Ł<U+FF41>Maintenir <U+001E>㄁ dans les airs<U+001B>]\nMaintient l'altitude plus\nlongtemps qu'un vol normal."
+        },
+        {
+          "id": 55,
+          "en": "[Always active while in EX Mode]\nCasts Holy and Flare while\njumping, falling, touching down,\nor gliding.",
+          "fr": "[Toujours actif en Mode EX]\nLance Miracle et Brasier en\nsautant, tombant ou planant."
+        },
+        {
+          "id": 56,
+          "en": "[Always active while in EX Mode]\nEven if the first hit misses the\nopponent, combos can be\ncompleted.",
+          "fr": "[Toujours actif en Mode EX]\nPermet de poursuivre un combo\nmême si le premier coup rate."
+        },
+        {
+          "id": 57,
+          "en": "[Always active while in EX Mode]\nBravery is instantly replenished\nafter landing a successful HP\nattack.",
+          "fr": "[Toujours actif en Mode EX]\nRestaure aussitôt la Bravoure\naprès une attaque PV réussie."
+        },
+        {
+          "id": 58,
+          "en": "[Always active while in EX Mode]\nBoosts stats and abilities, and\ngreatly strengthens attacks.",
+          "fr": "[Toujours actif en Mode EX]\nAugmente les caractéristiques et\nrenforce grandement les attaques."
+        },
+        {
+          "id": 59,
+          "en": "A chain of attacks imbued with\nthe powers of Odin. Enter the\ncommands as shown on the\nscreen to initiate an attack.",
+          "fr": "Enchaînement imprégné de la\nforce d'Odin. Entrez les touches\naffichées pour lancer l'assaut."
+        },
+        {
+          "id": 60,
+          "en": "A powerful attack infused with\nMist. Shuffle options with <U+001E>ⴁ.\nPress <U+001E>老 to select moves to\nuse.",
+          "fr": "Puissante attaque gorgée de\nBrume. Faites défiler avec <U+001E>ⴁ.\nPressez <U+001E>老 pour choisir\nles techniques à utiliser."
+        },
+        {
+          "id": 61,
+          "en": "A furious bombardment of\nbullets. Take aim and press\n<U+001E>ⴁ to shoot or hold down\nthe button for rapid-fire.",
+          "fr": "Déluge de balles furieux.\nVisez et pressez <U+001E>ⴁ pour tirer,\nou maintenez pour une rafale."
+        },
+        {
+          "id": 62,
+          "en": "Sends foe to another dimension\nafter attacking with the\nsummoned Aeon. Enter the\ncommands that appear to\nsummon another Aeon.",
+          "fr": "Projette l'ennemi dans une autre\ndimension avec une Chimère.\nEntrez les commandes affichées\npour en appeler une autre."
+        },
+        {
+          "id": 63,
+          "en": "The ultimate dragoon jump.\nRepeatedly press command\ndisplayed on the screen to\nraise the gauge. The command\nwill change twice at random.",
+          "fr": "Le saut ultime du chevalier\ndragon. Martelez la touche\naffichée pour remplir la jauge\n(elle change deux fois au hasard)."
+        },
+        {
+          "id": 64,
+          "en": "A flurry of attacks ending in one\nferocious tackle. Watch your\ntiming and stop the reels. The\nbetter the combo, the more\ndamage dealt.",
+          "fr": "Rafale de coups conclue par une\ncharge féroce. Stoppez les\nrouleaux au bon moment pour\nmaximiser les dégâts."
+        },
+        {
+          "id": 65,
+          "en": "Throws a glowing shard of\nMagicite at an opponent. Enter\nthe commands shown in\nclockwise fashion to increase\nthe number of blows dealt.",
+          "fr": "Projette un éclat de magilithe\nsur l'ennemi. Entrez les touches\ndans le sens horaire pour\nmultiplier les impacts."
+        },
+        {
+          "id": 66,
+          "en": "A flurry of attacks using the\ngreatest sword ever known.\nSelect Excalibur to deal great\ndamage. Select Excalipoor to...",
+          "fr": "Rafale de coups avec la plus\ngrande des épées. Choisissez\nExcalibur pour frapper fort, ou\nExcalipoor pour..."
+        },
+        {
+          "id": 67,
+          "en": "An insurmountable force drags\nfoes into a vortex of discord.\nPress <U+001E>ⴁ+<U+001E>、 to deal a\ndamaging HP attack. Damage\nincreases with greater bravery.",
+          "fr": "Une force irrésistible aspire\nl'ennemi dans un vortex.\nPressez <U+001E>ⴁ+<U+001E>、 pour une attaque\nPV proportionnelle à la Bravoure."
+        },
+        {
+          "id": 68,
+          "en": "[Always active while in EX Mode]\nIncreases chance of bravery\nattacks dealing critical hits.",
+          "fr": "[Toujours actif en Mode EX]\nAugmente les chances de coups\ncritiques des attaques Bravoure."
+        },
+        {
+          "id": 69,
+          "en": "[Activates with bravery attack]\nInstantly causes a Bravery\nBreak if an opponent is near\nBreak status.",
+          "fr": "[S'active sur attaque Bravoure]\nProvoque un Choc Bravoure sur un\nennemi proche de la rupture."
+        },
+        {
+          "id": 70,
+          "en": "[Always active while in EX Mode]\nThe Grav-con Unit activates to\nautomatically avoid Wall Rush\ndamage.",
+          "fr": "[Toujours actif en Mode EX]\nActive l'unité grav-con pour\néviter les dégâts de Projection."
+        },
+        {
+          "id": 71,
+          "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nRevert to unarmed attacks at\nany time.",
+          "fr": "[<U+0010>Ł<U+FF41>Activer avec <U+001E>ⴁ+<U+001E>、<U+001B>]\nRepasse à tout moment au combat\nà mains nues."
+        },
+        {
+          "id": 72,
+          "en": "[Always active while in EX Mode]\nBoosts stats and abilities, and\ngreatly strengthens attacks.",
+          "fr": "[Toujours actif en Mode EX]\nAugmente les caractéristiques et\nrenforce grandement les attaques."
+        },
+        {
+          "id": 73,
+          "en": "[Always active while in EX Mode]\nThe recovery time after bravery\nattacks can be cancelled by\nperforming any attack.",
+          "fr": "[Toujours actif en Mode EX]\nAnnule la récupération d'une\nattaque Bravoure par tout assaut."
+        },
+        {
+          "id": 74,
+          "en": "[Always active while in EX Mode]\nTwo Aeons are simultaneously\nsummoned with one BRV attack.",
+          "fr": "[Toujours actif en Mode EX]\nInvoque deux Chimères à la fois\nsur une seule attaque Bravoure."
+        },
+        {
+          "id": 75,
+          "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nDamage dealt absorbed as HP\nand immediately recovers\nspent BRV. Cancel action\nwith Air Dash.",
+          "fr": "[<U+0010>Ł<U+FF41>Activer avec <U+001E>ⴁ+<U+001E>、<U+001B>]\nAbsorbe les dégâts en PV et\nrestaure la BRV dépensée.\nAnnulable par Ruée aérienne."
+        },
+        {
+          "id": 76,
+          "en": "[Always active while in EX Mode]\nThe fuller the EX Gauge,\nthe more damage dealt.",
+          "fr": "[Toujours actif en Mode EX]\nPlus la jauge EX est remplie,\nplus les dégâts sont élevés."
+        },
+        {
+          "id": 77,
+          "en": "[Always active while in EX Mode]\nChains up to three weapon skills\nand increases movement speed.",
+          "fr": "[Toujours actif en Mode EX]\nEnchaîne jusqu'à trois techniques\nd'armes et accélère les mouvements."
+        },
+        {
+          "id": 78,
+          "en": "[Always active while in EX Mode]\nWields a weapon in each of his\neight arms. Which weapons he\nwields is unknown until\nentering EX Mode.",
+          "fr": "[Toujours actif en Mode EX]\nManie une arme dans chacun de\nses huit bras, tirées au sort à\nl'activation du Mode EX."
+        },
+        {
+          "id": 79,
+          "en": "[Always active while in EX Mode]\nAll movement speeds are greatly\nincreased.",
+          "fr": "[Toujours actif en Mode EX]\nAugmente fortement la vitesse de\ntous les déplacements."
+        },
+        {
+          "id": 80,
+          "en": "[Always active while in EX Mode]\nGreatly increases ATK and DEF\nstats.",
+          "fr": "[Toujours actif en Mode EX]\nAugmente fortement l'ATQ et la\nDÉF."
+        },
+        {
+          "id": 81,
+          "en": "[Activates after EX Break]\nPrevents opponent from gaining\nstage bravery.",
+          "fr": "[S'active après une Rupture EX]\nEmpêche l'ennemi de gagner la\nBravoure de l'arène."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "arc",
+  "hash": "85FCC76C",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "So you still persist. I thought\ndespair would have crushed you by now.",
+          "fr": "Ainsi, tu persévères. Je pensais que tu\naurais fini rongé par le désespoir."
+        },
+        {
+          "id": 1,
+          "en": "Brother, why do you do this?",
+          "fr": "Frère, pourquoi fais-tu cela ?"
+        },
+        {
+          "id": 2,
+          "en": "In this world ruled by chaos,\nI care only that my wish be fulfilled.",
+          "fr": "Dans ce monde où règne la confusion, une\nseule chose m'importe ; réaliser mon vœu."
+        },
+        {
+          "id": 3,
+          "en": "And what is your wish?",
+          "fr": "Et quel est ton vœu ?"
+        },
+        {
+          "id": 4,
+          "en": "The answer must be obtained by your own hands...",
+          "fr": "Ceux qui souhaitent savoir doivent aller..."
+        },
+        {
+          "id": 5,
+          "en": "if you seek it!",
+          "fr": "chercher la vérité par eux-mêmes."
+        },
+        {
+          "id": 6,
+          "en": "I understand.",
+          "fr": "Je comprends."
+        },
+        {
+          "id": 7,
+          "en": "The vow with my friends gives me strength!",
+          "fr": "Le serment que j'ai fait avec mes amis\nme donne de la force !"
+        }
+      ]
+    }
+  ]
+}

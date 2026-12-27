@@ -1,0 +1,51 @@
+{
+  "type": "arc",
+  "hash": "27C24766",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Come on! Let's play!",
+          "fr": "Allez ! On joue !"
+        },
+        {
+          "id": 1,
+          "en": "Dance! Dance!",
+          "fr": "Danse ! Danse !"
+        },
+        {
+          "id": 2,
+          "en": "Let the party begin!",
+          "fr": "Que la fête commence !"
+        },
+        {
+          "id": 3,
+          "en": "Was that it? I wanna play more!",
+          "fr": "C'est tout ? Je veux encore jouer !"
+        },
+        {
+          "id": 4,
+          "en": "I mustn't ruin everybody's hopes―",
+          "fr": "Je ne dois pas briser leurs espoirs..."
+        },
+        {
+          "id": 5,
+          "en": "Hopes aren't worth dirt!",
+          "fr": "L'espoir, ça ne vaut pas un clou !"
+        },
+        {
+          "id": 6,
+          "en": "I'm going to\ndestroy everything!",
+          "fr": "Je vais tout détruire !"
+        },
+        {
+          "id": 7,
+          "en": "I won't let you...get away with it!",
+          "fr": "Je ne vais pas te laisser t'en tirer\ncomme ça !"
+        }
+      ]
+    }
+  ]
+}

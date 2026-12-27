@@ -1,0 +1,19 @@
+{
+  "hash": "0xDA0C3313",
+  "type": "menu",
+  "subtable_count": 1,
+  "total_strings": 1,
+  "subtables": [
+    {
+      "sub_index": 21,
+      "count": 1,
+      "entries": [
+        {
+          "id": 1,
+          "en": "",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "type": "arc",
+  "hash": "23A6F647",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "This isn't over. Just you wait.",
+          "fr": "Ce n'est pas fini. Attends de voir."
+        },
+        {
+          "id": 1,
+          "en": "Once you see how your dreams are crushed,\nyou will be begging for my reign!",
+          "fr": "Une fois tes rêves détruits, tu supplieras\nmon impériale personne !"
+        },
+        {
+          "id": 2,
+          "en": "(Perhaps the battle has just begun.)",
+          "fr": "(Peut-être que le combat ne fait que)"
+        },
+        {
+          "id": 3,
+          "en": "(In that case, let us keep dreaming.)",
+          "fr": "(commencer. Alors, continuons à rêver.)"
+        },
+        {
+          "id": 4,
+          "en": "(A world full of wild roses―)",
+          "fr": "(Un monde rempli de roses...)"
+        },
+        {
+          "id": 5,
+          "en": "(Along with my friends, I'll make it come true.)",
+          "fr": "(Je vais réaliser ce rêve avec mes amis.)"
+        },
+        {
+          "id": 6,
+          "en": "It will come true. Someday!",
+          "fr": "Nous vivrons dans ce monde. Un jour !)"
+        }
+      ]
+    }
+  ]
+}

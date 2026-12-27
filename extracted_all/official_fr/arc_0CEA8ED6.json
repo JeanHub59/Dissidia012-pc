@@ -1,0 +1,416 @@
+{
+  "type": "arc",
+  "hash": "0CEA8ED6",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Where am I?",
+          "fr": "Où suis-je ?"
+        },
+        {
+          "id": 1,
+          "en": "Well, well, Bartz. We meet again.",
+          "fr": "Eh bien, Bartz ! Comme on se retrouve !"
+        },
+        {
+          "id": 2,
+          "en": "Who're you?",
+          "fr": "Qui es-tu ?"
+        },
+        {
+          "id": 3,
+          "en": "Something wrong? \nCan't believe your own eyes, is that it?",
+          "fr": "Quelque chose ne va pas ?\nTu n'en crois pas tes yeux, c'est ça ?"
+        },
+        {
+          "id": 4,
+          "en": "Okay... Weird.",
+          "fr": "O.K.\nC'est bizarre."
+        },
+        {
+          "id": 5,
+          "en": "I should not be surprised to find you speechless.",
+          "fr": "Je ne devrais pas être surpris de te trouver sans voix."
+        },
+        {
+          "id": 6,
+          "en": "The last time we met, I was banished to the Rift \nas you looked on slack-jawed.",
+          "fr": "La dernière fois qu'on s'est vus, j'ai été exilé\ndans le Rift, tandis que tu regardais bouche bée."
+        },
+        {
+          "id": 7,
+          "en": "Oh no. I have returned! My exile is at an end!",
+          "fr": "Oh, non. Je suis de retour ! Mon exil a pris fin !"
+        },
+        {
+          "id": 8,
+          "en": "Er...well, good for you!",
+          "fr": "Euh... ben, tant mieux pour toi !"
+        },
+        {
+          "id": 9,
+          "en": "No, this has not been an easy journey.",
+          "fr": "Non, ça n'a pas été facile."
+        },
+        {
+          "id": 10,
+          "en": "I have crossed blades with strange opponents \nmore times than I can count.",
+          "fr": "J'ai croisé le fer avec bien plus d'adversaires\nsinguliers que je ne peux compter."
+        },
+        {
+          "id": 11,
+          "en": "I almost surrendered myself to a life in the Rift, \nbut there was one who awaited my return to the living.",
+          "fr": "J'ai failli me résoudre à vivre dans le Rift, mais\nquelqu'un m'attendait parmi les vivants."
+        },
+        {
+          "id": 12,
+          "en": "That fragile thought sustained me \nas I drifted in darkness!",
+          "fr": "Cette pensée fragile me permit de tenir\nalors que je sombrais dans les ténèbres..."
+        },
+        {
+          "id": 13,
+          "en": "Many were the trials I faced, and the battles I fought.",
+          "fr": "Nombreux furent les épreuves et les\ncombats que je dus surmonter et mener."
+        },
+        {
+          "id": 14,
+          "en": "And now at the last I stand here before you!",
+          "fr": "Et enfin, me voilà devant toi !"
+        },
+        {
+          "id": 15,
+          "en": "There is no turning away from this, \nour fated duel.",
+          "fr": "Nous ne pouvons reculer. Il était écrit\nque nous devions nous affronter en duel."
+        },
+        {
+          "id": 16,
+          "en": "I'm not sure I followed all that rambling,\nbut I guess that means he...",
+          "fr": "Je ne suis pas sûr d'avoir tout suivi,\nmais j'ai cru saisir qu'il..."
+        },
+        {
+          "id": 17,
+          "en": "wants to fight me?",
+          "fr": "voulait m'affronter."
+        },
+        {
+          "id": 18,
+          "en": "Alright! Sounds like fun. \nChallenge accepted!",
+          "fr": "Très bien. Ça a l'air marrant.\nJe relève le défi !"
+        },
+        {
+          "id": 19,
+          "en": "I expected no less from my chosen rival. \nSteel yourself.",
+          "fr": "Je n'en attendais pas moins de mon rival.\nPrépare-toi !"
+        },
+        {
+          "id": 20,
+          "en": "For I am not the Gilgamesh you remember!",
+          "fr": "Car je ne suis plus le Gilgamesh que tu as connu !"
+        },
+        {
+          "id": 21,
+          "en": "It's one-on-one.",
+          "fr": "C'est parti. À un contre un."
+        },
+        {
+          "id": 22,
+          "en": "Let us finish this!",
+          "fr": "Finissons-en !"
+        },
+        {
+          "id": 23,
+          "en": "I see you, too, have been honing your skills.",
+          "fr": "Je vois que toi aussi tu as développé tes compétences."
+        },
+        {
+          "id": 24,
+          "en": "It matters not. \nNow you shall witness my true strength!",
+          "fr": "Peu importe.\nÀ présent, tu vas connaître ma véritable force !"
+        },
+        {
+          "id": 25,
+          "en": "Whoa, hey! \nI'm witnessing something! Look at yourself!",
+          "fr": "Ouah, eh !\nMa parole ! Regarde-toi !"
+        },
+        {
+          "id": 26,
+          "en": "Hm? \nYou think to distract me with a simple trick?",
+          "fr": "Hein ? Tu crois pouvoir détourner\nmon attention si facilement ?"
+        },
+        {
+          "id": 27,
+          "en": "My dear Bartz, you have much to―",
+          "fr": "Mon cher Bartz, tu as beaucoup à..."
+        },
+        {
+          "id": 28,
+          "en": "I'm dead serious! Take a look. \nYou're starting to fade out, or something.",
+          "fr": "Mais je suis sérieux ! Regarde !\nOn dirait que tu es en train de disparaître."
+        },
+        {
+          "id": 29,
+          "en": "F-Fade out!?",
+          "fr": "D-Disparaître ?!"
+        },
+        {
+          "id": 30,
+          "en": "Huh? What? No!",
+          "fr": "Hein ? Quoi ? Non !"
+        },
+        {
+          "id": 31,
+          "en": "No...not again!",
+          "fr": "Non... Pas à nouveau !"
+        },
+        {
+          "id": 32,
+          "en": "I'm not going back there!",
+          "fr": "Je ne veux pas y retourner !"
+        },
+        {
+          "id": 33,
+          "en": "Stop!",
+          "fr": "Stop !"
+        },
+        {
+          "id": 34,
+          "en": "Hey! Whoa!",
+          "fr": "Eh ! Ouah !"
+        },
+        {
+          "id": 35,
+          "en": "Bartz! I'll be back!",
+          "fr": "Bartz ! Je reviendrai !"
+        },
+        {
+          "id": 36,
+          "en": "Baaartz!",
+          "fr": "Baaartz !"
+        },
+        {
+          "id": 37,
+          "en": "Huh, he's gone. \nSomething about him...seems familiar.",
+          "fr": "Oh, il est parti.\nQuelque chose en lui... m'était familier."
+        },
+        {
+          "id": 38,
+          "en": "If he's gone back to that Rift place, \nthen I guess we'll meet again at some point.",
+          "fr": "S'il est reparti dans ce Rift, j'imagine\nque nous nous retrouverons un jour."
+        },
+        {
+          "id": 39,
+          "en": "Probably.",
+          "fr": "Probablement."
+        },
+        {
+          "id": 40,
+          "en": "Gilgamesh! I never thought\nI'd see you alive again!",
+          "fr": "Gilgamesh !\nJe n'aurais jamais cru te revoir vivant !"
+        },
+        {
+          "id": 41,
+          "en": "Wow. You're one tough cookie!",
+          "fr": "Ouah. Tu es dur à cuire !"
+        },
+        {
+          "id": 42,
+          "en": "No argument here. \nSingle combat, may the best man win!",
+          "fr": "Sans aucun doute.\nQue le meilleur gagne ce combat singulier !"
+        },
+        {
+          "id": 44,
+          "en": "I am invincible.",
+          "fr": "Je suis invincible."
+        },
+        {
+          "id": 45,
+          "en": "I hate to say it, but I can't deny the truth.",
+          "fr": "Ça me fait mal de l'admettre, mais c'est vrai."
+        },
+        {
+          "id": 46,
+          "en": "Take heart, Bartz. \nYou put up a good fight.",
+          "fr": "Ne fais pas la tête, Bartz !\nTu t'es bien battu."
+        },
+        {
+          "id": 48,
+          "en": "Yes.",
+          "fr": "Oui."
+        },
+        {
+          "id": 49,
+          "en": "When I finally face Bartz, \nmy lines are already written.",
+          "fr": "Quand j'affronterai enfin Bartz, je sais\ndéjà quelles seront mes répliques."
+        },
+        {
+          "id": 50,
+          "en": "Hm? Does the curtain rise so soon? \nI must stay out of sight.",
+          "fr": "Hum ? Le rideau se lève déjà ?\nJe dois rester hors de vue."
+        },
+        {
+          "id": 51,
+          "en": "He's here!\nOh, how I've waited for you, Bartz!",
+          "fr": "Il est là !\nOh, je t'ai tellement attendu, Bartz !"
+        },
+        {
+          "id": 52,
+          "en": "Act 1. The stage is set―\nlet us move straight to the emotion-filled reunion...",
+          "fr": "Acte 1. Le décor est en place.\nPassons directement à la séquence réunion-émotion..."
+        },
+        {
+          "id": 53,
+          "en": "I know that presence. It must be him!",
+          "fr": "Je connais cette présence. Ce doit être lui !"
+        },
+        {
+          "id": 54,
+          "en": "Long have I waited for this, Bart...z...",
+          "fr": "J'ai attendu ce moment si longtemps, Bart...z..."
+        },
+        {
+          "id": 55,
+          "en": "Who are you?",
+          "fr": "Qui es-tu ?"
+        },
+        {
+          "id": 56,
+          "en": "That's my line!",
+          "fr": "Mais c'est à moi de dire ça !"
+        },
+        {
+          "id": 57,
+          "en": "Never seen this guy before.",
+          "fr": "Je n'ai jamais vu ce type avant."
+        },
+        {
+          "id": 58,
+          "en": "Let's see, he's only got...two arms.",
+          "fr": "Voyons, il n'a que... deux bras."
+        },
+        {
+          "id": 59,
+          "en": "Nope, me either.",
+          "fr": "Moi non plus."
+        },
+        {
+          "id": 60,
+          "en": "Whaddaya mean \"only\"? Like, if I had extra limbs \nyou'd suddenly recognize me as somebody else?",
+          "fr": "Comment ça « que deux bras » ? Si j'avais des\nmembres en plus, on me reconnaîtrait plus aisément ?"
+        },
+        {
+          "id": 61,
+          "en": "Never mind. \nIt appears I have misjudged my exit point.",
+          "fr": "Laisse tomber.\nOn dirait que j'ai mal évalué ma sortie."
+        },
+        {
+          "id": 62,
+          "en": "Good day.",
+          "fr": "Bien le bonjour chez vous."
+        },
+        {
+          "id": 63,
+          "en": "What's up with that guy?",
+          "fr": "Qu'est-ce qu'il a, ce type ?"
+        },
+        {
+          "id": 64,
+          "en": "Hey! Sorry for the wait!",
+          "fr": "Eh ! Désolé pour l'attente !"
+        },
+        {
+          "id": 65,
+          "en": "Did I miss something?",
+          "fr": "J'ai manqué quelque chose ?"
+        },
+        {
+          "id": 66,
+          "en": "Hey, Bartz. There was a big, scary guy here. \nRed hood. You know him?",
+          "fr": "Eh, Bartz. Il y avait un grand type effrayant ici.\nAvec une cagoule et une cape rouges. Tu le connais ?"
+        },
+        {
+          "id": 67,
+          "en": "Doesn't ring a bell!",
+          "fr": "Ça ne me dit rien !"
+        },
+        {
+          "id": 68,
+          "en": "Then I guess that means no one knew him.",
+          "fr": "Bon alors, personne ne le connaît."
+        },
+        {
+          "id": 69,
+          "en": "C'mon, let's get a move on.",
+          "fr": "Allez, on bouge !"
+        },
+        {
+          "id": 70,
+          "en": "That guy is long gone.",
+          "fr": "Ce type est déjà loin."
+        },
+        {
+          "id": 71,
+          "en": "(I'm pretty sure he said \"Bartz.\"\n Or something like that.)",
+          "fr": "(Je suis quasiment sûr qu'il a dit\n« Bartz » ou un truc comme ça.)"
+        },
+        {
+          "id": 72,
+          "en": "Don't tell me you've forgotten my name, \nyou sniveling worm.",
+          "fr": "Ne me dis pas que tu as oublié mon nom,\nvermisseau pleurnichard !"
+        },
+        {
+          "id": 73,
+          "en": "But as you can see, it could not hold me...",
+          "fr": "Mais comme tu peux le constater, il n'a pu me retenir."
+        },
+        {
+          "id": 74,
+          "en": "I have dreamed of this moment!",
+          "fr": "J'ai rêvé de ce moment !"
+        },
+        {
+          "id": 75,
+          "en": "Some sinister effect of the Rift?",
+          "fr": "Un sinistre effet du Rift ?"
+        },
+        {
+          "id": 76,
+          "en": "Wait!",
+          "fr": "Attendez !"
+        },
+        {
+          "id": 77,
+          "en": "I beg you!",
+          "fr": "Pitié !"
+        },
+        {
+          "id": 79,
+          "en": "I promise you, I shall return!",
+          "fr": "Je te le promets, je reviendrai !"
+        },
+        {
+          "id": 80,
+          "en": "Gilgamesh. \nYou are the ultimate warrior.",
+          "fr": "Gilgamesh.\nTu es l'ultime guerrier."
+        },
+        {
+          "id": 81,
+          "en": "That is exactly how events will unfold.",
+          "fr": "C'est exactement ainsi que les évènements\nvont se dérouler."
+        },
+        {
+          "id": 82,
+          "en": "I almost worried myself sick\nthinking you would never show!",
+          "fr": "Je me disais que tu ne viendrais\njamais et j'en étais malade !"
+        },
+        {
+          "id": 83,
+          "en": "(Maybe I'm hearing things.)",
+          "fr": "(Peut-être que j'entends des voix.)"
+        }
+      ]
+    }
+  ]
+}

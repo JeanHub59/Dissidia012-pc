@@ -1,0 +1,51 @@
+{
+  "hash": "0x745B9ADB",
+  "subtables": [
+    {
+      "sub_index": 10,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Grand Summon!",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Powered Up!",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Hellfire",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Energy Ray",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Diamond Dust",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Mega Flare",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "To the Farplane",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Press the correct buttons at the right time!",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "hash": "0x15E8B8B8",
+  "subtables": [
+    {
+      "sub_index": 12,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Warring Triad",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Light of Judgment",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Forsaken",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Remember the commands!",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Hyperdrive",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Havoc Wing",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Trine",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Forsaken Null",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Havoc Wing",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Trine",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "Forsaken Null",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Power of Destruction!",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "Powered Up!",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

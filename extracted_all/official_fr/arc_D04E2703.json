@@ -1,0 +1,91 @@
+{
+  "type": "arc",
+  "hash": "D04E2703",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Then let's do this!",
+          "fr": "Bon, alors allons-y !"
+        },
+        {
+          "id": 1,
+          "en": "You're finished!",
+          "fr": "Tu as perdu d'avance !"
+        },
+        {
+          "id": 2,
+          "en": "Oh?",
+          "fr": "Ha oui ?"
+        },
+        {
+          "id": 3,
+          "en": "Just beginning!",
+          "fr": "Ça ne fait que commencer !"
+        },
+        {
+          "id": 4,
+          "en": "Then how's this?",
+          "fr": "Alors, que dis-tu de ça ?"
+        },
+        {
+          "id": 5,
+          "en": "Look what happens when I don't hold back.",
+          "fr": "Tu vois ce qui se passe si je ne me retiens pas."
+        },
+        {
+          "id": 6,
+          "en": "Well, now you know that nobody can beat me.",
+          "fr": "Au moins maintenant tu sais que personne ne\npeut me battre."
+        },
+        {
+          "id": 7,
+          "en": "You're still just a kid.",
+          "fr": "Tu n'es encore qu'un gamin."
+        },
+        {
+          "id": 8,
+          "en": "You've got limitless potential\nrunning through your veins.",
+          "fr": "Le potentiel qui coule dans tes veines est illimité."
+        },
+        {
+          "id": 9,
+          "en": "You'll be up on your feet by tomorrow.",
+          "fr": "Tu seras sur pied demain."
+        },
+        {
+          "id": 10,
+          "en": "Where are you going?",
+          "fr": "Tu t'enfuis ?"
+        },
+        {
+          "id": 11,
+          "en": "This isn't over yet.\nThere's no tomorrow for me...",
+          "fr": "Ce n'est pas encore fini.\nIl n'y a pas de demain qui tienne..."
+        },
+        {
+          "id": 12,
+          "en": "unless I beat you today!",
+          "fr": "à moins que je ne te batte aujourd'hui !"
+        },
+        {
+          "id": 13,
+          "en": "Pesky little runt.",
+          "fr": "Espèce d'avorton... Tu es vraiment agaçant."
+        },
+        {
+          "id": 14,
+          "en": "Who do you take after?",
+          "fr": "Je me demande de qui tu tiens ça..."
+        },
+        {
+          "id": 15,
+          "en": "Go ask yourself!",
+          "fr": "Mais de toi bien sûr !"
+        }
+      ]
+    }
+  ]
+}

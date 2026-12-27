@@ -1,0 +1,61 @@
+{
+  "type": "arc",
+  "hash": "D9E2DA99",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "(I managed to defeat them, but...)",
+          "fr": "(J'ai réussi à les vaincre, mais...)"
+        },
+        {
+          "id": 1,
+          "en": "\"It looked like you were enjoying it.\"",
+          "fr": "« Ça avait l'air de te plaire. »"
+        },
+        {
+          "id": 2,
+          "en": "\"Destruction incarnate!\nThat's what you are, my dear!\"",
+          "fr": "« La destruction incarnée !\nVoilà ce que tu es ! »"
+        },
+        {
+          "id": 3,
+          "en": "I don't want to destroy anything―",
+          "fr": "Je ne veux pas détruire quoi que ce soit..."
+        },
+        {
+          "id": 4,
+          "en": "What's this...!?",
+          "fr": "Qu'est-ce que... ?!"
+        },
+        {
+          "id": 5,
+          "en": "(I'm...burning up!)",
+          "fr": "(Je... suis en feu !"
+        },
+        {
+          "id": 6,
+          "en": "(I can't control my strength!\nWhat's happening to me?)",
+          "fr": "Je ne peux contrôler ma force ! Que m'arrive-t-il ?)"
+        },
+        {
+          "id": 7,
+          "en": "Why are you here?",
+          "fr": "Que fais-tu là ?"
+        },
+        {
+          "id": 8,
+          "en": "Please! You have to get away!",
+          "fr": "De grâce ! Laisse-moi !"
+        },
+        {
+          "id": 9,
+          "en": "What are you doing!? Please don't!",
+          "fr": "Que fais-tu ? Non !"
+        }
+      ]
+    }
+  ]
+}

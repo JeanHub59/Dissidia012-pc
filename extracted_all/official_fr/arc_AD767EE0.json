@@ -1,0 +1,91 @@
+{
+  "type": "arc",
+  "hash": "AD767EE0",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "As long as there's hope,\nI'm not going anywhere.",
+          "fr": "Tant qu'il y aura de l'espoir, je ne\npartirai pas."
+        },
+        {
+          "id": 1,
+          "en": "Then...I want you...to erase me.",
+          "fr": "Dans ce cas, je veux que tu me fasses\ndisparaître."
+        },
+        {
+          "id": 2,
+          "en": "What?",
+          "fr": "Pardon ?"
+        },
+        {
+          "id": 3,
+          "en": "The world has disowned me.",
+          "fr": "Le monde m'a renié."
+        },
+        {
+          "id": 4,
+          "en": "I have been defeated by life itself.",
+          "fr": "La vie elle-même m'a vaincu."
+        },
+        {
+          "id": 5,
+          "en": "Why?",
+          "fr": "Pourquoi m'aides-tu ?"
+        },
+        {
+          "id": 6,
+          "en": "Do I need a reason...to help someone?",
+          "fr": "A-t-on besoin d'une raison\npour sauver quelqu'un ?"
+        },
+        {
+          "id": 7,
+          "en": "Or is my help...not good enough for you?",
+          "fr": "Ou alors, mon aide n'est pas\nassez bien pour toi ?"
+        },
+        {
+          "id": 8,
+          "en": "It's likely that...I will hurt you again.",
+          "fr": "Il y a des chances pour que je te\nfasse mal à nouveau."
+        },
+        {
+          "id": 9,
+          "en": "I can take a beating.",
+          "fr": "Je peux encaisser le coup."
+        },
+        {
+          "id": 10,
+          "en": "I don't think...I will ever come to understand you.",
+          "fr": "Je pense que je n'arriverai jamais\nà te comprendre."
+        },
+        {
+          "id": 11,
+          "en": "Kuja?",
+          "fr": "Kuja ?"
+        },
+        {
+          "id": 12,
+          "en": "Off with you.",
+          "fr": "Du balai !"
+        },
+        {
+          "id": 13,
+          "en": "Aren't there more important things for you to seize?",
+          "fr": "Il y a des choses plus importantes\nauxquelles tu dois te mesurer."
+        },
+        {
+          "id": 14,
+          "en": "I return...to where I must...",
+          "fr": "Je retourne... là où il le faut..."
+        },
+        {
+          "id": 15,
+          "en": "We're going back...to the same place.",
+          "fr": "Nous retournons... au même endroit."
+        }
+      ]
+    }
+  ]
+}

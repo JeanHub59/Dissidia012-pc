@@ -1,0 +1,121 @@
+{
+  "type": "arc",
+  "hash": "23487258",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Take up your sword, Squall.",
+          "fr": "Dégaine ton épée, Squall."
+        },
+        {
+          "id": 1,
+          "en": "Are you finally strong enough to fight me?",
+          "fr": "Es-tu enfin assez fort pour m'affronter ?"
+        },
+        {
+          "id": 2,
+          "en": "Ultimecia!",
+          "fr": "Ultimecia !"
+        },
+        {
+          "id": 3,
+          "en": "I have been waiting for you...",
+          "fr": "J'attendais que tu..."
+        },
+        {
+          "id": 4,
+          "en": "to obtain that level\nof ruthless determination.",
+          "fr": "accèdes à ce niveau de\ndétermination impitoyable."
+        },
+        {
+          "id": 5,
+          "en": "Ruthless?",
+          "fr": "Impitoyable ?"
+        },
+        {
+          "id": 6,
+          "en": "Yes, the determination to\nstubbornly follow your own path.",
+          "fr": "Oui, j'attendais que tu sois suffisamment\ntêtu pour suivre ta route !"
+        },
+        {
+          "id": 7,
+          "en": "The merciless heart that abandons friends!",
+          "fr": "Le cœur impitoyable qui abandonne ses\namis !"
+        },
+        {
+          "id": 8,
+          "en": "That is what will lead you to your crystal.",
+          "fr": "C'est ce qui te conduira au cristal."
+        },
+        {
+          "id": 9,
+          "en": "I abandoned my friends!?",
+          "fr": "Depuis quand j'ai abandonné mes amis ?!"
+        },
+        {
+          "id": 10,
+          "en": "Deep inside your heart,\nyou trust no one.",
+          "fr": "Au fond de ton cœur, tu ne fais confiance\nà personne."
+        },
+        {
+          "id": 11,
+          "en": "That is why you act alone,\nis it not?",
+          "fr": "C'est pour cela que tu agis seul, non ?"
+        },
+        {
+          "id": 12,
+          "en": "By now, Kuja should be\nhaving his way with Zidane and Bartz.",
+          "fr": "À l'heure qu'il est, Kuja devrait être en\ntrain de s'amuser avec Djidane et Bartz."
+        },
+        {
+          "id": 13,
+          "en": "And you did not even try\nto go save them.",
+          "fr": "Et tu n'as même pas essayé d'aller les\nsauver."
+        },
+        {
+          "id": 14,
+          "en": "Does that not prove you think\nnothing of them?",
+          "fr": "N'est-ce pas la preuve du peu de\nconsidération que tu as pour eux ?"
+        },
+        {
+          "id": 15,
+          "en": "(Think nothing of them?)",
+          "fr": "(Peu de considération pour eux ?)"
+        },
+        {
+          "id": 16,
+          "en": "You're doing well.\nSuch is life on the battlefield.",
+          "fr": "Oui, Squall. C'est ça de vivre sur un\nchamp de bataille."
+        },
+        {
+          "id": 17,
+          "en": "Now, let me see―\nthe strength of your pride!",
+          "fr": "À présent, laisse-moi voir... la puissance\nde ta fierté !"
+        },
+        {
+          "id": 18,
+          "en": "Has fear taken hold of you?\n―I understand.",
+          "fr": "La peur te paralyse ? Je comprends."
+        },
+        {
+          "id": 19,
+          "en": "I'll neither run nor hide.",
+          "fr": "Je ne vais ni m'enfuir ni me cacher."
+        },
+        {
+          "id": 20,
+          "en": "I shall be waiting until the time comes.",
+          "fr": "J'attendrai simplement que le moment\nvienne."
+        },
+        {
+          "id": 21,
+          "en": "It's not as simple as you might think.",
+          "fr": "Ce n'est pas aussi simple que tu le\npenses."
+        }
+      ]
+    }
+  ]
+}

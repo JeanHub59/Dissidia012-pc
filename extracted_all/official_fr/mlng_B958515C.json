@@ -1,0 +1,231 @@
+{
+  "type": "direct",
+  "hash": "B958515C",
+  "subtables": [
+    {
+      "sub_index": 0,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Could this be...",
+          "fr": "Se pourrait-il que ce soit... ?"
+        },
+        {
+          "id": 1,
+          "en": "No!",
+          "fr": "Non !"
+        },
+        {
+          "id": 2,
+          "en": "Not again!",
+          "fr": "Pas encore !"
+        },
+        {
+          "id": 3,
+          "en": "No... Already?",
+          "fr": "Non... Déjà ?"
+        },
+        {
+          "id": 4,
+          "en": "Again!?",
+          "fr": "Encore ?!"
+        },
+        {
+          "id": 5,
+          "en": "Oh no!",
+          "fr": "Oh non !"
+        },
+        {
+          "id": 6,
+          "en": "Not again...",
+          "fr": "Pas encore ça..."
+        },
+        {
+          "id": 7,
+          "en": "That's...",
+          "fr": "C'est..."
+        },
+        {
+          "id": 8,
+          "en": "No way...",
+          "fr": "Ce n'est pas vrai..."
+        },
+        {
+          "id": 9,
+          "en": "Not yet!",
+          "fr": "Pas encore !"
+        },
+        {
+          "id": 10,
+          "en": "I think our time...\nis running short.",
+          "fr": "Je crois que nous allons... manquer de\ntemps."
+        },
+        {
+          "id": 11,
+          "en": "Chaos, ruler of discord―",
+          "fr": "Chaos, le dieu de la discorde..."
+        },
+        {
+          "id": 12,
+          "en": "There is no end to the conflict\nunless we defeat him.",
+          "fr": "Ce conflit n'aura pas de fin, tant que nous\nne l'aurons pas vaincu."
+        },
+        {
+          "id": 13,
+          "en": "Whether he's a god or not―",
+          "fr": "Qu'il soit un dieu ou pas..."
+        },
+        {
+          "id": 14,
+          "en": "We've got to try.",
+          "fr": "nous devons tenter le coup."
+        },
+        {
+          "id": 15,
+          "en": "Even if our fate...is to disappear...",
+          "fr": "Même si notre destin est de disparaître..."
+        },
+        {
+          "id": 16,
+          "en": "Cosmos did not leave us\nwith merely the crystals.",
+          "fr": "Cosmos ne nous a pas laissé que les\ncristaux."
+        },
+        {
+          "id": 17,
+          "en": "It is up to us to prove that.",
+          "fr": "C'est à nous de le démontrer."
+        },
+        {
+          "id": 18,
+          "en": "What Cosmos left us with is right here.",
+          "fr": "Ce que Cosmos nous a laissé est juste ici."
+        },
+        {
+          "id": 19,
+          "en": "Am I right?",
+          "fr": "N'ai-je pas raison ?"
+        },
+        {
+          "id": 20,
+          "en": "I'm not running.",
+          "fr": "Je ne cherche pas à m'enfuir."
+        },
+        {
+          "id": 21,
+          "en": "Cosmos is still with us,\nfighting alongside us.",
+          "fr": "Cosmos est toujours auprès de nous et elle\ncombat avec nous."
+        },
+        {
+          "id": 22,
+          "en": "Cosmos has taught all of us\nwhat is most important.",
+          "fr": "Cosmos nous a enseigné à tous ce qui\ncompte le plus."
+        },
+        {
+          "id": 23,
+          "en": "We have something to prove.",
+          "fr": "Nous avons quelque chose à démontrer."
+        },
+        {
+          "id": 24,
+          "en": "That Cosmos left us with more\nthan just the crystals.",
+          "fr": "Que Cosmos nous a laissé bien plus que les\ncristaux."
+        },
+        {
+          "id": 25,
+          "en": "It's up to us to show―\nthe path that Cosmos has chosen.",
+          "fr": "Il nous appartient de montrer... la voie que\nCosmos a choisie."
+        },
+        {
+          "id": 26,
+          "en": "If we gave up now,\nCosmos would laugh at us.",
+          "fr": "Si nous abandonnions maintenant, Cosmos\nse moquerait de nous."
+        },
+        {
+          "id": 27,
+          "en": "\"Save the world\"...",
+          "fr": "« Sauver le monde »"
+        },
+        {
+          "id": 28,
+          "en": "That is the one mission\nfrom Cosmos I have to fulfill.",
+          "fr": "C'est une mission que Cosmos m'a confiée\net je dois la remplir."
+        },
+        {
+          "id": 29,
+          "en": "Our most valuable treasures\nhaven't been plundered yet.",
+          "fr": "Nos trésors les plus précieux n'ont pas\nencore été dérobés !"
+        },
+        {
+          "id": 30,
+          "en": "I'll never be one of those who\njust sits back and does nothing.",
+          "fr": "Je ne serai jamais de ceux qui restent assis,\nles bras croisés."
+        },
+        {
+          "id": 31,
+          "en": "But...",
+          "fr": "Mais..."
+        },
+        {
+          "id": 32,
+          "en": "What's that?",
+          "fr": "Qu'est-ce que c'est ?"
+        },
+        {
+          "id": 33,
+          "en": "Is the world...crying?",
+          "fr": "Le monde est-il en train de... pleurer ?"
+        },
+        {
+          "id": 34,
+          "en": "What could be waiting for us?",
+          "fr": "Que peut-il bien nous attendre ?"
+        },
+        {
+          "id": 35,
+          "en": "Still, we must move ahead...",
+          "fr": "Quoi qu'il en soit, nous devons avancer..."
+        },
+        {
+          "id": 36,
+          "en": "Whatever comes my way, I can take it.",
+          "fr": "Peu importe ce qui viendra en travers de\nmon chemin, je saurai y faire face."
+        },
+        {
+          "id": 37,
+          "en": "Voices, full of hatred...?",
+          "fr": "Des voix haineuses... ?"
+        },
+        {
+          "id": 38,
+          "en": "Has the wind...changed?",
+          "fr": "Le vent semble quelque peu différent..."
+        },
+        {
+          "id": 39,
+          "en": "So much sadness, overflowing...",
+          "fr": "Tant de tristesse..."
+        },
+        {
+          "id": 40,
+          "en": "The real show's about to start.",
+          "fr": "Les choses sérieuses sont sur le point de\ncommencer."
+        },
+        {
+          "id": 41,
+          "en": "Sounds like this might be trouble.",
+          "fr": "Ça risque de ne pas être facile..."
+        },
+        {
+          "id": 42,
+          "en": "This might get a little bit ugly...",
+          "fr": "Ça ne sera pas joli joli..."
+        },
+        {
+          "id": 43,
+          "en": "We're not too late...are we?",
+          "fr": "Il n'est pas trop tard, n'est-ce pas ?"
+        }
+      ]
+    }
+  ]
+}

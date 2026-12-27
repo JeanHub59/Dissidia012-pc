@@ -1,0 +1,402 @@
+[
+  {
+    "id": "S02400",
+    "fr": "vs Bartz"
+  },
+  {
+    "id": "S02401",
+    "fr": "vs Terra"
+  },
+  {
+    "id": "S02402",
+    "fr": "vs Cloud"
+  },
+  {
+    "id": "S02403",
+    "fr": "vs Tifa"
+  },
+  {
+    "id": "S02404",
+    "fr": "vs Squall"
+  },
+  {
+    "id": "S02405",
+    "fr": "vs Laguna"
+  },
+  {
+    "id": "S02406",
+    "fr": "vs Djidane"
+  },
+  {
+    "id": "S02407",
+    "fr": "vs Tidus"
+  },
+  {
+    "id": "S02408",
+    "fr": "vs Yuna"
+  },
+  {
+    "id": "S02409",
+    "fr": "vs Vaan"
+  },
+  {
+    "id": "S02410",
+    "fr": "vs Lightning"
+  },
+  {
+    "id": "S02411",
+    "fr": "vs Garland"
+  },
+  {
+    "id": "S02412",
+    "fr": "vs L'Empereur"
+  },
+  {
+    "id": "S02413",
+    "fr": "vs Nuage des Ténèbres"
+  },
+  {
+    "id": "S02414",
+    "fr": "vs Golbez"
+  },
+  {
+    "id": "S02415",
+    "fr": "vs Exdeath"
+  },
+  {
+    "id": "S02416",
+    "fr": "vs Kefka"
+  },
+  {
+    "id": "S02417",
+    "fr": "vs Séphiroth"
+  },
+  {
+    "id": "S02418",
+    "fr": "vs Ultimecia"
+  },
+  {
+    "id": "S02419",
+    "fr": "vs Kuja"
+  },
+  {
+    "id": "S02420",
+    "fr": "vs Jecht"
+  },
+  {
+    "id": "S02421",
+    "fr": "vs Shantotto"
+  },
+  {
+    "id": "S02422",
+    "fr": "vs Prishe"
+  },
+  {
+    "id": "S02423",
+    "fr": "vs Gabranth"
+  },
+  {
+    "id": "S02424",
+    "fr": "vs Gilgamesh"
+  },
+  {
+    "id": "S02425",
+    "fr": "vs Chaos"
+  },
+  {
+    "id": "S02426",
+    "fr": "vs Chaos Sauvage"
+  },
+  {
+    "id": "S02427",
+    "fr": "Rencontre événement <U+0013>"
+  },
+  {
+    "id": "S02428",
+    "fr": "Défaite - Combat"
+  },
+  {
+    "id": "S02429",
+    "fr": "Soutien"
+  },
+  {
+    "id": "S02430",
+    "fr": "Voix secrète <U+0013>"
+  },
+  {
+    "id": "S02431",
+    "fr": "Événement annexe (<U+0013>)"
+  },
+  {
+    "id": "S02432",
+    "fr": "012 - Prologue (<U+0013>)"
+  },
+  {
+    "id": "S02433",
+    "fr": "012 - Chapitre 1 (<U+0013>)"
+  },
+  {
+    "id": "S02434",
+    "fr": "012 - Chapitre 2 (<U+0013>)"
+  },
+  {
+    "id": "S02435",
+    "fr": "012 - Chapitre 3 (<U+0013>)"
+  },
+  {
+    "id": "S02436",
+    "fr": "012 - Chapitre 4 (<U+0013>)"
+  },
+  {
+    "id": "S02437",
+    "fr": "012 - Chapitre 5 (<U+0013>)"
+  },
+  {
+    "id": "S02438",
+    "fr": "012 - Chapitre 6 (<U+0013>)"
+  },
+  {
+    "id": "S02439",
+    "fr": "012 - Chapitre 7 (<U+0013>)"
+  },
+  {
+    "id": "S02440",
+    "fr": "012 - Épilogue (<U+0013>)"
+  },
+  {
+    "id": "S02441",
+    "fr": "013 - Prologue (<U+0013>)"
+  },
+  {
+    "id": "S02442",
+    "fr": "013 - Chapitre 10 (<U+0013>)"
+  },
+  {
+    "id": "S02443",
+    "fr": "013 - Chapitre 6 (<U+0013>)"
+  },
+  {
+    "id": "S02444",
+    "fr": "013 - Chapitre 2 (<U+0013>)"
+  },
+  {
+    "id": "S02445",
+    "fr": "013 - Chapitre 4 (<U+0013>)"
+  },
+  {
+    "id": "S02446",
+    "fr": "013 - Chapitre 9 (<U+0013>)"
+  },
+  {
+    "id": "S02447",
+    "fr": "013 - Chapitre 3 (<U+0013>)"
+  },
+  {
+    "id": "S02448",
+    "fr": "013 - Chapitre 1 (<U+0013>)"
+  },
+  {
+    "id": "S02449",
+    "fr": "013 - Chapitre 7 (<U+0013>)"
+  },
+  {
+    "id": "S02450",
+    "fr": "013 - Chapitre 8 (<U+0013>)"
+  },
+  {
+    "id": "S02451",
+    "fr": "013 - Chapitre 5 (<U+0013>)"
+  },
+  {
+    "id": "S02452",
+    "fr": "013 - Épilogue (<U+0013>)"
+  },
+  {
+    "id": "S02453",
+    "fr": "« Fort bien. »"
+  },
+  {
+    "id": "S02454",
+    "fr": "« Tortue ! »"
+  },
+  {
+    "id": "S02455",
+    "fr": "« Je suis Basch ! »"
+  },
+  {
+    "id": "S02456",
+    "fr": "« Tu vas avoir droit au traitement guili-guili ! »"
+  },
+  {
+    "id": "S02457",
+    "fr": "« Je le ferai sans faux espoir. »"
+  },
+  {
+    "id": "S02458",
+    "fr": "« J'ai retrouvé mes esprits ! »"
+  },
+  {
+    "id": "S02459",
+    "fr": "<U+0011>Z« Les mots ne sont pas le seul moyen d'exprimer ses sentiments. »<U+0011>d"
+  },
+  {
+    "id": "S02460",
+    "fr": "000 - Portail de la Voie du Sage (<U+0013>)"
+  },
+  {
+    "id": "S02461",
+    "fr": "000 - Terre de la Couronne volée (<U+0013>)"
+  },
+  {
+    "id": "S02462",
+    "fr": "◆Musée"
+  },
+  {
+    "id": "S02463",
+    "fr": "◆Visionneuse de personnages"
+  },
+  {
+    "id": "S02464",
+    "fr": "Quoi ? Un ours en liberté ? Hahaha !\nElle est bien bonne ! Moi, Sabin, je vais\nvous expliquer le Musée.\n\nLe Musée rassemble <U+0010>脁<U+FF81>des infos sur les gens\nrencontrés, les sons entendus et les souvenirs\nde votre périple<U+001B>. Prenez le temps de revivre\nvotre aventure."
+  },
+  {
+    "id": "S02465",
+    "fr": "En lisant une fiche personnage, appuyez sur <U+001E>、\npour ouvrir la Visionneuse. Voici les commandes :\n\n<U+0010>脁<U+FF81>　<U+001E>ȁ　: Déplacer le personnage\n　<U+001E>ሁ　: Pivoter le personnage\n　<U+001E>⸁<U+001E>老: Zoom avant / arrière\n　<U+001E>Ⰱ<U+001E>ⴁ: Changer de tenue\n　<U+001E>☁<U+001E>✁: Réinitialiser taille et position<U+001B>"
+  },
+  {
+    "id": "S02466",
+    "fr": "Vous le remarquerez vite, mais <U+0010>脁<U+FF81>on ne peut pas\nchanger de personnage dans la Visionneuse<U+001B>. Il faut\nrevenir au Musée pour en choisir un autre.\n\nJe n'ai pas tout saisi à force de m'entraîner, mais\n<U+0010>脁<U+FF81>on ne peut pas incliner les personnages dans\ntous les sens<U+001B>. Mon frère a toutefois parlé de\nl'utilité des <U+0010>膁<U+FF01>replays de combat<U+001B> dans <U+0010>膁<U+FF01>Création<U+001B>...\nQu'a-t-il bien pu vouloir dire ?"
+  },
+  {
+    "id": "S02467",
+    "fr": "◆Création"
+  },
+  {
+    "id": "S02468",
+    "fr": "◆Quête originale : Jouer"
+  },
+  {
+    "id": "S02469",
+    "fr": "◆Quête originale : Paramètres"
+  },
+  {
+    "id": "S02470",
+    "fr": "◆Quête originale : Créer un événement"
+  },
+  {
+    "id": "S02471",
+    "fr": "◆Quête originale : Paramètres de combat"
+  },
+  {
+    "id": "S02472",
+    "fr": "◆Quête originale : Conditions spéciales de victoire"
+  },
+  {
+    "id": "S02473",
+    "fr": "◆Quête originale : Obtenir et partager des quêtes"
+  },
+  {
+    "id": "S02474",
+    "fr": "◆Replay de combat : Enregistrement et lecture"
+  },
+  {
+    "id": "S02475",
+    "fr": "◆Replay de combat : Exporter des captures"
+  },
+  {
+    "id": "S02476",
+    "fr": "◆Replay de combat : Exporter des vidéos"
+  },
+  {
+    "id": "S02477",
+    "fr": "◆Replay de combat : Bases de l'édition"
+  },
+  {
+    "id": "S02478",
+    "fr": "◆Replay de combat : Configuration d'édition"
+  },
+  {
+    "id": "S02479",
+    "fr": "◆Replay de combat : Commandes d'édition"
+  },
+  {
+    "id": "S02480",
+    "fr": "◆Replay de combat : Mode caméra"
+  },
+  {
+    "id": "S02481",
+    "fr": "Salutations, je suis Edgar, roi de Figaro.\nLa fonction Création de DDFF vous intrigue ?\n\n<U+0010>膁<U+FF01>Création<U+001B> vous permet de <U+0010>脁<U+FF81>concevoir vos propres\ncontenus dans DDFF<U+001B>.\n\nElle regroupe les <U+0010>膁<U+FF01>quêtes originales<U+001B> et les <U+0010>脁<U+FF81>replays\nde combat<U+001B>. Je vais tout vous expliquer à leur\nsujet."
+  },
+  {
+    "id": "S02482",
+    "fr": "Les <U+0010>膁<U+FF01>quêtes originales<U+001B> permettent de <U+0010>脁<U+FF81>définir des\nrègles de combat et des dialogues pour créer vos\npropres récits et duels<U+001B>.\n\nSi vous possédez déjà une quête, sélectionnez-la\ndans la liste et choisissez <U+0010>膁<U+FF01>Choix de la quête<U+001B>.\n\nAttention : si une quête <U+0010>脁<U+FF81>exige un personnage que\nvous n'avez pas débloqué, vous ne pourrez pas la\njouer<U+001B>."
+  },
+  {
+    "id": "S02483",
+    "fr": "Le format d'une quête est fixé par son créateur.\nCertaines autorisent tous les personnages, tandis\nque d'autres imposent des <U+0010>膁<U+FF01>conditions de victoire<U+001B>,\nune <U+0010>膁<U+FF01>personnalisation<U+001B> ou d'autres options.\n\nEn échange de cette expérience unique, <U+0010>脁<U+FF81>vous ne\ngagnez ni EXP, ni butin, ni Génération<U+001B>.\n\nAh, j'oubliais : <U+0010>脁<U+FF81>terminer une quête octroie quand\nmême une récompense<U+001B>, alors gardez le sourire !"
+  },
+  {
+    "id": "S02484",
+    "fr": "Vous souhaitez créer vos propres quêtes ?\nVoyons chaque <U+0010>膁<U+FF01>paramètre<U+001B> en détail.\n\n<U+0010>膁<U+FF01>★Icônes de catégorie<U+001B>\n　Vous pouvez <U+0010>脁<U+FF81>choisir jusqu'à trois icônes\n　indiquant le genre de quête<U+001B> créée.\n　Choisissez-les bien afin d'aider les joueurs à\n　identifier le thème de votre quête."
+  },
+  {
+    "id": "S02485",
+    "fr": "<U+0010>膁<U+FF01>★Nom de quête<U+001B>\n　Le titre de votre récit. Il peut comporter\n　jusqu'à <U+0010>脁<U+FF81>12 caractères<U+001B>.\n\n<U+0010>膁<U+FF01>★Verrou d'édition<U+001B>\n　Définit si les joueurs téléchargeant votre quête\n　<U+0010>脁<U+FF81>ont le droit de la modifier<U+001B>. Réglez sur OUI\n　pour interdire toute modification, ou NON pour\n　laisser chacun retoucher votre chef-d'œuvre."
+  },
+  {
+    "id": "S02486",
+    "fr": "<U+0010>膁<U+FF01>★Format de combat<U+001B>\n　Identique aux combats d'équipe.\n\n　En <U+0010>膁<U+FF01>Tournoi<U+001B>, <U+0010>脁<U+FF81>lorsqu'un personnage tombe,\n　le suivant prend sa place<U+001B>.\n　En <U+0010>膁<U+FF01>Duel tournant<U+001B>, <U+0010>脁<U+FF81>les personnages placés au\n　même rang s'affrontent<U+001B> pour départager les camps.\n　Ce choix influe sur le déclenchement des scènes."
+  },
+  {
+    "id": "S02487",
+    "fr": "<U+0010>膁<U+FF01>★Résumé<U+001B>\n　Texte présentant la quête. Vous disposez de <U+0010>脁<U+FF81>120\n　caractères sur 3 lignes<U+001B>, sans retour à la ligne\n　automatique, alors optimisez l'espace.\n\nCes réglages de base sont la première chose que\nvoient les joueurs. Soignez-les : la première\nimpression est toujours décisive."
+  },
+  {
+    "id": "S02488",
+    "fr": "Passons aux <U+0010>膁<U+FF01>paramètres de combat et d'événements<U+001B>.\n\nNe vous compliquez pas la vie : sélectionnez les\noptions souhaitées de haut en bas, et votre quête\nprendra forme en un rien de temps.\n\nVoyons ensuite comment créer un événement. <U+0010>脁<U+FF81>Ce\nn'est pas obligatoire<U+001B>, mais c'est très simple,\nalors n'hésitez pas à essayer."
+  },
+  {
+    "id": "S02489",
+    "fr": "Après avoir choisi un événement avec <U+001E>老,\nsélectionnez <U+0010>膁<U+FF01>Ajouter<U+001B> pour insérer répliques et\neffets. Ils se <U+0010>脁<U+FF81>jouent dans l'ordre du haut vers\nle bas<U+001B>, rien de plus simple.\n\nVous pouvez aussi choisir la musique et l'arène,\npuis valider vos options pour achever la scène.\nTestez différentes combinaisons à votre guise."
+  },
+  {
+    "id": "S02490",
+    "fr": "Par ailleurs, le <U+0010>膁<U+FF01>format de combat<U+001B> choisi détermine\nquelle scène de victoire ou défaite se déclenche.\n\n<U+0010>脁<U+FF81>Je conseille le<U+001B> <U+0010>膁<U+FF01>Duel tournant<U+001B> <U+0010>脁<U+FF81>si vous privilégiez\nla narration<U+001B> : les duels étant fixes, il est bien\nplus facile d'écrire les dialogues entre rivaux.\n\nC'est aussi idéal pour <U+0010>脁<U+FF81>enchaîner plusieurs scènes<U+001B>\nde façon claire et cohérente."
+  },
+  {
+    "id": "S02491",
+    "fr": "<U+0010>膁<U+FF01>En Tournoi<U+001B>, les scènes se jouent selon qu'un\npersonnage enchaîne les victoires ou perd.\n\nAinsi, <U+0010>脁<U+FF81>dès que votre premier combattant perd, la\npremière scène de défaite se joue, quel que soit\nl'ennemi qui l'a vaincu<U+001B>.\n\nLes duels étant imprévisibles, ce mode convient\n<U+0010>膁<U+FF01>mieux aux quêtes axées sur l'action pure<U+001B>."
+  },
+  {
+    "id": "S02492",
+    "fr": "Oh, concernant les portraits de dialogue, <U+0010>脁<U+FF81>vous\npouvez aussi utiliser les icônes de votre inventaire<U+001B>.\n\n... Hm !? <U+0010>脁<U+FF81>Cela signifie que je peux aussi faire\nune apparition dans DDFF !<U+001B>\n\n... Bien sûr, <U+0010>脁<U+FF81>je ne peux pas combattre<U+001B>, mais rien\nne vous empêche d'écrire une histoire où « plusieurs\nbelles dames se disputent mes faveurs ». Héhéhé..."
+  },
+  {
+    "id": "S02493",
+    "fr": "Les <U+0010>膁<U+FF01>combats<U+001B> sont le cœur des quêtes originales.\n<U+0010>脁<U+FF81>Impossible de créer une quête sans combat.<U+001B>\n\nEn clair, <U+0010>脁<U+FF81>il suffit d'inclure au moins un duel<U+001B>\npour valider votre quête originale.\n\nSi vous manquez d'inspiration pour un scénario,\npourquoi ne pas recréer des duels légendaires ?"
+  },
+  {
+    "id": "S02494",
+    "fr": "Passons à l'édition d'un combat. Comme indiqué,\nappuyez sur <U+001E>ⴁ sur l'écran de base pour ouvrir\nles <U+0010>膁<U+FF01>Paramètres de combat et d'événements<U+001B>.\n\nC'est ici que vous choisissez les combattants et\nles règles. Notez que <U+0010>脁<U+FF81>seules les options déjà\ndébloquées sont disponibles<U+001B> : renforcez d'abord\nvos personnages pour les aligner."
+  },
+  {
+    "id": "S02495",
+    "fr": "Voici les trois modes de sélection des personnages :\n<U+0010>脁<U+FF81>・Le créateur impose les personnages et leur\néquipement.\n\n・Le créateur impose le personnage, mais laisse le\njoueur choisir la personnalisation.\n\n・Le joueur choisit librement son combattant.<U+001B>"
+  },
+  {
+    "id": "S02496",
+    "fr": "Pour personnaliser les adversaires, <U+0010>脁<U+FF81>vous pouvez\nsoit choisir « Auto », soit les équiper vous-même<U+001B>.\n\nLe choix de l'arène et des règles <U+0010>脁<U+FF81>s'effectue\nexactement comme pour un combat classique<U+001B>, vous\nne serez donc pas dépaysé."
+  },
+  {
+    "id": "S02497",
+    "fr": "En plus des règles habituelles, des <U+0010>膁<U+FF01>Conditions de\nvictoire et de défaite<U+001B> spéciales s'appliquent aux\nquêtes originales.\n\nUn exemple ? Même si vous réduisez à zéro les PV\nennemis, <U+0010>脁<U+FF81>vous perdrez si une condition requise\nn'est pas remplie<U+001B>.\n\nExploitez ceci pour créer des défis originaux !"
+  },
+  {
+    "id": "S02498",
+    "fr": "Il existe deux méthodes principales pour obtenir\nde nouvelles quêtes ou partager les vôtres.\n\nLa première passe par le <U+0010>膁<U+FF01>Mode Communications<U+001B>,\net la seconde consiste à <U+0010>膁<U+FF01>copier directement vos\ndonnées de sauvegarde<U+001B> pour un ami."
+  },
+  {
+    "id": "S02499",
+    "fr": "Pour utiliser le <U+0010>膁<U+FF01>Mode Communications<U+001B>, choisissez\n« Quête originale » dans le menu <U+0010>膁<U+FF01>Communications<U+001B>\ndu menu principal.\n\nIl suffit d'envoyer votre Carte Ami pour recevoir\nles données.\n\nIl existe des technologies que même mon royaume\navancé de Figaro n'a jamais vues."
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "hash": "0x4933AA51",
+  "subtables": [
+    {
+      "sub_index": 13,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Condemn",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Divine Punishment",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Soul of Oblivion",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Demonsdance",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Scarlet Rain",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Utter Chaos",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Brink of Delusion",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

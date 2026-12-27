@@ -1,0 +1,86 @@
+{
+  "type": "arc",
+  "hash": "9973F4EA",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Come on, Bartz. Where are you?",
+          "fr": "Bartz, où es-tu, bon sang ?"
+        },
+        {
+          "id": 1,
+          "en": "I know that I'm not alone.\nThat's why I can fight by myself!",
+          "fr": "Je sais que je ne suis pas seul. Ça\nme permet de combattre en solo."
+        },
+        {
+          "id": 2,
+          "en": "Squall?",
+          "fr": "Squall ?"
+        },
+        {
+          "id": 3,
+          "en": "That idiot!",
+          "fr": "Cet imbécile !"
+        },
+        {
+          "id": 4,
+          "en": "I'll prove it to you.",
+          "fr": "Je vais vous le prouver."
+        },
+        {
+          "id": 5,
+          "en": "We may be apart, but we still\nfight together!",
+          "fr": "Nous sommes séparés, mais nous\ncombattons toujours ensemble !"
+        },
+        {
+          "id": 6,
+          "en": "Trying to take the spotlight, eh, Squall?",
+          "fr": "Alors Squall, tu essaies d'attirer toute\nl'attention ?"
+        },
+        {
+          "id": 7,
+          "en": "Zidane!",
+          "fr": "Djidane !"
+        },
+        {
+          "id": 8,
+          "en": "Why are you here?",
+          "fr": "Que fais-tu ici ?"
+        },
+        {
+          "id": 9,
+          "en": "What? Do I need a reason to help someone?",
+          "fr": "A-t-on besoin d'une raison\npour sauver quelqu'un ?"
+        },
+        {
+          "id": 10,
+          "en": "Why don't you just leave this\nbig lummox to me!",
+          "fr": "Laisse-moi ce gros débile !"
+        },
+        {
+          "id": 11,
+          "en": "So you challenge me without hesitation.",
+          "fr": "Alors, tu me défies sans aucune\nhésitation."
+        },
+        {
+          "id": 12,
+          "en": "You are quite the cocky one.",
+          "fr": "Quelle arrogance !"
+        },
+        {
+          "id": 13,
+          "en": "Didn't exactly want to fight against a lady.",
+          "fr": "Ce n'est pas mon genre\nde me battre contre des filles."
+        },
+        {
+          "id": 14,
+          "en": "And I suggest you worry about yourself!",
+          "fr": "Et puis occupe-toi de tes oignons !"
+        }
+      ]
+    }
+  ]
+}

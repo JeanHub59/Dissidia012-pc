@@ -1,0 +1,76 @@
+{
+  "type": "arc",
+  "hash": "C383DBFA",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "What could that be?",
+          "fr": "Qu'est-ce que c'est ?"
+        },
+        {
+          "id": 1,
+          "en": "It looks like―",
+          "fr": "Ça ressemble à..."
+        },
+        {
+          "id": 2,
+          "en": "a crystal!",
+          "fr": "un cristal !"
+        },
+        {
+          "id": 3,
+          "en": "Wha-? Hey, wait!",
+          "fr": "Comment ? Eh, minute !"
+        },
+        {
+          "id": 4,
+          "en": "Huh... Bartz?",
+          "fr": "Hein... Bartz ?"
+        },
+        {
+          "id": 5,
+          "en": "Where did he go? Heeey!",
+          "fr": "Où est-il passé ? Hééééé !"
+        },
+        {
+          "id": 6,
+          "en": "How perfectly poetic!",
+          "fr": "Voilà qui est merveilleusement\npoétique !"
+        },
+        {
+          "id": 7,
+          "en": "The mouse scampers off, but the\nmonkey just keeps hanging around!",
+          "fr": "La souris décampe, mais le singe reste là à attendre !"
+        },
+        {
+          "id": 8,
+          "en": "Well, whatever. This should\nstill be interesting, at least.",
+          "fr": "Enfin, bref. Ça devrait quand même\nêtre assez intéressant."
+        },
+        {
+          "id": 9,
+          "en": "Hey! Is this your doing?\nWhat did you do with Bartz?",
+          "fr": "Eh ! C'est toi qui es responsable de\nça ? Qu'as-tu fait de Bartz ?"
+        },
+        {
+          "id": 10,
+          "en": "What's wrong with you, you noisy baboon?",
+          "fr": "C'est quoi ton problème, espèce de\nbabouin braillard ?"
+        },
+        {
+          "id": 11,
+          "en": "Too stupid to even get caught in a trap!?",
+          "fr": "Ta stupidité t'empêche même\nd'être pris dans un piège ?"
+        },
+        {
+          "id": 12,
+          "en": "Tell me where Bartz is...\nor I'll force it out of you!",
+          "fr": "Dis-moi où est Bartz...\nSinon, je saurai te tirer les vers du nez !"
+        }
+      ]
+    }
+  ]
+}

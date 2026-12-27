@@ -1,0 +1,76 @@
+{
+  "type": "arc",
+  "hash": "9646A867",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Did I not say it was futile?",
+          "fr": "N'avais-je pas dit que c'était vain ?"
+        },
+        {
+          "id": 1,
+          "en": "What!?",
+          "fr": "Quoi ?!"
+        },
+        {
+          "id": 2,
+          "en": "You are in the midst of a battle that has\nbeen fought between the gods for ages.",
+          "fr": "Tu es au beau milieu d'un combat que\nles dieux disputent depuis des lustres."
+        },
+        {
+          "id": 3,
+          "en": "What do you possibly think you could do?",
+          "fr": "Que crois-tu pouvoir faire ?"
+        },
+        {
+          "id": 4,
+          "en": "How pathetic. I'm afraid your dream of\ngaining the crystals will never become reality.",
+          "fr": "C'est pathétique. Ton rêve de récupérer\nles cristaux ne deviendra jamais réalité."
+        },
+        {
+          "id": 5,
+          "en": "Even the efforts of your friends will all be for naught.",
+          "fr": "Même les efforts de tes amis\nn'aboutiront à rien."
+        },
+        {
+          "id": 6,
+          "en": "I will not let their struggles be wasted.",
+          "fr": "Je ne permettrai pas... que\nleur lutte n'ait servi à rien."
+        },
+        {
+          "id": 7,
+          "en": "I will obtain the crystal, and bring an end to this―",
+          "fr": "Je trouverai le cristal et je mettrai\nun terme à tout ceci."
+        },
+        {
+          "id": 8,
+          "en": "Is that truly your will?",
+          "fr": "Est-ce bien là ta volonté ?"
+        },
+        {
+          "id": 9,
+          "en": "What do you mean?",
+          "fr": "Que voulez-vous dire ?"
+        },
+        {
+          "id": 10,
+          "en": "That is why you are weak.",
+          "fr": "Voilà pourquoi tu es faible."
+        },
+        {
+          "id": 11,
+          "en": "You only fight because you are told to.\nYou are nothing but Cosmos's tool.",
+          "fr": "Tu te bats parce qu'on t'a dit de le faire.\nTu n'es que le pion de Cosmos."
+        },
+        {
+          "id": 12,
+          "en": "Am I...just Cosmos's tool?",
+          "fr": "Ne suis-je vraiment que... le pion de\nCosmos ?"
+        }
+      ]
+    }
+  ]
+}

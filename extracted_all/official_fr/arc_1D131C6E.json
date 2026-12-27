@@ -1,0 +1,111 @@
+{
+  "type": "arc",
+  "hash": "1D131C6E",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "(What is this...?\nCould it be Chaos? Or another―)",
+          "fr": "(Qu'est-ce que c'est... ?\nSerait-ce Chaos ? Ou un autre...)"
+        },
+        {
+          "id": 1,
+          "en": "Wait.",
+          "fr": "Attends."
+        },
+        {
+          "id": 2,
+          "en": "Cosmos...",
+          "fr": "Cosmos..."
+        },
+        {
+          "id": 3,
+          "en": "Beyond this point, incredible danger awaits.\nThe evils that lurk are great and many.",
+          "fr": "Au-delà, un grand danger nous attend. Ceux\nqui nous guettent sont forts et nombreux."
+        },
+        {
+          "id": 4,
+          "en": "It is better if the foes are in one place.\nI may be able to find clues to the crystal.",
+          "fr": "Il vaut mieux que les ennemis soient concentrés.\nJe vais peut-être trouver des indices."
+        },
+        {
+          "id": 5,
+          "en": "There is a difference between\nbravery and recklessness.",
+          "fr": "Il y a une différence entre bravoure et\nimprudence."
+        },
+        {
+          "id": 6,
+          "en": "As there is a difference between\ncautious and cowardly.",
+          "fr": "De même qu'il y a une différence entre\nprudence et lâcheté."
+        },
+        {
+          "id": 7,
+          "en": "Even in the direst circumstances,\nthere will always be a way.",
+          "fr": "Même dans les situations les plus\ndésespérées, il y a toujours une solution."
+        },
+        {
+          "id": 8,
+          "en": "You were the one who taught me that.",
+          "fr": "C'est toi qui m'as appris cela."
+        },
+        {
+          "id": 9,
+          "en": "What?",
+          "fr": "Quoi ?"
+        },
+        {
+          "id": 10,
+          "en": "When all hope seemed lost for this world,\nyou showed me the way.",
+          "fr": "Quand tout semblait perdu, tu m'as montré\nla voie à suivre."
+        },
+        {
+          "id": 11,
+          "en": "That as long as we do not give up,\nthere is always something we can do.",
+          "fr": "Si nous n'abandonnons pas, nous pouvons\ntoujours essayer de faire quelque chose."
+        },
+        {
+          "id": 12,
+          "en": "That there is hope yet for those of us who are left.",
+          "fr": "Car il reste de l'espoir pour ceux\nd'entre nous qui sont encore là."
+        },
+        {
+          "id": 13,
+          "en": "I have made a vow...to obtain the crystal\nand save the world.",
+          "fr": "J'ai fait un vœu ; celui d'obtenir le cristal et\nde sauver le monde."
+        },
+        {
+          "id": 14,
+          "en": "That vow gives me strength.",
+          "fr": "C'est ce vœu qui me donne la force de\ncontinuer."
+        },
+        {
+          "id": 15,
+          "en": "I understand your determination.",
+          "fr": "Je comprends ta détermination."
+        },
+        {
+          "id": 16,
+          "en": "Then I shall also make a vow...\nto believe in all of you until the end...",
+          "fr": "Alors, à mon tour de faire un vœu ; celui\nde croire en vous tous jusqu'à la fin..."
+        },
+        {
+          "id": 17,
+          "en": "Cosmos...",
+          "fr": "Cosmos..."
+        },
+        {
+          "id": 18,
+          "en": "That which we have all sworn to...",
+          "fr": "Cette promesse que nous avons tous faite..."
+        },
+        {
+          "id": 19,
+          "en": "shall always be my guiding light.",
+          "fr": "C'est elle qui me guidera toujours."
+        }
+      ]
+    }
+  ]
+}

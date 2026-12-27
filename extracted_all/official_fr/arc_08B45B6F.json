@@ -1,0 +1,86 @@
+{
+  "type": "arc",
+  "hash": "08B45B6F",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "This light...",
+          "fr": "Cela pourrait-il être... ?"
+        },
+        {
+          "id": 1,
+          "en": "The crystal...",
+          "fr": "Le cristal..."
+        },
+        {
+          "id": 2,
+          "en": "So you have obtained it.",
+          "fr": "Ainsi, tu l'as obtenu."
+        },
+        {
+          "id": 3,
+          "en": "The crystal holds the power\nto sever the shackles of time.",
+          "fr": "Le cristal détient le pouvoir de rompre les chaînes\ndu temps."
+        },
+        {
+          "id": 4,
+          "en": "Then it has the power\nto bring this conflict to a close.",
+          "fr": "Il a donc... le pouvoir de mettre un terme à ce\nconflit."
+        },
+        {
+          "id": 5,
+          "en": "And even put an end to the gods' existence.",
+          "fr": "Et même de mettre fin à l'existence des\ndieux."
+        },
+        {
+          "id": 6,
+          "en": "What did you say?",
+          "fr": "Que dis-tu ?"
+        },
+        {
+          "id": 7,
+          "en": "What would happen to the gods\nif all the crystals were gathered?",
+          "fr": "Qu'adviendrait-il des dieux si tous les cristaux se\nretrouvaient rassemblés ?"
+        },
+        {
+          "id": 8,
+          "en": "What would happen to the world\nif its cycle of conflicts was suddenly broken?",
+          "fr": "Qu'adviendrait-il du monde si son cycle de\ncombats se trouvait soudainement brisé ?"
+        },
+        {
+          "id": 9,
+          "en": "Not even the gods could foresee\nthe bedlam that awaits...",
+          "fr": "Même les dieux ne pourraient deviner le désordre\nqui s'en suivrait..."
+        },
+        {
+          "id": 10,
+          "en": "We shall meet again―\nin the near future!",
+          "fr": "Nous nous retrouverons...\nDans un futur proche !"
+        },
+        {
+          "id": 11,
+          "en": "(The cycle is not yet over.)",
+          "fr": "(Le cycle n'est pas encore terminé.)"
+        },
+        {
+          "id": 12,
+          "en": "(I will have to face Garland again)",
+          "fr": "(Je vais devoir à nouveau affronter Garland...)"
+        },
+        {
+          "id": 13,
+          "en": "(unless we win the real conflict.)",
+          "fr": "(à moins que nous remportions le véritable combat.)"
+        },
+        {
+          "id": 14,
+          "en": "(But...)",
+          "fr": "(Cela dit...)"
+        }
+      ]
+    }
+  ]
+}

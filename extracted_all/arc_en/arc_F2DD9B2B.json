@@ -1,0 +1,136 @@
+{
+  "hash": "0xF2DD9B2B",
+  "subtables": [
+    {
+      "sub_index": 12,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Ninjutsu",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Spellbook",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Throw shuriken!",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Cast Holy!",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Swordshower",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Blade Torrent",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Flare",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Quake",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Guiding Swipe",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Wind Shear",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "Firaga",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Comet",
+          "fr": ""
+        },
+        {
+          "id": 12,
+          "en": "Holy",
+          "fr": ""
+        },
+        {
+          "id": 13,
+          "en": "Shuriken",
+          "fr": ""
+        },
+        {
+          "id": 14,
+          "en": "Meteor",
+          "fr": ""
+        },
+        {
+          "id": 15,
+          "en": "Back attack!",
+          "fr": ""
+        },
+        {
+          "id": 16,
+          "en": "Attack",
+          "fr": ""
+        },
+        {
+          "id": 17,
+          "en": "Magic",
+          "fr": ""
+        },
+        {
+          "id": 18,
+          "en": "Throw",
+          "fr": ""
+        },
+        {
+          "id": 19,
+          "en": "Item",
+          "fr": ""
+        },
+        {
+          "id": 20,
+          "en": "Run Away",
+          "fr": ""
+        },
+        {
+          "id": 105,
+          "en": "Job Change!",
+          "fr": ""
+        },
+        {
+          "id": 106,
+          "en": "Powered Up!",
+          "fr": ""
+        },
+        {
+          "id": 107,
+          "en": "Strength and stamina increased!",
+          "fr": ""
+        },
+        {
+          "id": 108,
+          "en": "Magic and spirit increased!",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

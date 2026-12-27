@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S00000",
+    "en": "<U+0010>脁<U+FF81>KP Chance: <U+001B>",
+    "fr": "<U+0010>脁<U+FF81>Bonus PK : <U+001B>"
+  },
+  {
+    "id": "S00001",
+    "en": "Win without taking HP damage",
+    "fr": "Gagner sans subir de dégâts PV"
+  },
+  {
+    "id": "S00002",
+    "en": "Avoid HP attacks for 20 seconds",
+    "fr": "Éviter les attaques PV pendant 20s"
+  },
+  {
+    "id": "S00003",
+    "en": "Avoid HP attacks for 60 seconds",
+    "fr": "Éviter les attaques PV pendant 60s"
+  },
+  {
+    "id": "S00004",
+    "en": "Win without taking damage",
+    "fr": "Gagner sans subir aucun dégât"
+  },
+  {
+    "id": "S00005",
+    "en": "Win without taking damage (KP+2)",
+    "fr": "Gagner sans subir aucun dégât (PK+2)"
+  },
+  {
+    "id": "S00006",
+    "en": "Avoid all damage for 30 seconds",
+    "fr": "Éviter tout dégât pendant 30s"
+  },
+  {
+    "id": "S00007",
+    "en": "Avoid all damage for 60 seconds",
+    "fr": "Éviter tout dégât pendant 60s"
+  },
+  {
+    "id": "S00008",
+    "en": "BRV Break within 10 sec",
+    "fr": "Choc Bravoure en moins de 10s"
+  },
+  {
+    "id": "S00009",
+    "en": "Wall Rush within 10 seconds",
+    "fr": "Projection en moins de 10s"
+  },
+  {
+    "id": "S00010",
+    "en": "HP attack within 10 seconds",
+    "fr": "Attaque PV en moins de 10s"
+  },
+  {
+    "id": "S00011",
+    "en": "EX Burst within 10 seconds",
+    "fr": "Exploit EX en moins de 10s"
+  },
+  {
+    "id": "S00012",
+    "en": "Battlegen within 10 seconds",
+    "fr": "Génération en moins de 10s"
+  },
+  {
+    "id": "S00013",
+    "en": "Critical hit within 10 seconds",
+    "fr": "Coup critique en moins de 10s"
+  },
+  {
+    "id": "S00014",
+    "en": "Win battle",
+    "fr": "Remporter le combat"
+  },
+  {
+    "id": "S00015",
+    "en": "Win battle (KP+2)",
+    "fr": "Remporter le combat (PK+2)"
+  },
+  {
+    "id": "S00016",
+    "en": "Win battle (KP+3)",
+    "fr": "Remporter le combat (PK+3)"
+  },
+  {
+    "id": "S00017",
+    "en": "Win within 10 seconds",
+    "fr": "Gagner en moins de 10s"
+  },
+  {
+    "id": "S00018",
+    "en": "Win within 20 seconds",
+    "fr": "Gagner en moins de 20s"
+  },
+  {
+    "id": "S00019",
+    "en": "Win within 20 seconds (KP+2)",
+    "fr": "Gagner en moins de 20s (PK+2)"
+  },
+  {
+    "id": "S00020",
+    "en": "Win within 30 seconds",
+    "fr": "Gagner en moins de 30s"
+  },
+  {
+    "id": "S00021",
+    "en": "Booster acc. multiplier ≧ 8x (KP+1)",
+    "fr": "Multiplicateur acc. ≧ 8x (PK+1)"
+  },
+  {
+    "id": "S00022",
+    "en": "Keep foe from getting EX Cores",
+    "fr": "Empêcher l'ennemi de prendre des Cœurs EX"
+  },
+  {
+    "id": "S00023",
+    "en": "Keep foe's booster acc. multiplier at 1.0 (KP+1)",
+    "fr": "Maintenir le multiplicateur acc. ennemi à 1.0 (PK+1)"
+  },
+  {
+    "id": "S00024",
+    "en": "BRV Break within 30 sec",
+    "fr": "Choc Bravoure en moins de 30 s"
+  },
+  {
+    "id": "S00025",
+    "en": "Wall Rush within 30 seconds",
+    "fr": "Projection en moins de 30 s"
+  },
+  {
+    "id": "S00026",
+    "en": "HP attack within 30 seconds",
+    "fr": "Attaque PV en moins de 30 s"
+  },
+  {
+    "id": "S00027",
+    "en": "EX Burst within 30 seconds",
+    "fr": "Exploit EX en moins de 30 s"
+  },
+  {
+    "id": "S00028",
+    "en": "Battlegen within 30 seconds",
+    "fr": "Génération en moins de 30 s"
+  },
+  {
+    "id": "S00029",
+    "en": "Critical hit within 30 seconds",
+    "fr": "Coup critique en moins de 30 s"
+  },
+  {
+    "id": "S00030",
+    "en": "Win within 60 seconds",
+    "fr": "Gagner en moins de 60 s"
+  },
+  {
+    "id": "S00031",
+    "en": "Win within 90 seconds",
+    "fr": "Gagner en moins de 90 s"
+  },
+  {
+    "id": "S00032",
+    "en": "BRV Break within 60 sec",
+    "fr": "Choc Bravoure en moins de 60 s"
+  },
+  {
+    "id": "S00033",
+    "en": "BRV Break within 90 sec",
+    "fr": "Choc Bravoure en moins de 90 s"
+  },
+  {
+    "id": "S00034",
+    "en": "Win within 5 seconds",
+    "fr": "Gagner en moins de 5 s"
+  },
+  {
+    "id": "S00035",
+    "en": "None",
+    "fr": "Aucun"
+  },
+  {
+    "id": "S00036",
+    "en": "Old Chaos Shrine (Ω)",
+    "fr": "Ancien Sanctuaire du Chaos (Ω)"
+  },
+  {
+    "id": "S00037",
+    "en": "Pandaemonium (Ω)",
+    "fr": "Pandaemonium (Ω)"
+  },
+  {
+    "id": "S00038",
+    "en": "World of Darkness (Ω)",
+    "fr": "Monde des Ténèbres (Ω)"
+  },
+  {
+    "id": "S00039",
+    "en": "Lunar Subterrane (Ω)",
+    "fr": "Souterrain Lunaire (Ω)"
+  },
+  {
+    "id": "S00040",
+    "en": "The Rift (Ω)",
+    "fr": "La Faille (Ω)"
+  },
+  {
+    "id": "S00041",
+    "en": "Kefka's Tower (Ω)",
+    "fr": "Tour de Kefka (Ω)"
+  },
+  {
+    "id": "S00042",
+    "en": "Planet's Core (Ω)",
+    "fr": "Cœur de la Planète (Ω)"
+  },
+  {
+    "id": "S00043",
+    "en": "Ultimecia's Castle (Ω)",
+    "fr": "Château d'Ultimecia (Ω)"
+  },
+  {
+    "id": "S00044",
+    "en": "Crystal World (Ω)",
+    "fr": "Monde de Cristal (Ω)"
+  },
+  {
+    "id": "S00045",
+    "en": "Dream's End (Ω)",
+    "fr": "Fin du Rêve (Ω)"
+  },
+  {
+    "id": "S00046",
+    "en": "Edge of Madness (Ω)",
+    "fr": "Confins de la Folie (Ω)"
+  },
+  {
+    "id": "S00047",
+    "en": "Order's Sanctuary (Ω)",
+    "fr": "Sanctuaire de l'Ordre (Ω)"
+  },
+  {
+    "id": "S00048",
+    "en": "Old Chaos Shrine",
+    "fr": "Ancien Sanctuaire du Chaos"
+  },
+  {
+    "id": "S00049",
+    "en": "Pandaemonium",
+    "fr": "Pandaemonium"
+  },
+  {
+    "id": "S00050",
+    "en": "World of Darkness",
+    "fr": "Monde des Ténèbres"
+  },
+  {
+    "id": "S00051",
+    "en": "Lunar Subterrane",
+    "fr": "Souterrain Lunaire"
+  },
+  {
+    "id": "S00052",
+    "en": "The Rift",
+    "fr": "La Faille"
+  },
+  {
+    "id": "S00053",
+    "en": "Kefka's Tower",
+    "fr": "Tour de Kefka"
+  },
+  {
+    "id": "S00054",
+    "en": "Planet's Core",
+    "fr": "Cœur de la Planète"
+  },
+  {
+    "id": "S00055",
+    "en": "Ultimecia's Castle",
+    "fr": "Château d'Ultimecia"
+  },
+  {
+    "id": "S00056",
+    "en": "Crystal World",
+    "fr": "Monde de Cristal"
+  },
+  {
+    "id": "S00057",
+    "en": "Dream's End",
+    "fr": "Fin du Rêve"
+  },
+  {
+    "id": "S00058",
+    "en": "Edge of Madness",
+    "fr": "Confins de la Folie"
+  },
+  {
+    "id": "S00059",
+    "en": "Order's Sanctuary",
+    "fr": "Sanctuaire de l'Ordre"
+  },
+  {
+    "id": "S00060",
+    "en": "Empyreal Paradox (Ω)",
+    "fr": "Paradoxe Empyréen (Ω)"
+  },
+  {
+    "id": "S00061",
+    "en": "Sky Fortress Bahamut (Ω)",
+    "fr": "Forteresse volante Bahamut (Ω)"
+  },
+  {
+    "id": "S00062",
+    "en": "Orphan's Cradle (Ω)",
+    "fr": "Berceau d'Orphan (Ω)"
+  },
+  {
+    "id": "S00063",
+    "en": "Empyreal Paradox",
+    "fr": "Paradoxe Empyréen"
+  },
+  {
+    "id": "S00064",
+    "en": "Sky Fortress Bahamut",
+    "fr": "Forteresse volante Bahamut"
+  },
+  {
+    "id": "S00065",
+    "en": "Orphan's Cradle",
+    "fr": "Berceau d'Orphan"
+  },
+  {
+    "id": "S00066",
+    "en": "Pandaemonium - Top Floor",
+    "fr": "Pandaemonium - Dernier étage"
+  },
+  {
+    "id": "S00067",
+    "en": "Crystal Tower",
+    "fr": "Tour de Cristal"
+  },
+  {
+    "id": "S00068",
+    "en": "Phantom Train",
+    "fr": "Train Fantôme"
+  },
+  {
+    "id": "S00069",
+    "en": "M.S. Prima Vista",
+    "fr": "Prima Vista"
+  },
+  {
+    "id": "S00070",
+    "en": "Cornelia Plains",
+    "fr": "Plaines de Cornélia"
+  },
+  {
+    "id": "S00071",
+    "en": "Ancient Volcano Ring - Gulg",
+    "fr": "Cercle du Mont Gulg"
+  },
+  {
+    "id": "S00072",
+    "en": "Elven Snowfields",
+    "fr": "Plaines enneigées des Elfes"
+  },
+  {
+    "id": "S00073",
+    "en": "Melmond Fens",
+    "fr": "Marais de Melmond"
+  },
+  {
+    "id": "S00074",
+    "en": "Mirage Sandsea",
+    "fr": "Mer de sable des mirages"
+  },
+  {
+    "id": "S00075",
+    "en": "Bahamut Isles",
+    "fr": "Îles Bahamut"
+  },
+  {
+    "id": "S00076",
+    "en": "Land of Discord",
+    "fr": "Terre de la Discorde"
+  },
+  {
+    "id": "S00077",
+    "en": "Warrior of Light",
+    "fr": "Guerrier de la Lumière"
+  },
+  {
+    "id": "S00078",
+    "en": "Garland",
+    "fr": "Garland"
+  },
+  {
+    "id": "S00079",
+    "en": "Firion",
+    "fr": "Firion"
+  },
+  {
+    "id": "S00080",
+    "en": "The Emperor",
+    "fr": "L'Empereur"
+  },
+  {
+    "id": "S00081",
+    "en": "Onion Knight",
+    "fr": "Chevalier Oignon"
+  },
+  {
+    "id": "S00082",
+    "en": "Cloud of Darkness",
+    "fr": "Nuage des Ténèbres"
+  },
+  {
+    "id": "S00083",
+    "en": "Cecil",
+    "fr": "Cécil"
+  },
+  {
+    "id": "S00084",
+    "en": "Golbez",
+    "fr": "Golbez"
+  },
+  {
+    "id": "S00085",
+    "en": "Bartz",
+    "fr": "Bartz"
+  },
+  {
+    "id": "S00086",
+    "en": "Exdeath",
+    "fr": "Exdeath"
+  },
+  {
+    "id": "S00087",
+    "en": "Terra",
+    "fr": "Terra"
+  },
+  {
+    "id": "S00088",
+    "en": "Kefka",
+    "fr": "Kefka"
+  },
+  {
+    "id": "S00089",
+    "en": "Cloud",
+    "fr": "Cloud"
+  },
+  {
+    "id": "S00090",
+    "en": "Sephiroth",
+    "fr": "Séphiroth"
+  },
+  {
+    "id": "S00091",
+    "en": "Squall",
+    "fr": "Squall"
+  },
+  {
+    "id": "S00092",
+    "en": "Ultimecia",
+    "fr": "Ultimecia"
+  },
+  {
+    "id": "S00093",
+    "en": "Zidane",
+    "fr": "Djidane"
+  },
+  {
+    "id": "S00094",
+    "en": "Kuja",
+    "fr": "Kuja"
+  },
+  {
+    "id": "S00095",
+    "en": "Tidus",
+    "fr": "Tidus"
+  },
+  {
+    "id": "S00096",
+    "en": "Jecht",
+    "fr": "Jecht"
+  },
+  {
+    "id": "S00097",
+    "en": "Chaos",
+    "fr": "Chaos"
+  },
+  {
+    "id": "S00098",
+    "en": "Shantotto",
+    "fr": "Shantotto"
+  },
+  {
+    "id": "S00099",
+    "en": "Gabranth",
+    "fr": "Gabranth"
+  }
+]

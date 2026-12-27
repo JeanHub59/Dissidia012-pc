@@ -1,0 +1,71 @@
+{
+  "type": "arc",
+  "hash": "4EA14BA3",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "It's not...over yet!",
+          "fr": "Ce n'est pas... encore fini !"
+        },
+        {
+          "id": 1,
+          "en": "Not bad at all...",
+          "fr": "Pas mal du tout..."
+        },
+        {
+          "id": 2,
+          "en": "Like I said...",
+          "fr": "Comme je te l'ai dit..."
+        },
+        {
+          "id": 3,
+          "en": "I won't give up on my dream...",
+          "fr": "Je n'abandonnerai pas mon rêve..."
+        },
+        {
+          "id": 4,
+          "en": "Yeah. But...",
+          "fr": "Oui, mais..."
+        },
+        {
+          "id": 5,
+          "en": "I can't be like you.",
+          "fr": "Je ne peux pas. Je ne suis pas comme\ntoi."
+        },
+        {
+          "id": 6,
+          "en": "Why not?",
+          "fr": "Pourquoi ne changerais-tu pas ?"
+        },
+        {
+          "id": 7,
+          "en": "I've looked, but I'm still empty-handed.",
+          "fr": "J'ai cherché quelque chose en quoi\ncroire, mais je n'ai toujours rien trouvé."
+        },
+        {
+          "id": 8,
+          "en": "And without a dream, what do you\nsuppose I should do?",
+          "fr": "Que penses-tu que je devrais faire ?"
+        },
+        {
+          "id": 9,
+          "en": "Sorry. Didn't mean to confuse you.",
+          "fr": "Pardon, je ne voulais pas t'ennuyer\navec ça."
+        },
+        {
+          "id": 10,
+          "en": "(Maybe what I'm looking for...)",
+          "fr": "(Peut-être que je ne cherche pas...)"
+        },
+        {
+          "id": 11,
+          "en": "(isn't here...)",
+          "fr": "(au bon endroit...)"
+        }
+      ]
+    }
+  ]
+}

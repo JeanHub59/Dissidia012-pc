@@ -1,0 +1,61 @@
+{
+  "type": "arc",
+  "hash": "1A2D3425",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "It's here. Something powerful is close by.",
+          "fr": "C'est ici. Il y a quelque chose de très puissant\ntout près."
+        },
+        {
+          "id": 1,
+          "en": "I don't see anything unusual.",
+          "fr": "Je ne vois rien d'anormal."
+        },
+        {
+          "id": 2,
+          "en": "Let me go take a look around and―",
+          "fr": "Je vais aller faire un tour pour voir."
+        },
+        {
+          "id": 3,
+          "en": "Terra?",
+          "fr": "Terra ?"
+        },
+        {
+          "id": 4,
+          "en": "What is...this voice...in my head!?",
+          "fr": "Mais qu'est-ce que c'est que cette voix dans\nma tête ?!"
+        },
+        {
+          "id": 5,
+          "en": "No! What is this... Aaagh!",
+          "fr": "Non ! Qu'est-ce... ? Aaaah !"
+        },
+        {
+          "id": 6,
+          "en": "Terra?",
+          "fr": "Terra ?"
+        },
+        {
+          "id": 7,
+          "en": "What's going on!?",
+          "fr": "Que se passe-t-il Terra ?!"
+        },
+        {
+          "id": 8,
+          "en": "Terra, what are you doing?\nDon't you recognize me!?",
+          "fr": "Terra, que fais-tu ?\nTu ne me reconnais pas ?!"
+        },
+        {
+          "id": 9,
+          "en": "Looks like I have no choice but to fight!",
+          "fr": "On dirait que je n'ai pas d'autre choix que de\nme battre !"
+        }
+      ]
+    }
+  ]
+}

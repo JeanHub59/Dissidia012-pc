@@ -1,0 +1,2542 @@
+{
+  "hash": "0xD0A5D92F",
+  "type": "mess",
+  "subtable_count": 4,
+  "total_strings": 502,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 74,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Auto Berserk explanation",
+          "fr": "Explication Auto-Furie"
+        },
+        {
+          "id": 1,
+          "en": "Auto Reraise explanation",
+          "fr": "Explication Auto-Auréole"
+        },
+        {
+          "id": 2,
+          "en": "Auto Regen explanation",
+          "fr": "Explication Auto-Récup"
+        },
+        {
+          "id": 3,
+          "en": "Auto Hold explanation",
+          "fr": "Explication Auto-Blocage"
+        },
+        {
+          "id": 4,
+          "en": "Auto Copy explanation",
+          "fr": "Explication Auto-Copie"
+        },
+        {
+          "id": 5,
+          "en": "Auto Dispel explanation",
+          "fr": "Explication Auto-Dissipation"
+        },
+        {
+          "id": 6,
+          "en": "Berserk explanation",
+          "fr": "Explication Furie"
+        },
+        {
+          "id": 7,
+          "en": "Reraise explanation",
+          "fr": "Explication Auréole"
+        },
+        {
+          "id": 8,
+          "en": "Regen explanation",
+          "fr": "Explication Récup"
+        },
+        {
+          "id": 9,
+          "en": "Hold explanation",
+          "fr": "Explication Blocage"
+        },
+        {
+          "id": 10,
+          "en": "Copy explanation",
+          "fr": "Explication Copie"
+        },
+        {
+          "id": 11,
+          "en": "Dispel explanation",
+          "fr": "Explication Dissipation"
+        },
+        {
+          "id": 12,
+          "en": "Temper explanation",
+          "fr": "Explication Trempe"
+        },
+        {
+          "id": 13,
+          "en": "Bubble explanation",
+          "fr": "Explication Bulle"
+        },
+        {
+          "id": 14,
+          "en": "Bravery shielded for a time.\nDuration longer than Auto.",
+          "fr": "Bravoure protégée un moment.\nDurée plus longue qu'en Auto."
+        },
+        {
+          "id": 15,
+          "en": "Bravery shielded for a time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when BRV = 50% base value.<U+0011>d<U+001B>",
+          "fr": "Bravoure protégée un moment.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si BRV = 50 % valeur de base.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 16,
+          "en": "Protected from Break for a time.\nBRV is restored to base value.\nDuration longer than Auto.",
+          "fr": "Protégé du Choc Bravoure un moment.\nBRV restaurée à sa valeur de base.\nDurée plus longue qu'en Auto."
+        },
+        {
+          "id": 17,
+          "en": "Protected from Break for a time.\nBRV is restored to base value.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when BRV = 50% base value.<U+0011>d<U+001B>",
+          "fr": "Protégé du Choc Bravoure un moment.\nBRV restaurée à sa valeur de base.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si BRV = 50 % valeur de base.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 18,
+          "en": "Bravery frozen for a short time.\nDuration is shorter than Auto, but\ncan be devastating if timed right.",
+          "fr": "Bravoure figée un court instant.\nDurée plus courte qu'en Auto, mais\nredoutable au bon moment."
+        },
+        {
+          "id": 19,
+          "en": "Bravery frozen for a short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when stage bravery gained.<U+0011>d<U+001B>",
+          "fr": "Bravoure figée un court instant.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de Bravoure d'arène.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 20,
+          "en": "Bravery rises for a short time.\nMore effective than Auto.",
+          "fr": "La Bravoure augmente un court instant.\nPlus efficace qu'en Auto."
+        },
+        {
+          "id": 21,
+          "en": "Bravery rises for a short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when BRV = 50% base value.<U+0011>d<U+001B>",
+          "fr": "La Bravoure augmente un court instant.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si BRV = 50 % valeur de base.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 22,
+          "en": "Opponent's bravery prevented\nfrom rising for a short time.\nDuration longer than Auto.",
+          "fr": "Empêche la Bravoure adverse\nd'augmenter un court instant.\nDurée plus longue qu'en Auto."
+        },
+        {
+          "id": 23,
+          "en": "Opponent's bravery prevented\nfrom rising for a short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto summon when foe's BRV = 0.<U+0011>d<U+001B>",
+          "fr": "Empêche la Bravoure adverse\nd'augmenter un court instant.\n<U+0010>Ł<U+FF41><U+0011>ZInvocation auto si BRV ennemie = 0.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 24,
+          "en": "Opponent's bravery halved for a\nshort time. Base bravery halved.\nDuration longer than Auto.",
+          "fr": "Bravoure adverse réduite de moitié\nun court instant. BRV de base divisée par 2.\nDurée plus longue qu'en Auto."
+        },
+        {
+          "id": 25,
+          "en": "Opponent's bravery halved for a\nshort time. Base bravery halved.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe gains stage BRV.<U+0011>d<U+001B>",
+          "fr": "Bravoure adverse réduite de moitié\nun court instant. BRV de base divisée par 2.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de BRV d'arène ennemi.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 26,
+          "en": "Opponent's summons sealed for\na short time. Duration longer\nthan Auto.",
+          "fr": "Scelle les invocations adverses\nun court instant. Durée plus longue\nqu'en Auto."
+        },
+        {
+          "id": 27,
+          "en": "Opponent's summons sealed for\na short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe gains stage bravery.<U+0011>d<U+001B>",
+          "fr": "Scelle les invocations adverses\nun court instant.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de Bravoure d'arène ennemi.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 28,
+          "en": "Opponent's bravery decreases\nfor a short period of time.\nMore effective than Auto.",
+          "fr": "La Bravoure adverse diminue\npendant un court instant.\nPlus efficace qu'en Auto."
+        },
+        {
+          "id": 29,
+          "en": "Opponent's bravery decreases\nfor a short period of time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe gains stage bravery.<U+0011>d<U+001B>",
+          "fr": "La Bravoure adverse diminue\npendant un court instant.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de Bravoure d'arène ennemi.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 30,
+          "en": "Copies opponent's bravery.",
+          "fr": "Copie la Bravoure de l'ennemi."
+        },
+        {
+          "id": 31,
+          "en": "Copies opponent's bravery.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe's BRV = 3x base.<U+0011>d<U+001B>",
+          "fr": "Copie la Bravoure de l'ennemi.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si BRV ennemie = 3x valeur de base.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 32,
+          "en": "Matches opponent's bravery to\nyours.",
+          "fr": "Aligne la Bravoure de l'ennemi\nsur la vôtre."
+        },
+        {
+          "id": 33,
+          "en": "Matches opponent's bravery to\nyours.\n<U+0010>Ł<U+FF41><U+0011>ZAuto summon when bravery = 0.<U+0011>d<U+001B>",
+          "fr": "Aligne la Bravoure de l'ennemi\nsur la vôtre.\n<U+0010>Ł<U+FF41><U+0011>ZInvocation auto si Bravoure = 0.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 34,
+          "en": "50% chance of inflicting Break.",
+          "fr": "50 % de chances d'infliger un Choc Bravoure."
+        },
+        {
+          "id": 35,
+          "en": "50% chance of inflicting Break.\n<U+0010>Ł<U+FF41><U+0011>ZAuto summon when near death.<U+0011>d<U+001B>",
+          "fr": "50 % de chances d'infliger un Choc Bravoure.\n<U+0010>Ł<U+FF41><U+0011>ZInvocation auto en état critique.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 36,
+          "en": "Bravery boosted to 150%.",
+          "fr": "Bravoure augmentée à 150 %."
+        },
+        {
+          "id": 37,
+          "en": "Bravery boosted to 150%.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when stage bravery gained.<U+0011>d<U+001B>",
+          "fr": "Bravoure augmentée à 150 %.\n<U+0010>Ł<U+FF41><U+0011>ZAuto si gain de Bravoure d'arène.<U+0011>d<U+001B>"
+        },
+        {
+          "id": 38,
+          "en": "Opponent's bravery falls to 0\nafter a set period of time.",
+          "fr": "La Bravoure de l'ennemi tombe à 0\nau bout d'un certain temps."
+        },
+        {
+          "id": 39,
+          "en": "Opponent's bravery frozen\nafter a set period of time.",
+          "fr": "La Bravoure de l'ennemi est figée\nau bout d'un certain temps."
+        },
+        {
+          "id": 40,
+          "en": "Opponent's bravery switched\nwith yours after a set period\nof time.",
+          "fr": "La Bravoure de l'ennemi est échangée\navec la vôtre au bout d'un certain\ntemps."
+        },
+        {
+          "id": 41,
+          "en": "Bravery tripled after a set\nperiod of time.",
+          "fr": "Bravoure triplée au bout d'un\ncertain temps."
+        },
+        {
+          "id": 42,
+          "en": "When opponent calls a summon,\ntheir bravery falls to 0.",
+          "fr": "Quand l'ennemi invoque,\nsa Bravoure tombe à 0."
+        },
+        {
+          "id": 43,
+          "en": "When opponent calls a summon,\ntheir bravery is frozen.",
+          "fr": "Quand l'ennemi invoque,\nsa Bravoure est figée."
+        },
+        {
+          "id": 44,
+          "en": "When opponent calls a summon,\ntheir bravery swaps with yours.",
+          "fr": "Quand l'ennemi invoque,\nsa Bravoure s'échange avec la vôtre."
+        },
+        {
+          "id": 45,
+          "en": "When opponent calls a summon,\nyour bravery is tripled.",
+          "fr": "Quand l'ennemi invoque,\nvotre Bravoure est triplée."
+        },
+        {
+          "id": 46,
+          "en": "For a period of time, bravery\ntripled when you take HP\ndamage.",
+          "fr": "Pendant un certain temps, Bravoure\ntriplée quand vous subissez des\ndégâts PV."
+        },
+        {
+          "id": 47,
+          "en": "For a period of time, absorb\ndouble the opponent's bravery\nwhen you take HP damage.",
+          "fr": "Pendant un certain temps, absorbe\nle double de la Bravoure adverse\nquand vous subissez des dégâts PV."
+        },
+        {
+          "id": 48,
+          "en": "For a period of time, when you\ndeal HP damage, opponent's\nbravery is halved.",
+          "fr": "Pendant un certain temps, quand vous\ninfligez des dégâts PV, la Bravoure\nadverse est réduite de moitié."
+        },
+        {
+          "id": 49,
+          "en": "Will either seal summons,\ninduce a summon, or destroy\nopponent's Summonstone.",
+          "fr": "Scelle les invocations, force une\ninvocation ou détruit la Chimérite\nde l'ennemi."
+        },
+        {
+          "id": 50,
+          "en": "Both fighters' bravery values\nare randomly shuffled.",
+          "fr": "Les valeurs de Bravoure des deux\ncombattants sont mélangées."
+        },
+        {
+          "id": 51,
+          "en": "Who knows what will happen...",
+          "fr": "Qui sait ce qui va se passer..."
+        },
+        {
+          "id": 52,
+          "en": "After a set period of time,\nopponent takes BRV damage\ncorresponding to your bravery.",
+          "fr": "Au bout d'un certain temps,\nl'ennemi subit des dégâts BRV\néquivalents à votre Bravoure."
+        },
+        {
+          "id": 53,
+          "en": "One digit of the opponent's\nbravery is blown away.",
+          "fr": "Un chiffre de la Bravoure de\nl'ennemi est soufflé."
+        },
+        {
+          "id": 54,
+          "en": "Opponent cannot see bravery\nfor a short period.",
+          "fr": "L'adversaire ne peut plus voir la\nBravoure pendant un court instant."
+        },
+        {
+          "id": 55,
+          "en": "After a set period of time,\nopponent loses bravery equal\nto the HP damage you take.",
+          "fr": "Au bout d'un certain temps,\nl'ennemi perd autant de Bravoure\nque les dégâts PV que vous subissez."
+        },
+        {
+          "id": 56,
+          "en": "Inflicts Break if opponent's\nbravery is a multiple of 5.",
+          "fr": "Inflige un Choc Bravoure si la\nBravoure adverse est un multiple de 5."
+        },
+        {
+          "id": 57,
+          "en": "Opponent's bravery is\nreduced by 1000.",
+          "fr": "La Bravoure de l'ennemi est\nréduite de 1000."
+        },
+        {
+          "id": 58,
+          "en": "Constantly reduces foe's\nbravery. The closer you are,\nthe greater the reduction.",
+          "fr": "Réduit constamment la Bravoure\nadverse. Plus vous êtes proche,\nplus la réduction est forte."
+        },
+        {
+          "id": 59,
+          "en": "Bravery doubled, but\nafterwards, quickly falls.",
+          "fr": "Bravoure doublée, mais\nchute rapidement par la suite."
+        },
+        {
+          "id": 60,
+          "en": "Bravery halved, but\nafterwards, quickly rises.",
+          "fr": "Bravoure réduite de moitié, mais\naugmente rapidement par la suite."
+        },
+        {
+          "id": 61,
+          "en": "For a short period, recover BRV\nto base value more quickly.",
+          "fr": "Pendant un court instant, récupère\nla BRV de base plus rapidement."
+        },
+        {
+          "id": 62,
+          "en": "A strike with the strongest of\nswords triples your bravery.\nBut if you're unlucky...",
+          "fr": "Un coup de la plus puissante des\népées triple votre Bravoure.\nMais si la chance vous fuit..."
+        },
+        {
+          "id": 63,
+          "en": "Focuses a massive energy beam\nat the foe, inflicting Break\nafter a set period of time.",
+          "fr": "Concentre un rayon d'énergie massif\nsur l'ennemi, infligeant un Choc\nBravoure après un certain temps."
+        },
+        {
+          "id": 64,
+          "en": "For a short period, opponent's\nbravery severely decreases.",
+          "fr": "Pendant un court instant, la Bravoure\nde l'ennemi diminue fortement."
+        },
+        {
+          "id": 65,
+          "en": "Constantly reduces foe's\nBRV. The farther you are,\nthe greater the reduction.",
+          "fr": "Réduit constamment la BRV\nadverse. Plus vous êtes loin,\nplus la réduction est forte."
+        },
+        {
+          "id": 66,
+          "en": "Cancels opponent's Break status.",
+          "fr": "Annule l'état Choc Bravoure\nde l'ennemi."
+        },
+        {
+          "id": 67,
+          "en": "Transfers 30% of both\nfighters' bravery to stage\nbravery.",
+          "fr": "Transfère 30 % de la Bravoure\ndes deux combattants vers la\nBravoure d'arène."
+        },
+        {
+          "id": 68,
+          "en": "Nullifies active summon effects.",
+          "fr": "Annule les effets d'invocation\nen cours."
+        },
+        {
+          "id": 69,
+          "en": "For a short period, receive stage\nbravery after suffering an Assist\nBreak or EX Break.",
+          "fr": "Pendant un court instant, octroie la\nBravoure d'arène après avoir subi\nun Choc Soutien ou un Choc EX."
+        },
+        {
+          "id": 70,
+          "en": "Inflicts Break if opponent's\nbravery value is 9999.",
+          "fr": "Inflige un Choc Bravoure si la\nBravoure adverse vaut 9999."
+        },
+        {
+          "id": 71,
+          "en": "Doubles stage bravery and\ndoubles base bravery for a set\nperiod.",
+          "fr": "Double la Bravoure d'arène et\ndouble la Bravoure de base pendant\nun certain temps."
+        },
+        {
+          "id": 72,
+          "en": "Resets stage bravery to 0.",
+          "fr": "Réinitialise la Bravoure d'arène à 0."
+        },
+        {
+          "id": 73,
+          "en": "One of the four Fiends's powers\nare activated at random.",
+          "fr": "Active aléatoirement le pouvoir\nde l'un des Quatre Démons."
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "count": 207,
+      "entries": [
+        {
+          "id": 0,
+          "en": "012 - Prologue",
+          "fr": "012 - Prologue"
+        },
+        {
+          "id": 1,
+          "en": "012 - Chapter 1",
+          "fr": "012 - Chapitre 1"
+        },
+        {
+          "id": 2,
+          "en": "012 - Chapter 2",
+          "fr": "012 - Chapitre 2"
+        },
+        {
+          "id": 3,
+          "en": "012 - Chapter 3",
+          "fr": "012 - Chapitre 3"
+        },
+        {
+          "id": 4,
+          "en": "012 - Chapter 4",
+          "fr": "012 - Chapitre 4"
+        },
+        {
+          "id": 5,
+          "en": "012 - Chapter 5",
+          "fr": "012 - Chapitre 5"
+        },
+        {
+          "id": 6,
+          "en": "012 - Chapter 6",
+          "fr": "012 - Chapitre 6"
+        },
+        {
+          "id": 7,
+          "en": "012 - Chapter 7",
+          "fr": "012 - Chapitre 7"
+        },
+        {
+          "id": 8,
+          "en": "012 - Epilogue",
+          "fr": "012 - Épilogue"
+        },
+        {
+          "id": 9,
+          "en": "KP Baron",
+          "fr": "Baron des PK"
+        },
+        {
+          "id": 10,
+          "en": "KP Millionaire",
+          "fr": "Millionnaire en PK"
+        },
+        {
+          "id": 11,
+          "en": "Chain Czar",
+          "fr": "Roi des enchaînements"
+        },
+        {
+          "id": 12,
+          "en": "Chain Striker",
+          "fr": "As de l'enchaînement"
+        },
+        {
+          "id": 13,
+          "en": "Treasure Hunter",
+          "fr": "Chasseur de trésors"
+        },
+        {
+          "id": 14,
+          "en": "High Stakes",
+          "fr": "Gros parieur"
+        },
+        {
+          "id": 15,
+          "en": "Excavator",
+          "fr": "Excavateur"
+        },
+        {
+          "id": 16,
+          "en": "013 - Prologue",
+          "fr": "013 - Prologue"
+        },
+        {
+          "id": 17,
+          "en": "013 - Epilogue Challenger",
+          "fr": "013 - Épilogue (Défi)"
+        },
+        {
+          "id": 18,
+          "en": "013 - Epilogue",
+          "fr": "013 - Épilogue"
+        },
+        {
+          "id": 19,
+          "en": "Legionnaire",
+          "fr": "Légionnaire"
+        },
+        {
+          "id": 20,
+          "en": "Time Keeper",
+          "fr": "Maître du temps"
+        },
+        {
+          "id": 21,
+          "en": "Mark of a Lady",
+          "fr": "Marque d'une dame"
+        },
+        {
+          "id": 22,
+          "en": "Ravager",
+          "fr": "Ravageur"
+        },
+        {
+          "id": 23,
+          "en": "Gaia Shard",
+          "fr": "Éclat de Gaïa"
+        },
+        {
+          "id": 24,
+          "en": "Lufenian Chime",
+          "fr": "Carillon lufénien"
+        },
+        {
+          "id": 35,
+          "en": "The Dragon King",
+          "fr": "Le Roi Dragon"
+        },
+        {
+          "id": 36,
+          "en": "Miracle Worker",
+          "fr": "Faiseur de miracles"
+        },
+        {
+          "id": 37,
+          "en": "Bookworm",
+          "fr": "Rat de bibliothèque"
+        },
+        {
+          "id": 48,
+          "en": "Arcade Rat",
+          "fr": "Accro à l'Arcade"
+        },
+        {
+          "id": 49,
+          "en": "Time Attacker",
+          "fr": "Contre-la-montre"
+        },
+        {
+          "id": 50,
+          "en": "I Love a Brawl",
+          "fr": "Fana de bagarre"
+        },
+        {
+          "id": 51,
+          "en": "The Road to Conquest",
+          "fr": "En route pour la conquête"
+        },
+        {
+          "id": 52,
+          "en": "World Champs",
+          "fr": "Champions du monde"
+        },
+        {
+          "id": 53,
+          "en": "Battle 'Em All",
+          "fr": "Tous au tapis !"
+        },
+        {
+          "id": 54,
+          "en": "World Warrior",
+          "fr": "Guerrier mondial"
+        },
+        {
+          "id": 55,
+          "en": "Hard Habit to Break",
+          "fr": "Choc après choc"
+        },
+        {
+          "id": 56,
+          "en": "Time for Some Action",
+          "fr": "Place à l'action"
+        },
+        {
+          "id": 57,
+          "en": "Two Piece and a Biscuit",
+          "fr": "Combo gagnant"
+        },
+        {
+          "id": 58,
+          "en": "The Most Valiant of All",
+          "fr": "Le plus vaillant"
+        },
+        {
+          "id": 59,
+          "en": "Test One's Mettle",
+          "fr": "Épreuve de force"
+        },
+        {
+          "id": 60,
+          "en": "Hit Where It Hurts",
+          "fr": "Là où ça fait mal"
+        },
+        {
+          "id": 61,
+          "en": "Impenetrable Defense",
+          "fr": "Défense impénétrable"
+        },
+        {
+          "id": 62,
+          "en": "Artful Dodger",
+          "fr": "As de l'esquive"
+        },
+        {
+          "id": 63,
+          "en": "Core Blimey",
+          "fr": "Chasseur de Cœurs"
+        },
+        {
+          "id": 64,
+          "en": "Modus EX-perandi",
+          "fr": "Mode EX-périmenté"
+        },
+        {
+          "id": 65,
+          "en": "Out for Revenge",
+          "fr": "Soif de vengeance"
+        },
+        {
+          "id": 66,
+          "en": "Rejuvenation",
+          "fr": "Cure de jouvence"
+        },
+        {
+          "id": 67,
+          "en": "Go Out With a Bang",
+          "fr": "Sortie explosive"
+        },
+        {
+          "id": 68,
+          "en": "Road Trip",
+          "fr": "Virée en équipe"
+        },
+        {
+          "id": 69,
+          "en": "Tag-Team",
+          "fr": "Duo de choc"
+        },
+        {
+          "id": 70,
+          "en": "Suckerpunch",
+          "fr": "Coup en traître"
+        },
+        {
+          "id": 71,
+          "en": "Bravery Bandits",
+          "fr": "Voleurs de Bravoure"
+        },
+        {
+          "id": 72,
+          "en": "Shilly-shally",
+          "fr": "Indécis"
+        },
+        {
+          "id": 73,
+          "en": "On the Level",
+          "fr": "À armes égales"
+        },
+        {
+          "id": 74,
+          "en": "Greenhorn",
+          "fr": "Bleusaille"
+        },
+        {
+          "id": 75,
+          "en": "Intermediary",
+          "fr": "Intermédiaire"
+        },
+        {
+          "id": 76,
+          "en": "Virtuoso",
+          "fr": "Virtuose"
+        },
+        {
+          "id": 77,
+          "en": "Item Collector",
+          "fr": "Collectionneur d'objets"
+        },
+        {
+          "id": 78,
+          "en": "Goal Getter",
+          "fr": "Chasseur d'objectifs"
+        },
+        {
+          "id": 79,
+          "en": "Marathon",
+          "fr": "Marathonien"
+        },
+        {
+          "id": 80,
+          "en": "One for the Record Books",
+          "fr": "Dans les annales"
+        },
+        {
+          "id": 81,
+          "en": "Pugilist Pointillist",
+          "fr": "Pointilliste pugiliste"
+        },
+        {
+          "id": 82,
+          "en": "Hope They're All Gold",
+          "fr": "Tout en or"
+        },
+        {
+          "id": 83,
+          "en": "Referee",
+          "fr": "Arbitre"
+        },
+        {
+          "id": 84,
+          "en": "Taskmaster",
+          "fr": "Maître d'œuvre"
+        },
+        {
+          "id": 85,
+          "en": "Magistrate",
+          "fr": "Magistrat"
+        },
+        {
+          "id": 86,
+          "en": "A Fistful of Gil",
+          "fr": "Pour une poignée de gils"
+        },
+        {
+          "id": 87,
+          "en": "It's Got AP-peal",
+          "fr": "Pluie de PC"
+        },
+        {
+          "id": 88,
+          "en": "Bonus Round",
+          "fr": "Manche bonus"
+        },
+        {
+          "id": 89,
+          "en": "PP Baron",
+          "fr": "Baron des PP"
+        },
+        {
+          "id": 90,
+          "en": "Master of Disguise",
+          "fr": "Maître du déguisement"
+        },
+        {
+          "id": 91,
+          "en": "Jacks of All Trades",
+          "fr": "Touche-à-tout"
+        },
+        {
+          "id": 92,
+          "en": "Loaded for Bear",
+          "fr": "Armé jusqu'aux dents"
+        },
+        {
+          "id": 93,
+          "en": "Fashion Conscious",
+          "fr": "Féru de mode"
+        },
+        {
+          "id": 94,
+          "en": "A Little Help from My Friends",
+          "fr": "Avec l'aide de mes amis"
+        },
+        {
+          "id": 95,
+          "en": "Mass Production",
+          "fr": "Production de masse"
+        },
+        {
+          "id": 96,
+          "en": "Battlegenesis Does",
+          "fr": "Génération en série"
+        },
+        {
+          "id": 97,
+          "en": "Productive Battling",
+          "fr": "Combats productifs"
+        },
+        {
+          "id": 98,
+          "en": "Boosteriffic!",
+          "fr": "Boosté à bloc !"
+        },
+        {
+          "id": 99,
+          "en": "Bull in a China Shop",
+          "fr": "Éléphant dans un magasin de porcelaine"
+        },
+        {
+          "id": 100,
+          "en": "Tis Better to Receive",
+          "fr": "Il vaut mieux recevoir"
+        },
+        {
+          "id": 101,
+          "en": "The Blessings of Mercantilism",
+          "fr": "Les bienfaits du commerce"
+        },
+        {
+          "id": 102,
+          "en": "Cutting Losses",
+          "fr": "Limiter les pertes"
+        },
+        {
+          "id": 103,
+          "en": "Special Delivery",
+          "fr": "Livraison spéciale"
+        },
+        {
+          "id": 104,
+          "en": "The Daily Grind",
+          "fr": "Routine quotidienne"
+        },
+        {
+          "id": 105,
+          "en": "A Long Road",
+          "fr": "Un long chemin"
+        },
+        {
+          "id": 106,
+          "en": "Restocker's Paradise",
+          "fr": "Paradis du réassort"
+        },
+        {
+          "id": 107,
+          "en": "Hey, Big Spender",
+          "fr": "Gros dépensier"
+        },
+        {
+          "id": 108,
+          "en": "Catalog Shopper",
+          "fr": "Client sur catalogue"
+        },
+        {
+          "id": 109,
+          "en": "Collect Them All!",
+          "fr": "Attrapez-les tous !"
+        },
+        {
+          "id": 110,
+          "en": "Travelling Minstrel",
+          "fr": "Ménestrel errant"
+        },
+        {
+          "id": 111,
+          "en": "Best Customer Kupo",
+          "fr": "Meilleur client, kupo"
+        },
+        {
+          "id": 112,
+          "en": "Junkyard Diver",
+          "fr": "Ferrailleur"
+        },
+        {
+          "id": 113,
+          "en": "Queller",
+          "fr": "Dompteur"
+        },
+        {
+          "id": 114,
+          "en": "Limit Breaker",
+          "fr": "Briseur de limites"
+        },
+        {
+          "id": 115,
+          "en": "Praemonitus",
+          "fr": "Praemonitus"
+        },
+        {
+          "id": 116,
+          "en": "Magnus",
+          "fr": "Magnus"
+        },
+        {
+          "id": 117,
+          "en": "Odyssey",
+          "fr": "Odyssée"
+        },
+        {
+          "id": 118,
+          "en": "Gambler",
+          "fr": "Parieur"
+        },
+        {
+          "id": 119,
+          "en": "Historian",
+          "fr": "Historien"
+        },
+        {
+          "id": 144,
+          "en": "2991.0",
+          "fr": ""
+        },
+        {
+          "id": 145,
+          "en": "37379.0",
+          "fr": ""
+        },
+        {
+          "id": 146,
+          "en": "5903.0",
+          "fr": ""
+        },
+        {
+          "id": 147,
+          "en": "11957.0",
+          "fr": ""
+        },
+        {
+          "id": 148,
+          "en": "3001.0",
+          "fr": ""
+        },
+        {
+          "id": 149,
+          "en": "48566.0",
+          "fr": ""
+        },
+        {
+          "id": 150,
+          "en": "78640.0",
+          "fr": ""
+        },
+        {
+          "id": 151,
+          "en": "23957.0",
+          "fr": ""
+        },
+        {
+          "id": 152,
+          "en": "10040.0",
+          "fr": ""
+        },
+        {
+          "id": 153,
+          "en": "77204.0",
+          "fr": ""
+        },
+        {
+          "id": 154,
+          "en": "65629.0",
+          "fr": ""
+        },
+        {
+          "id": 155,
+          "en": "31034.0",
+          "fr": ""
+        },
+        {
+          "id": 156,
+          "en": "39118.0",
+          "fr": ""
+        },
+        {
+          "id": 157,
+          "en": "96452.0",
+          "fr": ""
+        },
+        {
+          "id": 158,
+          "en": "90257.0",
+          "fr": ""
+        },
+        {
+          "id": 159,
+          "en": "46061.0",
+          "fr": ""
+        },
+        {
+          "id": 160,
+          "en": "10882.0",
+          "fr": ""
+        },
+        {
+          "id": 161,
+          "en": "91063.0",
+          "fr": ""
+        },
+        {
+          "id": 162,
+          "en": "95803.0",
+          "fr": ""
+        },
+        {
+          "id": 163,
+          "en": "82716.0",
+          "fr": ""
+        },
+        {
+          "id": 164,
+          "en": "31942.0",
+          "fr": ""
+        },
+        {
+          "id": 165,
+          "en": "19847.0",
+          "fr": ""
+        },
+        {
+          "id": 166,
+          "en": "88812.0",
+          "fr": ""
+        },
+        {
+          "id": 167,
+          "en": "61125.0",
+          "fr": ""
+        },
+        {
+          "id": 168,
+          "en": "60085.0",
+          "fr": ""
+        },
+        {
+          "id": 169,
+          "en": "67871.0",
+          "fr": ""
+        },
+        {
+          "id": 170,
+          "en": "18945.0",
+          "fr": ""
+        },
+        {
+          "id": 171,
+          "en": "59264.0",
+          "fr": ""
+        },
+        {
+          "id": 172,
+          "en": "7580.0",
+          "fr": ""
+        },
+        {
+          "id": 173,
+          "en": "66013.0",
+          "fr": ""
+        },
+        {
+          "id": 174,
+          "en": "94718.0",
+          "fr": ""
+        },
+        {
+          "id": 175,
+          "en": "2943.0",
+          "fr": ""
+        },
+        {
+          "id": 176,
+          "en": "8155.0",
+          "fr": ""
+        },
+        {
+          "id": 177,
+          "en": "44127.0",
+          "fr": ""
+        },
+        {
+          "id": 178,
+          "en": "55490.0",
+          "fr": ""
+        },
+        {
+          "id": 179,
+          "en": "2864.0",
+          "fr": ""
+        },
+        {
+          "id": 180,
+          "en": "7001.0",
+          "fr": ""
+        },
+        {
+          "id": 181,
+          "en": "12988.0",
+          "fr": ""
+        },
+        {
+          "id": 182,
+          "en": "59126.0",
+          "fr": ""
+        },
+        {
+          "id": 183,
+          "en": "76890.0",
+          "fr": ""
+        },
+        {
+          "id": 184,
+          "en": "12905.0",
+          "fr": ""
+        },
+        {
+          "id": 185,
+          "en": "67762.0",
+          "fr": ""
+        },
+        {
+          "id": 186,
+          "en": "4199.0",
+          "fr": ""
+        },
+        {
+          "id": 187,
+          "en": "48727.0",
+          "fr": ""
+        },
+        {
+          "id": 188,
+          "en": "34906.0",
+          "fr": ""
+        },
+        {
+          "id": 189,
+          "en": "82563.0",
+          "fr": ""
+        },
+        {
+          "id": 190,
+          "en": "90229.0",
+          "fr": ""
+        },
+        {
+          "id": 191,
+          "en": "3294.0",
+          "fr": ""
+        },
+        {
+          "id": 192,
+          "en": "55520.0",
+          "fr": ""
+        },
+        {
+          "id": 193,
+          "en": "3881.0",
+          "fr": ""
+        },
+        {
+          "id": 194,
+          "en": "2971.0",
+          "fr": ""
+        },
+        {
+          "id": 195,
+          "en": "3318.0",
+          "fr": ""
+        },
+        {
+          "id": 196,
+          "en": "68849.0",
+          "fr": ""
+        },
+        {
+          "id": 197,
+          "en": "11774.0",
+          "fr": ""
+        },
+        {
+          "id": 198,
+          "en": "61050.0",
+          "fr": ""
+        },
+        {
+          "id": 199,
+          "en": "91741.0",
+          "fr": ""
+        },
+        {
+          "id": 200,
+          "en": "6144.0",
+          "fr": ""
+        },
+        {
+          "id": 201,
+          "en": "2958.0",
+          "fr": ""
+        },
+        {
+          "id": 202,
+          "en": "22938.0",
+          "fr": ""
+        },
+        {
+          "id": 203,
+          "en": "1752.0",
+          "fr": ""
+        },
+        {
+          "id": 204,
+          "en": "3946.0",
+          "fr": ""
+        },
+        {
+          "id": 205,
+          "en": "7813.0",
+          "fr": ""
+        },
+        {
+          "id": 206,
+          "en": "77172.0",
+          "fr": ""
+        },
+        {
+          "id": 207,
+          "en": "33961.0",
+          "fr": ""
+        },
+        {
+          "id": 208,
+          "en": "45451.0",
+          "fr": ""
+        },
+        {
+          "id": 209,
+          "en": "66107.0",
+          "fr": ""
+        },
+        {
+          "id": 210,
+          "en": "10027.0",
+          "fr": ""
+        },
+        {
+          "id": 211,
+          "en": "55398.0",
+          "fr": ""
+        },
+        {
+          "id": 212,
+          "en": "33215.0",
+          "fr": ""
+        },
+        {
+          "id": 213,
+          "en": "34347.0",
+          "fr": ""
+        },
+        {
+          "id": 214,
+          "en": "76762.0",
+          "fr": ""
+        },
+        {
+          "id": 215,
+          "en": "6642.0",
+          "fr": ""
+        },
+        {
+          "id": 216,
+          "en": "44015.0",
+          "fr": ""
+        },
+        {
+          "id": 217,
+          "en": "80824.0",
+          "fr": ""
+        },
+        {
+          "id": 218,
+          "en": "7828.0",
+          "fr": ""
+        },
+        {
+          "id": 219,
+          "en": "20463.0",
+          "fr": ""
+        },
+        {
+          "id": 220,
+          "en": "19055.0",
+          "fr": ""
+        },
+        {
+          "id": 221,
+          "en": "2276.0",
+          "fr": ""
+        },
+        {
+          "id": 222,
+          "en": "22096.0",
+          "fr": ""
+        },
+        {
+          "id": 223,
+          "en": "56059.0",
+          "fr": ""
+        },
+        {
+          "id": 224,
+          "en": "36905.0",
+          "fr": ""
+        },
+        {
+          "id": 225,
+          "en": "56763.0",
+          "fr": ""
+        },
+        {
+          "id": 226,
+          "en": "47659.0",
+          "fr": ""
+        },
+        {
+          "id": 227,
+          "en": "84229.0",
+          "fr": ""
+        },
+        {
+          "id": 228,
+          "en": "22012.0",
+          "fr": ""
+        },
+        {
+          "id": 229,
+          "en": "18976.0",
+          "fr": ""
+        },
+        {
+          "id": 230,
+          "en": "Temporary Accomplishment Text",
+          "fr": "Texte d'exploit temporaire"
+        },
+        {
+          "id": 231,
+          "en": "Connecting Hope",
+          "fr": "L'espoir qui unit"
+        },
+        {
+          "id": 232,
+          "en": "Bringer of the End",
+          "fr": "Porteur de la fin"
+        },
+        {
+          "id": 233,
+          "en": "Vested Researcher",
+          "fr": "Chercheur assidu"
+        },
+        {
+          "id": 234,
+          "en": "Dungeon Expert",
+          "fr": "Expert des donjons"
+        },
+        {
+          "id": 235,
+          "en": "The Great Conqueror",
+          "fr": "Le Grand Conquérant"
+        },
+        {
+          "id": 236,
+          "en": "Reincarnation of Ares",
+          "fr": "Réincarnation d'Arès"
+        },
+        {
+          "id": 237,
+          "en": "Arcade Champ",
+          "fr": "Champion d'Arcade"
+        },
+        {
+          "id": 238,
+          "en": "Speedster",
+          "fr": "Éclair"
+        },
+        {
+          "id": 239,
+          "en": "True Explorer",
+          "fr": "Véritable explorateur"
+        },
+        {
+          "id": 240,
+          "en": "Herculean Underdog",
+          "fr": "Outsider herculéen"
+        },
+        {
+          "id": 241,
+          "en": "White Belt",
+          "fr": "Ceinture blanche"
+        },
+        {
+          "id": 242,
+          "en": "Brown Belt",
+          "fr": "Ceinture marron"
+        },
+        {
+          "id": 243,
+          "en": "Black Belt",
+          "fr": "Karatéka"
+        },
+        {
+          "id": 244,
+          "en": "United We Stand",
+          "fr": "L'union fait la force"
+        },
+        {
+          "id": 245,
+          "en": "Trend Setter",
+          "fr": "Lanceur de tendances"
+        },
+        {
+          "id": 246,
+          "en": "Items Virtuoso",
+          "fr": "Virtuose des objets"
+        },
+        {
+          "id": 247,
+          "en": "Summon Master",
+          "fr": "Maître des invocations"
+        },
+        {
+          "id": 248,
+          "en": "Lord of Conquest",
+          "fr": "Seigneur de la conquête"
+        },
+        {
+          "id": 249,
+          "en": "Portrait Collector",
+          "fr": "Collectionneur de portraits"
+        },
+        {
+          "id": 250,
+          "en": "Formidable Ghouls",
+          "fr": "Redoutables goules"
+        }
+      ]
+    },
+    {
+      "sub_index": 2,
+      "count": 178,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Battle Tips",
+          "fr": "Astuces de combat"
+        },
+        {
+          "id": 1,
+          "en": "◆TIP 1: For Starters",
+          "fr": "◆ASTUCE 1 : Pour bien débuter"
+        },
+        {
+          "id": 2,
+          "en": "◆TIP 3: Connect with Attacks!",
+          "fr": "◆ASTUCE 3 : Enchaînez vos attaques !"
+        },
+        {
+          "id": 3,
+          "en": "◆TIP 4: Work the Chase!",
+          "fr": "◆ASTUCE 4 : Maîtrisez la poursuite !"
+        },
+        {
+          "id": 4,
+          "en": "◆TIP 5: Dodging and Blocking",
+          "fr": "◆ASTUCE 5 : Esquive et parade"
+        },
+        {
+          "id": 5,
+          "en": "◆TIP 6: Crush Dodgers and Blockers!",
+          "fr": "◆ASTUCE 6 : Écrasez ceux qui esquivent ou parent !"
+        },
+        {
+          "id": 6,
+          "en": "◆TIP 8: Getting Stronger",
+          "fr": "◆ASTUCE 8 : Devenir plus fort"
+        },
+        {
+          "id": 7,
+          "en": "◆TIP 9: Revived...",
+          "fr": "◆ASTUCE 9 : Ressuscité..."
+        },
+        {
+          "id": 8,
+          "en": "◆TIP 10: Assist Attacks",
+          "fr": "◆ASTUCE 10 : Attaques de Soutien"
+        },
+        {
+          "id": 9,
+          "en": "◆TIP 11: When to Use Assist Attacks",
+          "fr": "◆ASTUCE 11 : Quand appeler son Soutien"
+        },
+        {
+          "id": 10,
+          "en": "◆TIP 12: Assist Gauge Stagnate!",
+          "fr": "◆ASTUCE 12 : Jauge de Soutien bloquée !"
+        },
+        {
+          "id": 11,
+          "en": "◆TIP 13: Tried Assist Lock?",
+          "fr": "◆ASTUCE 13 : Testé le Verrou Soutien ?"
+        },
+        {
+          "id": 12,
+          "en": "◆TIP 15: Three Types of Breaks",
+          "fr": "◆ASTUCE 15 : Trois types de ruptures"
+        },
+        {
+          "id": 13,
+          "en": "◆TIP 16: EX Cores and EX Mode",
+          "fr": "◆ASTUCE 16 : EX Cores et Mode EX"
+        },
+        {
+          "id": 14,
+          "en": "◆TIP 17: EX Revenge for a Cool Scene!",
+          "fr": "◆ASTUCE 17 : Vengeance EX pour le spectacle !"
+        },
+        {
+          "id": 15,
+          "en": "◆TIP 18: Sorry! Assist Change!",
+          "fr": "◆ASTUCE 18 : Pardon ! Changement de Soutien !"
+        },
+        {
+          "id": 16,
+          "en": "◆TIP 19: Secrets of Quickmoves & Air Dashing!",
+          "fr": "◆ASTUCE 19 : Secrets du sprint et de la ruée !"
+        },
+        {
+          "id": 17,
+          "en": "◆TIP 20: Making Lemonade from Lemons",
+          "fr": "◆ASTUCE 20 : Faire contre mauvaise fortune bon cœur"
+        },
+        {
+          "id": 18,
+          "en": "◆TIP 21: Take Advantage of Banish Traps!",
+          "fr": "◆ASTUCE 21 : Profitez des pièges de faille !"
+        },
+        {
+          "id": 19,
+          "en": "◆TIP 22: The Amazing Wall Rush!",
+          "fr": "◆ASTUCE 22 : L'incroyable Projection !"
+        },
+        {
+          "id": 20,
+          "en": "◆TIP 23: Summonstones Are Great!",
+          "fr": "◆ASTUCE 23 : Les Chimérites sont géniales !"
+        },
+        {
+          "id": 21,
+          "en": "◆TIP 24: Kick Butt on Chaos! (part 1)",
+          "fr": "◆ASTUCE 24 : Bottez les fesses de Chaos ! (1/2)"
+        },
+        {
+          "id": 22,
+          "en": "◆TIP 25: Kick Butt on Chaos! (part 2)",
+          "fr": "◆ASTUCE 25 : Bottez les fesses de Chaos ! (2/2)"
+        },
+        {
+          "id": 23,
+          "en": "◆TIP 26: Mastering Customization!",
+          "fr": "◆ASTUCE 26 : Maîtriser la personnalisation !"
+        },
+        {
+          "id": 24,
+          "en": "◆TIP 27: Lastly...",
+          "fr": "◆ASTUCE 27 : Pour finir..."
+        },
+        {
+          "id": 25,
+          "en": "◇Character Info: FINAL FANTASY I",
+          "fr": "◇Infos perso : FINAL FANTASY I"
+        },
+        {
+          "id": 26,
+          "en": "◇Character Info: FINAL FANTASY II",
+          "fr": "◇Infos perso : FINAL FANTASY II"
+        },
+        {
+          "id": 27,
+          "en": "◇Character Info: FINAL FANTASY III",
+          "fr": "◇Infos perso : FINAL FANTASY III"
+        },
+        {
+          "id": 28,
+          "en": "◇Character Info: FINAL FANTASY IV",
+          "fr": "◇Infos perso : FINAL FANTASY IV"
+        },
+        {
+          "id": 29,
+          "en": "◇Character Info: FINAL FANTASY V",
+          "fr": "◇Infos perso : FINAL FANTASY V"
+        },
+        {
+          "id": 30,
+          "en": "◇Character Info: FINAL FANTASY VI",
+          "fr": "◇Infos perso : FINAL FANTASY VI"
+        },
+        {
+          "id": 31,
+          "en": "◇Character Info: FINAL FANTASY VII",
+          "fr": "◇Infos perso : FINAL FANTASY VII"
+        },
+        {
+          "id": 32,
+          "en": "◇Character Info: FINAL FANTASY VIII",
+          "fr": "◇Infos perso : FINAL FANTASY VIII"
+        },
+        {
+          "id": 33,
+          "en": "◇Character Info: FINAL FANTASY IX",
+          "fr": "◇Infos perso : FINAL FANTASY IX"
+        },
+        {
+          "id": 34,
+          "en": "◇Character Info: FINAL FANTASY X",
+          "fr": "◇Infos perso : FINAL FANTASY X"
+        },
+        {
+          "id": 35,
+          "en": "◇Character Info: FINAL FANTASY XI",
+          "fr": "◇Infos perso : FINAL FANTASY XI"
+        },
+        {
+          "id": 36,
+          "en": "◇Character Info: Secrets (part 1)",
+          "fr": "◇Infos perso : Secrets (1/3)"
+        },
+        {
+          "id": 37,
+          "en": "◇Character Info: FINAL FANTASY XII (part 1)",
+          "fr": "◇Infos perso : FINAL FANTASY XII (1/2)"
+        },
+        {
+          "id": 38,
+          "en": "◇Character Info: FINAL FANTASY XII (part 2)",
+          "fr": "◇Infos perso : FINAL FANTASY XII (2/2)"
+        },
+        {
+          "id": 39,
+          "en": "◇Character Info: FINAL FANTASY XIII",
+          "fr": "◇Infos perso : FINAL FANTASY XIII"
+        },
+        {
+          "id": 40,
+          "en": "◇Character Info: Secrets (part 2)",
+          "fr": "◇Infos perso : Secrets (2/3)"
+        },
+        {
+          "id": 41,
+          "en": "◇Character Info: Secrets (part 3)",
+          "fr": "◇Infos perso : Secrets (3/3)"
+        },
+        {
+          "id": 42,
+          "en": "◆TIP 2: Making Use of the RPG Mode",
+          "fr": "◆ASTUCE 2 : Bien utiliser le Mode RPG"
+        },
+        {
+          "id": 43,
+          "en": "◆TIP 7: RPG Mode Pointers",
+          "fr": "◆ASTUCE 7 : Conseils pour le Mode RPG"
+        },
+        {
+          "id": 44,
+          "en": "◆TIP 14: EX and Assist Are Opposites!?",
+          "fr": "◆ASTUCE 14 : EX et Soutien sont opposés !?"
+        },
+        {
+          "id": 45,
+          "en": "<U+0010>膁<U+FF01>Booyaka!<U+001B> (It's a lingo I wanna spread.)\n\nMy public diary was a major hit! I've received so many\nwonderful letters from the fans!\n\nNow it's time to share some of the letters!",
+          "fr": "<U+0010>膁<U+FF01>Booyaka !<U+001B> (C'est le mot que je veux lancer.)\n\nMon journal public a cartonné ! J'ai reçu plein\nde lettres adorables de mes fans !\n\nVoici quelques-uns de leurs messages !"
+        },
+        {
+          "id": 46,
+          "en": "I'm having fun in battles thanks to you! (15 y/o girl)\n　⇒　Thank you! I love getting this kind of response!\n\nYou're so cute! Would you marry me? (39 y/o male)\n　⇒　Thanks for the sentiment, but I think I'll pass...\n\nPenelo butts in too much! (22 y/o girl)\n　⇒　She's changed her ways, so please forgive her!",
+          "fr": "Je m'amuse trop grâce à toi ! (Fille, 15 ans)\n　⇒　Merci ! J'adore recevoir ce genre de mot !\n\nTu es trop mignonne, épouse-moi ? (Homme, 39 ans)\n　⇒　Merci pour l'intention, mais je passe mon tour...\n\nPénélo s'incruste trop ! (Fille, 22 ans)\n　⇒　Elle s'est assagie, alors pardonnez-lui !"
+        },
+        {
+          "id": 47,
+          "en": "Anyway, I've decided to start a public diary for this\ngame too!\n\nI hope that I can pass along some useful pointers to\neveryone! I'm going to do my best to get used to this\nnew system, too, so wish me luck!\n\nFor now, let's get things started!",
+          "fr": "Bref, j'ai décidé de tenir un journal public\npour cet épisode aussi !\n\nJ'espère vous donner plein d'astuces utiles !\nJe fais de mon mieux pour maîtriser ce nouveau\nsystème, alors encouragez-moi !\n\nAllez, c'est parti !"
+        },
+        {
+          "id": 48,
+          "en": "Haaah... It's been so long that my attacks aren't\nconnecting at all.\n\nThose slow starting HP attacks are the worst!\nWhy do those stupid manikins have to keep dodging?\n\nIn times like these, it's best to go back to basics!",
+          "fr": "Pfff... Ça fait si longtemps que mes attaques\nne touchent pas du tout.\n\nCes attaques PV lentes au démarrage sont nulles !\nPourquoi ces idiots de simulacres esquivent tout ?\n\nDans ce cas, mieux vaut revenir aux bases !"
+        },
+        {
+          "id": 49,
+          "en": "Here's a great tip to scoring a hit!\n<U+0010>脁<U+FF81>\n　★Attack right after the other guy misses!\n　★Attack right after the other guy blocks!\n　★Attack right after the other guy dodges!<U+001B>\n\nAttacking blindly's not gonna do you any good, so\nkeep a close eye on the enemy and time your attacks!\nSee, isn't fighting just like romance?",
+          "fr": "Voici une super astuce pour toucher !\n<U+0010>脁<U+FF81>\n　★Frappez juste après un coup raté adverse !\n　★Frappez juste après une parade adverse !\n　★Frappez juste après une esquive adverse !<U+001B>\n\nTaper au hasard ne mène à rien : observez bien\nl'ennemi et visez juste ! Comme en amour, quoi !"
+        },
+        {
+          "id": 50,
+          "en": "If you just sit around waiting for a reply after you ask\nsomeone out, you'll never get anywhere!\n\nIt's the same with fighting; you gotta chase after them!\nYou need to use <U+001E>㄁ to get super-duper close!\nAnd this time, it's so much faster.\n\nAaand! If you close in on an enemy, you get the bonus\nof collecting more EX Force!",
+          "fr": "Si on attend une réponse sans bouger après avoir\ninvité quelqu'un, on n'avance jamais !\n\nPareil en duel : foncez sur l'ennemi ! Utilisez\n<U+001E>㄁ pour vous rapprocher à toute vitesse !\nC'est bien plus rapide cette fois.\n\nEt en plus, vous récoltez plus de Force EX !"
+        },
+        {
+          "id": 51,
+          "en": "Might as well get my dodging down now!\n\n<U+0010>脁<U+FF81>　★Bravery attack: Press <U+001E>㄁ the instant the other\n　　guy moves!\n　★HP attack: Press <U+001E>㄁ just after the foe moves!<U+001B>\n\nUse the analog stick to slide around, or aim with up\nand down during bravery attacks to corner a foe...\nRemember to think one step ahead of your enemy!",
+          "fr": "Autant maîtriser l'esquive dès maintenant !\n\n<U+0010>脁<U+FF81>　★Attaque Bravoure : pressez <U+001E>㄁ dès que\n　　l'ennemi bouge !\n　★Attaque PV : pressez <U+001E>㄁ juste après !<U+001B>\n\nGlissez avec le stick ou visez haut/bas pour\nacculer l'ennemi... Gardez un coup d'avance !"
+        },
+        {
+          "id": 52,
+          "en": "DDFF sure is fun, isn't it?\nHere's something I figured out.\n\n<U+0010>脁<U+FF81>◎Amazing Finds\n　★Dodge HP attacks with <U+001E>ⴁ+<U+001E>㄁!\n　　　⇒　There're a lot of hits you can't block, so dodge!\n\n　★Laguna's in DDFF!\n　　　⇒　I just found out! I'm soooooo excited!<U+001B>",
+          "fr": "DDFF est génial, pas vrai ?\nVoici ce que j'ai découvert.\n\n<U+0010>脁<U+FF81>◎Découvertes géniales\n　★Esquivez les attaques PV avec <U+001E>ⴁ+<U+001E>㄁ !\n　　　⇒　Beaucoup sont imparables, alors esquivez !\n\n　★Laguna est dans DDFF !\n　　　⇒　Je viens de le voir ! Je suis trooop ravie !<U+001B>"
+        },
+        {
+          "id": 53,
+          "en": "I'm still having a hard time...\n\n<U+0010>脁<U+FF81>◎Head-scratchers\n　★I can't block with <U+001E>ⴁ!\n　　　⇒　A lot of bravery attacks can be blocked.\n　　　⇒　It feels great to pull off a block!<U+001B>\n\nIt might be better to block before an enemy attacks.\nMaybe I should start blocking when they get close...",
+          "fr": "J'ai encore un peu de mal...\n\n<U+0010>脁<U+FF81>◎Casse-tête\n　★J'arrive pas à parer avec <U+001E>ⴁ !\n　　　⇒　Beaucoup d'attaques Bravoure sont parables.\n　　　⇒　Réussir une parade, c'est grisant !<U+001B>\n\nMieux vaut parer avant que l'ennemi ne frappe,\ndès qu'il s'approche..."
+        },
+        {
+          "id": 54,
+          "en": "If you keep blocking and dodging, the Assist Gauge\nwon't fill up, and it's no fun if you can't have your\nattacks connect, now is it?\n\nThat's where HP attacks come in!\n\n<U+0010>脁<U+FF81>　★Use HP attacks to change the flow of battle!\n　　⇒　Attack right after the opponent dodges!\n　　⇒　It might even crush their guard!<U+001B>",
+          "fr": "À force de parer et d'esquiver, la jauge de\nSoutien ne monte pas, et ce n'est pas drôle si\naucune attaque ne passe, pas vrai ?\n\nC'est là qu'interviennent les attaques PV !\n\n<U+0010>脁<U+FF81>　★Renversez le duel avec les attaques PV !\n　　⇒　Frappez juste après une esquive ennemie !\n　　⇒　Elles peuvent même briser sa garde !<U+001B>"
+        },
+        {
+          "id": 55,
+          "en": "The key to making fights flow in your favor is to\nbreak the other guy's rhythm and use a balanced\nattack!\n\nYup, it's all about balance and control.\n\nEven us girls need control... Who am I kidding?\nI wanna dress up!",
+          "fr": "Le secret pour dominer un combat est de casser\nle rythme adverse avec des assauts équilibrés !\n\nOui, tout est question d'équilibre et de maîtrise.\n\nNous aussi les filles, on doit se maîtriser...\nÀ qui je fais croire ça ? J'ai envie de shopping !"
+        },
+        {
+          "id": 56,
+          "en": "You'll have to excuse me. I'm feeling down in the dumps\nsince I just failed my exam...\n\nWhat's \"Cura,\" you say? Like I know!\n\nI need to play some DDFF to cheer me up. But I get\nstuck at the boss fights and just get frustrated...\n\nHow can I get stronger?",
+          "fr": "Excusez-moi, j'ai le moral à zéro depuis que\nj'ai raté mon examen...\n\nC'est quoi « Extra Soin » ? Comme si je savais !\n\nIl me faut du DDFF pour me remonter le moral,\nmais je bloque sur les boss et ça m'énerve...\n\nComment devenir plus forte ?"
+        },
+        {
+          "id": 57,
+          "en": "　<U+0010>脁<U+FF81>★Buy items at the shop!\n　　⇒　Use those saved up gil!<U+001B>\n\n　<U+0010>脁<U+FF81>★End a battle with an EX Burst!\n　　⇒　You'll get a sweet EXP bonus!<U+001B>\n\n　<U+0010>脁<U+FF81>★Use the chocobo and the calendar!\n　　⇒　Check their in-game manuals for details!<U+001B>",
+          "fr": "<U+0010>脁<U+FF81>★Achetez de l'équipement en boutique !\n　　⇒　Dépensez vos gils économisés !<U+001B>\n\n　<U+0010>脁<U+FF81>★Achevez le duel par un Exploit EX !\n　　⇒　Vous gagnerez un super bonus d'EXP !<U+001B>\n\n　<U+0010>脁<U+FF81>★Utilisez le chocobo et le calendrier !\n　　⇒　Lisez leurs manuels en jeu pour en savoir plus !<U+001B>"
+        },
+        {
+          "id": 58,
+          "en": "A lot of material's been prepared.\n\nBut...I don't think I can become stronger.\n\nThink I'll quit now. If I keep playing,\nI feel like I'll just get worse and worse.\nI'll probably stop writing this public diary, too.",
+          "fr": "J'avais préparé plein de sujets.\n\nMais... je crois que je n'arriverai pas à\nprogresser.\n\nJe vais arrêter là. Si je continue, je vais\njuste empirer. J'arrête sans doute ce journal."
+        },
+        {
+          "id": 59,
+          "en": "I said I was going to quit, but...you shouldn't leave\nsomething unfinished, right?\n\nI hope everyone's doing well. I haven't even explained\nthe new Assist system yet.\n\nI'm thinking of coming back...",
+          "fr": "J'avais dit que j'arrêtais, mais... on ne laisse\npas un travail inachevé, pas vrai ?\n\nJ'espère que vous allez bien ! Je n'ai même pas\nencore expliqué le nouveau système de Soutien.\n\nJe songe à revenir..."
+        },
+        {
+          "id": 60,
+          "en": "Booyaka! Sorry to worry you! I was just a little down.\n\nSomething good happened, so I'm feeling great!\n(But what happened's a secret, hehe.)\n\nAnyway, let's talk about assist attacks! It's a new\nfeature that enhances the battle experience!",
+          "fr": "Booyaka ! Désolée de vous avoir inquiétés,\nj'avais juste un petit coup de mou.\n\nIl m'est arrivé un truc génial, je suis en pleine\nforme ! (Mais ça reste secret, héhé.)\n\nBref, parlons des attaques de Soutien : une\nnouveauté qui dynamise les combats !"
+        },
+        {
+          "id": 61,
+          "en": "First, for the basics on assist attacks!<U+0010>脁<U+FF81>\n　★Press <U+001E>Ⰱ+<U+001E>⼁ for a bravery attack!\n　　(Consumes 1 bar)\n　★Press <U+001E>Ⰱ+<U+001E>、 for an HP attack!\n　　(Consumes 2 bars)\n<U+001B>\nNot sure when to use these attacks? Don't worry, I\nwas the same when I first started using this feature.\nWe'll get to that stuff in my next entry! (Stay tuned!)",
+          "fr": "D'abord, les bases du Soutien !<U+0010>脁<U+FF81>\n　★Pressez <U+001E>Ⰱ+<U+001E>⼁ pour une attaque Bravoure !\n　　(Consomme 1 barre)\n　★Pressez <U+001E>Ⰱ+<U+001E>、 pour une attaque PV !\n　　(Consomme 2 barres)\n<U+001B>\nVous hésitez sur le bon moment pour les lancer ?\nMoi aussi au début ! On voit ça au prochain post !"
+        },
+        {
+          "id": 62,
+          "en": "I'm gonna fill ya in on some important info,\nso pay attention!\n\nIf your Assist Gauge is full and you use an\nassist attack, it's usually dodged.\n\nBut, if you time your attack just right,\nit'll become a very useful strategy!",
+          "fr": "Je vais vous livrer une info capitale,\nalors ouvrez grand vos oreilles !\n\nSi vous appelez votre Soutien dès que la jauge\nest pleine, l'ennemi esquivera presque toujours.\n\nMais lancé au bon moment, c'est une stratégie\nredoutable !"
+        },
+        {
+          "id": 63,
+          "en": "What's important is to \"combo an assist with your\nown attack\"!\n\nFor starters, try using an bravery assist attack\nfollowed by an HP attack from yourself. Once you get\nthe hang of things, try using your own bravery\nattack followed by an HP assist attack, too!\n\nRemember, practice makes perfect! Good luck!",
+          "fr": "L'essentiel est d'« enchaîner le Soutien avec\nvos propres attaques » !\n\nPour débuter, lancez un Soutien Bravoure suivi\nde votre attaque PV. Une fois à l'aise, tentez\nvotre attaque Bravoure suivie d'un Soutien PV !\n\nC'est en forgeant qu'on devient forgeron !"
+        },
+        {
+          "id": 64,
+          "en": "Booyaka! (It's not catching on!)\n\nYou might notice that your assist gauge is full, but\nhave you ever thought about how it fills up?\n\nTurns out, it fills up when you attack an opponent!\nOn the other hand, if you stop attacking to get an\nEX Core or do something else, it starts depleting!",
+          "fr": "Booyaka ! (Décidément, ça ne prend pas !)\n\nVous avez vu votre jauge de Soutien se remplir,\nmais savez-vous comment elle monte ?\n\nElle se remplit quand vous touchez l'ennemi !\nÀ l'inverse, si vous cessez d'attaquer pour\nchercher un EX Core, elle se vide !"
+        },
+        {
+          "id": 65,
+          "en": "Some additional pointers: the gauge won't fill up\nwhen you use EX Burst or EX Revenge, but there are\nsome attacks that make the gauge fill up faster!\n\nLook at me. Even if I have Squall as my assist\ncharacter, he won't help me if I don't strategize.\n\nHe can be such a meany at times, but he's actually\na nice guy on the inside. Trust me, I know!",
+          "fr": "Autre astuce : la jauge ne monte pas durant un\nExploit EX ou une Vengeance EX, mais certaines\nattaques la remplissent plus vite !\n\nPrenez-moi : même avec Squall en Soutien,\nil ne m'aidera pas si je joue sans réfléchir.\n\nIl peut paraître froid, mais il a un cœur d'or.\nCroyez-moi, je le connais !"
+        },
+        {
+          "id": 66,
+          "en": "Bad news! Squall came in to help me out,\nbut he took a hit and then disappeared!\n\nHm... Think I made a big mistake.\n\nThat's when I learned some vital information!\nIf you lock onto an opponent's assist character\nby pressing <U+001E>Ⰱ, you can attack them!\n(Don't forget to equip the ability!)",
+          "fr": "Catastrophe ! Squall est venu m'aider,\nmais il a pris un coup et a disparu !\n\nHmm... J'ai dû faire une grosse erreur.\n\nJ'ai alors appris un truc capital : verrouillez\nle Soutien adverse avec <U+001E>Ⰱ pour l'attaquer !\n(N'oubliez pas d'équiper la compétence !)"
+        },
+        {
+          "id": 67,
+          "en": "Aaand! If you hit an assist character, your opponent\nwill be in Assist Lock status, so their assist gauge\nwon't fill up for a time. An added bonus is that you\ncan get even more EX Force!\n\nSquall's probably mad at me now...coming in to save\nme only to be blown away. Squall's actually quite\nsensitive, you know. But he can do anything he sets\nhis mind to, trust me!",
+          "fr": "Et en plus ! Toucher le Soutien inflige le statut\nVerrou Soutien : sa jauge est bloquée un moment,\net vous récoltez encore plus de Force EX !\n\nSquall doit m'en vouloir d'avoir pris ce coup à\nma place. Il est très sensible au fond, mais\nil réussit tout ce qu'il entreprend !"
+        },
+        {
+          "id": 68,
+          "en": "A new Break status has been added to this game!\n<U+0010>脁<U+FF81>\n　★Bravery Break: Opponent's BRV<0\n　★Assist Break: Attack assist while in EX Mode\n　★EX Break: Attack opponent in EX Mode with an\n　　　　　　　assist attack\n<U+001B>\nI'm sure you've figured out the relationship between\nEX and assists. Remember what we talked about?",
+          "fr": "De nouveaux états de rupture ont été ajoutés !<U+0010>脁<U+FF81>\n　★Choc Bravoure : BRV adverse < 0\n　★Rupture Soutien : toucher le Soutien en Mode EX\n　★Rupture EX : toucher un ennemi en Mode EX avec\n　　　　　　　un Soutien\n<U+001B>\nVous saisissez le lien entre EX et Soutien ?"
+        },
+        {
+          "id": 69,
+          "en": "A key tip, assist is weak against EX attacks,\nwhile EX is weak against assist attacks.\n<U+0010>脁<U+FF81>\n　★Use an assist against an opponent's EX Mode!\n　★Use EX Mode against an opponent's assists!\n<U+001B>\nBattles should be easier if you keep this in mind!\nKeep practicing and master your timing!",
+          "fr": "Astuce clé : le Soutien craint le Mode EX,\net le Mode EX craint le Soutien !\n<U+0010>脁<U+FF81>\n　★Appelez le Soutien contre un Mode EX !\n　★Passez en Mode EX contre un Soutien !\n<U+001B>\nLes duels seront bien plus simples avec ça !\nEntraînez-vous à maîtriser le timing !"
+        },
+        {
+          "id": 70,
+          "en": "Everyone's EX Bursts are so unique. Some start\ndancing, while others start playing slots, and one\neven turns into a blazing comet!\n\nBut first, be sure to stay alert for appearing EX Cores!\n\n<U+0010>脁<U+FF81>　★Look for a flashing screen and EX Force moving.\n　　⇒　You'll know when an EX Core is present because\n　　　　the EX Force will be drawn to one location!<U+001B>",
+          "fr": "Les Exploits EX sont tous uniques : certains\ndansent, d'autres jouent au bandit manchot, et\nun se change même en comète enflammée !\n\nMais guettez d'abord les EX Cores !\n\n<U+0010>脁<U+FF81>　★Repérez le flash et la Force EX qui bouge.\n　　⇒　Un EX Core est là dès que toute la\n　　　　Force EX converge vers un point !<U+001B>"
+        },
+        {
+          "id": 71,
+          "en": "Once you're in EX Mode, use its special effects to\nbeat up on your opponent!\n\n<U+0010>脁<U+FF81> ★Each character has unique abilities!\n　　⇒Regen isn't the only bonus!\n　　⇒Check the Customization Menu for details!<U+001B>\n\nFinally, use an HP attack to lead into an EX Burst for\nmassive damage! Master this to master DDFF!",
+          "fr": "Une fois en Mode EX, exploitez ses effets\nspéciaux pour écraser votre adversaire !\n\n<U+0010>脁<U+FF81> ★Chaque héros a ses propres aptitudes !\n　　⇒Récup n'est pas le seul bonus !\n　　⇒Consultez le Menu Personnalisation !<U+001B>\n\nConcluez par une attaque PV pour déclencher\nl'Exploit EX et infliger des dégâts massifs !"
+        },
+        {
+          "id": 72,
+          "en": "<U+0010>膁<U+FF01>News flash! I got married!<U+001B>\nKidding! But I do have some more tips for you!\n\nDid you know the other way to use the EX Gauge?\nIt's called EX Revenge!\n\n<U+0010>脁<U+FF81> ★Press <U+001E>ⴁ+<U+001E>、 while you're getting hit!\n　　⇒Your opponent will be in slow motion for a set\n　　　 time or until you hit them with an HP attack!<U+001B>",
+          "fr": "<U+0010>膁<U+FF01>Flash info ! Je me suis mariée !<U+001B>\nJe blague ! Mais j'ai d'autres astuces !\n\nConnaissez-vous l'autre usage de la jauge EX ?\nC'est la Vengeance EX !\n\n<U+0010>脁<U+FF81> ★Pressez <U+001E>ⴁ+<U+001E>、 pendant que vous êtes touché !\n　　⇒L'ennemi est ralenti un instant ou\n　　　 jusqu'à ce qu'une attaque PV le touche !<U+001B>"
+        },
+        {
+          "id": 73,
+          "en": "Once activated, assists are removed from the scene!\nThe downside is that you can't use any EX Force...but\nthere's no opening after an attack!\n\nIf it were me, I'd want to hit my opponent with a cool\ncombo while they're moving in slow-mo.\n\nTry out some different combos to figure out the best\nand most effective combo for you!",
+          "fr": "À l'activation, les Soutiens disparaissent !\nOn ne peut plus absorber de Force EX, mais\nvos attaques n'ont aucun temps mort !\n\nÀ votre place, j'en profiterais pour placer\nun super combo pendant que l'ennemi est au\nralenti. Testez plusieurs enchaînements !"
+        },
+        {
+          "id": 74,
+          "en": "Want to get out of a beating, but don't have any EX\nGauge left? Use a full assist gauge for Assist Change\nto do just that!\n\n<U+0010>脁<U+FF81> ★Press <U+001E>Ⰱ+<U+001E>⼁ while being damaged!\n　　⇒Sacrifice your assist to get out of a beating!<U+001B>\n\n<U+0010>脁<U+FF81> ★Press <U+001E>Ⰱ+<U+001E>、 while being damaged!\n　　⇒Even better! Time it right to reflect an attack, too!<U+001B>",
+          "fr": "Pris dans un combo sans jauge EX ? Utilisez une\njauge Soutien pleine pour un Échange Soutien !\n\n<U+0010>脁<U+FF81> ★Pressez <U+001E>Ⰱ+<U+001E>⼁ en subissant des coups !\n　　⇒Sacrifiez votre Soutien pour vous dégager !<U+001B>\n\n<U+0010>脁<U+FF81> ★Pressez <U+001E>Ⰱ+<U+001E>、 en subissant des coups !\n　　⇒Encore mieux : renvoie l'attaque au bon timing !<U+001B>"
+        },
+        {
+          "id": 75,
+          "en": "One thing to remember, if you use the <U+001E>Ⰱ+<U+001E>⼁ combo,\nyour gauge will be frozen. This can also happen if you\nmistime when to use the <U+001E>Ⰱ+<U+001E>、 combo, too. On top\nof that, if your opponent is in EX Mode, you'll\nexperience an Assist Break...\n\nSquall'll get mad if I just call him in to take damage for\nme. Squall sure is sensitive, but I know that he's a\nskilled guy!",
+          "fr": "Attention : <U+001E>Ⰱ+<U+001E>⼁ gèle votre jauge Soutien, tout\ncomme un mauvais timing sur <U+001E>Ⰱ+<U+001E>、. De plus, si\nl'ennemi est en Mode EX, vous subirez une\nRupture Soutien...\n\nSquall va râler si je l'appelle juste pour\nencaisser à ma place. Il est susceptible, mais\nc'est un combattant hors pair !"
+        },
+        {
+          "id": 76,
+          "en": "Hey, it's your Dissidia expert, Selphie! But I seem\nto have forgotten some tips from the last game, so I'm\nenjoying this game like it's a whole new experience.\n\n<U+0010>脁<U+FF81>　★Air Dash, Quickmove, and Glide deflect magic.\n　　⇒　Don't worry about casters, just get in close!\n　　⇒　It works just as well for running away!<U+001B>\n\n<U+0010>脁<U+FF81>　★Remember, there're multiple Air Dashes to use!",
+          "fr": "C'est votre experte Dissidia, Selphie ! J'ai\noublié quelques astuces du premier jeu, alors\nje redécouvre tout comme une débutante.\n\n<U+0010>脁<U+FF81>　★Ruée aérienne, sprint et vol dévient la magie.\n　　⇒　Foncez sans craindre les mages !\n　　⇒　Parfait aussi pour battre en retraite !<U+001B>\n\n<U+0010>脁<U+FF81>　★Pensez à enchaîner vos Ruées aériennes !"
+        },
+        {
+          "id": 77,
+          "en": "Plus, Air Dash has another super-special awesome\nthing it can do!\n\n<U+0010>脁<U+FF81>　★Lock onto an EX Core, then Air Dash!\n　　⇒　You'll go whizzing towards the EX Core!<U+001B>\n\n<U+0010>脁<U+FF81>　★Lock onto an assist, then Air Dash!\n　　⇒　You'll get right up to the assist character!<U+001B>",
+          "fr": "En plus, la Ruée aérienne cache un autre\npouvoir génial !\n\n<U+0010>脁<U+FF81>　★Verrouillez un EX Core, puis Ruée aérienne !\n　　⇒　Vous filez droit sur le EX Core !<U+001B>\n\n<U+0010>脁<U+FF81>　★Verrouillez un Soutien, puis Ruée aérienne !\n　　⇒　Vous foncez directement sur le Soutien !<U+001B>"
+        },
+        {
+          "id": 78,
+          "en": "Ever feel that you waste time in timed battles\nwhen you're low on bravery? I sure do!\n\nIn that case, use an HP attack!\n\n<U+0010>脁<U+FF81>　★When bravery is low, connect with an\n　　HP attack to return to base bravery!\n　★This works after you've had Break inflicted, too!<U+001B>",
+          "fr": "Vous trouvez que vous perdez du temps avec\nune Bravoure basse ? Moi aussi !\n\nDans ce cas, placez une attaque PV !\n\n<U+0010>脁<U+FF81>　★Avec peu de Bravoure, réussissez une\n　　attaque PV pour retrouver votre BRV de base !\n　★Ça marche aussi après un Choc Bravoure !<U+001B>"
+        },
+        {
+          "id": 79,
+          "en": "Or, land critical hits to quickly regain your bravery!\n<U+0010>脁<U+FF81>　★Normal occurrence rate: 1/64\n　★While recovering bravery post-HP attack: 100%\n　★During EX Burst: 100%\n　★During EX Mode: 1/2\n　★After a successful block: 1/4\n　★Foe stiffens to block: 100%<U+001B>\n\nDon't get cocky and get hit with a counterattack!",
+          "fr": "Ou infligez des critiques pour remonter vite !\n<U+0010>脁<U+FF81>　★Taux normal : 1/64\n　★Récupération BRV après attaque PV : 100 %\n　★Durant un Exploit EX : 100 %\n　★En Mode EX : 1/2\n　★Après une parade réussie : 1/4\n　★Ennemi figé par une garde : 100 %<U+001B>\n\nNe prenez pas la grosse tête au risque d'un contre !"
+        },
+        {
+          "id": 80,
+          "en": "I just beat a guy using the environment to my favor!\nYup, you guessed it! I used the banish traps!\n\n<U+0010>脁<U+FF81>　★Push enemies with high BRV into banish traps!\n　　⇒　Knock them in with an attack, and they\n　　　　can't escape, even if they prepare for the hit!<U+001B>\n\nOn the other hand, if you see cloudy black stuff\ngathering around you, dodge to clear it away!",
+          "fr": "Je viens de battre un adversaire grâce au décor !\nEh oui, j'ai utilisé les pièges de faille !\n\n<U+0010>脁<U+FF81>　★Poussez les ennemis à forte BRV dedans !\n　　⇒　Projetez-les dedans : impossible d'y\n　　　　échapper, même en se préparant au choc !<U+001B>\n\nÀ l'inverse, si une brume noire vous entoure,\nesquivez pour la dissiper !"
+        },
+        {
+          "id": 81,
+          "en": "Now for the good stuff! I'll let you in on some\nsecret techniques! You can use the banish traps\nto run away from an enemy's attacks, too!\n\nSort of like when you only focus on the bad\nthings when you're feeling down...\n\nThere's no use in dragging your feet in battle.\nSometimes it's best to just wing it!",
+          "fr": "Passons au meilleur : les techniques secrètes !\nLes pièges de faille servent aussi à fuir\nl'assaut d'un adversaire !\n\nUn peu comme quand on broie du noir en ne\npensant qu'aux mauvais côtés...\n\nInutile de traîner les pieds au combat :\nparfois, mieux vaut foncer au feeling !"
+        },
+        {
+          "id": 82,
+          "en": "Now on to <U+0010>膁<U+FF01>Wall Rush<U+001B> and dealing 25% more\ndamage by knocking enemies into part of the stage.\n\nDealing 25% more damage after landing a heavy\nHP attack is great and all, but you can use the\nopening from the additional damage to get another\nhit in!",
+          "fr": "Parlons de la <U+0010>膁<U+FF01>Projection<U+001B>, qui inflige +25 % de\ndégâts en projetant l'ennemi contre le décor.\n\nGagner +25 % après une lourde attaque PV est\ndéjà génial, mais vous pouvez aussi profiter\nde l'ouverture créée pour enchaîner !"
+        },
+        {
+          "id": 83,
+          "en": "<U+0010>脁<U+FF81>One great way to use the Wall Rush is to use an\nHP assist attack after that, or go Wall Rush to\nbravery assist to HP attack<U+001B> to keep the heat on your\nenemy and use the assist feature to its fullest!\n\nIf only I had done that sooner, Squall wouldn't have\nhad to have such a bad time.",
+          "fr": "<U+0010>脁<U+FF81>Une astuce redoutable consiste à lancer un\nSoutien PV après Projection, ou Projection →\nSoutien Bravoure → attaque PV<U+001B> pour garder la\npression et exploiter votre Soutien à fond !\n\nSi j'avais su ça plus tôt, Squall n'aurait pas\npassé un si mauvais quart d'heure."
+        },
+        {
+          "id": 84,
+          "en": "Guess what? There are some new <U+0010>膁<U+FF01>Summonstones<U+001B>!\n\nI should try out some of these new guys and not just\nuse the Magic Pot, huh? So, I did some research to\nsee when it's best to use each!\n\n<U+0010>脁<U+FF81>　★Use Calcabrina after inflicting Break on an enemy!<U+001B>\n　⇒　Connect with another bravery attack to break\n　　　them again!",
+          "fr": "Devinez quoi ? Il y a de nouvelles <U+0010>膁<U+FF01>Chimérites<U+001B> !\n\nJe devrais tester ces petits nouveaux au lieu du\nPot magique, non ? J'ai cherché le meilleur\nmoment pour utiliser chacun d'eux !\n\n<U+0010>脁<U+FF81>　★Calcabrina : après un Choc Bravoure ennemi !<U+001B>\n　⇒　Enchaînez vite pour lui en infliger un second !"
+        },
+        {
+          "id": 85,
+          "en": "<U+0010>脁<U+FF81>　★Use Brynhildr when an enemy's close to breaking!<U+001B>\n　⇒　The stage bravery you gain greatly increases!\n\n<U+0010>脁<U+FF81>　★Hecatoncheir is great to avoid a Break!<U+001B>\n　⇒　Like I'm gonna let them get the stage bravery!\n\nSummonstones are great for people like me who aren't\ngreat in battle! One of the great things about DDFF\nis that Summonstones can help you even beat a pro!",
+          "fr": "<U+0010>脁<U+FF81>　★Brunehilde : quand l'ennemi frôle la rupture !<U+001B>\n　⇒　La Bravoure d'arène gagnée grimpe en flèche !\n\n<U+0010>脁<U+FF81>　★Hécatonchire : idéal pour éviter une rupture !<U+001B>\n　⇒　Hors de question de lui laisser la réserve !\n\nLes Chimérites sont top pour ceux qui galèrent\nau combat, et permettent même de battre un pro !"
+        },
+        {
+          "id": 86,
+          "en": "I went through a lot of trouble to give you advice\non beating Chaos last time. Did you read my tips?\n\nLet me refresh your memories!\n\nUsing an assist should make things much easier\nthis time around! If you stay calm, you're sure\nto see a way to victory!",
+          "fr": "J'avais pris plein de notes pour vous aider à\nvaincre Chaos la dernière fois. Vous les avez lues ?\n\nLaissez-moi vous rafraîchir la mémoire !\n\nUtiliser votre Soutien rendra le duel bien plus\nabordable cette fois ! Restez calmes et vous\ntrouverez la faille !"
+        },
+        {
+          "id": 87,
+          "en": "<U+0010>脁<U+FF81>★Condemn\n　　⇒　This attack really sucks you in! Annoying!\n　　⇒　The instant he attacks, do a backstep!<U+001B>\n\n　<U+0010>脁<U+FF81>★Divine Punishment\n　　⇒　Don't get hit by those weird balls, okay?\n　　⇒　If you could only stop and get your bearings...\n　　⇒　Try dodging right when he draws his sword!<U+001B>",
+          "fr": "<U+0010>脁<U+FF81>★Condamnation\n　　⇒　Cette attaque aspire à fond ! Trop agaçant !\n　　⇒　Esquivez en arrière dès qu'il attaque !<U+001B>\n\n　<U+0010>脁<U+FF81>★Châtiment divin\n　　⇒　Évitez ces étranges sphères, d'accord ?\n　　⇒　Esquivez au moment précis où il dégaine !<U+001B>"
+        },
+        {
+          "id": 88,
+          "en": "　<U+0010>脁<U+FF81>　★Soul of Oblivion\n　　⇒　This... If this happens you're done for, sorry.\n　　⇒　Just...beat him before he does this? Urg...<U+001B>\n\n　<U+0010>脁<U+FF81>　★Demonsdance\n　　⇒　Just dodge everything! (Easy for me to say...)\n　　⇒　If you get hit, dodge with an aerial recovery?<U+001B>\n\nSee how that works... More next time!",
+          "fr": "<U+0010>脁<U+FF81>　★Âme de l'oubli\n　　⇒　Là... si ça passe, c'est fini, désolée.\n　　⇒　Battez-le avant qu'il la lance ! Aïe...<U+001B>\n\n　<U+0010>脁<U+FF81>　★Danse démoniaque\n　　⇒　Esquivez tout ! (Facile à dire...)\n　　⇒　Si vous êtes touché, rétablissement aérien !<U+001B>"
+        },
+        {
+          "id": 89,
+          "en": "Man, what a jerk! Chaos is too strong!!!\nBut I just have to see the ending!\n\nLaguna's sacrifice in the twelfth cycle would\nhave been for nothing if I don't beat Chaos in\nthe thirteenth cycle!\n\nTime for my grand plan!\nHere goes!",
+          "fr": "Quel sale type ! Chaos est bien trop fort !!!\nMais je veux absolument voir la fin !\n\nLe sacrifice de Laguna au douzième cycle n'aura\nservi à rien si je ne bats pas Chaos dans le\ntreizième !\n\nPlace à mon plan infaillible !\nC'est parti !"
+        },
+        {
+          "id": 90,
+          "en": "　<U+0010>脁<U+FF81>★Scarlet Rain\n　　⇒　Try a midair dodge to avoid the initial blasts!\n　　⇒　Block the projectile magic!\n　　⇒　The last attack you've gotta block...\n　　　　except it won't work, so dodge!<U+001B>\n\n　<U+0010>脁<U+FF81>★Brink of Delusion (the big explosion!)\n　　⇒　This thing moves around randomly!\n　　⇒　I know it's easy to freak out, but stay cool!<U+001B>",
+          "fr": "<U+0010>脁<U+FF81>★Pluie écarlate\n　　⇒　Esquive aérienne contre les premiers tirs !\n　　⇒　Parez les projectiles magiques !\n　　⇒　Le dernier coup est imparable : esquivez !<U+001B>\n\n　<U+0010>脁<U+FF81>★Seuil de l'illusion (la grosse explosion !)\n　　⇒　Elle bouge au hasard : gardez votre sang-froid !<U+001B>"
+        },
+        {
+          "id": 91,
+          "en": "　<U+0010>脁<U+FF81>　★Utter Chaos (that really big one)\n　　⇒　Avoid his strikes by dodging left and right!\n　　⇒　As for the slash...flee to the air, I guess.\n　　⇒　When he goes to spear you, dodge\n　　　　somewhere that isn't covered in flames!<U+001B>\n\nAnd I was finally able to beat him in the last game...\nGuess I just gotta keep trying! Just a little more\nuntil I can see the emotional finale!",
+          "fr": "<U+0010>脁<U+FF81>　★Chaos absolu (la très grosse attaque)\n　　⇒　Esquivez ses coups à gauche et à droite !\n　　⇒　Pour le coup d'épée... fuyez dans les airs !\n　　⇒　Quand il charge, esquivez hors des flammes !<U+001B>\n\nJ'avais fini par le battre dans le premier jeu...\nAllez, courage ! Plus qu'un petit effort avant\nle grand final !"
+        },
+        {
+          "id": 92,
+          "en": "You'd think that combining accessories or abilities\nwould give you a strong advantage, right? But it's\na little more complicated than that.\n\nIf you're new to this game, it's best to <U+0010>脁<U+FF81>narrow down\nwhat you want and put all your resources into it<U+001B>.\n\nHm...sounds like a plan, yeah? So we'll focus on <U+0010>脁<U+FF81>thinking\nof some customizations for assist and EX Mode!<U+001B>",
+          "fr": "On croit souvent qu'empiler accessoires et\ncomp?tences suffit, mais c'est plus subtil.\n\nSi vous d?butez, mieux vaut <U+0010>?<U+FF81>choisir un axe\npr?cis et tout miser dessus<U+001B>.\n\nBonne id?e, non ? Voici donc <U+0010>?<U+FF81>deux configurations\ntypes pour le Soutien et le Mode EX !<U+001B>"
+        },
+        {
+          "id": 93,
+          "en": "<U+0010>脁<U+FF81>★For the assist specialist!<U+001B>\nSave up that Assist Gauge and get help often! While\nwe're at it, let's power up with the energy we have!<U+0010>脁<U+FF81>\n　　⇒　First up's the \"Friendship Resin\" accessory!<U+001B>\n　　　　 Be careful, this breaks after one battle!<U+0010>脁<U+FF81>\n　　⇒　Next are \"A Comrade's Vow\" and \"Battle Gem\"<U+001B>\n　　　　 These might be better if you have them!<U+0010>脁<U+FF81>\n　　⇒　Equip the booster accessory \"Full Assist Gauge\"<U+001B>\n　　　　 This'll help you be a real assist specialist!",
+          "fr": "<U+0010>?<U+FF81>?Pour les pros du Soutien !<U+001B>\nRemplissez votre jauge et appelez souvent votre\nalli? tout en boostant vos stats !<U+0010>?<U+FF81>\n????D'abord la ? R?sine d'amiti? ? !<U+001B>\n???? Attention, elle casse apr?s un combat !<U+0010>?<U+FF81>\n????? Serment d'alli? ? et ? Gemme de combat ?<U+001B>\n???? sont encore meilleurs si vous les avez !<U+0010>?<U+FF81>\n????Ajoutez l'amplificateur ? Jauge Soutien pleine ? !<U+001B>"
+        },
+        {
+          "id": 94,
+          "en": "<U+0010>脁<U+FF81>★For EX Mode mastery!<U+001B>\nThis is for those of you who want to quickly enter EX\nMode and get buffed up!<U+0010>脁<U+FF81>\n　　⇒　Boost EX Force absorption!<U+001B>\n　　　　You gotta make it easier to enter EX Mode first!<U+0010>脁<U+FF81>\n　　⇒　Bravery Regen is learned at Lv 50.<U+001B>\n　　　　This will help boost your bravery in EX Mode!<U+0010>脁<U+FF81>\n　　⇒　Lastly, the booster accessory \"EX Mode\" is great!<U+001B>\n　　　　This boosts various stats sky high!",
+          "fr": "<U+0010>?<U+FF81>?Pour ma?triser le Mode EX !<U+001B>\nId?al pour passer vite en Mode EX et devenir\nsurpuissant !<U+0010>?<U+FF81>\n????Boostez l'absorption de Force EX !<U+001B><U+0010>?<U+FF81>\n????R?cup Bravoure s'apprend au niv. 50.<U+001B>\n????Parfait pour monter votre BRV en Mode EX !<U+0010>?<U+FF81>\n????Enfin, l'amplificateur ? Mode EX ? est g?nial !<U+001B>"
+        },
+        {
+          "id": 95,
+          "en": "Now listen up! It's really difficult to boost both <U+0010>膁<U+FF01>EX<U+001B>\nand <U+0010>膁<U+FF01>Assist<U+001B> at the same time!\n\n<U+0010>脁<U+FF81>If you focus on boosting your EX Mode, you won't be\nable to use assists that often, and if you boost your\nassist stats, then you can't enter EX Mode that much.<U+001B>",
+          "fr": "Attention : il est très difficile de booster à la\nfois <U+0010>膁<U+FF01>EX<U+001B> et <U+0010>膁<U+FF01>Soutien<U+001B> !\n\n<U+0010>脁<U+FF81>Miser sur le Mode EX réduit l'usage du Soutien,\net miser sur le Soutien limite l'accès au Mode EX.<U+001B>"
+        },
+        {
+          "id": 96,
+          "en": "Booyaka! (It'll never catch on...)\n\nHow's it going? Having fun? I hope that my public\ndiary's been of great help to you. That would be\nsuper!\n\nBut, the game isn't over just because you beat the\nStory Mode, you know? That's the beauty of this game!",
+          "fr": "Booyaka ! (Ça ne prendra jamais...)\n\nVous vous amusez bien ? J'espère que mon journal\npublic vous est super utile !\n\nMais l'aventure ne s'arrête pas une fois le Mode\nHistoire terminé : c'est toute la richesse du jeu !"
+        },
+        {
+          "id": 97,
+          "en": "I've been having fun playing wireless battles and\nplaying around with the original quests.\n\nThis game is more fun if you play with others. Some\npeople forget about this, but remember to play\nagainst your friends for even more fun!\n\nI hope you guys enjoy this game for a super-duper\nlong time!",
+          "fr": "Je m'éclate en combats sans fil et sur les quêtes\noriginales.\n\nCe jeu est encore plus fun à plusieurs. Certains\nl'oublient, mais affrontez vos amis pour encore\nplus d'action !\n\nJ'espère que vous profiterez du jeu très longtemps !"
+        },
+        {
+          "id": 98,
+          "en": "If all of you support this game, there may be another,\nyou know? If the series continues, you never know, I\njust might make an appearance!\n\nI've made up my mind! I'm gonna do my best to get\ninto the game!\n\nAlthough... If I made it in, no rotating the camera\naround during replays, alright?",
+          "fr": "Si vous soutenez tous ce jeu, il y aura peut-être\nune suite ! Et si la série continue, qui sait, je\nferai peut-être une apparition !\n\nC'est décidé, je vais tout faire pour y être !\n\nPar contre... si j'y suis, interdit de tourner\nla caméra pendant les rediffusions, d'accord ?"
+        },
+        {
+          "id": 99,
+          "en": "Anyway, let's get to it and talk about <U+0010>膁<U+FF01>RPG Mode<U+001B>!\n\nThis is great for those of us who aren't good at action\ngames, and will make the game even more fun!\n\nIt's gotten some major improvements over the last\ngame, so RPG lovers can play to their heart's content!",
+          "fr": "Passons maintenant au <U+0010>膁<U+FF01>Mode RPG<U+001B> !\n\nIl est parfait pour ceux qui ont du mal avec\nl'action pure et rend le jeu encore plus fun !\n\nIl a été grandement amélioré depuis le premier\nopéra, de quoi ravir les fans de RPG !"
+        },
+        {
+          "id": 100,
+          "en": "Just remember, there are four basic commands!\n<U+0010>脁<U+FF81>\n　★Attack: Steal your enemy's bravery!\n　★Finisher: This will deal HP damage!\n　★Move: Stand at a distance from your enemy.\n　★Defend: Block an on-coming attack!\n<U+001B>\n\"Move\" can be used to <U+0010>膁<U+FF01>get EX Cores<U+001B>, too! Try giving\nRPG Mode a spin, even if you're good at action games!",
+          "fr": "Retenez juste les quatre commandes de base !<U+0010>脁<U+FF81>\n　★Attaquer : dérobe la Bravoure ennemie !\n　★Achever : inflige des dégâts aux PV !\n　★Bouger : prend de la distance.\n　★Défendre : pare l'assaut qui arrive !<U+001B>\n\n« Bouger » permet aussi de <U+0010>膁<U+FF01>prendre les EX Cores<U+001B> !"
+        },
+        {
+          "id": 101,
+          "en": "Hey there! Today we cover some more info on\nthe RPG Mode. Did you ever wonder if you could\nblock an attack whenever you wanted in RPG Mode?\n\nHeheheh.\nJust like with action-style play, there are a\ncouple hints to perfecting playing in RPG Mode!",
+          "fr": "Salut ! Aujourd'hui, encore plus d'infos sur le\nMode RPG. Vous vous demandiez comment parer au\nmoment voulu en Mode RPG ?\n\nHéhéhé.\nComme en style Action, il existe quelques astuces\npour maîtriser le Mode RPG à la perfection !"
+        },
+        {
+          "id": 102,
+          "en": "Equipping the ability <U+0010>膁<U+FF01>\"RPG Mode Boost\"<U+001B>\nwill allow you to use the following tricks!\n<U+0010>脁<U+FF81>\n　★Choose \"Move\" while moving to close in!\n　★Then select \"Attack\" while attacking for a strike!\n　★Select \"Finisher\" twice to deal big damage!\n　★Select \"Defend\" twice to block an attack!\n<U+001B>\nTry them out once you get the hang of things!",
+          "fr": "Équiper <U+0010>膁<U+FF01>« Bonus Mode RPG »<U+001B> débloque les\nastuces suivantes !<U+0010>脁<U+FF81>\n　★« Bouger » en mouvement pour foncer !\n　★Puis « Attaquer » en cours d'assaut !\n　★« Achever » deux fois pour de gros dégâts !\n　★« Défendre » deux fois pour parer un coup !<U+001B>"
+        },
+        {
+          "id": 103,
+          "en": "Hey-ya! Have you figured out that assist and EX are\nopposites? Here are some examples.\n\nLike, if you use an assist attack and your enemy isn't in\nEX Mode, you'll <U+0010>脁<U+FF81>deplete their EX Gauge with bravery\ndamage!<U+001B>\n\nOr, going into EX Mode can <U+0010>脁<U+FF81>completely deplete your\nenemy's Assist Gauge!<U+001B>",
+          "fr": "Coucou ! Vous avez compris que Soutien et EX\nsont opposés ? Voici des exemples.\n\nUne attaque de Soutien sur un ennemi hors Mode\nEX <U+0010>脁<U+FF81>vide sa jauge EX par les dégâts Bravoure !<U+001B>\n\nÀ l'inverse, passer en Mode EX <U+0010>脁<U+FF81>vide totalement\nla jauge de Soutien adverse !<U+001B>"
+        },
+        {
+          "id": 104,
+          "en": "I guess it's like the relationship between\nSquall and Seifer. They just don't get along...\n\nSoooo! You can use that to your advantage!\n\nUse assist attacks against someone who's\ncustomized to focus on EX attacks! Or use\nEX attacks against someone who's skilled with\nassist attacks!",
+          "fr": "C'est un peu comme Squall et Seifer : ils ne\npeuvent pas se sentir...\n\nDu coup, servez-vous-en à votre avantage !\n\nUtilisez le Soutien contre un adepte du Mode EX,\net le Mode EX contre un spécialiste du Soutien !"
+        },
+        {
+          "id": 105,
+          "en": "<U+0010>膁<U+FF01>◆Warrior of Light<U+001B>\n　★Profile\n　　　He's picked up some ground and aerial abilities,\n　　　so he can take on anyone.\n\n　　　He doesn't question himself at all.\n　　　I wish I could be that confident in myself.",
+          "fr": "<U+0010>膁<U+FF01>◆Guerrier de la Lumière<U+001B>\n　★Profil\n　　　Doté d'aptitudes au sol et dans les airs,\n　　　il peut affronter n'importe qui.\n\n　　　Il ne doute jamais de lui.\n　　　J'aimerais avoir autant d'assurance."
+        },
+        {
+          "id": 106,
+          "en": "　★Equipment\n　　　Weapons: swords, daggers, greatswords, katana,\n　　　　　　　 axes\n　　　Armor: shields, gauntlets, large shields, helms,\n　　　　　　 light armor, heavy armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Evenly learns ground and midair attacks\n　　　HP: Has several attacks branching from combos",
+          "fr": "★Équipement\n　　　Armes : épées, dagues, épées lourdes, katanas,\n　　　　　　　haches\n　　　Armures : boucliers, gantelets, pavois, heaumes,\n　　　　　　　　armures légères/lourdes, plastrons\n\n　★Attaques\n　　　Bravoure : équilibré au sol et dans les airs\n　　　PV : plusieurs attaques dérivées de combos"
+        },
+        {
+          "id": 107,
+          "en": "<U+0010>膁<U+FF01>◆Garland<U+001B>\n　★Profile\n　　　Still a little difficult to master, but he\n　　　can now attack from a variety of distances.\n\n　　　The man beneath the mask is revealed!?\n　　　He's...really something else underneath...",
+          "fr": "<U+0010>膁<U+FF01>◆Garland<U+001B>\n　★Profil\n　　　Toujours délicat à maîtriser, mais il peut\n　　　désormais attaquer à toutes les distances.\n\n　　　L'homme sous le masque révélé !?\n　　　Il est... vraiment surprenant dessous..."
+        },
+        {
+          "id": 108,
+          "en": "　★Equipment\n　　　Weapons: greatswords, katana, spears, axes\n　　　Armor: shields, gauntlets, large shields, helms,\n　　　　　　 light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Learns more and more as he levels\n　　　HP: Very strong, but he doesn't have many",
+          "fr": "★Équipement\n　　　Armes : épées lourdes, katanas, lances, haches\n　　　Armures : boucliers, gantelets, pavois, heaumes,\n　　　　　　　　armures légères, armures lourdes\n\n　★Attaques\n　　　Bravoure : s'étoffe en montant de niveau\n　　　PV : très puissantes, mais peu nombreuses"
+        },
+        {
+          "id": 109,
+          "en": "<U+0010>膁<U+FF01>◆Firion<U+001B>\n　★Profile\n　　　Firion is a versatile player on the ground.\n　　　It seems he's gotten stronger this time around...\n\n　　　He's a very straightforward type of guy, and\n　　　seeing him carry all those weapons is really manly!",
+          "fr": "<U+0010>膁<U+FF01>◆Firion<U+001B>\n　★Profil\n　　　Firion est redoutable et polyvalent au sol.\n　　　Il semble encore plus fort cette fois...\n\n　　　C'est un gars droit, et le voir porter toutes\n　　　ces armes le rend vraiment viril !"
+        },
+        {
+          "id": 110,
+          "en": "　★Equipment\n　　　Weapons: all\n　　　Armor: parrying weapons, shields, bangles,\n　　　　　　 hats, helms, headbands, clothing,\n　　　　　　 light armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Only ground attacks until level 24\n　　　HP: Learns several branching ground attacks",
+          "fr": "★Équipement\n　　　Armes : toutes\n　　　Armures : armes de parade, boucliers, bracelets,\n　　　　　　　　chapeaux, heaumes, bandeaux, habits,\n　　　　　　　　armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : uniquement au sol jusqu'au niv. 24\n　　　PV : plusieurs attaques dérivées au sol"
+        },
+        {
+          "id": 111,
+          "en": "<U+0010>膁<U+FF01>◆The Emperor<U+001B>\n　★Profile\n　　　He's gotten stronger with a new trap that's\n　　　camouflaged as EX Force.\n\n　　　Still the same old nasty guy, but his\n　　　new costume looks pretty cool...",
+          "fr": "<U+0010>膁<U+FF01>◆L'Empereur<U+001B>\n　★Profil\n　　　Il dispose d'un nouveau piège camouflé en\n　　　Force EX.\n\n　　　Toujours aussi détestable, mais sa nouvelle\n　　　tenue a plutôt fière allure..."
+        },
+        {
+          "id": 112,
+          "en": "　★Equipment\n　　　Weapons: daggers, rods, staves, poles\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes\n\n　★Attack Abilities\n　　　Bravery: Learns many different types of traps\n　　　HP: Learns several upon leveling up",
+          "fr": "★Équipement\n　　　Armes : dagues, sceptres, bâtons, lances\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes\n\n　★Attaques\n　　　Bravoure : apprend de nombreux pièges\n　　　PV : plusieurs apprises en montant de niveau"
+        },
+        {
+          "id": 113,
+          "en": "<U+0010>膁<U+FF01>◆Onion Knight<U+001B>\n　★Profile\n　　　He's picked up a few steps this time\n　　　and learned a couple skills to improve\n　　　his abilities.\n\n　　　The tiny and adorable Onion Knight!\n　　　He'll get upset if I say that too much...",
+          "fr": "<U+0010>膁<U+FF01>◆Chevalier Oignon<U+001B>\n　★Profil\n　　　Il a gagné en agilité cette fois et appris\n　　　quelques techniques pour se renforcer.\n\n　　　Le petit et adorable Chevalier Oignon !\n　　　Il va se vexer si je le répète trop..."
+        },
+        {
+          "id": 114,
+          "en": "　★Equipment\n　　　Weapons: swords, daggers, rods, staves,\n　　　　　　　 thrown weapons\n　　　Armor: parrying weapons, bangles, gauntlets,\n　　　　　　 hats, hairpins, headbands, clothing,\n　　　　　　 light armor, chestplates",
+          "fr": "★Équipement\n　　　Armes : épées, dagues, sceptres, bâtons,\n　　　　　　　armes de jet\n　　　Armures : armes de parade, bracelets, gantelets,\n　　　　　　　　chapeaux, épingles, bandeaux, habits,\n　　　　　　　　armures légères, plastrons"
+        },
+        {
+          "id": 115,
+          "en": "<U+0010>膁<U+FF01>◆Cloud of Darkness<U+001B>\n　★Profile\n　　　On top of her arsenal of HP attacks, she's gained\n　　　a few new bravery attacks, which really change\n　　　based on when a combo is used.\n\n　　　She's as sexy and as dangerous as ever! Oh, and\n　　　those snake things make a really strong showing\n　　　too!",
+          "fr": "<U+0010>膁<U+FF01>◆Nuage de Ténèbres<U+001B>\n　★Profil\n　　　En plus de ses attaques PV, elle a de nouveaux\n　　　assauts Bravoure variant selon le timing.\n\n　　　Toujours aussi fatale et séduisante ! Oh, et\n　　　ces tentacules sont vraiment redoutables !"
+        },
+        {
+          "id": 116,
+          "en": "　★Equipment\n　　　Weapons: rods, staves, thrown weapons,\n　　　　　　　 poles\n　　　Armor: bangles, hats, hairpins, clothing, robes\n\n　★Attack Abilities\n　　　Bravery: Only a couple, but they change in\n　　　　　　　 effectiveness\n　　　HP: Learns several Particle Beam attacks",
+          "fr": "★Équipement\n　　　Armes : sceptres, bâtons, armes de jet, lances\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　habits, robes\n\n　★Attaques\n　　　Bravoure : peu nombreuses, mais modulables\n　　　PV : apprend plusieurs Rayons particulaires"
+        },
+        {
+          "id": 117,
+          "en": "<U+0010>膁<U+FF01>◆Cecil<U+001B>\n　★Profile\n　　　Using an HP attack on the ground will change\n　　　his job to dark knight, while an HP attack in\n　　　midair will change him to a paladin. A couple\n　　　attacks can only be used by a certain job.\n\n　　　He can freely use the powers of both the light\n　　　and darkness, but I really dig that paladin look!",
+          "fr": "<U+0010>膁<U+FF01>◆Cécil<U+001B>\n　★Profil\n　　　Une attaque PV au sol le change en chevalier\n　　　noir, et en l'air en paladin. Certains coups\n　　　sont propres à un seul job.\n\n　　　Il maîtrise lumière et ténèbres, mais j'adore\n　　　vraiment son allure de paladin !"
+        },
+        {
+          "id": 118,
+          "en": "　★Equipment\n　　　Weapons: swords, greatswords, katana, spears,\n　　　　　　　 axes\n　　　Armor: shields, gauntlets, large shields, helms,\n　　　　　　 light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Learns several when he reaches level 15\n　　　HP: Affect his job. Gains no branching attacks",
+          "fr": "★Équipement\n　　　Armes : épées, épées lourdes, katanas, lances,\n　　　　　　　haches\n　　　Armures : boucliers, gantelets, pavois, heaumes,\n　　　　　　　　armures légères, armures lourdes\n\n　★Attaques\n　　　Bravoure : plusieurs débloquées au niv. 15\n　　　PV : changent son job ; aucune dérivée"
+        },
+        {
+          "id": 119,
+          "en": "<U+0010>膁<U+FF01>◆Golbez<U+001B>\n　★Profile\n　　　He can attack both near and far enemies with\n　　　a single attack. Not only that, he's added\n　　　some mid-range attacks to his arsenal now!\n\n　　　I can't believe he's showing off his face\n　　　(skin?) this time! He really has a kind face.",
+          "fr": "<U+0010>膁<U+FF01>◆Golbez<U+001B>\n　★Profil\n　　　Il frappe de près comme de loin d'un seul\n　　　assaut, et possède désormais des attaques à\n　　　mi-distance !\n\n　　　Il dévoile enfin son visage (sa peau ?) !\n　　　Il a vraiment l'air doux."
+        },
+        {
+          "id": 120,
+          "en": "　★Equipment\n　　　Weapons: greatswords, spears, axes, rods\n　　　Armor: shields, gauntlets, large shields, helms,\n　　　　　　 light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Learns many attacks covering large areas\n　　　HP: Learns branching attacks",
+          "fr": "★Équipement\n　　　Armes : épées lourdes, lances, haches, sceptres\n　　　Armures : boucliers, gantelets, pavois, heaumes,\n　　　　　　　　armures légères, armures lourdes\n\n　★Attaques\n　　　Bravoure : couvre de larges zones\n　　　PV : apprend des attaques dérivées"
+        },
+        {
+          "id": 121,
+          "en": "<U+0010>膁<U+FF01>◆Kain<U+001B>\n　★Profile\n　　　A midair specialist and master of jumping!\n　　　Using Air Dash makes him able to do some \n　　　amazing things!\n\n　　　The ever-popular Kain finally makes his debut!\n　　　Guys who shoulder a burden sure are intriguing.",
+          "fr": "<U+0010>膁<U+FF01>◆Kaïn<U+001B>\n　★Profil\n　　　Spécialiste des airs et maître du saut !\n　　　Avec la Ruée aérienne, il accomplit des\n　　　prodiges !\n\n　　　Le célèbre Kaïn fait enfin son entrée !\n　　　Les hommes tourmentés sont si fascinants."
+        },
+        {
+          "id": 122,
+          "en": "　★Equipment\n　　　Weapons: swords, daggers, greatswords, katana,\n　　　　　　　 spears\n　　　Armor: shields, gauntlets, large shields, helms,\n　　　　　　 light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Mostly learns mid-ranged attacks\n　　　HP: Learns plenty that inflict wall rush",
+          "fr": "★Équipement\n　　　Armes : épées, dagues, épées lourdes, katanas,\n　　　　　　　lances\n　　　Armures : boucliers, gantelets, pavois, heaumes,\n　　　　　　　　armures légères, armures lourdes\n\n　★Attaques\n　　　Bravoure : surtout à mi-distance\n　　　PV : beaucoup infligent une Projection"
+        },
+        {
+          "id": 123,
+          "en": "<U+0010>膁<U+FF01>◆Bartz<U+001B>\n　★Profile\n　　　He mimics other characters and uses their\n　　　weapons. He's managed to mimic moves from\n　　　a couple of the new fighters, too! You'll need\n　　　to keep these skills in mind now as well.\n\n　　　He's got an upbeat personality like Vaan,\n　　　and he's wearing that fan-favorite get-up, too!",
+          "fr": "<U+0010>膁<U+FF01>◆Bartz<U+001B>\n　★Profil\n　　　Il imite les autres héros et leurs armes,\n　　　y compris celles des nouveaux combattants !\n　　　Pensez à bien retenir ses techniques.\n\n　　　Il est aussi enjoué que Vaan, et porte sa\n　　　tenue adorée des fans !"
+        },
+        {
+          "id": 124,
+          "en": "　★Equipment\n　　　Weapons: almost all\n　　　Armor: almost all\n\n　★Attack Abilities\n　　　Bravery: Learns more as he levels up\n　　　HP: Learns fewer than other characters",
+          "fr": "★Équipement\n　　　Armes : presque toutes\n　　　Armures : presque toutes\n\n　★Attaques\n　　　Bravoure : s'étoffe en montant de niveau\n　　　PV : moins nombreuses que les autres"
+        },
+        {
+          "id": 125,
+          "en": "<U+0010>膁<U+FF01>◆Exdeath<U+001B>\n　★Profile\n　　　His basic attack pattern is to block and then\n　　　counterattack! He can cancel some attacks with\n　　　a block too and he seems to learn a really strong\n　　　HP attack later on.\n\n　　　His face is pretty...scary...",
+          "fr": "<U+0010>膁<U+FF01>◆Exdeath<U+001B>\n　★Profil\n　　　Son style repose sur la parade et le contre !\n　　　Il peut annuler ses attaques par une garde\n　　　et apprend une attaque PV dévastatrice.\n\n　　　Son visage fait plutôt... peur..."
+        },
+        {
+          "id": 126,
+          "en": "　★Equipment\n　　　Weapons: swords, greatswords, rods, staves\n　　　Armor: shields, gauntlets, large shields, helms,\n　　　　　　 light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Learns many blocking attacks\n　　　HP: Most are slow to enact",
+          "fr": "★Équipement\n　　　Armes : épées, épées lourdes, sceptres, bâtons\n　　　Armures : boucliers, gantelets, pavois, heaumes,\n　　　　　　　　armures légères, armures lourdes\n\n　★Attaques\n　　　Bravoure : nombreuses attaques défensives\n　　　PV : la plupart sont lentes à lancer"
+        },
+        {
+          "id": 127,
+          "en": "<U+0010>膁<U+FF01>◆Terra<U+001B>\n　★Profile\n　　　She's a long-range magic specialist. Spells\n　　　that activate at the feet of a foe are fierce\n　　　and she's learned a couple branching spells too!\n\n　　　Her new outfit is so cute! Now, now,\n　　　no peeking, you guys!",
+          "fr": "<U+0010>膁<U+FF01>◆Terra<U+001B>\n　★Profil\n　　　Spécialiste de la magie à longue portée.\n　　　Ses sorts surgissant sous l'ennemi sont\n　　　féroces, et elle a aussi des sorts dérivés !\n\n　　　Sa nouvelle tenue est trop mignonne !\n　　　Hé, pas de regards indiscrets, les gars !"
+        },
+        {
+          "id": 128,
+          "en": "　★Equipment\n　　　Weapons: daggers, rods, staves, instruments\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes, ribbons\n\n　★Attack Abilities\n　　　Bravery: Learns more as she levels up\n　　　HP: Mainly has a few fallback attacks",
+          "fr": "★Équipement\n　　　Armes : dagues, sceptres, bâtons, instruments\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes, rubans\n\n　★Attaques\n　　　Bravoure : s'étoffe en montant de niveau\n　　　PV : quelques sorts de repli principalement"
+        },
+        {
+          "id": 129,
+          "en": "<U+0010>膁<U+FF01>◆Kefka<U+001B>\n　★Profile\n　　　He mocks enemies with his tricky long-range\n　　　magic spells! But they might be easier to read\n　　　now.\n\n　　　He still uses that annoying dance, but the\n　　　more you look at him, the fonder he becomes...",
+          "fr": "<U+0010>膁<U+FF01>◆Kefka<U+001B>\n　★Profil\n　　　Il raille l'ennemi avec ses sorts sournois à\n　　　distance, mais ils sont plus lisibles.\n\n　　　Il fait toujours sa danse agaçante, mais plus\n　　　on le regarde, plus on s'y attache..."
+        },
+        {
+          "id": 130,
+          "en": "　★Equipment\n　　　Weapons: rods, staves, instruments, poles\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes, ribbons\n\n　★Attack Abilities\n　　　Bravery: Learns a good balance of ground\n　　　　　　　 and midair attacks\n　　　HP: Mainly has a few repetitive attacks",
+          "fr": "★Équipement\n　　　Armes : sceptres, bâtons, instruments, lances\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes, rubans\n\n　★Attaques\n　　　Bravoure : bon équilibre sol et airs\n　　　PV : quelques attaques répétitives"
+        },
+        {
+          "id": 131,
+          "en": "<U+0010>膁<U+FF01>◆Cloud<U+001B>\n　★Profile\n　　　He sends enemies flying with that huge sword\n　　　and has learned some new midair attacks.\n\n　　　The popular Mister Cloud. He's so cool.",
+          "fr": "<U+0010>膁<U+FF01>◆Cloud<U+001B>\n　★Profil\n　　　Il projette l'ennemi avec son épée géante et\n　　　dispose de nouvelles attaques aériennes.\n\n　　　Le célèbre Cloud. Il est trop classe."
+        },
+        {
+          "id": 132,
+          "en": "　★Equipment\n　　　Weapons: swords, greatswords, katana, spears\n　　　Armor: shields, bangles, large shields, hats,\n　　　　　　 helms, clothing, light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Gains a wide array of attacks\n　　　HP: Balanced between top-level and branching",
+          "fr": "★Équipement\n　　　Armes : épées, épées lourdes, katanas, lances\n　　　Armures : boucliers, bracelets, pavois, chapeaux,\n　　　　　　　　heaumes, habits, armures légères/lourdes\n\n　★Attaques\n　　　Bravoure : vaste éventail d'attaques\n　　　PV : équilibre entre coups directs et dérivés"
+        },
+        {
+          "id": 133,
+          "en": "<U+0010>膁<U+FF01>◆Sephiroth<U+001B>\n　★Profile\n　　　He uses his really long sword to attack\n　　　from a distance and can now use quick\n　　　mid-range attacks.\n\n　　　Another popular character in the series.\n　　　He's quite dreamy...",
+          "fr": "<U+0010>膁<U+FF01>◆Séphiroth<U+001B>\n　★Profil\n　　　Il frappe de loin avec son sabre immense et\n　　　dispose d'attaques rapides à mi-distance.\n\n　　　Une autre star de la saga.\n　　　Il est vraiment fascinant..."
+        },
+        {
+          "id": 134,
+          "en": "　★Equipment\n　　　Weapons: greatswords, katana\n　　　Armor: shields, gauntlets, helms, light\n　　　　　　 armor, heavy armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Many easy-to-use attacks\n　　　HP: Learns some strong projectile attacks",
+          "fr": "★Équipement\n　　　Armes : épées lourdes, katanas\n　　　Armures : boucliers, gantelets, heaumes, armures\n　　　　　　　　légères, armures lourdes, plastrons\n\n　★Attaques\n　　　Bravoure : nombreuses attaques maniables\n　　　PV : puissantes attaques à distance"
+        },
+        {
+          "id": 135,
+          "en": "<U+0010>膁<U+FF01>◆Tifa<U+001B>\n　★Profile\n　　　A brawler with many quick-hitting attacks!\n　　　Press <U+001E>㄁ before landing a blow\n　　　to use a feint and fake out opponents!\n\n　　　She's very energetic! There're so many\n　　　traits she has that I wish I had...",
+          "fr": "<U+0010>膁<U+FF01>◆Tifa<U+001B>\n　★Profil\n　　　Une bagarreuse aux attaques ultra-rapides !\n　　　Pressez <U+001E>㄁ avant l'impact pour feinter et\n　　　piéger l'adversaire !\n\n　　　Elle déborde d'énergie ! J'aimerais tellement\n　　　avoir tous ses atouts..."
+        },
+        {
+          "id": 136,
+          "en": "　★Equipment\n　　　Weapons: rods, staves, grappling weapons,\n　　　　　　　 poles\n　　　Armor: parrying weapons, bangles, gauntlets, hats,\n　　　　　　 hairpins, clothing, light armor,\n　　　　　　 chestplates\n\n　★Attack Abilities\n　　　Bravery: Many physical midair attacks\n　　　HP: Learns mostly ground attacks",
+          "fr": "★Équipement\n　　　Armes : sceptres, bâtons, armes de pugilat,\n　　　　　　　lances\n　　　Armures : armes de parade, bracelets, gantelets,\n　　　　　　　　chapeaux, épingles, habits, armures\n　　　　　　　　légères, plastrons\n\n　★Attaques\n　　　Bravoure : nombreuses attaques physiques en l'air\n　　　PV : principalement au sol"
+        },
+        {
+          "id": 137,
+          "en": "<U+0010>膁<U+FF01>◆Squall<U+001B>\n　★Profile\n　　　He's skilled in close-range attacks and\n　　　mid-range magic. He's improved his skill,\n　　　making it easier to connect on attacks.\n\n　　　He has a great masculine tank-top outfit...\n　　　Fans have to check it out!",
+          "fr": "<U+0010>膁<U+FF01>◆Squall<U+001B>\n　★Profil\n　　　Redoutable au corps à corps et à mi-distance.\n　　　Il s'est perfectionné et enchaîne ses coups\n　　　bien plus facilement.\n\n　　　Il a une tenue débardeur super virile...\n　　　À voir absolument pour les fans !"
+        },
+        {
+          "id": 138,
+          "en": "　★Equipment\n　　　Weapons: swords, daggers, katana, guns\n　　　Armor: shields, bangles, large shields, hats,\n　　　　　　 helms, clothing, light armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Evenly learns ground and midair attacks\n　　　HP: Learns no branching attacks",
+          "fr": "★Équipement\n　　　Armes : épées, dagues, katanas, fusils\n　　　Armures : boucliers, bracelets, pavois, chapeaux,\n　　　　　　　　heaumes, habits, armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : équilibré au sol et dans les airs\n　　　PV : aucune attaque dérivée"
+        },
+        {
+          "id": 139,
+          "en": "<U+0010>膁<U+FF01>◆Ultimecia<U+001B>\n　★Profile\n　　　She casts powerful spells by methods such\n　　　as quickly tapping or charging buttons. Her\n　　　new bravery attack can be used as a shield!\n\n　　　Looks like she's picked up a teacher's outfit\n　　　and is willing to exhibit her sorceress powers!",
+          "fr": "<U+0010>膁<U+FF01>◆Ultimecia<U+001B>\n　★Profil\n　　　Elle lance des sorts puissants en martelant\n　　　ou chargeant. Sa nouvelle attaque Bravoure\n　　　sert aussi de bouclier !\n\n　　　Elle a enfilé une tenue d'enseignante et\n　　　compte bien étaler ses pouvoirs de sorcière !"
+        },
+        {
+          "id": 140,
+          "en": "　★Equipment\n　　　Weapons: daggers, rods, staves, thrown weapons,\n　　　　　　　 instruments\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes\n\n　★Attack Abilities\n　　　Bravery: Learns close-range attacks after level 22\n　　　HP: Learns surprisingly strong attacks",
+          "fr": "★Équipement\n　　　Armes : dagues, sceptres, bâtons, armes de jet,\n　　　　　　　instruments\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes\n\n　★Attaques\n　　　Bravoure : coups rapprochés après le niv. 22\n　　　PV : attaques étonnamment puissantes"
+        },
+        {
+          "id": 141,
+          "en": "<U+0010>膁<U+FF01>◆Laguna<U+001B>\n　★Profile\n　　　He uses a plethora of mid-range attacks by\n　　　methods such as quickly tapping or\n　　　charging buttons to chase his enemies around!\n\n　　　He's a happy-go-lucky man, but he's the type\n　　　of person you can really trust.",
+          "fr": "<U+0010>膁<U+FF01>◆Laguna<U+001B>\n　★Profil\n　　　Il harcèle l'ennemi à mi-distance en\n　　　martelant ou chargeant ses tirs !\n\n　　　Un homme insouciant, mais sur qui on peut\n　　　vraiment compter."
+        },
+        {
+          "id": 142,
+          "en": "　★Equipment\n　　　Weapons: swords, daggers, greatswords, guns\n　　　Armor: shields, bangles, hats, helms, clothing,\n　　　　　　 light armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Learns a balanced variety of attacks\n　　　HP: Only learns mid and long-range attacks",
+          "fr": "★Équipement\n　　　Armes : épées, dagues, épées lourdes, fusils\n　　　Armures : boucliers, bracelets, chapeaux, heaumes,\n　　　　　　　　habits, armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : répertoire varié et équilibré\n　　　PV : uniquement à mi-distance et longue portée"
+        },
+        {
+          "id": 143,
+          "en": "<U+0010>膁<U+FF01>◆Zidane<U+001B>\n　★Profile\n　　　If midair combat's for you, he's your man!\n　　　His magic attacks have become easier to control.\n\n　　　And he's disguised himself as a Knight of Pluto!\n　　　Seeing him in such understated clothes is pretty\n　　　refreshing.",
+          "fr": "<U+0010>膁<U+FF01>◆Djidane<U+001B>\n　★Profil\n　　　Pour le combat aérien, c'est l'homme idéal !\n　　　Ses attaques magiques sont plus maniables.\n\n　　　Et il est déguisé en soldat de Brume !\n　　　Le voir dans une tenue si sobre, ça change."
+        },
+        {
+          "id": 144,
+          "en": "　★Equipment\n　　　Weapons: swords, daggers, thrown weapons, poles\n　　　Armor: parrying weapons, bangles, gauntlets, hats,\n　　　　　　 hairpins, headbands, clothing, light armor,\n　　　　　　 chestplates\n\n　★Attack Abilities\n　　　Bravery: Many midair attacks\n　　　HP: Balanced between solo and branching",
+          "fr": "★Équipement\n　　　Armes : épées, dagues, armes de jet, lances\n　　　Armures : armes de parade, bracelets, gantelets,\n　　　　　　　　chapeaux, épingles, bandeaux, habits,\n　　　　　　　　armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : nombreuses attaques aériennes\n　　　PV : équilibre entre coups directs et dérivés"
+        },
+        {
+          "id": 145,
+          "en": "<U+0010>膁<U+FF01>◆Kuja<U+001B>\n　★Profile\n　　　He still likes to glide around and fire off spells. He\n　　　can now bombard his opponents from above, too!\n\n　　　He still acts too cool for my liking, but he's\n　　　actually someone to pity with all the trouble\n　　　he's faced...",
+          "fr": "<U+0010>膁<U+FF01>◆Kuja<U+001B>\n　★Profil\n　　　Il plane toujours pour lancer ses sorts, et\n　　　peut désormais bombarder depuis les airs !\n\n　　　Il joue encore les beaux gosses, mais il fait\n　　　presque pitié vu tout ce qu'il a traversé..."
+        },
+        {
+          "id": 146,
+          "en": "　★Equipment\n　　　Weapons: daggers, rods, staves, poles\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes, chestplates\n\n　★Attack Abilities\n　　　Bravery: Learns many as he levels up\n　　　HP: Can hit from any distance",
+          "fr": "★Équipement\n　　　Armes : dagues, sceptres, bâtons, lances\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes, plastrons\n\n　★Attaques\n　　　Bravoure : s'étoffe en montant de niveau\n　　　PV : frappe à n'importe quelle distance"
+        },
+        {
+          "id": 147,
+          "en": "<U+0010>膁<U+FF01>◆Tidus<U+001B>\n　★Profile\n　　　Dodging and then counterattacking? He's\n　　　definitely your man! He's also learned a new\n　　　trick to use some attacks in the air now, too!\n\n　　　Talk about young! His youth is on full display\n　　　when he comes running in with no shirt!",
+          "fr": "<U+0010>膁<U+FF01>◆Tidus<U+001B>\n　★Profil\n　　　Esquive puis contre-attaque ? C'est votre\n　　　champion ! Il peut aussi lancer certaines\n　　　attaques en l'air désormais !\n\n　　　Quelle fougue ! Sa jeunesse éclate quand il\n　　　débarque torse nu !"
+        },
+        {
+          "id": 148,
+          "en": "　★Equipment\n　　　Weapons: swords, daggers, thrown weapons,\n　　　　　　　 grappling weapons\n　　　Armor: shields, bangles, hats, helms, headbands,\n　　　　　　 clothing, light armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Learns many from early on\n　　　HP: Learns both basic and branching",
+          "fr": "★Équipement\n　　　Armes : épées, dagues, armes de jet,\n　　　　　　　armes de pugilat\n　　　Armures : boucliers, bracelets, chapeaux, heaumes,\n　　　　　　　　bandeaux, habits, armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : très nombreuses dès le début\n　　　PV : coups directs et dérivés"
+        },
+        {
+          "id": 149,
+          "en": "<U+0010>膁<U+FF01>◆Jecht<U+001B>\n　★Profile\n　　　Time your attacks just right to make them\n　　　stronger, and chain it just right to deal HP damage!\n　　　The kicker? He fires beams from his eyes!\n\n　　　He's a little hard around the edges, but he's really\n　　　a softy inside. I'm jealous that Tidus had such a\n　　　dad to look over him.",
+          "fr": "<U+0010>膁<U+FF01>◆Jecht<U+001B>\n　★Profil\n　　　Synchronisez ses coups pour les renforcer et\n　　　enchaînez vers une attaque PV ! Le clou ?\n　　　Il tire des rayons par les yeux !\n\n　　　Bourru dehors, tendre dedans. J'envie Tidus\n　　　d'avoir eu un père qui veille sur lui."
+        },
+        {
+          "id": 150,
+          "en": "　★Equipment\n　　　Weapons: greatswords, axes, thrown weapons,\n　　　　　　　 grappling weapons\n　　　Armor: shields, bangles, hats, helms, headbands,\n　　　　　　 clothing, light armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Few, but they are quite powerful\n　　　HP: Effective from close-to-mid range",
+          "fr": "★Équipement\n　　　Armes : épées lourdes, haches, armes de jet,\n　　　　　　　armes de pugilat\n　　　Armures : boucliers, bracelets, chapeaux, heaumes,\n　　　　　　　　bandeaux, habits, armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : peu nombreuses mais très puissantes\n　　　PV : efficaces de près à mi-distance"
+        },
+        {
+          "id": 151,
+          "en": "<U+0010>膁<U+FF01>◆Yuna<U+001B>\n　★Profile\n　　　She calls on her many Aeons to fight for\n　　　her. Each has its own distinct trait.\n\n　　　She's such a nice person, I wish\n　　　I can become friends with her...",
+          "fr": "<U+0010>膁<U+FF01>◆Yuna<U+001B>\n　★Profil\n　　　Elle appelle ses Chimères au combat.\n　　　Chacune possède ses propres atouts.\n\n　　　Elle est si gentille, j'aimerais vraiment\n　　　devenir son amie..."
+        },
+        {
+          "id": 152,
+          "en": "　★Equipment\n　　　Weapons: rods, staves, guns, poles\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes, ribbons\n\n　★Attack Abilities\n　　　Bravery: Can hit from any distance\n　　　HP: Easy to use from any distance",
+          "fr": "★Équipement\n　　　Armes : sceptres, bâtons, fusils, lances\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes, rubans\n\n　★Attaques\n　　　Bravoure : frappe à toute distance\n　　　PV : maniables à toute distance"
+        },
+        {
+          "id": 153,
+          "en": "<U+0010>膁<U+FF01>◆Shantotto<U+001B>\n　★Profile\n　　　She strings together HP attacks with combos. She\n　　　can make easy work of any opponent if she can\n　　　string together a chain of spells. It's rumored\n　　　that she's learned a jamming spell.\n\n　　　She's definitely tiny and probably gets stepped on\n　　　all the time.",
+          "fr": "<U+0010>膁<U+FF01>◆Shantotto<U+001B>\n　★Profil\n　　　Elle enchaîne les attaques PV en combo et\n　　　balaye quiconque si ses sorts s'enchaînent.\n　　　On dit qu'elle maîtrise un sort de brouillage.\n\n　　　Elle est minuscule, on doit lui marcher\n　　　dessus tout le temps."
+        },
+        {
+          "id": 154,
+          "en": "　★Equipment\n　　　Weapons: rods, staves, poles\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes, ribbons\n\n　★Attack Abilities\n　　　Bravery: Mainly learns diversionary spells\n　　　HP: Knows all she'll learn from the beginning",
+          "fr": "★Équipement\n　　　Armes : sceptres, bâtons, lances\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes, rubans\n\n　★Attaques\n　　　Bravoure : surtout des sorts de diversion\n　　　PV : connaît tous ses sorts dès le début"
+        },
+        {
+          "id": 155,
+          "en": "<U+0010>膁<U+FF01>◆Prishe<U+001B>\n　★Profile\n　　　She's a feisty girl who's skilled\n　　　at chaining together flashy combos.\n　　　Spend some time customizing her!\n\n　　　She's got to be reliable with all that\n　　　spunk! I think we can become fast friends...",
+          "fr": "<U+0010>膁<U+FF01>◆Prishe<U+001B>\n　★Profil\n　　　Une battante douée pour enchaîner des\n　　　combos spectaculaires. Prenez le temps de\n　　　la personnaliser !\n\n　　　Avec un tel tempérament, elle doit être\n　　　fiable ! On va vite devenir copines..."
+        },
+        {
+          "id": 156,
+          "en": "　★Equipment\n　　　Weapons: thrown weapons, grappling weapons,\n　　　　　　　 instruments, poles\n　　　Armor: parrying weapons, bangles, gauntlets, hats,\n　　　　　　 hairpins, headbands, clothing, light armor,\n　　　　　　 chestplates",
+          "fr": "★Équipement\n　　　Armes : armes de jet, armes de pugilat,\n　　　　　　　instruments, lances\n　　　Armures : armes de parade, bracelets, gantelets,\n　　　　　　　　chapeaux, épingles, bandeaux, habits,\n　　　　　　　　armures légères, plastrons"
+        },
+        {
+          "id": 157,
+          "en": "<U+0010>膁<U+FF01>◆Vaan<U+001B>\n　★Profile\n　　　Skilled in using a variety of weapons, he can use\n　　　a special attack when switching (SW) between\n　　　them!\n\n　　　Finally he turns up! My hero! I'm just glad that\n　　　he seems to be staying out of trouble...",
+          "fr": "<U+0010>膁<U+FF01>◆Vaan<U+001B>\n　★Profil\n　　　Expert de multiples armes, il déclenche une\n　　　attaque spéciale en changeant (CH) d'arme !\n\n　　　Il débarque enfin ! Mon héros ! Tant mieux\n　　　s'il semble éviter les ennuis..."
+        },
+        {
+          "id": 158,
+          "en": "　★Equipment\n　　　Weapons: Almost anything except instruments\n　　　Armor: parrying weapons, shields, bangles, hats,\n　　　　　　 helms, headbands, clothing, light armor,\n　　　　　　 chestplates\n\n　★Attack Abilities\n　　　Bravery: Powerful when switching weapons\n　　　HP: Few, but easy to use",
+          "fr": "★Équipement\n　　　Armes : presque toutes sauf instruments\n　　　Armures : armes de parade, boucliers, bracelets,\n　　　　　　　　chapeaux, heaumes, bandeaux, habits,\n　　　　　　　　armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : puissantes au changement d'arme\n　　　PV : peu nombreuses mais maniables"
+        },
+        {
+          "id": 159,
+          "en": "<U+0010>膁<U+FF01>◆Gabranth<U+001B>\n　★Profile\n　　　Once he enters EX Mode, he really gets going!\n　　　Good luck filling up that EX Gauge! He now\n　　　has a long-range bravery attack that can\n　　　hit enemies in midair.\n\n　　　He appears as he did when he framed Basch.\n　　　I...this brings back too many memories for me...",
+          "fr": "<U+0010>膁<U+FF01>◆Gabranth<U+001B>\n　★Profil\n　　　Une fois en Mode EX, rien ne l'arrête !\n　　　Bon courage pour remplir sa jauge EX ! Il a\n　　　désormais un coup Bravoure aérien à distance.\n\n　　　Il porte l'armure du coup monté contre Basch.\n　　　Ça... ravive trop de mauvais souvenirs..."
+        },
+        {
+          "id": 160,
+          "en": "　★Equipment\n　　　Weapons: swords, daggers, greatswords, axes,\n　　　　　　　 guns\n　　　Armor: shields, gauntlets, large shields,\n　　　　　　 helms, light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Knows most from the beginning\n　　　HP: Knows most from the beginning",
+          "fr": "★Équipement\n　　　Armes : épées, dagues, épées lourdes, haches,\n　　　　　　　fusils\n　　　Armures : boucliers, gantelets, pavois,\n　　　　　　　　heaumes, armures légères/lourdes\n\n　★Attaques\n　　　Bravoure : connaît presque tout dès le début\n　　　PV : connaît presque tout dès le début"
+        },
+        {
+          "id": 161,
+          "en": "<U+0010>膁<U+FF01>◆Lightning<U+001B>\n　★Profile\n　　　A well-balanced fighter who switches her roles\n　　　(whatever that is) to match the situation, but\n　　　distance seems to be the key factor in when to\n　　　change roles...\n\n　　　I wonder if people will think I'm more\n　　　mature if I change my name too...",
+          "fr": "<U+0010>膁<U+FF01>◆Lightning<U+001B>\n　★Profil\n　　　Une guerrière équilibrée qui change de rôle\n　　　(quoi que ça veuille dire) selon la distance\n　　　qui la sépare de l'ennemi...\n\n　　　J'aurais l'air plus mature si je changeais\n　　　de nom moi aussi ?"
+        },
+        {
+          "id": 162,
+          "en": "　★Equipment\n　　　Weapons: swords, daggers, greatswords, katana,\n　　　　　　　 guns\n　　　Armor: parrying weapons, shields, bangles,\n　　　　　　 gauntlets, hats, helms, headbands,\n　　　　　　 ribbons, clothing, light armor,\n　　　　　　 chestplates",
+          "fr": "★Équipement\n　　　Armes : épées, dagues, épées lourdes, katanas,\n　　　　　　　fusils\n　　　Armures : armes de parade, boucliers, bracelets,\n　　　　　　　　gantelets, chapeaux, heaumes, bandeaux,\n　　　　　　　　rubans, habits, armures légères,\n　　　　　　　　plastrons"
+        },
+        {
+          "id": 163,
+          "en": "<U+0010>膁<U+FF01>◆Gilgamesh<U+001B>\n　★Profile\n　　　You never know what weapon this kook will use,\n　　　and you might need to be very lucky for him to\n　　　be effective...\n\n　　　I can't bring myself to dislike this guy with\n　　　his clumsy actions.",
+          "fr": "<U+0010>膁<U+FF01>◆Gilgamesh<U+001B>\n　★Profil\n　　　Impossible de prévoir l'arme que ce hurluberlu\n　　　va sortir ; il faut de la chance pour qu'il\n　　　soit efficace...\n\n　　　Impossible de le détester avec ses maladresses."
+        },
+        {
+          "id": 164,
+          "en": "　★Equipment\n　　　Weapons: swords, daggers, greatswords, katana,\n　　　　　　　 spears, axes, thrown weapons\n　　　Armor: parrying weapons, shields, gauntlets, large\n　　　　　　 shields, helms, light armor, heavy armor,\n　　　　　　 chestplates",
+          "fr": "★Équipement\n　　　Armes : épées, dagues, épées lourdes, katanas,\n　　　　　　　lances, haches, armes de jet\n　　　Armures : armes de parade, boucliers, gantelets,\n　　　　　　　　pavois, heaumes, armures légères,\n　　　　　　　　armures lourdes, plastrons"
+        },
+        {
+          "id": 165,
+          "en": "First, we have to cover these weapons.\n\n　<U+0010>膁<U+FF01>★Excalibur<U+001B>\n　　　A sword with an orange blade and a sun motif\n　　　on the guard. Damage dealt is doubled.\n\n　<U+0010>膁<U+FF01>★Excalipoor<U+001B>\n　　　A blue version of the Excalibur, but it's a fake!\n　　　Only deals 1 damage.",
+          "fr": "Commençons par ces deux épées.\n\n　<U+0010>膁<U+FF01>★Excalibur<U+001B>\n　　　Épée à lame orange ornée d'un soleil sur la\n　　　garde. Double les dégâts infligés.\n\n　<U+0010>膁<U+FF01>★Excalipoor<U+001B>\n　　　Version bleue d'Excalibur, mais c'est un faux !\n　　　N'inflige que 1 dégât."
+        },
+        {
+          "id": 166,
+          "en": "These next weapons make attacking so much easier.\n\n　<U+0010>膁<U+FF01>★Naginata<U+001B>\n　　　A spear with a long shaft, giving it\n　　　the greatest range of any of his weapons.\n\n　<U+0010>膁<U+FF01>★Masamune<U+001B>\n　　　A Japanese sword with a soft curved blade.\n　　　It causes lots of EX Force to appear.",
+          "fr": "Les armes suivantes facilitent grandement l'attaque.\n\n　<U+0010>膁<U+FF01>★Naginata<U+001B>\n　　　Lance à longue hampe offrant la plus grande\n　　　portée de tout son arsenal.\n\n　<U+0010>膁<U+FF01>★Masamune<U+001B>\n　　　Sabre japonais à lame courbée.\n　　　Fait apparaître beaucoup de Force EX."
+        },
+        {
+          "id": 167,
+          "en": "Now these weapons have great bonus effects!\n\n　<U+0010>膁<U+FF01>★Genji Blade<U+001B>\n　　　A silver sword with a thick blade, it depletes\n　　　the opponent's EX Gauge.",
+          "fr": "Ces armes offrent d'excellents effets bonus !\n\n　<U+0010>膁<U+FF01>★Lame Genji<U+001B>\n　　　Épée d'argent à lame épaisse qui vide la\n　　　jauge EX de l'adversaire."
+        },
+        {
+          "id": 168,
+          "en": "And finally, his last two weapons!\n\n　<U+0010>膁<U+FF01>★Battle Axe<U+001B>\n　　　A small, yet heavy one-handed axe. Damage\n　　　changes, but it will deal large damage if\n　　　you're lucky.",
+          "fr": "Et enfin, ses deux dernières armes !\n\n　<U+0010>膁<U+FF01>★Hache d'armes<U+001B>\n　　　Petite mais lourde hache à une main.\n　　　Dégâts variables, mais énormes avec de\n　　　la chance."
+        },
+        {
+          "id": 169,
+          "en": "<U+0010>膁<U+FF01>◆Feral Chaos<U+001B>\n　★Profile\n　　　He can do almost anything and is amazingly strong,\n　　　but his attacks require lots of CP. Customizing\n　　　him is where the truly talented will shine.\n\n　　　Can you believe it? Feral Chaos is selectable!?\n　　　Watching him move around on all fours is actually\n　　　kind of cute.",
+          "fr": "<U+0010>膁<U+FF01>◆Chaos sauvage<U+001B>\n　★Profil\n　　　Il sait presque tout faire et frappe fort,\n　　　mais ses coups coûtent cher en PC. Le\n　　　personnaliser demande un vrai talent.\n\n　　　Incroyable ! Chaos sauvage est jouable !?\n　　　Le voir courir à quatre pattes est presque\n　　　mignon."
+        },
+        {
+          "id": 170,
+          "en": "　★Equipment\n　　　Weapons: greatswords, axes, grappling weapons\n　　　Armor: gauntlets, large shields, helms,\n　　　　　　 heavy armor\n\n　★Attack Abilities\n　　　Bravery: Fierce attacks from any distance\n　　　HP: Powerful yet varied attacks",
+          "fr": "★Équipement\n　　　Armes : épées lourdes, haches, armes de pugilat\n　　　Armures : gantelets, pavois, heaumes,\n　　　　　　　　armures lourdes\n\n　★Attaques\n　　　Bravoure : assauts féroces à toute distance\n　　　PV : attaques puissantes et variées"
+        },
+        {
+          "id": 171,
+          "en": "You have to figure out what you want to focus on, and\nthen customize to your liking. Personally, I prefer\nfocusing on assists since I like to have company.",
+          "fr": "Choisissez votre priorité, puis personnalisez\nselon vos goûts. Moi, je préfère miser sur le\nSoutien : j'aime être bien entourée !"
+        },
+        {
+          "id": 172,
+          "en": "　★Attack Abilities\n　　　Bravery: Gains several after mastering others\n　　　HP: Learns attacks branching from combos",
+          "fr": "★Attaques\n　　　Bravoure : plusieurs débloquées par maîtrise\n　　　PV : apprend des attaques dérivées de combos"
+        },
+        {
+          "id": 173,
+          "en": "　★Attack Abilities\n　　　Bravery: Learns a variety of combos\n　　　HP: Only learns close-to-mid-range attacks",
+          "fr": "★Attaques\n　　　Bravoure : apprend une variété de combos\n　　　PV : uniquement de près à mi-distance"
+        },
+        {
+          "id": 174,
+          "en": "　★Attack Abilities\n　　　Bravery: Learns a balanced variety of attacks\n　　　HP: Good balance of mid- to long-range attacks",
+          "fr": "★Attaques\n　　　Bravoure : répertoire varié et équilibré\n　　　PV : bon équilibre mi-distance et longue portée"
+        },
+        {
+          "id": 175,
+          "en": "　★Attack Abilities\n　　　Bravery: Damage varies based on weapon\n　　　HP: A good set of varied attacks\n\nOh, I need to explain this guy's weapons, huh?",
+          "fr": "★Attaques\n　　　Bravoure : dégâts selon l'arme tirée\n　　　PV : bon assortiment d'attaques variées\n\nOh, je dois aussi présenter les armes de ce type !"
+        },
+        {
+          "id": 176,
+          "en": "　<U+0010>膁<U+FF01>★Zantetsuken<U+001B>\n　　　A curved sword with large patterns and a deep\n　　　blue blade. Occasionally induces Iai Strike to\n　　　immediately inflict Break on opponents.",
+          "fr": "<U+0010>膁<U+FF01>★Zantetsuken<U+001B>\n　　　Sabre courbé à lame bleu profond.\n　　　Déclenche parfois Frappe Iai pour infliger\n　　　un Choc Bravoure instantané."
+        },
+        {
+          "id": 177,
+          "en": "　<U+0010>膁<U+FF01>★Chicken Knife?<U+001B>\n　　　A dagger in the shape of a chicken that\n　　　cries like a chicken... The lower your remaining HP,\n　　　the greater the attack power! If you think this\n　　　bonus mimics that of another knife, you're\n　　　probably just mistaken.",
+          "fr": "<U+0010>膁<U+FF01>★Couteau poulet ?<U+001B>\n　　　Dague en forme de poulet qui caquette...\n　　　Plus vos PV sont bas, plus elle frappe fort !\n　　　Si ce bonus vous rappelle un autre couteau,\n　　　vous faites sûrement erreur."
+        }
+      ]
+    },
+    {
+      "sub_index": 3,
+      "count": 43,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Abilities",
+          "fr": "Compétences"
+        },
+        {
+          "id": 1,
+          "en": "Equipment",
+          "fr": "Équipement"
+        },
+        {
+          "id": 2,
+          "en": "Accessories",
+          "fr": "Accessoires"
+        },
+        {
+          "id": 3,
+          "en": "Summons",
+          "fr": "Invocations"
+        },
+        {
+          "id": 4,
+          "en": "Assist",
+          "fr": "Soutien"
+        },
+        {
+          "id": 5,
+          "en": "Adjust Level",
+          "fr": "Ajuster niveau"
+        },
+        {
+          "id": 6,
+          "en": "Shop",
+          "fr": "Boutique"
+        },
+        {
+          "id": 7,
+          "en": "Accomplishments",
+          "fr": "Exploits"
+        },
+        {
+          "id": 8,
+          "en": "Battlegen",
+          "fr": "Génération"
+        },
+        {
+          "id": 9,
+          "en": "EX Mode",
+          "fr": "Mode EX"
+        },
+        {
+          "id": 10,
+          "en": "Battle Tips",
+          "fr": "Astuces de combat"
+        },
+        {
+          "id": 11,
+          "en": "<U+0010>膁<U+FF01>New inventory<U+001B> in the shop!",
+          "fr": "<U+0010>膁<U+FF01>Nouvel arrivage<U+001B> en boutique !"
+        },
+        {
+          "id": 12,
+          "en": "<U+0010>膁<U+FF01>New prizes<U+001B> creatable through Battlegen!",
+          "fr": "<U+0010>膁<U+FF01>Nouveaux objets<U+001B> créables par Génération !"
+        },
+        {
+          "id": 13,
+          "en": "Play plan reset!",
+          "fr": "Plan de jeu réinitialisé !"
+        },
+        {
+          "id": 14,
+          "en": "Obtained <U+0010>膁<U+FF01><U+0018><U+001B>.",
+          "fr": "Vous obtenez : <U+0010>膁<U+FF01><U+0018><U+001B>."
+        },
+        {
+          "id": 15,
+          "en": "Obtained <U+0010>膁<U+FF01><U+001A><U+001B>.",
+          "fr": "Vous obtenez : <U+0010>膁<U+FF01><U+001A><U+001B>."
+        },
+        {
+          "id": 16,
+          "en": "Obtained <U+0010>膁<U+FF01><U+0013>LP><U+001B>",
+          "fr": "Vous obtenez <U+0010>膁<U+FF01><U+0013> PL><U+001B>"
+        },
+        {
+          "id": 17,
+          "en": "Obtained <U+0010>膁<U+FF01><U+0013> gil<U+001B>.",
+          "fr": "Vous obtenez <U+0010>膁<U+FF01><U+0013> gils<U+001B>."
+        },
+        {
+          "id": 18,
+          "en": "The chocobo found a <U+0010>膁<U+FF01>treasure chest<U+001B>!",
+          "fr": "Le chocobo a trouvé un <U+0010>膁<U+FF01>coffre au trésor<U+001B> !"
+        },
+        {
+          "id": 19,
+          "en": "<U+0010>膁<U+FF01>New accomplishments<U+001B> added!",
+          "fr": "<U+0010>膁<U+FF01>Nouveaux exploits<U+001B> ajoutés !"
+        },
+        {
+          "id": 20,
+          "en": "Successfully accomplished <U+0010>膁<U+FF01><U+0013><U+001B>!",
+          "fr": "Exploit réussi : <U+0010>膁<U+FF01><U+0013><U+001B> !"
+        },
+        {
+          "id": 21,
+          "en": "Gained player icon: <U+0010>膁<U+FF01><U+0013><U+001B>",
+          "fr": "Icône de joueur obtenue : <U+0010>膁<U+FF01><U+0013><U+001B>"
+        },
+        {
+          "id": 22,
+          "en": "Gained <U+0010>膁<U+FF01>new battle tip<U+001B>!",
+          "fr": "<U+0010>膁<U+FF01>Nouvelle astuce de combat<U+001B> obtenue !"
+        },
+        {
+          "id": 24,
+          "en": "A",
+          "fr": "A"
+        },
+        {
+          "id": 25,
+          "en": "B",
+          "fr": "B"
+        },
+        {
+          "id": 26,
+          "en": "C",
+          "fr": "C"
+        },
+        {
+          "id": 27,
+          "en": "Set A",
+          "fr": "Jeu A"
+        },
+        {
+          "id": 28,
+          "en": "Set B",
+          "fr": "Jeu B"
+        },
+        {
+          "id": 29,
+          "en": "Set C",
+          "fr": "Jeu C"
+        },
+        {
+          "id": 30,
+          "en": "Copy Sets",
+          "fr": "Copier configurations"
+        },
+        {
+          "id": 31,
+          "en": "<U+001E>老Confirm",
+          "fr": "<U+001E>老Confirmer"
+        },
+        {
+          "id": 32,
+          "en": "Select the set you would like to copy.",
+          "fr": "Sélectionnez la configuration à copier."
+        },
+        {
+          "id": 33,
+          "en": "Select the set you would like to paste into.",
+          "fr": "Sélectionnez la configuration de destination."
+        },
+        {
+          "id": 34,
+          "en": "Copied <U+0013> into <U+0013>.",
+          "fr": "<U+0013> copié vers <U+0013>."
+        },
+        {
+          "id": 35,
+          "en": "D",
+          "fr": "D"
+        },
+        {
+          "id": 36,
+          "en": "E",
+          "fr": "E"
+        },
+        {
+          "id": 37,
+          "en": "-",
+          "fr": ""
+        },
+        {
+          "id": 38,
+          "en": "Set D",
+          "fr": "Jeu D"
+        },
+        {
+          "id": 39,
+          "en": "Set E",
+          "fr": "Jeu E"
+        },
+        {
+          "id": 40,
+          "en": "Play Plan",
+          "fr": "Plan de jeu"
+        },
+        {
+          "id": 41,
+          "en": "Calendar",
+          "fr": "Calendrier"
+        },
+        {
+          "id": 42,
+          "en": "Options",
+          "fr": "Options"
+        },
+        {
+          "id": 43,
+          "en": "<U+0010>膁<U+FF01>New inventory<U+001B> in the shop!",
+          "fr": "<U+0010>膁<U+FF01>Nouvel arrivage<U+001B> en boutique !"
+        }
+      ]
+    }
+  ]
+}

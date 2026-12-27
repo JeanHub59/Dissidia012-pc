@@ -1,0 +1,56 @@
+{
+  "hash": "0x3C9F5266",
+  "subtables": [
+    {
+      "sub_index": 12,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "The power of discord reveals the true Chaos!",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Deus Iratus",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Quo Vadis",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Via Dolorosa",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Ventus Ire",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Flagro Maximus",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Lux Magnus",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Regnum Dei",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Nexus Ultimus",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

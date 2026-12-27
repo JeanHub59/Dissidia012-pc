@@ -1,0 +1,66 @@
+{
+  "hash": "0xC59068AF",
+  "subtables": [
+    {
+      "sub_index": 12,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Twin Moon",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Binding Cold",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Twin Meteor",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Enter both commands simultaneously!",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Nightglow",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Genesis Rock",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Cosmic Ray",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Black Fang",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Summon Shadow Dragon!",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "Powered Up!",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Sector Ray",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

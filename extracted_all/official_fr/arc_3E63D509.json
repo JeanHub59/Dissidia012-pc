@@ -1,0 +1,61 @@
+{
+  "type": "arc",
+  "hash": "3E63D509",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "How's this!?",
+          "fr": "Alors, que dis-tu de ça ?!"
+        },
+        {
+          "id": 1,
+          "en": "Time!",
+          "fr": "Que le temps s'arrête !"
+        },
+        {
+          "id": 2,
+          "en": "Foolish boy.",
+          "fr": "Imbécile !"
+        },
+        {
+          "id": 3,
+          "en": "Everything is an illusion.",
+          "fr": "Tout n'est qu'illusion."
+        },
+        {
+          "id": 4,
+          "en": "Your hopes, your friends―",
+          "fr": "Tes espoirs, tes amis..."
+        },
+        {
+          "id": 5,
+          "en": "Your life itself―",
+          "fr": "Même ta vie..."
+        },
+        {
+          "id": 6,
+          "en": "shall fade.",
+          "fr": "Tout s'estompera comme un rêve."
+        },
+        {
+          "id": 7,
+          "en": "So you would rather die hard.",
+          "fr": "Alors autant te faire souffrir."
+        },
+        {
+          "id": 8,
+          "en": "Your ability to mess with time―",
+          "fr": "Ton art d'interférer avec le temps..."
+        },
+        {
+          "id": 9,
+          "en": "is coming to an end!",
+          "fr": "touche à sa fin, Ultimecia !"
+        }
+      ]
+    }
+  ]
+}

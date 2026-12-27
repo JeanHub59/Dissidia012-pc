@@ -1,0 +1,61 @@
+{
+  "type": "arc",
+  "hash": "A2B2BA78",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Did you think that would work?",
+          "fr": "Que penses-tu pouvoir faire avec ça ?"
+        },
+        {
+          "id": 1,
+          "en": "Whoa!",
+          "fr": "Ouah !"
+        },
+        {
+          "id": 2,
+          "en": "You'll never defeat me\nplaying around like this.",
+          "fr": "Tu n'arriveras jamais à me vaincre\nsi tu ne te bats pas sérieusement."
+        },
+        {
+          "id": 3,
+          "en": "This is the first time―",
+          "fr": "Pour la première fois..."
+        },
+        {
+          "id": 4,
+          "en": "I'm serious!",
+          "fr": "je suis plus que sérieux !"
+        },
+        {
+          "id": 5,
+          "en": "Now, showtime!",
+          "fr": "On va voir ce qu'on va voir !"
+        },
+        {
+          "id": 6,
+          "en": "Here it comes!",
+          "fr": "C'est parti !"
+        },
+        {
+          "id": 7,
+          "en": "You fool.",
+          "fr": "Quel imbécile !"
+        },
+        {
+          "id": 8,
+          "en": "You shall wander within the Rift forever!",
+          "fr": "Tu vas errer dans le Rift pour toujours !"
+        },
+        {
+          "id": 9,
+          "en": "That doesn't sound half bad!",
+          "fr": "Ça ne m'a pas l'air si mal !"
+        }
+      ]
+    }
+  ]
+}

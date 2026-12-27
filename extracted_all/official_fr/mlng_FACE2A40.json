@@ -1,0 +1,451 @@
+{
+  "type": "direct",
+  "hash": "FACE2A40",
+  "subtables": [
+    {
+      "sub_index": 0,
+      "entries": [
+        {
+          "id": 13,
+          "en": "What...what are those things!?",
+          "fr": "Qu'est-ce... ?\nQu'est ce que c'était que ces choses ?"
+        },
+        {
+          "id": 14,
+          "en": "Hmm...they look like carbon copies of us to me.",
+          "fr": "Mmm... On dirait nos répliques exactes."
+        },
+        {
+          "id": 15,
+          "en": "Thanks for the inside perspective.",
+          "fr": "Quelle observation !"
+        },
+        {
+          "id": 16,
+          "en": "This is getting us nowhere. \nThey just keep coming and coming!",
+          "fr": "Cela ne nous mène nulle part.\nIls n'arrêtent pas d'affluer !"
+        },
+        {
+          "id": 17,
+          "en": "Manikins... \nA never-ending pool of reinforcements.",
+          "fr": "Des Simulacres...\nUne réserve inépuisable de renforts."
+        },
+        {
+          "id": 18,
+          "en": "What good is having Cosmos's power, \nif we can't even make it out of here to use it?",
+          "fr": "À quoi bon détenir le pouvoir de Cosmos, si l'on\nne peut même pas l'utiliser pour sortir d'ici ?"
+        },
+        {
+          "id": 19,
+          "en": "Well, well...if it isn't Cosmos's warriors, \nmarching straight into my arms of their own accord!",
+          "fr": "Eh bien, eh bien... Voilà les guerriers de Cosmos\nmarchant tout droit vers moi de leur propre chef !"
+        },
+        {
+          "id": 20,
+          "en": "Been a while since we've seen anything but puppets.",
+          "fr": "Cela fait un moment que l'on n'a rien\nvu d'autre que des pantins."
+        },
+        {
+          "id": 21,
+          "en": "Really? Could it be you're...out of steam?",
+          "fr": "Vraiment ? Se pourrait-il que vous soyez...\nà bout de souffle ?"
+        },
+        {
+          "id": 22,
+          "en": "Oh you poor dears. I mean turn around!",
+          "fr": "Oh, pauvres chéris. Allez, retournez-vous !"
+        },
+        {
+          "id": 23,
+          "en": "You still have more manikins \nwaiting for a chance to play!",
+          "fr": "Il y a encore d'autres Simulacres\nqui attendent leur tour pour jouer !"
+        },
+        {
+          "id": 24,
+          "en": "Oh no. Not again!",
+          "fr": "Oh non. Pas encore !"
+        },
+        {
+          "id": 25,
+          "en": "I'll take care of these.",
+          "fr": "Je vais m'en occuper."
+        },
+        {
+          "id": 26,
+          "en": "You guys deal with the others behind us. \nDo not let them surround you!",
+          "fr": "Vous, occupez-vous de ceux qui sont derrière\nnous. Ne les laissez pas vous encercler !"
+        },
+        {
+          "id": 27,
+          "en": "Yes, ma'am! \nYou just leave your escape route to me!",
+          "fr": "À vos ordres, m'dame !\nJe m'occupe de te préparer une issue !"
+        },
+        {
+          "id": 28,
+          "en": "Light...if things look bad, get out.",
+          "fr": "Lightning... Si ça s'annonce mal, pars."
+        },
+        {
+          "id": 29,
+          "en": "Well, Kujie-coo... It looks like now's the time \nfor you to show us what you can do.",
+          "fr": "Eh bien, Kujinet... On dirait que voilà l'occasion\nde nous montrer ce que tu sais faire."
+        },
+        {
+          "id": 30,
+          "en": "There's only one of them too, you know?",
+          "fr": "Il n'y en a qu'une seule d'entre eux, tu sais ?"
+        },
+        {
+          "id": 31,
+          "en": "This is your chance to shine!",
+          "fr": "Voilà ta chance de briller !"
+        },
+        {
+          "id": 32,
+          "en": "Will you not stop talking?",
+          "fr": "Mais vas-tu t'arrêter de parler ?"
+        },
+        {
+          "id": 33,
+          "en": "It gives me a headache every time \nyou open that mouth of yours.",
+          "fr": "Ça me donne mal à la tête chaque\nfois que tu ouvres le bec."
+        },
+        {
+          "id": 34,
+          "en": "I do not take orders or cues from you, Kefka.",
+          "fr": "Je ne reçois d'ordre ni de conseil de toi, Kefka."
+        },
+        {
+          "id": 35,
+          "en": "I will engage them when I choose, \nand how I choose.",
+          "fr": "Je les affronterai quand je l'aurai\ndécidé et comme je le voudrai."
+        },
+        {
+          "id": 36,
+          "en": "Fine, fine, fine, fine, fine, whatever, \nI'll, just shut up and watch you do your thing, okay?",
+          "fr": "Très bien, très bien, très bien, peu importe,\nje vais, euh, me taire et te regarder faire, O.K. ?"
+        },
+        {
+          "id": 37,
+          "en": "Just get on with the showing-me-that-you-can-\nactually-put-up-a-fight part already!",
+          "fr": "Continue dans la lancée du « Je prouve que je\nsais me battre » !"
+        },
+        {
+          "id": 38,
+          "en": "Lightning with no sky in which to hide... \nNo choice now but to fulfill your destiny...and fall.",
+          "fr": "La foudre sans ciel protecteur... Tu n'as d'autre choix\nà présent que d'accomplir ton destin... et de déchoir."
+        },
+        {
+          "id": 39,
+          "en": "Oopsie! Someone went and lost, didn't he?",
+          "fr": "Oups ! On a combattu et perdu, on dirait."
+        },
+        {
+          "id": 40,
+          "en": "You know what they say about second place: \ncompletely pathetic!",
+          "fr": "Tu sais ce que l'on dit pour les secondes places :\nc'est totalement pathétique !"
+        },
+        {
+          "id": 41,
+          "en": "Meh. Don't sweat it, \na little thing like that's not gonna be the end of you.",
+          "fr": "Pff. Du calme, un petit truc comme ça,\nça n'est pas la fin du monde."
+        },
+        {
+          "id": 42,
+          "en": "Should be the end of that rebellious phase \nof yours though!",
+          "fr": "Mais ce sera la fin de ta phase de rébellion,\npar contre !"
+        },
+        {
+          "id": 43,
+          "en": "The next time you fight,",
+          "fr": "La prochaine fois que tu combattras..."
+        },
+        {
+          "id": 44,
+          "en": "Oh, what kind of deliciously depraved memories \nshould I fill you up with this time around?",
+          "fr": "Oh, mais avec quel genre de souvenirs dépravés\ndevrais-je t'alimenter ce coup-ci ?"
+        },
+        {
+          "id": 46,
+          "en": "What!? You're still here?",
+          "fr": "Quoi ?! Tu es toujours là ?"
+        },
+        {
+          "id": 47,
+          "en": "You'd let your friend die? \nYou're not very different from the manikins.",
+          "fr": "Tu es capable de laisser ton ami mourir ?\nTu n'es pas si différent des Simulacres."
+        },
+        {
+          "id": 48,
+          "en": "And that is the reason you're still standing now.",
+          "fr": "Et c'est pour ça que tu es toujours debout."
+        },
+        {
+          "id": 49,
+          "en": "Shouldn't you be kissing my boots in appreciation?",
+          "fr": "Ne devrais-tu pas baiser mes bottes en signe de\nreconnaissance ?"
+        },
+        {
+          "id": 50,
+          "en": "How dare you...",
+          "fr": "Comment oses-tu... ?"
+        },
+        {
+          "id": 51,
+          "en": "Besides, it's not like he's really gonna die from that.",
+          "fr": "De plus, ce n'est pas comme s'il allait vraiment\nen mourir."
+        },
+        {
+          "id": 52,
+          "en": "Let him be, he'll be back.",
+          "fr": "Laisse-le, il reviendra."
+        },
+        {
+          "id": 53,
+          "en": "He's not dead?",
+          "fr": "Il n'est pas mort ?"
+        },
+        {
+          "id": 54,
+          "en": "Now now, don't you go prying into that.",
+          "fr": "Allons, allons, tu ne vas pas te mêler de ça."
+        },
+        {
+          "id": 55,
+          "en": "Even if I went to the trouble of explaining, \nyou'd just forget!",
+          "fr": "Même si je prenais la peine de t'expliquer,\ntu oublierais !"
+        },
+        {
+          "id": 56,
+          "en": "Well, it's been lovely, but being me doesn't mean \nI'm free. Good-Byeee!",
+          "fr": "Eh bien, ce fut un plaisir, mais je n'ai pas que\ncela à faire. Au revoiiir !"
+        },
+        {
+          "id": 57,
+          "en": "What in the world was that about?",
+          "fr": "Mais de quoi diable s'agit-il donc ?"
+        },
+        {
+          "id": 58,
+          "en": "No matter how many you take down, more spring up...",
+          "fr": "Peu importe combien tu en abats, d'autres continuent\nd'affluer."
+        },
+        {
+          "id": 59,
+          "en": "This is bad. Doubt they could've gotten past this many.",
+          "fr": "C'est mauvais signe.\nJe doute qu'ils aient pu en affronter autant."
+        },
+        {
+          "id": 60,
+          "en": "Kain?",
+          "fr": "Kain ?"
+        },
+        {
+          "id": 61,
+          "en": "You made it out.",
+          "fr": "Tu t'en es sorti !"
+        },
+        {
+          "id": 62,
+          "en": "What about the rest of 'em? \nVaan, Tifa...?",
+          "fr": "Et les autres... ?\nVaan, Tifa..."
+        },
+        {
+          "id": 63,
+          "en": "Bartz! Someone got him?",
+          "fr": "Bartz ! Est-il blessé ?"
+        },
+        {
+          "id": 64,
+          "en": "Yes.",
+          "fr": "Oui."
+        },
+        {
+          "id": 65,
+          "en": "Bartz, stay with us!",
+          "fr": "Bartz, reste avec nous !"
+        },
+        {
+          "id": 66,
+          "en": "Kain... You...why did you...?",
+          "fr": "Kain... Tu... Pourquoi as-tu... ?"
+        },
+        {
+          "id": 67,
+          "en": "What―",
+          "fr": "Quoi... ?"
+        },
+        {
+          "id": 68,
+          "en": "Oh-ho, if it isn't our double-crossing \nyoung disturber of the peace.",
+          "fr": "Oh, oh, mais voilà notre jeune traître\ntroubleur de paix."
+        },
+        {
+          "id": 69,
+          "en": "Tell me, how many friends whom you've betrayed \ndoes that now make?",
+          "fr": "Dis-moi combien ça fait d'amis que tu as\ntrahis maintenant ?"
+        },
+        {
+          "id": 71,
+          "en": "What!?",
+          "fr": "Quoi ?!"
+        },
+        {
+          "id": 72,
+          "en": "Kain!",
+          "fr": "Kain !"
+        },
+        {
+          "id": 73,
+          "en": "This may be well worth hunting. \nI shall pursue him for the time being.",
+          "fr": "Ça semble valoir la peine qu'on le chasse.\nJe vais le poursuivre pour le moment."
+        },
+        {
+          "id": 74,
+          "en": "Suit yourself.",
+          "fr": "Comme il te plaira."
+        },
+        {
+          "id": 75,
+          "en": "A manikin army will soon sweep across \nthe very place we stand.",
+          "fr": "Une armée de Simulacres va vite déblayer\nce lieu dans lequel nous nous tenons."
+        },
+        {
+          "id": 76,
+          "en": "I needn't bother lifting my blade against the likes of you.",
+          "fr": "Je n'ai pas besoin de brandir ma\nlame contre des gens comme toi."
+        },
+        {
+          "id": 77,
+          "en": "The dolls have served their purpose \nbetter than you could know.",
+          "fr": "Ces pantins ont rempli leur mission\nmieux que tu ne peux l'imaginer."
+        },
+        {
+          "id": 78,
+          "en": "They may have their...imperfections...\nbut they are more than capable of defeating you.",
+          "fr": "Ils ont peut-être quelques... défauts...\nmais ils sont plus que capables de te battre."
+        },
+        {
+          "id": 79,
+          "en": "Says who?",
+          "fr": "Et de qui tiens-tu ça ?"
+        },
+        {
+          "id": 80,
+          "en": "Most of your friends have already departed.",
+          "fr": "La plupart de tes amis sont déjà partis."
+        },
+        {
+          "id": 81,
+          "en": "You'd best enjoy what precious time you have left.",
+          "fr": "Tu ferais bien de profiter du temps\nprécieux qu'il te reste."
+        },
+        {
+          "id": 82,
+          "en": "Departed? \nWhat's that supposed to mean?",
+          "fr": "Partis ?\nQu'est-ce que cela veut dire ?"
+        },
+        {
+          "id": 83,
+          "en": "Manikins are merciless.",
+          "fr": "Les Simulacres sont sans pitié."
+        },
+        {
+          "id": 84,
+          "en": "They know only how to deliver death and destruction, \nfrom which there can be no return.",
+          "fr": "Ils ne savent qu'infliger la mort ou la destruction\ndesquelles il ne peut y avoir aucun retour."
+        },
+        {
+          "id": 85,
+          "en": "I suspect that we shall not see one another again.",
+          "fr": "Je suppose que nous ne nous reverrons pas."
+        },
+        {
+          "id": 86,
+          "en": "Fare thee well, soldier of Cosmos.",
+          "fr": "Adieu, soldate de Cosmos."
+        },
+        {
+          "id": 90,
+          "en": "it'll be study time!",
+          "fr": "ce sera éducatif !"
+        },
+        {
+          "id": 91,
+          "en": "All over again!",
+          "fr": "On révisera depuis le début !"
+        },
+        {
+          "id": 92,
+          "en": "The divine conflict between harmony and discord \nrages on, the fate of the world its promised prize. \nFighting to secure it are brave souls summoned \nfor that solitary purpose.",
+          "fr": "Le conflit divin entre l'harmonie et la discorde\nfait rage, avec le destin du monde pour enjeu.\nSe battent pour le protéger des âmes courageuses\ninvoquées dans cet unique dessein."
+        },
+        {
+          "id": 93,
+          "en": "Champions, cut from a cloth different from those \nwhich form the fabric of our world.",
+          "fr": "Ce sont des champions, taillés dans une autre étoffe\nque celle qui constitue la toile de notre monde."
+        },
+        {
+          "id": 94,
+          "en": "These warriors from afar are helpless but to do \nas bid, waging battle after endless battle for \nthe gods who called them here, \ngranted neither respite nor reprieve.",
+          "fr": "Ces guerriers venus de loin ne sont bons qu'à obéir,\nenchaînant combat après combat sans trêve ni répit,\naux dieux qui les ont invoqués."
+        },
+        {
+          "id": 95,
+          "en": "Relying on what fragments of their shattered memories\nremain, they fight to end the conflict, \nand for a chance to return home, \nto the worlds they each once knew.",
+          "fr": "Se rattachant à ce qu'il reste de leurs souvenirs épars,\nils se battent pour mettre un terme au conflit\net pour se donner une chance de rentrer chez eux,\ndans ces mondes qu'ils connaissaient autrefois."
+        },
+        {
+          "id": 96,
+          "en": "What they cannot know is that they fight in vain. \nThis war is one without end, and it is their fate to serve\nforever, until, at last, their ebbing strength gives way...",
+          "fr": "Ce qu'ils ignorent, c'est qu'ils combattent en vain.\nCette guerre est sempiternelle et leur destin est\nde servir à jamais, jusqu'à ce que, finalement,\nleur force déclinante finisse par céder."
+        },
+        {
+          "id": 97,
+          "en": "You must defeat the god of discord. \nStop Chaos, and end this conflict...",
+          "fr": "Vous devez vaincre le dieu de la discorde.\nArrêtez Chaos et mettez un terme à ce conflit..."
+        },
+        {
+          "id": 98,
+          "en": "Cosmos, the goddess of harmony, \nimbued us with the power she said \nwe would need in order to fight Chaos.",
+          "fr": "Cosmos, la déesse de l'harmonie,\nnous insuffla du pouvoir dont, dit-elle,\nnous aurions besoin pour affronter Chaos."
+        },
+        {
+          "id": 99,
+          "en": "What she gave us was something we had no way \nof using on our own―divine energy that would \nrest inside us, awaiting the proper catalyst.",
+          "fr": "Nous ne pourrions en aucune manière utiliser\nseuls ce qu'elle nous avait insufflé. Cette énergie\ndivine demeurait en nous, attendant le bon détonateur."
+        },
+        {
+          "id": 100,
+          "en": "According to her, it was a strength that would be \ntempered through battle―by our own wills―and \nwould eventually coalesce to form a crystal.",
+          "fr": "D'après elle, il s'agissait d'une force qui se déchaînerait\npendant le combat, par nos propres volontés, et qui se\nmatérialiserait pour former un cristal."
+        },
+        {
+          "id": 101,
+          "en": "As she told it, that crystal would then grant us, \nher soldiers, power to rival that of the gods themselves.",
+          "fr": "D'après elle, ce cristal attribuerait ensuite \nà nous autres, ses soldats, le pouvoir de\nrivaliser avec les dieux eux-mêmes."
+        },
+        {
+          "id": 102,
+          "en": "So, simple as that. Fight the armies of Chaos, collect \nyour crystal, and go take down the god of discord.",
+          "fr": "En théorie, c'était simple. Combattre l'armée de Chaos,\nrécupérer le cristal et vaincre le dieu de la discorde."
+        },
+        {
+          "id": 103,
+          "en": "At least that was the plan, as we all \nheaded back to the field of battle once again.",
+          "fr": "Du moins, c'était ce qui était prévu, alors\nque nous rejoignions tous le champ de bataille\nune fois de plus."
+        },
+        {
+          "id": 104,
+          "en": "What we found when we got there \nwas something else entirely: \nopposition of a form we never could have expected.",
+          "fr": "Ce que trouvâmes en arrivant là-bas\nfut quelque chose de tout à fait inouï :\nun adversaire d'un genre des plus inattendus."
+        },
+        {
+          "id": 106,
+          "en": "Now!?",
+          "fr": "Vraiment ?!"
+        }
+      ]
+    }
+  ]
+}

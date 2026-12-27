@@ -1,0 +1,51 @@
+{
+  "type": "arc",
+  "hash": "388EFB3F",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "You've come.",
+          "fr": "Te voilà."
+        },
+        {
+          "id": 1,
+          "en": "I will not lose to one who calls me a tool of war!",
+          "fr": "Je ne perdrai pas contre quelqu'un qui ose\nme traiter de « pion » !"
+        },
+        {
+          "id": 2,
+          "en": "You and your pathetic dream.\nI should erase such flights of fancy.",
+          "fr": "Toi et ton rêve pathétique. Je devrais faire taire\nde si ridicules débordements d'imagination."
+        },
+        {
+          "id": 3,
+          "en": "You're far better off as just a tool.",
+          "fr": "Ça te va bien mieux d'être pion."
+        },
+        {
+          "id": 4,
+          "en": "Impossible. I have friends who share my dream.",
+          "fr": "Désolé, mais j'ai des amis qui\nont le même rêve que moi."
+        },
+        {
+          "id": 5,
+          "en": "As long as my friends are here,\nthe dream will never fade.",
+          "fr": "Du moment que mes amis sont là,\nle rêve ne disparaîtra pas."
+        },
+        {
+          "id": 6,
+          "en": "You could never erase our hopes for the future!",
+          "fr": "Vous ne nous empêcherez pas d'espérer\npour le futur !"
+        },
+        {
+          "id": 7,
+          "en": "In that case―I shall simply make everything mine.",
+          "fr": "Dans ce cas... Il ne me reste plus qu'à faire\nce que j'ai à faire."
+        }
+      ]
+    }
+  ]
+}

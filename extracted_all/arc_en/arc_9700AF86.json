@@ -1,0 +1,66 @@
+{
+  "hash": "0x9700AF86",
+  "subtables": [
+    {
+      "sub_index": 11,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Equipped Premium Heart!",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Powered Up!",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "LIMIT BREAK",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Align the slots!",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Final Heaven",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Somersault",
+          "fr": ""
+        },
+        {
+          "id": 6,
+          "en": "Meteodrive",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Meteor Strike",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Rolling Blaze",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Burning Arrow",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "Meteor Crusher",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

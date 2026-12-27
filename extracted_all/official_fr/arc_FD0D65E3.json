@@ -1,0 +1,31 @@
+{
+  "type": "arc",
+  "hash": "FD0D65E3",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Battle-scarred warriors...",
+          "fr": "Des guerriers marqués par les combats..."
+        },
+        {
+          "id": 1,
+          "en": "I...",
+          "fr": "Je..."
+        },
+        {
+          "id": 2,
+          "en": "It is all an endless dream.\nYet still...",
+          "fr": "Tout ceci est un rêve sans fin...\nEt pourtant..."
+        },
+        {
+          "id": 3,
+          "en": "The fantasy must come to an end...",
+          "fr": "Ce mirage doit se dissiper..."
+        }
+      ]
+    }
+  ]
+}

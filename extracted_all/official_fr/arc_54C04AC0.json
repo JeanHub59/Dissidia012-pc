@@ -1,0 +1,121 @@
+{
+  "type": "arc",
+  "hash": "54C04AC0",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "(A good-luck charm...)",
+          "fr": "(Un porte-bonheur...)"
+        },
+        {
+          "id": 1,
+          "en": "Did a friend give that to you?",
+          "fr": "C'est un ami qui te l'a offerte ?"
+        },
+        {
+          "id": 2,
+          "en": "More like shoved it down my throat.",
+          "fr": "Il m'a plutôt forcé à la prendre."
+        },
+        {
+          "id": 3,
+          "en": "I can see it on your face, Squall.",
+          "fr": "Je lis ça sur ton visage, Squall."
+        },
+        {
+          "id": 4,
+          "en": "You regret not going with them,\ndo you not?",
+          "fr": "Tu regrettes de ne pas être parti\navec eux, n'est-ce pas ?"
+        },
+        {
+          "id": 5,
+          "en": "I don't regret anything.",
+          "fr": "Je ne regrette rien, c'est que je..."
+        },
+        {
+          "id": 6,
+          "en": "I just...never thought\nanyone cared about me.",
+          "fr": "Je ne pensais pas que des gens\npuissent se soucier de moi."
+        },
+        {
+          "id": 7,
+          "en": "Sympathy is a burden I don't need.",
+          "fr": "La sympathie est un fardeau dont\nje me passe bien volontiers."
+        },
+        {
+          "id": 8,
+          "en": "But, it wouldn't hurt to know\nsomeone's got my back.",
+          "fr": "Mais ça ne serait pas désagréable de savoir\nque quelqu'un est prêt à me défendre."
+        },
+        {
+          "id": 9,
+          "en": "Perhaps I...shouldn't have\nturned down their invitation.",
+          "fr": "Peut-être que je n'aurais pas dû...\nrefuser leur invitation."
+        },
+        {
+          "id": 10,
+          "en": "No. You made the right decision.",
+          "fr": "Non. Tu as pris la bonne décision."
+        },
+        {
+          "id": 11,
+          "en": "In order to obtain the crystal,",
+          "fr": "Pour obtenir le cristal,"
+        },
+        {
+          "id": 12,
+          "en": "one must fight the real enemy\nthat dwells inside his heart.",
+          "fr": "on doit combattre le véritable\nennemi qui réside dans son cœur."
+        },
+        {
+          "id": 13,
+          "en": "That enemy must be confronted alone.",
+          "fr": "Cet ennemi doit être affronté seul."
+        },
+        {
+          "id": 14,
+          "en": "My real enemy... Her...",
+          "fr": "Mon véritable ennemi... C'est elle..."
+        },
+        {
+          "id": 15,
+          "en": "Yes... Ultimecia, the witch\nwho controls time.",
+          "fr": "Cette... sorcière qui contrôle\nle temps, Ultimecia."
+        },
+        {
+          "id": 16,
+          "en": "Defeat her,\nand the crystal shall be yours.",
+          "fr": "Si tu parviens à la vaincre, le cristal\nsera à toi."
+        },
+        {
+          "id": 17,
+          "en": "It is a long and lonely road.",
+          "fr": "C'est une longue route solitaire."
+        },
+        {
+          "id": 18,
+          "en": "Will you be able to maintain your\nlofty dedication to solitude?",
+          "fr": "Pourras-tu continuer à être aussi\nnoblement dévoué à la solitude ?"
+        },
+        {
+          "id": 19,
+          "en": "That goes without saying.",
+          "fr": "Cela va sans dire."
+        },
+        {
+          "id": 20,
+          "en": "Or do you want me to\nswear it on this charm?",
+          "fr": "À moins que tu ne veuilles que\nje le jure sur ce porte-bonheur ?"
+        },
+        {
+          "id": 21,
+          "en": "No... You're doing fine.",
+          "fr": "Non... C'est bon."
+        }
+      ]
+    }
+  ]
+}

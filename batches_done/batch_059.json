@@ -1,0 +1,402 @@
+[
+  {
+    "id": "S05800",
+    "fr": "J'avais préparé plein de sujets.\n\nMais... je crois que je n'arriverai pas à\nprogresser.\n\nJe vais arrêter là. Si je continue, je vais\njuste empirer. J'arrête sans doute ce journal."
+  },
+  {
+    "id": "S05801",
+    "fr": "J'avais dit que j'arrêtais, mais... on ne laisse\npas un travail inachevé, pas vrai ?\n\nJ'espère que vous allez bien ! Je n'ai même pas\nencore expliqué le nouveau système de Soutien.\n\nJe songe à revenir..."
+  },
+  {
+    "id": "S05802",
+    "fr": "Booyaka ! Désolée de vous avoir inquiétés,\nj'avais juste un petit coup de mou.\n\nIl m'est arrivé un truc génial, je suis en pleine\nforme ! (Mais ça reste secret, héhé.)\n\nBref, parlons des attaques de Soutien : une\nnouveauté qui dynamise les combats !"
+  },
+  {
+    "id": "S05803",
+    "fr": "D'abord, les bases du Soutien !<U+0010>脁<U+FF81>\n　★Pressez <U+001E>Ⰱ+<U+001E>⼁ pour une attaque Bravoure !\n　　(Consomme 1 barre)\n　★Pressez <U+001E>Ⰱ+<U+001E>、 pour une attaque PV !\n　　(Consomme 2 barres)\n<U+001B>\nVous hésitez sur le bon moment pour les lancer ?\nMoi aussi au début ! On voit ça au prochain post !"
+  },
+  {
+    "id": "S05804",
+    "fr": "Je vais vous livrer une info capitale,\nalors ouvrez grand vos oreilles !\n\nSi vous appelez votre Soutien dès que la jauge\nest pleine, l'ennemi esquivera presque toujours.\n\nMais lancé au bon moment, c'est une stratégie\nredoutable !"
+  },
+  {
+    "id": "S05805",
+    "fr": "L'essentiel est d'« enchaîner le Soutien avec\nvos propres attaques » !\n\nPour débuter, lancez un Soutien Bravoure suivi\nde votre attaque PV. Une fois à l'aise, tentez\nvotre attaque Bravoure suivie d'un Soutien PV !\n\nC'est en forgeant qu'on devient forgeron !"
+  },
+  {
+    "id": "S05806",
+    "fr": "Booyaka ! (Décidément, ça ne prend pas !)\n\nVous avez vu votre jauge de Soutien se remplir,\nmais savez-vous comment elle monte ?\n\nElle se remplit quand vous touchez l'ennemi !\nÀ l'inverse, si vous cessez d'attaquer pour\nchercher un Cœur EX, elle se vide !"
+  },
+  {
+    "id": "S05807",
+    "fr": "Autre astuce : la jauge ne monte pas durant un\nExploit EX ou une Vengeance EX, mais certaines\nattaques la remplissent plus vite !\n\nPrenez-moi : même avec Squall en Soutien,\nil ne m'aidera pas si je joue sans réfléchir.\n\nIl peut paraître froid, mais il a un cœur d'or.\nCroyez-moi, je le connais !"
+  },
+  {
+    "id": "S05808",
+    "fr": "Catastrophe ! Squall est venu m'aider,\nmais il a pris un coup et a disparu !\n\nHmm... J'ai dû faire une grosse erreur.\n\nJ'ai alors appris un truc capital : verrouillez\nle Soutien adverse avec <U+001E>Ⰱ pour l'attaquer !\n(N'oubliez pas d'équiper la compétence !)"
+  },
+  {
+    "id": "S05809",
+    "fr": "Et en plus ! Toucher le Soutien inflige le statut\nVerrou Soutien : sa jauge est bloquée un moment,\net vous récoltez encore plus de Force EX !\n\nSquall doit m'en vouloir d'avoir pris ce coup à\nma place. Il est très sensible au fond, mais\nil réussit tout ce qu'il entreprend !"
+  },
+  {
+    "id": "S05810",
+    "fr": "De nouveaux états de rupture ont été ajoutés !<U+0010>脁<U+FF81>\n　★Choc Bravoure : BRV adverse < 0\n　★Rupture Soutien : toucher le Soutien en Mode EX\n　★Rupture EX : toucher un ennemi en Mode EX avec\n　　　　　　　un Soutien\n<U+001B>\nVous saisissez le lien entre EX et Soutien ?"
+  },
+  {
+    "id": "S05811",
+    "fr": "Astuce clé : le Soutien craint le Mode EX,\net le Mode EX craint le Soutien !\n<U+0010>脁<U+FF81>\n　★Appelez le Soutien contre un Mode EX !\n　★Passez en Mode EX contre un Soutien !\n<U+001B>\nLes duels seront bien plus simples avec ça !\nEntraînez-vous à maîtriser le timing !"
+  },
+  {
+    "id": "S05812",
+    "fr": "Les Exploits EX sont tous uniques : certains\ndansent, d'autres jouent au bandit manchot, et\nun se change même en comète enflammée !\n\nMais guettez d'abord les Cœurs EX !\n\n<U+0010>脁<U+FF81>　★Repérez le flash et la Force EX qui bouge.\n　　⇒　Un Cœur EX est là dès que toute la\n　　　　Force EX converge vers un point !<U+001B>"
+  },
+  {
+    "id": "S05813",
+    "fr": "Une fois en Mode EX, exploitez ses effets\nspéciaux pour écraser votre adversaire !\n\n<U+0010>脁<U+FF81> ★Chaque héros a ses propres aptitudes !\n　　⇒Récup n'est pas le seul bonus !\n　　⇒Consultez le Menu Personnalisation !<U+001B>\n\nConcluez par une attaque PV pour déclencher\nl'Exploit EX et infliger des dégâts massifs !"
+  },
+  {
+    "id": "S05814",
+    "fr": "<U+0010>膁<U+FF01>Flash info ! Je me suis mariée !<U+001B>\nJe blague ! Mais j'ai d'autres astuces !\n\nConnaissez-vous l'autre usage de la jauge EX ?\nC'est la Vengeance EX !\n\n<U+0010>脁<U+FF81> ★Pressez <U+001E>ⴁ+<U+001E>、 pendant que vous êtes touché !\n　　⇒L'ennemi est ralenti un instant ou\n　　　 jusqu'à ce qu'une attaque PV le touche !<U+001B>"
+  },
+  {
+    "id": "S05815",
+    "fr": "À l'activation, les Soutiens disparaissent !\nOn ne peut plus absorber de Force EX, mais\nvos attaques n'ont aucun temps mort !\n\nÀ votre place, j'en profiterais pour placer\nun super combo pendant que l'ennemi est au\nralenti. Testez plusieurs enchaînements !"
+  },
+  {
+    "id": "S05816",
+    "fr": "Pris dans un combo sans jauge EX ? Utilisez une\njauge Soutien pleine pour un Échange Soutien !\n\n<U+0010>脁<U+FF81> ★Pressez <U+001E>Ⰱ+<U+001E>⼁ en subissant des coups !\n　　⇒Sacrifiez votre Soutien pour vous dégager !<U+001B>\n\n<U+0010>脁<U+FF81> ★Pressez <U+001E>Ⰱ+<U+001E>、 en subissant des coups !\n　　⇒Encore mieux : renvoie l'attaque au bon timing !<U+001B>"
+  },
+  {
+    "id": "S05817",
+    "fr": "Attention : <U+001E>Ⰱ+<U+001E>⼁ gèle votre jauge Soutien, tout\ncomme un mauvais timing sur <U+001E>Ⰱ+<U+001E>、. De plus, si\nl'ennemi est en Mode EX, vous subirez une\nRupture Soutien...\n\nSquall va râler si je l'appelle juste pour\nencaisser à ma place. Il est susceptible, mais\nc'est un combattant hors pair !"
+  },
+  {
+    "id": "S05818",
+    "fr": "C'est votre experte Dissidia, Selphie ! J'ai\noublié quelques astuces du premier jeu, alors\nje redécouvre tout comme une débutante.\n\n<U+0010>脁<U+FF81>　★Ruée aérienne, sprint et vol dévient la magie.\n　　⇒　Foncez sans craindre les mages !\n　　⇒　Parfait aussi pour battre en retraite !<U+001B>\n\n<U+0010>脁<U+FF81>　★Pensez à enchaîner vos Ruées aériennes !"
+  },
+  {
+    "id": "S05819",
+    "fr": "En plus, la Ruée aérienne cache un autre\npouvoir génial !\n\n<U+0010>脁<U+FF81>　★Verrouillez un Cœur EX, puis Ruée aérienne !\n　　⇒　Vous filez droit sur le Cœur EX !<U+001B>\n\n<U+0010>脁<U+FF81>　★Verrouillez un Soutien, puis Ruée aérienne !\n　　⇒　Vous foncez directement sur le Soutien !<U+001B>"
+  },
+  {
+    "id": "S05820",
+    "fr": "Vous trouvez que vous perdez du temps avec\nune Bravoure basse ? Moi aussi !\n\nDans ce cas, placez une attaque PV !\n\n<U+0010>脁<U+FF81>　★Avec peu de Bravoure, réussissez une\n　　attaque PV pour retrouver votre BRV de base !\n　★Ça marche aussi après un Choc Bravoure !<U+001B>"
+  },
+  {
+    "id": "S05821",
+    "fr": "Ou infligez des critiques pour remonter vite !\n<U+0010>脁<U+FF81>　★Taux normal : 1/64\n　★Récupération BRV après attaque PV : 100 %\n　★Durant un Exploit EX : 100 %\n　★En Mode EX : 1/2\n　★Après une parade réussie : 1/4\n　★Ennemi figé par une garde : 100 %<U+001B>\n\nNe prenez pas la grosse tête au risque d'un contre !"
+  },
+  {
+    "id": "S05822",
+    "fr": "Je viens de battre un adversaire grâce au décor !\nEh oui, j'ai utilisé les pièges de faille !\n\n<U+0010>脁<U+FF81>　★Poussez les ennemis à forte BRV dedans !\n　　⇒　Projetez-les dedans : impossible d'y\n　　　　échapper, même en se préparant au choc !<U+001B>\n\nÀ l'inverse, si une brume noire vous entoure,\nesquivez pour la dissiper !"
+  },
+  {
+    "id": "S05823",
+    "fr": "Passons au meilleur : les techniques secrètes !\nLes pièges de faille servent aussi à fuir\nl'assaut d'un adversaire !\n\nUn peu comme quand on broie du noir en ne\npensant qu'aux mauvais côtés...\n\nInutile de traîner les pieds au combat :\nparfois, mieux vaut foncer au feeling !"
+  },
+  {
+    "id": "S05824",
+    "fr": "Parlons de la <U+0010>膁<U+FF01>Projection<U+001B>, qui inflige +25 % de\ndégâts en projetant l'ennemi contre le décor.\n\nGagner +25 % après une lourde attaque PV est\ndéjà génial, mais vous pouvez aussi profiter\nde l'ouverture créée pour enchaîner !"
+  },
+  {
+    "id": "S05825",
+    "fr": "<U+0010>脁<U+FF81>Une astuce redoutable consiste à lancer un\nSoutien PV après Projection, ou Projection →\nSoutien Bravoure → attaque PV<U+001B> pour garder la\npression et exploiter votre Soutien à fond !\n\nSi j'avais su ça plus tôt, Squall n'aurait pas\npassé un si mauvais quart d'heure."
+  },
+  {
+    "id": "S05826",
+    "fr": "Devinez quoi ? Il y a de nouvelles <U+0010>膁<U+FF01>Chimérites<U+001B> !\n\nJe devrais tester ces petits nouveaux au lieu du\nPot magique, non ? J'ai cherché le meilleur\nmoment pour utiliser chacun d'eux !\n\n<U+0010>脁<U+FF81>　★Calcabrina : après un Choc Bravoure ennemi !<U+001B>\n　⇒　Enchaînez vite pour lui en infliger un second !"
+  },
+  {
+    "id": "S05827",
+    "fr": "<U+0010>脁<U+FF81>　★Brunehilde : quand l'ennemi frôle la rupture !<U+001B>\n　⇒　La Bravoure d'arène gagnée grimpe en flèche !\n\n<U+0010>脁<U+FF81>　★Hécatonchire : idéal pour éviter une rupture !<U+001B>\n　⇒　Hors de question de lui laisser la réserve !\n\nLes Chimérites sont top pour ceux qui galèrent\nau combat, et permettent même de battre un pro !"
+  },
+  {
+    "id": "S05828",
+    "fr": "J'avais pris plein de notes pour vous aider à\nvaincre Chaos la dernière fois. Vous les avez lues ?\n\nLaissez-moi vous rafraîchir la mémoire !\n\nUtiliser votre Soutien rendra le duel bien plus\nabordable cette fois ! Restez calmes et vous\ntrouverez la faille !"
+  },
+  {
+    "id": "S05829",
+    "fr": "<U+0010>脁<U+FF81>★Condamnation\n　　⇒　Cette attaque aspire à fond ! Trop agaçant !\n　　⇒　Esquivez en arrière dès qu'il attaque !<U+001B>\n\n　<U+0010>脁<U+FF81>★Châtiment divin\n　　⇒　Évitez ces étranges sphères, d'accord ?\n　　⇒　Esquivez au moment précis où il dégaine !<U+001B>"
+  },
+  {
+    "id": "S05830",
+    "fr": "　<U+0010>脁<U+FF81>　★Âme de l'oubli\n　　⇒　Là... si ça passe, c'est fini, désolée.\n　　⇒　Battez-le avant qu'il la lance ! Aïe...<U+001B>\n\n　<U+0010>脁<U+FF81>　★Danse démoniaque\n　　⇒　Esquivez tout ! (Facile à dire...)\n　　⇒　Si vous êtes touché, rétablissement aérien !<U+001B>"
+  },
+  {
+    "id": "S05831",
+    "fr": "Quel sale type ! Chaos est bien trop fort !!!\nMais je veux absolument voir la fin !\n\nLe sacrifice de Laguna au douzième cycle n'aura\nservi à rien si je ne bats pas Chaos dans le\ntreizième !\n\nPlace à mon plan infaillible !\nC'est parti !"
+  },
+  {
+    "id": "S05832",
+    "fr": "　<U+0010>脁<U+FF81>★Pluie écarlate\n　　⇒　Esquive aérienne contre les premiers tirs !\n　　⇒　Parez les projectiles magiques !\n　　⇒　Le dernier coup est imparable : esquivez !<U+001B>\n\n　<U+0010>脁<U+FF81>★Seuil de l'illusion (la grosse explosion !)\n　　⇒　Elle bouge au hasard : gardez votre sang-froid !<U+001B>"
+  },
+  {
+    "id": "S05833",
+    "fr": "　<U+0010>脁<U+FF81>　★Chaos absolu (la très grosse attaque)\n　　⇒　Esquivez ses coups à gauche et à droite !\n　　⇒　Pour le coup d'épée... fuyez dans les airs !\n　　⇒　Quand il charge, esquivez hors des flammes !<U+001B>\n\nJ'avais fini par le battre dans le premier jeu...\nAllez, courage ! Plus qu'un petit effort avant\nle grand final !"
+  },
+  {
+    "id": "S05834",
+    "fr": "On croit souvent qu'empiler accessoires et\ncomp?tences suffit, mais c'est plus subtil.\n\nSi vous d?butez, mieux vaut <U+0010>?<U+FF81>choisir un axe\npr?cis et tout miser dessus<U+001B>.\n\nBonne id?e, non ? Voici donc <U+0010>?<U+FF81>deux configurations\ntypes pour le Soutien et le Mode EX !<U+001B>"
+  },
+  {
+    "id": "S05835",
+    "fr": "<U+0010>?<U+FF81>?Pour les pros du Soutien !<U+001B>\nRemplissez votre jauge et appelez souvent votre\nalli? tout en boostant vos stats !<U+0010>?<U+FF81>\n????D'abord la ? R?sine d'amiti? ? !<U+001B>\n???? Attention, elle casse apr?s un combat !<U+0010>?<U+FF81>\n????? Serment d'alli? ? et ? Gemme de combat ?<U+001B>\n???? sont encore meilleurs si vous les avez !<U+0010>?<U+FF81>\n????Ajoutez l'amplificateur ? Jauge Soutien pleine ? !<U+001B>"
+  },
+  {
+    "id": "S05836",
+    "fr": "<U+0010>?<U+FF81>?Pour ma?triser le Mode EX !<U+001B>\nId?al pour passer vite en Mode EX et devenir\nsurpuissant !<U+0010>?<U+FF81>\n????Boostez l'absorption de Force EX !<U+001B><U+0010>?<U+FF81>\n????R?cup Bravoure s'apprend au niv. 50.<U+001B>\n????Parfait pour monter votre BRV en Mode EX !<U+0010>?<U+FF81>\n????Enfin, l'amplificateur ? Mode EX ? est g?nial !<U+001B>"
+  },
+  {
+    "id": "S05837",
+    "fr": "Attention : il est très difficile de booster à la\nfois <U+0010>膁<U+FF01>EX<U+001B> et <U+0010>膁<U+FF01>Soutien<U+001B> !\n\n<U+0010>脁<U+FF81>Miser sur le Mode EX réduit l'usage du Soutien,\net miser sur le Soutien limite l'accès au Mode EX.<U+001B>"
+  },
+  {
+    "id": "S05838",
+    "fr": "Booyaka ! (Ça ne prendra jamais...)\n\nVous vous amusez bien ? J'espère que mon journal\npublic vous est super utile !\n\nMais l'aventure ne s'arrête pas une fois le Mode\nHistoire terminé : c'est toute la richesse du jeu !"
+  },
+  {
+    "id": "S05839",
+    "fr": "Je m'éclate en combats sans fil et sur les quêtes\noriginales.\n\nCe jeu est encore plus fun à plusieurs. Certains\nl'oublient, mais affrontez vos amis pour encore\nplus d'action !\n\nJ'espère que vous profiterez du jeu très longtemps !"
+  },
+  {
+    "id": "S05840",
+    "fr": "Si vous soutenez tous ce jeu, il y aura peut-être\nune suite ! Et si la série continue, qui sait, je\nferai peut-être une apparition !\n\nC'est décidé, je vais tout faire pour y être !\n\nPar contre... si j'y suis, interdit de tourner\nla caméra pendant les rediffusions, d'accord ?"
+  },
+  {
+    "id": "S05841",
+    "fr": "Passons maintenant au <U+0010>膁<U+FF01>Mode RPG<U+001B> !\n\nIl est parfait pour ceux qui ont du mal avec\nl'action pure et rend le jeu encore plus fun !\n\nIl a été grandement amélioré depuis le premier\nopéra, de quoi ravir les fans de RPG !"
+  },
+  {
+    "id": "S05842",
+    "fr": "Retenez juste les quatre commandes de base !<U+0010>脁<U+FF81>\n　★Attaquer : dérobe la Bravoure ennemie !\n　★Achever : inflige des dégâts aux PV !\n　★Bouger : prend de la distance.\n　★Défendre : pare l'assaut qui arrive !<U+001B>\n\n« Bouger » permet aussi de <U+0010>膁<U+FF01>prendre les Cœurs EX<U+001B> !"
+  },
+  {
+    "id": "S05843",
+    "fr": "Salut ! Aujourd'hui, encore plus d'infos sur le\nMode RPG. Vous vous demandiez comment parer au\nmoment voulu en Mode RPG ?\n\nHéhéhé.\nComme en style Action, il existe quelques astuces\npour maîtriser le Mode RPG à la perfection !"
+  },
+  {
+    "id": "S05844",
+    "fr": "Équiper <U+0010>膁<U+FF01>« Bonus Mode RPG »<U+001B> débloque les\nastuces suivantes !<U+0010>脁<U+FF81>\n　★« Bouger » en mouvement pour foncer !\n　★Puis « Attaquer » en cours d'assaut !\n　★« Achever » deux fois pour de gros dégâts !\n　★« Défendre » deux fois pour parer un coup !<U+001B>"
+  },
+  {
+    "id": "S05845",
+    "fr": "Coucou ! Vous avez compris que Soutien et EX\nsont opposés ? Voici des exemples.\n\nUne attaque de Soutien sur un ennemi hors Mode\nEX <U+0010>脁<U+FF81>vide sa jauge EX par les dégâts Bravoure !<U+001B>\n\nÀ l'inverse, passer en Mode EX <U+0010>脁<U+FF81>vide totalement\nla jauge de Soutien adverse !<U+001B>"
+  },
+  {
+    "id": "S05846",
+    "fr": "C'est un peu comme Squall et Seifer : ils ne\npeuvent pas se sentir...\n\nDu coup, servez-vous-en à votre avantage !\n\nUtilisez le Soutien contre un adepte du Mode EX,\net le Mode EX contre un spécialiste du Soutien !"
+  },
+  {
+    "id": "S05847",
+    "fr": "<U+0010>膁<U+FF01>◆Guerrier de la Lumière<U+001B>\n　★Profil\n　　　Doté d'aptitudes au sol et dans les airs,\n　　　il peut affronter n'importe qui.\n\n　　　Il ne doute jamais de lui.\n　　　J'aimerais avoir autant d'assurance."
+  },
+  {
+    "id": "S05848",
+    "fr": "　★Équipement\n　　　Armes : épées, dagues, épées lourdes, katanas,\n　　　　　　　haches\n　　　Armures : boucliers, gantelets, pavois, heaumes,\n　　　　　　　　armures légères/lourdes, plastrons\n\n　★Attaques\n　　　Bravoure : équilibré au sol et dans les airs\n　　　PV : plusieurs attaques dérivées de combos"
+  },
+  {
+    "id": "S05849",
+    "fr": "<U+0010>膁<U+FF01>◆Garland<U+001B>\n　★Profil\n　　　Toujours délicat à maîtriser, mais il peut\n　　　désormais attaquer à toutes les distances.\n\n　　　L'homme sous le masque révélé !?\n　　　Il est... vraiment surprenant dessous..."
+  },
+  {
+    "id": "S05850",
+    "fr": "　★Équipement\n　　　Armes : épées lourdes, katanas, lances, haches\n　　　Armures : boucliers, gantelets, pavois, heaumes,\n　　　　　　　　armures légères, armures lourdes\n\n　★Attaques\n　　　Bravoure : s'étoffe en montant de niveau\n　　　PV : très puissantes, mais peu nombreuses"
+  },
+  {
+    "id": "S05851",
+    "fr": "<U+0010>膁<U+FF01>◆Firion<U+001B>\n　★Profil\n　　　Firion est redoutable et polyvalent au sol.\n　　　Il semble encore plus fort cette fois...\n\n　　　C'est un gars droit, et le voir porter toutes\n　　　ces armes le rend vraiment viril !"
+  },
+  {
+    "id": "S05852",
+    "fr": "　★Équipement\n　　　Armes : toutes\n　　　Armures : armes de parade, boucliers, bracelets,\n　　　　　　　　chapeaux, heaumes, bandeaux, habits,\n　　　　　　　　armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : uniquement au sol jusqu'au niv. 24\n　　　PV : plusieurs attaques dérivées au sol"
+  },
+  {
+    "id": "S05853",
+    "fr": "<U+0010>膁<U+FF01>◆L'Empereur<U+001B>\n　★Profil\n　　　Il dispose d'un nouveau piège camouflé en\n　　　Force EX.\n\n　　　Toujours aussi détestable, mais sa nouvelle\n　　　tenue a plutôt fière allure..."
+  },
+  {
+    "id": "S05854",
+    "fr": "　★Équipement\n　　　Armes : dagues, sceptres, bâtons, lances\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes\n\n　★Attaques\n　　　Bravoure : apprend de nombreux pièges\n　　　PV : plusieurs apprises en montant de niveau"
+  },
+  {
+    "id": "S05855",
+    "fr": "<U+0010>膁<U+FF01>◆Chevalier Oignon<U+001B>\n　★Profil\n　　　Il a gagné en agilité cette fois et appris\n　　　quelques techniques pour se renforcer.\n\n　　　Le petit et adorable Chevalier Oignon !\n　　　Il va se vexer si je le répète trop..."
+  },
+  {
+    "id": "S05856",
+    "fr": "　★Équipement\n　　　Armes : épées, dagues, sceptres, bâtons,\n　　　　　　　armes de jet\n　　　Armures : armes de parade, bracelets, gantelets,\n　　　　　　　　chapeaux, épingles, bandeaux, habits,\n　　　　　　　　armures légères, plastrons"
+  },
+  {
+    "id": "S05857",
+    "fr": "<U+0010>膁<U+FF01>◆Nuage de Ténèbres<U+001B>\n　★Profil\n　　　En plus de ses attaques PV, elle a de nouveaux\n　　　assauts Bravoure variant selon le timing.\n\n　　　Toujours aussi fatale et séduisante ! Oh, et\n　　　ces tentacules sont vraiment redoutables !"
+  },
+  {
+    "id": "S05858",
+    "fr": "　★Équipement\n　　　Armes : sceptres, bâtons, armes de jet, lances\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　habits, robes\n\n　★Attaques\n　　　Bravoure : peu nombreuses, mais modulables\n　　　PV : apprend plusieurs Rayons particulaires"
+  },
+  {
+    "id": "S05859",
+    "fr": "<U+0010>膁<U+FF01>◆Cécil<U+001B>\n　★Profil\n　　　Une attaque PV au sol le change en chevalier\n　　　noir, et en l'air en paladin. Certains coups\n　　　sont propres à un seul job.\n\n　　　Il maîtrise lumière et ténèbres, mais j'adore\n　　　vraiment son allure de paladin !"
+  },
+  {
+    "id": "S05860",
+    "fr": "　★Équipement\n　　　Armes : épées, épées lourdes, katanas, lances,\n　　　　　　　haches\n　　　Armures : boucliers, gantelets, pavois, heaumes,\n　　　　　　　　armures légères, armures lourdes\n\n　★Attaques\n　　　Bravoure : plusieurs débloquées au niv. 15\n　　　PV : changent son job ; aucune dérivée"
+  },
+  {
+    "id": "S05861",
+    "fr": "<U+0010>膁<U+FF01>◆Golbez<U+001B>\n　★Profil\n　　　Il frappe de près comme de loin d'un seul\n　　　assaut, et possède désormais des attaques à\n　　　mi-distance !\n\n　　　Il dévoile enfin son visage (sa peau ?) !\n　　　Il a vraiment l'air doux."
+  },
+  {
+    "id": "S05862",
+    "fr": "　★Équipement\n　　　Armes : épées lourdes, lances, haches, sceptres\n　　　Armures : boucliers, gantelets, pavois, heaumes,\n　　　　　　　　armures légères, armures lourdes\n\n　★Attaques\n　　　Bravoure : couvre de larges zones\n　　　PV : apprend des attaques dérivées"
+  },
+  {
+    "id": "S05863",
+    "fr": "<U+0010>膁<U+FF01>◆Kaïn<U+001B>\n　★Profil\n　　　Spécialiste des airs et maître du saut !\n　　　Avec la Ruée aérienne, il accomplit des\n　　　prodiges !\n\n　　　Le célèbre Kaïn fait enfin son entrée !\n　　　Les hommes tourmentés sont si fascinants."
+  },
+  {
+    "id": "S05864",
+    "fr": "　★Équipement\n　　　Armes : épées, dagues, épées lourdes, katanas,\n　　　　　　　lances\n　　　Armures : boucliers, gantelets, pavois, heaumes,\n　　　　　　　　armures légères, armures lourdes\n\n　★Attaques\n　　　Bravoure : surtout à mi-distance\n　　　PV : beaucoup infligent une Projection"
+  },
+  {
+    "id": "S05865",
+    "fr": "<U+0010>膁<U+FF01>◆Bartz<U+001B>\n　★Profil\n　　　Il imite les autres héros et leurs armes,\n　　　y compris celles des nouveaux combattants !\n　　　Pensez à bien retenir ses techniques.\n\n　　　Il est aussi enjoué que Vaan, et porte sa\n　　　tenue adorée des fans !"
+  },
+  {
+    "id": "S05866",
+    "fr": "　★Équipement\n　　　Armes : presque toutes\n　　　Armures : presque toutes\n\n　★Attaques\n　　　Bravoure : s'étoffe en montant de niveau\n　　　PV : moins nombreuses que les autres"
+  },
+  {
+    "id": "S05867",
+    "fr": "<U+0010>膁<U+FF01>◆Exdeath<U+001B>\n　★Profil\n　　　Son style repose sur la parade et le contre !\n　　　Il peut annuler ses attaques par une garde\n　　　et apprend une attaque PV dévastatrice.\n\n　　　Son visage fait plutôt... peur..."
+  },
+  {
+    "id": "S05868",
+    "fr": "　★Équipement\n　　　Armes : épées, épées lourdes, sceptres, bâtons\n　　　Armures : boucliers, gantelets, pavois, heaumes,\n　　　　　　　　armures légères, armures lourdes\n\n　★Attaques\n　　　Bravoure : nombreuses attaques défensives\n　　　PV : la plupart sont lentes à lancer"
+  },
+  {
+    "id": "S05869",
+    "fr": "<U+0010>膁<U+FF01>◆Terra<U+001B>\n　★Profil\n　　　Spécialiste de la magie à longue portée.\n　　　Ses sorts surgissant sous l'ennemi sont\n　　　féroces, et elle a aussi des sorts dérivés !\n\n　　　Sa nouvelle tenue est trop mignonne !\n　　　Hé, pas de regards indiscrets, les gars !"
+  },
+  {
+    "id": "S05870",
+    "fr": "　★Équipement\n　　　Armes : dagues, sceptres, bâtons, instruments\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes, rubans\n\n　★Attaques\n　　　Bravoure : s'étoffe en montant de niveau\n　　　PV : quelques sorts de repli principalement"
+  },
+  {
+    "id": "S05871",
+    "fr": "<U+0010>膁<U+FF01>◆Kefka<U+001B>\n　★Profil\n　　　Il raille l'ennemi avec ses sorts sournois à\n　　　distance, mais ils sont plus lisibles.\n\n　　　Il fait toujours sa danse agaçante, mais plus\n　　　on le regarde, plus on s'y attache..."
+  },
+  {
+    "id": "S05872",
+    "fr": "　★Équipement\n　　　Armes : sceptres, bâtons, instruments, lances\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes, rubans\n\n　★Attaques\n　　　Bravoure : bon équilibre sol et airs\n　　　PV : quelques attaques répétitives"
+  },
+  {
+    "id": "S05873",
+    "fr": "<U+0010>膁<U+FF01>◆Cloud<U+001B>\n　★Profil\n　　　Il projette l'ennemi avec son épée géante et\n　　　dispose de nouvelles attaques aériennes.\n\n　　　Le célèbre Cloud. Il est trop classe."
+  },
+  {
+    "id": "S05874",
+    "fr": "　★Équipement\n　　　Armes : épées, épées lourdes, katanas, lances\n　　　Armures : boucliers, bracelets, pavois, chapeaux,\n　　　　　　　　heaumes, habits, armures légères/lourdes\n\n　★Attaques\n　　　Bravoure : vaste éventail d'attaques\n　　　PV : équilibre entre coups directs et dérivés"
+  },
+  {
+    "id": "S05875",
+    "fr": "<U+0010>膁<U+FF01>◆Séphiroth<U+001B>\n　★Profil\n　　　Il frappe de loin avec son sabre immense et\n　　　dispose d'attaques rapides à mi-distance.\n\n　　　Une autre star de la saga.\n　　　Il est vraiment fascinant..."
+  },
+  {
+    "id": "S05876",
+    "fr": "　★Équipement\n　　　Armes : épées lourdes, katanas\n　　　Armures : boucliers, gantelets, heaumes, armures\n　　　　　　　　légères, armures lourdes, plastrons\n\n　★Attaques\n　　　Bravoure : nombreuses attaques maniables\n　　　PV : puissantes attaques à distance"
+  },
+  {
+    "id": "S05877",
+    "fr": "<U+0010>膁<U+FF01>◆Tifa<U+001B>\n　★Profil\n　　　Une bagarreuse aux attaques ultra-rapides !\n　　　Pressez <U+001E>㄁ avant l'impact pour feinter et\n　　　piéger l'adversaire !\n\n　　　Elle déborde d'énergie ! J'aimerais tellement\n　　　avoir tous ses atouts..."
+  },
+  {
+    "id": "S05878",
+    "fr": "　★Équipement\n　　　Armes : sceptres, bâtons, armes de pugilat,\n　　　　　　　lances\n　　　Armures : armes de parade, bracelets, gantelets,\n　　　　　　　　chapeaux, épingles, habits, armures\n　　　　　　　　légères, plastrons\n\n　★Attaques\n　　　Bravoure : nombreuses attaques physiques en l'air\n　　　PV : principalement au sol"
+  },
+  {
+    "id": "S05879",
+    "fr": "<U+0010>膁<U+FF01>◆Squall<U+001B>\n　★Profil\n　　　Redoutable au corps à corps et à mi-distance.\n　　　Il s'est perfectionné et enchaîne ses coups\n　　　bien plus facilement.\n\n　　　Il a une tenue débardeur super virile...\n　　　À voir absolument pour les fans !"
+  },
+  {
+    "id": "S05880",
+    "fr": "　★Équipement\n　　　Armes : épées, dagues, katanas, fusils\n　　　Armures : boucliers, bracelets, pavois, chapeaux,\n　　　　　　　　heaumes, habits, armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : équilibré au sol et dans les airs\n　　　PV : aucune attaque dérivée"
+  },
+  {
+    "id": "S05881",
+    "fr": "<U+0010>膁<U+FF01>◆Ultimecia<U+001B>\n　★Profil\n　　　Elle lance des sorts puissants en martelant\n　　　ou chargeant. Sa nouvelle attaque Bravoure\n　　　sert aussi de bouclier !\n\n　　　Elle a enfilé une tenue d'enseignante et\n　　　compte bien étaler ses pouvoirs de sorcière !"
+  },
+  {
+    "id": "S05882",
+    "fr": "　★Équipement\n　　　Armes : dagues, sceptres, bâtons, armes de jet,\n　　　　　　　instruments\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes\n\n　★Attaques\n　　　Bravoure : coups rapprochés après le niv. 22\n　　　PV : attaques étonnamment puissantes"
+  },
+  {
+    "id": "S05883",
+    "fr": "<U+0010>膁<U+FF01>◆Laguna<U+001B>\n　★Profil\n　　　Il harcèle l'ennemi à mi-distance en\n　　　martelant ou chargeant ses tirs !\n\n　　　Un homme insouciant, mais sur qui on peut\n　　　vraiment compter."
+  },
+  {
+    "id": "S05884",
+    "fr": "　★Équipement\n　　　Armes : épées, dagues, épées lourdes, fusils\n　　　Armures : boucliers, bracelets, chapeaux, heaumes,\n　　　　　　　　habits, armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : répertoire varié et équilibré\n　　　PV : uniquement à mi-distance et longue portée"
+  },
+  {
+    "id": "S05885",
+    "fr": "<U+0010>膁<U+FF01>◆Djidane<U+001B>\n　★Profil\n　　　Pour le combat aérien, c'est l'homme idéal !\n　　　Ses attaques magiques sont plus maniables.\n\n　　　Et il est déguisé en soldat de Brume !\n　　　Le voir dans une tenue si sobre, ça change."
+  },
+  {
+    "id": "S05886",
+    "fr": "　★Équipement\n　　　Armes : épées, dagues, armes de jet, lances\n　　　Armures : armes de parade, bracelets, gantelets,\n　　　　　　　　chapeaux, épingles, bandeaux, habits,\n　　　　　　　　armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : nombreuses attaques aériennes\n　　　PV : équilibre entre coups directs et dérivés"
+  },
+  {
+    "id": "S05887",
+    "fr": "<U+0010>膁<U+FF01>◆Kuja<U+001B>\n　★Profil\n　　　Il plane toujours pour lancer ses sorts, et\n　　　peut désormais bombarder depuis les airs !\n\n　　　Il joue encore les beaux gosses, mais il fait\n　　　presque pitié vu tout ce qu'il a traversé..."
+  },
+  {
+    "id": "S05888",
+    "fr": "　★Équipement\n　　　Armes : dagues, sceptres, bâtons, lances\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes, plastrons\n\n　★Attaques\n　　　Bravoure : s'étoffe en montant de niveau\n　　　PV : frappe à n'importe quelle distance"
+  },
+  {
+    "id": "S05889",
+    "fr": "<U+0010>膁<U+FF01>◆Tidus<U+001B>\n　★Profil\n　　　Esquive puis contre-attaque ? C'est votre\n　　　champion ! Il peut aussi lancer certaines\n　　　attaques en l'air désormais !\n\n　　　Quelle fougue ! Sa jeunesse éclate quand il\n　　　débarque torse nu !"
+  },
+  {
+    "id": "S05890",
+    "fr": "　★Équipement\n　　　Armes : épées, dagues, armes de jet,\n　　　　　　　armes de pugilat\n　　　Armures : boucliers, bracelets, chapeaux, heaumes,\n　　　　　　　　bandeaux, habits, armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : très nombreuses dès le début\n　　　PV : coups directs et dérivés"
+  },
+  {
+    "id": "S05891",
+    "fr": "<U+0010>膁<U+FF01>◆Jecht<U+001B>\n　★Profil\n　　　Synchronisez ses coups pour les renforcer et\n　　　enchaînez vers une attaque PV ! Le clou ?\n　　　Il tire des rayons par les yeux !\n\n　　　Bourru dehors, tendre dedans. J'envie Tidus\n　　　d'avoir eu un père qui veille sur lui."
+  },
+  {
+    "id": "S05892",
+    "fr": "　★Équipement\n　　　Armes : épées lourdes, haches, armes de jet,\n　　　　　　　armes de pugilat\n　　　Armures : boucliers, bracelets, chapeaux, heaumes,\n　　　　　　　　bandeaux, habits, armures légères, plastrons\n\n　★Attaques\n　　　Bravoure : peu nombreuses mais très puissantes\n　　　PV : efficaces de près à mi-distance"
+  },
+  {
+    "id": "S05893",
+    "fr": "<U+0010>膁<U+FF01>◆Yuna<U+001B>\n　★Profil\n　　　Elle appelle ses Chimères au combat.\n　　　Chacune possède ses propres atouts.\n\n　　　Elle est si gentille, j'aimerais vraiment\n　　　devenir son amie..."
+  },
+  {
+    "id": "S05894",
+    "fr": "　★Équipement\n　　　Armes : sceptres, bâtons, fusils, lances\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes, rubans\n\n　★Attaques\n　　　Bravoure : frappe à toute distance\n　　　PV : maniables à toute distance"
+  },
+  {
+    "id": "S05895",
+    "fr": "<U+0010>膁<U+FF01>◆Shantotto<U+001B>\n　★Profil\n　　　Elle enchaîne les attaques PV en combo et\n　　　balaye quiconque si ses sorts s'enchaînent.\n　　　On dit qu'elle maîtrise un sort de brouillage.\n\n　　　Elle est minuscule, on doit lui marcher\n　　　dessus tout le temps."
+  },
+  {
+    "id": "S05896",
+    "fr": "　★Équipement\n　　　Armes : sceptres, bâtons, lances\n　　　Armures : bracelets, chapeaux, épingles,\n　　　　　　　　bandeaux, habits, robes, rubans\n\n　★Attaques\n　　　Bravoure : surtout des sorts de diversion\n　　　PV : connaît tous ses sorts dès le début"
+  },
+  {
+    "id": "S05897",
+    "fr": "<U+0010>膁<U+FF01>◆Prishe<U+001B>\n　★Profil\n　　　Une battante douée pour enchaîner des\n　　　combos spectaculaires. Prenez le temps de\n　　　la personnaliser !\n\n　　　Avec un tel tempérament, elle doit être\n　　　fiable ! On va vite devenir copines..."
+  },
+  {
+    "id": "S05898",
+    "fr": "　★Équipement\n　　　Armes : armes de jet, armes de pugilat,\n　　　　　　　instruments, lances\n　　　Armures : armes de parade, bracelets, gantelets,\n　　　　　　　　chapeaux, épingles, bandeaux, habits,\n　　　　　　　　armures légères, plastrons"
+  },
+  {
+    "id": "S05899",
+    "fr": "<U+0010>膁<U+FF01>◆Vaan<U+001B>\n　★Profil\n　　　Expert de multiples armes, il déclenche une\n　　　attaque spéciale en changeant (CH) d'arme !\n\n　　　Il débarque enfin ! Mon héros ! Tant mieux\n　　　s'il semble éviter les ennuis..."
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "type": "arc",
+  "hash": "C2CAD7E1",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "You alright?",
+          "fr": "Tu vas bien ?"
+        },
+        {
+          "id": 1,
+          "en": "Why didn't you run?",
+          "fr": "Pourquoi es-tu resté ?"
+        },
+        {
+          "id": 2,
+          "en": "I didn't want to leave you there struggling.",
+          "fr": "Je ne voulais pas te laisser\nseule en pleine panade."
+        },
+        {
+          "id": 3,
+          "en": "But I just couldn't think of another way.",
+          "fr": "Mais, je n'ai pas trouvé\nd'autre moyen que..."
+        },
+        {
+          "id": 4,
+          "en": "Are you saying...that you fought me―",
+          "fr": "Tu veux dire que... tu as \ndû te battre contre moi,"
+        },
+        {
+          "id": 5,
+          "en": "just so you could calm my powers down?",
+          "fr": "pour pouvoir apaiser mes\npouvoirs ?"
+        },
+        {
+          "id": 6,
+          "en": "Sorry.\nI should have said something first.",
+          "fr": "Désolé.\nJ'aurais dû d'abord essayer de discuter."
+        },
+        {
+          "id": 7,
+          "en": "But I didn't expect THAT kind of power.",
+          "fr": "Mais je ne m'attendais pas\nà CE type de pouvoir."
+        },
+        {
+          "id": 8,
+          "en": "Maybe I should have just run.",
+          "fr": "Peut-être aurais-je dû simplement fuir."
+        },
+        {
+          "id": 9,
+          "en": "Thank you.",
+          "fr": "Merci."
+        },
+        {
+          "id": 10,
+          "en": "I don't deserve your thanks.\nI wasn't sure if I could save you.",
+          "fr": "Je ne mérite pas tes remerciements. Je\nn'étais même pas sûr de pouvoir te sauver."
+        },
+        {
+          "id": 11,
+          "en": "To be honest, I didn't know what to do.",
+          "fr": "Pour être honnête, j'étais désemparé."
+        },
+        {
+          "id": 12,
+          "en": "But you did end up saving me.",
+          "fr": "Mais au final, tu m'as\nquand même sauvée."
+        },
+        {
+          "id": 13,
+          "en": "And I wanted to let you know that.",
+          "fr": "Et je tenais à te le dire."
+        },
+        {
+          "id": 14,
+          "en": "Even with these doubts, there are\nstill some things I can handle.",
+          "fr": "Malgré ces doutes, il y a quand même\ncertaines choses dont je peux me charger."
+        },
+        {
+          "id": 15,
+          "en": "Is something wrong?",
+          "fr": "Il y a quelque chose qui ne va pas ?"
+        },
+        {
+          "id": 16,
+          "en": "No, just remembered something\nthat happened before.",
+          "fr": "Rien, je viens juste de me rappeler quelque\nchose qui s'est passé auparavant..."
+        },
+        {
+          "id": 17,
+          "en": "Anyway, where's the kid?",
+          "fr": "Bref, où est le gamin ?"
+        },
+        {
+          "id": 18,
+          "en": "Wasn't he with you all this time?",
+          "fr": "Il n'était pas avec toi pendant\ntout ce temps ?"
+        },
+        {
+          "id": 19,
+          "en": "What happened was―",
+          "fr": "Eh bien..."
+        },
+        {
+          "id": 20,
+          "en": "Alright. Let me help.",
+          "fr": "Très bien. Laisse-moi t'aider."
+        },
+        {
+          "id": 21,
+          "en": "Are you sure?",
+          "fr": "Tu es sûr ?"
+        },
+        {
+          "id": 22,
+          "en": "Just my way of thanking you―",
+          "fr": "Ce sera ma manière de te remercier..."
+        },
+        {
+          "id": 23,
+          "en": "for letting me realize that\neven I can help someone.",
+          "fr": "de m'avoir fait réaliser que même\nmoi, je peux aider quelqu'un."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "type": "arc",
+  "hash": "F49ACD11",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Hello, my pretty!",
+          "fr": "Salut, ma mignonne !"
+        },
+        {
+          "id": 1,
+          "en": "Oh! Another treat for me?\nYou shouldn't have!",
+          "fr": "Oh, oh ! Tu m'apportes un autre cadeau !\nTu n'aurais pas dû !"
+        },
+        {
+          "id": 2,
+          "en": "Kefka! What have you done to the boy?",
+          "fr": "Kefka ! Qu'as-tu fait du garçon ?"
+        },
+        {
+          "id": 3,
+          "en": "Who cares about that whelp?",
+          "fr": "Qu'est-ce qu'on s'en fiche ?"
+        },
+        {
+          "id": 4,
+          "en": "So how about it? Are you ready to\ncome with me and destroy the world?",
+          "fr": "Alors ? Es-tu prête à te joindre\nà moi pour détruire le monde ?"
+        },
+        {
+          "id": 5,
+          "en": "I am not like you.",
+          "fr": "Je ne suis pas comme toi."
+        },
+        {
+          "id": 6,
+          "en": "Oh, but you are!",
+          "fr": "Mais bien sûr que si ; tu l'es !"
+        },
+        {
+          "id": 7,
+          "en": "No use acting holier-than-thou.",
+          "fr": "Arrête avec tes airs de\nprincesse offensée."
+        },
+        {
+          "id": 8,
+          "en": "You know you'll hurt more people\nwhen you lose control again!",
+          "fr": "Tes pouvoirs vont faire encore plus de mal\nlorsque tu perdras le contrôle à nouveau !"
+        },
+        {
+          "id": 9,
+          "en": "I've found a future that I want to protect.",
+          "fr": "J'ai trouvé un futur en\nlequel je crois."
+        },
+        {
+          "id": 10,
+          "en": "No matter how strong my powers become...",
+          "fr": "Peu importe l'ampleur que\nprennent mes pouvoirs..."
+        },
+        {
+          "id": 11,
+          "en": "I will never lose sight of my dream!",
+          "fr": "je ne perdrai pas mon rêve de vue !"
+        },
+        {
+          "id": 12,
+          "en": "Hm? You done? Good.\nWell, in that case...",
+          "fr": "Quoi ?\nBon, eh bien dans ce cas..."
+        },
+        {
+          "id": 13,
+          "en": "Let us destroy everything!",
+          "fr": "Détruisons tout !"
+        },
+        {
+          "id": 14,
+          "en": "Cloud!",
+          "fr": "Cloud !"
+        },
+        {
+          "id": 15,
+          "en": "Now...what will you do?",
+          "fr": "Qu'allez-vous faire à présent ?"
+        },
+        {
+          "id": 16,
+          "en": "Will you both surrender to our powers?\nOr will you―",
+          "fr": "Allez-vous tous les deux vous rendre ?\nOù allez-vous... ?"
+        },
+        {
+          "id": 17,
+          "en": "We'll ride it out, all three of us!",
+          "fr": "Non, nous allons surmonter ça,\ntous les trois ensemble !"
+        },
+        {
+          "id": 18,
+          "en": "You're alright!",
+          "fr": "Tu es sain et sauf !"
+        },
+        {
+          "id": 19,
+          "en": "I told you I'd protect you.",
+          "fr": "Je t'avais dit que je te protégerais."
+        },
+        {
+          "id": 20,
+          "en": "Now, you can leave this nasty one\nto the two of us!",
+          "fr": "Tu peux à présent nous laisser tous les deux\nnous occuper de cette affreuse !"
+        },
+        {
+          "id": 21,
+          "en": "Right. And I must―",
+          "fr": "OK. Et je dois..."
+        },
+        {
+          "id": 22,
+          "en": "If you'd just let your powers\ntake over and destroy your mind,",
+          "fr": "Si seulement tu avais laissé tes pouvoirs\nprendre le dessus et détruire ton esprit,"
+        },
+        {
+          "id": 23,
+          "en": "you would have made such a better toy!",
+          "fr": "tu aurais été une marionnette idéale !"
+        },
+        {
+          "id": 24,
+          "en": "How could you―",
+          "fr": "Tu es atroce..."
+        },
+        {
+          "id": 25,
+          "en": "Oh, forget it.",
+          "fr": "Enfin, laisse tomber."
+        },
+        {
+          "id": 26,
+          "en": "A coward that refuses to destroy anything―\nis better off being destroyed by me!",
+          "fr": "Une lâche qui refuse de tout détruire...\nmérite que je la détruise moi-même !"
+        },
+        {
+          "id": 27,
+          "en": "　",
+          "fr": "　"
+        }
+      ]
+    }
+  ]
+}

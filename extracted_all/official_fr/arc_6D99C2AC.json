@@ -1,0 +1,56 @@
+{
+  "type": "arc",
+  "hash": "6D99C2AC",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "In the end of infinite solitude―",
+          "fr": "Au bout de la solitude infinie,"
+        },
+        {
+          "id": 1,
+          "en": "Disorder shrouds the world in darkness.",
+          "fr": "la confusion enveloppe le monde\nde ténèbres."
+        },
+        {
+          "id": 2,
+          "en": "And now, all things belong in our arms.",
+          "fr": "À présent, tout est prisonnier entre\nmes bras."
+        },
+        {
+          "id": 3,
+          "en": "Not yet. We're still here!",
+          "fr": "Pas encore. Nous sommes toujours là,\nprêts à empêcher cela !"
+        },
+        {
+          "id": 4,
+          "en": "You cannot even stand on your feet\nwithout something to protect.",
+          "fr": "Tu ne peux même pas te tenir debout\nsans protection."
+        },
+        {
+          "id": 5,
+          "en": "What will you do without your goddess to defend?",
+          "fr": "Que crois-tu pouvoir faire sans ta\ndéesse pour te défendre ?"
+        },
+        {
+          "id": 6,
+          "en": "Her thoughts are with me.\nThey live right here inside.",
+          "fr": "Ses pensées m'accompagnent.\nElles vivent en moi."
+        },
+        {
+          "id": 7,
+          "en": "What insolence.",
+          "fr": "Petit insolent."
+        },
+        {
+          "id": 8,
+          "en": "You should know that your bravado\nis what feeds the darkness!",
+          "fr": "Sache que ce sont les fanfarons de ton\ngenre qui nourrissent les ténèbres !"
+        }
+      ]
+    }
+  ]
+}

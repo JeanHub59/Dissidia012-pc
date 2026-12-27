@@ -1,0 +1,306 @@
+{
+  "type": "direct",
+  "hash": "4B58FB3A",
+  "subtables": [
+    {
+      "sub_index": 0,
+      "entries": [
+        {
+          "id": 0,
+          "en": "How wonderful to see you all again.",
+          "fr": "Quel plaisir de vous revoir, tous !"
+        },
+        {
+          "id": 1,
+          "en": "You...",
+          "fr": "Toi..."
+        },
+        {
+          "id": 2,
+          "en": "Were you not defeated by Firion?",
+          "fr": "Tu n'avais pas été vaincu par Firion ?!"
+        },
+        {
+          "id": 3,
+          "en": "I've come back from the afterworld.",
+          "fr": "Je suis de retour d'outre-tombe..."
+        },
+        {
+          "id": 4,
+          "en": "This world seems to be looking for a new ruler.",
+          "fr": "On dirait que le monde a besoin d'un\nnouveau chef."
+        },
+        {
+          "id": 5,
+          "en": "It's because of fiends like you",
+          "fr": "C'est à cause de monstres comme toi"
+        },
+        {
+          "id": 6,
+          "en": "that conflict never fades!",
+          "fr": "que le conflit est sans fin !"
+        },
+        {
+          "id": 7,
+          "en": "Save your energy.",
+          "fr": "Économise ta salive."
+        },
+        {
+          "id": 8,
+          "en": "You've yet to face the true crisis.",
+          "fr": "Vous devez encore affronter la véritable crise."
+        },
+        {
+          "id": 9,
+          "en": "What?",
+          "fr": "Pardon ?"
+        },
+        {
+          "id": 10,
+          "en": "What does that mean?",
+          "fr": "Qu'est-ce que cela veut dire ?"
+        },
+        {
+          "id": 11,
+          "en": "With Chaos victorious,\nthe chains binding us are no more.",
+          "fr": "La victoire étant attribuée à Chaos, nous ne\nsommes plus liés par ses chaînes."
+        },
+        {
+          "id": 12,
+          "en": "One schemes the world's return to the Void,",
+          "fr": "L'un désire que le monde retourne au Void,"
+        },
+        {
+          "id": 13,
+          "en": "while another revels in its ultimate destruction.",
+          "fr": "tandis que l'autre rêve de célébrer l'ultime\ndestruction."
+        },
+        {
+          "id": 14,
+          "en": "Each of us has begun to follow\nthe naked desires in our hearts.",
+          "fr": "Chacun de nous a commencé à suivre les\ndésirs bruts qui sommeillent dans nos cœurs."
+        },
+        {
+          "id": 15,
+          "en": "It is the birth of an utterly chaotic world.",
+          "fr": "C'est la naissance d'un monde absolument\nchaotique."
+        },
+        {
+          "id": 16,
+          "en": "Well, we'll just stop every last one of them!",
+          "fr": "Eh bien, nous arrêterons chacun d'entre\nvous, sans exception !"
+        },
+        {
+          "id": 17,
+          "en": "We're not handing you the future!",
+          "fr": "Nous ne laisserons pas un empereur\nd'opérette diriger le futur !"
+        },
+        {
+          "id": 18,
+          "en": "The future isn't yours to give or take.",
+          "fr": "Ce n'est pas à vous de décider qui doit\ndiriger le futur ou pas."
+        },
+        {
+          "id": 19,
+          "en": "Be the opening act, dear warriors―\nuntil the time comes for my reign.",
+          "fr": "Dressez-en une ébauche, chers guerriers,\nen attendant l'avènement de mon règne."
+        },
+        {
+          "id": 20,
+          "en": "We are all here―",
+          "fr": "Nous sommes tous réunis ici même,"
+        },
+        {
+          "id": 21,
+          "en": "Because none of us are alone.",
+          "fr": "car nous sommes tous soudés !"
+        },
+        {
+          "id": 22,
+          "en": "Let's go. Together with the light.",
+          "fr": "Allons-y ensemble ! Nous et la lumière."
+        },
+        {
+          "id": 23,
+          "en": "Emperor...",
+          "fr": "Tu..."
+        },
+        {
+          "id": 24,
+          "en": "You're still alive!?",
+          "fr": "es encore en vie ?!"
+        },
+        {
+          "id": 25,
+          "en": "What are you saying?",
+          "fr": "Comment ?"
+        },
+        {
+          "id": 26,
+          "en": "There's no time to stand around.",
+          "fr": "Il n'y a pas une minute à perdre."
+        },
+        {
+          "id": 27,
+          "en": "You...",
+          "fr": "Je pensais que..."
+        },
+        {
+          "id": 28,
+          "en": "I thought you were defeated by Firion!",
+          "fr": "tu avais été vaincu par Firion !"
+        },
+        {
+          "id": 29,
+          "en": "　",
+          "fr": "　"
+        },
+        {
+          "id": 30,
+          "en": "Let's go!",
+          "fr": "Allons-y !"
+        },
+        {
+          "id": 31,
+          "en": "You...",
+          "fr": "Toi..."
+        },
+        {
+          "id": 32,
+          "en": "Firion was supposed to have defeated you!",
+          "fr": "Firion était censé t'avoir vaincu !"
+        },
+        {
+          "id": 33,
+          "en": "What more is there?",
+          "fr": "Qu'est-ce que cela peut-il bien cacher\nd'autre ?"
+        },
+        {
+          "id": 34,
+          "en": "Let us move forward.",
+          "fr": "Continuons."
+        },
+        {
+          "id": 35,
+          "en": "You...",
+          "fr": "Toi..."
+        },
+        {
+          "id": 36,
+          "en": "Why are you here?",
+          "fr": "Tu es encore là ?"
+        },
+        {
+          "id": 37,
+          "en": "You mean there's more?",
+          "fr": "Qu'y a-t-il d'autre que nous ignorons ?"
+        },
+        {
+          "id": 38,
+          "en": "We'll show them!",
+          "fr": "Nous allons leur montrer !"
+        },
+        {
+          "id": 39,
+          "en": "I thought...",
+          "fr": "Je pensais que..."
+        },
+        {
+          "id": 40,
+          "en": "Firion had defeated you...",
+          "fr": "Firion t'avait vaincu."
+        },
+        {
+          "id": 41,
+          "en": "What's that mean?",
+          "fr": "Que veux-tu dire par là ?"
+        },
+        {
+          "id": 42,
+          "en": "We should go.",
+          "fr": "Nous devrions y aller."
+        },
+        {
+          "id": 43,
+          "en": "You...",
+          "fr": "Comment se fait-il..."
+        },
+        {
+          "id": 44,
+          "en": "Why are you alive?",
+          "fr": "que tu sois en vie ?"
+        },
+        {
+          "id": 45,
+          "en": "The true crisis?",
+          "fr": "La véritable crise ?"
+        },
+        {
+          "id": 46,
+          "en": "Let's go.",
+          "fr": "Allons-y !"
+        },
+        {
+          "id": 47,
+          "en": "It can't be... You lost to Firion!",
+          "fr": "Comment ? Mais tu as perdu contre\nFirion !"
+        },
+        {
+          "id": 48,
+          "en": "　",
+          "fr": "　"
+        },
+        {
+          "id": 49,
+          "en": "Doesn't sound like he's bluffing.",
+          "fr": "Il n'a pas l'air de bluffer."
+        },
+        {
+          "id": 50,
+          "en": "Let's get going.",
+          "fr": "Allons-y !"
+        },
+        {
+          "id": 51,
+          "en": "You!",
+          "fr": "Toi !"
+        },
+        {
+          "id": 52,
+          "en": "Why are you alive?",
+          "fr": "Tu es en vie ?!"
+        },
+        {
+          "id": 53,
+          "en": "What do you mean?",
+          "fr": "Qu'est-ce que ça veut dire ?"
+        },
+        {
+          "id": 54,
+          "en": "We're gonna do this!",
+          "fr": "Nous allons y arriver !"
+        },
+        {
+          "id": 55,
+          "en": "You!?",
+          "fr": "Toi !"
+        },
+        {
+          "id": 56,
+          "en": "Firion defeated you, didn't he?",
+          "fr": "Firion t'avait vaincu, non ?"
+        },
+        {
+          "id": 57,
+          "en": "What are you talking about?",
+          "fr": "De quoi tu parles ?"
+        },
+        {
+          "id": 58,
+          "en": "Time to get moving!",
+          "fr": "Il est temps de partir !"
+        }
+      ]
+    }
+  ]
+}

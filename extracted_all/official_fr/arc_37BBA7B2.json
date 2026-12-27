@@ -1,0 +1,91 @@
+{
+  "type": "arc",
+  "hash": "37BBA7B2",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "As long as I have my friends,\nlosing just isn't an option.",
+          "fr": "Tant que mes amis sont en vie,\nje ne peux me permettre de perdre."
+        },
+        {
+          "id": 1,
+          "en": "Kuja, tell me something.",
+          "fr": "Dis-moi, Kuja."
+        },
+        {
+          "id": 2,
+          "en": "Is it really so hard\nto trust in someone?",
+          "fr": "Est-ce vraiment aussi difficile que\nça de faire confiance à quelqu'un ?"
+        },
+        {
+          "id": 3,
+          "en": "What good is trust?",
+          "fr": "Quel est l'intérêt de donner sa\nconfiance ?"
+        },
+        {
+          "id": 4,
+          "en": "You cling to others only because\nyou are helpless alone.",
+          "fr": "Tu t'accroches aux autres parce\nque tu es impuissant tout seul."
+        },
+        {
+          "id": 5,
+          "en": "But if you have trust in others,\nthen you're never alone.",
+          "fr": "Mais si tu as confiance en tes amis,\ntu ne seras jamais seul."
+        },
+        {
+          "id": 6,
+          "en": "Cease with the noise!\nI've heard enough!",
+          "fr": "Ça suffit ! J'en ai assez entendu !"
+        },
+        {
+          "id": 7,
+          "en": "Never...",
+          "fr": "Jamais..."
+        },
+        {
+          "id": 8,
+          "en": "When the curtain falls, it is I\nwho shall bask in the applause.",
+          "fr": "Une fois le rideau tombé, c'est moi\nqui recevrai les applaudissements..."
+        },
+        {
+          "id": 9,
+          "en": "Kuja...",
+          "fr": "Kuja..."
+        },
+        {
+          "id": 10,
+          "en": "Is that―",
+          "fr": "Serait-ce... ?"
+        },
+        {
+          "id": 11,
+          "en": "Heeey!",
+          "fr": "Héééé !"
+        },
+        {
+          "id": 12,
+          "en": "(I have friends who believe in me.)",
+          "fr": "(J'ai des amis qui croient en moi.)"
+        },
+        {
+          "id": 13,
+          "en": "(That's how I'm able to face any hardship.)",
+          "fr": "(C'est grâce à cela que je peux\nsurmonter les épreuves.)"
+        },
+        {
+          "id": 14,
+          "en": "(That's how it's always been,\nand that's how it'll always be.)",
+          "fr": "(Ça a toujours été comme cela et\nça le restera.)"
+        },
+        {
+          "id": 15,
+          "en": "(I'm going back...to where I belong.)",
+          "fr": "(Je retourne... là où je suis chez\nmoi.)"
+        }
+      ]
+    }
+  ]
+}

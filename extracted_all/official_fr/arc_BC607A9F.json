@@ -1,0 +1,61 @@
+{
+  "type": "arc",
+  "hash": "BC607A9F",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Hey.",
+          "fr": "Eh !"
+        },
+        {
+          "id": 1,
+          "en": "What are you doing here!?",
+          "fr": "Qu'est-ce que tu fais ici ?!"
+        },
+        {
+          "id": 2,
+          "en": "What? Can't even greet your old man?",
+          "fr": "Pardon ? Tu pourrais au moins saluer\nton père."
+        },
+        {
+          "id": 3,
+          "en": "To be honest, I don't really know, either.",
+          "fr": "Franchement, je ne sais même pas\nmoi-même ce que je fais ici."
+        },
+        {
+          "id": 4,
+          "en": "Well, maybe we've got some\nunfinished business.",
+          "fr": "Peut-être que l'on a encore des choses\nà régler."
+        },
+        {
+          "id": 5,
+          "en": "What are you talking about?",
+          "fr": "De quoi parles-tu ?"
+        },
+        {
+          "id": 6,
+          "en": "Haven't you learned anything?\nA real ace fights until the very end.",
+          "fr": "Tu n'as même pas appris cela ?\nUn champion se bat jusqu'au bout."
+        },
+        {
+          "id": 7,
+          "en": "And we just hit overtime.",
+          "fr": "Or nous y voilà."
+        },
+        {
+          "id": 8,
+          "en": "Well, then―",
+          "fr": "Très bien..."
+        },
+        {
+          "id": 9,
+          "en": "Where did we leave off?",
+          "fr": "On en était resté où ?"
+        }
+      ]
+    }
+  ]
+}

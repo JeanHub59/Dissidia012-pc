@@ -1,0 +1,76 @@
+{
+  "type": "arc",
+  "hash": "FB411583",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "This is it―the crystal.",
+          "fr": "Voilà... le cristal. Ça y est..."
+        },
+        {
+          "id": 1,
+          "en": "It is also what you most despise.",
+          "fr": "Ce cristal représente aussi ce que tu\nméprises le plus."
+        },
+        {
+          "id": 2,
+          "en": "Take it, and you will be doomed to\nfurther conflicts and never know why.",
+          "fr": "Prends-le et tu seras condamné à faire\nd'autres combats, sans savoir pourquoi."
+        },
+        {
+          "id": 3,
+          "en": "So be it, if that's my destiny.",
+          "fr": "Ainsi soit-il, si tel est mon destin."
+        },
+        {
+          "id": 4,
+          "en": "I live in my reality, not yours.",
+          "fr": "Je vais vivre dans la réalité que j'ai\nchoisie, pas la tienne."
+        },
+        {
+          "id": 5,
+          "en": "Very well.",
+          "fr": "Fort bien."
+        },
+        {
+          "id": 6,
+          "en": "Every time your eyes gaze upon it, remember:",
+          "fr": "Chaque fois que tu le regarderas,\nsouviens-toi."
+        },
+        {
+          "id": 7,
+          "en": "You were only able to obtain it with my guidance.",
+          "fr": "Tu l'as obtenu grâce à mes conseils."
+        },
+        {
+          "id": 8,
+          "en": "And I will continue to pull your strings.",
+          "fr": "Et je tirerai toujours les ficelles."
+        },
+        {
+          "id": 9,
+          "en": "I decide my own path.",
+          "fr": "Je décide moi-même... de ma route."
+        },
+        {
+          "id": 10,
+          "en": "(Even if I have my doubts...)",
+          "fr": "(Même si j'ai des doutes...)"
+        },
+        {
+          "id": 11,
+          "en": "(I have to find my own answer...and\ntell my friends, like I promised.)",
+          "fr": "(Je dois trouver ma propre réponse et\nla donner à mes amis, comme promis...)"
+        },
+        {
+          "id": 12,
+          "en": "(Until then, I'll keep fighting.)",
+          "fr": "(En attendant, je vais continuer à\nme battre.)"
+        }
+      ]
+    }
+  ]
+}

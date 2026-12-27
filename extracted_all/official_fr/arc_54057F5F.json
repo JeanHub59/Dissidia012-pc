@@ -1,0 +1,76 @@
+{
+  "type": "arc",
+  "hash": "54057F5F",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Such a good boy.",
+          "fr": "C'est bien, en voilà un bon garçon."
+        },
+        {
+          "id": 1,
+          "en": "You've come back to me―\nwhere you belong.",
+          "fr": "Tu reviens me voir, car c'est là\nqu'est ta place."
+        },
+        {
+          "id": 2,
+          "en": "What are you talking about?",
+          "fr": "Qu'est-ce que tu racontes ?"
+        },
+        {
+          "id": 3,
+          "en": "You cling to me because\nyou can't stand the despair.",
+          "fr": "Tu te lies à moi parce que tu ne\npeux faire face au désespoir."
+        },
+        {
+          "id": 4,
+          "en": "I don't remember clinging to you.",
+          "fr": "Je n'ai pas le souvenir de m'être\njamais lié à toi."
+        },
+        {
+          "id": 5,
+          "en": "Relax, Cloud.",
+          "fr": "Détends-toi, Cloud."
+        },
+        {
+          "id": 6,
+          "en": "This disease called hope is\neating you alive.",
+          "fr": "Tu es rongé par un mal qui s'appelle\nl'espoir."
+        },
+        {
+          "id": 7,
+          "en": "The world of suffering was born\nout of such half-baked ideals.",
+          "fr": "Ce monde de souffrance est né à\ncause de tels idéaux de pacotille."
+        },
+        {
+          "id": 8,
+          "en": "If that's the case,\nI have to endure the suffering.",
+          "fr": "Eh bien, puisqu'il le faut, j'endure\ncette souffrance."
+        },
+        {
+          "id": 9,
+          "en": "There's no moving on if I run from it.",
+          "fr": "Je ne pourrais avancer si je l'évitais,\nje dois passer par là."
+        },
+        {
+          "id": 10,
+          "en": "If that is what you wish for―",
+          "fr": "Puisque c'est ce que tu souhaites,"
+        },
+        {
+          "id": 11,
+          "en": "You shall drown in the pain.",
+          "fr": "tu vas sombrer dans la douleur."
+        },
+        {
+          "id": 12,
+          "en": "On your knees!\nI want you to beg for forgiveness.",
+          "fr": "À genoux ! Tu dois implorer mon\npardon."
+        }
+      ]
+    }
+  ]
+}

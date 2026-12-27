@@ -1,0 +1,402 @@
+[
+  {
+    "id": "S00500",
+    "fr": "<U+001E>ⰁCompétences"
+  },
+  {
+    "id": "S00501",
+    "fr": "<U+001E>、Personnages"
+  },
+  {
+    "id": "S00502",
+    "fr": "<U+001E>、Détails"
+  },
+  {
+    "id": "S00503",
+    "fr": "<U+001E>ⴁInvocations"
+  },
+  {
+    "id": "S00504",
+    "fr": "<U+001E>ⰁÉquipement"
+  },
+  {
+    "id": "S00505",
+    "fr": "<U+001E>ⴁCompétences"
+  },
+  {
+    "id": "S00506",
+    "fr": "<U+001E>ⰁAccessoires"
+  },
+  {
+    "id": "S00507",
+    "fr": "<U+001E>ⴁPlan de jeu"
+  },
+  {
+    "id": "S00508",
+    "fr": "<U+001E>、Mog-Poste"
+  },
+  {
+    "id": "S00509",
+    "fr": "<U+001E>⸁Tenue"
+  },
+  {
+    "id": "S00510",
+    "fr": "<U+001E>脁Retour"
+  },
+  {
+    "id": "S00511",
+    "fr": "<U+001E>老Définir l'ordre"
+  },
+  {
+    "id": "S00512",
+    "fr": "<U+001E>、Confirmer"
+  },
+  {
+    "id": "S00513",
+    "fr": "<U+001E>老Fermer"
+  },
+  {
+    "id": "S00514",
+    "fr": "<U+001E>ⰁAstuces de combat"
+  },
+  {
+    "id": "S00515",
+    "fr": "<U+001E>老Suivant"
+  },
+  {
+    "id": "S00516",
+    "fr": "<U+001E>脁Fermer"
+  },
+  {
+    "id": "S00517",
+    "fr": "Équiper"
+  },
+  {
+    "id": "S00518",
+    "fr": "Retirer"
+  },
+  {
+    "id": "S00519",
+    "fr": "Tout retirer"
+  },
+  {
+    "id": "S00520",
+    "fr": "Optimiser"
+  },
+  {
+    "id": "S00521",
+    "fr": "PC (décroissant)"
+  },
+  {
+    "id": "S00522",
+    "fr": "PC (croissant)"
+  },
+  {
+    "id": "S00523",
+    "fr": "Équipé"
+  },
+  {
+    "id": "S00524",
+    "fr": "Par défaut"
+  },
+  {
+    "id": "S00525",
+    "fr": "Rang (décroissant)"
+  },
+  {
+    "id": "S00526",
+    "fr": "Rang (croissant)"
+  },
+  {
+    "id": "S00527",
+    "fr": "Base"
+  },
+  {
+    "id": "S00528",
+    "fr": "Boost"
+  },
+  {
+    "id": "S00529",
+    "fr": "Spécial"
+  },
+  {
+    "id": "S00530",
+    "fr": "Échange"
+  },
+  {
+    "id": "S00531",
+    "fr": "Niv. requis (décroissant)"
+  },
+  {
+    "id": "S00532",
+    "fr": "Niv. requis (croissant)"
+  },
+  {
+    "id": "S00533",
+    "fr": "Attributs (décroissant)"
+  },
+  {
+    "id": "S00534",
+    "fr": "Attributs (croissant)"
+  },
+  {
+    "id": "S00535",
+    "fr": "Catégorie"
+  },
+  {
+    "id": "S00536",
+    "fr": "Désactiver toutes les compétences actives ?"
+  },
+  {
+    "id": "S00537",
+    "fr": "Rétablir la configuration par défaut des compétences ?"
+  },
+  {
+    "id": "S00538",
+    "fr": "Retirer tous les accessoires équipés ?"
+  },
+  {
+    "id": "S00539",
+    "fr": "Retirer tout l'équipement ?"
+  },
+  {
+    "id": "S00540",
+    "fr": "Optimiser l'équipement ?"
+  },
+  {
+    "id": "S00541",
+    "fr": "Compétences offensives"
+  },
+  {
+    "id": "S00542",
+    "fr": "<U+001E>⼁Attaques de bravoure"
+  },
+  {
+    "id": "S00543",
+    "fr": "<U+001E>、Attaques PV"
+  },
+  {
+    "id": "S00544",
+    "fr": "Compétences de base"
+  },
+  {
+    "id": "S00545",
+    "fr": "Actions"
+  },
+  {
+    "id": "S00546",
+    "fr": "Soutien"
+  },
+  {
+    "id": "S00547",
+    "fr": "Extra"
+  },
+  {
+    "id": "S00548",
+    "fr": "Liste"
+  },
+  {
+    "id": "S00549",
+    "fr": "<U+0011>UDérivé de <U+0013><U+0011>d"
+  },
+  {
+    "id": "S00550",
+    "fr": "PC"
+  },
+  {
+    "id": "S00551",
+    "fr": "Désactiver"
+  },
+  {
+    "id": "S00552",
+    "fr": "Chevalier noir"
+  },
+  {
+    "id": "S00553",
+    "fr": "Paladin"
+  },
+  {
+    "id": "S00554",
+    "fr": "Normal"
+  },
+  {
+    "id": "S00555",
+    "fr": "Mode EX"
+  },
+  {
+    "id": "S00556",
+    "fr": "Niv. requis"
+  },
+  {
+    "id": "S00557",
+    "fr": "<U+0011>PÉpée<U+0011>d"
+  },
+  {
+    "id": "S00558",
+    "fr": "<U+0011>PDague<U+0011>d"
+  },
+  {
+    "id": "S00559",
+    "fr": "<U+0011>PÉpée longue<U+0011>d"
+  },
+  {
+    "id": "S00560",
+    "fr": "<U+0011>PKatana<U+0011>d"
+  },
+  {
+    "id": "S00561",
+    "fr": "<U+0011>PLance<U+0011>d"
+  },
+  {
+    "id": "S00562",
+    "fr": "<U+0011>PHache<U+0011>d"
+  },
+  {
+    "id": "S00563",
+    "fr": "<U+0011>PSceptre<U+0011>d"
+  },
+  {
+    "id": "S00564",
+    "fr": "<U+0011>PBâton<U+0011>d"
+  },
+  {
+    "id": "S00565",
+    "fr": "<U+0011>PArme de jet<U+0011>d"
+  },
+  {
+    "id": "S00566",
+    "fr": "<U+0011>PGriffes / Poings<U+0011>d"
+  },
+  {
+    "id": "S00567",
+    "fr": "<U+0011>PInstrument<U+0011>d"
+  },
+  {
+    "id": "S00568",
+    "fr": "<U+0011>PArme de parade<U+0011>d"
+  },
+  {
+    "id": "S00569",
+    "fr": "<U+0011>PBouclier<U+0011>d"
+  },
+  {
+    "id": "S00570",
+    "fr": "<U+0011>PBracelet<U+0011>d"
+  },
+  {
+    "id": "S00571",
+    "fr": "<U+0011>PGantelet<U+0011>d"
+  },
+  {
+    "id": "S00572",
+    "fr": "<U+0011>PChapeau<U+0011>d"
+  },
+  {
+    "id": "S00573",
+    "fr": "<U+0011>PBarrette<U+0011>d"
+  },
+  {
+    "id": "S00574",
+    "fr": "<U+0011>PCasque<U+0011>d"
+  },
+  {
+    "id": "S00575",
+    "fr": "<U+0011>PVêtement<U+0011>d"
+  },
+  {
+    "id": "S00576",
+    "fr": "<U+0011>PRobe<U+0011>d"
+  },
+  {
+    "id": "S00577",
+    "fr": "<U+0011>PArmure légère<U+0011>d"
+  },
+  {
+    "id": "S00578",
+    "fr": "<U+0011>PArmure lourde<U+0011>d"
+  },
+  {
+    "id": "S00579",
+    "fr": "<U+0011>PExclusif<U+0011>d"
+  },
+  {
+    "id": "S00580",
+    "fr": "<U+0011>PSpécial<U+0011>d"
+  },
+  {
+    "id": "S00581",
+    "fr": "<U+0011>PMachine<U+0011>d"
+  },
+  {
+    "id": "S00582",
+    "fr": "<U+0011>PRuban<U+0011>d"
+  },
+  {
+    "id": "S00583",
+    "fr": "Équipable par :"
+  },
+  {
+    "id": "S00584",
+    "fr": "PV"
+  },
+  {
+    "id": "S00585",
+    "fr": "PC"
+  },
+  {
+    "id": "S00586",
+    "fr": "BRV"
+  },
+  {
+    "id": "S00587",
+    "fr": "ATQ"
+  },
+  {
+    "id": "S00588",
+    "fr": "DÉF"
+  },
+  {
+    "id": "S00589",
+    "fr": "CHA"
+  },
+  {
+    "id": "S00590",
+    "fr": "x"
+  },
+  {
+    "id": "S00591",
+    "fr": "Équipement impossible"
+  },
+  {
+    "id": "S00592",
+    "fr": "Maximum de <U+0010>Ɓ<U+FF01><U+0013><U+001B>\néquipables : <U+0013>"
+  },
+  {
+    "id": "S00593",
+    "fr": "Vous n'avez que\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> x <U+0013>"
+  },
+  {
+    "id": "S00594",
+    "fr": "C"
+  },
+  {
+    "id": "S00595",
+    "fr": "Gérer la réserve"
+  },
+  {
+    "id": "S00596",
+    "fr": "Vider la réserve"
+  },
+  {
+    "id": "S00597",
+    "fr": "Choisissez l'ordre de vos Chimérites."
+  },
+  {
+    "id": "S00598",
+    "fr": "Cet ordre vous convient-il ?"
+  },
+  {
+    "id": "S00599",
+    "fr": "Voulez-vous modifier cet ordre ?"
+  }
+]

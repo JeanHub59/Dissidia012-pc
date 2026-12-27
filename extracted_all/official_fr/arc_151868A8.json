@@ -1,0 +1,91 @@
+{
+  "type": "arc",
+  "hash": "151868A8",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "(Wow... Such a dazzling fellow...)",
+          "fr": "(Quel type épatant... !)"
+        },
+        {
+          "id": 1,
+          "en": "Are you by yourself?",
+          "fr": "Tu es tout seul ?"
+        },
+        {
+          "id": 2,
+          "en": "(Why does everybody ask me that?)",
+          "fr": "(Pourquoi tout le monde me pose\ncette question ?)"
+        },
+        {
+          "id": 3,
+          "en": "To obtain the crystal, each one of us\nmust confront his real enemy.",
+          "fr": "Pour obtenir le cristal, chacun d'entre\nnous doit affronter son véritable ennemi."
+        },
+        {
+          "id": 4,
+          "en": "Cosmos told me that.",
+          "fr": "C'est ce que Cosmos m'a dit."
+        },
+        {
+          "id": 5,
+          "en": "Cosmos did?",
+          "fr": "Cosmos t'a dit ça ?"
+        },
+        {
+          "id": 6,
+          "en": "Isn't that why\nyou're by yourself, too?",
+          "fr": "Ce n'est pas pour ça que tu fais\ncavalier seul, toi aussi ?"
+        },
+        {
+          "id": 7,
+          "en": "I just want to get the crystal and get out.",
+          "fr": "Je veux juste obtenir le cristal et\nm'en aller ensuite."
+        },
+        {
+          "id": 8,
+          "en": "The enemy is not one but many.\nThey have joined forces to defeat us.",
+          "fr": "Les ennemis sont nombreux. Ils se\nsont regroupés pour nous affronter."
+        },
+        {
+          "id": 9,
+          "en": "Should you not look for someone\nto guard your back?",
+          "fr": "Tu devrais peut-être chercher\nquelqu'un pour assurer tes arrières."
+        },
+        {
+          "id": 10,
+          "en": "(Don't force your thoughts on me.)",
+          "fr": "(Ne cherche pas à m'influencer."
+        },
+        {
+          "id": 11,
+          "en": "(Just stay out of my way.)",
+          "fr": "Laisse-moi tranquille.)"
+        },
+        {
+          "id": 12,
+          "en": "I have only one goal.\nI won't allow for distractions.",
+          "fr": "Je n'ai qu'un seul but. Les\ndistractions ne m'intéressent pas."
+        },
+        {
+          "id": 13,
+          "en": "(I need that resolve to persevere.)",
+          "fr": "(Je dois être déterminé pour pouvoir\ncontinuer.)"
+        },
+        {
+          "id": 14,
+          "en": "Why do you insist on fighting alone?",
+          "fr": "Pourquoi veux-tu absolument\ncombattre seul ?"
+        },
+        {
+          "id": 15,
+          "en": "Can you carve out your path―\nwithout the help of others?",
+          "fr": "Peux-tu vraiment te frayer un chemin\ntout seul ?"
+        }
+      ]
+    }
+  ]
+}

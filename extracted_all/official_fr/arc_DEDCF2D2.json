@@ -1,0 +1,71 @@
+{
+  "type": "arc",
+  "hash": "DEDCF2D2",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "There is a different air about you.\nYou seem to have made a decision.",
+          "fr": "Tu as l'air différent.\nAs-tu pris une décision ?"
+        },
+        {
+          "id": 1,
+          "en": "Yes. I will return to my friends.",
+          "fr": "Oui. Je vais partir retrouver mes amis."
+        },
+        {
+          "id": 2,
+          "en": "What?",
+          "fr": "Quoi ?"
+        },
+        {
+          "id": 3,
+          "en": "Brother...I do not travel with\ncompanions to cover my own weakness.",
+          "fr": "Frère... Je ne voyage pas avec des amis\npour masquer ma propre faiblesse."
+        },
+        {
+          "id": 4,
+          "en": "Their presence gives me strength.\nThey encourage and support me.",
+          "fr": "Leur présence me rend fort.\nIls m'encouragent et me soutiennent."
+        },
+        {
+          "id": 5,
+          "en": "I travel with them so that I can aid\nthem as they have aided me.",
+          "fr": "Je les accompagne dans leur voyage\npour les aider comme ils m'ont aidé."
+        },
+        {
+          "id": 6,
+          "en": "A certain strength can only be born\nin the presence of my friends.",
+          "fr": "Il est une force qui ne peut naître\nqu'en présence de vrais amis..."
+        },
+        {
+          "id": 7,
+          "en": "That's why! This is what I believe!",
+          "fr": "Voilà ce que je pense ! C'est pourquoi..."
+        },
+        {
+          "id": 8,
+          "en": "It looks as though our\ndifferences are irreconcilable.",
+          "fr": "Il semble que nos différences\nne puissent être conciliées."
+        },
+        {
+          "id": 9,
+          "en": "Brother...",
+          "fr": "Frère..."
+        },
+        {
+          "id": 10,
+          "en": "You are a knight. If there is such\ndetermination behind your thoughts...",
+          "fr": "Tu es un chevalier. Si tes pensées\ncachent autant de détermination..."
+        },
+        {
+          "id": 11,
+          "en": "prove it with your blade, my brother!",
+          "fr": "eh bien, démontre-le par le fer, mon frère !"
+        }
+      ]
+    }
+  ]
+}

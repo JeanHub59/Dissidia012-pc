@@ -1,0 +1,96 @@
+{
+  "type": "arc",
+  "hash": "3E175B70",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "As much as I like wandering around\naimlessly, I gotta go somewhere.",
+          "fr": "J'aime me promener et, d'ailleurs, il faut\nabsolument que j'aille quelque part..."
+        },
+        {
+          "id": 1,
+          "en": "(Oooh, I wonder what's going on over there.)",
+          "fr": "(Mais que se passe-t-il là-bas ?)"
+        },
+        {
+          "id": 2,
+          "en": "No doubt paradise is within our grasp.\nWhat matters is afterwards.",
+          "fr": "Le paradis nous est accessible, certes. Mais\nce qui nous intéresse réside bien au-delà."
+        },
+        {
+          "id": 3,
+          "en": "What say you join forces with me, Sephiroth?",
+          "fr": "Et si tu te joignais à moi, Sephiroth ?"
+        },
+        {
+          "id": 4,
+          "en": "You, too, must be sickened by the\nfeckless destroyers among us.",
+          "fr": "Toi aussi, tu dois être écœuré par ces\ndestructeurs écervelés qui nous entourent."
+        },
+        {
+          "id": 5,
+          "en": "Not interested.",
+          "fr": "Je ne suis pas intéressé."
+        },
+        {
+          "id": 6,
+          "en": "I don't think you quite understand\nthe position you are in.",
+          "fr": "Je crois que tu n'as pas très bien\nsaisi quelle est ta situation."
+        },
+        {
+          "id": 7,
+          "en": "And if I don't?",
+          "fr": "Et alors ?"
+        },
+        {
+          "id": 8,
+          "en": "(Seriously?\nAre they fighting over a girl?)",
+          "fr": "(Je rêve ou ils vont se\ndisputer pour de bon ?)"
+        },
+        {
+          "id": 9,
+          "en": "It seems we have an infestation.",
+          "fr": "Tiens, une présence... indésirable."
+        },
+        {
+          "id": 10,
+          "en": "Hey! Who do you think you're calling a bug!?",
+          "fr": "Eh ! C'est moi la présence indésirable ?!"
+        },
+        {
+          "id": 11,
+          "en": "I'll be back!",
+          "fr": "À plus tard !"
+        },
+        {
+          "id": 12,
+          "en": "Going after him?",
+          "fr": "Vous comptez le poursuivre ?"
+        },
+        {
+          "id": 13,
+          "en": "No. A far more intriguing \"light\" approaches.",
+          "fr": "Non. Voici un être de « lumière »\nbien plus intrigant qui approche."
+        },
+        {
+          "id": 14,
+          "en": "This is perfect.",
+          "fr": "Parfait."
+        },
+        {
+          "id": 15,
+          "en": "I'll tell one of the destroyers where the\ninsect went in exchange for the crystal.",
+          "fr": "Je vais indiquer aux destructeurs vers où\nest parti l'indésirable en échange du cristal."
+        },
+        {
+          "id": 16,
+          "en": "Exdeath would be the most suitable choice.",
+          "fr": "Exdeath me semble un bon choix."
+        }
+      ]
+    }
+  ]
+}

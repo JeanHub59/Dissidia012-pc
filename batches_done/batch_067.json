@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "K00500",
+    "fr": "Annule Critique Soutien +"
+  },
+  {
+    "id": "K00501",
+    "fr": "Persévérance"
+  },
+  {
+    "id": "K00502",
+    "fr": "Renvoi +"
+  },
+  {
+    "id": "K00503",
+    "fr": "EXP en Soutien"
+  },
+  {
+    "id": "K00504",
+    "fr": "Esquive précise"
+  },
+  {
+    "id": "K00505",
+    "fr": "Inversion de rôle"
+  },
+  {
+    "id": "K00506",
+    "fr": "Annule baisse Bravoure"
+  },
+  {
+    "id": "K00507",
+    "fr": "Annule verrou EX"
+  },
+  {
+    "id": "K00508",
+    "fr": "Annule verrou Soutien"
+  },
+  {
+    "id": "K00509",
+    "fr": "Port : Épées"
+  },
+  {
+    "id": "K00510",
+    "fr": "Port : Dagues"
+  },
+  {
+    "id": "K00511",
+    "fr": "Port : Épées lourdes"
+  },
+  {
+    "id": "K00512",
+    "fr": "Port : Katanas"
+  },
+  {
+    "id": "K00513",
+    "fr": "Port : Lances"
+  },
+  {
+    "id": "K00514",
+    "fr": "Port : Haches"
+  },
+  {
+    "id": "K00515",
+    "fr": "Port : Sceptres"
+  },
+  {
+    "id": "K00516",
+    "fr": "Port : Bâtons"
+  },
+  {
+    "id": "K00517",
+    "fr": "Port : Armes de jet"
+  },
+  {
+    "id": "K00518",
+    "fr": "Port : Armes de pugilat"
+  },
+  {
+    "id": "K00519",
+    "fr": "Port : Instruments"
+  },
+  {
+    "id": "K00520",
+    "fr": "Port : Armes de parade"
+  },
+  {
+    "id": "K00521",
+    "fr": "Port : Boucliers"
+  },
+  {
+    "id": "K00522",
+    "fr": "Port : Bracelets"
+  },
+  {
+    "id": "K00523",
+    "fr": "Port : Gantelets"
+  },
+  {
+    "id": "K00524",
+    "fr": "Port : Chapeaux"
+  },
+  {
+    "id": "K00525",
+    "fr": "Port : Épingles"
+  },
+  {
+    "id": "K00526",
+    "fr": "Port : Heaumes"
+  },
+  {
+    "id": "K00527",
+    "fr": "Port : Habits"
+  },
+  {
+    "id": "K00528",
+    "fr": "Port : Robes"
+  },
+  {
+    "id": "K00529",
+    "fr": "Port : Armures légères"
+  },
+  {
+    "id": "K00530",
+    "fr": "Port : Armures lourdes"
+  },
+  {
+    "id": "K00531",
+    "fr": "Maîtrise : Épées"
+  },
+  {
+    "id": "K00532",
+    "fr": "Maîtrise : Dagues"
+  },
+  {
+    "id": "K00533",
+    "fr": "Maîtrise : Épées lourdes"
+  },
+  {
+    "id": "K00534",
+    "fr": "Maîtrise : Katanas"
+  },
+  {
+    "id": "K00535",
+    "fr": "Maîtrise : Lances"
+  },
+  {
+    "id": "K00536",
+    "fr": "Maîtrise : Haches"
+  },
+  {
+    "id": "K00537",
+    "fr": "Maîtrise : Sceptres"
+  },
+  {
+    "id": "K00538",
+    "fr": "Maîtrise : Bâtons"
+  },
+  {
+    "id": "K00539",
+    "fr": "Maîtrise : Armes de jet"
+  },
+  {
+    "id": "K00540",
+    "fr": "Maîtrise : Armes de pugilat"
+  },
+  {
+    "id": "K00541",
+    "fr": "Maîtrise : Instruments"
+  },
+  {
+    "id": "K00542",
+    "fr": "Maîtrise : Armes de parade"
+  },
+  {
+    "id": "K00543",
+    "fr": "Maîtrise : Boucliers"
+  },
+  {
+    "id": "K00544",
+    "fr": "Maîtrise : Bracelets"
+  },
+  {
+    "id": "K00545",
+    "fr": "Maîtrise : Gantelets"
+  },
+  {
+    "id": "K00546",
+    "fr": "Maîtrise : Chapeaux"
+  },
+  {
+    "id": "K00547",
+    "fr": "Maîtrise : Épingles"
+  },
+  {
+    "id": "K00548",
+    "fr": "Maîtrise : Heaumes"
+  },
+  {
+    "id": "K00549",
+    "fr": "Maîtrise : Habits"
+  },
+  {
+    "id": "K00550",
+    "fr": "Maîtrise : Robes"
+  },
+  {
+    "id": "K00551",
+    "fr": "Maîtrise : Armures légères"
+  },
+  {
+    "id": "K00552",
+    "fr": "Maîtrise : Armures lourdes"
+  },
+  {
+    "id": "K00553",
+    "fr": "Port : Machines"
+  },
+  {
+    "id": "K00554",
+    "fr": "Tenue de danseuse"
+  },
+  {
+    "id": "K00555",
+    "fr": "Machinerie"
+  },
+  {
+    "id": "K00556",
+    "fr": "Maître danseur"
+  },
+  {
+    "id": "K00557",
+    "fr": "Tenue de peltaste"
+  },
+  {
+    "id": "K00558",
+    "fr": "Tenue d'hoplite"
+  },
+  {
+    "id": "K00559",
+    "fr": "Tenue de mage"
+  },
+  {
+    "id": "K00560",
+    "fr": "Tenue de rôdeur"
+  },
+  {
+    "id": "K00561",
+    "fr": "Tenue de chevalier"
+  },
+  {
+    "id": "K00562",
+    "fr": "Tenue de voleur"
+  },
+  {
+    "id": "K00563",
+    "fr": "Tenue de fantassin"
+  },
+  {
+    "id": "K00564",
+    "fr": "Tenue de barde"
+  },
+  {
+    "id": "K00565",
+    "fr": "Tenue de cavalier"
+  },
+  {
+    "id": "K00566",
+    "fr": "Tenue d'évocateur"
+  },
+  {
+    "id": "K00567",
+    "fr": "Maître épéiste"
+  },
+  {
+    "id": "K00568",
+    "fr": "Maître combattant"
+  },
+  {
+    "id": "K00569",
+    "fr": "Maître sorcier"
+  },
+  {
+    "id": "K00570",
+    "fr": "Maître tireur"
+  },
+  {
+    "id": "K00571",
+    "fr": "Maître défenseur"
+  },
+  {
+    "id": "K00572",
+    "fr": "Maître attaquant"
+  },
+  {
+    "id": "K00573",
+    "fr": "Maître protecteur"
+  },
+  {
+    "id": "K00574",
+    "fr": "Maître styliste"
+  },
+  {
+    "id": "K00575",
+    "fr": "Maître garde"
+  },
+  {
+    "id": "K00576",
+    "fr": "Maître mage"
+  },
+  {
+    "id": "K00577",
+    "fr": "Contre-attaque"
+  },
+  {
+    "id": "K00578",
+    "fr": "Auto-Bouclier"
+  },
+  {
+    "id": "K00579",
+    "fr": "Alerte"
+  },
+  {
+    "id": "K00580",
+    "fr": "Vitesse déplac. +"
+  },
+  {
+    "id": "K00581",
+    "fr": "Soin"
+  },
+  {
+    "id": "K00582",
+    "fr": "Sceau maléfique"
+  },
+  {
+    "id": "K00583",
+    "fr": "Égide planétaire"
+  },
+  {
+    "id": "K00584",
+    "fr": "Miracle"
+  },
+  {
+    "id": "K00585",
+    "fr": "Frappe spirale"
+  },
+  {
+    "id": "K00586",
+    "fr": "Explosion de lance"
+  },
+  {
+    "id": "K00587",
+    "fr": "Cyclone <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00588",
+    "fr": "Déluge de lances"
+  },
+  {
+    "id": "K00589",
+    "fr": "Tir céleste"
+  },
+  {
+    "id": "K00590",
+    "fr": "Plongeon dévastateur"
+  },
+  {
+    "id": "K00591",
+    "fr": "Cyclone <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00592",
+    "fr": "Saut"
+  },
+  {
+    "id": "K00593",
+    "fr": "Croc du dragon <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00594",
+    "fr": "Croc du dragon <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00595",
+    "fr": "Gungnir"
+  },
+  {
+    "id": "K00596",
+    "fr": "Assaut ascendant"
+  },
+  {
+    "id": "K00597",
+    "fr": "Délire céleste"
+  },
+  {
+    "id": "K00598",
+    "fr": "Double estoc"
+  },
+  {
+    "id": "K00599",
+    "fr": "Taillade en croix"
+  },
+  {
+    "id": "K00600",
+    "fr": "Taillade tourbillon <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00601",
+    "fr": "Lame de vent"
+  },
+  {
+    "id": "K00602",
+    "fr": "Double fléau"
+  },
+  {
+    "id": "K00603",
+    "fr": "Tsubamegaeshi"
+  },
+  {
+    "id": "K00604",
+    "fr": "Taillade tourbillon <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00605",
+    "fr": "Électrocution"
+  },
+  {
+    "id": "K00606",
+    "fr": "Griffe mortelle"
+  },
+  {
+    "id": "K00607",
+    "fr": "Poing fusée"
+  },
+  {
+    "id": "K00608",
+    "fr": "Ouragan"
+  },
+  {
+    "id": "K00609",
+    "fr": "Danse du sabre"
+  },
+  {
+    "id": "K00610",
+    "fr": "Missile"
+  },
+  {
+    "id": "K00611",
+    "fr": "Coup de pied aquatique"
+  },
+  {
+    "id": "K00612",
+    "fr": "Enchaînement"
+  },
+  {
+    "id": "K00613",
+    "fr": "Coup de coude"
+  },
+  {
+    "id": "K00614",
+    "fr": "Coup du dauphin"
+  },
+  {
+    "id": "K00615",
+    "fr": "Plongeon du faucon"
+  },
+  {
+    "id": "K00616",
+    "fr": "Salto arrière"
+  },
+  {
+    "id": "K00617",
+    "fr": "Glace <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00618",
+    "fr": "Glace <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00619",
+    "fr": "Glacier"
+  },
+  {
+    "id": "K00620",
+    "fr": "Glace X"
+  },
+  {
+    "id": "K00621",
+    "fr": "Salto"
+  },
+  {
+    "id": "K00622",
+    "fr": "Météorite"
+  },
+  {
+    "id": "K00623",
+    "fr": "Frappe météore"
+  },
+  {
+    "id": "K00624",
+    "fr": "Flamme roulante <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00625",
+    "fr": "Flèche ardente"
+  },
+  {
+    "id": "K00626",
+    "fr": "Broyeur météore"
+  },
+  {
+    "id": "K00627",
+    "fr": "Flamme roulante <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00628",
+    "fr": "Mitrailleuse"
+  },
+  {
+    "id": "K00629",
+    "fr": "Tir à ricochet"
+  },
+  {
+    "id": "K00630",
+    "fr": "Bombe grenade"
+  },
+  {
+    "id": "K00631",
+    "fr": "Fusil à pompe"
+  },
+  {
+    "id": "K00632",
+    "fr": "Bazooka à tête chercheuse"
+  },
+  {
+    "id": "K00633",
+    "fr": "Bombe collante"
+  },
+  {
+    "id": "K00634",
+    "fr": "Martèlement <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00635",
+    "fr": "Martèlement <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00636",
+    "fr": "Salve de missiles <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00637",
+    "fr": "Salve de missiles <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00638",
+    "fr": "Bouclier électrique <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00639",
+    "fr": "Bouclier électrique <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00640",
+    "fr": "Buster Ragnarok"
+  },
+  {
+    "id": "K00641",
+    "fr": "Laser satellite"
+  },
+  {
+    "id": "K00642",
+    "fr": "Lame Ragnarok"
+  },
+  {
+    "id": "K00643",
+    "fr": "Laser divisé"
+  },
+  {
+    "id": "K00644",
+    "fr": "Étincelle aérienne"
+  },
+  {
+    "id": "K00645",
+    "fr": "Explosion d'énergie"
+  },
+  {
+    "id": "K00646",
+    "fr": "Ailes soniques"
+  },
+  {
+    "id": "K00647",
+    "fr": "Frappe céleste"
+  },
+  {
+    "id": "K00648",
+    "fr": "Impulsion"
+  },
+  {
+    "id": "K00649",
+    "fr": "Flammes infernales"
+  },
+  {
+    "id": "K00650",
+    "fr": "Rayon énergétique"
+  },
+  {
+    "id": "K00651",
+    "fr": "Marteau de Thor"
+  },
+  {
+    "id": "K00652",
+    "fr": "Poussière de diamant"
+  },
+  {
+    "id": "K00653",
+    "fr": "Méga Atomnium"
+  },
+  {
+    "id": "K00654",
+    "fr": "Enchaînement <U+0011>P(Un)<U+0011>d"
+  },
+  {
+    "id": "K00655",
+    "fr": "Poing hurlant <U+0011>P(Un)<U+0011>d"
+  },
+  {
+    "id": "K00656",
+    "fr": "Coup du dragon <U+0011>P(Un)<U+0011>d"
+  },
+  {
+    "id": "K00657",
+    "fr": "Charge d'épaule <U+0011>P(Un)<U+0011>d"
+  },
+  {
+    "id": "K00658",
+    "fr": "Revers <U+0011>P(Un)<U+0011>d"
+  },
+  {
+    "id": "K00659",
+    "fr": "Attaque tournoyante <U+0011>P(Un)<U+0011>d"
+  },
+  {
+    "id": "K00660",
+    "fr": "Poings enragés <U+0011>P(Un)<U+0011>d"
+  },
+  {
+    "id": "K00661",
+    "fr": "Coup d'un pouce <U+0011>P(Un)<U+0011>d"
+  },
+  {
+    "id": "K00662",
+    "fr": "Enchaînement <U+0011>P(Deux)<U+0011>d"
+  },
+  {
+    "id": "K00663",
+    "fr": "Poings hurlants <U+0011>P(Deux)<U+0011>d"
+  },
+  {
+    "id": "K00664",
+    "fr": "Coup du dragon <U+0011>P(Deux)<U+0011>d"
+  },
+  {
+    "id": "K00665",
+    "fr": "Charge d'épaule <U+0011>P(Deux)<U+0011>d"
+  },
+  {
+    "id": "K00666",
+    "fr": "Revers <U+0011>P(Deux)<U+0011>d"
+  },
+  {
+    "id": "K00667",
+    "fr": "Attaque tournoyante <U+0011>P(Deux)<U+0011>d"
+  },
+  {
+    "id": "K00668",
+    "fr": "Poings enragés <U+0011>P(Deux)<U+0011>d"
+  },
+  {
+    "id": "K00669",
+    "fr": "Coup d'un pouce <U+0011>P(Deux)<U+0011>d"
+  },
+  {
+    "id": "K00670",
+    "fr": "Bannissement"
+  },
+  {
+    "id": "K00671",
+    "fr": "Poings d'Asura"
+  },
+  {
+    "id": "K00672",
+    "fr": "Coup de pied annulateur"
+  },
+  {
+    "id": "K00673",
+    "fr": "Uppercut boréal"
+  },
+  {
+    "id": "K00674",
+    "fr": "Bannissement X"
+  },
+  {
+    "id": "K00675",
+    "fr": "Épée et bouclier <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00676",
+    "fr": "Hache et bouclier <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00677",
+    "fr": "Épée lourde <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00678",
+    "fr": "Katana <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00679",
+    "fr": "Lance <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00680",
+    "fr": "Bâton <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00681",
+    "fr": "Arbalète <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00682",
+    "fr": "Fusil <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00683",
+    "fr": "Épée et bouclier <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00684",
+    "fr": "Hache et bouclier <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00685",
+    "fr": "Épée lourde <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00686",
+    "fr": "Katana <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00687",
+    "fr": "Lance <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00688",
+    "fr": "Bâton <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00689",
+    "fr": "Arbalète <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00690",
+    "fr": "Fusil <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00691",
+    "fr": "Cataclysme"
+  },
+  {
+    "id": "K00692",
+    "fr": "Torrent"
+  },
+  {
+    "id": "K00693",
+    "fr": "Inferno"
+  },
+  {
+    "id": "K00694",
+    "fr": "Bourrasque"
+  },
+  {
+    "id": "K00695",
+    "fr": "Projection"
+  },
+  {
+    "id": "K00696",
+    "fr": "Blitz"
+  },
+  {
+    "id": "K00697",
+    "fr": "Ruine X"
+  },
+  {
+    "id": "K00698",
+    "fr": "Châtiment"
+  },
+  {
+    "id": "K00699",
+    "fr": "Assaut ardent"
+  },
+  {
+    "id": "K00700",
+    "fr": "Foudre X"
+  },
+  {
+    "id": "K00701",
+    "fr": "Feu "
+  },
+  {
+    "id": "K00702",
+    "fr": "Vent +"
+  },
+  {
+    "id": "K00703",
+    "fr": "Foudre"
+  },
+  {
+    "id": "K00704",
+    "fr": "Eau +"
+  },
+  {
+    "id": "K00705",
+    "fr": "Légion <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00706",
+    "fr": "Légion <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00707",
+    "fr": "Soin <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00708",
+    "fr": "Soin <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00709",
+    "fr": "Soin + <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00710",
+    "fr": "Soin + <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00711",
+    "fr": "Parade d'acier"
+  },
+  {
+    "id": "K00712",
+    "fr": "Frappe éclair"
+  },
+  {
+    "id": "K00713",
+    "fr": "Rafale rasante"
+  },
+  {
+    "id": "K00714",
+    "fr": "Coup écrasant"
+  },
+  {
+    "id": "K00715",
+    "fr": "Chute de foudre"
+  },
+  {
+    "id": "K00716",
+    "fr": "Grondement"
+  },
+  {
+    "id": "K00717",
+    "fr": "Férocité"
+  },
+  {
+    "id": "K00718",
+    "fr": "Déferlement"
+  },
+  {
+    "id": "K00719",
+    "fr": "Éruption"
+  },
+  {
+    "id": "K00720",
+    "fr": "Destruction"
+  },
+  {
+    "id": "K00721",
+    "fr": "Force brute"
+  },
+  {
+    "id": "K00722",
+    "fr": "Éclat"
+  },
+  {
+    "id": "K00723",
+    "fr": "Raid"
+  },
+  {
+    "id": "K00724",
+    "fr": "Deus Iratus"
+  },
+  {
+    "id": "K00725",
+    "fr": "Quo Vadis"
+  },
+  {
+    "id": "K00726",
+    "fr": "Via Dolorosa"
+  },
+  {
+    "id": "K00727",
+    "fr": "Ventus Ire"
+  },
+  {
+    "id": "K00728",
+    "fr": "Flagro Maximus"
+  },
+  {
+    "id": "K00729",
+    "fr": "Lux Magnus"
+  },
+  {
+    "id": "K00730",
+    "fr": "Ascension"
+  },
+  {
+    "id": "K00731",
+    "fr": "Estocade"
+  },
+  {
+    "id": "K00732",
+    "fr": "wol02"
+  },
+  {
+    "id": "K00733",
+    "fr": "Croc rouge"
+  },
+  {
+    "id": "K00734",
+    "fr": "Croc bleu"
+  },
+  {
+    "id": "K00735",
+    "fr": "Croc blanc"
+  },
+  {
+    "id": "K00736",
+    "fr": "Croisement"
+  },
+  {
+    "id": "K00737",
+    "fr": "Bouclier ascendant"
+  },
+  {
+    "id": "K00738",
+    "fr": "Coup de bouclier"
+  },
+  {
+    "id": "K00739",
+    "fr": "Éclat diurne <U+0011>P(sol)<U+0011>d"
+  },
+  {
+    "id": "K00740",
+    "fr": "Éclat diurne <U+0011>P(airs)<U+0011>d"
+  },
+  {
+    "id": "K00741",
+    "fr": "wol11"
+  },
+  {
+    "id": "K00742",
+    "fr": "wol12"
+  },
+  {
+    "id": "K00743",
+    "fr": "wol13"
+  },
+  {
+    "id": "K00744",
+    "fr": "wol14"
+  },
+  {
+    "id": "K00745",
+    "fr": "wol15"
+  },
+  {
+    "id": "K00746",
+    "fr": "wol16"
+  },
+  {
+    "id": "K00747",
+    "fr": "wol17"
+  },
+  {
+    "id": "K00748",
+    "fr": "wol18"
+  },
+  {
+    "id": "K00749",
+    "fr": "wol19"
+  }
+]

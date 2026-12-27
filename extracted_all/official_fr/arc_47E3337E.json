@@ -1,0 +1,76 @@
+{
+  "type": "arc",
+  "hash": "47E3337E",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "\"I implore you. Obtain the light",
+          "fr": "« Obtenez la lumière..."
+        },
+        {
+          "id": 1,
+          "en": "that even in a broken world could never fade―",
+          "fr": "qui même dans un monde détruit,\nne déclinerait pas :"
+        },
+        {
+          "id": 2,
+          "en": "the light of the crystals.\"",
+          "fr": "la lumière des cristaux. »"
+        },
+        {
+          "id": 3,
+          "en": "Cosmos...",
+          "fr": "Cosmos..."
+        },
+        {
+          "id": 4,
+          "en": "We have heard your wish, and we shall fulfill it.",
+          "fr": "Votre prière a été entendue\net nous allons l'exaucer."
+        },
+        {
+          "id": 5,
+          "en": "With crystals in our hands,\nwe shall bring hope to the world―",
+          "fr": "Grâce aux cristaux, nous allons\nredonner de l'espoir !"
+        },
+        {
+          "id": 6,
+          "en": "And where do you think you're going?",
+          "fr": "Et où comptes-tu aller comme ça ?"
+        },
+        {
+          "id": 7,
+          "en": "Garland!",
+          "fr": "Garland !"
+        },
+        {
+          "id": 8,
+          "en": "Do you dare run from a battle?",
+          "fr": "Aurais-tu la lâcheté de fuir ?"
+        },
+        {
+          "id": 9,
+          "en": "I do not intend to run from anything.",
+          "fr": "Je n'ai pas l'intention de fuir."
+        },
+        {
+          "id": 10,
+          "en": "Then let us start.",
+          "fr": "Alors, commençons."
+        },
+        {
+          "id": 11,
+          "en": "Destiny is at hand.",
+          "fr": "Le destin est à portée de main."
+        },
+        {
+          "id": 12,
+          "en": "We might as well enjoy it!",
+          "fr": "Il se peut que cela nous plaise !"
+        }
+      ]
+    }
+  ]
+}

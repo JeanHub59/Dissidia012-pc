@@ -1,0 +1,402 @@
+[
+  {
+    "id": "U0641",
+    "en": "<TAG:1000410101ff>EXP<TAG:1b00>+100%",
+    "fr": "<TAG:1000410101ff>EXP<TAG:1b00>+100%"
+  },
+  {
+    "id": "U0642",
+    "en": "<TAG:1000410101ff>Magic Damage<TAG:1b00>-100%",
+    "fr": "<TAG:1000410101ff>Dégâts magiques<TAG:1b00>-100%"
+  },
+  {
+    "id": "U0643",
+    "en": "<TAG:1000410101ff>BRV Boost on Stage\nDestruction<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure destruction\ndu décor<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0644",
+    "en": "<TAG:1e000122><TAG:1000410101ff>Seal of Lufenia<TAG:1b00> (1/3)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Sceau de Lufénia<TAG:1b00> (1/3)"
+  },
+  {
+    "id": "U0645",
+    "en": "<TAG:1e000122><TAG:1000410101ff>Judgment of Lufenia<TAG:1b00> (1/3)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Jugement de Lufénia<TAG:1b00> (1/3)"
+  },
+  {
+    "id": "U0646",
+    "en": "<TAG:1e000122><TAG:1000410101ff>King of Tragedy<TAG:1b00> (1/4)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Roi de la tragédie<TAG:1b00> (1/4)"
+  },
+  {
+    "id": "U0647",
+    "en": "<TAG:1e000122><TAG:1000410101ff>Ancient Weapon<TAG:1b00> (1/4)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Arme antique<TAG:1b00> (1/4)"
+  },
+  {
+    "id": "U0648",
+    "en": "<TAG:1e000122><TAG:1000410101ff>Final Strike<TAG:1b00> (1/4)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Frappe finale<TAG:1b00> (1/4)"
+  },
+  {
+    "id": "U0649",
+    "en": "<TAG:1e000122><TAG:1000410101ff>Succubus's Soul<TAG:1b00> (1/4)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Âme de succube<TAG:1b00> (1/4)"
+  },
+  {
+    "id": "U0650",
+    "en": "<TAG:1e000122><TAG:1000410101ff>Super Rocket<TAG:1b00> (1/4)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Super fusée<TAG:1b00> (1/4)"
+  },
+  {
+    "id": "U0651",
+    "en": "<TAG:1000410101ff>EX Intake Range<TAG:1b00>+30m",
+    "fr": "<TAG:1000410101ff>Portée d'attraction EX<TAG:1b00>+30m"
+  },
+  {
+    "id": "U0652",
+    "en": "<TAG:1000410101ff>Wall Rush BRV Damage<TAG:1b00>+20%\n<TAG:1000410101ff>Wall Rush HP Damage<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Dégâts Bravoure projection<TAG:1b00>+20%\n<TAG:1000410101ff>Dégâts PV projection<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0653",
+    "en": "<TAG:1000410101ff>BRV Recovery<TAG:1b00>+200%",
+    "fr": "<TAG:1000410101ff>Récupération Bravoure<TAG:1b00>+200%"
+  },
+  {
+    "id": "U0654",
+    "en": "<TAG:1000410101ff>BRV up on evasion/block/\nQuickmove/stage destruction\u001b",
+    "fr": "<TAG:1000410101ff>BRV + sur esquive/garde/\npas rapide/destruction du décor\u001b"
+  },
+  {
+    "id": "U0655",
+    "en": "<TAG:1000410101ff>Initial EX Force<TAG:1b00>+100%\n<TAG:1000410101ff>EX Mode Duration<TAG:1b00>-50%",
+    "fr": "<TAG:1000410101ff>Force EX initiale<TAG:1b00>+100%\n<TAG:1000410101ff>Durée Mode EX<TAG:1b00>-50%"
+  },
+  {
+    "id": "U0656",
+    "en": "<TAG:1000410101ff>EX Mode Duration<TAG:1b00>+30%",
+    "fr": "<TAG:1000410101ff>Durée Mode EX<TAG:1b00>+30%"
+  },
+  {
+    "id": "U0657",
+    "en": "<TAG:1000410101ff>Gil<TAG:1b00>+50%",
+    "fr": "<TAG:1000410101ff>Gils<TAG:1b00>+50%"
+  },
+  {
+    "id": "U0658",
+    "en": "<TAG:1000410101ff>AP<TAG:1b00>+100%",
+    "fr": "<TAG:1000410101ff>PA<TAG:1b00>+100%"
+  },
+  {
+    "id": "U0659",
+    "en": "<TAG:1000410101ff>EX Force Absorption<TAG:1b00>+20%\n<TAG:1000410101ff>EX Core Absorption<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Absorption Force EX<TAG:1b00>+20%\n<TAG:1000410101ff>Absorption EX Core<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0660",
+    "en": "<TAG:1000410101ff>BRV Boost on Dodge<TAG:1b00>+8%\nSlight <TAG:1000410101ff>Midair Evasion Boost<TAG:1b00> effect",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure esquive<TAG:1b00>+8%\nLéger effet <TAG:1000410101ff>Esquive aérienne +<TAG:1b00>"
+  },
+  {
+    "id": "U0661",
+    "en": "<TAG:1e000122><TAG:1000810101ff>Overwork<TAG:1b00>\n<TAG:1000810101ff>What awaits the avaricious\u001b",
+    "fr": "<TAG:1e000122><TAG:1000810101ff>Surmenage<TAG:1b00>\n<TAG:1000810101ff>Ce qui attend les cupides\u001b"
+  },
+  {
+    "id": "U0662",
+    "en": "<TAG:1e000122><TAG:1000810101ff>Overheat<TAG:1b00>\n<TAG:1000810101ff>What awaits the avaricious\u001b",
+    "fr": "<TAG:1e000122><TAG:1000810101ff>Surchauffe<TAG:1b00>\n<TAG:1000810101ff>Ce qui attend les cupides\u001b"
+  },
+  {
+    "id": "U0663",
+    "en": "<TAG:1e000122><TAG:1000810101ff>Walls of Jericho<TAG:1b00>\n<TAG:1000810101ff>What awaits the avaricious\u001b",
+    "fr": "<TAG:1e000122><TAG:1000810101ff>Murailles de Jéricho<TAG:1b00>\n<TAG:1000810101ff>Ce qui attend les cupides\u001b"
+  },
+  {
+    "id": "U0664",
+    "en": "<TAG:1e000122><TAG:1000810101ff>Destruction's Seal<TAG:1b00>\n<TAG:1000810101ff>What awaits the avaricious\u001b",
+    "fr": "<TAG:1e000122><TAG:1000810101ff>Sceau de destruction<TAG:1b00>\n<TAG:1000810101ff>Ce qui attend les cupides\u001b"
+  },
+  {
+    "id": "U0665",
+    "en": "<TAG:1e000122><TAG:1000810101ff>Enfeebler<TAG:1b00>\n<TAG:1000810101ff>What awaits the avaricious\u001b",
+    "fr": "<TAG:1e000122><TAG:1000810101ff>Affaiblissement<TAG:1b00>\n<TAG:1000810101ff>Ce qui attend les cupides\u001b"
+  },
+  {
+    "id": "U0666",
+    "en": "<TAG:1e000122><TAG:1000810101ff>Heartsap<TAG:1b00>\n<TAG:1000810101ff>What awaits the avaricious\u001b",
+    "fr": "<TAG:1e000122><TAG:1000810101ff>Sape-cœur<TAG:1b00>\n<TAG:1000810101ff>Ce qui attend les cupides\u001b"
+  },
+  {
+    "id": "U0667",
+    "en": "<TAG:1e000122><TAG:1000810101ff>EX Dearth<TAG:1b00>\n<TAG:1000810101ff>What awaits the avaricious\u001b",
+    "fr": "<TAG:1e000122><TAG:1000810101ff>Pénurie EX<TAG:1b00>\n<TAG:1000810101ff>Ce qui attend les cupides\u001b"
+  },
+  {
+    "id": "U0668",
+    "en": "<TAG:1e000122><TAG:1000810101ff>EX Bane<TAG:1b00>\n<TAG:1000810101ff>What awaits the avaricious\u001b",
+    "fr": "<TAG:1e000122><TAG:1000810101ff>Fléau EX<TAG:1b00>\n<TAG:1000810101ff>Ce qui attend les cupides\u001b"
+  },
+  {
+    "id": "U0669",
+    "en": "<TAG:1e000122><TAG:1000810101ff>Earthfall<TAG:1b00>\n<TAG:1000810101ff>What awaits the avaricious\u001b",
+    "fr": "<TAG:1e000122><TAG:1000810101ff>Chute terrestre<TAG:1b00>\n<TAG:1000810101ff>Ce qui attend les cupides\u001b"
+  },
+  {
+    "id": "U0670",
+    "en": "<TAG:1000410101ff>Chase BRV Damage<TAG:1b00>-28%",
+    "fr": "<TAG:1000410101ff>Dégâts Bravoure poursuite<TAG:1b00>-28%"
+  },
+  {
+    "id": "U0671",
+    "en": "<TAG:1000410101ff>EX Core Absorption<TAG:1b00>-60%",
+    "fr": "<TAG:1000410101ff>Absorption EX Core<TAG:1b00>-60%"
+  },
+  {
+    "id": "U0672",
+    "en": "<TAG:1000410101ff>BRV Boost on Block<TAG:1b00>-16%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure garde<TAG:1b00>-16%"
+  },
+  {
+    "id": "U0673",
+    "en": "<TAG:1000410101ff>Wall Rush HP Defense<TAG:1b00>-60%",
+    "fr": "<TAG:1000410101ff>Défense PV projection<TAG:1b00>-60%"
+  },
+  {
+    "id": "U0674",
+    "en": "<TAG:1000410101ff>Regen<TAG:1b00>-60%",
+    "fr": "<TAG:1000410101ff>Récup<TAG:1b00>-60%"
+  },
+  {
+    "id": "U0675",
+    "en": "<TAG:1000410101ff>Magic Counter Strength<TAG:1b00>-160%",
+    "fr": "<TAG:1000410101ff>Puissance contre-magie<TAG:1b00>-160%"
+  },
+  {
+    "id": "U0676",
+    "en": "<TAG:1000410101ff>BRV Boost on Dodge<TAG:1b00>-8%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure esquive<TAG:1b00>-8%"
+  },
+  {
+    "id": "U0677",
+    "en": "<TAG:1000410101ff>BRV Recovery<TAG:1b00>-300%",
+    "fr": "<TAG:1000410101ff>Récupération Bravoure<TAG:1b00>-300%"
+  },
+  {
+    "id": "U0678",
+    "en": "<TAG:1000410101ff>Chase BRV Defense<TAG:1b00>-28%",
+    "fr": "<TAG:1000410101ff>Défense Bravoure poursuite<TAG:1b00>-28%"
+  },
+  {
+    "id": "U0679",
+    "en": "<TAG:1000410101ff>Stage Defense<TAG:1b00>-240%",
+    "fr": "<TAG:1000410101ff>Défense décor<TAG:1b00>-240%"
+  },
+  {
+    "id": "U0680",
+    "en": "<TAG:1000410101ff>Magic Defense<TAG:1b00>-28%",
+    "fr": "<TAG:1000410101ff>Défense magique<TAG:1b00>-28%"
+  },
+  {
+    "id": "U0681",
+    "en": "<TAG:1000410101ff>Wall Rush BRV Defense<TAG:1b00>-160%",
+    "fr": "<TAG:1000410101ff>Défense Bravoure projection<TAG:1b00>-160%"
+  },
+  {
+    "id": "U0682",
+    "en": "<TAG:1000410101ff>Physical Defense<TAG:1b00>-28%",
+    "fr": "<TAG:1000410101ff>Défense physique<TAG:1b00>-28%"
+  },
+  {
+    "id": "U0683",
+    "en": "<TAG:1000410101ff>Jump strength\n/Jump times\nSpeed/Midair Evasion Boost\u001b",
+    "fr": "<TAG:1000410101ff>Hauteur de saut\n/Nombre de sauts\nVitesse/Esquive aérienne +\u001b"
+  },
+  {
+    "id": "U0684",
+    "en": "<TAG:1000410101ff>EX Intake Range<TAG:1b00>+15m",
+    "fr": "<TAG:1000410101ff>Portée d'attraction EX<TAG:1b00>+15m"
+  },
+  {
+    "id": "U0685",
+    "en": "<TAG:1000410101ff>EX Force Absorption<TAG:1b00>+200%",
+    "fr": "<TAG:1000410101ff>Absorption Force EX<TAG:1b00>+200%"
+  },
+  {
+    "id": "U0686",
+    "en": "<TAG:1000410101ff>Regen<TAG:1b00>+100%",
+    "fr": "<TAG:1000410101ff>Récup<TAG:1b00>+100%"
+  },
+  {
+    "id": "U0687",
+    "en": "<TAG:1000410101ff>EX Core & EX Force to BRV<TAG:1b00>\n<TAG:1000410101ff>EX Force Absorption<TAG:1b00>+30%",
+    "fr": "<TAG:1000410101ff>EX Core et Force EX en BRV<TAG:1b00>\n<TAG:1000410101ff>Absorption Force EX<TAG:1b00>+30%"
+  },
+  {
+    "id": "U0688",
+    "en": "<TAG:1000410101ff>Magic Counter Strength<TAG:1b00>+100%\n<TAG:1000410101ff>BRV Boost on Block<TAG:1b00>+30%",
+    "fr": "<TAG:1000410101ff>Puissance contre-magie<TAG:1b00>+100%\n<TAG:1000410101ff>Bonus Bravoure garde<TAG:1b00>+30%"
+  },
+  {
+    "id": "U0689",
+    "en": "<TAG:1000410101ff>Physical Defense<TAG:1b00>+10%\n<TAG:1000410101ff>Magic Defense<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Défense physique<TAG:1b00>+10%\n<TAG:1000410101ff>Défense magique<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0690",
+    "en": "<TAG:1000410101ff>HP<TAG:1b00>+750\n<TAG:1000410101ff>BRV<TAG:1b00>+100",
+    "fr": "<TAG:1000410101ff>PV<TAG:1b00>+750\n<TAG:1000410101ff>BRV<TAG:1b00>+100"
+  },
+  {
+    "id": "U0691",
+    "en": "<TAG:1000410101ff>LUK<TAG:1b00>+3/<TAG:1000410101ff>Regen<TAG:1b00>+20%/<TAG:1000410101ff>HP to BRV<TAG:1b00>\n<TAG:1000410101ff>EX Core Appearance Boost\u001b",
+    "fr": "<TAG:1000410101ff>CHA<TAG:1b00>+3/<TAG:1000410101ff>Récup<TAG:1b00>+20%/<TAG:1000410101ff>PV en BRV<TAG:1b00>\n<TAG:1000410101ff>Apparition EX Core +\u001b"
+  },
+  {
+    "id": "U0692",
+    "en": "<TAG:1000410101ff>EX Gauge Depletion<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Baisse jauge EX<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0693",
+    "en": "<TAG:1000410101ff>Battlegen Rate<TAG:1b00>+50%\n<TAG:1000410101ff>Drop Rate<TAG:1b00>+50%",
+    "fr": "<TAG:1000410101ff>Taux de matériaux<TAG:1b00>+50%\n<TAG:1000410101ff>Taux de butin<TAG:1b00>+50%"
+  },
+  {
+    "id": "U0694",
+    "en": "<TAG:1000410101ff>EX Revenge Duration<TAG:1b00>+40%\n<TAG:1000410101ff>EX Revenge Damage<TAG:1b00>+50%",
+    "fr": "<TAG:1000410101ff>Durée Vengeance EX<TAG:1b00>+40%\n<TAG:1000410101ff>Dégâts Vengeance EX<TAG:1b00>+50%"
+  },
+  {
+    "id": "U0695",
+    "en": "<TAG:1000410101ff>Damage<TAG:1b00>+40%\n<TAG:1000410101ff>Defense<TAG:1b00>-50%",
+    "fr": "<TAG:1000410101ff>Dégâts<TAG:1b00>+40%\n<TAG:1000410101ff>Défense<TAG:1b00>-50%"
+  },
+  {
+    "id": "U0696",
+    "en": "<TAG:1000410101ff>EX Absorption & Range Boost<TAG:1b00>\n<TAG:1000410101ff>AST Charge & Duration Boost\u001b",
+    "fr": "<TAG:1000410101ff>Absorption & portée EX +<TAG:1b00>\n<TAG:1000410101ff>Charge & durée Soutien +\u001b"
+  },
+  {
+    "id": "U0697",
+    "en": "<TAG:1000410101ff>EX Mode Duration<TAG:1b00>+40%\n<TAG:1000410101ff>EX Revenge Duration<TAG:1b00>+40%",
+    "fr": "<TAG:1000410101ff>Durée Mode EX<TAG:1b00>+40%\n<TAG:1000410101ff>Durée Vengeance EX<TAG:1b00>+40%"
+  },
+  {
+    "id": "U0698",
+    "en": "<TAG:1000410101ff>Assist Gauge Depletion<TAG:1b00>+15%",
+    "fr": "<TAG:1000410101ff>Baisse jauge de Soutien<TAG:1b00>+15%"
+  },
+  {
+    "id": "U0699",
+    "en": "<TAG:1000410101ff>HP Depletion on HP Attack<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Perte de PV sur attaque PV<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0700",
+    "en": "<TAG:1000410101ff>Damage Boost Near Death<TAG:1b00>+30%\n<TAG:1000410101ff>Physical Defense<TAG:1b00>-100%",
+    "fr": "<TAG:1000410101ff>Dégâts à l'agonie<TAG:1b00>+30%\n<TAG:1000410101ff>Défense physique<TAG:1b00>-100%"
+  },
+  {
+    "id": "U0701",
+    "en": "Cannot be equipped",
+    "fr": "Ne peut pas être équipé"
+  },
+  {
+    "id": "U0702",
+    "en": "Anyone may equip this",
+    "fr": "Équipable par tous"
+  },
+  {
+    "id": "U0703",
+    "en": "Drop Rate Boost",
+    "fr": "Taux de butin +"
+  },
+  {
+    "id": "U0704",
+    "en": "Physical Damage <TAG:1300>%",
+    "fr": "Dégâts physiques <TAG:1300>%"
+  },
+  {
+    "id": "U0705",
+    "en": "Magic Damage <TAG:1300>%",
+    "fr": "Dégâts magiques <TAG:1300>%"
+  },
+  {
+    "id": "U0706",
+    "en": "Physical Defense <TAG:1300>%",
+    "fr": "Défense physique <TAG:1300>%"
+  },
+  {
+    "id": "U0707",
+    "en": "Magic Defense <TAG:1300>%",
+    "fr": "Défense magique <TAG:1300>%"
+  },
+  {
+    "id": "U0708",
+    "en": "Wall Rush BRV Damage <TAG:1300>%",
+    "fr": "Dégâts Bravoure projection <TAG:1300>%"
+  },
+  {
+    "id": "U0709",
+    "en": "Wall Rush HP Damage <TAG:1300>%",
+    "fr": "Dégâts PV projection <TAG:1300>%"
+  },
+  {
+    "id": "U0710",
+    "en": "Wall Rush BRV Defense <TAG:1300>%",
+    "fr": "Défense Bravoure projection <TAG:1300>%"
+  },
+  {
+    "id": "U0711",
+    "en": "Wall Rush HP Defense <TAG:1300>%",
+    "fr": "Défense PV projection <TAG:1300>%"
+  },
+  {
+    "id": "U0712",
+    "en": "Chase BRV Damage <TAG:1300>%",
+    "fr": "Dégâts Bravoure poursuite <TAG:1300>%"
+  },
+  {
+    "id": "U0713",
+    "en": "Chase BRV Defense <TAG:1300>%",
+    "fr": "Défense Bravoure poursuite <TAG:1300>%"
+  },
+  {
+    "id": "U0714",
+    "en": "EX Intake Range <TAG:1300> m",
+    "fr": "Portée d'attraction EX <TAG:1300> m"
+  },
+  {
+    "id": "U0715",
+    "en": "EX Force Absorption <TAG:1300>%",
+    "fr": "Absorption Force EX <TAG:1300>%"
+  },
+  {
+    "id": "U0716",
+    "en": "EX Core Absorption <TAG:1300>%",
+    "fr": "Absorption EX Core <TAG:1300>%"
+  },
+  {
+    "id": "U0717",
+    "en": "EX Core Appearance Boost",
+    "fr": "Apparition EX Core +"
+  },
+  {
+    "id": "U0718",
+    "en": "EX Core Appearance Boost +",
+    "fr": "Apparition EX Core ++"
+  },
+  {
+    "id": "U0719",
+    "en": "EX Mode Duration <TAG:1300>%",
+    "fr": "Durée Mode EX <TAG:1300>%"
+  },
+  {
+    "id": "U0720",
+    "en": "EX Revenge Duration <TAG:1300>%",
+    "fr": "Durée Vengeance EX <TAG:1300>%"
+  }
+]

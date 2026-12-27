@@ -1,0 +1,66 @@
+{
+  "hash": "0x4F160A2F",
+  "subtables": [
+    {
+      "sub_index": 11,
+      "name": "text",
+      "entries": [
+        {
+          "id": 0,
+          "en": "Soul Shift",
+          "fr": ""
+        },
+        {
+          "id": 1,
+          "en": "Darkness",
+          "fr": ""
+        },
+        {
+          "id": 2,
+          "en": "Enter both commands simultaneously!",
+          "fr": ""
+        },
+        {
+          "id": 3,
+          "en": "Soul Eater",
+          "fr": ""
+        },
+        {
+          "id": 4,
+          "en": "Soul Eater",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Dark Flame",
+          "fr": ""
+        },
+        {
+          "id": 7,
+          "en": "Paladin Force",
+          "fr": ""
+        },
+        {
+          "id": 8,
+          "en": "Job Augment!",
+          "fr": ""
+        },
+        {
+          "id": 9,
+          "en": "Powered Up!",
+          "fr": ""
+        },
+        {
+          "id": 10,
+          "en": "Shadow Bringer",
+          "fr": ""
+        },
+        {
+          "id": 11,
+          "en": "Luminous Shard",
+          "fr": ""
+        }
+      ]
+    }
+  ]
+}

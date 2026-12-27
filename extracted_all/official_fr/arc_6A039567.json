@@ -1,0 +1,121 @@
+{
+  "type": "arc",
+  "hash": "6A039567",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Boy, that stings...",
+          "fr": "Humpf... C'est rude..."
+        },
+        {
+          "id": 1,
+          "en": "Dad!",
+          "fr": "Papa !"
+        },
+        {
+          "id": 2,
+          "en": "Oh, come on...",
+          "fr": "Oh, non..."
+        },
+        {
+          "id": 3,
+          "en": "You're fading already?",
+          "fr": "Tu disparais déjà ?"
+        },
+        {
+          "id": 4,
+          "en": "Looks like it.",
+          "fr": "On dirait."
+        },
+        {
+          "id": 5,
+          "en": "I hate you.",
+          "fr": "Je te déteste."
+        },
+        {
+          "id": 6,
+          "en": "I hated you so much...",
+          "fr": "Je te déteste tellement..."
+        },
+        {
+          "id": 7,
+          "en": "I've always wished you'd be gone.",
+          "fr": "J'ai toujours souhaité que tu disparaisses."
+        },
+        {
+          "id": 8,
+          "en": "But deep down...",
+          "fr": "Mais au fond de moi..."
+        },
+        {
+          "id": 9,
+          "en": "what I really wanted was just...",
+          "fr": "Je ne voulais qu'une seule chose..."
+        },
+        {
+          "id": 10,
+          "en": "your approval...",
+          "fr": "Ton approbation..."
+        },
+        {
+          "id": 11,
+          "en": "for you to...",
+          "fr": "Je voulais que tu admettes..."
+        },
+        {
+          "id": 12,
+          "en": "tell me that I've grown strong―",
+          "fr": "que j'étais devenu fort..."
+        },
+        {
+          "id": 13,
+          "en": "Looks like the kid will never grow up.",
+          "fr": "Tu ne grandiras jamais, alors ?"
+        },
+        {
+          "id": 14,
+          "en": "That's not my fault.",
+          "fr": "Ce n'est pas de ma faute."
+        },
+        {
+          "id": 15,
+          "en": "I can't help it.\nI'm your son, after all.",
+          "fr": "Je n'y peux rien. Je suis ton fils\naprès tout."
+        },
+        {
+          "id": 16,
+          "en": "I guess you are.",
+          "fr": "Tu l'es."
+        },
+        {
+          "id": 17,
+          "en": "Hey, cry-baby...",
+          "fr": "Bon, espèce de pleurnicheur..."
+        },
+        {
+          "id": 18,
+          "en": "You've grown strong.",
+          "fr": "Tu es devenu fort."
+        },
+        {
+          "id": 19,
+          "en": "　",
+          "fr": "..."
+        },
+        {
+          "id": 20,
+          "en": "Don't worry.",
+          "fr": "Ne t'inquiète pas."
+        },
+        {
+          "id": 21,
+          "en": "I'll take good care of this.",
+          "fr": "Je vais bien en prendre soin."
+        }
+      ]
+    }
+  ]
+}

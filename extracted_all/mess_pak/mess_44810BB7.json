@@ -1,0 +1,2463 @@
+{
+  "hash": "0x44810BB7",
+  "type": "mess",
+  "subtable_count": 10,
+  "total_strings": 479,
+  "subtables": [
+    {
+      "sub_index": 0,
+      "count": 36,
+      "entries": [
+        {
+          "id": 0,
+          "en": "<U+0010>脁<U+FF81>KP Chance: <U+001B>",
+          "fr": "<U+0010>脁<U+FF81>Bonus PK : <U+001B>"
+        },
+        {
+          "id": 1,
+          "en": "Win without taking HP damage",
+          "fr": "Gagner sans subir de dégâts PV"
+        },
+        {
+          "id": 2,
+          "en": "Avoid HP attacks for 20 seconds",
+          "fr": "Éviter les attaques PV pendant 20s"
+        },
+        {
+          "id": 3,
+          "en": "Avoid HP attacks for 60 seconds",
+          "fr": "Éviter les attaques PV pendant 60s"
+        },
+        {
+          "id": 4,
+          "en": "Win without taking damage",
+          "fr": "Gagner sans subir aucun dégât"
+        },
+        {
+          "id": 5,
+          "en": "Win without taking damage (KP+2)",
+          "fr": "Gagner sans subir aucun dégât (PK+2)"
+        },
+        {
+          "id": 6,
+          "en": "Avoid all damage for 30 seconds",
+          "fr": "Éviter tout dégât pendant 30s"
+        },
+        {
+          "id": 7,
+          "en": "Avoid all damage for 60 seconds",
+          "fr": "Éviter tout dégât pendant 60s"
+        },
+        {
+          "id": 8,
+          "en": "BRV Break within 10 sec",
+          "fr": "Choc Bravoure en moins de 10s"
+        },
+        {
+          "id": 9,
+          "en": "Wall Rush within 10 seconds",
+          "fr": "Projection en moins de 10s"
+        },
+        {
+          "id": 10,
+          "en": "HP attack within 10 seconds",
+          "fr": "Attaque PV en moins de 10s"
+        },
+        {
+          "id": 11,
+          "en": "EX Burst within 10 seconds",
+          "fr": "Exploit EX en moins de 10s"
+        },
+        {
+          "id": 12,
+          "en": "Battlegen within 10 seconds",
+          "fr": "Génération en moins de 10s"
+        },
+        {
+          "id": 13,
+          "en": "Critical hit within 10 seconds",
+          "fr": "Coup critique en moins de 10s"
+        },
+        {
+          "id": 14,
+          "en": "Win battle",
+          "fr": "Remporter le combat"
+        },
+        {
+          "id": 15,
+          "en": "Win battle (KP+2)",
+          "fr": "Remporter le combat (PK+2)"
+        },
+        {
+          "id": 16,
+          "en": "Win battle (KP+3)",
+          "fr": "Remporter le combat (PK+3)"
+        },
+        {
+          "id": 17,
+          "en": "Win within 10 seconds",
+          "fr": "Gagner en moins de 10s"
+        },
+        {
+          "id": 18,
+          "en": "Win within 20 seconds",
+          "fr": "Gagner en moins de 20s"
+        },
+        {
+          "id": 19,
+          "en": "Win within 20 seconds (KP+2)",
+          "fr": "Gagner en moins de 20s (PK+2)"
+        },
+        {
+          "id": 20,
+          "en": "Win within 30 seconds",
+          "fr": "Gagner en moins de 30s"
+        },
+        {
+          "id": 21,
+          "en": "Booster acc. multiplier ≧ 8x (KP+1)",
+          "fr": "Multiplicateur acc. ≧ 8x (PK+1)"
+        },
+        {
+          "id": 22,
+          "en": "Keep foe from getting EX Cores",
+          "fr": "Empêcher l'ennemi de prendre des EX Cores"
+        },
+        {
+          "id": 23,
+          "en": "Keep foe's booster acc. multiplier at 1.0 (KP+1)",
+          "fr": "Maintenir le multiplicateur acc. ennemi à 1.0 (PK+1)"
+        },
+        {
+          "id": 24,
+          "en": "BRV Break within 30 sec",
+          "fr": "Choc Bravoure en moins de 30 s"
+        },
+        {
+          "id": 25,
+          "en": "Wall Rush within 30 seconds",
+          "fr": "Projection en moins de 30 s"
+        },
+        {
+          "id": 26,
+          "en": "HP attack within 30 seconds",
+          "fr": "Attaque PV en moins de 30 s"
+        },
+        {
+          "id": 27,
+          "en": "EX Burst within 30 seconds",
+          "fr": "Exploit EX en moins de 30 s"
+        },
+        {
+          "id": 28,
+          "en": "Battlegen within 30 seconds",
+          "fr": "Génération en moins de 30 s"
+        },
+        {
+          "id": 29,
+          "en": "Critical hit within 30 seconds",
+          "fr": "Coup critique en moins de 30 s"
+        },
+        {
+          "id": 30,
+          "en": "Win within 60 seconds",
+          "fr": "Gagner en moins de 60 s"
+        },
+        {
+          "id": 31,
+          "en": "Win within 90 seconds",
+          "fr": "Gagner en moins de 90 s"
+        },
+        {
+          "id": 32,
+          "en": "BRV Break within 60 sec",
+          "fr": "Choc Bravoure en moins de 60 s"
+        },
+        {
+          "id": 33,
+          "en": "BRV Break within 90 sec",
+          "fr": "Choc Bravoure en moins de 90 s"
+        },
+        {
+          "id": 34,
+          "en": "Win within 5 seconds",
+          "fr": "Gagner en moins de 5 s"
+        },
+        {
+          "id": 35,
+          "en": "None",
+          "fr": "Aucun"
+        }
+      ]
+    },
+    {
+      "sub_index": 1,
+      "count": 63,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Warrior of Light",
+          "fr": "Guerrier de la Lumière"
+        },
+        {
+          "id": 1,
+          "en": "Garland",
+          "fr": "Garland"
+        },
+        {
+          "id": 2,
+          "en": "Firion",
+          "fr": "Firion"
+        },
+        {
+          "id": 3,
+          "en": "The Emperor",
+          "fr": "L'Empereur"
+        },
+        {
+          "id": 4,
+          "en": "Onion Knight",
+          "fr": "Chevalier Oignon"
+        },
+        {
+          "id": 5,
+          "en": "Cloud of Darkness",
+          "fr": "Nuage des Ténèbres"
+        },
+        {
+          "id": 6,
+          "en": "Cecil",
+          "fr": "Cécil"
+        },
+        {
+          "id": 7,
+          "en": "Golbez",
+          "fr": "Golbez"
+        },
+        {
+          "id": 8,
+          "en": "Bartz",
+          "fr": "Bartz"
+        },
+        {
+          "id": 9,
+          "en": "Exdeath",
+          "fr": "Exdeath"
+        },
+        {
+          "id": 10,
+          "en": "Terra",
+          "fr": "Terra"
+        },
+        {
+          "id": 11,
+          "en": "Kefka",
+          "fr": "Kefka"
+        },
+        {
+          "id": 12,
+          "en": "Cloud",
+          "fr": "Cloud"
+        },
+        {
+          "id": 13,
+          "en": "Sephiroth",
+          "fr": "Séphiroth"
+        },
+        {
+          "id": 14,
+          "en": "Squall",
+          "fr": "Squall"
+        },
+        {
+          "id": 15,
+          "en": "Ultimecia",
+          "fr": "Ultimecia"
+        },
+        {
+          "id": 16,
+          "en": "Zidane",
+          "fr": "Djidane"
+        },
+        {
+          "id": 17,
+          "en": "Kuja",
+          "fr": "Kuja"
+        },
+        {
+          "id": 18,
+          "en": "Tidus",
+          "fr": "Tidus"
+        },
+        {
+          "id": 19,
+          "en": "Jecht",
+          "fr": "Jecht"
+        },
+        {
+          "id": 20,
+          "en": "Chaos",
+          "fr": "Chaos"
+        },
+        {
+          "id": 21,
+          "en": "Shantotto",
+          "fr": "Shantotto"
+        },
+        {
+          "id": 22,
+          "en": "Gabranth",
+          "fr": "Gabranth"
+        },
+        {
+          "id": 23,
+          "en": "False Hero",
+          "fr": "Faux héros"
+        },
+        {
+          "id": 24,
+          "en": "Imitation Liegeman",
+          "fr": "Vassal factice"
+        },
+        {
+          "id": 25,
+          "en": "Counterfeit Youth",
+          "fr": "Jouvenceau contrefait"
+        },
+        {
+          "id": 26,
+          "en": "Delusory Knight",
+          "fr": "Chevalier illusoire"
+        },
+        {
+          "id": 27,
+          "en": "Fallacious Wanderer",
+          "fr": "Vagabond trompeur"
+        },
+        {
+          "id": 28,
+          "en": "Phantasmal Girl",
+          "fr": "Fille chimérique"
+        },
+        {
+          "id": 29,
+          "en": "Imaginary Soldier",
+          "fr": "Soldat imaginaire"
+        },
+        {
+          "id": 30,
+          "en": "Transient Lion",
+          "fr": "Lion éphémère"
+        },
+        {
+          "id": 31,
+          "en": "Capricious Thief",
+          "fr": "Voleur capricieux"
+        },
+        {
+          "id": 32,
+          "en": "Ephemeral Vision",
+          "fr": "Vision fugace"
+        },
+        {
+          "id": 33,
+          "en": "Lady of Antiquity",
+          "fr": "Dame de l'Antiquité"
+        },
+        {
+          "id": 34,
+          "en": "False Stalwart",
+          "fr": "Faux paladin"
+        },
+        {
+          "id": 35,
+          "en": "Imitation Despot",
+          "fr": "Despote factice"
+        },
+        {
+          "id": 36,
+          "en": "Counterfeit Wraith",
+          "fr": "Spectre contrefait"
+        },
+        {
+          "id": 37,
+          "en": "Delusory Warlock",
+          "fr": "Sorcier illusoire"
+        },
+        {
+          "id": 38,
+          "en": "Fallacious Tree",
+          "fr": "Arbre trompeur"
+        },
+        {
+          "id": 39,
+          "en": "Phantasmal Harlequin",
+          "fr": "Arlequin chimérique"
+        },
+        {
+          "id": 40,
+          "en": "Imaginary Champion",
+          "fr": "Champion imaginaire"
+        },
+        {
+          "id": 41,
+          "en": "Transient Witch",
+          "fr": "Sorcière éphémère"
+        },
+        {
+          "id": 42,
+          "en": "Capricious Reaper",
+          "fr": "Faucheur capricieux"
+        },
+        {
+          "id": 43,
+          "en": "Ephemeral Phantom",
+          "fr": "Fantôme fugace"
+        },
+        {
+          "id": 44,
+          "en": "Warrior of Antiquity",
+          "fr": "Guerrier de l'Antiquité"
+        },
+        {
+          "id": 45,
+          "en": "Kain",
+          "fr": "Kaïn"
+        },
+        {
+          "id": 46,
+          "en": "Tifa",
+          "fr": "Tifa"
+        },
+        {
+          "id": 47,
+          "en": "Laguna",
+          "fr": "Laguna"
+        },
+        {
+          "id": 48,
+          "en": "Yuna",
+          "fr": "Yuna"
+        },
+        {
+          "id": 49,
+          "en": "Vaan",
+          "fr": "Vaan"
+        },
+        {
+          "id": 50,
+          "en": "Lightning",
+          "fr": "Lightning"
+        },
+        {
+          "id": 51,
+          "en": "Prishe",
+          "fr": "Prishe"
+        },
+        {
+          "id": 52,
+          "en": "Gilgamesh",
+          "fr": "Gilgamesh"
+        },
+        {
+          "id": 53,
+          "en": "Cosmos",
+          "fr": "Cosmos"
+        },
+        {
+          "id": 54,
+          "en": "Delusory Dragoon",
+          "fr": "Chevalier dragon illusoire"
+        },
+        {
+          "id": 55,
+          "en": "Imaginary Brawler",
+          "fr": "Combattante imaginaire"
+        },
+        {
+          "id": 56,
+          "en": "Transient Gunner",
+          "fr": "Tireur éphémère"
+        },
+        {
+          "id": 57,
+          "en": "Ephemeral Summoner",
+          "fr": "Invokeuse fugace"
+        },
+        {
+          "id": 58,
+          "en": "Idle Sky Pirate",
+          "fr": "Pirate du ciel oisif"
+        },
+        {
+          "id": 59,
+          "en": "Fleeting Flash",
+          "fr": "Éclair fugitif"
+        },
+        {
+          "id": 60,
+          "en": "Horror of Antiquity",
+          "fr": "Horreur de l'Antiquité"
+        },
+        {
+          "id": 61,
+          "en": "Fallacious Giant",
+          "fr": "Géant trompeur"
+        },
+        {
+          "id": 62,
+          "en": "Feral Chaos",
+          "fr": "Chaos Sauvage"
+        }
+      ]
+    },
+    {
+      "sub_index": 2,
+      "count": 29,
+      "entries": [
+        {
+          "id": 0,
+          "en": "HP <U+0013>",
+          "fr": "PV <U+0013>"
+        },
+        {
+          "id": 1,
+          "en": "Lv <U+0013>",
+          "fr": "Niv. <U+0013>"
+        },
+        {
+          "id": 2,
+          "en": "Gil",
+          "fr": "Gils"
+        },
+        {
+          "id": 3,
+          "en": "KP",
+          "fr": "PK"
+        },
+        {
+          "id": 4,
+          "en": "<U+0013>",
+          "fr": ""
+        },
+        {
+          "id": 5,
+          "en": "Scan Mode <U+001E>␁<U+001E>━",
+          "fr": "Mode Analyse <U+001E>␁<U+001E>━"
+        },
+        {
+          "id": 6,
+          "en": "Customization <U+001E>⸁",
+          "fr": "Personnalisation <U+001E>⸁"
+        },
+        {
+          "id": 12,
+          "en": "Use <U+001E>老 Cancel <U+001E>脁",
+          "fr": "Utiliser <U+001E>老 Annuler <U+001E>脁"
+        },
+        {
+          "id": 13,
+          "en": "Engage <U+001E>老 Cancel <U+001E>脁",
+          "fr": "Combattre <U+001E>老 Annuler <U+001E>脁"
+        },
+        {
+          "id": 14,
+          "en": "Confirm <U+001E>老",
+          "fr": "Confirmer <U+001E>老"
+        },
+        {
+          "id": 15,
+          "en": "Cancel <U+001E>脁",
+          "fr": "Annuler <U+001E>脁"
+        },
+        {
+          "id": 16,
+          "en": "Display Map <U+001E>ⴁ",
+          "fr": "Afficher la carte <U+001E>ⴁ"
+        },
+        {
+          "id": 17,
+          "en": "Display Character <U+001E>ⴁ",
+          "fr": "Afficher le perso <U+001E>ⴁ"
+        },
+        {
+          "id": 18,
+          "en": "Engage <U+001E>老 Cancel <U+001E>脁",
+          "fr": "Combattre <U+001E>老 Annuler <U+001E>脁"
+        },
+        {
+          "id": 19,
+          "en": "<U+0013>",
+          "fr": ""
+        },
+        {
+          "id": 20,
+          "en": "<U+0010>Ɓ<U+FF01><U+0013><U+001B>",
+          "fr": ""
+        },
+        {
+          "id": 21,
+          "en": "<U+0011>PEnabled<U+0011>d",
+          "fr": "<U+0011>PActivé<U+0011>d"
+        },
+        {
+          "id": 22,
+          "en": "<U+0011>PDisabled<U+0011>d",
+          "fr": "<U+0011>PDésactivé<U+0011>d"
+        },
+        {
+          "id": 23,
+          "en": "Cannot hold more skills. Select a skill to discard.",
+          "fr": "Inventaire de talents plein. Choisissez-en un à jeter."
+        },
+        {
+          "id": 24,
+          "en": "Map <U+001E>␁<U+001E>━",
+          "fr": "Carte <U+001E>␁<U+001E>━"
+        },
+        {
+          "id": 25,
+          "en": "Select a rule to apply.",
+          "fr": "Choisissez une règle à appliquer."
+        },
+        {
+          "id": 26,
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "id": 27,
+          "en": "Normal Mode <U+001E>␁<U+001E>━",
+          "fr": "Mode Normal <U+001E>␁<U+001E>━"
+        },
+        {
+          "id": 28,
+          "en": "Engage <U+001E>老 Info <U+001E>ⴁ",
+          "fr": "Combattre <U+001E>老 Infos <U+001E>ⴁ"
+        },
+        {
+          "id": 29,
+          "en": "Tournament",
+          "fr": "Tournoi"
+        },
+        {
+          "id": 30,
+          "en": "Tournament Select <U+001E>Ⰱ",
+          "fr": "Choix Tournoi <U+001E>Ⰱ"
+        },
+        {
+          "id": 31,
+          "en": "Round-Robin Select <U+001E>Ⰱ",
+          "fr": "Choix Duel tournant <U+001E>Ⰱ"
+        },
+        {
+          "id": 32,
+          "en": "Info <U+001E>ⴁ",
+          "fr": "Infos <U+001E>ⴁ"
+        },
+        {
+          "id": 33,
+          "en": "<U+0010>ā<U+FF81><U+001B>",
+          "fr": ""
+        }
+      ]
+    },
+    {
+      "sub_index": 3,
+      "count": 34,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Obtained <U+0010>脁<U+FF81><U+0013> PP<U+001B> from chest!",
+          "fr": "<U+0010>脁<U+FF81><U+0013> PP<U+001B> obtenus dans le coffre !"
+        },
+        {
+          "id": 1,
+          "en": "Obtained <U+0010>膁<U+FF01><U+0013> gil<U+001B> from chest!",
+          "fr": "<U+0010>膁<U+FF01><U+0013> gils<U+001B> obtenus dans le coffre !"
+        },
+        {
+          "id": 2,
+          "en": "Obtained <U+0010>膁<U+FF01><U+0018><U+001B> from chest!",
+          "fr": "<U+0010>膁<U+FF01><U+0018><U+001B> obtenu dans le coffre !"
+        },
+        {
+          "id": 3,
+          "en": "Obtained <U+0010>膁<U+FF01><U+001A><U+001B> from chest!",
+          "fr": "<U+0010>膁<U+FF01><U+001A><U+001B> obtenu dans le coffre !"
+        },
+        {
+          "id": 4,
+          "en": "Obtained <U+0010>膁<U+FF01><U+0013><U+001B> from chest!",
+          "fr": "<U+0010>膁<U+FF01><U+0013><U+001B> obtenu dans le coffre !"
+        },
+        {
+          "id": 5,
+          "en": "Obtained <U+0010>膁<U+FF01><U+001D><U+001B>!",
+          "fr": "<U+0010>膁<U+FF01><U+001D><U+001B> obtenu !"
+        },
+        {
+          "id": 6,
+          "en": "Obtained <U+0010>膁<U+FF01><U+001A><U+001B> from moogle!",
+          "fr": "<U+0010>膁<U+FF01><U+001A><U+001B> reçu du Mog !"
+        },
+        {
+          "id": 7,
+          "en": "Obtained <U+0010>膁<U+FF01><U+0013> PP<U+001B> from moogle!",
+          "fr": "<U+0010>膁<U+FF01><U+0013> PP<U+001B> reçus du Mog !"
+        },
+        {
+          "id": 8,
+          "en": "Bonus Line applied: Initial KP is now <U+0013> KP!",
+          "fr": "Ligne bonus appliquée : PK initiaux fixés à <U+0013> PK !"
+        },
+        {
+          "id": 9,
+          "en": "HP recovered 100%!",
+          "fr": "PV restaurés à 100 % !"
+        },
+        {
+          "id": 10,
+          "en": "<U+0013>KP added!",
+          "fr": "<U+0013> PK ajoutés !"
+        },
+        {
+          "id": 11,
+          "en": "Obtained skill shard <U+0013>/<U+0013>!",
+          "fr": "Éclat de talent <U+0013>/<U+0013> obtenu !"
+        },
+        {
+          "id": 12,
+          "en": "A frail power of the dead dwells.",
+          "fr": "Une faible puissance des morts demeure."
+        },
+        {
+          "id": 13,
+          "en": "A faint power of the dead dwells.",
+          "fr": "Une pâle puissance des morts demeure."
+        },
+        {
+          "id": 14,
+          "en": "The two powers became a frail light.",
+          "fr": "Les deux puissances forment une faible lueur."
+        },
+        {
+          "id": 15,
+          "en": "The two powers became a faint light.",
+          "fr": "Les deux puissances forment une pâle lueur."
+        },
+        {
+          "id": 16,
+          "en": "The three powers became a frail radiance.",
+          "fr": "Les trois puissances forment un faible éclat."
+        },
+        {
+          "id": 17,
+          "en": "The three powers became a faint radiance.",
+          "fr": "Les trois puissances forment un pâle éclat."
+        },
+        {
+          "id": 18,
+          "en": "The three powers became a bright radiance.",
+          "fr": "Les trois puissances forment un vif éclat."
+        },
+        {
+          "id": 19,
+          "en": "The four powers became <U+0010>膁<U+FF01><U+0013><U+001B>!",
+          "fr": "Les quatre puissances deviennent <U+0010>膁<U+FF01><U+0013><U+001B> !"
+        },
+        {
+          "id": 20,
+          "en": "A bright power of the dead dwells.",
+          "fr": "Une vive puissance des morts demeure."
+        },
+        {
+          "id": 21,
+          "en": "A blinding power of the dead dwells.",
+          "fr": "Une éblouissante puissance des morts demeure."
+        },
+        {
+          "id": 22,
+          "en": "A celestial power of the dead dwells.",
+          "fr": "Une céleste puissance des morts demeure."
+        },
+        {
+          "id": 23,
+          "en": "The two powers became a bright light.",
+          "fr": "Les deux puissances forment une vive lueur."
+        },
+        {
+          "id": 24,
+          "en": "The two powers became a blinding light.",
+          "fr": "Les deux puissances forment une éblouissante lueur."
+        },
+        {
+          "id": 25,
+          "en": "The two powers became a celestial light.",
+          "fr": "Les deux puissances forment une céleste lueur."
+        },
+        {
+          "id": 26,
+          "en": "The three powers became a blinding radiance.",
+          "fr": "Les trois puissances forment un éblouissant éclat."
+        },
+        {
+          "id": 27,
+          "en": "The three powers became a celestial radiance.",
+          "fr": "Les trois puissances forment un céleste éclat."
+        },
+        {
+          "id": 28,
+          "en": "Recovered from KO!",
+          "fr": "Ranimé de l'état K.O. !"
+        },
+        {
+          "id": 29,
+          "en": "A locked area has been unlocked!",
+          "fr": "Une zone verrouillée a été ouverte !"
+        },
+        {
+          "id": 30,
+          "en": "Earned <U+0013> times KP!",
+          "fr": "PK multipliés par <U+0013> !"
+        },
+        {
+          "id": 31,
+          "en": "HP recovered 100% for all characters!",
+          "fr": "PV restaurés à 100 % pour toute l'équipe !"
+        },
+        {
+          "id": 33,
+          "en": "Lost KP Gamble.",
+          "fr": "Pari PK perdu."
+        },
+        {
+          "id": 34,
+          "en": "Victory set! Remainder of battles canceled.",
+          "fr": "Victoire acquise ! Combats restants annulés."
+        }
+      ]
+    },
+    {
+      "sub_index": 4,
+      "count": 62,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Forsaken Kingdom",
+          "fr": "Royaume oublié"
+        },
+        {
+          "id": 1,
+          "en": "Gateway to Departure",
+          "fr": "Portail du Départ"
+        },
+        {
+          "id": 2,
+          "en": "Gateway of Good and Evil",
+          "fr": "Portail du Bien et du Mal"
+        },
+        {
+          "id": 3,
+          "en": "North Sanctuary Gateway",
+          "fr": "Portail du Sanctuaire Nord"
+        },
+        {
+          "id": 4,
+          "en": "Beyond the Continent",
+          "fr": "Au-delà du continent"
+        },
+        {
+          "id": 5,
+          "en": "Pravoka Gateway",
+          "fr": "Portail de Pravoka"
+        },
+        {
+          "id": 6,
+          "en": "Gateway of the Damned",
+          "fr": "Portail des Damnés"
+        },
+        {
+          "id": 7,
+          "en": "Floor <U+0013>",
+          "fr": "Étage <U+0013>"
+        },
+        {
+          "id": 8,
+          "en": "Dried River Gateway",
+          "fr": "Portail du Fleuve asséché"
+        },
+        {
+          "id": 9,
+          "en": "Sunken Lake Gateway",
+          "fr": "Portail du Lac englouti"
+        },
+        {
+          "id": 10,
+          "en": "Hidden Darkness Gateway",
+          "fr": "Portail des Ténèbres cachées"
+        },
+        {
+          "id": 11,
+          "en": "Gateway of Fools and Hope",
+          "fr": "Portail des Fous et de l'Espoir"
+        },
+        {
+          "id": 12,
+          "en": "End of Isolation Gateway",
+          "fr": "Portail de la Fin de l'isolement"
+        },
+        {
+          "id": 13,
+          "en": "Gateway to the Shore",
+          "fr": "Portail du Rivage"
+        },
+        {
+          "id": 14,
+          "en": "Gulg Gateway",
+          "fr": "Portail de Gulg"
+        },
+        {
+          "id": 15,
+          "en": "Encounters and Treason",
+          "fr": "Rencontres et trahison"
+        },
+        {
+          "id": 16,
+          "en": "Legendary Lake Gateway",
+          "fr": "Portail du Lac légendaire"
+        },
+        {
+          "id": 17,
+          "en": "Sage's Path Gateway",
+          "fr": "Portail du Sentier du Sage"
+        },
+        {
+          "id": 18,
+          "en": "Crescent Lake Gateway",
+          "fr": "Portail du Lac du Croissant"
+        },
+        {
+          "id": 19,
+          "en": "Gateway of True Intent",
+          "fr": "Portail des Vraies intentions"
+        },
+        {
+          "id": 20,
+          "en": "Ryukahn Gateway",
+          "fr": "Portail de Ryukahn"
+        },
+        {
+          "id": 21,
+          "en": "Gateway of Melting Snows",
+          "fr": "Portail de la Fonte des neiges"
+        },
+        {
+          "id": 22,
+          "en": "Solitude and Treachery",
+          "fr": "Solitude et perfidie"
+        },
+        {
+          "id": 23,
+          "en": "Frozen Continent",
+          "fr": "Continent gelé"
+        },
+        {
+          "id": 24,
+          "en": "Snow of Sorrow",
+          "fr": "Neige de chagrin"
+        },
+        {
+          "id": 25,
+          "en": "Seasonless Gateway",
+          "fr": "Portail sans saisons"
+        },
+        {
+          "id": 26,
+          "en": "Land of the Stolen Crown",
+          "fr": "Terre de la Couronne volée"
+        },
+        {
+          "id": 27,
+          "en": "Gateway of the Great Will",
+          "fr": "Portail de la Grande Volonté"
+        },
+        {
+          "id": 28,
+          "en": "Omen of Destruction",
+          "fr": "Présage de destruction"
+        },
+        {
+          "id": 29,
+          "en": "Great Forest Gateway",
+          "fr": "Portail de la Grande Forêt"
+        },
+        {
+          "id": 30,
+          "en": "Gateway to Decay",
+          "fr": "Portail de la Décrépitude"
+        },
+        {
+          "id": 31,
+          "en": "Gateway to the Shrine",
+          "fr": "Portail du Sanctuaire"
+        },
+        {
+          "id": 32,
+          "en": "Southern Shrine Gateway",
+          "fr": "Portail du Sanctuaire Sud"
+        },
+        {
+          "id": 33,
+          "en": "North Melmond Gateway",
+          "fr": "Portail de Melmond Nord"
+        },
+        {
+          "id": 34,
+          "en": "West Melmond Gateway",
+          "fr": "Portail de Melmond Ouest"
+        },
+        {
+          "id": 35,
+          "en": "Chasm in the Rotting Land",
+          "fr": "Gouffre de la Terre putride"
+        },
+        {
+          "id": 36,
+          "en": "Curses and Hopes of Yore",
+          "fr": "Malédictions et espoirs d'antan"
+        },
+        {
+          "id": 37,
+          "en": "Southern Lufenia Gateway",
+          "fr": "Portail de Lufénia Sud"
+        },
+        {
+          "id": 38,
+          "en": "Northern Lufenia Gateway",
+          "fr": "Portail de Lufénia Nord"
+        },
+        {
+          "id": 39,
+          "en": "Forgotten Trail",
+          "fr": "Sentier oublié"
+        },
+        {
+          "id": 40,
+          "en": "The Flowing Spring",
+          "fr": "La Source jaillissante"
+        },
+        {
+          "id": 41,
+          "en": "Eastern Mirage Gateway",
+          "fr": "Portail du Mirage Est"
+        },
+        {
+          "id": 42,
+          "en": "Dreams of a Flying Castle",
+          "fr": "Rêves d'un château volant"
+        },
+        {
+          "id": 43,
+          "en": "Northern Mirage Gateway",
+          "fr": "Portail du Mirage Nord"
+        },
+        {
+          "id": 44,
+          "en": "The Forsaken Lands",
+          "fr": "Les Terres oubliées"
+        },
+        {
+          "id": 45,
+          "en": "Gateway to a Micro Desert",
+          "fr": "Portail du Micro-désert"
+        },
+        {
+          "id": 46,
+          "en": "Gateway of Trials",
+          "fr": "Portail des Épreuves"
+        },
+        {
+          "id": 47,
+          "en": "Conquered Trials Gateway",
+          "fr": "Portail des Épreuves vaincues"
+        },
+        {
+          "id": 48,
+          "en": "The Dragon King's Gateway",
+          "fr": "Portail du Roi Dragon"
+        },
+        {
+          "id": 49,
+          "en": "Inherited Memories",
+          "fr": "Souvenirs hérités"
+        },
+        {
+          "id": 50,
+          "en": "The Gateway of Wails",
+          "fr": "Portail des Lamentations"
+        },
+        {
+          "id": 51,
+          "en": "Gateway of Artificial Life",
+          "fr": "Portail de la Vie artificielle"
+        },
+        {
+          "id": 52,
+          "en": "Recurring Tragedy",
+          "fr": "Tragédie récurrente"
+        },
+        {
+          "id": 53,
+          "en": "Gateway of Lost Innocence",
+          "fr": "Portail de l'Innocence perdue"
+        },
+        {
+          "id": 54,
+          "en": "Gateway of Sullen Eyes",
+          "fr": "Portail des Regards sombres"
+        },
+        {
+          "id": 55,
+          "en": "Conflicting Virtues",
+          "fr": "Vertus en conflit"
+        },
+        {
+          "id": 56,
+          "en": "Confinement and Flight",
+          "fr": "Enfermement et fuite"
+        },
+        {
+          "id": 57,
+          "en": "To a Foreign World",
+          "fr": "Vers un monde étranger"
+        },
+        {
+          "id": 58,
+          "en": "Gateway of Infernos",
+          "fr": "Portail des Enfers"
+        },
+        {
+          "id": 59,
+          "en": "Pervasive Sorrow",
+          "fr": "Chagrin omniprésent"
+        },
+        {
+          "id": 60,
+          "en": "Solitary Salvation",
+          "fr": "Salut solitaire"
+        },
+        {
+          "id": 61,
+          "en": "Edge of Discord",
+          "fr": "Confins de la Discorde"
+        }
+      ]
+    },
+    {
+      "sub_index": 5,
+      "count": 87,
+      "entries": [
+        {
+          "id": 0,
+          "en": "The Twelfth Cycle",
+          "fr": "Le Douzième Cycle"
+        },
+        {
+          "id": 1,
+          "en": "The Final Battle",
+          "fr": "L'Ultime Bataille"
+        },
+        {
+          "id": 2,
+          "en": "An Untold Tale",
+          "fr": "Récit inédit"
+        },
+        {
+          "id": 3,
+          "en": "Reports",
+          "fr": "Rapports"
+        },
+        {
+          "id": 4,
+          "en": "Prologue - Path to Sanctuary",
+          "fr": "Prologue - Route vers le Sanctuaire"
+        },
+        {
+          "id": 5,
+          "en": "Chapter 1 - A New Threat",
+          "fr": "Chapitre 1 - Nouvelle menace"
+        },
+        {
+          "id": 6,
+          "en": "Chapter 2 - Stern Eyes",
+          "fr": "Chapitre 2 - Regards sévères"
+        },
+        {
+          "id": 7,
+          "en": "Chapter 3 - Clues",
+          "fr": "Chapitre 3 - Indices"
+        },
+        {
+          "id": 8,
+          "en": "Chapter 4 - Where Memories Wait",
+          "fr": "Chapitre 4 - Là où attendent les souvenirs"
+        },
+        {
+          "id": 9,
+          "en": "Chapter 5 - Decision",
+          "fr": "Chapitre 5 - Décision"
+        },
+        {
+          "id": 10,
+          "en": "Chapter 6 - Indiscernible Truth",
+          "fr": "Chapitre 6 - Vérité indiscernable"
+        },
+        {
+          "id": 11,
+          "en": "Chapter 7 - Ally",
+          "fr": "Chapitre 7 - Allié"
+        },
+        {
+          "id": 12,
+          "en": "Epilogue - An Undocumented Battle",
+          "fr": "Épilogue - Bataille inconnue"
+        },
+        {
+          "id": 13,
+          "en": "Prologue - A Final Hope",
+          "fr": "Prologue - Un dernier espoir"
+        },
+        {
+          "id": 14,
+          "en": "Chapter 10 - Champions of Her Will",
+          "fr": "Chapitre 10 - Champions de sa volonté"
+        },
+        {
+          "id": 15,
+          "en": "Chapter 6 - Seeds of Hope",
+          "fr": "Chapitre 6 - Graines d'espoir"
+        },
+        {
+          "id": 16,
+          "en": "Chapter 2 - Wisdom or Courage?",
+          "fr": "Chapitre 2 - Sagesse ou courage ?"
+        },
+        {
+          "id": 17,
+          "en": "Chapter 4 - Guidance of the Moon",
+          "fr": "Chapitre 4 - Conseil de la lune"
+        },
+        {
+          "id": 18,
+          "en": "Chapter 9 - A Treasure Hunt",
+          "fr": "Chapitre 9 - Chasse au trésor"
+        },
+        {
+          "id": 19,
+          "en": "Chapter 3 - The Chosen Path",
+          "fr": "Chapitre 3 - La voie choisie"
+        },
+        {
+          "id": 20,
+          "en": "Chapter 1 - Beyond Doubt",
+          "fr": "Chapitre 1 - Au-delà du doute"
+        },
+        {
+          "id": 21,
+          "en": "Chapter 7 - Resolve for Seclusion",
+          "fr": "Chapitre 7 - Résolu à la retraite"
+        },
+        {
+          "id": 22,
+          "en": "Chapter 8 - Trust",
+          "fr": "Chapitre 8 - Confiance"
+        },
+        {
+          "id": 23,
+          "en": "Chapter 5 - Entrusted Power",
+          "fr": "Chapitre 5 - Pouvoir confié"
+        },
+        {
+          "id": 24,
+          "en": "Epilogue - Conclusion of the Cycle",
+          "fr": "Épilogue - Conclusion du cycle"
+        },
+        {
+          "id": 25,
+          "en": "In the midst of battle, Cosmos recalls her warriors to Sanctuary.",
+          "fr": "En pleine bataille, Cosmos rappelle ses guerriers au Sanctuaire."
+        },
+        {
+          "id": 26,
+          "en": "Cosmos entrusts her warriors with a special \"power\" at Sanctuary.",
+          "fr": "Au Sanctuaire, Cosmos confie un « pouvoir » spécial à ses guerriers."
+        },
+        {
+          "id": 27,
+          "en": "Vaan successfully flees from the hordes of manikins...",
+          "fr": "Vaan parvient à fuir les hordes de simulacres..."
+        },
+        {
+          "id": 28,
+          "en": "Laguna ends up within a gateway during his return to Sanctuary...",
+          "fr": "Laguna se retrouve dans un Portail en rentrant au Sanctuaire..."
+        },
+        {
+          "id": 29,
+          "en": "Yuna heads eastward with Jecht. There she meets...",
+          "fr": "Yuna fait route vers l'est avec Jecht, où elle rencontre..."
+        },
+        {
+          "id": 30,
+          "en": "Lightning arrives at the Cornelia Plains, where Sanctuary is located.",
+          "fr": "Lightning atteint les plaines de Cornélia, où se dresse le Sanctuaire."
+        },
+        {
+          "id": 31,
+          "en": "Kain works behind the scenes to prevent the warriors' demise.",
+          "fr": "Kaïn agit dans l'ombre pour empêcher la perte des guerriers."
+        },
+        {
+          "id": 32,
+          "en": "Fighting the manikins alone, Tifa decides to rush back to Sanctuary.",
+          "fr": "Combattant seule les simulacres, Tifa décide de regagner le Sanctuaire."
+        },
+        {
+          "id": 33,
+          "en": "Following the manikins' \"aura\", our heroes reach the land of discord.",
+          "fr": "Suivant l'« aura » des simulacres, nos héros gagnent les terres de discorde."
+        },
+        {
+          "id": 34,
+          "en": "Difficulty: ★☆☆☆☆",
+          "fr": "Difficulté : ★☆☆☆☆"
+        },
+        {
+          "id": 35,
+          "en": "Difficulty: ★★★★★",
+          "fr": "Difficulté : ★★★★★"
+        },
+        {
+          "id": 36,
+          "en": "Difficulty: ★★★☆☆",
+          "fr": "Difficulté : ★★★☆☆"
+        },
+        {
+          "id": 37,
+          "en": "Difficulty: ★☆☆☆☆",
+          "fr": "Difficulté : ★☆☆☆☆"
+        },
+        {
+          "id": 38,
+          "en": "Difficulty: ★★☆☆☆",
+          "fr": "Difficulté : ★★☆☆☆"
+        },
+        {
+          "id": 39,
+          "en": "Difficulty: ★★★★☆",
+          "fr": "Difficulté : ★★★★☆"
+        },
+        {
+          "id": 40,
+          "en": "Difficulty: ★★☆☆☆",
+          "fr": "Difficulté : ★★☆☆☆"
+        },
+        {
+          "id": 41,
+          "en": "Difficulty: ★☆☆☆☆",
+          "fr": "Difficulté : ★☆☆☆☆"
+        },
+        {
+          "id": 42,
+          "en": "Difficulty: ★★★☆☆",
+          "fr": "Difficulté : ★★★☆☆"
+        },
+        {
+          "id": 43,
+          "en": "Difficulty: ★★★★☆",
+          "fr": "Difficulté : ★★★★☆"
+        },
+        {
+          "id": 44,
+          "en": "Difficulty: ★★★☆☆",
+          "fr": "Difficulté : ★★★☆☆"
+        },
+        {
+          "id": 45,
+          "en": "Difficulty: ★★★★★★",
+          "fr": "Difficulté : ★★★★★★"
+        },
+        {
+          "id": 47,
+          "en": "<U+001E>⸁Customization",
+          "fr": "<U+001E>⸁Personnalisation"
+        },
+        {
+          "id": 48,
+          "en": "<U+001E>Ⰱ<U+001E>ⴁSwitch Reports",
+          "fr": "<U+001E>Ⰱ<U+001E>ⴁChanger de rapports"
+        },
+        {
+          "id": 49,
+          "en": "<U+001E>、Highlight",
+          "fr": "<U+001E>、Sélectionner"
+        },
+        {
+          "id": 50,
+          "en": "Edit Party",
+          "fr": "Modifier l'équipe"
+        },
+        {
+          "id": 51,
+          "en": "Party cannot be changed.\nArrange party alignment and confirm.",
+          "fr": "Équipe non modifiable.\nOrganisez l'ordre des membres et validez."
+        },
+        {
+          "id": 52,
+          "en": "Select members to join your party.\nMembers can be used as Assist Characters.",
+          "fr": "Choisissez les membres de votre équipe.\nIls pourront servir de personnages de soutien."
+        },
+        {
+          "id": 53,
+          "en": "Select members to join your party.\nEvents will not be affected.",
+          "fr": "Choisissez les membres de votre équipe.\nCela n'affecte pas les événements."
+        },
+        {
+          "id": 54,
+          "en": "OK",
+          "fr": "OK"
+        },
+        {
+          "id": 55,
+          "en": "Play this story?\n<U+0010>ā<U+FF81><U+001E>⸁: Open the Customization menu.<U+001B>",
+          "fr": "Jouer ce récit ?\n<U+0010>ā<U+FF81><U+001E>⸁ : Ouvrir le menu Personnalisation.<U+001B>"
+        },
+        {
+          "id": 56,
+          "en": "Depart on a journey?",
+          "fr": "Partir à l'aventure ?"
+        },
+        {
+          "id": 57,
+          "en": "There is a story in progress.",
+          "fr": "Une histoire est déjà en cours."
+        },
+        {
+          "id": 58,
+          "en": "Continue",
+          "fr": "Continuer"
+        },
+        {
+          "id": 59,
+          "en": "Return to story selection menu.",
+          "fr": "Revenir au choix du récit."
+        },
+        {
+          "id": 60,
+          "en": "Continue this story?",
+          "fr": "Continuer ce récit ?"
+        },
+        {
+          "id": 61,
+          "en": "Restart this story?",
+          "fr": "Recommencer ce récit ?"
+        },
+        {
+          "id": 62,
+          "en": "Do you wish to abandon the\ncurrent story in progress?",
+          "fr": "Voulez-vous abandonner le\nrécit actuellement en cours ?"
+        },
+        {
+          "id": 63,
+          "en": "Chapter 1",
+          "fr": "Chapitre 1"
+        },
+        {
+          "id": 64,
+          "en": "Chapter 2",
+          "fr": "Chapitre 2"
+        },
+        {
+          "id": 65,
+          "en": "Chapter 3",
+          "fr": "Chapitre 3"
+        },
+        {
+          "id": 66,
+          "en": "Chapter 4",
+          "fr": "Chapitre 4"
+        },
+        {
+          "id": 67,
+          "en": "Chapter 5",
+          "fr": "Chapitre 5"
+        },
+        {
+          "id": 68,
+          "en": "Chapter 6",
+          "fr": "Chapitre 6"
+        },
+        {
+          "id": 69,
+          "en": "Chapter 7",
+          "fr": "Chapitre 7"
+        },
+        {
+          "id": 70,
+          "en": "Chapter 8",
+          "fr": "Chapitre 8"
+        },
+        {
+          "id": 71,
+          "en": "Cornelia Plains",
+          "fr": "Plaines de Cornélia"
+        },
+        {
+          "id": 72,
+          "en": "Ancient Volcano Ring - Gulg",
+          "fr": "Cercle du Mont Gulg"
+        },
+        {
+          "id": 73,
+          "en": "Elven Snowfields",
+          "fr": "Plaines enneigées des Elfes"
+        },
+        {
+          "id": 74,
+          "en": "Melmond Fens",
+          "fr": "Marais de Melmond"
+        },
+        {
+          "id": 75,
+          "en": "Mirage Sandsea",
+          "fr": "Mer de sable des mirages"
+        },
+        {
+          "id": 76,
+          "en": "Bahamut Isles",
+          "fr": "Îles Bahamut"
+        },
+        {
+          "id": 77,
+          "en": "Land of Discord",
+          "fr": "Terre de la Discorde"
+        },
+        {
+          "id": 78,
+          "en": "A new tale has been added to Story Mode!",
+          "fr": "Un nouveau récit a été ajouté au Mode Histoire !"
+        },
+        {
+          "id": 79,
+          "en": "A new tale has been added to Story Mode!",
+          "fr": "Un nouveau récit a été ajouté au Mode Histoire !"
+        },
+        {
+          "id": 80,
+          "en": "A new report has been added!",
+          "fr": "Un nouveau rapport a été ajouté !"
+        },
+        {
+          "id": 81,
+          "en": "A new tale has been added to the Reports!",
+          "fr": "Un nouveau récit a été ajouté aux Rapports !"
+        },
+        {
+          "id": 82,
+          "en": "<U+001E>␁<U+001E>━Set",
+          "fr": "<U+001E>␁<U+001E>━Équiper"
+        },
+        {
+          "id": 83,
+          "en": "<U+001E>、Look",
+          "fr": "<U+001E>、Examiner"
+        },
+        {
+          "id": 84,
+          "en": "<U+0010>ā<U+FF81>[Bonus Line: Lv 2]<U+001B>\nPlay this story?",
+          "fr": "<U+0010>ā<U+FF81>[Ligne bonus : Niv. 2]<U+001B>\nJouer ce récit ?"
+        },
+        {
+          "id": 85,
+          "en": "<U+0010>ā<U+FF81>[Bonus Line: Lv 23]<U+001B>\nPlay this story?",
+          "fr": "<U+0010>ā<U+FF81>[Ligne bonus : Niv. 23]<U+001B>\nJouer ce récit ?"
+        },
+        {
+          "id": 86,
+          "en": "<U+0010>ā<U+FF81>[Bonus Line: Lv 2]<U+001B>\nPlay this story?",
+          "fr": "<U+0010>ā<U+FF81>[Ligne bonus : Niv. 2]<U+001B>\nJouer ce récit ?"
+        },
+        {
+          "id": 87,
+          "en": "<U+0010>ā<U+FF81>[Bonus Line: Lv 14]<U+001B>\nPlay this story?",
+          "fr": "<U+0010>ā<U+FF81>[Ligne bonus : Niv. 14]<U+001B>\nJouer ce récit ?"
+        }
+      ]
+    },
+    {
+      "sub_index": 6,
+      "count": 75,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Old Chaos Shrine (Ω)",
+          "fr": "Ancien Sanctuaire du Chaos (Ω)"
+        },
+        {
+          "id": 1,
+          "en": "Pandaemonium (Ω)",
+          "fr": "Pandaemonium (Ω)"
+        },
+        {
+          "id": 2,
+          "en": "World of Darkness (Ω)",
+          "fr": "Monde des Ténèbres (Ω)"
+        },
+        {
+          "id": 3,
+          "en": "Lunar Subterrane (Ω)",
+          "fr": "Souterrain Lunaire (Ω)"
+        },
+        {
+          "id": 4,
+          "en": "The Rift (Ω)",
+          "fr": "La Faille (Ω)"
+        },
+        {
+          "id": 5,
+          "en": "Kefka's Tower (Ω)",
+          "fr": "Tour de Kefka (Ω)"
+        },
+        {
+          "id": 6,
+          "en": "Planet's Core (Ω)",
+          "fr": "Cœur de la Planète (Ω)"
+        },
+        {
+          "id": 7,
+          "en": "Ultimecia's Castle (Ω)",
+          "fr": "Château d'Ultimecia (Ω)"
+        },
+        {
+          "id": 8,
+          "en": "Crystal World (Ω)",
+          "fr": "Monde de Cristal (Ω)"
+        },
+        {
+          "id": 9,
+          "en": "Dream's End (Ω)",
+          "fr": "Fin du Rêve (Ω)"
+        },
+        {
+          "id": 10,
+          "en": "Edge of Madness (Ω)",
+          "fr": "Confins de la Folie (Ω)"
+        },
+        {
+          "id": 11,
+          "en": "Order's Sanctuary (Ω)",
+          "fr": "Sanctuaire de l'Ordre (Ω)"
+        },
+        {
+          "id": 12,
+          "en": "Old Chaos Shrine",
+          "fr": "Ancien Sanctuaire du Chaos"
+        },
+        {
+          "id": 13,
+          "en": "Pandaemonium",
+          "fr": "Pandaemonium"
+        },
+        {
+          "id": 14,
+          "en": "World of Darkness",
+          "fr": "Monde des Ténèbres"
+        },
+        {
+          "id": 15,
+          "en": "Lunar Subterrane",
+          "fr": "Souterrain Lunaire"
+        },
+        {
+          "id": 16,
+          "en": "The Rift",
+          "fr": "La Faille"
+        },
+        {
+          "id": 17,
+          "en": "Kefka's Tower",
+          "fr": "Tour de Kefka"
+        },
+        {
+          "id": 18,
+          "en": "Planet's Core",
+          "fr": "Cœur de la Planète"
+        },
+        {
+          "id": 19,
+          "en": "Ultimecia's Castle",
+          "fr": "Château d'Ultimecia"
+        },
+        {
+          "id": 20,
+          "en": "Crystal World",
+          "fr": "Monde de Cristal"
+        },
+        {
+          "id": 21,
+          "en": "Dream's End",
+          "fr": "Fin du Rêve"
+        },
+        {
+          "id": 22,
+          "en": "Edge of Madness",
+          "fr": "Confins de la Folie"
+        },
+        {
+          "id": 23,
+          "en": "Order's Sanctuary",
+          "fr": "Sanctuaire de l'Ordre"
+        },
+        {
+          "id": 24,
+          "en": "Empyreal Paradox (Ω)",
+          "fr": "Paradoxe Empyréen (Ω)"
+        },
+        {
+          "id": 25,
+          "en": "Sky Fortress Bahamut (Ω)",
+          "fr": "Forteresse volante Bahamut (Ω)"
+        },
+        {
+          "id": 26,
+          "en": "Orphan's Cradle (Ω)",
+          "fr": "Berceau d'Orphan (Ω)"
+        },
+        {
+          "id": 27,
+          "en": "Empyreal Paradox",
+          "fr": "Paradoxe Empyréen"
+        },
+        {
+          "id": 28,
+          "en": "Sky Fortress Bahamut",
+          "fr": "Forteresse volante Bahamut"
+        },
+        {
+          "id": 29,
+          "en": "Orphan's Cradle",
+          "fr": "Berceau d'Orphan"
+        },
+        {
+          "id": 30,
+          "en": "Pandaemonium - Top Floor",
+          "fr": "Pandaemonium - Dernier étage"
+        },
+        {
+          "id": 31,
+          "en": "Crystal Tower",
+          "fr": "Tour de Cristal"
+        },
+        {
+          "id": 32,
+          "en": "Phantom Train",
+          "fr": "Train Fantôme"
+        },
+        {
+          "id": 33,
+          "en": "M.S. Prima Vista",
+          "fr": "Prima Vista"
+        },
+        {
+          "id": 34,
+          "en": "Old Chaos Shrine (Ω)",
+          "fr": "Ancien Sanctuaire du Chaos (Ω)"
+        },
+        {
+          "id": 35,
+          "en": "Pandaemonium (Ω)",
+          "fr": "Pandaemonium (Ω)"
+        },
+        {
+          "id": 36,
+          "en": "World of Darkness (Ω)",
+          "fr": "Monde des Ténèbres (Ω)"
+        },
+        {
+          "id": 37,
+          "en": "Lunar Subterrane (Ω)",
+          "fr": "Souterrain Lunaire (Ω)"
+        },
+        {
+          "id": 38,
+          "en": "The Rift (Ω)",
+          "fr": "La Faille (Ω)"
+        },
+        {
+          "id": 39,
+          "en": "Kefka's Tower (Ω)",
+          "fr": "Tour de Kefka (Ω)"
+        },
+        {
+          "id": 40,
+          "en": "Planet's Core (Ω)",
+          "fr": "Cœur de la Planète (Ω)"
+        },
+        {
+          "id": 41,
+          "en": "Ultimecia's Castle (Ω)",
+          "fr": "Château d'Ultimecia (Ω)"
+        },
+        {
+          "id": 42,
+          "en": "Crystal World (Ω)",
+          "fr": "Monde de Cristal (Ω)"
+        },
+        {
+          "id": 43,
+          "en": "Dream's End (Ω)",
+          "fr": "Fin du Rêve (Ω)"
+        },
+        {
+          "id": 44,
+          "en": "Empyreal Paradox (Ω)",
+          "fr": "Paradoxe Empyréen (Ω)"
+        },
+        {
+          "id": 45,
+          "en": "Sky Fortress Bahamut (Ω)",
+          "fr": "Forteresse volante Bahamut (Ω)"
+        },
+        {
+          "id": 46,
+          "en": "Orphan's Cradle (Ω)",
+          "fr": "Berceau d'Orphan (Ω)"
+        },
+        {
+          "id": 47,
+          "en": "Edge of Madness (Ω)",
+          "fr": "Confins de la Folie (Ω)"
+        },
+        {
+          "id": 48,
+          "en": "Order's Sanctuary (Ω)",
+          "fr": "Sanctuaire de l'Ordre (Ω)"
+        },
+        {
+          "id": 49,
+          "en": "Old Chaos Shrine",
+          "fr": "Ancien Sanctuaire du Chaos"
+        },
+        {
+          "id": 50,
+          "en": "Pandaemonium",
+          "fr": "Pandaemonium"
+        },
+        {
+          "id": 51,
+          "en": "World of Darkness",
+          "fr": "Monde des Ténèbres"
+        },
+        {
+          "id": 52,
+          "en": "Lunar Subterrane",
+          "fr": "Souterrain Lunaire"
+        },
+        {
+          "id": 53,
+          "en": "The Rift",
+          "fr": "La Faille"
+        },
+        {
+          "id": 54,
+          "en": "Kefka's Tower",
+          "fr": "Tour de Kefka"
+        },
+        {
+          "id": 55,
+          "en": "Planet's Core",
+          "fr": "Cœur de la Planète"
+        },
+        {
+          "id": 56,
+          "en": "Ultimecia's Castle",
+          "fr": "Château d'Ultimecia"
+        },
+        {
+          "id": 57,
+          "en": "Crystal World",
+          "fr": "Monde de Cristal"
+        },
+        {
+          "id": 58,
+          "en": "Dream's End",
+          "fr": "Fin du Rêve"
+        },
+        {
+          "id": 59,
+          "en": "Empyreal Paradox",
+          "fr": "Paradoxe Empyréen"
+        },
+        {
+          "id": 60,
+          "en": "Sky Fortress Bahamut",
+          "fr": "Forteresse volante Bahamut"
+        },
+        {
+          "id": 61,
+          "en": "Orphan's Cradle",
+          "fr": "Berceau d'Orphan"
+        },
+        {
+          "id": 62,
+          "en": "Edge of Madness",
+          "fr": "Confins de la Folie"
+        },
+        {
+          "id": 63,
+          "en": "Order's Sanctuary",
+          "fr": "Sanctuaire de l'Ordre"
+        },
+        {
+          "id": 64,
+          "en": "Phantom Train",
+          "fr": "Train Fantôme"
+        },
+        {
+          "id": 65,
+          "en": "M.S. Prima Vista",
+          "fr": "Prima Vista"
+        },
+        {
+          "id": 66,
+          "en": "Crystal Tower",
+          "fr": "Tour de Cristal"
+        },
+        {
+          "id": 67,
+          "en": "Pandaemonium - Top Floor",
+          "fr": "Pandaemonium - Dernier étage"
+        },
+        {
+          "id": 68,
+          "en": "Cornelia Plains",
+          "fr": "Plaines de Cornélia"
+        },
+        {
+          "id": 69,
+          "en": "Ancient Volcano Ring - Gulg",
+          "fr": "Cercle du Mont Gulg"
+        },
+        {
+          "id": 70,
+          "en": "Elven Snowfields",
+          "fr": "Plaines enneigées des Elfes"
+        },
+        {
+          "id": 71,
+          "en": "Melmond Fens",
+          "fr": "Marais de Melmond"
+        },
+        {
+          "id": 72,
+          "en": "Mirage Sandsea",
+          "fr": "Mer de sable des mirages"
+        },
+        {
+          "id": 73,
+          "en": "Bahamut Isles",
+          "fr": "Îles Bahamut"
+        },
+        {
+          "id": 74,
+          "en": "Land of Discord",
+          "fr": "Terre de la Discorde"
+        }
+      ]
+    },
+    {
+      "sub_index": 7,
+      "count": 19,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Destination",
+          "fr": "Destination"
+        },
+        {
+          "id": 1,
+          "en": "Back <U+001E>⼁",
+          "fr": "Retour <U+001E>⼁"
+        },
+        {
+          "id": 2,
+          "en": "Teleport?",
+          "fr": "Se téléporter ?"
+        },
+        {
+          "id": 3,
+          "en": "Castle Cornelia",
+          "fr": "Château de Cornélia"
+        },
+        {
+          "id": 4,
+          "en": "Pravoka",
+          "fr": "Pravoka"
+        },
+        {
+          "id": 5,
+          "en": "Crescent Lake",
+          "fr": "Lac du Croissant"
+        },
+        {
+          "id": 6,
+          "en": "Elven Castle",
+          "fr": "Château des Elfes"
+        },
+        {
+          "id": 7,
+          "en": "Marsh Cave",
+          "fr": "Grotte des Marais"
+        },
+        {
+          "id": 8,
+          "en": "Melmond",
+          "fr": "Melmond"
+        },
+        {
+          "id": 9,
+          "en": "Cavern of Earth",
+          "fr": "Caverne de la Terre"
+        },
+        {
+          "id": 10,
+          "en": "Lufenia",
+          "fr": "Lufénia"
+        },
+        {
+          "id": 11,
+          "en": "Mirage Tower",
+          "fr": "Tour Mirage"
+        },
+        {
+          "id": 12,
+          "en": "Gaia",
+          "fr": "Gaïa"
+        },
+        {
+          "id": 13,
+          "en": "Citadel of Trials",
+          "fr": "Citadelle des Épreuves"
+        },
+        {
+          "id": 14,
+          "en": "Dragon Caves",
+          "fr": "Grottes des Dragons"
+        },
+        {
+          "id": 15,
+          "en": "Onrac",
+          "fr": "Onrac"
+        },
+        {
+          "id": 16,
+          "en": "Shinryu's Isle",
+          "fr": "Île de Shinryu"
+        },
+        {
+          "id": 17,
+          "en": "Land of Discord",
+          "fr": "Terre de la Discorde"
+        },
+        {
+          "id": 18,
+          "en": "Western Keep",
+          "fr": "Donjon de l'Ouest"
+        }
+      ]
+    },
+    {
+      "sub_index": 8,
+      "count": 53,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Initial Stage Bravery",
+          "fr": "Bravoure de zone initiale"
+        },
+        {
+          "id": 1,
+          "en": "Stage Bravery Recovery Time",
+          "fr": "Récupération Bravoure de zone"
+        },
+        {
+          "id": 2,
+          "en": "Banish Trap Damage",
+          "fr": "Dégâts piège Bannissement"
+        },
+        {
+          "id": 3,
+          "en": "Warp Damage",
+          "fr": "Dégâts de téléportation"
+        },
+        {
+          "id": 4,
+          "en": "Critical Hit Rate",
+          "fr": "Taux de coups critiques"
+        },
+        {
+          "id": 5,
+          "en": "Critical Damage",
+          "fr": "Dégâts critiques"
+        },
+        {
+          "id": 6,
+          "en": "EX Core Appearance Rate",
+          "fr": "Apparition des EX Cores"
+        },
+        {
+          "id": 7,
+          "en": "EX Core Absorption",
+          "fr": "Absorption des EX Cores"
+        },
+        {
+          "id": 8,
+          "en": "EX Force Absorption",
+          "fr": "Absorption de Force EX"
+        },
+        {
+          "id": 9,
+          "en": "EX Mode Duration",
+          "fr": "Durée du Mode EX"
+        },
+        {
+          "id": 10,
+          "en": "Wall Rush Damage",
+          "fr": "Dégâts de Projection"
+        },
+        {
+          "id": 11,
+          "en": "Bravery Bonus",
+          "fr": "Bonus de Bravoure"
+        },
+        {
+          "id": 12,
+          "en": "Stage bravery at start of battle\nchanges based on set percentage.\n<U+0010>Ɓ<U+FF01>Does not apply to Story Mode<U+001B>",
+          "fr": "Modifie la Bravoure de zone initiale\nselon le pourcentage défini.\n<U+0010>Ɓ<U+FF01>Sans effet en Mode Histoire<U+001B>"
+        },
+        {
+          "id": 13,
+          "en": "Time required for stage bravery\nto recover changes based on set\npercentage.",
+          "fr": "Modifie le temps de récupération\nde la Bravoure de zone selon le\npourcentage défini."
+        },
+        {
+          "id": 14,
+          "en": "Damage received when caught in\nBanish Traps changes based on set\npercentage.",
+          "fr": "Modifie les dégâts subis dans les\npièges Bannissement selon le\npourcentage défini."
+        },
+        {
+          "id": 15,
+          "en": "Damage received when warped from\nBanish Traps changes based on set\npercentage.",
+          "fr": "Modifie les dégâts subis lors d'une\ntéléportation de piège selon le\npourcentage défini."
+        },
+        {
+          "id": 16,
+          "en": "Set critical hit rate chances.\nThe higher the number the more\nlikely critical hits occur, while\nsetting this to 0 disables critical hits.",
+          "fr": "Définit le taux de coups critiques.\nPlus la valeur est élevée, plus ils\nsont fréquents ; à 0, ils sont\ndésactivés."
+        },
+        {
+          "id": 17,
+          "en": "Set damage inflicted as a percentage\nwhen critical hits connect.\n<U+0010>Ɓ<U+FF01>Does not apply to Story Mode<U+001B>",
+          "fr": "Définit les dégâts infligés (%)\nlors des coups critiques.\n<U+0010>Ɓ<U+FF01>Sans effet en Mode Histoire<U+001B>"
+        },
+        {
+          "id": 18,
+          "en": "Select one of four settings\nfor frequency of EX Cores appearing.\nSelecting 0 will make none appear.",
+          "fr": "Choisissez l'un des quatre réglages\nde fréquence des EX Cores.\nÀ 0, aucun EX Core n'apparaît."
+        },
+        {
+          "id": 19,
+          "en": "Set how much the EX Gauge rises\nwhen an EX Core is obtained.\nSelecting 0 will make the gauge\nremain static.",
+          "fr": "Définit le gain de Jauge EX lors\nde la prise d'un EX Core.\nÀ 0, la jauge reste fixe."
+        },
+        {
+          "id": 20,
+          "en": "EX Point Multiplier (Force)\nSet how much the EX Gauge rises when\nEX Force is absorbed. Selecting 0\nwill make the gauge remain static.",
+          "fr": "Multiplicateur EX (Force)\nDéfinit le gain de Jauge EX lors de\nl'absorption de Force EX. À 0,\nla jauge reste fixe."
+        },
+        {
+          "id": 21,
+          "en": "Set duration of EX Mode in seconds.\nDoes not include boost via equipment.",
+          "fr": "Définit la durée du Mode EX (en s).\nN'inclut pas les bonus d'équipement."
+        },
+        {
+          "id": 22,
+          "en": "Select how much additional damage (%)\nis inflicted upon receiving Wall Rush\ndamage.",
+          "fr": "Définit les dégâts supplémentaires (%)\ninfligés lors d'une Projection."
+        },
+        {
+          "id": 23,
+          "en": "Select a percentage to increase\ninitial bravery by. Selecting +\nincreases, and - decreases bravery.\n<U+0010>Ɓ<U+FF01>Does not affect Story Mode<U+001B>",
+          "fr": "Définit le modificateur (%) de la\nBravoure initiale. + l'augmente,\n- la diminue.\n<U+0010>Ɓ<U+FF01>Sans effet en Mode Histoire<U+001B>"
+        },
+        {
+          "id": 24,
+          "en": "Official",
+          "fr": "Officielle"
+        },
+        {
+          "id": 25,
+          "en": "Off. (Skill)",
+          "fr": "Off. (Talent)"
+        },
+        {
+          "id": 26,
+          "en": "EX-Centric",
+          "fr": "Axe EX"
+        },
+        {
+          "id": 27,
+          "en": "AST-Centric",
+          "fr": "Axe Assaut"
+        },
+        {
+          "id": 28,
+          "en": "BRV-Centric",
+          "fr": "Axe Bravoure"
+        },
+        {
+          "id": 29,
+          "en": "Stage Bravery",
+          "fr": "Bravoure de zone"
+        },
+        {
+          "id": 30,
+          "en": "Assist Break Rate",
+          "fr": "Taux Choc d'assaut"
+        },
+        {
+          "id": 31,
+          "en": "EX Break Rate",
+          "fr": "Taux Choc EX"
+        },
+        {
+          "id": 32,
+          "en": "Select either 100 or 0.\nSelecting 0 will disable receiving\nstage bravery upon breaking opponent.",
+          "fr": "Choisissez 100 ou 0.\nÀ 0, le gain de Bravoure de zone\naprès un Choc est désactivé."
+        },
+        {
+          "id": 33,
+          "en": "Select either 100 or 0.\nSelecting 0 will disable Assist Breaks.",
+          "fr": "Choisissez 100 ou 0.\nÀ 0, les Chocs d'assaut sont\ndésactivés."
+        },
+        {
+          "id": 34,
+          "en": "Select either 100 or 0.\nSelecting 0 will disable EX Breaks.",
+          "fr": "Choisissez 100 ou 0.\nÀ 0, les Chocs EX sont\ndésactivés."
+        },
+        {
+          "id": 35,
+          "en": "EX Revenge Duration",
+          "fr": "Durée Vengeance EX"
+        },
+        {
+          "id": 36,
+          "en": "Assist Gauge Charge (Attack)",
+          "fr": "Charge Jauge d'assaut (Attaque)"
+        },
+        {
+          "id": 37,
+          "en": "Assist Gauge Charge (Hit)",
+          "fr": "Charge Jauge d'assaut (Impact)"
+        },
+        {
+          "id": 38,
+          "en": "Assist Lock Duration",
+          "fr": "Durée Blocage d'assaut"
+        },
+        {
+          "id": 39,
+          "en": "Assist Gauge Depletion Rate",
+          "fr": "Baisse de la Jauge d'assaut"
+        },
+        {
+          "id": 40,
+          "en": "EX Damage from Assist Attack",
+          "fr": "Dégâts EX par attaque d'assaut"
+        },
+        {
+          "id": 41,
+          "en": "Set a percentage by which the Assist\nGauge increases by when using an attack.",
+          "fr": "Définit le gain (%) de Jauge d'assaut\nlors du lancement d'une attaque."
+        },
+        {
+          "id": 42,
+          "en": "Set a percentage by which the Assist\nGauge increases by when an attack\nconnects.",
+          "fr": "Définit le gain (%) de Jauge d'assaut\nlorsqu'une attaque touche."
+        },
+        {
+          "id": 43,
+          "en": "Sets how long an Assist Lock lasts\nvia percentage.\nSelecting 0 dissolves an Assist Lock\nimmediately.",
+          "fr": "Définit la durée (%) d'un Blocage\nd'assaut.\nÀ 0, le blocage est annulé\nimmédiatement."
+        },
+        {
+          "id": 44,
+          "en": "Set how quickly the Assist Gauge\ndepletes by (%).\nSelecting 0 will disable depletion\nof the gauge.",
+          "fr": "Définit la vitesse de baisse (%) de\nla Jauge d'assaut.\nÀ 0, la jauge ne baisse pas."
+        },
+        {
+          "id": 45,
+          "en": "Set how much the EX Gauge depletes by\n(%) when an Assist Attack connects.",
+          "fr": "Définit la baisse (%) de Jauge EX\nlorsqu'une attaque d'assaut touche."
+        },
+        {
+          "id": 46,
+          "en": "Set duration of EX Revenge in seconds.\nDoes not include boost via equipment.",
+          "fr": "Définit la durée de la Vengeance EX\n(en s). N'inclut pas les bonus\nd'équipement."
+        },
+        {
+          "id": 47,
+          "en": "Standard rule for Group Battles with breakable\naccessories and powerful Summonstones disabled.",
+          "fr": "Règle standard pour les combats d'équipe : accessoires\nfragiles et Chimérites puissantes désactivés."
+        },
+        {
+          "id": 48,
+          "en": "A technical rule for those who wish to focus\non skilled action battles.",
+          "fr": "Règle technique destinée à ceux qui privilégient\ndes duels basés sur la maîtrise pure."
+        },
+        {
+          "id": 49,
+          "en": "A rule making EX Force easier to absorb and EX Mode last longer.",
+          "fr": "Règle facilitant l'absorption de Force EX et prolongeant le Mode EX."
+        },
+        {
+          "id": 50,
+          "en": "A rule focused on the use of support by making the\nAssist Gauge fill more rapidly and deplete slower.",
+          "fr": "Règle axée sur le soutien : la Jauge d'assaut se\nremplit plus vite et se vide plus lentement."
+        },
+        {
+          "id": 51,
+          "en": "A dynamic rule that makes bravery stats change rapidly.",
+          "fr": "Règle dynamique faisant varier rapidement la Bravoure."
+        },
+        {
+          "id": 52,
+          "en": "Choose original battle rules of your own design.",
+          "fr": "Choisissez des règles de combat personnalisées."
+        }
+      ]
+    },
+    {
+      "sub_index": 9,
+      "count": 21,
+      "entries": [
+        {
+          "id": 0,
+          "en": "World Map",
+          "fr": "Carte du monde"
+        },
+        {
+          "id": 1,
+          "en": "◆The Basics",
+          "fr": "◆Les bases"
+        },
+        {
+          "id": 2,
+          "en": "◆Saves",
+          "fr": "◆Sauvegardes"
+        },
+        {
+          "id": 3,
+          "en": "◆Light Orbs (Powers of the Dead)",
+          "fr": "◆Orbes de lumière (Pouvoir des défunts)"
+        },
+        {
+          "id": 4,
+          "en": "◆Battles",
+          "fr": "◆Combats"
+        },
+        {
+          "id": 5,
+          "en": "◆Moogle Shops",
+          "fr": "◆Boutiques Mog"
+        },
+        {
+          "id": 6,
+          "en": "◆Bonus Lines",
+          "fr": "◆Lignes bonus"
+        },
+        {
+          "id": 7,
+          "en": "◆Teleport Stones",
+          "fr": "◆Pierres de téléportation"
+        },
+        {
+          "id": 8,
+          "en": "Now let's go over the basic world map controls, kupo!\n<U+0010>脁<U+FF81>\n　・<U+001E>⼁: Attack\n　・<U+001E>㄁: Dodge/Enter Gateway\n　・<U+001E>Ⰱ<U+001E>ⴁ: Rotate camera\n　・<U+001E>␁<U+001E>━: Bring up world map\n<U+001B>\nWhen you see a button icon appear, press it\nto enact a conditional action, kupo!",
+          "fr": "Voyons maintenant les commandes de base sur la\ncarte du monde, kupo !\n<U+0010>脁<U+FF81>\n　・<U+001E>⼁ : Attaquer\n　・<U+001E>㄁ : Esquiver / Entrer dans un Portail\n　・<U+001E>Ⰱ<U+001E>ⴁ : Pivoter la caméra\n　・<U+001E>␁<U+001E>━ : Afficher la carte du monde\n<U+001B>\nQuand une icône de touche apparaît, appuie\ndessus pour exécuter l'action, kupo !"
+        },
+        {
+          "id": 9,
+          "en": "Honestly, I want to stay outside where it's safe,\nkupo...but then the fight would never end, kupo!\nYou can progress the story by <U+0010>脁<U+FF81>unlocking gateways,\nkupo<U+001B>.\n\nIf you get lost, remember to look for\n<U+0010>脁<U+FF81>black-trimmed gateways emitting red light<U+001B>, kupo!\nRed gateways have to be explored to progress\nthe story; there's no getting around it, kupo.",
+          "fr": "Franchement, je préférerais rester bien à l'abri,\nkupo... mais le combat ne finirait jamais, kupo !\nTu avances dans l'histoire en <U+0010>脁<U+FF81>débloquant les\nPortails, kupo<U+001B>.\n\nSi tu es perdu, cherche les <U+0010>脁<U+FF81>Portails bordés de\nnoir émettant une lueur rouge<U+001B>, kupo ! Ils sont\nobligatoires pour progresser dans le récit, kupo."
+        },
+        {
+          "id": 10,
+          "en": "Another type of gateway you'll see are the\n<U+0010>脁<U+FF81>blue gateways<U+001B>, kupo. These don't\naffect the story, but can be <U+0010>脁<U+FF81>reentered as\nmany times as you like<U+001B>, kupo.\nThese gateways are also known to have the\n<U+0010>膁<U+FF01>Stigma of Chaos<U+001B> <U+0010>脁<U+FF81>right by the entrance<U+001B>, kupo.\n\nIn either case, <U+0010>脁<U+FF81>you can return to\nthe world map by selecting \"Exit Gateway\"<U+001B>, kupo!",
+          "fr": "Tu croiseras aussi des <U+0010>脁<U+FF81>Portails bleus<U+001B>, kupo.\nIls n'affectent pas l'histoire, mais tu peux y\n<U+0010>脁<U+FF81>entrer autant de fois que tu veux<U+001B>, kupo.\nIls abritent aussi un <U+0010>膁<U+FF01>Stigmate de Chaos<U+001B> <U+0010>脁<U+FF81>juste à\nl'entrée<U+001B>, kupo.\n\nDans tous les cas, <U+0010>脁<U+FF81>choisis « Quitter le Portail »\npour revenir sur la carte du monde<U+001B>, kupo !"
+        },
+        {
+          "id": 11,
+          "en": "If you want to exit the Story Mode, press <U+0010>膁<U+FF01>Save and Quit<U+001B>,\nkupo. It's a useful feature that saves all your progress\nand allows you to try out the other game modes, kupo!\n\nBut you can only save <U+0010>脁<U+FF81>once per battle<U+001B>, so if you're\nplaying another chapter, you'll lose your existing save,\nkupo.\n\nOh, but <U+0010>脁<U+FF81>any prizes you've received will be kept<U+001B>, kupo!",
+          "fr": "Pour quitter le Mode Histoire, choisis <U+0010>膁<U+FF01>Sauvegarder\net quitter<U+001B>, kupo. Ça sauvegarde ta progression et\nte permet d'essayer les autres modes, kupo !\n\nMais tu ne peux sauvegarder qu'<U+0010>脁<U+FF81>une fois par\ncombat<U+001B> : lancer un autre chapitre effacera ta\nsauvegarde en cours, kupo.\n\nPar contre, <U+0010>脁<U+FF81>tous tes gains sont conservés<U+001B>, kupo !"
+        },
+        {
+          "id": 12,
+          "en": "The <U+0010>膁<U+FF01>orbs of light<U+001B> you see everywhere\n<U+0010>脁<U+FF81>turn into power if you attack them<U+001B>, kupo.\n\nNothing happens with just one orb, but you'll <U+0010>脁<U+FF81>\ngain a skill if you collect four orbs<U+001B>, kupo!\nThey seem to create a <U+0010>膁<U+FF01>chain skill<U+001B>.\n\nEven I don't know the exact principles, but I'll\nsummarize what I do know, kupo!",
+          "fr": "Les <U+0010>膁<U+FF01>orbes de lumière<U+001B> que tu vois un peu partout\n<U+0010>脁<U+FF81>se changent en énergie si tu les frappes<U+001B>, kupo.\n\nRien ne se passe avec un seul orbe, mais tu\n<U+0010>脁<U+FF81>gagnes une compétence tous les quatre orbes<U+001B>, kupo !\nCela forme une <U+0010>膁<U+FF01>compétence de chaîne<U+001B>.\n\nJ'ignore comment ça marche exactement, mais je\nvais te résumer tout ce que je sais, kupo !"
+        },
+        {
+          "id": 13,
+          "en": "<U+0010>脁<U+FF81>　★Collect four to gain a skill.\n　★Colored aura surrounds you when attacking an orb.\n　★Color changes with each orb collected.\n　★Skill gained depends on the aura's color\n　　after collecting four orbs.<U+001B>\n\nThe color of the aura won't turn into anything\nbad, so hit those orbs with abandon, kupo!",
+          "fr": "<U+0010>脁<U+FF81>　★Collectes-en quatre pour gagner une compétence.\n　★Une aura colorée t'entoure en frappant un orbe.\n　★La couleur change à chaque orbe absorbé.\n　★La compétence obtenue dépend de la couleur\n　　de l'aura au quatrième orbe.<U+001B>\n\nLa couleur de l'aura n'a aucun effet néfaste,\nalors frappe ces orbes sans retenue, kupo !"
+        },
+        {
+          "id": 14,
+          "en": "You're forced into battle if <U+0010>膁<U+FF01>manikins<U+001B> outside\nof the gateways attack and hit you. <U+0010>脁<U+FF81>If you\ndon't want to fight, stay away from them<U+001B>, kupo!\n\n<U+0010>脁<U+FF81>By initiating the attack, you can start the\nbattle with the enemy's bravery at zero<U+001B>, kupo.\n\n<U+0010>脁<U+FF81>If you escape a battle, you lose your KP by 20%<U+001B>,\nbut the enemy disappears, too, kupo!",
+          "fr": "Un combat se déclenche si les <U+0010>膁<U+FF01>simulacres<U+001B> hors\ndes Portails te touchent. <U+0010>脁<U+FF81>Si tu veux éviter le\ncombat, reste à distance<U+001B>, kupo !\n\n<U+0010>脁<U+FF81>En attaquant le premier, tu entames le duel\navec la Bravoure ennemie à zéro<U+001B>, kupo.\n\n<U+0010>脁<U+FF81>Fuir un combat te fait perdre 20 % de tes PK<U+001B>,\nmais l'ennemi disparaît aussi, kupo !"
+        },
+        {
+          "id": 15,
+          "en": "Talk to a moogle in the field to spend your KP\nto shop at the <U+0010>膁<U+FF01>Moogle Shops<U+001B>, kupo.\n\n<U+0010>脁<U+FF81>The merchandise lineup differs by branch<U+001B>, but\nthe <U+0010>膁<U+FF01>Rosetta Stone<U+001B> is sold in all shops. It adds\nan accessory slot! Highly recommended, kupo!\n\nThe apprentice who only sold rocks? While you were\n<U+0010>脁<U+FF81>earning KP<U+001B>, he's been working hard, too, kupo!",
+          "fr": "Parle à un Mog sur le terrain pour dépenser tes PK\ndans les <U+0010>膁<U+FF01>Boutiques Mog<U+001B>, kupo.\n\n<U+0010>脁<U+FF81>Les articles varient selon l'échoppe<U+001B>, mais la\n<U+0010>膁<U+FF01>Pierre de Rosette<U+001B> est vendue partout : elle ajoute\nun emplacement d'accessoire ! Indispensable, kupo !\n\nL'apprenti qui ne vendait que des cailloux ? Pendant\nque tu <U+0010>脁<U+FF81>gagnais des PK<U+001B>, il a bien bossé aussi, kupo !"
+        },
+        {
+          "id": 16,
+          "en": "The apprentice's shop has <U+0010>膁<U+FF01>limited items<U+001B>\nthat you can buy only one at a time, kupo.\n\nLimited items are added when:<U+0010>脁<U+FF81>\n・you have enough KP for the item to be stocked, and\n・the stock is scheduled to arrive that day<U+001B>.\n\nItems are stocked <U+0010>膁<U+FF01>the day after Bonus Day<U+001B>, kupo!\nCheck the <U+0010>膁<U+FF01>calendar<U+001B> on the customization screen, kupo.",
+          "fr": "La boutique de l'apprenti propose des <U+0010>膁<U+FF01>articles\nlimités<U+001B> achetables à l'unité, kupo.\n\nIls arrivent en rayon lorsque :<U+0010>脁<U+FF81>\n・tu as assez de PK pour débloquer l'article, et\n・le réassort est prévu ce jour-là<U+001B>.\n\nLe réassort a lieu <U+0010>膁<U+FF01>le lendemain du Jour bonus<U+001B>, kupo !\nConsulte le <U+0010>膁<U+FF01>calendrier<U+001B> dans Personnalisation, kupo."
+        },
+        {
+          "id": 17,
+          "en": "Oh, and keep this in mind, kupo.\nLimited items can be <U+0010>脁<U+FF81>things you can buy and\nthe shop will restock the following week<U+001B>,\nsuch as Elixirs, or <U+0010>脁<U+FF81>one-of-a-kind items<U+001B>,\nsuch as Summonstones, kupo.",
+          "fr": "Oh, et retiens bien ceci, kupo.\nLes articles limités peuvent être <U+0010>脁<U+FF81>des objets\nréapprovisionnés la semaine suivante<U+001B> (comme les\nÉlixirs) ou des <U+0010>脁<U+FF81>pièces uniques<U+001B> (comme les\nChimérites), kupo."
+        },
+        {
+          "id": 18,
+          "en": "Oh yeah! Just like the shop in the customization menu,\nMoogle Shops have <U+0010>膁<U+FF01>special sale days<U+001B>, too, kupo!\n\nDiscount rates differ by item, but some items\ncan be purchased at <U+0010>脁<U+FF81>up to half price<U+001B>, kupo!\n\nSo which day is it, you ask?\n<U+0010>脁<U+FF81>Every Bonus Day is a special sale day<U+001B>, kupo!\nLooking forward to serving you, kupo.",
+          "fr": "Ah oui ! Comme la boutique du menu Personnalisation,\nles Boutiques Mog ont des <U+0010>膁<U+FF01>jours de soldes<U+001B>, kupo !\n\nLes remises varient selon les objets, mais certains\nsont vendus <U+0010>脁<U+FF81>jusqu'à moitié prix<U+001B>, kupo !\n\nTu te demandes quel jour ?\n<U+0010>脁<U+FF81>Chaque Jour bonus est un jour de soldes<U+001B>, kupo !\nAu plaisir de te servir, kupo."
+        },
+        {
+          "id": 19,
+          "en": "Gateways have a level of strength at which they are\nto be entered. <U+0010>膁<U+FF01>The bonus line<U+001B> indicates that level, kupo!\n\nFight battles at a level <U+0010>脁<U+FF81>lower than the bonus line\nto earn bonuses<U+001B>, kupo. But if your level is <U+0010>脁<U+FF81>over\nthe bonus line, you lose KP<U+001B>, kupo...\n\n<U+0010>膁<U+FF01>Adjust your level<U+001B> to earn KP in the gateways, kupo!",
+          "fr": "Les Portails ont un niveau de puissance conseillé.\nLa <U+0010>膁<U+FF01>ligne bonus<U+001B> indique ce palier, kupo !\n\nCombats à un niveau <U+0010>脁<U+FF81>inférieur à la ligne bonus\npour gagner des bonus<U+001B>, kupo. Mais si ton niveau\n<U+0010>脁<U+FF81>dépasse la ligne bonus, tu perds des PK<U+001B>, kupo...\n\n<U+0010>膁<U+FF01>Ajuste ton niveau<U+001B> pour amasser des PK, kupo !"
+        },
+        {
+          "id": 20,
+          "en": "In the 13th conflict, you can use <U+0010>膁<U+FF01>Teleport\nStones<U+001B> to enter Chaos's lair, kupo!\n\nApproach one and touch it to show the map;\npress <U+001E>ȁ to select your destination,\nand BAM! You're there, kupo!\n\nIf you see a lot of Teleport Stones, you might <U+0010>脁<U+FF81>gain\nmore destinations as you progress the story<U+001B>, kupo.",
+          "fr": "Lors du 13e conflit, utilise les <U+0010>膁<U+FF01>Pierres de\ntéléportation<U+001B> pour gagner l'antre de Chaos, kupo !\n\nTouche une pierre pour ouvrir la carte, choisis\nta destination avec <U+001E>ȁ, et paf ! Te voilà\narrivé, kupo !\n\nSi tu vois plusieurs pierres, tu <U+0010>脁<U+FF81>débloqueras\nd'autres destinations en avançant<U+001B>, kupo."
+        }
+      ]
+    }
+  ]
+}

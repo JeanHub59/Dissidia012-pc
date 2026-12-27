@@ -1,0 +1,31 @@
+{
+  "type": "arc",
+  "hash": "F8ED389A",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Why not break her now?",
+          "fr": "Pourquoi ne pas la briser dès maintenant ?"
+        },
+        {
+          "id": 1,
+          "en": "So fragile...it would be simple.",
+          "fr": "Elle est si fragile. Ce serait facile."
+        },
+        {
+          "id": 2,
+          "en": "I wanna have some fun!\nAfter all, she's a―",
+          "fr": "J'ai encore envie de m'amuser !\nAprès tout, c'est..."
+        },
+        {
+          "id": 3,
+          "en": "good ol' friend of mine.",
+          "fr": "une de mes vieilles amies."
+        }
+      ]
+    }
+  ]
+}

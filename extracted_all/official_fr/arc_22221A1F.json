@@ -1,0 +1,51 @@
+{
+  "type": "arc",
+  "hash": "22221A1F",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "It's because I have friends that I can fight!",
+          "fr": "C'est parce que j'ai des amis que je\npeux me battre !"
+        },
+        {
+          "id": 1,
+          "en": "Both light and darkness give me\nthe guidance I need. Thus―",
+          "fr": "La lumière comme les ténèbres\nme guident. Ainsi..."
+        },
+        {
+          "id": 2,
+          "en": "I can turn darkness―",
+          "fr": "je peux transformer le pouvoir des ténèbres..."
+        },
+        {
+          "id": 3,
+          "en": "into hallowed light!",
+          "fr": "en un halo de lumière !"
+        },
+        {
+          "id": 4,
+          "en": "Behold!",
+          "fr": "Regarde !"
+        },
+        {
+          "id": 5,
+          "en": "You're naïve, Cecil.",
+          "fr": "Tu es bien naïf, Cecil."
+        },
+        {
+          "id": 6,
+          "en": "Even knowing betrayal and despair,\nyou would depend on the whims of others?",
+          "fr": "Même en connaissant la trahison et le désespoir,\ntu continuerais à te plier aux caprices des autres ?"
+        },
+        {
+          "id": 7,
+          "en": "I swear on this blade―\nI will not be dissuaded!",
+          "fr": "Je jure sur cette lame que rien\nne pourra m'en dissuader."
+        }
+      ]
+    }
+  ]
+}

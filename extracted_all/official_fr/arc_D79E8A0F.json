@@ -1,0 +1,66 @@
+{
+  "type": "arc",
+  "hash": "D79E8A0F",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Well, that's that.",
+          "fr": "Eh bien, voilà."
+        },
+        {
+          "id": 1,
+          "en": "Tidus! Where are you?",
+          "fr": "Tidus, où es-tu ?"
+        },
+        {
+          "id": 2,
+          "en": "Don't know where he is, but he's fine!",
+          "fr": "Je ne sais pas où il est, mais il s'en tire\nbien."
+        },
+        {
+          "id": 3,
+          "en": "Hold on. You're Tidus's father, aren't you?\nWhat did you do to him?",
+          "fr": "Une seconde... Tu es le père de Tidus,\nn'est-ce pas ? Que lui as-tu fait ?"
+        },
+        {
+          "id": 4,
+          "en": "Didn't do a damned thing.",
+          "fr": "Strictement rien."
+        },
+        {
+          "id": 5,
+          "en": "I've been told there's no point\nin me fighting him yet.",
+          "fr": "Mais je ne peux me battre contre lui\npour le moment. Ça n'a aucun intérêt."
+        },
+        {
+          "id": 6,
+          "en": "Tidus has been looking forward\nto settling things with you.",
+          "fr": "Tidus avait hâte de se réconcilier avec toi."
+        },
+        {
+          "id": 7,
+          "en": "Don't tell me you ran from the fight.",
+          "fr": "Ne me dis pas que tu as fui le\ncombat."
+        },
+        {
+          "id": 8,
+          "en": "That wasn't funny, kid.",
+          "fr": "Tu crois faire de l'humour, fiston ?"
+        },
+        {
+          "id": 9,
+          "en": "Everyone's getting in my way,\nand it's kinda ticking me off.",
+          "fr": "Tu sais, les gens n'arrêtent pas de venir en\ntravers de mon chemin et ça m'exaspère."
+        },
+        {
+          "id": 10,
+          "en": "Think I'll take it out on you!",
+          "fr": "Tu vas payer pour tous les autres !"
+        }
+      ]
+    }
+  ]
+}

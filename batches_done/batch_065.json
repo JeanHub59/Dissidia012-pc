@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "K00000",
+    "fr": "Fermer le menu de pause."
+  },
+  {
+    "id": "K00001",
+    "fr": "Revenir à la sélection de l'arène et des règles."
+  },
+  {
+    "id": "K00002",
+    "fr": "Affronter le même adversaire dans la même arène."
+  },
+  {
+    "id": "K00003",
+    "fr": "Revenir à la sélection des personnages."
+  },
+  {
+    "id": "K00004",
+    "fr": "Quitter le combat et revenir au menu de départ."
+  },
+  {
+    "id": "K00005",
+    "fr": "Combattre à nouveau dans la même arène."
+  },
+  {
+    "id": "K00006",
+    "fr": "Quitter le combat et revenir au salon."
+  },
+  {
+    "id": "K00007",
+    "fr": "Passer au combat suivant."
+  },
+  {
+    "id": "K00008",
+    "fr": "Recommencer ce combat."
+  },
+  {
+    "id": "K00009",
+    "fr": "Choisir d'autres personnages et relancer le duel\n<U+0010>Ɓ<U+FF01>Option de débogage ! Absente du jeu final<U+001B>"
+  },
+  {
+    "id": "K00010",
+    "fr": "Quitter et revenir au choix des personnages\n<U+0010>Ɓ<U+FF01>Option de débogage ! Absente du jeu final<U+001B>"
+  },
+  {
+    "id": "K00011",
+    "fr": "Quitter le mode combat et revenir au menu\n<U+0010>Ɓ<U+FF01>Option de débogage ! Absente du jeu final<U+001B>"
+  },
+  {
+    "id": "K00012",
+    "fr": "Changer de personnages, puis combattre dans la même arène."
+  },
+  {
+    "id": "K00013",
+    "fr": "Revenir au menu principal."
+  },
+  {
+    "id": "K00014",
+    "fr": "Quitter le combat et afficher les résultats."
+  },
+  {
+    "id": "K00015",
+    "fr": "Reprendre le combat."
+  },
+  {
+    "id": "K00016",
+    "fr": "Quitter le combat et revenir au salon\n<U+0010>Ɓ<U+FF01>Option de débogage ! Absente du jeu final<U+001B>"
+  },
+  {
+    "id": "K00017",
+    "fr": "Affronter le même rival dans la même arène\n<U+0010>Ɓ<U+FF01>dans le jeu final, renvoie au choix du personnage<U+001B>"
+  },
+  {
+    "id": "K00018",
+    "fr": "Garder la connexion et choisir un personnage\n<U+0010>Ɓ<U+FF01>dans le jeu final, connecte au choix du personnage<U+001B>"
+  },
+  {
+    "id": "K00019",
+    "fr": "Changer de personnage et proposer une revanche\n<U+0010>Ɓ<U+FF01>Dans le jeu final, renvoie au choix du personnage<U+001B>"
+  },
+  {
+    "id": "K00020",
+    "fr": "Quitter l'adversaire et revenir au salon\n<U+0010>Ɓ<U+FF01>Dans le jeu final, renvoie au choix du personnage<U+001B>"
+  },
+  {
+    "id": "K00021",
+    "fr": "Quitter le sans-fil et revenir au menu\n<U+0010>Ɓ<U+FF01>Dans le jeu final, renvoie au choix du personnage<U+001B>"
+  },
+  {
+    "id": "K00022",
+    "fr": "Recommencer le niveau actuel depuis le début."
+  },
+  {
+    "id": "K00023",
+    "fr": "Quitter le niveau et revenir au choix du chapitre."
+  },
+  {
+    "id": "K00024",
+    "fr": "Quitter le niveau et revenir au menu.\n<U+0010>Ɓ<U+FF01>Option de débogage ! Absente du jeu final.<U+001B>"
+  },
+  {
+    "id": "K00025",
+    "fr": "Sélectionner un personnage."
+  },
+  {
+    "id": "K00026",
+    "fr": "Passer la scène."
+  },
+  {
+    "id": "K00027",
+    "fr": "Lancer la scène."
+  },
+  {
+    "id": "K00028",
+    "fr": "En attente de l'adversaire..."
+  },
+  {
+    "id": "K00029",
+    "fr": "L'adversaire choisit un personnage..."
+  },
+  {
+    "id": "K00030",
+    "fr": "Le combat va commencer avec ces personnages."
+  },
+  {
+    "id": "K00031",
+    "fr": "Quitter le combat et revenir à l'écran titre.\n<U+0010>Ɓ<U+FF01>Option inutilisée dans le jeu final"
+  },
+  {
+    "id": "K00032",
+    "fr": "Retenter ce même combat."
+  },
+  {
+    "id": "K00033",
+    "fr": "Revenir à l'écran titre."
+  },
+  {
+    "id": "K00034",
+    "fr": "Revenir à l'aperçu de rediffusion."
+  },
+  {
+    "id": "K00035",
+    "fr": "Revenir au mode Édition caméra."
+  },
+  {
+    "id": "K00036",
+    "fr": "Lit les mouvements caméra enregistrés, puis\nrevient automatiquement au mode Édition caméra."
+  },
+  {
+    "id": "K00037",
+    "fr": "Passer en mode Édition caméra.\nRevenir avec <U+001E>␁<U+001E>━."
+  },
+  {
+    "id": "K00038",
+    "fr": "Impossible d'éditer la caméra durant\nles Exploits EX ou les invocations."
+  },
+  {
+    "id": "K00039",
+    "fr": "Passer en mode Visionnage.\nRevenir avec <U+001E>␁<U+001E>━."
+  },
+  {
+    "id": "K00040",
+    "fr": "Lire la rediffusion depuis le début."
+  },
+  {
+    "id": "K00041",
+    "fr": "Effacer les réglages caméra et recommencer."
+  },
+  {
+    "id": "K00042",
+    "fr": "Sauvegarder les réglages caméra\nsur le support de stockage."
+  },
+  {
+    "id": "K00043",
+    "fr": "Impossible de sauvegarder la caméra\ndurant un Exploit EX."
+  },
+  {
+    "id": "K00044",
+    "fr": "Quitter la rediffusion et revenir à la Création."
+  },
+  {
+    "id": "K00045",
+    "fr": "Sauvegarder la caméra modifiée\nsur le support de stockage."
+  },
+  {
+    "id": "K00046",
+    "fr": "Revenir au menu Création."
+  },
+  {
+    "id": "K00047",
+    "fr": "Sauvegarder et revenir à l'écran titre.\nChargez la partie pour reprendre."
+  },
+  {
+    "id": "K00048",
+    "fr": "Configuration des règles originales"
+  },
+  {
+    "id": "K00049",
+    "fr": "Affiche le manuel d'aide des Portails.\nConsultez-le en cas de doute."
+  },
+  {
+    "id": "K00050",
+    "fr": "Sauvegarder la progression et revenir\nau menu de départ."
+  },
+  {
+    "id": "K00051",
+    "fr": "Configure les règles originales."
+  },
+  {
+    "id": "K00052",
+    "fr": "Affiche le manuel d'aide de la carte du monde.\nConsultez-le en cas de doute."
+  },
+  {
+    "id": "K00053",
+    "fr": "Abandonner le combat sur une défaite.\nLe combat continue s'il vous reste un équipier."
+  },
+  {
+    "id": "K00054",
+    "fr": "Faire entrer le combattant suivant."
+  },
+  {
+    "id": "K00055",
+    "fr": "Victoire ! Passage à la quête suivante."
+  },
+  {
+    "id": "K00056",
+    "fr": "Défaite, chargement des résultats."
+  },
+  {
+    "id": "K00057",
+    "fr": "Passer à l'événement ou combat suivant."
+  },
+  {
+    "id": "K00058",
+    "fr": "Arrêter la vidéo et revenir au Théâtre."
+  },
+  {
+    "id": "K00059",
+    "fr": "Quitter le combat vers le menu Défaite."
+  },
+  {
+    "id": "K00060",
+    "fr": "Free-lance"
+  },
+  {
+    "id": "K00061",
+    "fr": "Guerrier"
+  },
+  {
+    "id": "K00062",
+    "fr": "Moine"
+  },
+  {
+    "id": "K00063",
+    "fr": "Voleur"
+  },
+  {
+    "id": "K00064",
+    "fr": "Chevalier noir"
+  },
+  {
+    "id": "K00065",
+    "fr": "Chevalier dragon"
+  },
+  {
+    "id": "K00066",
+    "fr": "Mage blanc"
+  },
+  {
+    "id": "K00067",
+    "fr": "Mage noir"
+  },
+  {
+    "id": "K00068",
+    "fr": "Invocateur"
+  },
+  {
+    "id": "K00069",
+    "fr": "Mime"
+  },
+  {
+    "id": "K00070",
+    "fr": "Chevalier"
+  },
+  {
+    "id": "K00071",
+    "fr": "Samouraï"
+  },
+  {
+    "id": "K00072",
+    "fr": "Berserker"
+  },
+  {
+    "id": "K00073",
+    "fr": "Chevalier mystique"
+  },
+  {
+    "id": "K00074",
+    "fr": "Ninja"
+  },
+  {
+    "id": "K00075",
+    "fr": "Sage"
+  },
+  {
+    "id": "K00076",
+    "fr": "FL"
+  },
+  {
+    "id": "K00077",
+    "fr": "GU"
+  },
+  {
+    "id": "K00078",
+    "fr": "MO"
+  },
+  {
+    "id": "K00079",
+    "fr": "VO"
+  },
+  {
+    "id": "K00080",
+    "fr": "CN"
+  },
+  {
+    "id": "K00081",
+    "fr": "CD"
+  },
+  {
+    "id": "K00082",
+    "fr": "MB"
+  },
+  {
+    "id": "K00083",
+    "fr": "MN"
+  },
+  {
+    "id": "K00084",
+    "fr": "IN"
+  },
+  {
+    "id": "K00085",
+    "fr": "MI"
+  },
+  {
+    "id": "K00086",
+    "fr": "CH"
+  },
+  {
+    "id": "K00087",
+    "fr": "SA"
+  },
+  {
+    "id": "K00088",
+    "fr": "BE"
+  },
+  {
+    "id": "K00089",
+    "fr": "CM"
+  },
+  {
+    "id": "K00090",
+    "fr": "NJ"
+  },
+  {
+    "id": "K00091",
+    "fr": "SG"
+  },
+  {
+    "id": "K00092",
+    "fr": "Stats de base augmentées !"
+  },
+  {
+    "id": "K00093",
+    "fr": "Charge de <U+001D>..."
+  },
+  {
+    "id": "K00094",
+    "fr": "<U+001D> équipé automatiquement."
+  },
+  {
+    "id": "K00095",
+    "fr": "<U+0010>Ɓ<U+FF01><U+001A> s'est brisé !<U+001B>"
+  },
+  {
+    "id": "K00096",
+    "fr": "<U+001A> équipé."
+  },
+  {
+    "id": "K00097",
+    "fr": "Remplacé par <U+001A>."
+  },
+  {
+    "id": "K00098",
+    "fr": "Bonus :"
+  },
+  {
+    "id": "K00099",
+    "fr": "<U+0013> reçoit <U+0013> EXP."
+  },
+  {
+    "id": "K00100",
+    "fr": "<U+0013> a gagné un niveau."
+  },
+  {
+    "id": "K00101",
+    "fr": "Votre <U+0010>Ɓ<U+FF01><U+0013><U+001B> a disparu."
+  },
+  {
+    "id": "K00102",
+    "fr": "L'adversaire a généré : <U+0013>."
+  },
+  {
+    "id": "K00103",
+    "fr": "L'objet <U+0013> adverse a disparu."
+  },
+  {
+    "id": "K00104",
+    "fr": "Appel de la destruction"
+  },
+  {
+    "id": "K00105",
+    "fr": "Grâce clémente"
+  },
+  {
+    "id": "K00106",
+    "fr": "Protection divine"
+  },
+  {
+    "id": "K00107",
+    "fr": "État critique !"
+  },
+  {
+    "id": "K00108",
+    "fr": "Un coup fatal peut conclure !"
+  },
+  {
+    "id": "K00109",
+    "fr": "Attention au Choc Bravoure !"
+  },
+  {
+    "id": "K00110",
+    "fr": "Tentez un Choc Bravoure !"
+  },
+  {
+    "id": "K00111",
+    "fr": "EX Core en jeu"
+  },
+  {
+    "id": "K00112",
+    "fr": "PK gagnés !"
+  },
+  {
+    "id": "K00113",
+    "fr": "La discorde augmente les dégâts !"
+  },
+  {
+    "id": "K00114",
+    "fr": "La discorde fige les lâches !"
+  },
+  {
+    "id": "K00115",
+    "fr": "L'harmonie remplit la jauge EX !"
+  },
+  {
+    "id": "K00116",
+    "fr": "L'harmonie restaure les Chimères !"
+  },
+  {
+    "id": "K00117",
+    "fr": "Évolution du EX Core"
+  },
+  {
+    "id": "K00118",
+    "fr": "La Bravoure continue de monter !"
+  },
+  {
+    "id": "K00119",
+    "fr": "Évitez le Choc Bravoure !"
+  },
+  {
+    "id": "K00120",
+    "fr": "Retour à la Bravoure de base !"
+  },
+  {
+    "id": "K00121",
+    "fr": "Bravoure gelée !"
+  },
+  {
+    "id": "K00122",
+    "fr": "Bravoure copiée !"
+  },
+  {
+    "id": "K00123",
+    "fr": "Effets de Chimère annulés !"
+  },
+  {
+    "id": "K00124",
+    "fr": "Choc Bravoure évité !"
+  },
+  {
+    "id": "K00125",
+    "fr": "Jauge Soutien pleine !"
+  },
+  {
+    "id": "K00126",
+    "fr": "Jauge Soutien chargée !"
+  },
+  {
+    "id": "K00127",
+    "fr": "L'harmonie protège la jauge Soutien !"
+  },
+  {
+    "id": "K00128",
+    "fr": "Porte déverrouillée !"
+  },
+  {
+    "id": "K00129",
+    "fr": "Job"
+  },
+  {
+    "id": "K00130",
+    "fr": "Changement"
+  },
+  {
+    "id": "K00131",
+    "fr": "Arme"
+  },
+  {
+    "id": "K00132",
+    "fr": "Transe"
+  },
+  {
+    "id": "K00133",
+    "fr": "Style"
+  },
+  {
+    "id": "K00134",
+    "fr": "Limite"
+  },
+  {
+    "id": "K00135",
+    "fr": "Dyne"
+  },
+  {
+    "id": "K00136",
+    "fr": "Overdrive"
+  },
+  {
+    "id": "K00137",
+    "fr": "Talent"
+  },
+  {
+    "id": "K00138",
+    "fr": "Myste"
+  },
+  {
+    "id": "K00139",
+    "fr": "Licence"
+  },
+  {
+    "id": "K00140",
+    "fr": "Libération"
+  },
+  {
+    "id": "K00141",
+    "fr": "Symbiose"
+  },
+  {
+    "id": "K00142",
+    "fr": "Ruine"
+  },
+  {
+    "id": "K00143",
+    "fr": "Jugement de Cosmos"
+  },
+  {
+    "id": "K00144",
+    "fr": "Jugement de Chaos"
+  },
+  {
+    "id": "K00145",
+    "fr": "Double Jugement"
+  },
+  {
+    "id": "K00146",
+    "fr": "Gagner en moins de 3 minutes"
+  },
+  {
+    "id": "K00147",
+    "fr": "Gagner avec un Exploit EX"
+  },
+  {
+    "id": "K00148",
+    "fr": "Gagner avec un Soutien"
+  },
+  {
+    "id": "K00149",
+    "fr": "Gagner en un seul coup"
+  },
+  {
+    "id": "K00150",
+    "fr": "Défaite en cas de téléportation"
+  },
+  {
+    "id": "K00151",
+    "fr": "Défaite en cas de Projection"
+  },
+  {
+    "id": "K00152",
+    "fr": "Défaite si l'ennemi passe en Mode EX"
+  },
+  {
+    "id": "K00153",
+    "fr": "Défaite si touché par un Soutien"
+  },
+  {
+    "id": "K00154",
+    "fr": "Défaite en cas de Choc Bravoure"
+  },
+  {
+    "id": "K00155",
+    "fr": "Défaite en cas de Rupture EX"
+  },
+  {
+    "id": "K00156",
+    "fr": "Défaite en cas de Rupture Soutien"
+  },
+  {
+    "id": "K00157",
+    "fr": "Défaite au moindre Choc ou rupture"
+  },
+  {
+    "id": "K00158",
+    "fr": "Choc Bravoure !"
+  },
+  {
+    "id": "K00159",
+    "fr": "Rupture EX !"
+  },
+  {
+    "id": "K00160",
+    "fr": "Rupture Soutien !"
+  },
+  {
+    "id": "K00161",
+    "fr": "Vengeance EX !"
+  },
+  {
+    "id": "K00162",
+    "fr": "Verrou Soutien !"
+  },
+  {
+    "id": "K00163",
+    "fr": "Soutien au maximum !"
+  },
+  {
+    "id": "K00164",
+    "fr": "Arrivée du Soutien !"
+  },
+  {
+    "id": "K00165",
+    "fr": "Soutien chargé !"
+  },
+  {
+    "id": "K00166",
+    "fr": "Échange Soutien !"
+  },
+  {
+    "id": "K00167",
+    "fr": "Plus de commandes"
+  },
+  {
+    "id": "K00168",
+    "fr": "Image par image"
+  },
+  {
+    "id": "K00169",
+    "fr": "Placer caméra"
+  },
+  {
+    "id": "K00170",
+    "fr": "Modifier caméra"
+  },
+  {
+    "id": "K00171",
+    "fr": "Supprimer caméra"
+  },
+  {
+    "id": "K00172",
+    "fr": "Réinitialiser caméra"
+  },
+  {
+    "id": "K00173",
+    "fr": "Pivoter caméra"
+  },
+  {
+    "id": "K00174",
+    "fr": "Mode Aperçu"
+  },
+  {
+    "id": "K00175",
+    "fr": "Placer plan"
+  },
+  {
+    "id": "K00176",
+    "fr": "Capture d'écran"
+  },
+  {
+    "id": "K00177",
+    "fr": "Supprimer plan"
+  },
+  {
+    "id": "K00178",
+    "fr": "Réinitialiser angle"
+  },
+  {
+    "id": "K00179",
+    "fr": "Mettre à jour caméra"
+  },
+  {
+    "id": "K00180",
+    "fr": "<U+001C><U+001E>ⴁ"
+  },
+  {
+    "id": "K00181",
+    "fr": "<U+001C><U+001E>Ⰱ"
+  },
+  {
+    "id": "K00182",
+    "fr": "<U+001C><U+001E>⸁"
+  },
+  {
+    "id": "K00183",
+    "fr": "<U+001C><U+001E>ȁ"
+  },
+  {
+    "id": "K00184",
+    "fr": "<U+001C><U+001E>ሁ"
+  },
+  {
+    "id": "K00185",
+    "fr": "<U+001C><U+001E>␁<U+001E>━"
+  },
+  {
+    "id": "K00186",
+    "fr": "<U+001C><U+001E>ⴁ<U+001E>⸁"
+  },
+  {
+    "id": "K00187",
+    "fr": "<U+001C><U+001E>ⴁ<U+001E>ȁ"
+  },
+  {
+    "id": "K00188",
+    "fr": "<U+001C><U+001E>ⴁ<U+001E>ሁ"
+  },
+  {
+    "id": "K00189",
+    "fr": "<U+001C><U+001E>Ⰱ<U+001E>ⴁ"
+  },
+  {
+    "id": "K00190",
+    "fr": "<U+001C><U+0013>ʹ<U+0013>ʹ<U+0013>ʹ<U+0013>"
+  },
+  {
+    "id": "K00191",
+    "fr": "<U+001C><U+0013>"
+  },
+  {
+    "id": "K00192",
+    "fr": "Défaut"
+  },
+  {
+    "id": "K00193",
+    "fr": "<U+001E>⌁<U+0010>ā<U+FF81>Bonus BRV<U+001B> : Niv <U+0013>"
+  },
+  {
+    "id": "K00194",
+    "fr": "<U+001E>⌁<U+0010>ā<U+FF81>Handicap<U+001B> : <U+0013>"
+  },
+  {
+    "id": "K00195",
+    "fr": "Temps restant : <U+0013>"
+  },
+  {
+    "id": "K00196",
+    "fr": "Niv"
+  },
+  {
+    "id": "K00197",
+    "fr": "Équipe joueur"
+  },
+  {
+    "id": "K00198",
+    "fr": "Équipe ennemie"
+  },
+  {
+    "id": "K00199",
+    "fr": "Reprendre la partie"
+  },
+  {
+    "id": "K00200",
+    "fr": "Recommencer"
+  },
+  {
+    "id": "K00201",
+    "fr": "Abandonner"
+  },
+  {
+    "id": "K00202",
+    "fr": "Abandonner ce combat ?\n<U+0010>ā<U+FF81>*L'EXP et vos réglages seront conservés.<U+001B>"
+  },
+  {
+    "id": "K00203",
+    "fr": "Fuir"
+  },
+  {
+    "id": "K00204",
+    "fr": "Abandonner le duel et revenir au niveau ?\n<U+0010>ā<U+FF81>*20 % de vos PK actuels seront perdus.<U+001B>"
+  },
+  {
+    "id": "K00205",
+    "fr": "Combat suivant"
+  },
+  {
+    "id": "K00206",
+    "fr": "Revenir au menu principal"
+  },
+  {
+    "id": "K00207",
+    "fr": "Revenir au menu Arcade ?\n<U+0010>ā<U+FF81>Votre progression actuelle sera perdue.<U+001B>"
+  },
+  {
+    "id": "K00208",
+    "fr": "Revenir à la Configuration"
+  },
+  {
+    "id": "K00209",
+    "fr": "Revenir au choix du personnage"
+  },
+  {
+    "id": "K00210",
+    "fr": "Revenir au salon"
+  },
+  {
+    "id": "K00211",
+    "fr": "Revanche"
+  },
+  {
+    "id": "K00212",
+    "fr": "Revenir au menu de départ"
+  },
+  {
+    "id": "K00213",
+    "fr": "Sélection rapide"
+  },
+  {
+    "id": "K00214",
+    "fr": "Recommencer le niveau"
+  },
+  {
+    "id": "K00215",
+    "fr": "Continuer"
+  },
+  {
+    "id": "K00216",
+    "fr": "Lire jusqu'au point caméra suivant"
+  },
+  {
+    "id": "K00217",
+    "fr": "Mode Édition caméra"
+  },
+  {
+    "id": "K00218",
+    "fr": "Mode Visionnage"
+  },
+  {
+    "id": "K00219",
+    "fr": "Lire depuis le début"
+  },
+  {
+    "id": "K00220",
+    "fr": "Réinitialiser la caméra"
+  },
+  {
+    "id": "K00221",
+    "fr": "Sauvegarder"
+  },
+  {
+    "id": "K00222",
+    "fr": "Revenir à la Création"
+  },
+  {
+    "id": "K00223",
+    "fr": "Passer la scène"
+  },
+  {
+    "id": "K00224",
+    "fr": "Reprendre"
+  },
+  {
+    "id": "K00225",
+    "fr": "Revenir à l'écran titre"
+  },
+  {
+    "id": "K00226",
+    "fr": "Revenir à l'écran titre ?\n<U+0010>ā<U+FF81>Vous perdrez toute progression non sauvée.<U+001B>"
+  },
+  {
+    "id": "K00227",
+    "fr": "Sauvegarde rapide"
+  },
+  {
+    "id": "K00228",
+    "fr": "Quitter le Portail"
+  },
+  {
+    "id": "K00229",
+    "fr": "Réglages des règles originales"
+  },
+  {
+    "id": "K00230",
+    "fr": "Manuel d'aide"
+  },
+  {
+    "id": "K00231",
+    "fr": "Sauvegarder votre progression et\nrevenir à l'écran titre ?"
+  },
+  {
+    "id": "K00232",
+    "fr": "Quitter le Portail ?\n<U+0010>ā<U+FF81>*Les PK gagnés dans le Portail seront perdus.<U+001B>"
+  },
+  {
+    "id": "K00233",
+    "fr": "Passer au combat suivant"
+  },
+  {
+    "id": "K00234",
+    "fr": "Abandonner et envoyer l'équipier suivant ?\n<U+0010>ā<U+FF81>*L'EXP et vos réglages seront conservés.<U+001B>"
+  },
+  {
+    "id": "K00235",
+    "fr": "Sauvegarder et quitter"
+  },
+  {
+    "id": "K00236",
+    "fr": "Abandonner ce combat ?\n<U+0010>ā<U+FF81>*L'abandon entraîne une défaite définitive !<U+001B>"
+  },
+  {
+    "id": "K00237",
+    "fr": "Revenir aux Rapports"
+  },
+  {
+    "id": "K00238",
+    "fr": "Abandonner et revenir aux Rapports ?\n<U+0010>ā<U+FF81>Votre progression actuelle sera perdue.<U+001B>"
+  },
+  {
+    "id": "K00239",
+    "fr": "Revenir au menu Création"
+  },
+  {
+    "id": "K00240",
+    "fr": "Abandonner et revenir au menu Création ?\n<U+0010>ā<U+FF81>Votre progression actuelle sera perdue.<U+001B>"
+  },
+  {
+    "id": "K00241",
+    "fr": "Victoire"
+  },
+  {
+    "id": "K00242",
+    "fr": "Défaite"
+  },
+  {
+    "id": "K00243",
+    "fr": "Quête suivante"
+  },
+  {
+    "id": "K00244",
+    "fr": "Abandonner ce combat ?\n<U+0010>ā<U+FF81>*Votre personnage sera mis K.O. !<U+001B>"
+  },
+  {
+    "id": "K00245",
+    "fr": "Revenir au menu Théâtre"
+  },
+  {
+    "id": "K00246",
+    "fr": "Abandonner ce combat ?\n<U+0010>ā<U+FF81>*Votre équipier sera mis K.O. !<U+001B>"
+  },
+  {
+    "id": "K00247",
+    "fr": "Annuler l'enchaînement ?"
+  },
+  {
+    "id": "K00248",
+    "fr": "Abandonner ce duel et accepter la défaite ?"
+  },
+  {
+    "id": "K00249",
+    "fr": "Sauvegarder et revenir au menu de départ ?"
+  }
+]

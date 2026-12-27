@@ -1,0 +1,101 @@
+{
+  "type": "arc",
+  "hash": "A86BF3DF",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Okay! We're done here!",
+          "fr": "C'est bon, on a fini !"
+        },
+        {
+          "id": 1,
+          "en": "I guess we got through that somehow.",
+          "fr": "On a réussi cette épreuve."
+        },
+        {
+          "id": 2,
+          "en": "Piece of cake!",
+          "fr": "C'était du gâteau !"
+        },
+        {
+          "id": 3,
+          "en": "I'll take down every last one\nof Chaos's bunch!",
+          "fr": "Je vais descendre la bande de Chaos\ndu premier jusqu'au dernier !"
+        },
+        {
+          "id": 4,
+          "en": "We're counting on you.",
+          "fr": "On compte sur toi."
+        },
+        {
+          "id": 5,
+          "en": "Yah...",
+          "fr": "O.K."
+        },
+        {
+          "id": 6,
+          "en": "E-every last one but Golbez.\nDon't worry. I won't finish him off.",
+          "fr": "Jusqu'au dernier, sauf Golbez.\nT'inquiète. Je ne finirai pas celui-là."
+        },
+        {
+          "id": 7,
+          "en": "Heh. He's no easy adversary.",
+          "fr": "Ce n'est pas un adversaire facile."
+        },
+        {
+          "id": 8,
+          "en": "You have family, too, don't you?",
+          "fr": "Il y a quelqu'un de ta famille dans le lot,\nnon ?"
+        },
+        {
+          "id": 9,
+          "en": "Jecht, wasn't it?",
+          "fr": "Jecht, c'est ça ?"
+        },
+        {
+          "id": 10,
+          "en": "My old man doesn't count.",
+          "fr": "Mon père ne compte pas."
+        },
+        {
+          "id": 11,
+          "en": "What?",
+          "fr": "Pardon ?"
+        },
+        {
+          "id": 12,
+          "en": "He's going down first!\nI don't care if he begs for mercy.",
+          "fr": "C'est le premier à descendre ! Je serai\nsans pitié à son égard."
+        },
+        {
+          "id": 13,
+          "en": "But he's your own flesh and blood.\nAre you sure you're―",
+          "fr": "Mais c'est quand même ton père. Tu es sûr..."
+        },
+        {
+          "id": 14,
+          "en": "I'm looking forward to it!",
+          "fr": "Oui, j'ai hâte de voir ça !"
+        },
+        {
+          "id": 15,
+          "en": "(My heart started to race.)",
+          "fr": "(Mon cœur a commencé de battre la\nchamade.)"
+        },
+        {
+          "id": 16,
+          "en": "(Just the thought of seeing my old man again...)",
+          "fr": "(Rien que de savoir que j'allais revoir\nmon père...)"
+        },
+        {
+          "id": 17,
+          "en": "(there was no way I could stay calm.)",
+          "fr": "(Je ne pouvais rester calme à cette idée.)"
+        }
+      ]
+    }
+  ]
+}

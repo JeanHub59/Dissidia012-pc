@@ -1,0 +1,111 @@
+{
+  "type": "arc",
+  "hash": "AFCD6A05",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "We have been defeated by a child!",
+          "fr": "J'ai été battue par un gamin !"
+        },
+        {
+          "id": 1,
+          "en": "Terra!",
+          "fr": "Terra !"
+        },
+        {
+          "id": 2,
+          "en": "Terra!!!",
+          "fr": "Terra !"
+        },
+        {
+          "id": 3,
+          "en": "She merely fainted.",
+          "fr": "Elle s'est simplement évanouie."
+        },
+        {
+          "id": 4,
+          "en": "The girl drew too deeply upon her powers.",
+          "fr": "Elle a un peu trop usé de ses pouvoirs."
+        },
+        {
+          "id": 5,
+          "en": "You again...",
+          "fr": "Encore toi..."
+        },
+        {
+          "id": 6,
+          "en": "You're not getting near Terra!",
+          "fr": "Ne t'approche pas de Terra !"
+        },
+        {
+          "id": 7,
+          "en": "I admire your resolve.\nYou should protect her.",
+          "fr": "J'admire ta détermination.\nTu devrais vraiment la protéger."
+        },
+        {
+          "id": 8,
+          "en": "What?",
+          "fr": "Quoi ?"
+        },
+        {
+          "id": 9,
+          "en": "For all the awesome power she wields,\nthe girl fears what she is.",
+          "fr": "Elle possède de si grands pouvoirs\nqu'elle a peur de ce qu'elle est."
+        },
+        {
+          "id": 10,
+          "en": "You must be her shield,\nher pillar of support.",
+          "fr": "Tu devrais être son bouclier,\nson inébranlable soutien."
+        },
+        {
+          "id": 11,
+          "en": "I don't need you to tell me that!",
+          "fr": "Je n'ai pas besoin de toi pour\nme suggérer de l'être !"
+        },
+        {
+          "id": 12,
+          "en": "I suppose not.\nYou know the path that lies before you.",
+          "fr": "Probablement pas. Tu connais la route\nà suivre qui se dresse devant toi."
+        },
+        {
+          "id": 13,
+          "en": "And the crystal lights the way to that which you seek.",
+          "fr": "Et le cristal éclaire cette route qui mène\nà ce que tu cherches."
+        },
+        {
+          "id": 14,
+          "en": "This is the crystal...",
+          "fr": "C'est... le cristal..."
+        },
+        {
+          "id": 15,
+          "en": "Where are we?",
+          "fr": "Où sommes-nous... ?"
+        },
+        {
+          "id": 16,
+          "en": "Terra...",
+          "fr": "Terra..."
+        },
+        {
+          "id": 17,
+          "en": "Everything is alright.\nI'll be right here, so you can rest.",
+          "fr": "Tout va bien.\nJe suis là, tu peux te reposer."
+        },
+        {
+          "id": 18,
+          "en": "Because I'll protect you.",
+          "fr": "Car je te protégerai."
+        },
+        {
+          "id": 19,
+          "en": "But...maybe for a minute, I'll―",
+          "fr": "Mais... juste pour une minute, je vais..."
+        }
+      ]
+    }
+  ]
+}

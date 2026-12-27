@@ -1,0 +1,76 @@
+{
+  "type": "arc",
+  "hash": "F29BDCCF",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "So...have you made up your mind yet?",
+          "fr": "Alors, tu ne t'es toujours pas décidé ?"
+        },
+        {
+          "id": 1,
+          "en": "I have.",
+          "fr": "Si, ça y est."
+        },
+        {
+          "id": 2,
+          "en": "What's the big idea?",
+          "fr": "Et alors ?"
+        },
+        {
+          "id": 3,
+          "en": "You taking pity on me?",
+          "fr": "Tu as eu pitié de moi ?"
+        },
+        {
+          "id": 4,
+          "en": "It didn't feel right―",
+          "fr": "Ça n'aurait pas été bien de te frapper,"
+        },
+        {
+          "id": 5,
+          "en": "beating you when you're weak.",
+          "fr": "alors que tu étais déjà à terre."
+        },
+        {
+          "id": 6,
+          "en": "You're a no-good, self-centered\nold bastard!",
+          "fr": "Tu es un vieil égoïste égocentrique !"
+        },
+        {
+          "id": 7,
+          "en": "But I realized―",
+          "fr": "Mais, j'ai réalisé une chose..."
+        },
+        {
+          "id": 8,
+          "en": "The old man I know―\nis the guy that always wins,",
+          "fr": "Le père que je connais est quelqu'un qui\ngagne toujours,"
+        },
+        {
+          "id": 9,
+          "en": "the toughest guy in the world!\nThat's who I have to beat!",
+          "fr": "le type le plus fort au monde !\nCelui que je dois vaincre !"
+        },
+        {
+          "id": 10,
+          "en": "The skinny little kid, talking tough.",
+          "fr": "Eh bien, fiston, tu parles comme un dur."
+        },
+        {
+          "id": 11,
+          "en": "You'd better not regret it later.",
+          "fr": "Tu ferais mieux de ne pas le regretter plus tard."
+        },
+        {
+          "id": 12,
+          "en": "I'll regret it...if I don't fight you!",
+          "fr": "La seule chose que je pourrais regretter\nserait de ne m'être jamais mesuré à toi."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "type": "arc",
+  "hash": "0105395D",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Terra! Terra!\nIt's me! Are you alright?",
+          "fr": "Terra ! Terra !\nC'est moi ! Tu vas bien ?"
+        },
+        {
+          "id": 1,
+          "en": "Terra!?",
+          "fr": "Terra ?!"
+        },
+        {
+          "id": 2,
+          "en": "Stay out of the way.\nHer true powers are beginning to awaken.",
+          "fr": "Tiens-toi à distance.\nSes pouvoirs sont en train de se réveiller."
+        },
+        {
+          "id": 3,
+          "en": "What have you done to her!?",
+          "fr": "Que lui as-tu fait ?!"
+        },
+        {
+          "id": 4,
+          "en": "The legendary Onion Knight.",
+          "fr": "Le célèbre Onion Knight."
+        },
+        {
+          "id": 5,
+          "en": "A title far too grand for a child such as you.",
+          "fr": "Un titre un peu trop grand\npour un gamin tel que toi."
+        },
+        {
+          "id": 6,
+          "en": "Do you not understand who caused this to happen?",
+          "fr": "Tu ne vois toujours pas qui\na pu causer cela ?"
+        },
+        {
+          "id": 7,
+          "en": "What?",
+          "fr": "Pardon ?"
+        },
+        {
+          "id": 8,
+          "en": "Who was the brute who chose not to ease\nthe girl's pain, but to use his sword instead?",
+          "fr": "Qui est la brute qui au lieu de soulager la souffrance\nde cette fille a préféré brandir son arme ?"
+        },
+        {
+          "id": 9,
+          "en": "Who was the fool who dragged\nthe unwilling girl here?",
+          "fr": "Qui est l'imbécile qui a entraîné ici\ncette fille réticente ?"
+        },
+        {
+          "id": 10,
+          "en": "I, I―",
+          "fr": "J... Je..."
+        },
+        {
+          "id": 11,
+          "en": "The girl knew in her heart all along.\nThat is why she was so reluctant!",
+          "fr": "La fille savait déjà au fond d'elle et c'est\npour cela qu'elle était réticente."
+        },
+        {
+          "id": 12,
+          "en": "You have only yourself to blame for this.\nYour shallow cleverness got the best of you!",
+          "fr": "Tu ne peux t'en prendre qu'à toi-même. Ton\nmanque de jugeote t'a trahi, on dirait !"
+        },
+        {
+          "id": 13,
+          "en": "Curse your own ignorance and powerlessness.",
+          "fr": "Maudis ton ignorance et ton impuissance."
+        },
+        {
+          "id": 14,
+          "en": "Nothing you can do can save the girl!",
+          "fr": "Tu ne peux rien pour sauver la fille !"
+        },
+        {
+          "id": 15,
+          "en": "Terra...",
+          "fr": "Terra..."
+        }
+      ]
+    }
+  ]
+}

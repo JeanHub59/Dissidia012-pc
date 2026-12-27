@@ -1,0 +1,41 @@
+{
+  "type": "arc",
+  "hash": "787D98FD",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "You think I'm outsmarting myself?",
+          "fr": "Tu penses que je me surestime ?"
+        },
+        {
+          "id": 1,
+          "en": "I tire of your chirps, ignorant fool!",
+          "fr": "J'en ai assez de tes piaillements, espèce\nd'imbécile !"
+        },
+        {
+          "id": 2,
+          "en": "You guys having fun?",
+          "fr": "Vous vous amusez bien ?"
+        },
+        {
+          "id": 3,
+          "en": "Let me in on it.",
+          "fr": "Je peux participer ?"
+        },
+        {
+          "id": 4,
+          "en": "I've lost interest.",
+          "fr": "Ça ne m'intéresse plus."
+        },
+        {
+          "id": 5,
+          "en": "Surely you have others to spar with.",
+          "fr": "Tu as certainement d'autres adversaires\nà affronter."
+        }
+      ]
+    }
+  ]
+}

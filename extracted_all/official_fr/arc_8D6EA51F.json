@@ -1,0 +1,76 @@
+{
+  "type": "arc",
+  "hash": "8D6EA51F",
+  "subtables": [
+    {
+      "sub_index": 1,
+      "entries": [
+        {
+          "id": 0,
+          "en": "Sorry for being so selfish,\nbut I gotta do this...",
+          "fr": "Désolé d'être aussi égoïste, mais il faut\nque je le fasse..."
+        },
+        {
+          "id": 1,
+          "en": "Don't worry about it.\nIt's the story you have to tell.",
+          "fr": "Ne t'inquiète pas.\nJ'en ai vu d'autres."
+        },
+        {
+          "id": 2,
+          "en": "I'm gonna settle things with my old man.",
+          "fr": "Je vais me réconcilier avec mon père."
+        },
+        {
+          "id": 3,
+          "en": "Yeah. Now off you go!",
+          "fr": "Bon. Alors, du vent !"
+        },
+        {
+          "id": 4,
+          "en": "So we go our separate ways.",
+          "fr": "Ainsi, nos routes se séparent."
+        },
+        {
+          "id": 5,
+          "en": "It looks like you are all alone.\nHave all your friends abandoned you?",
+          "fr": "Eh bien, on dirait que tu es tout seul.\nTes amis t'ont abandonné ?"
+        },
+        {
+          "id": 6,
+          "en": "Emperor!",
+          "fr": "Toi !"
+        },
+        {
+          "id": 7,
+          "en": "They have only gone to do what they must!",
+          "fr": "Ils sont partis remplir leur devoir !"
+        },
+        {
+          "id": 8,
+          "en": "Then do you know what it is that you must do?",
+          "fr": "Alors, tu sais ce qu'il te reste\nà faire ?"
+        },
+        {
+          "id": 9,
+          "en": "Of course I do!\nI must bring an end to this conflict!",
+          "fr": "Bien sûr que oui !\nJe dois mettre un terme à ce conflit !"
+        },
+        {
+          "id": 10,
+          "en": "Such a grand statement from a mere\ncog in the war machine.",
+          "fr": "Voilà une bien grande déclaration pour un\nsimple rouage de la machine de guerre."
+        },
+        {
+          "id": 11,
+          "en": "He's going to end the conflict, so he says.",
+          "fr": "Il dit qu'il va mettre un terme au conflit."
+        },
+        {
+          "id": 12,
+          "en": "Then we should teach him a lesson...\non the futility of wishing for an end.",
+          "fr": "Nous devrions lui donner une leçon... Qu'il \ncomprenne la futilité de vouloir une fin."
+        }
+      ]
+    }
+  ]
+}
