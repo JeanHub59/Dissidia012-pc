@@ -1190,8 +1190,10 @@ rather than writes every frame.
       Apply and Reload, Swapped; EX Mode and an EX Burst by each player; a knockout; the pad unplugged and back;
       Exit, then a Quick Battle (one view) and a Player vs Player fight to its end; the settings after a restart;
       the reset by row, button and key; taken, refused, cancelled and timed-out presses; the binding in both menus.
-    - Not checked: a chase in the split screen (no script has made one), real controllers, the Deck, Linux, Android,
-      macOS, and disc mods.
+    - The owner played a chase in the split screen (28 December): it works.
+    - In the long intro player 2's half showed player 2 where the scene shows the opponent; it shows player 1 now
+      ([local-versus.md](local-versus.md), 7.25).
+    - Not checked: the Deck, Linux, Android, macOS, and disc mods.
 
 ### 7.4 Risks
 
