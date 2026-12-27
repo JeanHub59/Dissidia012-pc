@@ -61,11 +61,16 @@
 //     battle setup's tables: in versus, the setup without the CPU rows (see
 //     "the battle setup" below).
 //
+// Four of the hooks (0x088D3B88, 0x088D3A04, 0x088D3CF0, 0x088D3F00) also make,
+// place and forget the banned marks on Customize's lists, whose code is in
+// d012_ruleset_marks.cpp: an address takes one override.
+//
 // MIT licence; see port/README.md.
 
 #include "d012_decomp_harness.hpp"
 #include "d012_labyrinth.hpp"
 #include "d012_lobby_status.hpp"
+#include "d012_ruleset_marks.hpp"
 #include "d012_training.hpp"
 #include "d012_versus.hpp"
 #include "d012_versus_rules.hpp"
@@ -424,6 +429,8 @@ void trace_table(const char *what, const decomp::CallState &in, std::uint32_t ta
 // each an instance of its layout.
 void run_make_parts(Guest *g, const decomp::CallState &in, GuestRegs &) {
     trace_table("make parts", in, in.gpr[6]);
+    // Customize's lists: a banned mark for each row, made first (d012_ruleset_marks.cpp).
+    ruleset_marks::parts_made(g, in);
     const gaddr layouts = in.gpr[4], parts = in.gpr[5], table = in.gpr[6];
     const std::uint32_t first = in.gpr[7];
     if (table == kPartsMade && from(in, kMenuStart, kMenuStartEnd) && menu_resident(g)) {
@@ -500,6 +507,7 @@ void run_free_parts(Guest *g, const decomp::CallState &in, GuestRegs &) {
 // texts left (menu 0x089E1428).
 void run_free_layouts(Guest *g, const decomp::CallState &in, GuestRegs &) {
     const gaddr layouts = in.gpr[4];
+    ruleset_marks::models_freed(in);
     for (std::uint32_t i = 256u; i-- > 0u;) {
         const gaddr layout = g_ld32(g, layouts + 4u * i);
         if (layout == 0u) continue;
@@ -986,6 +994,7 @@ void run_setup_attach(Guest *g, const decomp::CallState &in, GuestRegs &) {
     GuestRegs regs = arguments(in);
     regs.a[2] = setup_table(g, in.gpr[6]);
     decomp::call_original(g, 0x088D3CF0u, regs);
+    ruleset_marks::list_drawn(g, in);
     party_row_parts_below(g, in.gpr[5], in.gpr[6]);
     party_dialog_without_cpu_rows(g, in.gpr[5], in.gpr[6]);
     if (in.gpr[6] == kSetupStartAttach && (versus::active() || training::active())) {
@@ -1006,6 +1015,7 @@ void run_setup_reattach(Guest *g, const decomp::CallState &in, GuestRegs &) {
     GuestRegs regs = arguments(in);
     regs.a[2] = setup_table(g, in.gpr[6]);
     decomp::call_original(g, 0x088D3F00u, regs);
+    ruleset_marks::list_placed(g, in);
     party_row_parts_below(g, in.gpr[5], in.gpr[6]);
     party_dialog_without_cpu_rows(g, in.gpr[5], in.gpr[6]);
 }

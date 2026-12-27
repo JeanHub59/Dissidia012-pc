@@ -204,6 +204,12 @@ disassembler and the new `tools/port/` scripts cover the analysis.
   info panel's record, how a prompt with button icons is measured, and why only functions called through the
   function table can be overridden.
 
+## Banned marks on Customize's lists (27 December 2026)
+
+- [Ruleset marks](ruleset-marks.md): what a ruleset bans is marked on the Equipment, Accessories and Summons lists, not
+  only once worn; one more part a row, made and freed with the screen's own. How rulesets work:
+  [docs/research/rulesets.md](../research/rulesets.md).
+
 ## Closing the game from the title screen (6 November 2026)
 
 - [Title quit](title-quit.md): circle on the title screen's menu asks "Close the game?"; how the port tells the title
