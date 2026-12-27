@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S00700",
+    "en": "F",
+    "fr": ""
+  },
+  {
+    "id": "S00701",
+    "en": "G",
+    "fr": ""
+  },
+  {
+    "id": "S00702",
+    "en": "H",
+    "fr": ""
+  },
+  {
+    "id": "S00703",
+    "en": "Vicious",
+    "fr": ""
+  },
+  {
+    "id": "S00704",
+    "en": "Tactician",
+    "fr": ""
+  },
+  {
+    "id": "S00705",
+    "en": "Valiant",
+    "fr": ""
+  },
+  {
+    "id": "S00706",
+    "en": "Cautious",
+    "fr": ""
+  },
+  {
+    "id": "S00707",
+    "en": "Survivor",
+    "fr": ""
+  },
+  {
+    "id": "S00708",
+    "en": "Calm",
+    "fr": ""
+  },
+  {
+    "id": "S00709",
+    "en": "<U+0013> gil",
+    "fr": ""
+  },
+  {
+    "id": "S00710",
+    "en": "<U+0013> PP",
+    "fr": ""
+  },
+  {
+    "id": "S00711",
+    "en": "<U+0010>脁<U+FF81>Total Friend Rewards:<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00712",
+    "en": "<U+0010>脁<U+FF81>Receive gil and PP for<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00713",
+    "en": "<U+0010>脁<U+FF81>fighting a<U+001B> <U+0010>膁<U+FF01>ghost battle<U+001B><U+0010>脁<U+FF81>.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00714",
+    "en": "WHI",
+    "fr": ""
+  },
+  {
+    "id": "S00715",
+    "en": "SKY",
+    "fr": ""
+  },
+  {
+    "id": "S00716",
+    "en": "BLU",
+    "fr": ""
+  },
+  {
+    "id": "S00717",
+    "en": "PUR",
+    "fr": ""
+  },
+  {
+    "id": "S00718",
+    "en": "GRE",
+    "fr": ""
+  },
+  {
+    "id": "S00719",
+    "en": "YEL",
+    "fr": ""
+  },
+  {
+    "id": "S00720",
+    "en": "ORG",
+    "fr": ""
+  },
+  {
+    "id": "S00721",
+    "en": "RED",
+    "fr": ""
+  },
+  {
+    "id": "S00722",
+    "en": "Edit message",
+    "fr": ""
+  },
+  {
+    "id": "S00723",
+    "en": "Set A",
+    "fr": ""
+  },
+  {
+    "id": "S00724",
+    "en": "Set B",
+    "fr": ""
+  },
+  {
+    "id": "S00725",
+    "en": "Set C",
+    "fr": ""
+  },
+  {
+    "id": "S00726",
+    "en": "Select a player icon.",
+    "fr": ""
+  },
+  {
+    "id": "S00727",
+    "en": "Edit the message displayed on your Friend Card.",
+    "fr": ""
+  },
+  {
+    "id": "S00728",
+    "en": "Configure a solitary or party ghost character.",
+    "fr": ""
+  },
+  {
+    "id": "S00729",
+    "en": "Edit message.",
+    "fr": ""
+  },
+  {
+    "id": "S00730",
+    "en": "Password accepted.",
+    "fr": ""
+  },
+  {
+    "id": "S00731",
+    "en": "Your card is now <U+0010>膁<U+FF01>special<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S00732",
+    "en": "Your card is no longer <U+0010>膁<U+FF01>special<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S00733",
+    "en": "Received <U+0010>膁<U+FF01>player icon<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S00734",
+    "en": "Obtained <U+0010>膁<U+FF01><U+0018><U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S00735",
+    "en": "Obtained <U+0010>膁<U+FF01><U+001A><U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S00736",
+    "en": "Received Friend Card!",
+    "fr": ""
+  },
+  {
+    "id": "S00737",
+    "en": "Name the artifact.",
+    "fr": ""
+  },
+  {
+    "id": "S00738",
+    "en": "<U+0018>'s use has changed!",
+    "fr": ""
+  },
+  {
+    "id": "S00739",
+    "en": "This artifact can now be equipped!",
+    "fr": ""
+  },
+  {
+    "id": "S00740",
+    "en": "Selling price: <U+0013> gil\nWill you sell this item?",
+    "fr": ""
+  },
+  {
+    "id": "S00741",
+    "en": "Selling price: <U+0013> gil\nThis item is currently equipped.\nWill you sell it anyway?",
+    "fr": ""
+  },
+  {
+    "id": "S00742",
+    "en": "<U+001E>␁<U+001E>━Watch match",
+    "fr": ""
+  },
+  {
+    "id": "S00743",
+    "en": "Either create a room and wait for other players\nto join, or search for an existing room.",
+    "fr": ""
+  },
+  {
+    "id": "S00744",
+    "en": "Create Room (Custom)",
+    "fr": ""
+  },
+  {
+    "id": "S00745",
+    "en": "Create Room (Preset)",
+    "fr": ""
+  },
+  {
+    "id": "S00746",
+    "en": "Search for a Room",
+    "fr": ""
+  },
+  {
+    "id": "S00747",
+    "en": "Rooms for characters you've worked hard to make.",
+    "fr": ""
+  },
+  {
+    "id": "S00748",
+    "en": "Rooms where preset options for a character are used.",
+    "fr": ""
+  },
+  {
+    "id": "S00749",
+    "en": "Search for rooms created by other players.",
+    "fr": ""
+  },
+  {
+    "id": "S00750",
+    "en": "Please select a level setting.",
+    "fr": ""
+  },
+  {
+    "id": "S00751",
+    "en": "Lv 100",
+    "fr": ""
+  },
+  {
+    "id": "S00752",
+    "en": "Lv 50",
+    "fr": ""
+  },
+  {
+    "id": "S00753",
+    "en": "Lv 20",
+    "fr": ""
+  },
+  {
+    "id": "S00754",
+    "en": "Connecting...",
+    "fr": ""
+  },
+  {
+    "id": "S00755",
+    "en": "Creating room...",
+    "fr": ""
+  },
+  {
+    "id": "S00756",
+    "en": "Searching for a room...",
+    "fr": ""
+  },
+  {
+    "id": "S00757",
+    "en": "Start Group Battle.",
+    "fr": ""
+  },
+  {
+    "id": "S00758",
+    "en": "Searching for members...",
+    "fr": ""
+  },
+  {
+    "id": "S00759",
+    "en": "Party A",
+    "fr": ""
+  },
+  {
+    "id": "S00760",
+    "en": "Party B",
+    "fr": ""
+  },
+  {
+    "id": "S00761",
+    "en": "<U+0010>Ɓ<U+FF01>Cannot start match. Add members to both parties.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00762",
+    "en": "Please select a battle format.",
+    "fr": ""
+  },
+  {
+    "id": "S00763",
+    "en": "Round-Robin (3 Rounds)",
+    "fr": ""
+  },
+  {
+    "id": "S00764",
+    "en": "Round-Robin (5 Rounds)",
+    "fr": ""
+  },
+  {
+    "id": "S00765",
+    "en": "Battles occur in a tournament format. The\nteam to defeat the opponent's captain wins.",
+    "fr": ""
+  },
+  {
+    "id": "S00766",
+    "en": "3 rounds of 1-on-1 battles.\nThe team with a higher win total wins.",
+    "fr": ""
+  },
+  {
+    "id": "S00767",
+    "en": "5 rounds of 1-on-1 battles.\nThe team with a higher win total wins.",
+    "fr": ""
+  },
+  {
+    "id": "S00768",
+    "en": "Set D",
+    "fr": ""
+  },
+  {
+    "id": "S00769",
+    "en": "Set E",
+    "fr": ""
+  },
+  {
+    "id": "S00770",
+    "en": "Send Friend Card",
+    "fr": ""
+  },
+  {
+    "id": "S00771",
+    "en": "Send Original Quest",
+    "fr": ""
+  },
+  {
+    "id": "S00772",
+    "en": "Import a Friend Card",
+    "fr": ""
+  },
+  {
+    "id": "S00773",
+    "en": "Receive Friend Cards or Quests while sending your Friend Card data.",
+    "fr": ""
+  },
+  {
+    "id": "S00774",
+    "en": "Receive Friend Cards or Quests while sending your Original Quest.",
+    "fr": ""
+  },
+  {
+    "id": "S00775",
+    "en": "Import and save Friend Card data.",
+    "fr": ""
+  },
+  {
+    "id": "S00776",
+    "en": "<U+0010>ā<U+FF81>Battle Format [Custom: <U+0013>]<U+001B>\nAccept challenge and begin online match?",
+    "fr": ""
+  },
+  {
+    "id": "S00777",
+    "en": "<U+0010>ā<U+FF81>Battle Format [Preset <U+0013>: <U+0013>]<U+001B>\nAccept challenge and begin online match?",
+    "fr": ""
+  },
+  {
+    "id": "S00778",
+    "en": "Battle Request [Party]",
+    "fr": ""
+  },
+  {
+    "id": "S00779",
+    "en": "Export",
+    "fr": ""
+  },
+  {
+    "id": "S00780",
+    "en": "Rules On",
+    "fr": ""
+  },
+  {
+    "id": "S00781",
+    "en": "Rules Off",
+    "fr": ""
+  },
+  {
+    "id": "S00782",
+    "en": "Ghost",
+    "fr": ""
+  },
+  {
+    "id": "S00783",
+    "en": "<U+001E>ⴁJob Bonus Settings",
+    "fr": ""
+  },
+  {
+    "id": "S00784",
+    "en": "Currently viewing <U+0013>'s Friend Card.",
+    "fr": ""
+  },
+  {
+    "id": "S00785",
+    "en": "Beginning Group Battle with following members.",
+    "fr": ""
+  },
+  {
+    "id": "S00786",
+    "en": "Confirm members and begin Group Battle?",
+    "fr": ""
+  },
+  {
+    "id": "S00787",
+    "en": "Not enough players to begin\nGroup Battle.",
+    "fr": ""
+  },
+  {
+    "id": "S00788",
+    "en": "Cancel searching for members and\ndisconnect from wireless?",
+    "fr": ""
+  },
+  {
+    "id": "S00789",
+    "en": "Host",
+    "fr": ""
+  },
+  {
+    "id": "S00790",
+    "en": "Battle Format",
+    "fr": ""
+  },
+  {
+    "id": "S00791",
+    "en": "Enter",
+    "fr": ""
+  },
+  {
+    "id": "S00792",
+    "en": "Press <U+001E>老 to request entry to this room.",
+    "fr": ""
+  },
+  {
+    "id": "S00793",
+    "en": "<U+0010>Ɓ<U+FF01>Capacity has been met. Cannot enter this room.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00794",
+    "en": "Entered <U+0013>'s room.\nPlease wait while the members are finalized.",
+    "fr": ""
+  },
+  {
+    "id": "S00795",
+    "en": "<U+0013> is selecting a battle format.\nPlease wait a while.",
+    "fr": ""
+  },
+  {
+    "id": "S00796",
+    "en": "Watching: <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S00797",
+    "en": "Select a party to join.",
+    "fr": ""
+  },
+  {
+    "id": "S00798",
+    "en": "Please wait while a member completes\ntheir selections.",
+    "fr": ""
+  },
+  {
+    "id": "S00799",
+    "en": "All settings have been completed.\nMatch will begin when the timer reaches 0.",
+    "fr": ""
+  }
+]

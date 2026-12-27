@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S02900",
+    "en": "<U+0010>膁<U+FF01><U+0013><U+001B> activated!",
+    "fr": ""
+  },
+  {
+    "id": "S02901",
+    "en": "It's not very effective...",
+    "fr": ""
+  },
+  {
+    "id": "S02902",
+    "en": "<U+0013> no longer in effect.",
+    "fr": ""
+  },
+  {
+    "id": "S02903",
+    "en": "Discarding Hand―you don't have enough medals.",
+    "fr": ""
+  },
+  {
+    "id": "S02904",
+    "en": "Begin battle.",
+    "fr": ""
+  },
+  {
+    "id": "S02905",
+    "en": "Begin boss battle (this card cannot be discarded).",
+    "fr": ""
+  },
+  {
+    "id": "S02906",
+    "en": "Begin secret battle (high medal reward).",
+    "fr": ""
+  },
+  {
+    "id": "S02907",
+    "en": "You may purchase this treasure with medals.",
+    "fr": ""
+  },
+  {
+    "id": "S02908",
+    "en": "This card could have many benefits...",
+    "fr": ""
+  },
+  {
+    "id": "S02909",
+    "en": "Exit labyrinth and tally medals.",
+    "fr": ""
+  },
+  {
+    "id": "S02910",
+    "en": "This will exit the Labyrinth and show your results.\nYour medals will be converted to PP. Proceed?",
+    "fr": ""
+  },
+  {
+    "id": "S02911",
+    "en": "You cannot play any of these cards...\nDiscard your Hand?",
+    "fr": ""
+  },
+  {
+    "id": "S02912",
+    "en": "<U+0013> <U+0013>F",
+    "fr": ""
+  },
+  {
+    "id": "S02913",
+    "en": "Player",
+    "fr": ""
+  },
+  {
+    "id": "S02914",
+    "en": "Cottage",
+    "fr": ""
+  },
+  {
+    "id": "S02915",
+    "en": "Start",
+    "fr": ""
+  },
+  {
+    "id": "S02916",
+    "en": "Goal",
+    "fr": ""
+  },
+  {
+    "id": "S02917",
+    "en": "Dancer",
+    "fr": ""
+  },
+  {
+    "id": "S02918",
+    "en": "Beastmaster",
+    "fr": ""
+  },
+  {
+    "id": "S02919",
+    "en": "Petrify",
+    "fr": ""
+  },
+  {
+    "id": "S02920",
+    "en": "[Berserk]\nEX Gauge fills quickly after battle.",
+    "fr": ""
+  },
+  {
+    "id": "S02921",
+    "en": "[Sing]\nRevives KO'd characters.",
+    "fr": ""
+  },
+  {
+    "id": "S02922",
+    "en": "[Find Pits]\n<U+001E>ᄁ items are kept upon exiting.",
+    "fr": ""
+  },
+  {
+    "id": "S02923",
+    "en": "[Dance]\nUnlocks all locked doors in the hand,\nexcept for gold doors.",
+    "fr": ""
+  },
+  {
+    "id": "S02924",
+    "en": "[Catch]\nThe next Battle Cards all become\nMaximum strength cards.",
+    "fr": ""
+  },
+  {
+    "id": "S02925",
+    "en": "[Freelancer]\nClears out all cards on the screen.",
+    "fr": ""
+  },
+  {
+    "id": "S02926",
+    "en": "[Petrify] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nHand decreases by 1.",
+    "fr": ""
+  },
+  {
+    "id": "S02927",
+    "en": "A memento of <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02928",
+    "en": "<U+0010>Ł<U+FF41>Date: <U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02929",
+    "en": "<U+0010>Ł<U+FF41>Entered:<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02930",
+    "en": "Have this character join.",
+    "fr": ""
+  },
+  {
+    "id": "S02931",
+    "en": "<U+0010>Ł<U+FF41>Unlock: <U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02932",
+    "en": "Exit the labyrinth",
+    "fr": ""
+  },
+  {
+    "id": "S02933",
+    "en": "Shiny Medal",
+    "fr": ""
+  },
+  {
+    "id": "S02934",
+    "en": "Tributes for the god of battle.\nExchange them in the labyrinth.",
+    "fr": ""
+  },
+  {
+    "id": "S02935",
+    "en": "\"Find Pits\" ability in effect.\n<U+001E>ᄁ items can be kept.",
+    "fr": ""
+  },
+  {
+    "id": "S02936",
+    "en": "<U+001E>␁<U+001E>━Map",
+    "fr": ""
+  },
+  {
+    "id": "S02937",
+    "en": "<U+001E>␁<U+001E>━Close",
+    "fr": ""
+  },
+  {
+    "id": "S02938",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁSwitch Display",
+    "fr": ""
+  },
+  {
+    "id": "S02939",
+    "en": "EX Gauge increases after each battle!",
+    "fr": ""
+  },
+  {
+    "id": "S02940",
+    "en": "Party member has been revived!",
+    "fr": ""
+  },
+  {
+    "id": "S02941",
+    "en": "<U+001E>ᄁ items can be kept!",
+    "fr": ""
+  },
+  {
+    "id": "S02942",
+    "en": "Locked doors have been unlocked!",
+    "fr": ""
+  },
+  {
+    "id": "S02943",
+    "en": "Maximum Battle Cards are coming up!",
+    "fr": ""
+  },
+  {
+    "id": "S02944",
+    "en": "Hand discarded!",
+    "fr": ""
+  },
+  {
+    "id": "S02945",
+    "en": "Hand has decreased!",
+    "fr": ""
+  },
+  {
+    "id": "S02946",
+    "en": "Unlocked a new start point!",
+    "fr": ""
+  },
+  {
+    "id": "S02947",
+    "en": "Obtain tent (this card cannot be discarded).",
+    "fr": ""
+  },
+  {
+    "id": "S02948",
+    "en": "Obtaining cottage (this card cannot be discarded).",
+    "fr": ""
+  },
+  {
+    "id": "S02949",
+    "en": "Have this character join the party or as an Assist.",
+    "fr": ""
+  },
+  {
+    "id": "S02950",
+    "en": "Begin party battle (this card cannot be discarded).",
+    "fr": ""
+  },
+  {
+    "id": "S02951",
+    "en": "Moving to another floor (this card cannot be discarded).",
+    "fr": ""
+  },
+  {
+    "id": "S02952",
+    "en": "Exit the labyrinth.",
+    "fr": ""
+  },
+  {
+    "id": "S02953",
+    "en": "Receive medals.",
+    "fr": ""
+  },
+  {
+    "id": "S02954",
+    "en": "Exiting the labyrinth.\nPitching a tent will store your prizes.\n<U+0010>Ɓ<U+FF01>*Unrecovered tent will be discarded.\nThe current tent will be saved if a new one is not pitched.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02955",
+    "en": "Pitch a tent and exit.",
+    "fr": ""
+  },
+  {
+    "id": "S02956",
+    "en": "Exit without pitching a tent.",
+    "fr": ""
+  },
+  {
+    "id": "S02957",
+    "en": "Cancel",
+    "fr": ""
+  },
+  {
+    "id": "S02958",
+    "en": "Keep <U+001E>ᄁ item and exit the labyrinth.\nBuild a cottage to save your prizes.\n<U+0010>Ɓ<U+FF01>*Unrecovered cottages will be discarded.\nCurrent cottage will be saved if a new one is not created.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02959",
+    "en": "Build a cottage and exit.",
+    "fr": ""
+  },
+  {
+    "id": "S02960",
+    "en": "Exit without building a cottage.",
+    "fr": ""
+  },
+  {
+    "id": "S02961",
+    "en": "Have character join as a party member or Assist.\nUp to 5 characters can join your party.",
+    "fr": ""
+  },
+  {
+    "id": "S02962",
+    "en": "Add to party",
+    "fr": ""
+  },
+  {
+    "id": "S02963",
+    "en": "Set as Assist",
+    "fr": ""
+  },
+  {
+    "id": "S02964",
+    "en": "Cloister of Heroes",
+    "fr": ""
+  },
+  {
+    "id": "S02965",
+    "en": "Cloister of Beginnings",
+    "fr": ""
+  },
+  {
+    "id": "S02966",
+    "en": "Cloister of Encounters",
+    "fr": ""
+  },
+  {
+    "id": "S02967",
+    "en": "Cloister of Jobs",
+    "fr": ""
+  },
+  {
+    "id": "S02968",
+    "en": "Cloister of Adventure",
+    "fr": ""
+  },
+  {
+    "id": "S02969",
+    "en": "Cloister of Affection",
+    "fr": ""
+  },
+  {
+    "id": "S02970",
+    "en": "Cloister of Agony",
+    "fr": ""
+  },
+  {
+    "id": "S02971",
+    "en": "Cloister of Greed",
+    "fr": ""
+  },
+  {
+    "id": "S02972",
+    "en": "Cloister of Inquiry",
+    "fr": ""
+  },
+  {
+    "id": "S02973",
+    "en": "Pinhole Galleria",
+    "fr": ""
+  },
+  {
+    "id": "S02974",
+    "en": "Cloister of Mirages",
+    "fr": ""
+  },
+  {
+    "id": "S02975",
+    "en": "Cloister of Hidden Keys",
+    "fr": ""
+  },
+  {
+    "id": "S02976",
+    "en": "Cloister of Demise",
+    "fr": ""
+  },
+  {
+    "id": "S02977",
+    "en": "Galleria of Repose \"1\"",
+    "fr": ""
+  },
+  {
+    "id": "S02978",
+    "en": "Galleria of Repose \"2\"",
+    "fr": ""
+  },
+  {
+    "id": "S02979",
+    "en": "Galleria of Repose \"3\"",
+    "fr": ""
+  },
+  {
+    "id": "S02980",
+    "en": "Obtained <U+0010>膁<U+FF01><U+001D><U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02981",
+    "en": "<U+0010>膁<U+FF01><U+0013><U+001B> has joined the party!",
+    "fr": ""
+  },
+  {
+    "id": "S02982",
+    "en": "<U+0010>膁<U+FF01><U+0013><U+001B> has joined as an Assist!",
+    "fr": ""
+  },
+  {
+    "id": "S02983",
+    "en": "Obtained rare item: <U+0010>膁<U+FF01>Tent<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S02984",
+    "en": "Obtained rare item: <U+0010>膁<U+FF01>Cottage<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S02985",
+    "en": "Entered <U+0010>膁<U+FF01><U+0013><U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S02986",
+    "en": "Battle Card has changed.",
+    "fr": ""
+  },
+  {
+    "id": "S02987",
+    "en": "Win a battle with a\nmultiplier ≧ <U+0013>x",
+    "fr": ""
+  },
+  {
+    "id": "S02988",
+    "en": "Win without taking HP\ndamage",
+    "fr": ""
+  },
+  {
+    "id": "S02989",
+    "en": "Win against a Boss Battle\nCard",
+    "fr": ""
+  },
+  {
+    "id": "S02990",
+    "en": "Win against a Party Battle\nCard",
+    "fr": ""
+  },
+  {
+    "id": "S02991",
+    "en": "Win against a Chaos Battle\nCard",
+    "fr": ""
+  },
+  {
+    "id": "S02992",
+    "en": "Defeat an enemy at\nleast <U+0013> levels higher.",
+    "fr": ""
+  },
+  {
+    "id": "S02993",
+    "en": "Earn at least <U+0013> medals\nin a single battle",
+    "fr": ""
+  },
+  {
+    "id": "S02994",
+    "en": "Equip <U+001E>ᄁ item?\n<U+0010>Ɓ<U+FF01>*Equipped items will be lost\nunless you reach the goal or use \"Find Pits\"!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02995",
+    "en": "Enter the Labyrinth",
+    "fr": ""
+  },
+  {
+    "id": "S02996",
+    "en": "Cloister of Duels \"1\"",
+    "fr": ""
+  },
+  {
+    "id": "S02997",
+    "en": "<U+0010>膁<U+FF01><U+0013> Floor <U+0013><U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02998",
+    "en": "Cloister of Duels \"2\"",
+    "fr": ""
+  },
+  {
+    "id": "S02999",
+    "en": "Cloister of Duels \"3\"",
+    "fr": ""
+  }
+]

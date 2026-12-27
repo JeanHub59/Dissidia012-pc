@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "K01000",
+    "en": "Cloud62",
+    "fr": ""
+  },
+  {
+    "id": "K01001",
+    "en": "Cloud63",
+    "fr": ""
+  },
+  {
+    "id": "K01002",
+    "en": "Cloud64",
+    "fr": ""
+  },
+  {
+    "id": "K01003",
+    "en": "Cloud65",
+    "fr": ""
+  },
+  {
+    "id": "K01004",
+    "en": "Cloud66",
+    "fr": ""
+  },
+  {
+    "id": "K01005",
+    "en": "Cloud67",
+    "fr": ""
+  },
+  {
+    "id": "K01006",
+    "en": "Cloud68",
+    "fr": ""
+  },
+  {
+    "id": "K01007",
+    "en": "Cloud69",
+    "fr": ""
+  },
+  {
+    "id": "K01008",
+    "en": "Cloud70",
+    "fr": ""
+  },
+  {
+    "id": "K01009",
+    "en": "Solid Barrel",
+    "fr": ""
+  },
+  {
+    "id": "K01010",
+    "en": "Mid-Range Ground Attack (Miss OK)",
+    "fr": ""
+  },
+  {
+    "id": "K01011",
+    "en": "Mid-Range Ground Combo",
+    "fr": ""
+  },
+  {
+    "id": "K01012",
+    "en": "Fusillade",
+    "fr": ""
+  },
+  {
+    "id": "K01013",
+    "en": "Ground Upper Combo",
+    "fr": ""
+  },
+  {
+    "id": "K01014",
+    "en": "Heel Crush",
+    "fr": ""
+  },
+  {
+    "id": "K01015",
+    "en": "Beat Fang",
+    "fr": ""
+  },
+  {
+    "id": "K01016",
+    "en": "Thunder Barret",
+    "fr": ""
+  },
+  {
+    "id": "K01017",
+    "en": "Light Punch Attack",
+    "fr": ""
+  },
+  {
+    "id": "K01018",
+    "en": "Upper Blues",
+    "fr": ""
+  },
+  {
+    "id": "K01019",
+    "en": "Blizzard Barret",
+    "fr": ""
+  },
+  {
+    "id": "K01020",
+    "en": "Mystic Flurry",
+    "fr": ""
+  },
+  {
+    "id": "K01021",
+    "en": "Fire Barret",
+    "fr": ""
+  },
+  {
+    "id": "K01022",
+    "en": "Squall13",
+    "fr": ""
+  },
+  {
+    "id": "K01023",
+    "en": "Squall14",
+    "fr": ""
+  },
+  {
+    "id": "K01024",
+    "en": "Squall15",
+    "fr": ""
+  },
+  {
+    "id": "K01025",
+    "en": "Squall16",
+    "fr": ""
+  },
+  {
+    "id": "K01026",
+    "en": "Squall17",
+    "fr": ""
+  },
+  {
+    "id": "K01027",
+    "en": "Squall18",
+    "fr": ""
+  },
+  {
+    "id": "K01028",
+    "en": "Squall19",
+    "fr": ""
+  },
+  {
+    "id": "K01029",
+    "en": "Squall20",
+    "fr": ""
+  },
+  {
+    "id": "K01030",
+    "en": "Fated Circle",
+    "fr": ""
+  },
+  {
+    "id": "K01031",
+    "en": "Blasting Zone",
+    "fr": ""
+  },
+  {
+    "id": "K01032",
+    "en": "Aerial Circle",
+    "fr": ""
+  },
+  {
+    "id": "K01033",
+    "en": "Revolver Drive",
+    "fr": ""
+  },
+  {
+    "id": "K01034",
+    "en": "Rough Divide <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01035",
+    "en": "Rough Divide <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01036",
+    "en": "Squall56",
+    "fr": ""
+  },
+  {
+    "id": "K01037",
+    "en": "Squall57",
+    "fr": ""
+  },
+  {
+    "id": "K01038",
+    "en": "Squall58",
+    "fr": ""
+  },
+  {
+    "id": "K01039",
+    "en": "Squall59",
+    "fr": ""
+  },
+  {
+    "id": "K01040",
+    "en": "Squall60",
+    "fr": ""
+  },
+  {
+    "id": "K01041",
+    "en": "Squall61",
+    "fr": ""
+  },
+  {
+    "id": "K01042",
+    "en": "Squall62",
+    "fr": ""
+  },
+  {
+    "id": "K01043",
+    "en": "Squall63",
+    "fr": ""
+  },
+  {
+    "id": "K01044",
+    "en": "Squall64",
+    "fr": ""
+  },
+  {
+    "id": "K01045",
+    "en": "Squall65",
+    "fr": ""
+  },
+  {
+    "id": "K01046",
+    "en": "Squall66",
+    "fr": ""
+  },
+  {
+    "id": "K01047",
+    "en": "Squall67",
+    "fr": ""
+  },
+  {
+    "id": "K01048",
+    "en": "Squall68",
+    "fr": ""
+  },
+  {
+    "id": "K01049",
+    "en": "Squall69",
+    "fr": ""
+  },
+  {
+    "id": "K01050",
+    "en": "Squall70",
+    "fr": ""
+  },
+  {
+    "id": "K01051",
+    "en": "Rumble Rush",
+    "fr": ""
+  },
+  {
+    "id": "K01052",
+    "en": "Storm Impulse",
+    "fr": ""
+  },
+  {
+    "id": "K01053",
+    "en": "Vortex",
+    "fr": ""
+  },
+  {
+    "id": "K01054",
+    "en": "Tempest",
+    "fr": ""
+  },
+  {
+    "id": "K01055",
+    "en": "Scoop Art <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01056",
+    "en": "Scoop Art <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01057",
+    "en": "Solution 9",
+    "fr": ""
+  },
+  {
+    "id": "K01058",
+    "en": "Swift Attack <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01059",
+    "en": "Swift Attack",
+    "fr": ""
+  },
+  {
+    "id": "K01060",
+    "en": "Booster 8",
+    "fr": ""
+  },
+  {
+    "id": "K01061",
+    "en": "Zidane10",
+    "fr": ""
+  },
+  {
+    "id": "K01062",
+    "en": "Zidane11",
+    "fr": ""
+  },
+  {
+    "id": "K01063",
+    "en": "Zidane12",
+    "fr": ""
+  },
+  {
+    "id": "K01064",
+    "en": "Zidane13",
+    "fr": ""
+  },
+  {
+    "id": "K01065",
+    "en": "Zidane14",
+    "fr": ""
+  },
+  {
+    "id": "K01066",
+    "en": "Zidane15",
+    "fr": ""
+  },
+  {
+    "id": "K01067",
+    "en": "Zidane16",
+    "fr": ""
+  },
+  {
+    "id": "K01068",
+    "en": "Zidane17",
+    "fr": ""
+  },
+  {
+    "id": "K01069",
+    "en": "Zidane18",
+    "fr": ""
+  },
+  {
+    "id": "K01070",
+    "en": "Zidane19",
+    "fr": ""
+  },
+  {
+    "id": "K01071",
+    "en": "Zidane20",
+    "fr": ""
+  },
+  {
+    "id": "K01072",
+    "en": "Meo Twister <U+0011>PA<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01073",
+    "en": "Meo Twister <U+0011>P(ground)B<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01074",
+    "en": "Meo Twister <U+0011>PB<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01075",
+    "en": "Meo Twister <U+0011>PC<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01076",
+    "en": "Free Energy",
+    "fr": ""
+  },
+  {
+    "id": "K01077",
+    "en": "Free Energy <U+0011>PB<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01078",
+    "en": "Tidal Flame",
+    "fr": ""
+  },
+  {
+    "id": "K01079",
+    "en": "Stellar Circle 5",
+    "fr": ""
+  },
+  {
+    "id": "K01080",
+    "en": "Shift Break",
+    "fr": ""
+  },
+  {
+    "id": "K01081",
+    "en": "Grand Lethal",
+    "fr": ""
+  },
+  {
+    "id": "K01082",
+    "en": "Zidane60",
+    "fr": ""
+  },
+  {
+    "id": "K01083",
+    "en": "Zidane61",
+    "fr": ""
+  },
+  {
+    "id": "K01084",
+    "en": "Zidane62",
+    "fr": ""
+  },
+  {
+    "id": "K01085",
+    "en": "Zidane63",
+    "fr": ""
+  },
+  {
+    "id": "K01086",
+    "en": "Zidane64",
+    "fr": ""
+  },
+  {
+    "id": "K01087",
+    "en": "Zidane65",
+    "fr": ""
+  },
+  {
+    "id": "K01088",
+    "en": "Zidane66",
+    "fr": ""
+  },
+  {
+    "id": "K01089",
+    "en": "Zidane67",
+    "fr": ""
+  },
+  {
+    "id": "K01090",
+    "en": "Zidane68",
+    "fr": ""
+  },
+  {
+    "id": "K01091",
+    "en": "Zidane69",
+    "fr": ""
+  },
+  {
+    "id": "K01092",
+    "en": "Zidane70",
+    "fr": ""
+  },
+  {
+    "id": "K01093",
+    "en": "Hop Step <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01094",
+    "en": "Hop Step <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01095",
+    "en": "Sonic Buster",
+    "fr": ""
+  },
+  {
+    "id": "K01096",
+    "en": "Full Slide",
+    "fr": ""
+  },
+  {
+    "id": "K01097",
+    "en": "Wither Shot <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01098",
+    "en": "Wither Shot",
+    "fr": ""
+  },
+  {
+    "id": "K01099",
+    "en": "Sphere Shot",
+    "fr": ""
+  },
+  {
+    "id": "K01100",
+    "en": "Stick & Move <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01101",
+    "en": "Stick & Move <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01102",
+    "en": "Dart & Weave <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01103",
+    "en": "Whirl Slash (ground/MT)",
+    "fr": ""
+  },
+  {
+    "id": "K01104",
+    "en": "Dart & Weave <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01105",
+    "en": "Whirl Slash (midair/MT)",
+    "fr": ""
+  },
+  {
+    "id": "K01106",
+    "en": "Cut & Run <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01107",
+    "en": "Cut & Run <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01108",
+    "en": "Tidus15",
+    "fr": ""
+  },
+  {
+    "id": "K01109",
+    "en": "Tidus16",
+    "fr": ""
+  },
+  {
+    "id": "K01110",
+    "en": "Tidus17",
+    "fr": ""
+  },
+  {
+    "id": "K01111",
+    "en": "Tidus18",
+    "fr": ""
+  },
+  {
+    "id": "K01112",
+    "en": "Tidus19",
+    "fr": ""
+  },
+  {
+    "id": "K01113",
+    "en": "Tidus20",
+    "fr": ""
+  },
+  {
+    "id": "K01114",
+    "en": "Spiral Cut",
+    "fr": ""
+  },
+  {
+    "id": "K01115",
+    "en": "Quick Hit <U+0011>PA<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01116",
+    "en": "Quick Hit <U+0011>PB<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01117",
+    "en": "Quick Hit (ground/MT)",
+    "fr": ""
+  },
+  {
+    "id": "K01118",
+    "en": "Quick Hit <U+0011>PC<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01119",
+    "en": "Quick Hit <U+0011>PD<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01120",
+    "en": "Quick Hit <U+0011>PE<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01121",
+    "en": "Quick Hit (midair/MT)",
+    "fr": ""
+  },
+  {
+    "id": "K01122",
+    "en": "Slice & Dice <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01123",
+    "en": "Slice & Dice <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01124",
+    "en": "Energy Rain <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01125",
+    "en": "Energy Rain <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01126",
+    "en": "Jecht Shot",
+    "fr": ""
+  },
+  {
+    "id": "K01127",
+    "en": "Slice & Dice",
+    "fr": ""
+  },
+  {
+    "id": "K01128",
+    "en": "Quick Hit <U+0011>PF<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01129",
+    "en": "Tidus65",
+    "fr": ""
+  },
+  {
+    "id": "K01130",
+    "en": "Tidus66",
+    "fr": ""
+  },
+  {
+    "id": "K01131",
+    "en": "Tidus67",
+    "fr": ""
+  },
+  {
+    "id": "K01132",
+    "en": "Tidus68",
+    "fr": ""
+  },
+  {
+    "id": "K01133",
+    "en": "Tidus69",
+    "fr": ""
+  },
+  {
+    "id": "K01134",
+    "en": "Tidus70",
+    "fr": ""
+  },
+  {
+    "id": "K01135",
+    "en": "A Couple Attacks",
+    "fr": ""
+  },
+  {
+    "id": "K01136",
+    "en": "Retribution",
+    "fr": ""
+  },
+  {
+    "id": "K01137",
+    "en": "Stun <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01138",
+    "en": "Bind <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01139",
+    "en": "Bio <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01140",
+    "en": "Stun <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01141",
+    "en": "Bind <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01142",
+    "en": "Bio <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01143",
+    "en": "Shantotto8",
+    "fr": ""
+  },
+  {
+    "id": "K01144",
+    "en": "Shantotto9",
+    "fr": ""
+  },
+  {
+    "id": "K01145",
+    "en": "Shantotto10",
+    "fr": ""
+  },
+  {
+    "id": "K01146",
+    "en": "Shantotto11",
+    "fr": ""
+  },
+  {
+    "id": "K01147",
+    "en": "Shantotto12",
+    "fr": ""
+  },
+  {
+    "id": "K01148",
+    "en": "Shantotto13",
+    "fr": ""
+  },
+  {
+    "id": "K01149",
+    "en": "Shantotto14",
+    "fr": ""
+  },
+  {
+    "id": "K01150",
+    "en": "Shantotto15",
+    "fr": ""
+  },
+  {
+    "id": "K01151",
+    "en": "Shantotto16",
+    "fr": ""
+  },
+  {
+    "id": "K01152",
+    "en": "Shantotto17",
+    "fr": ""
+  },
+  {
+    "id": "K01153",
+    "en": "Shantotto18",
+    "fr": ""
+  },
+  {
+    "id": "K01154",
+    "en": "Shantotto19",
+    "fr": ""
+  },
+  {
+    "id": "K01155",
+    "en": "Shantotto20",
+    "fr": ""
+  },
+  {
+    "id": "K01156",
+    "en": "Spirit Magic: Earth",
+    "fr": ""
+  },
+  {
+    "id": "K01157",
+    "en": "Spirit Magic: Fire",
+    "fr": ""
+  },
+  {
+    "id": "K01158",
+    "en": "Spirit Magic: Thunder",
+    "fr": ""
+  },
+  {
+    "id": "K01159",
+    "en": "Spirit Magic: Water",
+    "fr": ""
+  },
+  {
+    "id": "K01160",
+    "en": "Spirit Magic: Air",
+    "fr": ""
+  },
+  {
+    "id": "K01161",
+    "en": "Spirit Magic: Ice",
+    "fr": ""
+  },
+  {
+    "id": "K01162",
+    "en": "Shantotto56",
+    "fr": ""
+  },
+  {
+    "id": "K01163",
+    "en": "Shantotto57",
+    "fr": ""
+  },
+  {
+    "id": "K01164",
+    "en": "Shantotto58",
+    "fr": ""
+  },
+  {
+    "id": "K01165",
+    "en": "Shantotto59",
+    "fr": ""
+  },
+  {
+    "id": "K01166",
+    "en": "Shantotto60",
+    "fr": ""
+  },
+  {
+    "id": "K01167",
+    "en": "Shantotto61",
+    "fr": ""
+  },
+  {
+    "id": "K01168",
+    "en": "Shantotto62",
+    "fr": ""
+  },
+  {
+    "id": "K01169",
+    "en": "Shantotto63",
+    "fr": ""
+  },
+  {
+    "id": "K01170",
+    "en": "Shantotto64",
+    "fr": ""
+  },
+  {
+    "id": "K01171",
+    "en": "Shantotto65",
+    "fr": ""
+  },
+  {
+    "id": "K01172",
+    "en": "Shantotto66",
+    "fr": ""
+  },
+  {
+    "id": "K01173",
+    "en": "Shantotto67",
+    "fr": ""
+  },
+  {
+    "id": "K01174",
+    "en": "Shantotto68",
+    "fr": ""
+  },
+  {
+    "id": "K01175",
+    "en": "Shantotto69",
+    "fr": ""
+  },
+  {
+    "id": "K01176",
+    "en": "Shantotto70",
+    "fr": ""
+  },
+  {
+    "id": "K01177",
+    "en": "Round Edge",
+    "fr": ""
+  },
+  {
+    "id": "K01178",
+    "en": "Highbringer",
+    "fr": ""
+  },
+  {
+    "id": "K01179",
+    "en": "Lance Charge",
+    "fr": ""
+  },
+  {
+    "id": "K01180",
+    "en": "Deathblow",
+    "fr": ""
+  },
+  {
+    "id": "K01181",
+    "en": "Twin Swords",
+    "fr": ""
+  },
+  {
+    "id": "K01182",
+    "en": "Bardiche",
+    "fr": ""
+  },
+  {
+    "id": "K01183",
+    "en": "Chain Cast",
+    "fr": ""
+  },
+  {
+    "id": "K01184",
+    "en": "Twist Drill",
+    "fr": ""
+  },
+  {
+    "id": "K01185",
+    "en": "Thundaga <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01186",
+    "en": "Thundaga <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01187",
+    "en": "Garland10",
+    "fr": ""
+  },
+  {
+    "id": "K01188",
+    "en": "Garland11",
+    "fr": ""
+  },
+  {
+    "id": "K01189",
+    "en": "Garland12",
+    "fr": ""
+  },
+  {
+    "id": "K01190",
+    "en": "Garland13",
+    "fr": ""
+  },
+  {
+    "id": "K01191",
+    "en": "Garland14",
+    "fr": ""
+  },
+  {
+    "id": "K01192",
+    "en": "Garland15",
+    "fr": ""
+  },
+  {
+    "id": "K01193",
+    "en": "Garland16",
+    "fr": ""
+  },
+  {
+    "id": "K01194",
+    "en": "Garland17",
+    "fr": ""
+  },
+  {
+    "id": "K01195",
+    "en": "Garland18",
+    "fr": ""
+  },
+  {
+    "id": "K01196",
+    "en": "Garland19",
+    "fr": ""
+  },
+  {
+    "id": "K01197",
+    "en": "Garland20",
+    "fr": ""
+  },
+  {
+    "id": "K01198",
+    "en": "Blaze <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01199",
+    "en": "Earthquake",
+    "fr": ""
+  },
+  {
+    "id": "K01200",
+    "en": "Tsunami",
+    "fr": ""
+  },
+  {
+    "id": "K01201",
+    "en": "Blaze <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01202",
+    "en": "Cyclone",
+    "fr": ""
+  },
+  {
+    "id": "K01203",
+    "en": "Garland56",
+    "fr": ""
+  },
+  {
+    "id": "K01204",
+    "en": "Garland57",
+    "fr": ""
+  },
+  {
+    "id": "K01205",
+    "en": "Garland58",
+    "fr": ""
+  },
+  {
+    "id": "K01206",
+    "en": "Garland59",
+    "fr": ""
+  },
+  {
+    "id": "K01207",
+    "en": "Garland60",
+    "fr": ""
+  },
+  {
+    "id": "K01208",
+    "en": "Garland61",
+    "fr": ""
+  },
+  {
+    "id": "K01209",
+    "en": "Garland62",
+    "fr": ""
+  },
+  {
+    "id": "K01210",
+    "en": "Garland63",
+    "fr": ""
+  },
+  {
+    "id": "K01211",
+    "en": "Garland64",
+    "fr": ""
+  },
+  {
+    "id": "K01212",
+    "en": "Garland65",
+    "fr": ""
+  },
+  {
+    "id": "K01213",
+    "en": "Garland66",
+    "fr": ""
+  },
+  {
+    "id": "K01214",
+    "en": "Garland67",
+    "fr": ""
+  },
+  {
+    "id": "K01215",
+    "en": "Garland68",
+    "fr": ""
+  },
+  {
+    "id": "K01216",
+    "en": "Garland69",
+    "fr": ""
+  },
+  {
+    "id": "K01217",
+    "en": "Garland70",
+    "fr": ""
+  },
+  {
+    "id": "K01218",
+    "en": "Bombard",
+    "fr": ""
+  },
+  {
+    "id": "K01219",
+    "en": "Landmine",
+    "fr": ""
+  },
+  {
+    "id": "K01220",
+    "en": "Light Crest <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01221",
+    "en": "Dynamite <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01222",
+    "en": "Thunder Crest",
+    "fr": ""
+  },
+  {
+    "id": "K01223",
+    "en": "Mine",
+    "fr": ""
+  },
+  {
+    "id": "K01224",
+    "en": "Light Crest <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01225",
+    "en": "Dynamite <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01226",
+    "en": "Emperor08",
+    "fr": ""
+  },
+  {
+    "id": "K01227",
+    "en": "Emperor09",
+    "fr": ""
+  },
+  {
+    "id": "K01228",
+    "en": "Emperor10",
+    "fr": ""
+  },
+  {
+    "id": "K01229",
+    "en": "Emperor11",
+    "fr": ""
+  },
+  {
+    "id": "K01230",
+    "en": "Emperor12",
+    "fr": ""
+  },
+  {
+    "id": "K01231",
+    "en": "Emperor13",
+    "fr": ""
+  },
+  {
+    "id": "K01232",
+    "en": "Emperor14",
+    "fr": ""
+  },
+  {
+    "id": "K01233",
+    "en": "Emperor15",
+    "fr": ""
+  },
+  {
+    "id": "K01234",
+    "en": "Emperor16",
+    "fr": ""
+  },
+  {
+    "id": "K01235",
+    "en": "Emperor17",
+    "fr": ""
+  },
+  {
+    "id": "K01236",
+    "en": "Emperor18",
+    "fr": ""
+  },
+  {
+    "id": "K01237",
+    "en": "Emperor19",
+    "fr": ""
+  },
+  {
+    "id": "K01238",
+    "en": "Emperor20",
+    "fr": ""
+  },
+  {
+    "id": "K01239",
+    "en": "Starfall <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01240",
+    "en": "Starfall <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01241",
+    "en": "Flare <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01242",
+    "en": "Flare <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01243",
+    "en": "Dreary Cell <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01244",
+    "en": "Dreary Cell <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01245",
+    "en": "Emperor56",
+    "fr": ""
+  },
+  {
+    "id": "K01246",
+    "en": "Emperor57",
+    "fr": ""
+  },
+  {
+    "id": "K01247",
+    "en": "Emperor58",
+    "fr": ""
+  },
+  {
+    "id": "K01248",
+    "en": "Emperor59",
+    "fr": ""
+  },
+  {
+    "id": "K01249",
+    "en": "Emperor60",
+    "fr": ""
+  }
+]

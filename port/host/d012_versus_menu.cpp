@@ -1,4 +1,4 @@
-// Local versus: the Battle Mode rows "Player vs Player (1-on-1)" and "Player
+// Local versus: the Battle Mode rows "Joueur contre Joueur (1 contre 1)" and "Player
 // vs Player (Party)" (docs/port/local-versus.md, sections 4, 7.6 and 0.2), and
 // the Training row (docs/port/training-mode.md, section 7.3 step 1).
 //
@@ -172,11 +172,11 @@ struct PortRow {
     const char *label, *help;
 };
 constexpr PortRow kPortRows[] = {
-    {Kind::Versus, 71u, 72u, 4u, 5u, 9u, 0u, 0x08800960u, 0x088009C0u, "Player vs Player (1-on-1)",
+    {Kind::Versus, 71u, 72u, 4u, 5u, 9u, 0u, 0x08800960u, 0x088009C0u, "Joueur contre Joueur (1 contre 1)",
      "Fight a friend on a second controller, on a split screen."},
-    {Kind::VersusParty, 73u, 74u, 1u, 2u, 10u, 3u, 0x08801000u, 0x08801080u, "Player vs Player (Party)",
+    {Kind::VersusParty, 73u, 74u, 1u, 2u, 10u, 3u, 0x08801000u, 0x08801080u, "Joueur contre Joueur (\u00C9quipe)",
      "Party battles against a friend on a second controller, on a split screen."},
-    {Kind::Training, 75u, 76u, 6u, 7u, 11u, 8u, 0x08801400u, 0x08801440u, "Training",
+    {Kind::Training, 75u, 76u, 6u, 7u, 11u, 8u, 0x08801400u, 0x08801440u, "Entra\u00EEnement",
      "Practise your moves against an opponent, in a battle that never ends."},
 };
 constexpr std::uint32_t kPortRowCount = sizeof kPortRows / sizeof kPortRows[0];
@@ -237,10 +237,24 @@ bool in_battle_mode(Guest *g) {
 }
 
 void write_utf16(Guest *g, gaddr at, const char *text) {
-    for (std::size_t i = 0;; ++i) {
-        g_st16(g, at + 2u * static_cast<std::uint32_t>(i), static_cast<std::uint8_t>(text[i]));
-        if (text[i] == '\0') break;
+    std::uint32_t n = 0;
+    for (std::size_t i = 0; text[i] != '\0';) {
+        const auto c = static_cast<unsigned char>(text[i]);
+        std::uint16_t unit = '?';
+        std::size_t len = 1;
+        if (c < 0x80u) {
+            unit = c;
+        } else if ((c & 0xE0u) == 0xC0u && text[i + 1] != '\0') {
+            len = 2;
+            unit = static_cast<std::uint16_t>(((c & 0x1Fu) << 6u) | (static_cast<unsigned char>(text[i + 1]) & 0x3Fu));
+        } else if ((c & 0xF0u) == 0xE0u && text[i + 1] != '\0' && text[i + 2] != '\0') {
+            len = 3;
+            unit = static_cast<std::uint16_t>(((c & 0x0Fu) << 12u) | ((static_cast<unsigned char>(text[i + 1]) & 0x3Fu) << 6u) | (static_cast<unsigned char>(text[i + 2]) & 0x3Fu));
+        }
+        g_st16(g, at + 2u * n++, unit);
+        i += len;
     }
+    g_st16(g, at + 2u * n, 0u);
 }
 
 // A text of the port's own, made as the menu makes its texts from messages

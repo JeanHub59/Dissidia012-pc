@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S00000",
+    "en": "<U+0010>脁<U+FF81>KP Chance: <U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00001",
+    "en": "Win without taking HP damage",
+    "fr": ""
+  },
+  {
+    "id": "S00002",
+    "en": "Avoid HP attacks for 20 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00003",
+    "en": "Avoid HP attacks for 60 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00004",
+    "en": "Win without taking damage",
+    "fr": ""
+  },
+  {
+    "id": "S00005",
+    "en": "Win without taking damage (KP+2)",
+    "fr": ""
+  },
+  {
+    "id": "S00006",
+    "en": "Avoid all damage for 30 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00007",
+    "en": "Avoid all damage for 60 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00008",
+    "en": "BRV Break within 10 sec",
+    "fr": ""
+  },
+  {
+    "id": "S00009",
+    "en": "Wall Rush within 10 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00010",
+    "en": "HP attack within 10 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00011",
+    "en": "EX Burst within 10 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00012",
+    "en": "Battlegen within 10 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00013",
+    "en": "Critical hit within 10 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00014",
+    "en": "Win battle",
+    "fr": ""
+  },
+  {
+    "id": "S00015",
+    "en": "Win battle (KP+2)",
+    "fr": ""
+  },
+  {
+    "id": "S00016",
+    "en": "Win battle (KP+3)",
+    "fr": ""
+  },
+  {
+    "id": "S00017",
+    "en": "Win within 10 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00018",
+    "en": "Win within 20 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00019",
+    "en": "Win within 20 seconds (KP+2)",
+    "fr": ""
+  },
+  {
+    "id": "S00020",
+    "en": "Win within 30 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00021",
+    "en": "Booster acc. multiplier ≧ 8x (KP+1)",
+    "fr": ""
+  },
+  {
+    "id": "S00022",
+    "en": "Keep foe from getting EX Cores",
+    "fr": ""
+  },
+  {
+    "id": "S00023",
+    "en": "Keep foe's booster acc. multiplier at 1.0 (KP+1)",
+    "fr": ""
+  },
+  {
+    "id": "S00024",
+    "en": "BRV Break within 30 sec",
+    "fr": ""
+  },
+  {
+    "id": "S00025",
+    "en": "Wall Rush within 30 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00026",
+    "en": "HP attack within 30 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00027",
+    "en": "EX Burst within 30 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00028",
+    "en": "Battlegen within 30 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00029",
+    "en": "Critical hit within 30 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00030",
+    "en": "Win within 60 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00031",
+    "en": "Win within 90 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00032",
+    "en": "BRV Break within 60 sec",
+    "fr": ""
+  },
+  {
+    "id": "S00033",
+    "en": "BRV Break within 90 sec",
+    "fr": ""
+  },
+  {
+    "id": "S00034",
+    "en": "Win within 5 seconds",
+    "fr": ""
+  },
+  {
+    "id": "S00035",
+    "en": "None",
+    "fr": ""
+  },
+  {
+    "id": "S00036",
+    "en": "Old Chaos Shrine (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00037",
+    "en": "Pandaemonium (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00038",
+    "en": "World of Darkness (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00039",
+    "en": "Lunar Subterrane (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00040",
+    "en": "The Rift (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00041",
+    "en": "Kefka's Tower (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00042",
+    "en": "Planet's Core (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00043",
+    "en": "Ultimecia's Castle (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00044",
+    "en": "Crystal World (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00045",
+    "en": "Dream's End (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00046",
+    "en": "Edge of Madness (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00047",
+    "en": "Order's Sanctuary (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00048",
+    "en": "Old Chaos Shrine",
+    "fr": ""
+  },
+  {
+    "id": "S00049",
+    "en": "Pandaemonium",
+    "fr": ""
+  },
+  {
+    "id": "S00050",
+    "en": "World of Darkness",
+    "fr": ""
+  },
+  {
+    "id": "S00051",
+    "en": "Lunar Subterrane",
+    "fr": ""
+  },
+  {
+    "id": "S00052",
+    "en": "The Rift",
+    "fr": ""
+  },
+  {
+    "id": "S00053",
+    "en": "Kefka's Tower",
+    "fr": ""
+  },
+  {
+    "id": "S00054",
+    "en": "Planet's Core",
+    "fr": ""
+  },
+  {
+    "id": "S00055",
+    "en": "Ultimecia's Castle",
+    "fr": ""
+  },
+  {
+    "id": "S00056",
+    "en": "Crystal World",
+    "fr": ""
+  },
+  {
+    "id": "S00057",
+    "en": "Dream's End",
+    "fr": ""
+  },
+  {
+    "id": "S00058",
+    "en": "Edge of Madness",
+    "fr": ""
+  },
+  {
+    "id": "S00059",
+    "en": "Order's Sanctuary",
+    "fr": ""
+  },
+  {
+    "id": "S00060",
+    "en": "Empyreal Paradox (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00061",
+    "en": "Sky Fortress Bahamut (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00062",
+    "en": "Orphan's Cradle (Ω)",
+    "fr": ""
+  },
+  {
+    "id": "S00063",
+    "en": "Empyreal Paradox",
+    "fr": ""
+  },
+  {
+    "id": "S00064",
+    "en": "Sky Fortress Bahamut",
+    "fr": ""
+  },
+  {
+    "id": "S00065",
+    "en": "Orphan's Cradle",
+    "fr": ""
+  },
+  {
+    "id": "S00066",
+    "en": "Pandaemonium - Top Floor",
+    "fr": ""
+  },
+  {
+    "id": "S00067",
+    "en": "Crystal Tower",
+    "fr": ""
+  },
+  {
+    "id": "S00068",
+    "en": "Phantom Train",
+    "fr": ""
+  },
+  {
+    "id": "S00069",
+    "en": "M.S. Prima Vista",
+    "fr": ""
+  },
+  {
+    "id": "S00070",
+    "en": "Cornelia Plains",
+    "fr": ""
+  },
+  {
+    "id": "S00071",
+    "en": "Ancient Volcano Ring - Gulg",
+    "fr": ""
+  },
+  {
+    "id": "S00072",
+    "en": "Elven Snowfields",
+    "fr": ""
+  },
+  {
+    "id": "S00073",
+    "en": "Melmond Fens",
+    "fr": ""
+  },
+  {
+    "id": "S00074",
+    "en": "Mirage Sandsea",
+    "fr": ""
+  },
+  {
+    "id": "S00075",
+    "en": "Bahamut Isles",
+    "fr": ""
+  },
+  {
+    "id": "S00076",
+    "en": "Land of Discord",
+    "fr": ""
+  },
+  {
+    "id": "S00077",
+    "en": "Warrior of Light",
+    "fr": ""
+  },
+  {
+    "id": "S00078",
+    "en": "Garland",
+    "fr": ""
+  },
+  {
+    "id": "S00079",
+    "en": "Firion",
+    "fr": ""
+  },
+  {
+    "id": "S00080",
+    "en": "The Emperor",
+    "fr": ""
+  },
+  {
+    "id": "S00081",
+    "en": "Onion Knight",
+    "fr": ""
+  },
+  {
+    "id": "S00082",
+    "en": "Cloud of Darkness",
+    "fr": ""
+  },
+  {
+    "id": "S00083",
+    "en": "Cecil",
+    "fr": ""
+  },
+  {
+    "id": "S00084",
+    "en": "Golbez",
+    "fr": ""
+  },
+  {
+    "id": "S00085",
+    "en": "Bartz",
+    "fr": ""
+  },
+  {
+    "id": "S00086",
+    "en": "Exdeath",
+    "fr": ""
+  },
+  {
+    "id": "S00087",
+    "en": "Terra",
+    "fr": ""
+  },
+  {
+    "id": "S00088",
+    "en": "Kefka",
+    "fr": ""
+  },
+  {
+    "id": "S00089",
+    "en": "Cloud",
+    "fr": ""
+  },
+  {
+    "id": "S00090",
+    "en": "Sephiroth",
+    "fr": ""
+  },
+  {
+    "id": "S00091",
+    "en": "Squall",
+    "fr": ""
+  },
+  {
+    "id": "S00092",
+    "en": "Ultimecia",
+    "fr": ""
+  },
+  {
+    "id": "S00093",
+    "en": "Zidane",
+    "fr": ""
+  },
+  {
+    "id": "S00094",
+    "en": "Kuja",
+    "fr": ""
+  },
+  {
+    "id": "S00095",
+    "en": "Tidus",
+    "fr": ""
+  },
+  {
+    "id": "S00096",
+    "en": "Jecht",
+    "fr": ""
+  },
+  {
+    "id": "S00097",
+    "en": "Chaos",
+    "fr": ""
+  },
+  {
+    "id": "S00098",
+    "en": "Shantotto",
+    "fr": ""
+  },
+  {
+    "id": "S00099",
+    "en": "Gabranth",
+    "fr": ""
+  }
+]

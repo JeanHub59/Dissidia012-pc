@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S05000",
+    "en": "[Mid] Grab and shred foe.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05001",
+    "en": "[Long] Fire multiple shockwaves.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05002",
+    "en": "[Dive] High-speed dive.\nHold button to keep falling.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05003",
+    "en": "[Close] Emit shockwave w/roar.\nRepeatedly press for more hits.\n<U+0010>Ł<U+FF41>Effects: wall rush, block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05004",
+    "en": "[Mid] Throw super-fast punches.\nCan combo after wall rush.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05005",
+    "en": "[Close] Create 2 fire columns.\nCharge to delay second column.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05006",
+    "en": "[Close] Flap wings, generating\nturbulence.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05007",
+    "en": "[Mid〜Long] A massive explosion.\nCharge to increase range.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05008",
+    "en": "[Long] Fire beams downwards.\nCan aim with the analog stick.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05009",
+    "en": "[Close] Throw shield\nto hurl opponent upwards.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05010",
+    "en": "[Mid] Hurl shield and charge.\nInstantly close in on opponent.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05011",
+    "en": "WOL 02",
+    "fr": ""
+  },
+  {
+    "id": "S05012",
+    "en": "[Long] Shoot high-speed\nfireball towards opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S05013",
+    "en": "[Long] Chunks of ice\nslowly descend on opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S05014",
+    "en": "[Long] Call down lightning\nbolts that slowly close in on foe.",
+    "fr": ""
+  },
+  {
+    "id": "S05015",
+    "en": "[Close] Spinning approach and\nthrust opponent upwards.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05016",
+    "en": "Upward swing, snagging foe\nwith shield. Useful from below.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05017",
+    "en": "Downward attack, scooping foe\nwith shield. Useful from above.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05018",
+    "en": "[Close] Fast horizontal\nslice. Low power, quick strike.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05019",
+    "en": "WOL 11",
+    "fr": ""
+  },
+  {
+    "id": "S05020",
+    "en": "WOL 12",
+    "fr": ""
+  },
+  {
+    "id": "S05021",
+    "en": "WOL 13",
+    "fr": ""
+  },
+  {
+    "id": "S05022",
+    "en": "WOL 14",
+    "fr": ""
+  },
+  {
+    "id": "S05023",
+    "en": "WOL 15",
+    "fr": ""
+  },
+  {
+    "id": "S05024",
+    "en": "WOL 16",
+    "fr": ""
+  },
+  {
+    "id": "S05025",
+    "en": "WOL 17",
+    "fr": ""
+  },
+  {
+    "id": "S05026",
+    "en": "WOL 18",
+    "fr": ""
+  },
+  {
+    "id": "S05027",
+    "en": "WOL 19",
+    "fr": ""
+  },
+  {
+    "id": "S05028",
+    "en": "WOL 20",
+    "fr": ""
+  },
+  {
+    "id": "S05029",
+    "en": "[Close] Fire force blast from\nshield. Hurls foe while blocking.\n<U+0010>Ł<U+FF41>Effects: block, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05030",
+    "en": "[Mid] Shoot pillars of light.\nHomes in on opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S05031",
+    "en": "[Long] Fire blades of light from\nseal. Blades weakly track foe.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05032",
+    "en": "[Combo] Light beam pierces foe.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05033",
+    "en": "WOL 56",
+    "fr": ""
+  },
+  {
+    "id": "S05034",
+    "en": "[Combo] Deft bladework.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05035",
+    "en": "[Close] Deft shieldwork.\nEffective against any height.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05036",
+    "en": "WOL 60",
+    "fr": ""
+  },
+  {
+    "id": "S05037",
+    "en": "WOL 61",
+    "fr": ""
+  },
+  {
+    "id": "S05038",
+    "en": "WOL 62",
+    "fr": ""
+  },
+  {
+    "id": "S05039",
+    "en": "WOL 63",
+    "fr": ""
+  },
+  {
+    "id": "S05040",
+    "en": "WOL 64",
+    "fr": ""
+  },
+  {
+    "id": "S05041",
+    "en": "WOL 65",
+    "fr": ""
+  },
+  {
+    "id": "S05042",
+    "en": "WOL 66",
+    "fr": ""
+  },
+  {
+    "id": "S05043",
+    "en": "WOL 67",
+    "fr": ""
+  },
+  {
+    "id": "S05044",
+    "en": "WOL 68",
+    "fr": ""
+  },
+  {
+    "id": "S05045",
+    "en": "[Mid] Shoot pillars of light.\nHomes in on opponent.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05046",
+    "en": "WOL 70",
+    "fr": ""
+  },
+  {
+    "id": "S05047",
+    "en": "[Close] Quick upward swing with\nlance. Slightly draws foe near.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05048",
+    "en": "[Close] Quick sword slash.\nShort reach, but quick strike.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05049",
+    "en": "[Mid] Throw lightning knife. Good\nversus any height, long duration.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05050",
+    "en": "[Long] Throw axe straight\nahead at high speed.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05051",
+    "en": "Magic combo starting with Fire.\nCan swap spell from second shot.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05052",
+    "en": "Magic combo starting w/Blizzard.\nCan swap spell from second shot.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05053",
+    "en": "Magic combo starting w/Thunder.\nCan swap spell from second shot.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05054",
+    "en": "[Close] Slash in midair.\nShort reach, but quick strike.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05055",
+    "en": "Firion 08",
+    "fr": ""
+  },
+  {
+    "id": "S05056",
+    "en": "Firion 09",
+    "fr": ""
+  },
+  {
+    "id": "S05057",
+    "en": "Firion 10",
+    "fr": ""
+  },
+  {
+    "id": "S05058",
+    "en": "Firion 11",
+    "fr": ""
+  },
+  {
+    "id": "S05059",
+    "en": "Firion 12",
+    "fr": ""
+  },
+  {
+    "id": "S05060",
+    "en": "Firion 13",
+    "fr": ""
+  },
+  {
+    "id": "S05061",
+    "en": "Firion 14",
+    "fr": ""
+  },
+  {
+    "id": "S05062",
+    "en": "Firion 15",
+    "fr": ""
+  },
+  {
+    "id": "S05063",
+    "en": "Firion 16",
+    "fr": ""
+  },
+  {
+    "id": "S05064",
+    "en": "Firion 17",
+    "fr": ""
+  },
+  {
+    "id": "S05065",
+    "en": "Firion 18",
+    "fr": ""
+  },
+  {
+    "id": "S05066",
+    "en": "Firion 19",
+    "fr": ""
+  },
+  {
+    "id": "S05067",
+    "en": "Firion 20",
+    "fr": ""
+  },
+  {
+    "id": "S05068",
+    "en": "[Combo] Multi-weapon attack.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05069",
+    "en": "[Block] Create shield of light.\nHP attack on successful block.\n<U+0010>Ł<U+FF41>Additional Effect: block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05070",
+    "en": "[Long] Fire arrow of light.\nCharge to adjust timing.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05071",
+    "en": "[Mid] Use all weapons.\nSteals bravery, then HP attack.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05072",
+    "en": "[Mid] Use all weapons.\nExtremely accurate.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05073",
+    "en": "Firion 58",
+    "fr": ""
+  },
+  {
+    "id": "S05074",
+    "en": "Firion 59",
+    "fr": ""
+  },
+  {
+    "id": "S05075",
+    "en": "Firion 60",
+    "fr": ""
+  },
+  {
+    "id": "S05076",
+    "en": "Firion 61",
+    "fr": ""
+  },
+  {
+    "id": "S05077",
+    "en": "Firion 62",
+    "fr": ""
+  },
+  {
+    "id": "S05078",
+    "en": "Firion 63",
+    "fr": ""
+  },
+  {
+    "id": "S05079",
+    "en": "Firion 64",
+    "fr": ""
+  },
+  {
+    "id": "S05080",
+    "en": "Firion 65",
+    "fr": ""
+  },
+  {
+    "id": "S05081",
+    "en": "Firion 66",
+    "fr": ""
+  },
+  {
+    "id": "S05082",
+    "en": "[Mid] Throw lightning knife. Good\nversus any height, long duration.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05083",
+    "en": "[Long] Shoot three flame\nprojectiles. Slow speed,\nstrong homing.",
+    "fr": ""
+  },
+  {
+    "id": "S05084",
+    "en": "[Long] Fire arrow of light.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05085",
+    "en": "[Close] Launch flurry of slashes.\nWeak, but quick to execute.",
+    "fr": ""
+  },
+  {
+    "id": "S05086",
+    "en": "[Combo] Additional slice.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05087",
+    "en": "[Long] Shoot frost projectiles.\nLimited height, but high speed.",
+    "fr": ""
+  },
+  {
+    "id": "S05088",
+    "en": "[Combo] Drop ice shards.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05089",
+    "en": "[Close] High-speed slash.\nWeak, but effective against\nany height.",
+    "fr": ""
+  },
+  {
+    "id": "S05090",
+    "en": "[Combo] Additional lunges.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05091",
+    "en": "[Long] Trio of thunder balls\nthat curve to track foe.\nEffective against any height.",
+    "fr": ""
+  },
+  {
+    "id": "S05092",
+    "en": "[Combo] Fire two lightning bolts.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05093",
+    "en": "Slow-speed blizzard.",
+    "fr": ""
+  },
+  {
+    "id": "S05094",
+    "en": "Combo from Blizzard (Weak).\nNo change in abilities.",
+    "fr": ""
+  },
+  {
+    "id": "S05095",
+    "en": "Boosts stats temporarily.\nPhysical attack, damage, and\ncritical attack rate increased.",
+    "fr": ""
+  },
+  {
+    "id": "S05096",
+    "en": "Boosts stats temporarily.\nMagic attack, defense, and\ncritical attack rate increased.",
+    "fr": ""
+  },
+  {
+    "id": "S05097",
+    "en": "Onion 14",
+    "fr": ""
+  },
+  {
+    "id": "S05098",
+    "en": "Onion 15",
+    "fr": ""
+  },
+  {
+    "id": "S05099",
+    "en": "Onion 16",
+    "fr": ""
+  }
+]

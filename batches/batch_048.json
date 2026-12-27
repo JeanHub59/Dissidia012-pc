@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S04700",
+    "en": "Automatically evade attacks.",
+    "fr": ""
+  },
+  {
+    "id": "S04701",
+    "en": "Automatically block attacks.",
+    "fr": ""
+  },
+  {
+    "id": "S04702",
+    "en": "Automatically break fall.",
+    "fr": ""
+  },
+  {
+    "id": "S04703",
+    "en": "Automatically use EX Burst.",
+    "fr": ""
+  },
+  {
+    "id": "S04704",
+    "en": "Automatically input EX Burst\ncommands.",
+    "fr": ""
+  },
+  {
+    "id": "S04705",
+    "en": "Automatically input EX Burst\ncommands perfectly.",
+    "fr": ""
+  },
+  {
+    "id": "S04706",
+    "en": "Automatically defend against\nEX Bursts.",
+    "fr": ""
+  },
+  {
+    "id": "S04707",
+    "en": "Automatically defend against\nEX Bursts perfectly.",
+    "fr": ""
+  },
+  {
+    "id": "S04708",
+    "en": "Automatically lock onto\nopponent's Assist Character.",
+    "fr": ""
+  },
+  {
+    "id": "S04709",
+    "en": "Takes immediate action when\ncommand is issued in\nRPG Mode battle.",
+    "fr": ""
+  },
+  {
+    "id": "S04710",
+    "en": "Strengthens RPG Mode\nauto-judgment ability.",
+    "fr": ""
+  },
+  {
+    "id": "S04711",
+    "en": "Greatly strengthens RPG Mode\nauto-judgment ability.",
+    "fr": ""
+  },
+  {
+    "id": "S04712",
+    "en": "Automatically summons Assist\nCharacter.",
+    "fr": ""
+  },
+  {
+    "id": "S04713",
+    "en": "Increase duration of\ninvincibility after <U+0010>ā<U+FF81>evasion<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S04714",
+    "en": "<U+0010>ā<U+FF81>Blocks<U+001B> are more effective\nwhen well-timed.",
+    "fr": ""
+  },
+  {
+    "id": "S04715",
+    "en": "Press <U+001E>㄁ at high point of jump\nto jump higher than usual.",
+    "fr": ""
+  },
+  {
+    "id": "S04716",
+    "en": "Boosts defense +10% and lowers foe's\ncritical hit rate when attacked from behind.",
+    "fr": ""
+  },
+  {
+    "id": "S04717",
+    "en": "Bravery increases after not\nattacking for a length of time.",
+    "fr": ""
+  },
+  {
+    "id": "S04718",
+    "en": "Bravery increases after not\nattacking for a length of time.\nStronger than <U+0010>ā<U+FF81>Concentration<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S04719",
+    "en": "Bravery increases after not\nattacking for a length of time.\nStronger than <U+0010>ā<U+FF81>Concentration +<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S04720",
+    "en": "When foe doesn't attack for a\ncertain length of time, foe's\nbravery begins to fall.",
+    "fr": ""
+  },
+  {
+    "id": "S04721",
+    "en": "Gain \"near death\" status with\nmore HP.",
+    "fr": ""
+  },
+  {
+    "id": "S04722",
+    "en": "Gain \"near death\" status with\neven more HP.",
+    "fr": ""
+  },
+  {
+    "id": "S04723",
+    "en": "When near death,\nmagic damage cut by 20%.",
+    "fr": ""
+  },
+  {
+    "id": "S04724",
+    "en": "When near death,\nphysical damage cut by 20%.",
+    "fr": ""
+  },
+  {
+    "id": "S04725",
+    "en": "In EX Mode, gain bravery\ninstead of regenerating HP.",
+    "fr": ""
+  },
+  {
+    "id": "S04726",
+    "en": "Critical hit rate rises\nwhen opponent is attacking.",
+    "fr": ""
+  },
+  {
+    "id": "S04727",
+    "en": "Critical hit rate rises\nwhen attacking from behind.",
+    "fr": ""
+  },
+  {
+    "id": "S04728",
+    "en": "When landing the first BRV\nattack, critical hit rate of\nthe first combo rises.",
+    "fr": ""
+  },
+  {
+    "id": "S04729",
+    "en": "Further boosts critical hit\nrate during EX Mode.",
+    "fr": ""
+  },
+  {
+    "id": "S04730",
+    "en": "Boosts critical hit rate when\nopponent has chance of a\none-hit victory.",
+    "fr": ""
+  },
+  {
+    "id": "S04731",
+    "en": "Boosts critical hit rate when\nattacking staggering opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S04732",
+    "en": "Boosts critical hit rate\nwhen near death.",
+    "fr": ""
+  },
+  {
+    "id": "S04733",
+    "en": "Boosts critical hit rate after\nbeing afflicted by Break.",
+    "fr": ""
+  },
+  {
+    "id": "S04734",
+    "en": "Boosts critical hit rate\nwhen opponent is in EX Mode.",
+    "fr": ""
+  },
+  {
+    "id": "S04735",
+    "en": "<U+0010>ā<U+FF81>Counterattack<U+001B>\nability effect disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S04736",
+    "en": "<U+0010>ā<U+FF81>Sneak Attack<U+001B>\nability effect disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S04737",
+    "en": "<U+0010>ā<U+FF81>First Strike<U+001B>\nability effect disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S04738",
+    "en": "<U+0010>ā<U+FF81>EX Critical Boost<U+001B>\nability effect disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S04739",
+    "en": "<U+0010>ā<U+FF81>Cat Nip<U+001B>\nability effect disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S04740",
+    "en": "<U+0010>ā<U+FF81>Riposte<U+001B>\nability effect disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S04741",
+    "en": "<U+0010>ā<U+FF81>Back to the Wall<U+001B>\nability effect disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S04742",
+    "en": "<U+0010>ā<U+FF81>Gambler's Spirit<U+001B>\nability effect disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S04743",
+    "en": "<U+0010>ā<U+FF81>Anti-EX<U+001B>\nability effect disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S04744",
+    "en": "Instead of gaining EXP, recover\nan equivalent amount of HP.",
+    "fr": ""
+  },
+  {
+    "id": "S04745",
+    "en": "Instead of obtaining EXP, gain\nan equivalent amount of bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S04746",
+    "en": "Instead of obtaining EXP, the\nEX Gauge rises by an equivalent\namount.",
+    "fr": ""
+  },
+  {
+    "id": "S04747",
+    "en": "Critical hit rate increases when\nopponent's bravery exceeds\n3000.",
+    "fr": ""
+  },
+  {
+    "id": "S04748",
+    "en": "Critical hit rate increases when\nopponent does not attack for a\nlength of time.",
+    "fr": ""
+  },
+  {
+    "id": "S04749",
+    "en": "Critical hit rate increases when\nopponent's attacks have all been\nblocked or evaded.",
+    "fr": ""
+  },
+  {
+    "id": "S04750",
+    "en": "Decreases Wall Rush damage at\ntimes.",
+    "fr": ""
+  },
+  {
+    "id": "S04751",
+    "en": "Critical hit rate of Assist\ncharacter's attacks increases.",
+    "fr": ""
+  },
+  {
+    "id": "S04752",
+    "en": "<U+0010>ā<U+FF81>Spite<U+001B>\nability effect disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S04753",
+    "en": "<U+0010>ā<U+FF81>Anxiety<U+001B>\nability effect disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S04754",
+    "en": "<U+0010>ā<U+FF81>Fragile Pride<U+001B>\nability effect disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S04755",
+    "en": "<U+0010>ā<U+FF81>Assist Critical Boost<U+001B>\nability effect disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S04756",
+    "en": "Increases magic damage when\ndeflecting opponent's magic\nattack.",
+    "fr": ""
+  },
+  {
+    "id": "S04757",
+    "en": "Instead of gaining EXP, the\nAssist Gauge rises by an\nequivalent amount.",
+    "fr": ""
+  },
+  {
+    "id": "S04758",
+    "en": "<U+0010>ā<U+FF81>Evasions<U+001B> are more effective\nwhen well-timed.",
+    "fr": ""
+  },
+  {
+    "id": "S04759",
+    "en": "Order of Ravager and Commando\nare reversed when using\nParadigm Shift.",
+    "fr": ""
+  },
+  {
+    "id": "S04760",
+    "en": "Bravery does not deplete.",
+    "fr": ""
+  },
+  {
+    "id": "S04761",
+    "en": "EX Gauge fills steadily.",
+    "fr": ""
+  },
+  {
+    "id": "S04762",
+    "en": "Assist Gauge fills steadily.",
+    "fr": ""
+  },
+  {
+    "id": "S04763",
+    "en": "Swords can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04764",
+    "en": "Daggers can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04765",
+    "en": "Greatswords can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04766",
+    "en": "Katana can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04767",
+    "en": "Spears can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04768",
+    "en": "Axes can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04769",
+    "en": "Rods can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04770",
+    "en": "Staves can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04771",
+    "en": "Thrown weapons\ncan be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04772",
+    "en": "Grappling weapons\ncan be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04773",
+    "en": "Instruments can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04774",
+    "en": "Parrying weapons\ncan be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04775",
+    "en": "Shields can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04776",
+    "en": "Bangles can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04777",
+    "en": "Gauntlets can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04778",
+    "en": "Hats can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04779",
+    "en": "Hairpins can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04780",
+    "en": "Helms can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04781",
+    "en": "Clothing can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04782",
+    "en": "Robes can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04783",
+    "en": "Light armor can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04784",
+    "en": "Heavy armor can be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S04785",
+    "en": "Small attack boost\nwhen equipping swords.",
+    "fr": ""
+  },
+  {
+    "id": "S04786",
+    "en": "Small attack boost\nwhen equipping daggers.",
+    "fr": ""
+  },
+  {
+    "id": "S04787",
+    "en": "Small attack boost\nwhen equipping\ngreatswords.",
+    "fr": ""
+  },
+  {
+    "id": "S04788",
+    "en": "Small attack boost\nwhen equipping katana.",
+    "fr": ""
+  },
+  {
+    "id": "S04789",
+    "en": "Small attack boost\nwhen equipping spears.",
+    "fr": ""
+  },
+  {
+    "id": "S04790",
+    "en": "Small attack boost\nwhen equipping axes.",
+    "fr": ""
+  },
+  {
+    "id": "S04791",
+    "en": "Small attack boost\nwhen equipping rods.",
+    "fr": ""
+  },
+  {
+    "id": "S04792",
+    "en": "Small attack boost\nwhen equipping staves.",
+    "fr": ""
+  },
+  {
+    "id": "S04793",
+    "en": "Small attack boost\nwhen equipping\nthrown weapons.",
+    "fr": ""
+  },
+  {
+    "id": "S04794",
+    "en": "Small attack boost\nwhen equipping\ngrappling weapons.",
+    "fr": ""
+  },
+  {
+    "id": "S04795",
+    "en": "Small attack boost\nwhen equipping\ninstruments.",
+    "fr": ""
+  },
+  {
+    "id": "S04796",
+    "en": "Small defense boost\nwhen equipping\nparrying weapons.",
+    "fr": ""
+  },
+  {
+    "id": "S04797",
+    "en": "Small defense boost\nwhen equipping shields.",
+    "fr": ""
+  },
+  {
+    "id": "S04798",
+    "en": "Small defense boost\nwhen equipping bangles.",
+    "fr": ""
+  },
+  {
+    "id": "S04799",
+    "en": "Small defense boost\nwhen equipping gauntlets.",
+    "fr": ""
+  }
+]

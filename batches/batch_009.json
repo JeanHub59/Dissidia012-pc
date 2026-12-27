@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S00800",
+    "en": "Disconnect from wireless and return to room\ncreation/search screen?\n<U+0010>Ɓ<U+FF01>Disconnecting will cause all other\nplayers to disconnect as well!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00801",
+    "en": "A character has not been set. Each player\nmust have a character set to a slot.",
+    "fr": ""
+  },
+  {
+    "id": "S00802",
+    "en": "Please configure the battle options.",
+    "fr": ""
+  },
+  {
+    "id": "S00803",
+    "en": "There is an open character slot.\nPlease fill all open slots.",
+    "fr": ""
+  },
+  {
+    "id": "S00804",
+    "en": "Create Room",
+    "fr": ""
+  },
+  {
+    "id": "S00805",
+    "en": "Room Search",
+    "fr": ""
+  },
+  {
+    "id": "S00806",
+    "en": "Party Select",
+    "fr": ""
+  },
+  {
+    "id": "S00807",
+    "en": "<U+001E>脁Cancel",
+    "fr": ""
+  },
+  {
+    "id": "S00808",
+    "en": "A member has disconnected. Cancelling\nGroup Battle and closing room...",
+    "fr": ""
+  },
+  {
+    "id": "S00809",
+    "en": "Disconnect wireless and return to the lobby?",
+    "fr": ""
+  },
+  {
+    "id": "S00810",
+    "en": "Cannot begin match as there is an open\ncharacter slot. Please fill in character\nslots in order.",
+    "fr": ""
+  },
+  {
+    "id": "S00811",
+    "en": "Save this original quest?",
+    "fr": ""
+  },
+  {
+    "id": "S00812",
+    "en": "Quit player exchange?\n<U+0010>ā<U+FF81>*Unsaved Original Quest data will be lost.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00813",
+    "en": "Received Original Quest",
+    "fr": ""
+  },
+  {
+    "id": "S00814",
+    "en": "Configure original rule settings.",
+    "fr": ""
+  },
+  {
+    "id": "S00815",
+    "en": "Select the character that represents your ghost player.",
+    "fr": ""
+  },
+  {
+    "id": "S00816",
+    "en": "Select a set to be used.",
+    "fr": ""
+  },
+  {
+    "id": "S00817",
+    "en": "Select an equipment set for your ghost player.",
+    "fr": ""
+  },
+  {
+    "id": "S00818",
+    "en": "Configure the displayed member's set.",
+    "fr": ""
+  },
+  {
+    "id": "S00819",
+    "en": "<U+001E>、Export",
+    "fr": ""
+  },
+  {
+    "id": "S00820",
+    "en": "<U+001E>老Save",
+    "fr": ""
+  },
+  {
+    "id": "S00821",
+    "en": "1-on-1",
+    "fr": ""
+  },
+  {
+    "id": "S00822",
+    "en": "Party",
+    "fr": ""
+  },
+  {
+    "id": "S00823",
+    "en": "Ghost Battle [Party]",
+    "fr": ""
+  },
+  {
+    "id": "S00824",
+    "en": "<U+001E>␁<U+001E>━View Cards",
+    "fr": ""
+  },
+  {
+    "id": "S00825",
+    "en": "Room has been deleted due to a connection error.",
+    "fr": ""
+  },
+  {
+    "id": "S00826",
+    "en": "Warrior",
+    "fr": ""
+  },
+  {
+    "id": "S00827",
+    "en": "Thief",
+    "fr": ""
+  },
+  {
+    "id": "S00828",
+    "en": "Monk",
+    "fr": ""
+  },
+  {
+    "id": "S00829",
+    "en": "Red Mage",
+    "fr": ""
+  },
+  {
+    "id": "S00830",
+    "en": "White Mage",
+    "fr": ""
+  },
+  {
+    "id": "S00831",
+    "en": "Black Mage",
+    "fr": ""
+  },
+  {
+    "id": "S00832",
+    "en": "Knight",
+    "fr": ""
+  },
+  {
+    "id": "S00833",
+    "en": "Ninja",
+    "fr": ""
+  },
+  {
+    "id": "S00834",
+    "en": "Master",
+    "fr": ""
+  },
+  {
+    "id": "S00835",
+    "en": "Red Wizard",
+    "fr": ""
+  },
+  {
+    "id": "S00836",
+    "en": "White Wizard",
+    "fr": ""
+  },
+  {
+    "id": "S00837",
+    "en": "Black Wizard",
+    "fr": ""
+  },
+  {
+    "id": "S00838",
+    "en": "Matoya",
+    "fr": ""
+  },
+  {
+    "id": "S00839",
+    "en": "Goblin",
+    "fr": ""
+  },
+  {
+    "id": "S00840",
+    "en": "Sahagin",
+    "fr": ""
+  },
+  {
+    "id": "S00841",
+    "en": "Astos",
+    "fr": ""
+  },
+  {
+    "id": "S00842",
+    "en": "Ochu",
+    "fr": ""
+  },
+  {
+    "id": "S00843",
+    "en": "Mindflayer",
+    "fr": ""
+  },
+  {
+    "id": "S00844",
+    "en": "Evil Eye",
+    "fr": ""
+  },
+  {
+    "id": "S00845",
+    "en": "Death Machine",
+    "fr": ""
+  },
+  {
+    "id": "S00846",
+    "en": "Lich",
+    "fr": ""
+  },
+  {
+    "id": "S00847",
+    "en": "Marilith",
+    "fr": ""
+  },
+  {
+    "id": "S00848",
+    "en": "Kraken",
+    "fr": ""
+  },
+  {
+    "id": "S00849",
+    "en": "Tiamat",
+    "fr": ""
+  },
+  {
+    "id": "S00850",
+    "en": "Firion / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00851",
+    "en": "Maria / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00852",
+    "en": "Guy / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00853",
+    "en": "Leon / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00854",
+    "en": "Minwu / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00855",
+    "en": "Josef / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00856",
+    "en": "Gordon / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00857",
+    "en": "Leila / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00858",
+    "en": "Richard / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00859",
+    "en": "Maria",
+    "fr": ""
+  },
+  {
+    "id": "S00860",
+    "en": "Guy",
+    "fr": ""
+  },
+  {
+    "id": "S00861",
+    "en": "Leon",
+    "fr": ""
+  },
+  {
+    "id": "S00862",
+    "en": "Minwu",
+    "fr": ""
+  },
+  {
+    "id": "S00863",
+    "en": "Josef",
+    "fr": ""
+  },
+  {
+    "id": "S00864",
+    "en": "Gordon",
+    "fr": ""
+  },
+  {
+    "id": "S00865",
+    "en": "Leila",
+    "fr": ""
+  },
+  {
+    "id": "S00866",
+    "en": "Richard",
+    "fr": ""
+  },
+  {
+    "id": "S00867",
+    "en": "Bomb",
+    "fr": ""
+  },
+  {
+    "id": "S00868",
+    "en": "Malboro",
+    "fr": ""
+  },
+  {
+    "id": "S00869",
+    "en": "Iron Giant",
+    "fr": ""
+  },
+  {
+    "id": "S00870",
+    "en": "Adamantoise",
+    "fr": ""
+  },
+  {
+    "id": "S00871",
+    "en": "Coeurl",
+    "fr": ""
+  },
+  {
+    "id": "S00872",
+    "en": "Astaroth",
+    "fr": ""
+  },
+  {
+    "id": "S00873",
+    "en": "Beelzebub",
+    "fr": ""
+  },
+  {
+    "id": "S00874",
+    "en": "Borghen",
+    "fr": ""
+  },
+  {
+    "id": "S00875",
+    "en": "Queen Lamia",
+    "fr": ""
+  },
+  {
+    "id": "S00876",
+    "en": "Behemoth",
+    "fr": ""
+  },
+  {
+    "id": "S00877",
+    "en": "Ranger",
+    "fr": ""
+  },
+  {
+    "id": "S00878",
+    "en": "Scholar",
+    "fr": ""
+  },
+  {
+    "id": "S00879",
+    "en": "Geomancer",
+    "fr": ""
+  },
+  {
+    "id": "S00880",
+    "en": "Dragoon",
+    "fr": ""
+  },
+  {
+    "id": "S00881",
+    "en": "Viking",
+    "fr": ""
+  },
+  {
+    "id": "S00882",
+    "en": "Black Belt",
+    "fr": ""
+  },
+  {
+    "id": "S00883",
+    "en": "Illusionist",
+    "fr": ""
+  },
+  {
+    "id": "S00884",
+    "en": "Bard",
+    "fr": ""
+  },
+  {
+    "id": "S00885",
+    "en": "Magus",
+    "fr": ""
+  },
+  {
+    "id": "S00886",
+    "en": "Devout",
+    "fr": ""
+  },
+  {
+    "id": "S00887",
+    "en": "Summoner",
+    "fr": ""
+  },
+  {
+    "id": "S00888",
+    "en": "Sage",
+    "fr": ""
+  },
+  {
+    "id": "S00889",
+    "en": "Nepto Dragon",
+    "fr": ""
+  },
+  {
+    "id": "S00890",
+    "en": "Hein",
+    "fr": ""
+  },
+  {
+    "id": "S00891",
+    "en": "Garuda",
+    "fr": ""
+  },
+  {
+    "id": "S00892",
+    "en": "Goldor",
+    "fr": ""
+  },
+  {
+    "id": "S00893",
+    "en": "Kunoichi",
+    "fr": ""
+  },
+  {
+    "id": "S00894",
+    "en": "Xande",
+    "fr": ""
+  },
+  {
+    "id": "S00895",
+    "en": "Ahriman",
+    "fr": ""
+  },
+  {
+    "id": "S00896",
+    "en": "Cecil (Dark Knight)/ Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00897",
+    "en": "Cecil (Paladin)/ Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00898",
+    "en": "Kain / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00899",
+    "en": "Rydia (Child) / Battle",
+    "fr": ""
+  }
+]

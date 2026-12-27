@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S05500",
+    "en": "[Block] Call a protective wind that\nprotects against magic attacks.\n<U+0010>Ł<U+FF41>Additional Effect: magic block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05501",
+    "en": "[Block] Create cerulean wall that\ndefends against physical attacks.\n<U+0010>Ł<U+FF41>Additional Effect: block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05502",
+    "en": "[Block] Call a crimson crest.\nMaintain block with button hold.\n<U+0010>Ł<U+FF41>Additional Effect: block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05503",
+    "en": "[Block] Blocks any blow.\nDeploys on button release.\n<U+0010>Ł<U+FF41>Additional Effect: block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05504",
+    "en": "[Mid] Swing blade in broad arc.\nCan cancel attack with any block.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05505",
+    "en": "[Long] Fire vacuum shockwave.\nCan cancel attack with any block.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05506",
+    "en": "[Close] Summon tornados to self.\nCan cancel attack with any block.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05507",
+    "en": "Exdeath 18",
+    "fr": ""
+  },
+  {
+    "id": "S05508",
+    "en": "Exdeath 19",
+    "fr": ""
+  },
+  {
+    "id": "S05509",
+    "en": "Exdeath 20",
+    "fr": ""
+  },
+  {
+    "id": "S05510",
+    "en": "[Mid] Fire beam from array.\nSends foe flying while defending.\n<U+0010>Ł<U+FF41>Effects: block, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05511",
+    "en": "[Mid] Fill an area with the Void.\nCan cancel attack with any block.\n<U+0010>Ł<U+FF41>Effects: magic block, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05512",
+    "en": "[Long] Focus then detonate Void\npower. Cancels with any block.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05513",
+    "en": "[Long] Creates large cyclone.\nCan aim with the analog stick.",
+    "fr": ""
+  },
+  {
+    "id": "S05514",
+    "en": "Exdeath 58",
+    "fr": ""
+  },
+  {
+    "id": "S05515",
+    "en": "Exdeath 59",
+    "fr": ""
+  },
+  {
+    "id": "S05516",
+    "en": "Exdeath 60",
+    "fr": ""
+  },
+  {
+    "id": "S05517",
+    "en": "Exdeath 61",
+    "fr": ""
+  },
+  {
+    "id": "S05518",
+    "en": "Exdeath 62",
+    "fr": ""
+  },
+  {
+    "id": "S05519",
+    "en": "Exdeath 63",
+    "fr": ""
+  },
+  {
+    "id": "S05520",
+    "en": "Exdeath 64",
+    "fr": ""
+  },
+  {
+    "id": "S05521",
+    "en": "Exdeath 65",
+    "fr": ""
+  },
+  {
+    "id": "S05522",
+    "en": "Exdeath 66",
+    "fr": ""
+  },
+  {
+    "id": "S05523",
+    "en": "[Mid] Swing blade in broad arc.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05524",
+    "en": "[Close] Summon tornados to self.\n<U+0010>Ł<U+FF41>Effects: chase, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05525",
+    "en": "[Long] Focus then detonate Void\npower.\n<U+0010>Ł<U+FF41>Effects: chase, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05526",
+    "en": "[Mid] Fire beam from array.\n<U+0010>Ł<U+FF41>Effects: block, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05527",
+    "en": "[Long] Drop ground-hugging ice.\nIce quickly spins while homing.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05528",
+    "en": "[Long] Fire large ice chunks that\nstop in midair and break into\nsmaller pieces.",
+    "fr": ""
+  },
+  {
+    "id": "S05529",
+    "en": "[Mid] Shoot speedy fireball.\nSplits into 3 parts after firing.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05530",
+    "en": "[Long] Shoot slow fireball.\nTenacious homing.",
+    "fr": ""
+  },
+  {
+    "id": "S05531",
+    "en": "[Mid] Call down lightning bolts.\nFarther away, the larger the bolt.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05532",
+    "en": "[Long] Surround foe w/lightning.\nPress button to call more bolts.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05533",
+    "en": "[Long] Rain fire from the skies\nthat ricochets and flies at foe.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05534",
+    "en": "[Mid] Cast the ultimate(?) spell.\nCauses huge blast...eventually.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05535",
+    "en": "Kefka 16",
+    "fr": ""
+  },
+  {
+    "id": "S05536",
+    "en": "Kefka 17",
+    "fr": ""
+  },
+  {
+    "id": "S05537",
+    "en": "Kefka 18",
+    "fr": ""
+  },
+  {
+    "id": "S05538",
+    "en": "Kefka 19",
+    "fr": ""
+  },
+  {
+    "id": "S05539",
+    "en": "Kefka 20",
+    "fr": ""
+  },
+  {
+    "id": "S05540",
+    "en": "[Close] Attack with wings. Quick\napproach, useful vs. any height.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05541",
+    "en": "[Long] Launch a column of flame\nalong ground. Range depends\non length of button hold.",
+    "fr": ""
+  },
+  {
+    "id": "S05542",
+    "en": "[Long] Triangular spell appears\nin the air and attacks from 3\ndirections.",
+    "fr": ""
+  },
+  {
+    "id": "S05543",
+    "en": "[Long] Mobile sigil fires on foe.\nHold button for homing.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05544",
+    "en": "Kefka 57",
+    "fr": ""
+  },
+  {
+    "id": "S05545",
+    "en": "Kefka 58",
+    "fr": ""
+  },
+  {
+    "id": "S05546",
+    "en": "Kefka 59",
+    "fr": ""
+  },
+  {
+    "id": "S05547",
+    "en": "Kefka 60",
+    "fr": ""
+  },
+  {
+    "id": "S05548",
+    "en": "Kefka 61",
+    "fr": ""
+  },
+  {
+    "id": "S05549",
+    "en": "Kefka 62",
+    "fr": ""
+  },
+  {
+    "id": "S05550",
+    "en": "Kefka 63",
+    "fr": ""
+  },
+  {
+    "id": "S05551",
+    "en": "Kefka 64",
+    "fr": ""
+  },
+  {
+    "id": "S05552",
+    "en": "Kefka 65",
+    "fr": ""
+  },
+  {
+    "id": "S05553",
+    "en": "Kefka 66",
+    "fr": ""
+  },
+  {
+    "id": "S05554",
+    "en": "[Long] Launch column of flame.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05555",
+    "en": "[Close] Katana slash.\nDelay combo to boost hit times.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05556",
+    "en": "[Long] Shockwaves from sword.\nDelay combo to boost hit times.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05557",
+    "en": "[Mid] Nigh-instant slices.\nDelay combo to boost hit times.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05558",
+    "en": "[Mid] Light-speed movement\ncontinuously damaging foe.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05559",
+    "en": "[Long] Generate 4 spheres of\ndarkness surrounding opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S05560",
+    "en": "Sets opponent's bravery to 1.\nVery slow to take effect.",
+    "fr": ""
+  },
+  {
+    "id": "S05561",
+    "en": "[Close] Quick upward sword slash.\nShort reach, but fast.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05562",
+    "en": "[Long] Summon meteors.\nHold button to increase size.\n<U+0010>Ł<U+FF41>Effects: wall rush, absorb (if max)<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05563",
+    "en": "[Dive] Freefall lunge.\nHold button to keep falling.\nAim with the analog stick.",
+    "fr": ""
+  },
+  {
+    "id": "S05564",
+    "en": "[Mid] 8 violent slicing attacks.\nStrike foe with long reach.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05565",
+    "en": "[Block] Defends, then attacks.\nAttack even if block fails.\n<U+0010>Ł<U+FF41>Effects: wall rush, block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05566",
+    "en": "Powerful rising lunge.\nEffective when below foe.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05567",
+    "en": "[Close] Katana slash.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05568",
+    "en": "[Mid] Nigh-instant slices.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05569",
+    "en": "[Dive] Freefall lunge.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05570",
+    "en": "[Long] Fire crimson sword.\nChange effect by holding or\nrepeatedly pressing button.",
+    "fr": ""
+  },
+  {
+    "id": "S05571",
+    "en": "[Long] Create cerulean axe. Good\nvs. any height, changes w/hold.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05572",
+    "en": "Help for Knight's Arrow.",
+    "fr": ""
+  },
+  {
+    "id": "S05573",
+    "en": "Help for time compression.",
+    "fr": ""
+  },
+  {
+    "id": "S05574",
+    "en": "[Ultra-long] Shoot arrow.\nChange effect by holding or\nrepeatedly pressing button.",
+    "fr": ""
+  },
+  {
+    "id": "S05575",
+    "en": "Does not deal damage to\nfoe, but stops them in\ntheir tracks.",
+    "fr": ""
+  },
+  {
+    "id": "S05576",
+    "en": "[Close] Fire 3 lance projectiles.\nChange effect by holding button.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05577",
+    "en": "Ultimecia 14",
+    "fr": ""
+  },
+  {
+    "id": "S05578",
+    "en": "Ultimecia 15",
+    "fr": ""
+  },
+  {
+    "id": "S05579",
+    "en": "Ultimecia 16",
+    "fr": ""
+  },
+  {
+    "id": "S05580",
+    "en": "Ultimecia 17",
+    "fr": ""
+  },
+  {
+    "id": "S05581",
+    "en": "Ultimecia 18",
+    "fr": ""
+  },
+  {
+    "id": "S05582",
+    "en": "Ultimecia 19",
+    "fr": ""
+  },
+  {
+    "id": "S05583",
+    "en": "Ultimecia 20",
+    "fr": ""
+  },
+  {
+    "id": "S05584",
+    "en": "[Long] High-speed energy ball.\nBoost size with button hold.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05585",
+    "en": "[Long] Lob azure projectiles.\nBoost range with button hold.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05586",
+    "en": "[Long] Magic array pursues foe.\nTrack foe with button hold.\nOn release, fire giant laser.",
+    "fr": ""
+  },
+  {
+    "id": "S05587",
+    "en": "[Long] Magic array pursues foe.\nTrack foe with button hold.\nOn release, fires giant laser.",
+    "fr": ""
+  },
+  {
+    "id": "S05588",
+    "en": "[Long] Deploy magic array.\nPress button to steal foe's \nbravery.",
+    "fr": ""
+  },
+  {
+    "id": "S05589",
+    "en": "Ultimecia 58",
+    "fr": ""
+  },
+  {
+    "id": "S05590",
+    "en": "Ultimecia 59",
+    "fr": ""
+  },
+  {
+    "id": "S05591",
+    "en": "Ultimecia 60",
+    "fr": ""
+  },
+  {
+    "id": "S05592",
+    "en": "Ultimecia 61",
+    "fr": ""
+  },
+  {
+    "id": "S05593",
+    "en": "Ultimecia 62",
+    "fr": ""
+  },
+  {
+    "id": "S05594",
+    "en": "Ultimecia 63",
+    "fr": ""
+  },
+  {
+    "id": "S05595",
+    "en": "Ultimecia 64",
+    "fr": ""
+  },
+  {
+    "id": "S05596",
+    "en": "Ultimecia 65",
+    "fr": ""
+  },
+  {
+    "id": "S05597",
+    "en": "Ultimecia 66",
+    "fr": ""
+  },
+  {
+    "id": "S05598",
+    "en": "[Long] Create 3 cerulean axes\nthat fly towards foe.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05599",
+    "en": "[Long] Create cerulean axe.\nSlow speed, strong homing.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  }
+]

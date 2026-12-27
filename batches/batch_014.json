@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S01300",
+    "en": "Undecided",
+    "fr": ""
+  },
+  {
+    "id": "S01301",
+    "en": "Party C",
+    "fr": ""
+  },
+  {
+    "id": "S01302",
+    "en": "Party D",
+    "fr": ""
+  },
+  {
+    "id": "S01303",
+    "en": "Party E",
+    "fr": ""
+  },
+  {
+    "id": "S01304",
+    "en": "Load party edit menu",
+    "fr": ""
+  },
+  {
+    "id": "S01305",
+    "en": "OK",
+    "fr": ""
+  },
+  {
+    "id": "S01306",
+    "en": "Another character has this equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S01307",
+    "en": "Do you wish to delete this party?",
+    "fr": ""
+  },
+  {
+    "id": "S01308",
+    "en": "Rename this party?",
+    "fr": ""
+  },
+  {
+    "id": "S01309",
+    "en": "Other players can see your party name during wireless\nplay. Avoid entering any sensitive information.",
+    "fr": ""
+  },
+  {
+    "id": "S01310",
+    "en": "Rename later",
+    "fr": ""
+  },
+  {
+    "id": "S01311",
+    "en": "<U+001E>、Look",
+    "fr": ""
+  },
+  {
+    "id": "S01312",
+    "en": "Job Bonus Settings",
+    "fr": ""
+  },
+  {
+    "id": "S01313",
+    "en": "Freelancer",
+    "fr": ""
+  },
+  {
+    "id": "S01314",
+    "en": "Mime",
+    "fr": ""
+  },
+  {
+    "id": "S01315",
+    "en": "Samurai",
+    "fr": ""
+  },
+  {
+    "id": "S01316",
+    "en": "Berserker",
+    "fr": ""
+  },
+  {
+    "id": "S01317",
+    "en": "Mystic Knight",
+    "fr": ""
+  },
+  {
+    "id": "S01318",
+    "en": "FL",
+    "fr": ""
+  },
+  {
+    "id": "S01319",
+    "en": "WR",
+    "fr": ""
+  },
+  {
+    "id": "S01320",
+    "en": "MO",
+    "fr": ""
+  },
+  {
+    "id": "S01321",
+    "en": "TF",
+    "fr": ""
+  },
+  {
+    "id": "S01322",
+    "en": "DK",
+    "fr": ""
+  },
+  {
+    "id": "S01323",
+    "en": "DG",
+    "fr": ""
+  },
+  {
+    "id": "S01324",
+    "en": "WM",
+    "fr": ""
+  },
+  {
+    "id": "S01325",
+    "en": "BM",
+    "fr": ""
+  },
+  {
+    "id": "S01326",
+    "en": "SM",
+    "fr": ""
+  },
+  {
+    "id": "S01327",
+    "en": "MM",
+    "fr": ""
+  },
+  {
+    "id": "S01328",
+    "en": "KN",
+    "fr": ""
+  },
+  {
+    "id": "S01329",
+    "en": "SA",
+    "fr": ""
+  },
+  {
+    "id": "S01330",
+    "en": "BR",
+    "fr": ""
+  },
+  {
+    "id": "S01331",
+    "en": "MK",
+    "fr": ""
+  },
+  {
+    "id": "S01332",
+    "en": "NJ",
+    "fr": ""
+  },
+  {
+    "id": "S01333",
+    "en": "SG",
+    "fr": ""
+  },
+  {
+    "id": "S01334",
+    "en": "Data Config",
+    "fr": ""
+  },
+  {
+    "id": "S01335",
+    "en": "◆Play Plan and Bonus Day",
+    "fr": ""
+  },
+  {
+    "id": "S01336",
+    "en": "◆Party Basics",
+    "fr": ""
+  },
+  {
+    "id": "S01337",
+    "en": "◆Party: Job Bonuses",
+    "fr": ""
+  },
+  {
+    "id": "S01338",
+    "en": "◆Friend Card Basics",
+    "fr": ""
+  },
+  {
+    "id": "S01339",
+    "en": "◆Friend Cards: Ghosts",
+    "fr": ""
+  },
+  {
+    "id": "S01340",
+    "en": "◆Original Rule Basics",
+    "fr": ""
+  },
+  {
+    "id": "S01341",
+    "en": "◆Configuring the Original Rules",
+    "fr": ""
+  },
+  {
+    "id": "S01342",
+    "en": "◆Party: Job Icons",
+    "fr": ""
+  },
+  {
+    "id": "S01343",
+    "en": "You remember choosing a <U+0010>膁<U+FF01>Play Plan<U+001B> and <U+0010>膁<U+FF01>Bonus Day<U+001B>,\nright? <U+0010>脁<U+FF81>What sort of gamer are you? Which day of the\nweek do you play the most?<U+001B> Remember?\n\nBe sure to drop on by if you want to change any of\nthose settings, 'cause there are times you want to\nchange things up during a journey, right?\n\nHm? You want to know why I asked about that stuff?",
+    "fr": ""
+  },
+  {
+    "id": "S01344",
+    "en": "See the Chocobo in the lower right of the <U+0010>脁<U+FF81>Customization\nMenu<U+001B>? The path it takes and the treasures it'll dig up\nfor you depends on which <U+0010>膁<U+FF01>Play Plan<U+001B> you selected.\n\nNow the <U+0010>膁<U+FF01>Bonus Day<U+001B> is a <U+0010>脁<U+FF81>day where you can get all kinds\nof bonuses<U+001B>, 'cause you want to be able to rack up the\ngil on a day you spend time playing!\n\nThat's about all I have to tell you. It's been helpful, no?",
+    "fr": ""
+  },
+  {
+    "id": "S01345",
+    "en": "Hey, let me do some explaining too! I want to prove\nmyself you know!\n\nThe <U+0010>膁<U+FF01>Party screen<U+001B> allows you to <U+0010>脁<U+FF81>select characters in\nyour party when you take part in wireless party battles\nor free battles<U+001B>. <U+0010>脁<U+FF81>You can't use locked characters<U+001B>, so if\nyou want to use those Chaos guys, be sure to unlock\nthem from the <U+0010>膁<U+FF01>PP Catalog<U+001B> first.",
+    "fr": ""
+  },
+  {
+    "id": "S01346",
+    "en": "Once you've set up your party, you need to choose\na <U+0010>膁<U+FF01>job bonus<U+001B> for each character.\n\nThese bonuses slightly alter your character's stats.\n\nEach job has a unique attribute, like <U+0010>脁<U+FF81>increased attack\npower for Warriors or increased physical attacks\nfor Monks<U+001B>, just to name a few.",
+    "fr": ""
+  },
+  {
+    "id": "S01347",
+    "en": "Even better, you'll create <U+0010>膁<U+FF01>advanced jobs<U+001B> by meeting\ncertain conditions during party battles!\n\nSee those job bonuses that you can't select and are\ngreyed out, like the Knight or Samurai? Those are\nadvanced jobs.\n\nNow let's get to the down and dirty on how to create\nthese jobs.",
+    "fr": ""
+  },
+  {
+    "id": "S01348",
+    "en": "Once you've highlighted an advanced job, a combination\nlike <U+0010>脁<U+FF81>(WR+WM)<U+001B> or <U+0010>脁<U+FF81>(WM+BM+SM)<U+001B> is shown.\nRemember these combinations when you're choosing\na job.\n\nOnce a character's battle concludes, their <U+0010>脁<U+FF81>job powers<U+001B>\nare transferred.",
+    "fr": ""
+  },
+  {
+    "id": "S01349",
+    "en": "<U+0010>脁<U+FF81>Transferred job powers have\ndistinct combinations<U+001B> and if <U+0010>脁<U+FF81>one\nof your party members can win the fight<U+001B>, an\n<U+0010>膁<U+FF01>advanced job<U+001B> is created.\n\nOnce you get an advanced job, the advanced job\nbonus will be effective until you lose a battle.\nIt's quite easy, so give it a shot!",
+    "fr": ""
+  },
+  {
+    "id": "S01350",
+    "en": "How should I talk in this attire?\n\nWhatever! Let's talk about <U+0010>膁<U+FF01>Friend Cards<U+001B>! You can\n<U+0010>脁<U+FF81>view a friend's information or fight their ghost\ncharacter<U+001B> using these cards.\n\nThey can generally be received from people you've\nmet in the <U+0010>膁<U+FF01>Online Lobby<U+001B>, but you can get them through\n<U+0010>膁<U+FF01>Card Exchange<U+001B>, too!",
+    "fr": ""
+  },
+  {
+    "id": "S01351",
+    "en": "And when you get someone's card, they'll get your\ncard, so you'll want to set up your card here.\n\n<U+0010>膁<U+FF01>Name<U+001B> refers to your <U+0010>脁<U+FF81>player name<U+001B>. Remember to\ncheck out the <U+0010>脁<U+FF81>PP Catalog<U+001B> if you want more <U+0010>膁<U+FF01>icons<U+001B>\nto select from. You can also enter up to <U+0010>脁<U+FF81>75 characters\non three lines<U+001B> in the <U+0010>膁<U+FF01>Message<U+001B> section.\n\nWe'll go over <U+0010>脁<U+FF81>ghost players and original rules<U+001B> next.",
+    "fr": ""
+  },
+  {
+    "id": "S01352",
+    "en": "First we'll go over the <U+0010>膁<U+FF01>ghosts<U+001B> attached to Friend Cards.\n\n<U+0010>膁<U+FF01>Ghost players<U+001B> <U+0010>脁<U+FF81>reflect the card-bearer's own fighting\nstyle<U+001B>, so it kind of feels like you're fighting against your\nfriend when they're not around.\n\nThe big difference this time is that you can now <U+0010>脁<U+FF81>fight<U+001B>\nagainst a <U+0010>膁<U+FF01>party<U+001B> <U+0010>脁<U+FF81>consisting of the ghosts\nyou've collected<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S01353",
+    "en": "<U+0010>脁<U+FF81>If someone you've exchanged Friend Cards with has\nbattled your ghost<U+001B>, the next time you meet them\nyou'll <U+0010>脁<U+FF81>receive<U+001B> some <U+0010>膁<U+FF01>gil and PP<U+001B> as a bonus!\n\nThis is called a <U+0010>膁<U+FF01>Friend Reward<U+001B> bonus.\n\nHead over to the <U+0010>膁<U+FF01>PP Catalog<U+001B> if you want to get\neven better rewards.",
+    "fr": ""
+  },
+  {
+    "id": "S01354",
+    "en": "Besides upgrading bonuses, you can use the <U+0010>膁<U+FF01>PP\nCatalog<U+001B> to <U+0010>脁<U+FF81>unlock the ability to Battlegen\naccessories a ghost has equipped<U+001B>!\n\nOn top of that, you can also <U+0010>脁<U+FF81>purchase more icons to use\non your Friend Card<U+001B> from the <U+0010>膁<U+FF01>PP Catalog<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01355",
+    "en": "If you've been saving up those PP, be sure to grab some\nof those icons you've been eyeing.\n\nWhat else is there... Oh, that's right!\nI need to tell you how to set a ghost to your\nFriend Card!",
+    "fr": ""
+  },
+  {
+    "id": "S01356",
+    "en": "Ghost players are avatars of their owners, <U+0010>脁<U+FF81>their\nbattle strategies and strength depend on their\nexperiences<U+001B> in the game.\n\nSo the only thing you need to choose is which character\nand which setup you want your ghost to use.\n\nIt's more strategy-oriented than the <U+0010>膁<U+FF01>party<U+001B> where you\nonly select your party members and their job bonuses!",
+    "fr": ""
+  },
+  {
+    "id": "S01357",
+    "en": "Now I'll discuss the <U+0010>膁<U+FF01>original rules<U+001B> with you.\n\n<U+0010>膁<U+FF01>Original rules<U+001B> are simply <U+0010>脁<U+FF81>settings you choose to\nbalance out battles and other rules<U+001B>.\n\nThe signature of original rules is that you can <U+0010>脁<U+FF81>change\nthe various conditions and parameters in battle<U+001B> so that\n<U+0010>脁<U+FF81>critical hits occur frequently or equipment bonuses\nare ineffective, requiring players to rely on their skills<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01358",
+    "en": "The original rules you choose are <U+0010>脁<U+FF81>generally\nused in all battles<U+001B> except in Arcade Mode.\n\nBut they <U+0010>脁<U+FF81>are ineffective in some gateways<U+001B>\nin <U+0010>膁<U+FF01>Story Mode<U+001B>, and even if they are\neffective, <U+0010>脁<U+FF81>only battle balancing is used\nwhile Active/Inactive Settings don't count<U+001B>,\nso keep that in mind when you're playing.",
+    "fr": ""
+  },
+  {
+    "id": "S01359",
+    "en": "I forgot to mention that original rules are <U+0010>脁<U+FF81>also\neffective in online matches<U+001B>.\n\nThe only thing is that since there's another player\ninvolved, <U+0010>脁<U+FF81>you'll both have to agree on\nthe rules for them to be used<U+001B>. So be sure\nto talk it over with your opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S01360",
+    "en": "There are two major types of original rules.\n\n　<U+0010>膁<U+FF01>★Game Balance Settings<U+001B>\n　　Adjust stage bravery, critical hit rate,\n　　or EX Core appearance rate stats.\n　<U+0010>膁<U+FF01>★Enable/Disable Settings<U+001B>\n　　Select whether items and accessories are\n　　ineffective or not.",
+    "fr": ""
+  },
+  {
+    "id": "S01361",
+    "en": "<U+0010>脁<U+FF81>After highlighting the stat you want to adjust,\npress <U+001E>㄁ and use the <U+001E>ȁ to change the stat.<U+001B>\n\nDon't understand what the stats represent?\n\nIt's easier to try it out than for me to explain.\nTry using the <U+0010>膁<U+FF01>preset rules<U+001B> first to get an\nidea of what the stats represent.",
+    "fr": ""
+  },
+  {
+    "id": "S01362",
+    "en": "Now we'll go over the Active/Inactive Settings.\nSimply <U+0010>脁<U+FF81>highlight a parameter you want to change,\nthen press <U+001E>㄁ to toggle the parameter on or off<U+001B>.\n\nRemember that you can <U+0010>脁<U+FF81>only change the settings for\nindividual items and accessories in your possession<U+001B>.\n\nEven if you have <U+0010>脁<U+FF81>a CP-boosting accessory<U+001B>, you <U+0010>脁<U+FF81>can't\ntoggle this accessory's effects on or off<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01363",
+    "en": "Greetings! It's now my turn to inform you of what the\nvarious job icons represent.\n\n<U+0010>膁<U+FF01>★Basic Jobs (part 1)<U+001B>\n<U+0015>∜<U+0010>脁<U+FF81>Freelancer<U+001B>: No bonus effects\n<U+0015>∝<U+0010>脁<U+FF81>Warrior<U+001B>: ATK +3\n<U+0015>∞<U+0010>脁<U+FF81>Monk<U+001B>: Physical attack x 1.5\n<U+0015>∡<U+0010>脁<U+FF81>Thief<U+001B>: Initial EX & Assist Gauge +50%\n<U+0015>∢<U+0010>脁<U+FF81>Dark Knight<U+001B>: ATK +5, DEF -3",
+    "fr": ""
+  },
+  {
+    "id": "S01364",
+    "en": "<U+0010>膁<U+FF01>★Basic Jobs (part 2)<U+001B>\n<U+0015>∣<U+0010>脁<U+FF81>Dragoon<U+001B>: Jump Boost & Lancet (Drain 10% HP)\n<U+0015>∤<U+0010>脁<U+FF81>White Mage<U+001B>: Bravery recovery x 2\n<U+0015>∥<U+0010>脁<U+FF81>Black Mage<U+001B>: Magic attack x 1.5\n<U+0015>∦<U+0010>脁<U+FF81>Summoner<U+001B>: Summon use +1\n<U+0015>∧<U+0010>脁<U+FF81>Mime<U+001B>: Add opponent's advanced job bonus",
+    "fr": ""
+  },
+  {
+    "id": "S01365",
+    "en": "<U+0010>膁<U+FF01>★Advanced Jobs (part 1)<U+001B>\n<U+0015>∨<U+0010>脁<U+FF81>Knight<U+001B>: WR+WM\n　　ATK +2, DEF +2\n<U+0015>∩<U+0010>脁<U+FF81>Samurai<U+001B>: WR+DG\n　　Iai Strike on first strike (Break opponent's BRV)\n<U+0015>∪<U+0010>脁<U+FF81>Berserker<U+001B>: MO+DK\n　　Initial Bravery x 2\n<U+0015>∫<U+0010>脁<U+FF81>Mystic Knight<U+001B>: BM+DK\n　　All damage 1/2, attacks x 2 while in critical condition",
+    "fr": ""
+  },
+  {
+    "id": "S01366",
+    "en": "<U+0010>膁<U+FF01>★Advanced Jobs (part 2)<U+001B>\n<U+0015>∬<U+0010>脁<U+FF81>Ninja<U+001B>: WR+MO+TF\n　　Assist Gauge completely filled and depletes at a\n　　slower rate\n<U+0015>∭<U+0010>脁<U+FF81>Sage<U+001B>: WM+BM+SM\n　　EX Gauge fills twice as fast",
+    "fr": ""
+  },
+  {
+    "id": "S01367",
+    "en": "Customize attacks and passive abilities.",
+    "fr": ""
+  },
+  {
+    "id": "S01368",
+    "en": "Equip weapons and armor.",
+    "fr": ""
+  },
+  {
+    "id": "S01369",
+    "en": "Equip accessories.",
+    "fr": ""
+  },
+  {
+    "id": "S01370",
+    "en": "Equip summoned beasts.",
+    "fr": ""
+  },
+  {
+    "id": "S01371",
+    "en": "View special abilities and moves performed during EX Mode.",
+    "fr": ""
+  },
+  {
+    "id": "S01372",
+    "en": "View list of prizes available through Battlegen.",
+    "fr": ""
+  },
+  {
+    "id": "S01373",
+    "en": "View list of accomplishments.",
+    "fr": ""
+  },
+  {
+    "id": "S01374",
+    "en": "Purchase items and accessories.",
+    "fr": ""
+  },
+  {
+    "id": "S01375",
+    "en": "Configure game options.",
+    "fr": ""
+  },
+  {
+    "id": "S01376",
+    "en": "Set abilities to <U+001E>⼁ and <U+001E>、.",
+    "fr": ""
+  },
+  {
+    "id": "S01377",
+    "en": "Attacks that take opponents' bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S01378",
+    "en": "While on the ground, press <U+001E>⼁ with <U+001E>ሁ neutral.",
+    "fr": ""
+  },
+  {
+    "id": "S01379",
+    "en": "While in midair, press <U+001E>⼁ with <U+001E>ሁ neutral.",
+    "fr": ""
+  },
+  {
+    "id": "S01380",
+    "en": "Moves that combo after other attacks.",
+    "fr": ""
+  },
+  {
+    "id": "S01381",
+    "en": "Attacks that damage opponents' HP.",
+    "fr": ""
+  },
+  {
+    "id": "S01382",
+    "en": "While on the ground, press <U+001E>、 with <U+001E>ሁ neutral.",
+    "fr": ""
+  },
+  {
+    "id": "S01383",
+    "en": "While in midair, press <U+001E>、 with <U+001E>ሁ neutral.",
+    "fr": ""
+  },
+  {
+    "id": "S01384",
+    "en": "While in midair, press <U+001E>、 + <U+001E>ሁ towards foe.",
+    "fr": ""
+  },
+  {
+    "id": "S01385",
+    "en": "While in midair, press <U+001E>、 + <U+001E>ሁ away from foe.",
+    "fr": ""
+  },
+  {
+    "id": "S01386",
+    "en": "Enable various non-attack abilities.",
+    "fr": ""
+  },
+  {
+    "id": "S01387",
+    "en": "Abilities triggered by button presses.",
+    "fr": ""
+  },
+  {
+    "id": "S01388",
+    "en": "Passive abilities that are always active.",
+    "fr": ""
+  },
+  {
+    "id": "S01389",
+    "en": "Abilities triggered in certain circumstances.",
+    "fr": ""
+  },
+  {
+    "id": "S01390",
+    "en": "Select an ability to enable.",
+    "fr": ""
+  },
+  {
+    "id": "S01391",
+    "en": "Return all abilities to the game defaults.",
+    "fr": ""
+  },
+  {
+    "id": "S01392",
+    "en": "Disable all currently set abilities.",
+    "fr": ""
+  },
+  {
+    "id": "S01393",
+    "en": "View all known abilities.",
+    "fr": ""
+  },
+  {
+    "id": "S01394",
+    "en": "Sort abilities by type.",
+    "fr": ""
+  },
+  {
+    "id": "S01395",
+    "en": "Sort by AP (descending).",
+    "fr": ""
+  },
+  {
+    "id": "S01396",
+    "en": "Sort by AP (ascending).",
+    "fr": ""
+  },
+  {
+    "id": "S01397",
+    "en": "Sort the enabled abilities at the top.",
+    "fr": ""
+  },
+  {
+    "id": "S01398",
+    "en": "Equip items.",
+    "fr": ""
+  },
+  {
+    "id": "S01399",
+    "en": "Equip items that mainly raise attack.",
+    "fr": ""
+  }
+]

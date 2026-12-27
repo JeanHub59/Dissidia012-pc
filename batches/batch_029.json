@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S02800",
+    "en": "Unlocks alternate look,\n\"Ebony Robe,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02801",
+    "en": "Unlocks alternate look,\n\"Zebra Tights,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02802",
+    "en": "Unlocks alternate look,\n\"Snobbish Turban,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02803",
+    "en": "Unlocks alternate look,\n\"Executioner,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02804",
+    "en": "Unlocks alternate look,\n\"Custom Coat,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02805",
+    "en": "Unlocks alternate look,\n\"Onyx Dress,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02806",
+    "en": "Unlocks alternate look,\n\"Edea's Corpse,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02807",
+    "en": "Unlocks alternate look,\n\"Lapis Bolero,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02808",
+    "en": "Unlocks alternate look,\n\"Achromatic Bolero,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02809",
+    "en": "Unlocks alternate look,\n\"Road Uni,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02810",
+    "en": "Unlocks alternate look,\n\"Abes Uni,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02811",
+    "en": "Unlocks alternate look,\n\"Wizard's Coat,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02812",
+    "en": "Unlocks alternate look,\n\"Black Cloak,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02813",
+    "en": "Unlocks alternate look,\n\"Darksteel Armor,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02814",
+    "en": "Unlocks alternate look,\n\"Captain's Gear,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02815",
+    "en": "Unlocks alternate look,\n\"Custom Corsage+,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02816",
+    "en": "Unlocks alternate look,\n\"Magna Top,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02817",
+    "en": "Unlocks \"Lv 50\" characters in\npreset customization options for\nArcade and Communications Modes.",
+    "fr": ""
+  },
+  {
+    "id": "S02818",
+    "en": "Unlocks \"Lv 100\" characters in\npreset customization options for\nArcade and Communications Modes.",
+    "fr": ""
+  },
+  {
+    "id": "S02819",
+    "en": "Unlocks alternate look,\n\"Jade Dissonance,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02820",
+    "en": "Adds player icons themed on\npast Final Fantasy games.",
+    "fr": ""
+  },
+  {
+    "id": "S02821",
+    "en": "Adds player icons based on\nspecific themes.",
+    "fr": ""
+  },
+  {
+    "id": "S02822",
+    "en": "Add player icons themed on\navatar costumes.",
+    "fr": ""
+  },
+  {
+    "id": "S02823",
+    "en": "Adds player icons based on honors\nonce bestowed on legendary heroes.",
+    "fr": ""
+  },
+  {
+    "id": "S02824",
+    "en": "Unlocks option to challenge the ultimate foe\n<U+0010>ā<U+FF81>earlier<U+001B> in Story Mode.",
+    "fr": ""
+  },
+  {
+    "id": "S02825",
+    "en": "Unlocks alternate look,\n\"Special Red Cloak,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02826",
+    "en": "Unlocks alternate look,\n\"Special Steel Armor,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02827",
+    "en": "Random",
+    "fr": ""
+  },
+  {
+    "id": "S02828",
+    "en": "Extreme",
+    "fr": ""
+  },
+  {
+    "id": "S02829",
+    "en": "Conservative",
+    "fr": ""
+  },
+  {
+    "id": "S02830",
+    "en": "Minimal",
+    "fr": ""
+  },
+  {
+    "id": "S02831",
+    "en": "Very Low",
+    "fr": ""
+  },
+  {
+    "id": "S02832",
+    "en": "Low (Actions)",
+    "fr": ""
+  },
+  {
+    "id": "S02833",
+    "en": "Low (Equipment)",
+    "fr": ""
+  },
+  {
+    "id": "S02834",
+    "en": "Average",
+    "fr": ""
+  },
+  {
+    "id": "S02835",
+    "en": "High (Equipment)",
+    "fr": ""
+  },
+  {
+    "id": "S02836",
+    "en": "High (Actions)",
+    "fr": ""
+  },
+  {
+    "id": "S02837",
+    "en": "Very High",
+    "fr": ""
+  },
+  {
+    "id": "S02838",
+    "en": "Maximum",
+    "fr": ""
+  },
+  {
+    "id": "S02839",
+    "en": "Chaotic",
+    "fr": ""
+  },
+  {
+    "id": "S02840",
+    "en": "Varying",
+    "fr": ""
+  },
+  {
+    "id": "S02841",
+    "en": "Nemesis",
+    "fr": ""
+  },
+  {
+    "id": "S02842",
+    "en": "Lawless",
+    "fr": ""
+  },
+  {
+    "id": "S02843",
+    "en": "Cosmos Judgment",
+    "fr": ""
+  },
+  {
+    "id": "S02844",
+    "en": "Chaos Judgment",
+    "fr": ""
+  },
+  {
+    "id": "S02845",
+    "en": "Double Judgment",
+    "fr": ""
+  },
+  {
+    "id": "S02846",
+    "en": "Select a start point.",
+    "fr": ""
+  },
+  {
+    "id": "S02847",
+    "en": "<U+0010>Ł<U+FF41>Strength: <U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02848",
+    "en": "<U+0010>Ł<U+FF41>Ruleset: <U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02849",
+    "en": "x<U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02850",
+    "en": "Chain: <U+0013>  Points: <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02851",
+    "en": "Match #<U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02852",
+    "en": "win chain",
+    "fr": ""
+  },
+  {
+    "id": "S02853",
+    "en": "points",
+    "fr": ""
+  },
+  {
+    "id": "S02854",
+    "en": "Use",
+    "fr": ""
+  },
+  {
+    "id": "S02855",
+    "en": "Active",
+    "fr": ""
+  },
+  {
+    "id": "S02856",
+    "en": "Blue Mage",
+    "fr": ""
+  },
+  {
+    "id": "S02857",
+    "en": "Time Mage",
+    "fr": ""
+  },
+  {
+    "id": "S02858",
+    "en": "Chemist",
+    "fr": ""
+  },
+  {
+    "id": "S02859",
+    "en": "[Learning]\nJob Cards are drawn more often.",
+    "fr": ""
+  },
+  {
+    "id": "S02860",
+    "en": "[White Magic]\nCompletely restores character 1's HP.",
+    "fr": ""
+  },
+  {
+    "id": "S02861",
+    "en": "[Find Passages]\nTreasure Cards are drawn more often.",
+    "fr": ""
+  },
+  {
+    "id": "S02862",
+    "en": "[Guard]\nHand increases by 1.",
+    "fr": ""
+  },
+  {
+    "id": "S02863",
+    "en": "[Mirage]\nCard Luck remains unchanged\nafter losing a battle.",
+    "fr": ""
+  },
+  {
+    "id": "S02864",
+    "en": "[Black Magic]\nSecret Battle Cards\nare drawn more often.",
+    "fr": ""
+  },
+  {
+    "id": "S02865",
+    "en": "[Chainspell]\nTreasure Cards cost half price.",
+    "fr": ""
+  },
+  {
+    "id": "S02866",
+    "en": "[Time Magic]\nCard Luck increases by 1.",
+    "fr": ""
+  },
+  {
+    "id": "S02867",
+    "en": "[Animals]\nReceive more medals\nwhen a battle is won.",
+    "fr": ""
+  },
+  {
+    "id": "S02868",
+    "en": "[Pharmacology]\nClears status ailments and prevents\ncards inflicting them from appearing.",
+    "fr": ""
+  },
+  {
+    "id": "S02869",
+    "en": "[Spellblade]\nParty Cards are drawn more often.",
+    "fr": ""
+  },
+  {
+    "id": "S02870",
+    "en": "[Focus]\nThe opponents in the next drawn\nBattle Cards are Weakest strength.",
+    "fr": ""
+  },
+  {
+    "id": "S02871",
+    "en": "[Jump]\nNew Hand will include a Dragoon.",
+    "fr": ""
+  },
+  {
+    "id": "S02872",
+    "en": "[Summon]\nThe next cards drawn\nare Treasure or Job Cards.",
+    "fr": ""
+  },
+  {
+    "id": "S02873",
+    "en": "[Iainuki]\nDiscards any Boss or Party\nBattle Cards in the Hand.",
+    "fr": ""
+  },
+  {
+    "id": "S02874",
+    "en": "[Mimic]\nEffects of other Job Cards\nrandomly occur.",
+    "fr": ""
+  },
+  {
+    "id": "S02875",
+    "en": "[Mini] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nHP does not replenish after battle.",
+    "fr": ""
+  },
+  {
+    "id": "S02876",
+    "en": "[Toad] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nTreasure Cards are not drawn.",
+    "fr": ""
+  },
+  {
+    "id": "S02877",
+    "en": "[Imp] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nEffects of Job Cards are nullified.",
+    "fr": ""
+  },
+  {
+    "id": "S02878",
+    "en": "[Pig] (<U+0010>Ł<U+FF41>Status Ailment<U+001B>)\nValue of awarded medals is halved.",
+    "fr": ""
+  },
+  {
+    "id": "S02879",
+    "en": "Job Cards are drawn more often!",
+    "fr": ""
+  },
+  {
+    "id": "S02880",
+    "en": "HP completely refilled!",
+    "fr": ""
+  },
+  {
+    "id": "S02881",
+    "en": "Treasure Cards are drawn more often!",
+    "fr": ""
+  },
+  {
+    "id": "S02882",
+    "en": "Hand has increased!",
+    "fr": ""
+  },
+  {
+    "id": "S02883",
+    "en": "Card Luck will not decrease!",
+    "fr": ""
+  },
+  {
+    "id": "S02884",
+    "en": "Secret Battle Cards are drawn more often!",
+    "fr": ""
+  },
+  {
+    "id": "S02885",
+    "en": "Treasure Cards half off!",
+    "fr": ""
+  },
+  {
+    "id": "S02886",
+    "en": "Card Luck has risen!",
+    "fr": ""
+  },
+  {
+    "id": "S02887",
+    "en": "More medals received from Battle Cards!",
+    "fr": ""
+  },
+  {
+    "id": "S02888",
+    "en": "Status ailments cleared!",
+    "fr": ""
+  },
+  {
+    "id": "S02889",
+    "en": "Party Cards are drawn more often!",
+    "fr": ""
+  },
+  {
+    "id": "S02890",
+    "en": "Battle Cards in the Hand are Weakest strength!",
+    "fr": ""
+  },
+  {
+    "id": "S02891",
+    "en": "Dragoon reappears!",
+    "fr": ""
+  },
+  {
+    "id": "S02892",
+    "en": "Treasure and Job Cards are coming up!",
+    "fr": ""
+  },
+  {
+    "id": "S02893",
+    "en": "Boss & Party Cards are discarded!",
+    "fr": ""
+  },
+  {
+    "id": "S02894",
+    "en": "Mime powers activated!",
+    "fr": ""
+  },
+  {
+    "id": "S02895",
+    "en": "HP won't recover after battle!",
+    "fr": ""
+  },
+  {
+    "id": "S02896",
+    "en": "Treasure Cards won't be drawn!",
+    "fr": ""
+  },
+  {
+    "id": "S02897",
+    "en": "Job Card effects nullified!",
+    "fr": ""
+  },
+  {
+    "id": "S02898",
+    "en": "Receive half as many medals!",
+    "fr": ""
+  },
+  {
+    "id": "S02899",
+    "en": "Obtained <U+0010>膁<U+FF01><U+0013><U+001B>!",
+    "fr": ""
+  }
+]

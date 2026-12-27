@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S01200",
+    "en": "Virtuoso",
+    "fr": ""
+  },
+  {
+    "id": "S01201",
+    "en": "Item Collector",
+    "fr": ""
+  },
+  {
+    "id": "S01202",
+    "en": "Goal Getter",
+    "fr": ""
+  },
+  {
+    "id": "S01203",
+    "en": "Marathon",
+    "fr": ""
+  },
+  {
+    "id": "S01204",
+    "en": "One for the Record Books",
+    "fr": ""
+  },
+  {
+    "id": "S01205",
+    "en": "Pugilist Pointillist",
+    "fr": ""
+  },
+  {
+    "id": "S01206",
+    "en": "Hope They're All Gold",
+    "fr": ""
+  },
+  {
+    "id": "S01207",
+    "en": "Referee",
+    "fr": ""
+  },
+  {
+    "id": "S01208",
+    "en": "Taskmaster",
+    "fr": ""
+  },
+  {
+    "id": "S01209",
+    "en": "Magistrate",
+    "fr": ""
+  },
+  {
+    "id": "S01210",
+    "en": "A Fistful of Gil",
+    "fr": ""
+  },
+  {
+    "id": "S01211",
+    "en": "It's Got AP-peal",
+    "fr": ""
+  },
+  {
+    "id": "S01212",
+    "en": "Bonus Round",
+    "fr": ""
+  },
+  {
+    "id": "S01213",
+    "en": "PP Baron",
+    "fr": ""
+  },
+  {
+    "id": "S01214",
+    "en": "Master of Disguise",
+    "fr": ""
+  },
+  {
+    "id": "S01215",
+    "en": "Jacks of All Trades",
+    "fr": ""
+  },
+  {
+    "id": "S01216",
+    "en": "Loaded for Bear",
+    "fr": ""
+  },
+  {
+    "id": "S01217",
+    "en": "Fashion Conscious",
+    "fr": ""
+  },
+  {
+    "id": "S01218",
+    "en": "A Little Help from My Friends",
+    "fr": ""
+  },
+  {
+    "id": "S01219",
+    "en": "Mass Production",
+    "fr": ""
+  },
+  {
+    "id": "S01220",
+    "en": "Battlegenesis Does",
+    "fr": ""
+  },
+  {
+    "id": "S01221",
+    "en": "Productive Battling",
+    "fr": ""
+  },
+  {
+    "id": "S01222",
+    "en": "Boosteriffic!",
+    "fr": ""
+  },
+  {
+    "id": "S01223",
+    "en": "Bull in a China Shop",
+    "fr": ""
+  },
+  {
+    "id": "S01224",
+    "en": "Tis Better to Receive",
+    "fr": ""
+  },
+  {
+    "id": "S01225",
+    "en": "The Blessings of Mercantilism",
+    "fr": ""
+  },
+  {
+    "id": "S01226",
+    "en": "Cutting Losses",
+    "fr": ""
+  },
+  {
+    "id": "S01227",
+    "en": "Special Delivery",
+    "fr": ""
+  },
+  {
+    "id": "S01228",
+    "en": "The Daily Grind",
+    "fr": ""
+  },
+  {
+    "id": "S01229",
+    "en": "A Long Road",
+    "fr": ""
+  },
+  {
+    "id": "S01230",
+    "en": "Restocker's Paradise",
+    "fr": ""
+  },
+  {
+    "id": "S01231",
+    "en": "Hey, Big Spender",
+    "fr": ""
+  },
+  {
+    "id": "S01232",
+    "en": "Catalog Shopper",
+    "fr": ""
+  },
+  {
+    "id": "S01233",
+    "en": "Collect Them All!",
+    "fr": ""
+  },
+  {
+    "id": "S01234",
+    "en": "Travelling Minstrel",
+    "fr": ""
+  },
+  {
+    "id": "S01235",
+    "en": "Best Customer Kupo",
+    "fr": ""
+  },
+  {
+    "id": "S01236",
+    "en": "Junkyard Diver",
+    "fr": ""
+  },
+  {
+    "id": "S01237",
+    "en": "Queller",
+    "fr": ""
+  },
+  {
+    "id": "S01238",
+    "en": "Limit Breaker",
+    "fr": ""
+  },
+  {
+    "id": "S01239",
+    "en": "Praemonitus",
+    "fr": ""
+  },
+  {
+    "id": "S01240",
+    "en": "Magnus",
+    "fr": ""
+  },
+  {
+    "id": "S01241",
+    "en": "Odyssey",
+    "fr": ""
+  },
+  {
+    "id": "S01242",
+    "en": "Gambler",
+    "fr": ""
+  },
+  {
+    "id": "S01243",
+    "en": "Historian",
+    "fr": ""
+  },
+  {
+    "id": "S01244",
+    "en": "Temporary Accomplishment Text",
+    "fr": ""
+  },
+  {
+    "id": "S01245",
+    "en": "Connecting Hope",
+    "fr": ""
+  },
+  {
+    "id": "S01246",
+    "en": "Bringer of the End",
+    "fr": ""
+  },
+  {
+    "id": "S01247",
+    "en": "Vested Researcher",
+    "fr": ""
+  },
+  {
+    "id": "S01248",
+    "en": "Dungeon Expert",
+    "fr": ""
+  },
+  {
+    "id": "S01249",
+    "en": "The Great Conqueror",
+    "fr": ""
+  },
+  {
+    "id": "S01250",
+    "en": "Reincarnation of Ares",
+    "fr": ""
+  },
+  {
+    "id": "S01251",
+    "en": "Arcade Champ",
+    "fr": ""
+  },
+  {
+    "id": "S01252",
+    "en": "Speedster",
+    "fr": ""
+  },
+  {
+    "id": "S01253",
+    "en": "True Explorer",
+    "fr": ""
+  },
+  {
+    "id": "S01254",
+    "en": "Herculean Underdog",
+    "fr": ""
+  },
+  {
+    "id": "S01255",
+    "en": "White Belt",
+    "fr": ""
+  },
+  {
+    "id": "S01256",
+    "en": "Brown Belt",
+    "fr": ""
+  },
+  {
+    "id": "S01257",
+    "en": "United We Stand",
+    "fr": ""
+  },
+  {
+    "id": "S01258",
+    "en": "Trend Setter",
+    "fr": ""
+  },
+  {
+    "id": "S01259",
+    "en": "Items Virtuoso",
+    "fr": ""
+  },
+  {
+    "id": "S01260",
+    "en": "Summon Master",
+    "fr": ""
+  },
+  {
+    "id": "S01261",
+    "en": "Lord of Conquest",
+    "fr": ""
+  },
+  {
+    "id": "S01262",
+    "en": "Portrait Collector",
+    "fr": ""
+  },
+  {
+    "id": "S01263",
+    "en": "Formidable Ghouls",
+    "fr": ""
+  },
+  {
+    "id": "S01264",
+    "en": "Communications Mode",
+    "fr": ""
+  },
+  {
+    "id": "S01265",
+    "en": "◆Wireless Battles",
+    "fr": ""
+  },
+  {
+    "id": "S01266",
+    "en": "◆Group Battles",
+    "fr": ""
+  },
+  {
+    "id": "S01267",
+    "en": "◆Group Battle Precautions",
+    "fr": ""
+  },
+  {
+    "id": "S01268",
+    "en": "◆About Friend Cards",
+    "fr": ""
+  },
+  {
+    "id": "S01269",
+    "en": "◆About Trade Mode",
+    "fr": ""
+  },
+  {
+    "id": "S01270",
+    "en": "◆Importing and Exporting",
+    "fr": ""
+  },
+  {
+    "id": "S01271",
+    "en": "As it seems that Laguna's got his hands tied, I guess\nwe should help out, too.\n\nOnline matches usually refer to <U+0010>脁<U+FF81>facing a friend\nnearby<U+001B>.\n\nYou'll be able to face anyone in the room you select.\n<U+0010>脁<U+FF81>But remember to be in the same room if you want to\nfight a pal.<U+001B> Oh, right, <U+0010>脁<U+FF81>each room only holds 16 people<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01272",
+    "en": "Next, we'll cover some more details about the rooms.\n\nThe <U+0010>膁<U+FF01>Customized Character Room<U+001B> allows\nplayers to <U+0010>脁<U+FF81>use the characters they've carefully\ncustomized and face one another<U+001B>.\n\nThe <U+0010>膁<U+FF01>Preset Character Room<U+001B> is a room\n<U+0010>脁<U+FF81>limiting customizations<U+001B> and is great when\nthe progress or level of the two players differs.",
+    "fr": ""
+  },
+  {
+    "id": "S01273",
+    "en": "<U+0010>膁<U+FF01>Friend Cards<U+001B> are traded between players in the same\nroom. You can view the cards you've obtained from the\n<U+0010>膁<U+FF01>Friend Cards List<U+001B> within the Communications Mode\nscreen.\n\nHere are some of the types of cards you may encounter:\n　<U+0015>┱: The Friend Card you give others\n　<U+0015>┡: Cards exchanged while online\n　<U+0015>┩: Cards from special circumstances",
+    "fr": ""
+  },
+  {
+    "id": "S01274",
+    "en": "You can hold up to <U+0010>脁<U+FF81>25 Friend Cards<U+001B>, but they\nstart being deleted once your list is maxed out.\n\nYou can <U+0010>膁<U+FF01>lock<U+001B> Friend Cards you want to keep,\nand can do so by using the <U+0015>√. Remember, you\ncan only lock up to <U+0010>脁<U+FF81>9 cards<U+001B>.\n\nIf you want to save even more cards, I suggest\nusing the <U+0010>膁<U+FF01>Export<U+001B> feature to do so.",
+    "fr": ""
+  },
+  {
+    "id": "S01275",
+    "en": "<U+0010>膁<U+FF01>Group Battles<U+001B> refer to <U+0010>脁<U+FF81>online matches with up to\n10 players<U+001B> with preset rules.\n\nBut, it's not an all-out brawl. <U+0010>脁<U+FF81>This mode consists of\nparty battles between two groups of five players each.<U+001B>\n\nNoncombatants can <U+0010>脁<U+FF81>view the battle<U+001B> on their system.\nThere's also a <U+0010>脁<U+FF81>spectator mode<U+001B> for those who don't want\nto get in on the action and prefer to just watch.",
+    "fr": ""
+  },
+  {
+    "id": "S01276",
+    "en": "First, someone's going to have to create a room and\nhost the fight, then wait for other players to join in.\n<U+0010>脁<U+FF81>\nGroup Battle rules are the same as online match\nrules, so you can select from Customization allowed or\npreset character battles<U+001B>.\n\nParticipants need to enter an existing room, and <U+0010>脁<U+FF81>select\na team once the number of participants is met<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01277",
+    "en": "One thing, the battle format is decided by the host\nplayer. Here're the details.\n\n<U+0010>膁<U+FF01>A tournament mode<U+001B> <U+0010>脁<U+FF81>where the winning player fights\nuntil they lose<U+001B>, or a <U+0010>膁<U+FF01>round-robin mode<U+001B>, <U+0010>脁<U+FF81>where the\nwin-lose of a match don't matter and player 1 from\nTeam A faces off against player 1 from Team B, etc.<U+001B>\n\nLet loose once the various options have been set!",
+    "fr": ""
+  },
+  {
+    "id": "S01278",
+    "en": "There's one thing you should keep in mind when\nplaying Group Battles...\n\n<U+0010>膁<U+FF01>When one person's connection is lost, everyone\nbecomes disconnected<U+001B>, regardless of who it is. This\nhappens even if <U+0010>脁<U+FF81>you're in the midst of battle<U+001B>.\n\n<U+0010>脁<U+FF81>You'll need to be especially careful to ensure that you\ndon't end an important match early<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01279",
+    "en": "For our spectator friends out there, there's always\ngoing to be a time when <U+0010>脁<U+FF81>you absolutely want to log\noff, right? Well, press <U+001E>Ⰱ+<U+001E>ⴁ+<U+001E>☁<U+001E>✁+<U+001E>␁<U+001E>━ to\ndisconnect<U+001B>, but...\n\n<U+0010>脁<U+FF81>This is a last resort. Like jumping off a giant cliff\n(trust me).<U+001B> I'd suggest asking a fighter to take the\nproper steps towards ending a fight to avoid any\nproblems later on.",
+    "fr": ""
+  },
+  {
+    "id": "S01280",
+    "en": "...\n(You can check the details of a card by highlighting\nit and pressing <U+001E>、.)\n\n...?\n(<U+0010>脁<U+FF81>You can change the information shown by pressing\n<U+001E>⨁ or <U+001E>⬁.<U+001B> Information of each member in a Ghost Party\nis also displayed. Hm? Interested in what the last\npage mentions are you?)",
+    "fr": ""
+  },
+  {
+    "id": "S01281",
+    "en": "...\n(This page <U+0010>脁<U+FF81>details the DDFF play information<U+001B> for the\ncard's owner. Think of it like a list of that player's\nachievements.)\n\n...\n(You don't get rewards, but you can still gloat, right?\n<U+0010>脁<U+FF81>Meeting the requirements will cause the details to\ndisplay<U+001B>.)",
+    "fr": ""
+  },
+  {
+    "id": "S01282",
+    "en": "...\n(There are some achievements that only appear\nwhen you exceed the requirements shown. You'll be\ngreater than some president if you can unlock every\nachievement.)",
+    "fr": ""
+  },
+  {
+    "id": "S01283",
+    "en": "...?\n(So you want someone else's Friend Card, do you?\nYou can gain Friend Cards <U+0010>脁<U+FF81>or even collect quests<U+001B> if\nyou use the <U+0010>膁<U+FF01>Communications<U+001B> function.)\n\n...\n(You can receive up to 16 quests per transmission, but\nyou'll have to choose to export <U+0010>脁<U+FF81>your Friend Card or a\nquest only<U+001B>.)",
+    "fr": ""
+  },
+  {
+    "id": "S01284",
+    "en": "...\n(Once you've battled against someone's Ghost Player\nand <U+0010>脁<U+FF81>meet them again<U+001B>, you may get a special reward.)\n\n...\n(Remember, you can change your Friend Card settings\nfrom the <U+0010>膁<U+FF01>Data Config<U+001B> menu, so be sure\nto check that out, too.)",
+    "fr": ""
+  },
+  {
+    "id": "S01285",
+    "en": "Hey, good job, Ward.\nI'm sure all these guys understood what you\nwanted to say.\n\nAlright, one final note from me. <U+0010>膁<U+FF01>Friend Cards<U+001B> can\nbe <U+0010>脁<U+FF81>saved to or read from the storage media<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01286",
+    "en": "If you want to read, or rather import data, select\n<U+0010>膁<U+FF01>Communications Mode: Import<U+001B> and then\nselect a card you want to import.\n\nIf you want to read, or export data, select the\ncard you want to export from the <U+0010>膁<U+FF01>Friend\nCard List<U+001B>, and press <U+001E>老 to export.",
+    "fr": ""
+  },
+  {
+    "id": "S01287",
+    "en": "If you import <U+0010>脁<U+FF81>a Friend Card you already have<U+001B>, it'll be\n<U+0010>脁<U+FF81>treated as a new card with the same player name<U+001B>.\n\nMeeting with that friend in the Online Lobby will only <U+0010>脁<U+FF81>\nupdate the original Friend Card you had<U+001B>.\n\nBut there is a way to update the newer Friend Card you\nimported. To do this, you just need to delete the card\nyou currently have, and re-import it.",
+    "fr": ""
+  },
+  {
+    "id": "S01288",
+    "en": "Artifacts",
+    "fr": ""
+  },
+  {
+    "id": "S01289",
+    "en": "◆Artifacts",
+    "fr": ""
+  },
+  {
+    "id": "S01290",
+    "en": "◆Renaming and Artifact History",
+    "fr": ""
+  },
+  {
+    "id": "S01291",
+    "en": "◆Artifact Attributes",
+    "fr": ""
+  },
+  {
+    "id": "S01292",
+    "en": "You may come across an item with a <U+001E>ᔁ icon\n<U+0010>脁<U+FF81>after online matches<U+001B>.\n\nThese are <U+0010>膁<U+FF01>Artifacts<U+001B> and are <U+0010>脁<U+FF81>items equipped by\nyour opponent that have changed into a new item<U+001B>.\n\nThis time around they're <U+0010>脁<U+FF81>dropped in Ghost battles too<U+001B>,\nso be sure to check out the Friend Card details.",
+    "fr": ""
+  },
+  {
+    "id": "S01293",
+    "en": "You may have obtained an artifact, but it may\nhave come with a name like...<U+001E>ᤁManly Charm<U+001E>ᐁ\n\nIf you find items with the <U+001E>ᐁ icon, <U+0010>脁<U+FF81>it'll remain\nunequippable until you rename the thing<U+001B>.\n\nSelecting the <U+001E>ᐁ on the right side of the screen allows\nyou to <U+0010>膁<U+FF01>rename<U+001B> the item. And don't worry, the item's\nattributes are not affected by the name you give it.",
+    "fr": ""
+  },
+  {
+    "id": "S01294",
+    "en": "A history is created when an artifact's renamed. The\nhistory <U+0010>脁<U+FF81>details the last five names used and up to\n50 players who have owned it<U+001B>. But the artifact can be\n<U+0010>脁<U+FF81>renamed even after the limit has been reached<U+001B>.\n\nThis isn't a friendly feature for those who have used\nan awful name. <U+0010>脁<U+FF81>You give the item new attributes when\nyou rename them<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01295",
+    "en": "By the way, <U+0010>脁<U+FF81>you can sell unwanted\nartifacts by pressing <U+001E>⸁<U+001B>.\nBut the <U+0010>膁<U+FF01>shops<U+001B> don't deal\nwith these items, so be careful.",
+    "fr": ""
+  },
+  {
+    "id": "S01296",
+    "en": "...\n(Want to know more about changes to abilities?\nThe name doesn't matter... I'm sure Kiros covered that.)\n\n...\n(For abilities, <U+0010>脁<U+FF81>they may not change even after a\nrenaming<U+001B> as changes are random. <U+0010>脁<U+FF81>The longer the\nhistory, the better the artifact is<U+001B>. You may get a\nbad ability, but don't give up and keep trying.)",
+    "fr": ""
+  },
+  {
+    "id": "S01297",
+    "en": "Edit Party",
+    "fr": ""
+  },
+  {
+    "id": "S01298",
+    "en": "Change Name",
+    "fr": ""
+  },
+  {
+    "id": "S01299",
+    "en": "Delete Party",
+    "fr": ""
+  }
+]

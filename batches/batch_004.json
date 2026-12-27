@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S00300",
+    "en": "Assist Gauge filled.\nEffect active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "S00301",
+    "en": "Decrease opponent's bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S00302",
+    "en": "Opponent's HP halved.\nEffect active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "S00303",
+    "en": "Decrease opponent's HP.",
+    "fr": ""
+  },
+  {
+    "id": "S00304",
+    "en": "HP gradually replenishes.",
+    "fr": ""
+  },
+  {
+    "id": "S00305",
+    "en": "Fully recover entire party's\nHP.",
+    "fr": ""
+  },
+  {
+    "id": "S00306",
+    "en": "Drain opponent's HP.",
+    "fr": ""
+  },
+  {
+    "id": "S00307",
+    "en": "Change floor's KP Chance\ncondition to \"Win battle\".",
+    "fr": ""
+  },
+  {
+    "id": "S00308",
+    "en": "Teleport to selected tile.",
+    "fr": ""
+  },
+  {
+    "id": "S00309",
+    "en": "Double current KP in\ngateway.",
+    "fr": ""
+  },
+  {
+    "id": "S00310",
+    "en": "Jump over one enemy\nto a selected tile.",
+    "fr": ""
+  },
+  {
+    "id": "S00311",
+    "en": "Accessory effects are doubled.",
+    "fr": ""
+  },
+  {
+    "id": "S00312",
+    "en": "Fully recover one character's\nHP.",
+    "fr": ""
+  },
+  {
+    "id": "S00313",
+    "en": "Revive one KO'd character.",
+    "fr": ""
+  },
+  {
+    "id": "S00314",
+    "en": "Opponent's BRV set to 0.\nEffect active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "S00315",
+    "en": "Greatly limit opponent's\nactions. Active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "S00316",
+    "en": "Reduce opponent's level by\n50%. Active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "S00317",
+    "en": "Receive triple KP in the next\nbattle! But if you fail...",
+    "fr": ""
+  },
+  {
+    "id": "S00318",
+    "en": "Defeat enemy of lower\nlevel. Active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "S00319",
+    "en": "Forsaken Kingdom",
+    "fr": ""
+  },
+  {
+    "id": "S00320",
+    "en": "Gateway to Departure",
+    "fr": ""
+  },
+  {
+    "id": "S00321",
+    "en": "Gateway of Good and Evil",
+    "fr": ""
+  },
+  {
+    "id": "S00322",
+    "en": "North Sanctuary Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00323",
+    "en": "Beyond the Continent",
+    "fr": ""
+  },
+  {
+    "id": "S00324",
+    "en": "Pravoka Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00325",
+    "en": "Gateway of the Damned",
+    "fr": ""
+  },
+  {
+    "id": "S00326",
+    "en": "Floor <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S00327",
+    "en": "Dried River Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00328",
+    "en": "Sunken Lake Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00329",
+    "en": "Hidden Darkness Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00330",
+    "en": "Gateway of Fools and Hope",
+    "fr": ""
+  },
+  {
+    "id": "S00331",
+    "en": "End of Isolation Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00332",
+    "en": "Gateway to the Shore",
+    "fr": ""
+  },
+  {
+    "id": "S00333",
+    "en": "Gulg Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00334",
+    "en": "Encounters and Treason",
+    "fr": ""
+  },
+  {
+    "id": "S00335",
+    "en": "Legendary Lake Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00336",
+    "en": "Sage's Path Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00337",
+    "en": "Crescent Lake Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00338",
+    "en": "Gateway of True Intent",
+    "fr": ""
+  },
+  {
+    "id": "S00339",
+    "en": "Ryukahn Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00340",
+    "en": "Gateway of Melting Snows",
+    "fr": ""
+  },
+  {
+    "id": "S00341",
+    "en": "Solitude and Treachery",
+    "fr": ""
+  },
+  {
+    "id": "S00342",
+    "en": "Frozen Continent",
+    "fr": ""
+  },
+  {
+    "id": "S00343",
+    "en": "Snow of Sorrow",
+    "fr": ""
+  },
+  {
+    "id": "S00344",
+    "en": "Seasonless Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00345",
+    "en": "Land of the Stolen Crown",
+    "fr": ""
+  },
+  {
+    "id": "S00346",
+    "en": "Gateway of the Great Will",
+    "fr": ""
+  },
+  {
+    "id": "S00347",
+    "en": "Omen of Destruction",
+    "fr": ""
+  },
+  {
+    "id": "S00348",
+    "en": "Great Forest Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00349",
+    "en": "Gateway to Decay",
+    "fr": ""
+  },
+  {
+    "id": "S00350",
+    "en": "Gateway to the Shrine",
+    "fr": ""
+  },
+  {
+    "id": "S00351",
+    "en": "Southern Shrine Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00352",
+    "en": "North Melmond Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00353",
+    "en": "West Melmond Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00354",
+    "en": "Chasm in the Rotting Land",
+    "fr": ""
+  },
+  {
+    "id": "S00355",
+    "en": "Curses and Hopes of Yore",
+    "fr": ""
+  },
+  {
+    "id": "S00356",
+    "en": "Southern Lufenia Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00357",
+    "en": "Northern Lufenia Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00358",
+    "en": "Forgotten Trail",
+    "fr": ""
+  },
+  {
+    "id": "S00359",
+    "en": "The Flowing Spring",
+    "fr": ""
+  },
+  {
+    "id": "S00360",
+    "en": "Eastern Mirage Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00361",
+    "en": "Dreams of a Flying Castle",
+    "fr": ""
+  },
+  {
+    "id": "S00362",
+    "en": "Northern Mirage Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00363",
+    "en": "The Forsaken Lands",
+    "fr": ""
+  },
+  {
+    "id": "S00364",
+    "en": "Gateway to a Micro Desert",
+    "fr": ""
+  },
+  {
+    "id": "S00365",
+    "en": "Gateway of Trials",
+    "fr": ""
+  },
+  {
+    "id": "S00366",
+    "en": "Conquered Trials Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00367",
+    "en": "The Dragon King's Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00368",
+    "en": "Inherited Memories",
+    "fr": ""
+  },
+  {
+    "id": "S00369",
+    "en": "The Gateway of Wails",
+    "fr": ""
+  },
+  {
+    "id": "S00370",
+    "en": "Gateway of Artificial Life",
+    "fr": ""
+  },
+  {
+    "id": "S00371",
+    "en": "Recurring Tragedy",
+    "fr": ""
+  },
+  {
+    "id": "S00372",
+    "en": "Gateway of Lost Innocence",
+    "fr": ""
+  },
+  {
+    "id": "S00373",
+    "en": "Gateway of Sullen Eyes",
+    "fr": ""
+  },
+  {
+    "id": "S00374",
+    "en": "Conflicting Virtues",
+    "fr": ""
+  },
+  {
+    "id": "S00375",
+    "en": "Confinement and Flight",
+    "fr": ""
+  },
+  {
+    "id": "S00376",
+    "en": "To a Foreign World",
+    "fr": ""
+  },
+  {
+    "id": "S00377",
+    "en": "Gateway of Infernos",
+    "fr": ""
+  },
+  {
+    "id": "S00378",
+    "en": "Pervasive Sorrow",
+    "fr": ""
+  },
+  {
+    "id": "S00379",
+    "en": "Solitary Salvation",
+    "fr": ""
+  },
+  {
+    "id": "S00380",
+    "en": "Edge of Discord",
+    "fr": ""
+  },
+  {
+    "id": "S00381",
+    "en": "HP <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S00382",
+    "en": "Lv <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S00383",
+    "en": "Gil",
+    "fr": ""
+  },
+  {
+    "id": "S00384",
+    "en": "KP",
+    "fr": ""
+  },
+  {
+    "id": "S00385",
+    "en": "Scan Mode <U+001E>␁<U+001E>━",
+    "fr": ""
+  },
+  {
+    "id": "S00386",
+    "en": "Customization <U+001E>⸁",
+    "fr": ""
+  },
+  {
+    "id": "S00387",
+    "en": "Use <U+001E>老 Cancel <U+001E>脁",
+    "fr": ""
+  },
+  {
+    "id": "S00388",
+    "en": "Engage <U+001E>老 Cancel <U+001E>脁",
+    "fr": ""
+  },
+  {
+    "id": "S00389",
+    "en": "Confirm <U+001E>老",
+    "fr": ""
+  },
+  {
+    "id": "S00390",
+    "en": "Cancel <U+001E>脁",
+    "fr": ""
+  },
+  {
+    "id": "S00391",
+    "en": "Display Map <U+001E>ⴁ",
+    "fr": ""
+  },
+  {
+    "id": "S00392",
+    "en": "Display Character <U+001E>ⴁ",
+    "fr": ""
+  },
+  {
+    "id": "S00393",
+    "en": "<U+0011>PEnabled<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00394",
+    "en": "<U+0011>PDisabled<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00395",
+    "en": "Cannot hold more skills. Select a skill to discard.",
+    "fr": ""
+  },
+  {
+    "id": "S00396",
+    "en": "Map <U+001E>␁<U+001E>━",
+    "fr": ""
+  },
+  {
+    "id": "S00397",
+    "en": "Select a rule to apply.",
+    "fr": ""
+  },
+  {
+    "id": "S00398",
+    "en": "Normal Mode <U+001E>␁<U+001E>━",
+    "fr": ""
+  },
+  {
+    "id": "S00399",
+    "en": "Engage <U+001E>老 Info <U+001E>ⴁ",
+    "fr": ""
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S03200",
+    "en": "Action-style",
+    "fr": ""
+  },
+  {
+    "id": "S03201",
+    "en": "RPG Mode",
+    "fr": ""
+  },
+  {
+    "id": "S03202",
+    "en": "Select control type.",
+    "fr": ""
+  },
+  {
+    "id": "S03203",
+    "en": "Quick",
+    "fr": ""
+  },
+  {
+    "id": "S03204",
+    "en": "Standard",
+    "fr": ""
+  },
+  {
+    "id": "S03205",
+    "en": "Defeat a lineup of 3 opponents.\nAll settings are chosen at random.\nRewards await you if you can last 'til the end.",
+    "fr": ""
+  },
+  {
+    "id": "S03206",
+    "en": "Defeat a random lineup of 5 opponents.\nPlayable character can be selected.\nDifferent rewards await based on difficulty.",
+    "fr": ""
+  },
+  {
+    "id": "S03207",
+    "en": "Custom",
+    "fr": ""
+  },
+  {
+    "id": "S03208",
+    "en": "Preset",
+    "fr": ""
+  },
+  {
+    "id": "S03209",
+    "en": "Select a difficulty setting.",
+    "fr": ""
+  },
+  {
+    "id": "S03210",
+    "en": "Easy",
+    "fr": ""
+  },
+  {
+    "id": "S03211",
+    "en": "Hard",
+    "fr": ""
+  },
+  {
+    "id": "S03212",
+    "en": "Select a course.",
+    "fr": ""
+  },
+  {
+    "id": "S03213",
+    "en": "Iron Course (Lv 20 or below)",
+    "fr": ""
+  },
+  {
+    "id": "S03214",
+    "en": "Mythril Course (Lv 50 or below)",
+    "fr": ""
+  },
+  {
+    "id": "S03215",
+    "en": "Crystal Course (No restrictions)",
+    "fr": ""
+  },
+  {
+    "id": "S03216",
+    "en": "Select preset level.",
+    "fr": ""
+  },
+  {
+    "id": "S03217",
+    "en": "Commence battle?",
+    "fr": ""
+  },
+  {
+    "id": "S03218",
+    "en": "Lv 20 (Iron Course)",
+    "fr": ""
+  },
+  {
+    "id": "S03219",
+    "en": "Lv 50 (Mythril Course)",
+    "fr": ""
+  },
+  {
+    "id": "S03220",
+    "en": "Lv 100 (Crystal Course)",
+    "fr": ""
+  },
+  {
+    "id": "S03221",
+    "en": "Oversoul",
+    "fr": ""
+  },
+  {
+    "id": "S03222",
+    "en": "Fervid Blazer",
+    "fr": ""
+  },
+  {
+    "id": "S03223",
+    "en": "Ninjutsu",
+    "fr": ""
+  },
+  {
+    "id": "S03224",
+    "en": "Spellbook",
+    "fr": ""
+  },
+  {
+    "id": "S03225",
+    "en": "Face Shift",
+    "fr": ""
+  },
+  {
+    "id": "S03226",
+    "en": "Master Mime",
+    "fr": ""
+  },
+  {
+    "id": "S03227",
+    "en": "Riot Blade",
+    "fr": ""
+  },
+  {
+    "id": "S03228",
+    "en": "Omnislash",
+    "fr": ""
+  },
+  {
+    "id": "S03229",
+    "en": "Renzokuken",
+    "fr": ""
+  },
+  {
+    "id": "S03230",
+    "en": "Reverse Gaia",
+    "fr": ""
+  },
+  {
+    "id": "S03231",
+    "en": "Blitz Ace",
+    "fr": ""
+  },
+  {
+    "id": "S03232",
+    "en": "Soul of Chaos",
+    "fr": ""
+  },
+  {
+    "id": "S03233",
+    "en": "Absolute Dominion",
+    "fr": ""
+  },
+  {
+    "id": "S03234",
+    "en": "Ultra Particle Beam",
+    "fr": ""
+  },
+  {
+    "id": "S03235",
+    "en": "Twin Moon",
+    "fr": ""
+  },
+  {
+    "id": "S03236",
+    "en": "Power of the Void",
+    "fr": ""
+  },
+  {
+    "id": "S03237",
+    "en": "Light of Judgment",
+    "fr": ""
+  },
+  {
+    "id": "S03238",
+    "en": "Super Nova",
+    "fr": ""
+  },
+  {
+    "id": "S03239",
+    "en": "Time Compression",
+    "fr": ""
+  },
+  {
+    "id": "S03240",
+    "en": "Final Requiem",
+    "fr": ""
+  },
+  {
+    "id": "S03241",
+    "en": "Blitz King",
+    "fr": ""
+  },
+  {
+    "id": "S03242",
+    "en": "Play Rough",
+    "fr": ""
+  },
+  {
+    "id": "S03243",
+    "en": "Quickening",
+    "fr": ""
+  },
+  {
+    "id": "S03244",
+    "en": "Regen",
+    "fr": ""
+  },
+  {
+    "id": "S03245",
+    "en": "Mirror Attack",
+    "fr": ""
+  },
+  {
+    "id": "S03246",
+    "en": "Protect",
+    "fr": ""
+  },
+  {
+    "id": "S03247",
+    "en": "Light's Blessing",
+    "fr": ""
+  },
+  {
+    "id": "S03248",
+    "en": "Blood Weapon",
+    "fr": ""
+  },
+  {
+    "id": "S03249",
+    "en": "Dual Wield",
+    "fr": ""
+  },
+  {
+    "id": "S03250",
+    "en": "Sage's Wisdom",
+    "fr": ""
+  },
+  {
+    "id": "S03251",
+    "en": "Proteus",
+    "fr": ""
+  },
+  {
+    "id": "S03252",
+    "en": "Inner Strength",
+    "fr": ""
+  },
+  {
+    "id": "S03253",
+    "en": "Goblin Punch",
+    "fr": ""
+  },
+  {
+    "id": "S03254",
+    "en": "Glide",
+    "fr": ""
+  },
+  {
+    "id": "S03255",
+    "en": "Chainspell",
+    "fr": ""
+  },
+  {
+    "id": "S03256",
+    "en": "Ultima Weapon <U+0011>P(CRUSH)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S03257",
+    "en": "Ultima Weapon <U+0011>P(ATK)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S03258",
+    "en": "Lionheart <U+0011>P(RANGE)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S03259",
+    "en": "Lionheart <U+0011>P(HIT)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S03260",
+    "en": "Aerial Jump",
+    "fr": ""
+  },
+  {
+    "id": "S03261",
+    "en": "Dodge Jump",
+    "fr": ""
+  },
+  {
+    "id": "S03262",
+    "en": "Mirror Dash",
+    "fr": ""
+  },
+  {
+    "id": "S03263",
+    "en": "Caladbolg <U+0011>P(ATK)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S03264",
+    "en": "Caladbolg <U+0011>P(DODGE)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S03265",
+    "en": "Indomitable Resolve",
+    "fr": ""
+  },
+  {
+    "id": "S03266",
+    "en": "Blood Magic",
+    "fr": ""
+  },
+  {
+    "id": "S03267",
+    "en": "Null Particle Beam",
+    "fr": ""
+  },
+  {
+    "id": "S03268",
+    "en": "Black Fang",
+    "fr": ""
+  },
+  {
+    "id": "S03269",
+    "en": "Speed Guard",
+    "fr": ""
+  },
+  {
+    "id": "S03270",
+    "en": "Exhilarating Magic",
+    "fr": ""
+  },
+  {
+    "id": "S03271",
+    "en": "Heartless Angel",
+    "fr": ""
+  },
+  {
+    "id": "S03272",
+    "en": "Time Crush",
+    "fr": ""
+  },
+  {
+    "id": "S03273",
+    "en": "Hyper Glide",
+    "fr": ""
+  },
+  {
+    "id": "S03274",
+    "en": "Auto Magic",
+    "fr": ""
+  },
+  {
+    "id": "S03275",
+    "en": "Full Combo",
+    "fr": ""
+  },
+  {
+    "id": "S03276",
+    "en": "Manafont",
+    "fr": ""
+  },
+  {
+    "id": "S03277",
+    "en": "Stray's Tenacity",
+    "fr": ""
+  },
+  {
+    "id": "S03278",
+    "en": "Gestalt Drive",
+    "fr": ""
+  },
+  {
+    "id": "S03279",
+    "en": "Desperado",
+    "fr": ""
+  },
+  {
+    "id": "S03280",
+    "en": "To the Farplane",
+    "fr": ""
+  },
+  {
+    "id": "S03281",
+    "en": "Dragoon's Pride",
+    "fr": ""
+  },
+  {
+    "id": "S03282",
+    "en": "Final Heaven",
+    "fr": ""
+  },
+  {
+    "id": "S03283",
+    "en": "The Five Lights",
+    "fr": ""
+  },
+  {
+    "id": "S03284",
+    "en": "The Greatest Sword",
+    "fr": ""
+  },
+  {
+    "id": "S03285",
+    "en": "Regnum Dei",
+    "fr": ""
+  },
+  {
+    "id": "S03286",
+    "en": "Critical Boost",
+    "fr": ""
+  },
+  {
+    "id": "S03287",
+    "en": "Omega Weapon",
+    "fr": ""
+  },
+  {
+    "id": "S03288",
+    "en": "Grav-con Unit",
+    "fr": ""
+  },
+  {
+    "id": "S03289",
+    "en": "Free Switch",
+    "fr": ""
+  },
+  {
+    "id": "S03290",
+    "en": "Zodiak",
+    "fr": ""
+  },
+  {
+    "id": "S03291",
+    "en": "A Faerie's Miracle",
+    "fr": ""
+  },
+  {
+    "id": "S03292",
+    "en": "Double Summons",
+    "fr": ""
+  },
+  {
+    "id": "S03293",
+    "en": "Lancet",
+    "fr": ""
+  },
+  {
+    "id": "S03294",
+    "en": "Premium Heart",
+    "fr": ""
+  },
+  {
+    "id": "S03295",
+    "en": "Hundred Fists",
+    "fr": ""
+  },
+  {
+    "id": "S03296",
+    "en": "Octo-Break",
+    "fr": ""
+  },
+  {
+    "id": "S03297",
+    "en": "Divine Might",
+    "fr": ""
+  },
+  {
+    "id": "S03298",
+    "en": "Brutal",
+    "fr": ""
+  },
+  {
+    "id": "S03299",
+    "en": "Jamming",
+    "fr": ""
+  }
+]

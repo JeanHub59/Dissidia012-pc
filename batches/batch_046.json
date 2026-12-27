@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S04500",
+    "en": "Sorry. I was just bluffing.",
+    "fr": ""
+  },
+  {
+    "id": "S04501",
+    "en": "I would like to converse with you again.",
+    "fr": ""
+  },
+  {
+    "id": "S04502",
+    "en": "So do I.",
+    "fr": ""
+  },
+  {
+    "id": "S04503",
+    "en": "That was too easy.",
+    "fr": ""
+  },
+  {
+    "id": "S04504",
+    "en": "No. No more.",
+    "fr": ""
+  },
+  {
+    "id": "S04505",
+    "en": "Give up?",
+    "fr": ""
+  },
+  {
+    "id": "S04506",
+    "en": "If only it were in Al Bhed.",
+    "fr": ""
+  },
+  {
+    "id": "S04507",
+    "en": "I got it wrong on purpose.",
+    "fr": ""
+  },
+  {
+    "id": "S04508",
+    "en": "That's enough for now.",
+    "fr": ""
+  },
+  {
+    "id": "S04509",
+    "en": "Which is wrong against a WEAPON?",
+    "fr": ""
+  },
+  {
+    "id": "S04510",
+    "en": "Incapacitate your party members.",
+    "fr": ""
+  },
+  {
+    "id": "S04511",
+    "en": "Equip \"Breathe Underwater.\"",
+    "fr": ""
+  },
+  {
+    "id": "S04512",
+    "en": "Use a little less materia.",
+    "fr": ""
+  },
+  {
+    "id": "S04513",
+    "en": "The moogle turned into someone else!",
+    "fr": ""
+  },
+  {
+    "id": "S04514",
+    "en": "Please stop.",
+    "fr": ""
+  },
+  {
+    "id": "S04515",
+    "en": "I'm nauseous.",
+    "fr": ""
+  },
+  {
+    "id": "S04516",
+    "en": "I got the heebie-jeebies.",
+    "fr": ""
+  },
+  {
+    "id": "S04517",
+    "en": "Mayja ed du sa.",
+    "fr": ""
+  },
+  {
+    "id": "S04518",
+    "en": "Al Bhed is really hard.",
+    "fr": ""
+  },
+  {
+    "id": "S04519",
+    "en": "I have no idea what I said.",
+    "fr": ""
+  },
+  {
+    "id": "S04520",
+    "en": "The moogle seems worried.",
+    "fr": ""
+  },
+  {
+    "id": "S04521",
+    "en": "Give me the details.",
+    "fr": ""
+  },
+  {
+    "id": "S04522",
+    "en": "You're the culprit!",
+    "fr": ""
+  },
+  {
+    "id": "S04523",
+    "en": "I regret that nothing can be done.",
+    "fr": ""
+  },
+  {
+    "id": "S04524",
+    "en": "The moogle seems nervous.",
+    "fr": ""
+  },
+  {
+    "id": "S04525",
+    "en": "Someone will rescue her.",
+    "fr": ""
+  },
+  {
+    "id": "S04526",
+    "en": "Just forget about it.",
+    "fr": ""
+  },
+  {
+    "id": "S04527",
+    "en": "Got anything to eat?",
+    "fr": ""
+  },
+  {
+    "id": "S04528",
+    "en": "The moogle seems upset.",
+    "fr": ""
+  },
+  {
+    "id": "S04529",
+    "en": "What were we talking about?",
+    "fr": ""
+  },
+  {
+    "id": "S04530",
+    "en": "Confess already. You'll feel better.",
+    "fr": ""
+  },
+  {
+    "id": "S04531",
+    "en": "I can't help it. I'm just not interested.",
+    "fr": ""
+  },
+  {
+    "id": "S04532",
+    "en": "The moogle might be nosy.",
+    "fr": ""
+  },
+  {
+    "id": "S04533",
+    "en": "What does this have to do with you?",
+    "fr": ""
+  },
+  {
+    "id": "S04534",
+    "en": "I just need to eat something.",
+    "fr": ""
+  },
+  {
+    "id": "S04535",
+    "en": "Then you're the perpetrator.",
+    "fr": ""
+  },
+  {
+    "id": "S04536",
+    "en": "The moogle wants to share.",
+    "fr": ""
+  },
+  {
+    "id": "S04537",
+    "en": "Yeah, I know.",
+    "fr": ""
+  },
+  {
+    "id": "S04538",
+    "en": "I love Vieras.",
+    "fr": ""
+  },
+  {
+    "id": "S04539",
+    "en": "I knew it. You did it.",
+    "fr": ""
+  },
+  {
+    "id": "S04540",
+    "en": "The moogle is not happy.",
+    "fr": ""
+  },
+  {
+    "id": "S04541",
+    "en": "Sorry. What were we talking about?",
+    "fr": ""
+  },
+  {
+    "id": "S04542",
+    "en": "In any case, I'm hungry.",
+    "fr": ""
+  },
+  {
+    "id": "S04543",
+    "en": "She'll be alright.",
+    "fr": ""
+  },
+  {
+    "id": "S04544",
+    "en": "The moogle seems to have forgotten.",
+    "fr": ""
+  },
+  {
+    "id": "S04545",
+    "en": "Don't sweat it.",
+    "fr": ""
+  },
+  {
+    "id": "S04546",
+    "en": "I like my steak medium rare.",
+    "fr": ""
+  },
+  {
+    "id": "S04547",
+    "en": "Something about a girl.",
+    "fr": ""
+  },
+  {
+    "id": "S04548",
+    "en": "The moogle looks confused.",
+    "fr": ""
+  },
+  {
+    "id": "S04549",
+    "en": "What a coinkydink. I don't know, either.",
+    "fr": ""
+  },
+  {
+    "id": "S04550",
+    "en": "Don't lose your pompom over it.",
+    "fr": ""
+  },
+  {
+    "id": "S04551",
+    "en": "I think some girl was kidnapped.",
+    "fr": ""
+  },
+  {
+    "id": "S04552",
+    "en": "The moogle has calmed down.",
+    "fr": ""
+  },
+  {
+    "id": "S04553",
+    "en": "Everything's alright.",
+    "fr": ""
+  },
+  {
+    "id": "S04554",
+    "en": "You can rest easy now.",
+    "fr": ""
+  },
+  {
+    "id": "S04555",
+    "en": "That girl is cute.",
+    "fr": ""
+  },
+  {
+    "id": "S04556",
+    "en": "The moogle doesn't remember.",
+    "fr": ""
+  },
+  {
+    "id": "S04557",
+    "en": "It's better to forget.",
+    "fr": ""
+  },
+  {
+    "id": "S04558",
+    "en": "We were talking about a girl.",
+    "fr": ""
+  },
+  {
+    "id": "S04559",
+    "en": "I don't remember, either.",
+    "fr": ""
+  },
+  {
+    "id": "S04560",
+    "en": "The moogle seems disappointed.",
+    "fr": ""
+  },
+  {
+    "id": "S04561",
+    "en": "It's almost dinnertime and I'm hungry.",
+    "fr": ""
+  },
+  {
+    "id": "S04562",
+    "en": "How dare you! I'm a moogle, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S04563",
+    "en": "But you don't remember, either.",
+    "fr": ""
+  },
+  {
+    "id": "S04564",
+    "en": "The moogle seems enthusiastic.",
+    "fr": ""
+  },
+  {
+    "id": "S04565",
+    "en": "It's best to forget.",
+    "fr": ""
+  },
+  {
+    "id": "S04566",
+    "en": "Some things shouldn't be remembered.",
+    "fr": ""
+  },
+  {
+    "id": "S04567",
+    "en": "The moogle cares about his pompom.",
+    "fr": ""
+  },
+  {
+    "id": "S04568",
+    "en": "Come on, don't worry so much.",
+    "fr": ""
+  },
+  {
+    "id": "S04569",
+    "en": "Stress is no good for the pompom.",
+    "fr": ""
+  },
+  {
+    "id": "S04570",
+    "en": "You should start now.",
+    "fr": ""
+  },
+  {
+    "id": "S04571",
+    "en": "The moogle seems terribly surprised.",
+    "fr": ""
+  },
+  {
+    "id": "S04572",
+    "en": "What happened with the kidnapping?",
+    "fr": ""
+  },
+  {
+    "id": "S04573",
+    "en": "Was the girl alright?",
+    "fr": ""
+  },
+  {
+    "id": "S04574",
+    "en": "We seem to have digressed.",
+    "fr": ""
+  },
+  {
+    "id": "S04575",
+    "en": "Send in your question, yo, KUPO!",
+    "fr": ""
+  },
+  {
+    "id": "S04576",
+    "en": "Summons attack when I'm blocking?",
+    "fr": ""
+  },
+  {
+    "id": "S04577",
+    "en": "Just what the heck is a wild rose?",
+    "fr": ""
+  },
+  {
+    "id": "S04578",
+    "en": "Hi. Is this Mogget?",
+    "fr": ""
+  },
+  {
+    "id": "S04579",
+    "en": "Talk to me with soul, KUPO!",
+    "fr": ""
+  },
+  {
+    "id": "S04580",
+    "en": "No one's dropping any items!",
+    "fr": ""
+  },
+  {
+    "id": "S04581",
+    "en": "Cloud of Darkness, take it all off!",
+    "fr": ""
+  },
+  {
+    "id": "S04582",
+    "en": "Hello? Mogmet?",
+    "fr": ""
+  },
+  {
+    "id": "S04583",
+    "en": "Let's get nostalgic!",
+    "fr": ""
+  },
+  {
+    "id": "S04584",
+    "en": "I liked that guy in dots.",
+    "fr": ""
+  },
+  {
+    "id": "S04585",
+    "en": "I was moved by the awesome graphics.",
+    "fr": ""
+  },
+  {
+    "id": "S04586",
+    "en": "Dude, I just want to play the game.",
+    "fr": ""
+  },
+  {
+    "id": "S04587",
+    "en": "I can say I'm sorry for...",
+    "fr": ""
+  },
+  {
+    "id": "S04588",
+    "en": "toying with a weak opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S04589",
+    "en": "snickering at Ultimecia's clothing.",
+    "fr": ""
+  },
+  {
+    "id": "S04590",
+    "en": "being ignorant about FINAL FANTASY.",
+    "fr": ""
+  },
+  {
+    "id": "S04591",
+    "en": "Fill in the blanks.",
+    "fr": ""
+  },
+  {
+    "id": "S04592",
+    "en": "Shinra Cha-ching",
+    "fr": ""
+  },
+  {
+    "id": "S04593",
+    "en": "Sucker Company",
+    "fr": ""
+  },
+  {
+    "id": "S04594",
+    "en": "Stinky Cauliflower",
+    "fr": ""
+  },
+  {
+    "id": "S04595",
+    "en": "What do you value most?",
+    "fr": ""
+  },
+  {
+    "id": "S04596",
+    "en": "Thrill and danger",
+    "fr": ""
+  },
+  {
+    "id": "S04597",
+    "en": "Unused Elixirs",
+    "fr": ""
+  },
+  {
+    "id": "S04598",
+    "en": "A bittersweet memory",
+    "fr": ""
+  },
+  {
+    "id": "S04599",
+    "en": "What do you look for in an ally?",
+    "fr": ""
+  }
+]

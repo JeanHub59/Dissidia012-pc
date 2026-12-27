@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S00400",
+    "en": "Tournament",
+    "fr": ""
+  },
+  {
+    "id": "S00401",
+    "en": "Tournament Select <U+001E>Ⰱ",
+    "fr": ""
+  },
+  {
+    "id": "S00402",
+    "en": "Round-Robin Select <U+001E>Ⰱ",
+    "fr": ""
+  },
+  {
+    "id": "S00403",
+    "en": "Info <U+001E>ⴁ",
+    "fr": ""
+  },
+  {
+    "id": "S00404",
+    "en": "Obtained <U+0010>脁<U+FF81><U+0013> PP<U+001B> from chest!",
+    "fr": ""
+  },
+  {
+    "id": "S00405",
+    "en": "Obtained <U+0010>膁<U+FF01><U+0013> gil<U+001B> from chest!",
+    "fr": ""
+  },
+  {
+    "id": "S00406",
+    "en": "Obtained <U+0010>膁<U+FF01><U+0018><U+001B> from chest!",
+    "fr": ""
+  },
+  {
+    "id": "S00407",
+    "en": "Obtained <U+0010>膁<U+FF01><U+001A><U+001B> from chest!",
+    "fr": ""
+  },
+  {
+    "id": "S00408",
+    "en": "Obtained <U+0010>膁<U+FF01><U+0013><U+001B> from chest!",
+    "fr": ""
+  },
+  {
+    "id": "S00409",
+    "en": "Obtained <U+0010>膁<U+FF01><U+001D><U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S00410",
+    "en": "Obtained <U+0010>膁<U+FF01><U+001A><U+001B> from moogle!",
+    "fr": ""
+  },
+  {
+    "id": "S00411",
+    "en": "Obtained <U+0010>膁<U+FF01><U+0013> PP<U+001B> from moogle!",
+    "fr": ""
+  },
+  {
+    "id": "S00412",
+    "en": "Bonus Line applied: Initial KP is now <U+0013> KP!",
+    "fr": ""
+  },
+  {
+    "id": "S00413",
+    "en": "HP recovered 100%!",
+    "fr": ""
+  },
+  {
+    "id": "S00414",
+    "en": "<U+0013>KP added!",
+    "fr": ""
+  },
+  {
+    "id": "S00415",
+    "en": "Obtained skill shard <U+0013>/<U+0013>!",
+    "fr": ""
+  },
+  {
+    "id": "S00416",
+    "en": "A frail power of the dead dwells.",
+    "fr": ""
+  },
+  {
+    "id": "S00417",
+    "en": "A faint power of the dead dwells.",
+    "fr": ""
+  },
+  {
+    "id": "S00418",
+    "en": "The two powers became a frail light.",
+    "fr": ""
+  },
+  {
+    "id": "S00419",
+    "en": "The two powers became a faint light.",
+    "fr": ""
+  },
+  {
+    "id": "S00420",
+    "en": "The three powers became a frail radiance.",
+    "fr": ""
+  },
+  {
+    "id": "S00421",
+    "en": "The three powers became a faint radiance.",
+    "fr": ""
+  },
+  {
+    "id": "S00422",
+    "en": "The three powers became a bright radiance.",
+    "fr": ""
+  },
+  {
+    "id": "S00423",
+    "en": "The four powers became <U+0010>膁<U+FF01><U+0013><U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S00424",
+    "en": "A bright power of the dead dwells.",
+    "fr": ""
+  },
+  {
+    "id": "S00425",
+    "en": "A blinding power of the dead dwells.",
+    "fr": ""
+  },
+  {
+    "id": "S00426",
+    "en": "A celestial power of the dead dwells.",
+    "fr": ""
+  },
+  {
+    "id": "S00427",
+    "en": "The two powers became a bright light.",
+    "fr": ""
+  },
+  {
+    "id": "S00428",
+    "en": "The two powers became a blinding light.",
+    "fr": ""
+  },
+  {
+    "id": "S00429",
+    "en": "The two powers became a celestial light.",
+    "fr": ""
+  },
+  {
+    "id": "S00430",
+    "en": "The three powers became a blinding radiance.",
+    "fr": ""
+  },
+  {
+    "id": "S00431",
+    "en": "The three powers became a celestial radiance.",
+    "fr": ""
+  },
+  {
+    "id": "S00432",
+    "en": "Recovered from KO!",
+    "fr": ""
+  },
+  {
+    "id": "S00433",
+    "en": "A locked area has been unlocked!",
+    "fr": ""
+  },
+  {
+    "id": "S00434",
+    "en": "Earned <U+0013> times KP!",
+    "fr": ""
+  },
+  {
+    "id": "S00435",
+    "en": "HP recovered 100% for all characters!",
+    "fr": ""
+  },
+  {
+    "id": "S00436",
+    "en": "Lost KP Gamble.",
+    "fr": ""
+  },
+  {
+    "id": "S00437",
+    "en": "Victory set! Remainder of battles canceled.",
+    "fr": ""
+  },
+  {
+    "id": "S00438",
+    "en": "Initial Stage Bravery",
+    "fr": ""
+  },
+  {
+    "id": "S00439",
+    "en": "Stage Bravery Recovery Time",
+    "fr": ""
+  },
+  {
+    "id": "S00440",
+    "en": "Banish Trap Damage",
+    "fr": ""
+  },
+  {
+    "id": "S00441",
+    "en": "Warp Damage",
+    "fr": ""
+  },
+  {
+    "id": "S00442",
+    "en": "Critical Hit Rate",
+    "fr": ""
+  },
+  {
+    "id": "S00443",
+    "en": "Critical Damage",
+    "fr": ""
+  },
+  {
+    "id": "S00444",
+    "en": "EX Core Appearance Rate",
+    "fr": ""
+  },
+  {
+    "id": "S00445",
+    "en": "EX Core Absorption",
+    "fr": ""
+  },
+  {
+    "id": "S00446",
+    "en": "EX Force Absorption",
+    "fr": ""
+  },
+  {
+    "id": "S00447",
+    "en": "EX Mode Duration",
+    "fr": ""
+  },
+  {
+    "id": "S00448",
+    "en": "Wall Rush Damage",
+    "fr": ""
+  },
+  {
+    "id": "S00449",
+    "en": "Bravery Bonus",
+    "fr": ""
+  },
+  {
+    "id": "S00450",
+    "en": "Stage bravery at start of battle\nchanges based on set percentage.\n<U+0010>Ɓ<U+FF01>Does not apply to Story Mode<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00451",
+    "en": "Time required for stage bravery\nto recover changes based on set\npercentage.",
+    "fr": ""
+  },
+  {
+    "id": "S00452",
+    "en": "Damage received when caught in\nBanish Traps changes based on set\npercentage.",
+    "fr": ""
+  },
+  {
+    "id": "S00453",
+    "en": "Damage received when warped from\nBanish Traps changes based on set\npercentage.",
+    "fr": ""
+  },
+  {
+    "id": "S00454",
+    "en": "Set critical hit rate chances.\nThe higher the number the more\nlikely critical hits occur, while\nsetting this to 0 disables critical hits.",
+    "fr": ""
+  },
+  {
+    "id": "S00455",
+    "en": "Set damage inflicted as a percentage\nwhen critical hits connect.\n<U+0010>Ɓ<U+FF01>Does not apply to Story Mode<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00456",
+    "en": "Select one of four settings\nfor frequency of EX Cores appearing.\nSelecting 0 will make none appear.",
+    "fr": ""
+  },
+  {
+    "id": "S00457",
+    "en": "Set how much the EX Gauge rises\nwhen an EX Core is obtained.\nSelecting 0 will make the gauge\nremain static.",
+    "fr": ""
+  },
+  {
+    "id": "S00458",
+    "en": "EX Point Multiplier (Force)\nSet how much the EX Gauge rises when\nEX Force is absorbed. Selecting 0\nwill make the gauge remain static.",
+    "fr": ""
+  },
+  {
+    "id": "S00459",
+    "en": "Set duration of EX Mode in seconds.\nDoes not include boost via equipment.",
+    "fr": ""
+  },
+  {
+    "id": "S00460",
+    "en": "Select how much additional damage (%)\nis inflicted upon receiving Wall Rush\ndamage.",
+    "fr": ""
+  },
+  {
+    "id": "S00461",
+    "en": "Select a percentage to increase\ninitial bravery by. Selecting +\nincreases, and - decreases bravery.\n<U+0010>Ɓ<U+FF01>Does not affect Story Mode<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00462",
+    "en": "Official",
+    "fr": ""
+  },
+  {
+    "id": "S00463",
+    "en": "Off. (Skill)",
+    "fr": ""
+  },
+  {
+    "id": "S00464",
+    "en": "EX-Centric",
+    "fr": ""
+  },
+  {
+    "id": "S00465",
+    "en": "AST-Centric",
+    "fr": ""
+  },
+  {
+    "id": "S00466",
+    "en": "BRV-Centric",
+    "fr": ""
+  },
+  {
+    "id": "S00467",
+    "en": "Stage Bravery",
+    "fr": ""
+  },
+  {
+    "id": "S00468",
+    "en": "Assist Break Rate",
+    "fr": ""
+  },
+  {
+    "id": "S00469",
+    "en": "EX Break Rate",
+    "fr": ""
+  },
+  {
+    "id": "S00470",
+    "en": "Select either 100 or 0.\nSelecting 0 will disable receiving\nstage bravery upon breaking opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S00471",
+    "en": "Select either 100 or 0.\nSelecting 0 will disable Assist Breaks.",
+    "fr": ""
+  },
+  {
+    "id": "S00472",
+    "en": "Select either 100 or 0.\nSelecting 0 will disable EX Breaks.",
+    "fr": ""
+  },
+  {
+    "id": "S00473",
+    "en": "EX Revenge Duration",
+    "fr": ""
+  },
+  {
+    "id": "S00474",
+    "en": "Assist Gauge Charge (Attack)",
+    "fr": ""
+  },
+  {
+    "id": "S00475",
+    "en": "Assist Gauge Charge (Hit)",
+    "fr": ""
+  },
+  {
+    "id": "S00476",
+    "en": "Assist Lock Duration",
+    "fr": ""
+  },
+  {
+    "id": "S00477",
+    "en": "Assist Gauge Depletion Rate",
+    "fr": ""
+  },
+  {
+    "id": "S00478",
+    "en": "EX Damage from Assist Attack",
+    "fr": ""
+  },
+  {
+    "id": "S00479",
+    "en": "Set a percentage by which the Assist\nGauge increases by when using an attack.",
+    "fr": ""
+  },
+  {
+    "id": "S00480",
+    "en": "Set a percentage by which the Assist\nGauge increases by when an attack\nconnects.",
+    "fr": ""
+  },
+  {
+    "id": "S00481",
+    "en": "Sets how long an Assist Lock lasts\nvia percentage.\nSelecting 0 dissolves an Assist Lock\nimmediately.",
+    "fr": ""
+  },
+  {
+    "id": "S00482",
+    "en": "Set how quickly the Assist Gauge\ndepletes by (%).\nSelecting 0 will disable depletion\nof the gauge.",
+    "fr": ""
+  },
+  {
+    "id": "S00483",
+    "en": "Set how much the EX Gauge depletes by\n(%) when an Assist Attack connects.",
+    "fr": ""
+  },
+  {
+    "id": "S00484",
+    "en": "Set duration of EX Revenge in seconds.\nDoes not include boost via equipment.",
+    "fr": ""
+  },
+  {
+    "id": "S00485",
+    "en": "Standard rule for Group Battles with breakable\naccessories and powerful Summonstones disabled.",
+    "fr": ""
+  },
+  {
+    "id": "S00486",
+    "en": "A technical rule for those who wish to focus\non skilled action battles.",
+    "fr": ""
+  },
+  {
+    "id": "S00487",
+    "en": "A rule making EX Force easier to absorb and EX Mode last longer.",
+    "fr": ""
+  },
+  {
+    "id": "S00488",
+    "en": "A rule focused on the use of support by making the\nAssist Gauge fill more rapidly and deplete slower.",
+    "fr": ""
+  },
+  {
+    "id": "S00489",
+    "en": "A dynamic rule that makes bravery stats change rapidly.",
+    "fr": ""
+  },
+  {
+    "id": "S00490",
+    "en": "Choose original battle rules of your own design.",
+    "fr": ""
+  },
+  {
+    "id": "S00491",
+    "en": "<U+001E>、Calendar",
+    "fr": ""
+  },
+  {
+    "id": "S00492",
+    "en": "<U+001E>␁<U+001E>━Set",
+    "fr": ""
+  },
+  {
+    "id": "S00493",
+    "en": "<U+001E>ⴁEquipment",
+    "fr": ""
+  },
+  {
+    "id": "S00494",
+    "en": "<U+001E>ⰁSummons",
+    "fr": ""
+  },
+  {
+    "id": "S00495",
+    "en": "<U+001E>、Command chart",
+    "fr": ""
+  },
+  {
+    "id": "S00496",
+    "en": "<U+001E>⸁Sort",
+    "fr": ""
+  },
+  {
+    "id": "S00497",
+    "en": "<U+001E>老Enable",
+    "fr": ""
+  },
+  {
+    "id": "S00498",
+    "en": "<U+001E>老Disable",
+    "fr": ""
+  },
+  {
+    "id": "S00499",
+    "en": "<U+001E>ⴁAccessories",
+    "fr": ""
+  }
+]

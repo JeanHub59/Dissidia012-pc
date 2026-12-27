@@ -97,7 +97,18 @@ std::string text_of(Guest *g, gaddr text) {
     for (std::uint32_t i = 0; i < 128u; ++i) {
         const auto unit = static_cast<std::uint16_t>(g_ld16s(g, text + i * 2u));
         if (unit == 0u) break;
-        out += unit >= 0x20u && unit < 0x7Fu ? static_cast<char>(unit) : '?';
+        if (unit >= 0x20u && unit < 0x7Fu) {
+            out += static_cast<char>(unit);
+        } else if (unit >= 0x80u && unit < 0x800u) {
+            out += static_cast<char>(0xC0u | (unit >> 6u));
+            out += static_cast<char>(0x80u | (unit & 0x3Fu));
+        } else if (unit >= 0x800u) {
+            out += static_cast<char>(0xE0u | (unit >> 12u));
+            out += static_cast<char>(0x80u | ((unit >> 6u) & 0x3Fu));
+            out += static_cast<char>(0x80u | (unit & 0x3Fu));
+        } else {
+            out += '?';
+        }
     }
     return out;
 }
@@ -110,10 +121,17 @@ void write_text(Guest *g, gaddr out, const std::string &text, std::uint32_t max_
         const auto c = static_cast<unsigned char>(text[i]);
         std::uint16_t unit = '?';
         std::size_t length = 1;
-        if (c < 0x80u) unit = c >= 0x20u ? c : '?';
-        else if ((c & 0xE0u) == 0xC0u) length = 2;
-        else if ((c & 0xF0u) == 0xE0u) length = 3;
-        else if ((c & 0xF8u) == 0xF0u) length = 4;
+        if (c < 0x80u) {
+            unit = c >= 0x20u ? c : '?';
+        } else if ((c & 0xE0u) == 0xC0u && i + 1 < text.size()) {
+            length = 2;
+            unit = static_cast<std::uint16_t>(((c & 0x1Fu) << 6u) | (static_cast<unsigned char>(text[i + 1]) & 0x3Fu));
+        } else if ((c & 0xF0u) == 0xE0u && i + 2 < text.size()) {
+            length = 3;
+            unit = static_cast<std::uint16_t>(((c & 0x0Fu) << 12u) | ((static_cast<unsigned char>(text[i + 1]) & 0x3Fu) << 6u) | (static_cast<unsigned char>(text[i + 2]) & 0x3Fu));
+        } else if ((c & 0xF8u) == 0xF0u) {
+            length = 4;
+        }
         g_st16(g, out + n * 2u, unit);
         ++n;
         i += length;
@@ -401,7 +419,7 @@ void write_box_text(Guest *g, const Screen &sc, std::int32_t index) {
     std::uint32_t n = 0;
     for (const char c : label) {
         const auto unit = static_cast<unsigned char>(c);
-        g_st16(g, sc.box_text + n++ * 2u, unit >= 0x20u && unit < 0x7Fu ? unit : '?');
+        g_st16(g, sc.box_text + n++ * 2u, unit >= 0x20u ? unit : '?');
     }
     g_st16(g, sc.box_text + n++ * 2u, ' ');
     g_st16(g, sc.box_text + n++ * 2u, 0x00B7u);

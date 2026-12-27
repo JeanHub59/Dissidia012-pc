@@ -167,17 +167,30 @@ def write_table(strings):
     """A stored message table holding `strings` (names, `bytes` as `read_table` gives them, or None)."""
     if len(strings) > 0xFFFF:
         raise TextError("Too many strings for one table")
-    offsets, body = [], bytearray()
+    offsets = [0] * len(strings)
+    body = bytearray()
     start = 2 + len(strings) * 2
+    seen = {}
+    items = []
     for index, string in enumerate(strings):
         if string is None:
-            offsets.append(0)
             continue
         text = encode(string) if isinstance(string, str) else bytes(string)
-        position = start + len(body)
-        if position // 2 > 0xFFFF or len(text) > 0xFFFF:
+        if len(text) > 0xFFFF:
             raise TextError("The strings are too long for one table")
-        offsets.append(position // 2)
+        items.append((len(text), index, text))
+    items.sort(key=lambda x: x[0])
+    for _, index, text in items:
+        key = (index & 15, text)
+        if key in seen:
+            offsets[index] = seen[key]
+            continue
+        position = start + len(body)
+        if position // 2 > 0xFFFF:
+            raise TextError("The strings are too long for one table")
+        off = position // 2
+        offsets[index] = off
+        seen[key] = off
         body += struct.pack("<H", len(text)) + _mask(text, index)
     return struct.pack(f"<H{len(offsets)}H", len(strings), *offsets) + bytes(body)
 

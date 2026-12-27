@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S05600",
+    "en": "[Long] Deploy magic array at\nfoe's feet.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05601",
+    "en": "[Long] Magic array pursues foe\nand ricochets off environment.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05602",
+    "en": "[Close] Start attack with Flare.\nDistance from foe alters combo.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05603",
+    "en": "[Mid] Launch attack with Holy.\nDistance from foe alters combo.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05604",
+    "en": "[Long] Fire off 3 homing spells.\nCan aim with the analog stick.",
+    "fr": ""
+  },
+  {
+    "id": "S05605",
+    "en": "[Close] Launch attack with Holy.\nDistance from foe alters combo.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05606",
+    "en": "[Mid] Launch attack with Flare.\nDistance from foe alters combo.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05607",
+    "en": "[Long] Surround foe w/blasts.\nCan aim with the analog stick.\n<U+0010>Ł<U+FF41>Effects: wall rush, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05608",
+    "en": "Kuja 12",
+    "fr": ""
+  },
+  {
+    "id": "S05609",
+    "en": "Kuja 13",
+    "fr": ""
+  },
+  {
+    "id": "S05610",
+    "en": "Kuja 14",
+    "fr": ""
+  },
+  {
+    "id": "S05611",
+    "en": "Kuja 15",
+    "fr": ""
+  },
+  {
+    "id": "S05612",
+    "en": "Kuja 16",
+    "fr": ""
+  },
+  {
+    "id": "S05613",
+    "en": "Kuja 17",
+    "fr": ""
+  },
+  {
+    "id": "S05614",
+    "en": "Kuja 18",
+    "fr": ""
+  },
+  {
+    "id": "S05615",
+    "en": "Kuja 19",
+    "fr": ""
+  },
+  {
+    "id": "S05616",
+    "en": "Kuja 20",
+    "fr": ""
+  },
+  {
+    "id": "S05617",
+    "en": "[Close] Set off 2 large blasts.\nCan aim with the analog stick.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05618",
+    "en": "[Mid] Toss spell causing massive\nexplosion of energy.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05619",
+    "en": "[Long] Rain down countless\nmagic projectiles. Can aim\nwith the analog stick.",
+    "fr": ""
+  },
+  {
+    "id": "S05620",
+    "en": "[Long] Rain down magic on foe.\nHold button for continued fire.\nCan aim with the analog stick.",
+    "fr": ""
+  },
+  {
+    "id": "S05621",
+    "en": "Kuja 57",
+    "fr": ""
+  },
+  {
+    "id": "S05622",
+    "en": "Kuja 58",
+    "fr": ""
+  },
+  {
+    "id": "S05623",
+    "en": "Kuja 59",
+    "fr": ""
+  },
+  {
+    "id": "S05624",
+    "en": "Kuja 60",
+    "fr": ""
+  },
+  {
+    "id": "S05625",
+    "en": "Kuja 61",
+    "fr": ""
+  },
+  {
+    "id": "S05626",
+    "en": "Kuja 62",
+    "fr": ""
+  },
+  {
+    "id": "S05627",
+    "en": "Kuja 63",
+    "fr": ""
+  },
+  {
+    "id": "S05628",
+    "en": "Kuja 64",
+    "fr": ""
+  },
+  {
+    "id": "S05629",
+    "en": "Kuja 65",
+    "fr": ""
+  },
+  {
+    "id": "S05630",
+    "en": "Kuja 66",
+    "fr": ""
+  },
+  {
+    "id": "S05631",
+    "en": "[Mid] Launch attack with Holy.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05632",
+    "en": "[Close] Launch attack with Holy.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05633",
+    "en": "[Close] Set off 2 large blasts.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05634",
+    "en": "[Long] Rain magic down from\nabove.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05635",
+    "en": "[Close] Hold button to start.\nCombo with timing, analog stick.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05636",
+    "en": "[Block] Stops blows with powerful\nbackhand. Does not deal damage.\n<U+0010>Ł<U+FF41>Additional Effect: block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05637",
+    "en": "[Close] Triple backhand.\nIncludes blocking ability.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05638",
+    "en": "Jecht 06",
+    "fr": ""
+  },
+  {
+    "id": "S05639",
+    "en": "Jecht 07",
+    "fr": ""
+  },
+  {
+    "id": "S05640",
+    "en": "Jecht 08",
+    "fr": ""
+  },
+  {
+    "id": "S05641",
+    "en": "Jecht 09",
+    "fr": ""
+  },
+  {
+    "id": "S05642",
+    "en": "Jecht 10",
+    "fr": ""
+  },
+  {
+    "id": "S05643",
+    "en": "Jecht 11",
+    "fr": ""
+  },
+  {
+    "id": "S05644",
+    "en": "Jecht 12",
+    "fr": ""
+  },
+  {
+    "id": "S05645",
+    "en": "Jecht 13",
+    "fr": ""
+  },
+  {
+    "id": "S05646",
+    "en": "Jecht 14",
+    "fr": ""
+  },
+  {
+    "id": "S05647",
+    "en": "Jecht 15",
+    "fr": ""
+  },
+  {
+    "id": "S05648",
+    "en": "Jecht 16",
+    "fr": ""
+  },
+  {
+    "id": "S05649",
+    "en": "Jecht 17",
+    "fr": ""
+  },
+  {
+    "id": "S05650",
+    "en": "Jecht 18",
+    "fr": ""
+  },
+  {
+    "id": "S05651",
+    "en": "Jecht 19",
+    "fr": ""
+  },
+  {
+    "id": "S05652",
+    "en": "Jecht 20",
+    "fr": ""
+  },
+  {
+    "id": "S05653",
+    "en": "[Close] Grab foe and detonate.\nBoost power by holding button.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05654",
+    "en": "[Close] Masterful swordplay.\nBoost power by holding button.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05655",
+    "en": "[Close] Hurl meteors from sky.\nBoost power by holding button.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05656",
+    "en": "[Close] Fires lasers from eyes.\nShort range, but fast.",
+    "fr": ""
+  },
+  {
+    "id": "S05657",
+    "en": "Jecht 56",
+    "fr": ""
+  },
+  {
+    "id": "S05658",
+    "en": "Jecht 57",
+    "fr": ""
+  },
+  {
+    "id": "S05659",
+    "en": "Jecht 58",
+    "fr": ""
+  },
+  {
+    "id": "S05660",
+    "en": "Jecht 59",
+    "fr": ""
+  },
+  {
+    "id": "S05661",
+    "en": "Jecht 60",
+    "fr": ""
+  },
+  {
+    "id": "S05662",
+    "en": "Jecht 61",
+    "fr": ""
+  },
+  {
+    "id": "S05663",
+    "en": "Jecht 62",
+    "fr": ""
+  },
+  {
+    "id": "S05664",
+    "en": "Jecht 63",
+    "fr": ""
+  },
+  {
+    "id": "S05665",
+    "en": "Jecht 64",
+    "fr": ""
+  },
+  {
+    "id": "S05666",
+    "en": "Jecht 65",
+    "fr": ""
+  },
+  {
+    "id": "S05667",
+    "en": "Jecht 66",
+    "fr": ""
+  },
+  {
+    "id": "S05668",
+    "en": "[Close] Hold button to start.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05669",
+    "en": "[Close] Masterful swordplay.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05670",
+    "en": "[Close] Grab foe and detonate.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05671",
+    "en": "[Mid] Swift slicing with linked\nweapons. Can close in on foe.\nCancel attack with EX Charge.",
+    "fr": ""
+  },
+  {
+    "id": "S05672",
+    "en": "[Mid] Charging attack.\nCharge follows opponent.\nCancel attack with EX Charge.",
+    "fr": ""
+  },
+  {
+    "id": "S05673",
+    "en": "[Mid] Quick slash w/shortsword.\nSlash with each button press.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05674",
+    "en": "[Long] Generate tornado.\nSlow speed, long duration.\n<U+0010>Ł<U+FF41>Effects: chase, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05675",
+    "en": "[Mid] Charge up to 3 times\nby pressing button.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05676",
+    "en": "[Mid] Spin; create vacuum wave.\nCancel attack with EX Charge.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05677",
+    "en": "[Mid] Quick slash w/shortsword.\nCut long distance in one bound.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05678",
+    "en": "[Rise][Dive] Pierce opponent.\nDirection depends on position.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05679",
+    "en": "Gabranth 09",
+    "fr": ""
+  },
+  {
+    "id": "S05680",
+    "en": "Gabranth 10",
+    "fr": ""
+  },
+  {
+    "id": "S05681",
+    "en": "[Mid] Create 3 vacuum waves.\nCan aim with the analog stick.\n<U+0010>Ł<U+FF41>Efx: magic block, chase, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05682",
+    "en": "[Long] Send column of flame\nalong ground. Homes in on foe.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05683",
+    "en": "Gabranth 14",
+    "fr": ""
+  },
+  {
+    "id": "S05684",
+    "en": "Gabranth 15",
+    "fr": ""
+  },
+  {
+    "id": "S05685",
+    "en": "Gabranth 16",
+    "fr": ""
+  },
+  {
+    "id": "S05686",
+    "en": "Gabranth 17",
+    "fr": ""
+  },
+  {
+    "id": "S05687",
+    "en": "Gabranth 18",
+    "fr": ""
+  },
+  {
+    "id": "S05688",
+    "en": "Gabranth 19",
+    "fr": ""
+  },
+  {
+    "id": "S05689",
+    "en": "Gabranth 20",
+    "fr": ""
+  },
+  {
+    "id": "S05690",
+    "en": "Charge EX Gauge by holding\nbutton.",
+    "fr": ""
+  },
+  {
+    "id": "S05691",
+    "en": "[Mid] Thrust sword; set off\nlarge explosion at sword tip.\n<U+0010>Ł<U+FF41>Effects: magic block, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05692",
+    "en": "[Long] 4 sword shockwaves\nfly toward foe at high speed.\n<U+0010>Ł<U+FF41>Effects: magic block, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05693",
+    "en": "Charge EX Gauge by holding\nbutton. Cancelled when you\ntouch the ground.",
+    "fr": ""
+  },
+  {
+    "id": "S05694",
+    "en": "[Mid] Emit shockwave.\nCan aim with the analog stick.\n<U+0010>Ł<U+FF41>Effects: wall rush, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05695",
+    "en": "Gabranth 56",
+    "fr": ""
+  },
+  {
+    "id": "S05696",
+    "en": "Gabranth 57",
+    "fr": ""
+  },
+  {
+    "id": "S05697",
+    "en": "Gabranth 58",
+    "fr": ""
+  },
+  {
+    "id": "S05698",
+    "en": "Gabranth 59",
+    "fr": ""
+  },
+  {
+    "id": "S05699",
+    "en": "Gabranth 60",
+    "fr": ""
+  }
+]

@@ -1,0 +1,587 @@
+[
+  {
+    "id": "K03000",
+    "en": "Dispel",
+    "fr": ""
+  },
+  {
+    "id": "K03001",
+    "en": "Temper",
+    "fr": ""
+  },
+  {
+    "id": "K03002",
+    "en": "Bubble",
+    "fr": ""
+  },
+  {
+    "id": "K03003",
+    "en": "Demon Wall",
+    "fr": ""
+  },
+  {
+    "id": "K03004",
+    "en": "Demon Wall AUTO",
+    "fr": ""
+  },
+  {
+    "id": "K03005",
+    "en": "Phoenix",
+    "fr": ""
+  },
+  {
+    "id": "K03006",
+    "en": "Phoenix AUTO",
+    "fr": ""
+  },
+  {
+    "id": "K03007",
+    "en": "Alexander",
+    "fr": ""
+  },
+  {
+    "id": "K03008",
+    "en": "Alexander AUTO",
+    "fr": ""
+  },
+  {
+    "id": "K03009",
+    "en": "Bahamut",
+    "fr": ""
+  },
+  {
+    "id": "K03010",
+    "en": "Bahamut AUTO",
+    "fr": ""
+  },
+  {
+    "id": "K03011",
+    "en": "Shiva",
+    "fr": ""
+  },
+  {
+    "id": "K03012",
+    "en": "Shiva AUTO",
+    "fr": ""
+  },
+  {
+    "id": "K03013",
+    "en": "Magus Sisters",
+    "fr": ""
+  },
+  {
+    "id": "K03014",
+    "en": "Magus Sisters AUTO",
+    "fr": ""
+  },
+  {
+    "id": "K03015",
+    "en": "Ramuh",
+    "fr": ""
+  },
+  {
+    "id": "K03016",
+    "en": "Ramuh AUTO",
+    "fr": ""
+  },
+  {
+    "id": "K03017",
+    "en": "Leviathan",
+    "fr": ""
+  },
+  {
+    "id": "K03018",
+    "en": "Leviathan AUTO",
+    "fr": ""
+  },
+  {
+    "id": "K03019",
+    "en": "Magic Pot",
+    "fr": ""
+  },
+  {
+    "id": "K03020",
+    "en": "Magic Pot AUTO",
+    "fr": ""
+  },
+  {
+    "id": "K03021",
+    "en": "Carbuncle",
+    "fr": ""
+  },
+  {
+    "id": "K03022",
+    "en": "Carbuncle AUTO",
+    "fr": ""
+  },
+  {
+    "id": "K03023",
+    "en": "Odin",
+    "fr": ""
+  },
+  {
+    "id": "K03024",
+    "en": "Odin AUTO",
+    "fr": ""
+  },
+  {
+    "id": "K03025",
+    "en": "Ifrit",
+    "fr": ""
+  },
+  {
+    "id": "K03026",
+    "en": "Ifrit AUTO",
+    "fr": ""
+  },
+  {
+    "id": "K03027",
+    "en": "Lich",
+    "fr": ""
+  },
+  {
+    "id": "K03028",
+    "en": "Marilith",
+    "fr": ""
+  },
+  {
+    "id": "K03029",
+    "en": "Kraken",
+    "fr": ""
+  },
+  {
+    "id": "K03030",
+    "en": "Tiamat",
+    "fr": ""
+  },
+  {
+    "id": "K03031",
+    "en": "Scarmiglione",
+    "fr": ""
+  },
+  {
+    "id": "K03032",
+    "en": "Cagnazzo",
+    "fr": ""
+  },
+  {
+    "id": "K03033",
+    "en": "Barbariccia",
+    "fr": ""
+  },
+  {
+    "id": "K03034",
+    "en": "Rubicante",
+    "fr": ""
+  },
+  {
+    "id": "K03035",
+    "en": "Titan",
+    "fr": ""
+  },
+  {
+    "id": "K03036",
+    "en": "Atomos",
+    "fr": ""
+  },
+  {
+    "id": "K03037",
+    "en": "Iron Giant",
+    "fr": ""
+  },
+  {
+    "id": "K03038",
+    "en": "Asura",
+    "fr": ""
+  },
+  {
+    "id": "K03039",
+    "en": "Chocobo",
+    "fr": ""
+  },
+  {
+    "id": "K03040",
+    "en": "Moogle",
+    "fr": ""
+  },
+  {
+    "id": "K03041",
+    "en": "Bomb",
+    "fr": ""
+  },
+  {
+    "id": "K03042",
+    "en": "Typhon",
+    "fr": ""
+  },
+  {
+    "id": "K03043",
+    "en": "Ultros",
+    "fr": ""
+  },
+  {
+    "id": "K03044",
+    "en": "Tonberry",
+    "fr": ""
+  },
+  {
+    "id": "K03045",
+    "en": "Deathgaze",
+    "fr": ""
+  },
+  {
+    "id": "K03046",
+    "en": "Cactuar",
+    "fr": ""
+  },
+  {
+    "id": "K03047",
+    "en": "Malboro",
+    "fr": ""
+  },
+  {
+    "id": "K03048",
+    "en": "Behemoth",
+    "fr": ""
+  },
+  {
+    "id": "K03049",
+    "en": "PuPu",
+    "fr": ""
+  },
+  {
+    "id": "K03050",
+    "en": "Mandragora",
+    "fr": ""
+  },
+  {
+    "id": "K03051",
+    "en": "Omega",
+    "fr": ""
+  },
+  {
+    "id": "K03052",
+    "en": "Land Worm",
+    "fr": ""
+  },
+  {
+    "id": "K03053",
+    "en": "Calcabrina",
+    "fr": ""
+  },
+  {
+    "id": "K03054",
+    "en": "Giant of Babil",
+    "fr": ""
+  },
+  {
+    "id": "K03055",
+    "en": "Syldra",
+    "fr": ""
+  },
+  {
+    "id": "K03056",
+    "en": "Ultima, the High Seraph",
+    "fr": ""
+  },
+  {
+    "id": "K03057",
+    "en": "Zalera, the Death Seraph",
+    "fr": ""
+  },
+  {
+    "id": "K03058",
+    "en": "Brynhildr",
+    "fr": ""
+  },
+  {
+    "id": "K03059",
+    "en": "Hecatoncheir",
+    "fr": ""
+  },
+  {
+    "id": "K03060",
+    "en": "Shinryu",
+    "fr": ""
+  },
+  {
+    "id": "K03061",
+    "en": "Straight Chain",
+    "fr": ""
+  },
+  {
+    "id": "K03062",
+    "en": "Cross Chain",
+    "fr": ""
+  },
+  {
+    "id": "K03063",
+    "en": "Round Chain",
+    "fr": ""
+  },
+  {
+    "id": "K03064",
+    "en": "Jump Chain",
+    "fr": ""
+  },
+  {
+    "id": "K03065",
+    "en": "Multichain",
+    "fr": ""
+  },
+  {
+    "id": "K03066",
+    "en": "BRV Charge",
+    "fr": ""
+  },
+  {
+    "id": "K03067",
+    "en": "BRV Charge (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "K03068",
+    "en": "EX Charge 50 (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "K03069",
+    "en": "EX Charge",
+    "fr": ""
+  },
+  {
+    "id": "K03070",
+    "en": "Assist Charge",
+    "fr": ""
+  },
+  {
+    "id": "K03071",
+    "en": "Team 1 (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "K03072",
+    "en": "Team 2 (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "K03073",
+    "en": "Maser Eye",
+    "fr": ""
+  },
+  {
+    "id": "K03074",
+    "en": "HP -2 (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "K03075",
+    "en": "Regen (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "K03076",
+    "en": "Curaga",
+    "fr": ""
+  },
+  {
+    "id": "K03077",
+    "en": "Drain (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "K03078",
+    "en": "KP Switch",
+    "fr": ""
+  },
+  {
+    "id": "K03079",
+    "en": "Double KP (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "K03080",
+    "en": "Raise",
+    "fr": ""
+  },
+  {
+    "id": "K03081",
+    "en": "Teleport (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "K03082",
+    "en": "Accessory Boost (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "K03083",
+    "en": "Blind",
+    "fr": ""
+  },
+  {
+    "id": "K03084",
+    "en": "Soundwave",
+    "fr": ""
+  },
+  {
+    "id": "K03085",
+    "en": "KP Bonus",
+    "fr": ""
+  },
+  {
+    "id": "K03086",
+    "en": "KP Gambler",
+    "fr": ""
+  },
+  {
+    "id": "K03087",
+    "en": "BRV Zero",
+    "fr": ""
+  },
+  {
+    "id": "K03088",
+    "en": "Banish/Death",
+    "fr": ""
+  },
+  {
+    "id": "K03089",
+    "en": "Engage opponents in four\ndirections in a chain.",
+    "fr": ""
+  },
+  {
+    "id": "K03090",
+    "en": "Engage opponents in\nfour directions, diagonally\nin a chain.",
+    "fr": ""
+  },
+  {
+    "id": "K03091",
+    "en": "Engage opponents in adjacent\ntiles in a chain.",
+    "fr": ""
+  },
+  {
+    "id": "K03092",
+    "en": "Engage opponents in eight\ndirections in a chain.",
+    "fr": ""
+  },
+  {
+    "id": "K03093",
+    "en": "Engage opponents in all\ndirections in a chain.",
+    "fr": ""
+  },
+  {
+    "id": "K03094",
+    "en": "Start next battle with x 5\nBRV. Effect active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "K03095",
+    "en": "Initial bravery is\nincreased.",
+    "fr": ""
+  },
+  {
+    "id": "K03096",
+    "en": "EX Force is increased.",
+    "fr": ""
+  },
+  {
+    "id": "K03097",
+    "en": "EX Gauge filled.\nEffect active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "K03098",
+    "en": "Assist Gauge filled.\nEffect active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "K03099",
+    "en": "Decrease opponent's bravery.",
+    "fr": ""
+  },
+  {
+    "id": "K03100",
+    "en": "Opponent's HP halved.\nEffect active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "K03101",
+    "en": "Decrease opponent's HP.",
+    "fr": ""
+  },
+  {
+    "id": "K03102",
+    "en": "HP gradually replenishes.",
+    "fr": ""
+  },
+  {
+    "id": "K03103",
+    "en": "Fully recover entire party's\nHP.",
+    "fr": ""
+  },
+  {
+    "id": "K03104",
+    "en": "Drain opponent's HP.",
+    "fr": ""
+  },
+  {
+    "id": "K03105",
+    "en": "Change floor's KP Chance\ncondition to \"Win battle\".",
+    "fr": ""
+  },
+  {
+    "id": "K03106",
+    "en": "Teleport to selected tile.",
+    "fr": ""
+  },
+  {
+    "id": "K03107",
+    "en": "Double current KP in\ngateway.",
+    "fr": ""
+  },
+  {
+    "id": "K03108",
+    "en": "Jump over one enemy\nto a selected tile.",
+    "fr": ""
+  },
+  {
+    "id": "K03109",
+    "en": "Accessory effects are doubled.",
+    "fr": ""
+  },
+  {
+    "id": "K03110",
+    "en": "Fully recover one character's\nHP.",
+    "fr": ""
+  },
+  {
+    "id": "K03111",
+    "en": "Revive one KO'd character.",
+    "fr": ""
+  },
+  {
+    "id": "K03112",
+    "en": "Opponent's BRV set to 0.\nEffect active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "K03113",
+    "en": "Greatly limit opponent's\nactions. Active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "K03114",
+    "en": "Reduce opponent's level by\n50%. Active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "K03115",
+    "en": "Receive triple KP in the next\nbattle! But if you fail...",
+    "fr": ""
+  },
+  {
+    "id": "K03116",
+    "en": "Defeat enemy of lower\nlevel. Active in chains.",
+    "fr": ""
+  }
+]

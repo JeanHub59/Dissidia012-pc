@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S00100",
+    "en": "False Hero",
+    "fr": ""
+  },
+  {
+    "id": "S00101",
+    "en": "Imitation Liegeman",
+    "fr": ""
+  },
+  {
+    "id": "S00102",
+    "en": "Counterfeit Youth",
+    "fr": ""
+  },
+  {
+    "id": "S00103",
+    "en": "Delusory Knight",
+    "fr": ""
+  },
+  {
+    "id": "S00104",
+    "en": "Fallacious Wanderer",
+    "fr": ""
+  },
+  {
+    "id": "S00105",
+    "en": "Phantasmal Girl",
+    "fr": ""
+  },
+  {
+    "id": "S00106",
+    "en": "Imaginary Soldier",
+    "fr": ""
+  },
+  {
+    "id": "S00107",
+    "en": "Transient Lion",
+    "fr": ""
+  },
+  {
+    "id": "S00108",
+    "en": "Capricious Thief",
+    "fr": ""
+  },
+  {
+    "id": "S00109",
+    "en": "Ephemeral Vision",
+    "fr": ""
+  },
+  {
+    "id": "S00110",
+    "en": "Lady of Antiquity",
+    "fr": ""
+  },
+  {
+    "id": "S00111",
+    "en": "False Stalwart",
+    "fr": ""
+  },
+  {
+    "id": "S00112",
+    "en": "Imitation Despot",
+    "fr": ""
+  },
+  {
+    "id": "S00113",
+    "en": "Counterfeit Wraith",
+    "fr": ""
+  },
+  {
+    "id": "S00114",
+    "en": "Delusory Warlock",
+    "fr": ""
+  },
+  {
+    "id": "S00115",
+    "en": "Fallacious Tree",
+    "fr": ""
+  },
+  {
+    "id": "S00116",
+    "en": "Phantasmal Harlequin",
+    "fr": ""
+  },
+  {
+    "id": "S00117",
+    "en": "Imaginary Champion",
+    "fr": ""
+  },
+  {
+    "id": "S00118",
+    "en": "Transient Witch",
+    "fr": ""
+  },
+  {
+    "id": "S00119",
+    "en": "Capricious Reaper",
+    "fr": ""
+  },
+  {
+    "id": "S00120",
+    "en": "Ephemeral Phantom",
+    "fr": ""
+  },
+  {
+    "id": "S00121",
+    "en": "Warrior of Antiquity",
+    "fr": ""
+  },
+  {
+    "id": "S00122",
+    "en": "Kain",
+    "fr": ""
+  },
+  {
+    "id": "S00123",
+    "en": "Tifa",
+    "fr": ""
+  },
+  {
+    "id": "S00124",
+    "en": "Laguna",
+    "fr": ""
+  },
+  {
+    "id": "S00125",
+    "en": "Yuna",
+    "fr": ""
+  },
+  {
+    "id": "S00126",
+    "en": "Vaan",
+    "fr": ""
+  },
+  {
+    "id": "S00127",
+    "en": "Lightning",
+    "fr": ""
+  },
+  {
+    "id": "S00128",
+    "en": "Prishe",
+    "fr": ""
+  },
+  {
+    "id": "S00129",
+    "en": "Gilgamesh",
+    "fr": ""
+  },
+  {
+    "id": "S00130",
+    "en": "Cosmos",
+    "fr": ""
+  },
+  {
+    "id": "S00131",
+    "en": "Delusory Dragoon",
+    "fr": ""
+  },
+  {
+    "id": "S00132",
+    "en": "Imaginary Brawler",
+    "fr": ""
+  },
+  {
+    "id": "S00133",
+    "en": "Transient Gunner",
+    "fr": ""
+  },
+  {
+    "id": "S00134",
+    "en": "Ephemeral Summoner",
+    "fr": ""
+  },
+  {
+    "id": "S00135",
+    "en": "Idle Sky Pirate",
+    "fr": ""
+  },
+  {
+    "id": "S00136",
+    "en": "Fleeting Flash",
+    "fr": ""
+  },
+  {
+    "id": "S00137",
+    "en": "Horror of Antiquity",
+    "fr": ""
+  },
+  {
+    "id": "S00138",
+    "en": "Fallacious Giant",
+    "fr": ""
+  },
+  {
+    "id": "S00139",
+    "en": "Feral Chaos",
+    "fr": ""
+  },
+  {
+    "id": "S00140",
+    "en": "Gateways",
+    "fr": ""
+  },
+  {
+    "id": "S00141",
+    "en": "◆About Saving",
+    "fr": ""
+  },
+  {
+    "id": "S00142",
+    "en": "◆Progressing Through a Gateway",
+    "fr": ""
+  },
+  {
+    "id": "S00143",
+    "en": "◆Chains",
+    "fr": ""
+  },
+  {
+    "id": "S00144",
+    "en": "◆Let's Use Some Skills!",
+    "fr": ""
+  },
+  {
+    "id": "S00145",
+    "en": "◆Save Those KP!",
+    "fr": ""
+  },
+  {
+    "id": "S00146",
+    "en": "◆When in a Party",
+    "fr": ""
+  },
+  {
+    "id": "S00147",
+    "en": "◆Types of Party Battles",
+    "fr": ""
+  },
+  {
+    "id": "S00148",
+    "en": "◆Use Those Emblems!",
+    "fr": ""
+  },
+  {
+    "id": "S00149",
+    "en": "◆Can't Change Sets or Levels?",
+    "fr": ""
+  },
+  {
+    "id": "S00150",
+    "en": "◇Battle Symbols",
+    "fr": ""
+  },
+  {
+    "id": "S00151",
+    "en": "◇Skills",
+    "fr": ""
+  },
+  {
+    "id": "S00152",
+    "en": "Open the pause menu if you want to save your progress\nin Story Mode, kupo!\n\nSelecting <U+0010>膁<U+FF01>Quicksave<U+001B> from the pause menu <U+0010>脁<U+FF81>saves your\nprogress in a gateway<U+001B> and then returns you to\nthe title menu, kupo!\n\n<U+0010>膁<U+FF01>Exiting a gateway<U+001B> takes you outside, but if there's no\nworld to exit to, you're taken to the Card Menu, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00153",
+    "en": "Don't worry if you forgot to save, kupo.\nWe moogles save your progress every once\nin a while, just in case, kupo! And here's\na list of when we do save for you, kupo!\n<U+0010>脁<U+FF81>\n　・Exiting or unlocking a gateway\n　・When you enter a new floor in a gateway\n<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00154",
+    "en": "If you came from a red gateway, then you probably want\nto unlock gateways obstructing your path, right, kupo?\n\nIf you came from a blue gateway, then you probably\nwant to get tons of treasure and KP, right, kupo?\n\nEither way, you'll need to <U+0010>脁<U+FF81>touch the red-edged piece<U+001B>\nto exit a gateway, kupo! You can move around using\neither the directional buttons or the analog stick, kupo.",
+    "fr": ""
+  },
+  {
+    "id": "S00155",
+    "en": "Any <U+0010>脁<U+FF81>damage you receive<U+001B> while in a gateway <U+0010>脁<U+FF81>is not\nhealed<U+001B>, kupo... But your <U+0010>脁<U+FF81>EX Gauge charge carries over<U+001B>,\nso you'll need to be strategic, kupo.\n\nOh, if you pick up a <U+0010>膁<U+FF01>potion<U+001B> in a gateway, <U+0010>脁<U+FF81>it'll completely\nrestore the character's HP and EX Gauge to full<U+001B>, kupo!\n\nUse one when you're in a tough spot, kupo. Drinking\nit or pouring it on yourself is up to you, kupo.",
+    "fr": ""
+  },
+  {
+    "id": "S00156",
+    "en": "Gateways are filled with enemies, so you'll be up\nagainst a wall, kupo...\n\nBut don't worry, kupo! Selecting <U+0010>膁<U+FF01>Exit Gateway<U+001B> from the\nStart Menu <U+0010>脁<U+FF81>saves your current level and rewards<U+001B>, kupo.\n\nYou'll have to <U+0010>脁<U+FF81>make your way through the gateway\nagain<U+001B>, but you should be able to get through once\nyou're fully prepared, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00157",
+    "en": "One more thing, it's always a relief to see a\ntrustworthy ally in a gateway full of enemies, kupo!\n\nWhen there's another character in a gateway, they'll\n<U+0010>脁<U+FF81>provide assistance<U+001B>, kupo!\n\nThough, <U+0010>脁<U+FF81>they may leave<U+001B> depending on your progress,\nkupo. So you should use them as much as you can\nwhile they're there, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00158",
+    "en": "Defeating an enemy makes its allies on nearby tiles\ncome after you... This process of continuous battles\nis called a <U+0010>膁<U+FF01>Chain<U+001B>, kupo!\n\nChains are <U+0010>脁<U+FF81>great for earning tons of KP<U+001B>, kupo! <U+0010>脁<U+FF81>Skills\nremain active in chains, so go get those creepies, kupo!\n\nOh, but be careful because <U+0010>脁<U+FF81>battle pieces triggering\nevents or boss battles cannot be chained<U+001B>, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00159",
+    "en": "It's only natural to want to run away or wish that\nan enemy would leave you alone if you're low on HP\nor the enemy is too strong, right, kupo? In that\ncase, <U+0010>脁<U+FF81>pressing <U+001E>脁 before a chained battle begins\nwill cancel a chain<U+001B>, kupo.\n\nIf you opt to flee after a battle begins, <U+0010>脁<U+FF81>the\nKP you've gotten up to that point will be lost<U+001B>, kupo...\nChoosing your battles is also a smart strategy, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00160",
+    "en": "On the other hand, if you want to chain battles,\n<U+0010>脁<U+FF81>weaker foes are engaged first, while stronger foes\nare saved for later<U+001B>, kupo.\n\nUsing a chain skill causes <U+0010>脁<U+FF81>battles with enemies within\nthe skill's effect area to occur first, and then lead to\nbattles against enemies adjacent to you<U+001B>, kupo.\n\nTry giving the chain skills a try, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00161",
+    "en": "First up: <U+0010>脁<U+FF81>Use skills you gain<U+001B>, kupo!\n\nThe reason? You can <U+0010>脁<U+FF81>only hold up to 5<U+001B> skills at a time,\nkupo. Collecting the orbs outside, or opening chests\nwill fill up your slots quickly, kupo!\n\n<U+0010>脁<U+FF81>Gain a 6th skill, and you'll have to chuck one<U+001B>, kupo.\nYou might as well use it than waste it, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00162",
+    "en": "Now, here's a list of some of the skills, kupo!\n<U+0010>脁<U+FF81>\n　<U+0015>∜Chain Skills: Increase chain radius\n　<U+0015>∙Recovery Skills: Recover HP/Revive KO'd character\n　<U+0015>∛Attack Skills: Weakens enemy prior to battle\n　<U+0015>√Charge Skills: Strengthens your character/party\n　<U+0015>∝Other Skills: Skills not related to battle\n<U+001B>\nUse skills to make exploring gateways easier, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00163",
+    "en": "Using <U+0010>膁<U+FF01>attack or charge skills<U+001B> in a gateway <U+0010>脁<U+FF81>affects the\nnext battle you enter in a gateway, kupo. You can use\nmultiple skills at once, so use <U+0010>脁<U+FF81>multiple skills<U+001B>\nto take down a difficult enemy, kupo.\n\nBut using skills on just strong opponents is a waste,\nkupo! <U+0010>脁<U+FF81>Effects remain active in chained battles<U+001B>, kupo.\nObviously, <U+0010>脁<U+FF81>fleeing a battle will deactivate the skill<U+001B>,\nkupo.",
+    "fr": ""
+  },
+  {
+    "id": "S00164",
+    "en": "I mentioned that you <U+0010>脁<U+FF81>can use multiple skills together<U+001B>\nearlier, but using a <U+0010>膁<U+FF01>chain skill<U+001B> <U+0010>脁<U+FF81>triggers a battle\nimmediately<U+001B>, so you need to use chain skills last, kupo!\n\nI've made a list of the various skills at your disposal, so\ntake a look, kupo. You can also view details of a skill in\nyour possession by pressing <U+001E>、, so you can use a\nnew skill with peace of mind, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00165",
+    "en": "You know what you need to buy items at the Moogle\nShops, kupo? <U+0010>膁<U+FF01>KP<U+001B> of course, kupo!\n\nYou gain KP by defeating opponents in gateways, kupo.\nIf you <U+0010>膁<U+FF01>chain<U+001B> battles, <U+0010>脁<U+FF81>you'll gain even more KP based on\nhow many enemies you beat<U+001B>, kupo.\n\nMake sure to use <U+0010>膁<U+FF01>chain skills<U+001B> when you want to\nrack up lots of KP, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00166",
+    "en": "There are times when you won't receive KP after\nwinning a battle, kupo... Look at the <U+0010>脁<U+FF81>upper left corner\nof the screen<U+001B> if you're wondering why, kupo. The <U+0010>膁<U+FF01>KP\nChance<U+001B> conditions will be displayed there, kupo!\n\nLike the name indicates, KP Chance refers to <U+0010>脁<U+FF81>conditions\nto gain KP<U+001B>, kupo. You'll get <U+0010>膁<U+FF01>1 KP<U+001B> when you win a\nbattle while meeting the conditions, kupooo.",
+    "fr": ""
+  },
+  {
+    "id": "S00167",
+    "en": "You'll gain even more KP from KP Chances if you\nchain battles together, kupo! So, if you chain\nbattles, KP is multiplied, like below, kupo!\n\n　<U+0010>膁<U+FF01>(KP Chances Met) x (Enemies Defeated) = KP Gained<U+001B>\n\nBut since it's basic multiplication, <U+0010>脁<U+FF81>you'll receive 0 KP<U+001B>\nif you don't meet the KP Chance requirements, kupo.",
+    "fr": ""
+  },
+  {
+    "id": "S00168",
+    "en": "I almost forgot the most important bit of information,\nkupo! You can't take the KP you've gained if you\nselect <U+0010>膁<U+FF01>Exit Gateway<U+001B> from the Start Menu, kupo!\n\nKP gained in a gateway <U+0010>脁<U+FF81>is only obtained in full once\nyou unlock a gateway<U+001B>, kupo! To do that, you need\nto engage the <U+0010>膁<U+FF01>Stigma of Chaos<U+001B> battle\npiece to unlock a gateway, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00169",
+    "en": "The <U+0010>脁<U+FF81>character walking in a gateway enters battles first<U+001B>\nwhile in a party, kupo. They're also called the \"head of a\nparty,\" kupo. The party system is useful since members\nnot participating in battle <U+0010>脁<U+FF81>receive a percent of EXP<U+001B>\ngained from battles, kupo!\n\n<U+0010>脁<U+FF81>KO'd characters will obviously not receive EXP<U+001B>, kupo.\n\nOh, I haven't explained what <U+0010>膁<U+FF01>KO<U+001B> is, kupo?",
+    "fr": ""
+  },
+  {
+    "id": "S00170",
+    "en": "Selecting <U+0010>膁<U+FF01>Proceed to next battle<U+001B> after the head\nof the party loses, causes that character being to be KO'd.\n<U+0010>脁<U+FF81>The battle restarts with the next character in\nthe party, while the enemy retains the damage\nthey were dealt<U+001B>, kupo.\n\nKO'd party members can be <U+0010>脁<U+FF81>revived by either\nexiting to the world map, using the \"Raise\" skill,\nor a Phoenix Down<U+001B>, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00171",
+    "en": "I understand your concern about losing an ally\nif they're KO'd, kupo... But, be strong enough to\n<U+0010>脁<U+FF81>leave the rest to your other allies<U+001B>, kupo!\n\nSwapping members allows <U+0010>脁<U+FF81>a skill you used\nto remain active<U+001B>, kupo.\n\nSwapping members and using a charge skill should\nhelp you to <U+0010>膁<U+FF01>defeat the mightiest of foes<U+001B>, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00172",
+    "en": "Engaging an enemy in a party will trigger a <U+0010>膁<U+FF01>Round-Robin<U+001B>\nparty battle, kupo!\n\nRound-Robin is a format where <U+0010>脁<U+FF81>each member battles,\nand the parties try to win more battles<U+001B>, kupo.\nOnce the <U+0010>脁<U+FF81>victor has been decided, the battles will end<U+001B>,\nkupo. If you face an enemy party of five members and\nwin three battles, the remaining two enemies will\ndisappear, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00173",
+    "en": "You can't get EXP from the enemies that disappear, but\n<U+0010>脁<U+FF81>you'll receive their KP Chance bonuses regardless<U+001B>,\nkupo. This is a great chance to earn some KP, kupo!\n\nIf you want to fight against all the enemy members,\npress <U+001E>Ⰱ before entering battle to switch to the\n<U+0010>膁<U+FF01>Tournament<U+001B> format, kupo.\nIn this format, <U+0010>脁<U+FF81>you can progress if one of your\ncharacters wins all the battles<U+001B>, kupo.",
+    "fr": ""
+  },
+  {
+    "id": "S00174",
+    "en": "<U+0010>膁<U+FF01>★Round-Robin<U+001B>\n　Battle: Ends when a party wins the majority of battles\n　EXP: Gained only by battle participants\n<U+0010>膁<U+FF01>★Tournament<U+001B>\n　Battle: Ends when one party is defeated\n　EXP: Gained by all party members\n\nSwitch between the two formats depending on\nwhat gives you an advantage, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00175",
+    "en": "When you engage in battles on an <U+0010>膁<U+FF01>emblem<U+001B>, various\neffects are triggered, kupo.\n\nDetails are shown in the upper left of the screen when\nyou're on an emblem, but you should use <U+0010>膁<U+FF01>Scan Mode<U+001B>,\nkupo! Press <U+001E>␁<U+001E>━ to enter Scan Mode, then select a\ntile to view its details, kupo! If a battle piece is\nstanding on an emblem, press <U+001E>老 to toggle the\ninfo, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00176",
+    "en": "The <U+0010>脁<U+FF81>color of the emblem<U+001B> is a hint to its effects, kupo!\n<U+0010>脁<U+FF81>\n　-Blue Emblems: Effects that aid you\n　-Red Emblems: Effects that aid the opponent<U+001B>\n\nThey say some gateways have <U+0010>脁<U+FF81>purple emblems<U+001B>, kupo.\nAny emblem can cause some trouble, so check the tiles\nbefore engaging in a battle, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00177",
+    "en": "I forgot to mention that emblem effects are\n<U+0010>脁<U+FF81>only triggered while you're stepping\non an emblem<U+001B>, kupo. So you don't need to\nworry if an enemy is standing on an emblem, kupo.\n\nOne more thing, if an emblem affects \"both fighters,\"\nthen your opponent will also have to deal with some\nbonus or hindering effects, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00178",
+    "en": "If you're reading this page, that means you're in\nsome trouble, kupo?\n\nIf you enter a gateway after adjusting your level, you\n<U+0010>脁<U+FF81>won't be able to change sets or your level<U+001B> until\nyou exit to the world map, kupo! You'll have to <U+0010>脁<U+FF81>exit\nthe gateway<U+001B> if you want to change any of your\npreparations, kupo... But don't give up hope, kupo! Take\nyour time to prepare and then take on a gateway, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S00179",
+    "en": "Here's a list of battle pieces I made for you, kupo!\n\n　<U+0010>膁<U+FF01>Battle Piece (Normal)<U+001B>\n　 <U+0015>㈕\n　　　　Characteristic: low levels and weak.\n\n　<U+0010>膁<U+FF01>Battle Piece (Hard)<U+001B>\n　 <U+0015>㌖\n　　　　Characteristic: high levels and strong.",
+    "fr": ""
+  },
+  {
+    "id": "S00180",
+    "en": "　<U+0010>膁<U+FF01>Battle Piece (Strange)<U+001B>\n　 <U+0015>㈘\n　　　　Characteristic: unusual stats.\n\n　<U+0010>膁<U+FF01>Battle Piece (Expert)<U+001B>\n　 <U+0015>䌑\n　　　　Characteristic: all-around hard to beat.",
+    "fr": ""
+  },
+  {
+    "id": "S00181",
+    "en": "　<U+0010>膁<U+FF01>Battle Piece (Ultimate)<U+001B>\n　<U+0015>匓\n　　　　Characteristic: extremely hard to beat.\n\n　<U+0010>膁<U+FF01>Party Piece<U+001B>\n　<U+0015>㍁\n　　　　Characteristic: engages an enemy party.",
+    "fr": ""
+  },
+  {
+    "id": "S00182",
+    "en": "　<U+0010>膁<U+FF01>Chaos Piece<U+001B>\n　　Launches events or battles with <U+0010>脁<U+FF81>characters\n　　sided with Chaos<U+001B>.\n\n　<U+0010>膁<U+FF01>Mirror Piece<U+001B>\n　　Launches battle against <U+0010>脁<U+FF81>a carbon-copy of your\n　　current character. Your current stats and whether\n　　you are in a party or not are mimicked by\n　　the enemy.",
+    "fr": ""
+  },
+  {
+    "id": "S00183",
+    "en": "Next, I've come up with a list of skills, kupo!\n\n<U+0015>∙Recovery Skills\n　　<U+0010>脁<U+FF81>Cure<U+001B>\n　　　Fully recovers HP of one character.\n　　<U+0010>脁<U+FF81>Raise<U+001B>\n　　　Revives one KO'd ally with 20% HP.\n　　<U+0010>脁<U+FF81>Curaga<U+001B>\n　　　Fully recovers all party members' HP.",
+    "fr": ""
+  },
+  {
+    "id": "S00184",
+    "en": "<U+0015>∜Chain Skills\n　Triggers a chain with battle pieces\n　meeting the following conditions:\n　　<U+0010>脁<U+FF81>Straight Chain:<U+001B> Pieces in a crossroads.\n　　<U+0010>脁<U+FF81>X Chain:<U+001B> Slanted crossroads.\n　　<U+0010>脁<U+FF81>Round Chain:<U+001B> Pieces in a one-tile radius.\n　　<U+0010>脁<U+FF81>Jump Chain:<U+001B> Pieces in eight directions.\n　　<U+0010>脁<U+FF81>Multichain:<U+001B> Pieces in any direction.",
+    "fr": ""
+  },
+  {
+    "id": "S00185",
+    "en": "<U+0015>∛Attack Skills (part 1)\n　　<U+0010>脁<U+FF81>BRV Zero<U+001B>\n　　　Resets enemy's base bravery to 0.\n　　<U+0010>脁<U+FF81>Blind<U+001B>\n　　　Limits enemy's actions and weakens them.\n　　<U+0010>脁<U+FF81>Maser Eye<U+001B>\n　　　Deals 50% damage to an enemy.",
+    "fr": ""
+  },
+  {
+    "id": "S00186",
+    "en": "<U+0015>∛Attack Skills (part 2)\n　　<U+0010>脁<U+FF81>Soundwave<U+001B>\n　　　Halves an enemy's level.\n　　<U+0010>脁<U+FF81>Banish/Death<U+001B>\n　　　Defeats weaker opponents immediately.\n\n*Attack skills remain active during chained battles.",
+    "fr": ""
+  },
+  {
+    "id": "S00187",
+    "en": "<U+0015>√Charge Skills<U+001B>\n　　<U+0010>脁<U+FF81>BRV Charge<U+001B>\n　　　Bravery x 5.\n　　<U+0010>脁<U+FF81>EX Charge<U+001B>\n　　　Maxes out EX Gauge.\n　　<U+0010>脁<U+FF81>Assist Charge<U+001B>\n　　　Maxes out Assist Gauge.\n\n　*Charge skills remain active during chained battles.",
+    "fr": ""
+  },
+  {
+    "id": "S00188",
+    "en": "<U+0015>∝Other Skills<U+001B>\n　　<U+0010>脁<U+FF81>Jump<U+001B>\n　　　Jumps over adjacent battle pieces to next area.\n　　<U+0010>脁<U+FF81>KP Bonus<U+001B>\n　　　Doubles KP received in gateway.\n　　<U+0010>脁<U+FF81>KP Gambler<U+001B> <U+0010>膁<U+FF01>*Effective in chains<U+001B>\n　　　Get x3 KP if KP Chance is met, or lose chain KP.\n　　<U+0010>脁<U+FF81>KP Chance Swap<U+001B>\n　　　Changes KP Chance condition to \"Win battle\".",
+    "fr": ""
+  },
+  {
+    "id": "S00189",
+    "en": "Assist Character",
+    "fr": ""
+  },
+  {
+    "id": "S00190",
+    "en": "Contains helpful\nitems.",
+    "fr": ""
+  },
+  {
+    "id": "S00191",
+    "en": "Contains rare and\nprecious items.",
+    "fr": ""
+  },
+  {
+    "id": "S00192",
+    "en": "Restores HP and\nEX Gauge to 100%.",
+    "fr": ""
+  },
+  {
+    "id": "S00193",
+    "en": "Seems the \"Great Will\" wants\na word with you.",
+    "fr": ""
+  },
+  {
+    "id": "S00194",
+    "en": "Revives KO'd allies\nand restores some HP.",
+    "fr": ""
+  },
+  {
+    "id": "S00195",
+    "en": "Doubles current KP.",
+    "fr": ""
+  },
+  {
+    "id": "S00196",
+    "en": "Triples current KP.",
+    "fr": ""
+  },
+  {
+    "id": "S00197",
+    "en": "An unknown summon is\nsealed within.",
+    "fr": ""
+  },
+  {
+    "id": "S00198",
+    "en": "Engaging this piece\nfinishes the level.",
+    "fr": ""
+  },
+  {
+    "id": "S00199",
+    "en": "Engage this piece\nto find its true form.",
+    "fr": ""
+  }
+]

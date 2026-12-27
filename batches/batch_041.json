@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S04000",
+    "en": "Dear <U+001F><U+0003>",
+    "fr": ""
+  },
+  {
+    "id": "S04001",
+    "en": "Enjoy DDFF!",
+    "fr": ""
+  },
+  {
+    "id": "S04002",
+    "en": "Enjoy DDFF More!",
+    "fr": ""
+  },
+  {
+    "id": "S04003",
+    "en": "From the Mognet Head Office",
+    "fr": ""
+  },
+  {
+    "id": "S04004",
+    "en": "Travels - A Sentimental Journey",
+    "fr": ""
+  },
+  {
+    "id": "S04005",
+    "en": "From the Suggestion Box",
+    "fr": ""
+  },
+  {
+    "id": "S04006",
+    "en": "Going for the Blond Wig",
+    "fr": ""
+  },
+  {
+    "id": "S04007",
+    "en": "Travels - To Be Young Again",
+    "fr": ""
+  },
+  {
+    "id": "S04008",
+    "en": "Like I Lost Ya, Ya Know!",
+    "fr": ""
+  },
+  {
+    "id": "S04009",
+    "en": "Souvenir",
+    "fr": ""
+  },
+  {
+    "id": "S04010",
+    "en": "Courtesy Gift",
+    "fr": ""
+  },
+  {
+    "id": "S04011",
+    "en": "Gift for Guests",
+    "fr": ""
+  },
+  {
+    "id": "S04012",
+    "en": "Fan-Appreciation Gift",
+    "fr": ""
+  },
+  {
+    "id": "S04013",
+    "en": "Gift of Apology",
+    "fr": ""
+  },
+  {
+    "id": "S04014",
+    "en": "Tip",
+    "fr": ""
+  },
+  {
+    "id": "S04015",
+    "en": "Package",
+    "fr": ""
+  },
+  {
+    "id": "S04016",
+    "en": "Prize",
+    "fr": ""
+  },
+  {
+    "id": "S04017",
+    "en": "Consolation Prize",
+    "fr": ""
+  },
+  {
+    "id": "S04018",
+    "en": "Lucky Charm",
+    "fr": ""
+  },
+  {
+    "id": "S04019",
+    "en": "Mohnny",
+    "fr": ""
+  },
+  {
+    "id": "S04020",
+    "en": "Mog Saga Fellowship",
+    "fr": ""
+  },
+  {
+    "id": "S04021",
+    "en": "Morou",
+    "fr": ""
+  },
+  {
+    "id": "S04022",
+    "en": "Mogslam",
+    "fr": ""
+  },
+  {
+    "id": "S04023",
+    "en": "Sablé",
+    "fr": ""
+  },
+  {
+    "id": "S04024",
+    "en": "DJ Mog",
+    "fr": ""
+  },
+  {
+    "id": "S04025",
+    "en": "KT Mog",
+    "fr": ""
+  },
+  {
+    "id": "S04026",
+    "en": "Kathy",
+    "fr": ""
+  },
+  {
+    "id": "S04027",
+    "en": "Molgamesh",
+    "fr": ""
+  },
+  {
+    "id": "S04028",
+    "en": "Mogcid",
+    "fr": ""
+  },
+  {
+    "id": "S04029",
+    "en": "Vigote",
+    "fr": ""
+  },
+  {
+    "id": "S04030",
+    "en": "Molena",
+    "fr": ""
+  },
+  {
+    "id": "S04031",
+    "en": "I'm Here to Eat!",
+    "fr": ""
+  },
+  {
+    "id": "S04032",
+    "en": "The Not-So-Great Escape",
+    "fr": ""
+  },
+  {
+    "id": "S04033",
+    "en": "Fluffy Secrets",
+    "fr": ""
+  },
+  {
+    "id": "S04034",
+    "en": "Don't You Want to Be Called Big Bro?",
+    "fr": ""
+  },
+  {
+    "id": "S04035",
+    "en": "What the―!?",
+    "fr": ""
+  },
+  {
+    "id": "S04036",
+    "en": "Out at Sea",
+    "fr": ""
+  },
+  {
+    "id": "S04037",
+    "en": "Costume? What Costume?",
+    "fr": ""
+  },
+  {
+    "id": "S04038",
+    "en": "An Acrobatic Journey",
+    "fr": ""
+  },
+  {
+    "id": "S04039",
+    "en": "Attack of the Disciplinary Committee",
+    "fr": ""
+  },
+  {
+    "id": "S04040",
+    "en": "Hot Teach Allurt",
+    "fr": ""
+  },
+  {
+    "id": "S04041",
+    "en": "Some Things Are Better Forgotten",
+    "fr": ""
+  },
+  {
+    "id": "S04042",
+    "en": "Looking for an Accident",
+    "fr": ""
+  },
+  {
+    "id": "S04043",
+    "en": "Cafe-terror-ia",
+    "fr": ""
+  },
+  {
+    "id": "S04044",
+    "en": "White, Soft, and Chewy",
+    "fr": ""
+  },
+  {
+    "id": "S04045",
+    "en": "Life Is Like a Dream",
+    "fr": ""
+  },
+  {
+    "id": "S04046",
+    "en": "I Have Hope",
+    "fr": ""
+  },
+  {
+    "id": "S04047",
+    "en": "The Upright Truth",
+    "fr": ""
+  },
+  {
+    "id": "S04048",
+    "en": "The White Beast in the Sky",
+    "fr": ""
+  },
+  {
+    "id": "S04049",
+    "en": "Mognet Cares",
+    "fr": ""
+  },
+  {
+    "id": "S04050",
+    "en": "Trailer",
+    "fr": ""
+  },
+  {
+    "id": "S04051",
+    "en": "Synopsis",
+    "fr": ""
+  },
+  {
+    "id": "S04052",
+    "en": "Highlights",
+    "fr": ""
+  },
+  {
+    "id": "S04053",
+    "en": "Chill Out with Mognet!",
+    "fr": ""
+  },
+  {
+    "id": "S04054",
+    "en": "The Noise Teller",
+    "fr": ""
+  },
+  {
+    "id": "S04055",
+    "en": "Lost and Found",
+    "fr": ""
+  },
+  {
+    "id": "S04056",
+    "en": "Switching Topics",
+    "fr": ""
+  },
+  {
+    "id": "S04057",
+    "en": "Mog's Horror",
+    "fr": ""
+  },
+  {
+    "id": "S04058",
+    "en": "A Storyteller's Challenge",
+    "fr": ""
+  },
+  {
+    "id": "S04059",
+    "en": "Shattered",
+    "fr": ""
+  },
+  {
+    "id": "S04060",
+    "en": "Gardening Horrors",
+    "fr": ""
+  },
+  {
+    "id": "S04061",
+    "en": "Anecdotal Moogle",
+    "fr": ""
+  },
+  {
+    "id": "S04062",
+    "en": "Moogle 1987",
+    "fr": ""
+  },
+  {
+    "id": "S04063",
+    "en": "Mog Shocker",
+    "fr": ""
+  },
+  {
+    "id": "S04064",
+    "en": "No Such Thing as a Ghost",
+    "fr": ""
+  },
+  {
+    "id": "S04065",
+    "en": "Sheer Fear",
+    "fr": ""
+  },
+  {
+    "id": "S04066",
+    "en": "Slightly Nervous",
+    "fr": ""
+  },
+  {
+    "id": "S04067",
+    "en": "Frantic Doubts",
+    "fr": ""
+  },
+  {
+    "id": "S04068",
+    "en": "I Understand, Kupo.",
+    "fr": ""
+  },
+  {
+    "id": "S04069",
+    "en": "Gung Ho, Kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S04070",
+    "en": "Thanks for the Talk, Kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S04071",
+    "en": "I'll Practice, Kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S04072",
+    "en": "I Must Train, Kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S04073",
+    "en": "MOGNET_MOROU_ED6",
+    "fr": ""
+  },
+  {
+    "id": "S04074",
+    "en": "Trials of a Storyteller",
+    "fr": ""
+  },
+  {
+    "id": "S04075",
+    "en": "Memories of Courage",
+    "fr": ""
+  },
+  {
+    "id": "S04076",
+    "en": "Don't Be So Reticent",
+    "fr": ""
+  },
+  {
+    "id": "S04077",
+    "en": "Ylghufmatkat",
+    "fr": ""
+  },
+  {
+    "id": "S04078",
+    "en": "Correct...Kupo.",
+    "fr": ""
+  },
+  {
+    "id": "S04079",
+    "en": "Disappointing...Kupo.",
+    "fr": ""
+  },
+  {
+    "id": "S04080",
+    "en": "A Variation...Kupo.",
+    "fr": ""
+  },
+  {
+    "id": "S04081",
+    "en": "Taking Off The Mask!",
+    "fr": ""
+  },
+  {
+    "id": "S04082",
+    "en": "Pnemmeyhd!",
+    "fr": ""
+  },
+  {
+    "id": "S04083",
+    "en": "I Have Been Denied...Kupo",
+    "fr": ""
+  },
+  {
+    "id": "S04084",
+    "en": "Cu lmuca!",
+    "fr": ""
+  },
+  {
+    "id": "S04085",
+    "en": "That Is All Right",
+    "fr": ""
+  },
+  {
+    "id": "S04086",
+    "en": "That Was Enjoyable...Kupo",
+    "fr": ""
+  },
+  {
+    "id": "S04087",
+    "en": "I Feel Desolation...Kupo",
+    "fr": ""
+  },
+  {
+    "id": "S04088",
+    "en": "A Commendable Warrior...Kupo",
+    "fr": ""
+  },
+  {
+    "id": "S04089",
+    "en": "Saddened...Kupo",
+    "fr": ""
+  },
+  {
+    "id": "S04090",
+    "en": "What? No Good!?",
+    "fr": ""
+  },
+  {
+    "id": "S04091",
+    "en": "Tayn Cdnuhk Uha",
+    "fr": ""
+  },
+  {
+    "id": "S04092",
+    "en": "Luck Is An Ability",
+    "fr": ""
+  },
+  {
+    "id": "S04093",
+    "en": "This Is Big, Kupo",
+    "fr": ""
+  },
+  {
+    "id": "S04094",
+    "en": "We're Moving, Kupo",
+    "fr": ""
+  },
+  {
+    "id": "S04095",
+    "en": "I Did It",
+    "fr": ""
+  },
+  {
+    "id": "S04096",
+    "en": "Don't Give Up On Me, Kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S04097",
+    "en": "You're Nice, Kupo",
+    "fr": ""
+  },
+  {
+    "id": "S04098",
+    "en": "I Don't Wanna Talk To A Wall, Kupo",
+    "fr": ""
+  },
+  {
+    "id": "S04099",
+    "en": "Munchies, Kupo",
+    "fr": ""
+  }
+]

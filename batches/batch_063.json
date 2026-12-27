@@ -1,0 +1,502 @@
+[
+  {
+    "id": "M00000",
+    "en": "Equipped Premium Heart!",
+    "fr": ""
+  },
+  {
+    "id": "M00001",
+    "en": "Powered Up!",
+    "fr": ""
+  },
+  {
+    "id": "M00002",
+    "en": "LIMIT BREAK",
+    "fr": ""
+  },
+  {
+    "id": "M00003",
+    "en": "Align the slots!",
+    "fr": ""
+  },
+  {
+    "id": "M00004",
+    "en": "Final Heaven",
+    "fr": ""
+  },
+  {
+    "id": "M00005",
+    "en": "Somersault",
+    "fr": ""
+  },
+  {
+    "id": "M00006",
+    "en": "Meteodrive",
+    "fr": ""
+  },
+  {
+    "id": "M00007",
+    "en": "Meteor Strike",
+    "fr": ""
+  },
+  {
+    "id": "M00008",
+    "en": "Rolling Blaze",
+    "fr": ""
+  },
+  {
+    "id": "M00009",
+    "en": "Burning Arrow",
+    "fr": ""
+  },
+  {
+    "id": "M00010",
+    "en": "Meteor Crusher",
+    "fr": ""
+  },
+  {
+    "id": "M00011",
+    "en": "Obtained all Licenses!",
+    "fr": ""
+  },
+  {
+    "id": "M00012",
+    "en": "Quickening",
+    "fr": ""
+  },
+  {
+    "id": "M00013",
+    "en": "Red Spiral",
+    "fr": ""
+  },
+  {
+    "id": "M00014",
+    "en": "White Whorl",
+    "fr": ""
+  },
+  {
+    "id": "M00015",
+    "en": "Pyroclasm",
+    "fr": ""
+  },
+  {
+    "id": "M00016",
+    "en": "Mist Charge",
+    "fr": ""
+  },
+  {
+    "id": "M00017",
+    "en": "Luminescence",
+    "fr": ""
+  },
+  {
+    "id": "M00018",
+    "en": "Cataclysm",
+    "fr": ""
+  },
+  {
+    "id": "M00019",
+    "en": "Torrent",
+    "fr": ""
+  },
+  {
+    "id": "M00020",
+    "en": "Inferno",
+    "fr": ""
+  },
+  {
+    "id": "M00021",
+    "en": "Windburst",
+    "fr": ""
+  },
+  {
+    "id": "M00022",
+    "en": "Absolute Dominion",
+    "fr": ""
+  },
+  {
+    "id": "M00023",
+    "en": "Entice",
+    "fr": ""
+  },
+  {
+    "id": "M00024",
+    "en": "Cyclone",
+    "fr": ""
+  },
+  {
+    "id": "M00025",
+    "en": "Press the buttons that appear!",
+    "fr": ""
+  },
+  {
+    "id": "M00026",
+    "en": "Flare",
+    "fr": ""
+  },
+  {
+    "id": "M00027",
+    "en": "Starfall",
+    "fr": ""
+  },
+  {
+    "id": "M00028",
+    "en": "Power of Hellfire!",
+    "fr": ""
+  },
+  {
+    "id": "M00029",
+    "en": "Dreary Cell",
+    "fr": ""
+  },
+  {
+    "id": "M00030",
+    "en": "Power of the Void",
+    "fr": ""
+  },
+  {
+    "id": "M00031",
+    "en": "Neo Almagest",
+    "fr": ""
+  },
+  {
+    "id": "M00032",
+    "en": "Grand Cross",
+    "fr": ""
+  },
+  {
+    "id": "M00033",
+    "en": "Delta Attack",
+    "fr": ""
+  },
+  {
+    "id": "M00034",
+    "en": "Almagest",
+    "fr": ""
+  },
+  {
+    "id": "M00035",
+    "en": "Power of the Void!",
+    "fr": ""
+  },
+  {
+    "id": "M00036",
+    "en": "You worthless fool!",
+    "fr": ""
+  },
+  {
+    "id": "M00037",
+    "en": "Fall to the depths of the Rift!",
+    "fr": ""
+  },
+  {
+    "id": "M00038",
+    "en": "Maelstrom",
+    "fr": ""
+  },
+  {
+    "id": "M00039",
+    "en": "Warring Triad",
+    "fr": ""
+  },
+  {
+    "id": "M00040",
+    "en": "Light of Judgment",
+    "fr": ""
+  },
+  {
+    "id": "M00041",
+    "en": "Forsaken",
+    "fr": ""
+  },
+  {
+    "id": "M00042",
+    "en": "Remember the commands!",
+    "fr": ""
+  },
+  {
+    "id": "M00043",
+    "en": "Hyperdrive",
+    "fr": ""
+  },
+  {
+    "id": "M00044",
+    "en": "Havoc Wing",
+    "fr": ""
+  },
+  {
+    "id": "M00045",
+    "en": "Trine",
+    "fr": ""
+  },
+  {
+    "id": "M00046",
+    "en": "Forsaken Null",
+    "fr": ""
+  },
+  {
+    "id": "M00047",
+    "en": "Power of Destruction!",
+    "fr": ""
+  },
+  {
+    "id": "M00048",
+    "en": "Fervid Blazer",
+    "fr": ""
+  },
+  {
+    "id": "M00049",
+    "en": "Enter the commands!",
+    "fr": ""
+  },
+  {
+    "id": "M00050",
+    "en": "Double Trouble",
+    "fr": ""
+  },
+  {
+    "id": "M00051",
+    "en": "Straightarrow",
+    "fr": ""
+  },
+  {
+    "id": "M00052",
+    "en": "Shield Bash",
+    "fr": ""
+  },
+  {
+    "id": "M00053",
+    "en": "Weaponsmaster",
+    "fr": ""
+  },
+  {
+    "id": "M00054",
+    "en": "Blood Weapon equipped!",
+    "fr": ""
+  },
+  {
+    "id": "M00055",
+    "en": "Lord of Arms",
+    "fr": ""
+  },
+  {
+    "id": "M00056",
+    "en": "Stormblade",
+    "fr": ""
+  },
+  {
+    "id": "M00057",
+    "en": "Lightning Strike",
+    "fr": ""
+  },
+  {
+    "id": "M00058",
+    "en": "Razor Gale",
+    "fr": ""
+  },
+  {
+    "id": "M00059",
+    "en": "Thunderfall",
+    "fr": ""
+  },
+  {
+    "id": "M00060",
+    "en": "Zantetsuken",
+    "fr": ""
+  },
+  {
+    "id": "M00061",
+    "en": "Enter the commands shown!",
+    "fr": ""
+  },
+  {
+    "id": "M00062",
+    "en": "Omega Weapon equipped!",
+    "fr": ""
+  },
+  {
+    "id": "M00063",
+    "en": "Flourish of Steel",
+    "fr": ""
+  },
+  {
+    "id": "M00064",
+    "en": "Crushing Blow",
+    "fr": ""
+  },
+  {
+    "id": "M00065",
+    "en": "Commando",
+    "fr": ""
+  },
+  {
+    "id": "M00066",
+    "en": "Ravager",
+    "fr": ""
+  },
+  {
+    "id": "M00067",
+    "en": "Medic",
+    "fr": ""
+  },
+  {
+    "id": "M00068",
+    "en": "Gestalt Drive",
+    "fr": ""
+  },
+  {
+    "id": "M00069",
+    "en": "Soul Shift",
+    "fr": ""
+  },
+  {
+    "id": "M00070",
+    "en": "Darkness",
+    "fr": ""
+  },
+  {
+    "id": "M00071",
+    "en": "Enter both commands simultaneously!",
+    "fr": ""
+  },
+  {
+    "id": "M00072",
+    "en": "Soul Eater",
+    "fr": ""
+  },
+  {
+    "id": "M00073",
+    "en": "Dark Flame",
+    "fr": ""
+  },
+  {
+    "id": "M00074",
+    "en": "Paladin Force",
+    "fr": ""
+  },
+  {
+    "id": "M00075",
+    "en": "Job Augment!",
+    "fr": ""
+  },
+  {
+    "id": "M00076",
+    "en": "Shadow Bringer",
+    "fr": ""
+  },
+  {
+    "id": "M00077",
+    "en": "Luminous Shard",
+    "fr": ""
+  },
+  {
+    "id": "M00078",
+    "en": "Fulminating Oblivion",
+    "fr": ""
+  },
+  {
+    "id": "M00079",
+    "en": "Ruin Unflinching",
+    "fr": ""
+  },
+  {
+    "id": "M00080",
+    "en": "Frost Purge",
+    "fr": ""
+  },
+  {
+    "id": "M00081",
+    "en": "Ark Blast",
+    "fr": ""
+  },
+  {
+    "id": "M00082",
+    "en": "Black Hole",
+    "fr": ""
+  },
+  {
+    "id": "M00083",
+    "en": "Hatred",
+    "fr": ""
+  },
+  {
+    "id": "M00084",
+    "en": "Execution",
+    "fr": ""
+  },
+  {
+    "id": "M00085",
+    "en": "Innocence",
+    "fr": ""
+  },
+  {
+    "id": "M00086",
+    "en": "EX Charge",
+    "fr": ""
+  },
+  {
+    "id": "M00087",
+    "en": "Mist!",
+    "fr": ""
+  },
+  {
+    "id": "M00088",
+    "en": "Ninjutsu",
+    "fr": ""
+  },
+  {
+    "id": "M00089",
+    "en": "Spellbook",
+    "fr": ""
+  },
+  {
+    "id": "M00090",
+    "en": "Throw shuriken!",
+    "fr": ""
+  },
+  {
+    "id": "M00091",
+    "en": "Cast Holy!",
+    "fr": ""
+  },
+  {
+    "id": "M00092",
+    "en": "Swordshower",
+    "fr": ""
+  },
+  {
+    "id": "M00093",
+    "en": "Blade Torrent",
+    "fr": ""
+  },
+  {
+    "id": "M00094",
+    "en": "Quake",
+    "fr": ""
+  },
+  {
+    "id": "M00095",
+    "en": "Guiding Swipe",
+    "fr": ""
+  },
+  {
+    "id": "M00096",
+    "en": "Wind Shear",
+    "fr": ""
+  },
+  {
+    "id": "M00097",
+    "en": "Firaga",
+    "fr": ""
+  },
+  {
+    "id": "M00098",
+    "en": "Comet",
+    "fr": ""
+  },
+  {
+    "id": "M00099",
+    "en": "Holy",
+    "fr": ""
+  }
+]

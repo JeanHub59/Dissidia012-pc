@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S01800",
+    "en": "Characters ranked by average damage dealt.",
+    "fr": ""
+  },
+  {
+    "id": "S01801",
+    "en": "Characters ranked by max. amount of bravery gained at once.",
+    "fr": ""
+  },
+  {
+    "id": "S01802",
+    "en": "Characters ranked by <U+001E>⼁attack count.",
+    "fr": ""
+  },
+  {
+    "id": "S01803",
+    "en": "Characters ranked by <U+001E>、attack count.",
+    "fr": ""
+  },
+  {
+    "id": "S01804",
+    "en": "Characters ranked by <U+001E>⼁attack hit rate.",
+    "fr": ""
+  },
+  {
+    "id": "S01805",
+    "en": "Characters ranked by <U+001E>、attack hit rate.",
+    "fr": ""
+  },
+  {
+    "id": "S01806",
+    "en": "Characters ranked by distance traveled.",
+    "fr": ""
+  },
+  {
+    "id": "S01807",
+    "en": "Characters ranked by blows blocked.",
+    "fr": ""
+  },
+  {
+    "id": "S01808",
+    "en": "Characters ranked by blows dodged.",
+    "fr": ""
+  },
+  {
+    "id": "S01809",
+    "en": "Characters ranked by EX Cores gained.",
+    "fr": ""
+  },
+  {
+    "id": "S01810",
+    "en": "Unused.",
+    "fr": ""
+  },
+  {
+    "id": "S01811",
+    "en": "Characters ranked by times they have entered EX Mode.",
+    "fr": ""
+  },
+  {
+    "id": "S01812",
+    "en": "Characters ranked by HP regained with Regen.",
+    "fr": ""
+  },
+  {
+    "id": "S01813",
+    "en": "Characters ranked by number of EX Burst finishes.",
+    "fr": ""
+  },
+  {
+    "id": "S01814",
+    "en": "Characters ranked by Wall Rushes/times stage was damaged.",
+    "fr": ""
+  },
+  {
+    "id": "S01815",
+    "en": "Opponents ranked by number of prizes generated.",
+    "fr": ""
+  },
+  {
+    "id": "S01816",
+    "en": "Opponents ranked by number of items dropped.",
+    "fr": ""
+  },
+  {
+    "id": "S01817",
+    "en": "<U+0013> items",
+    "fr": ""
+  },
+  {
+    "id": "S01818",
+    "en": "<U+0013> battles",
+    "fr": ""
+  },
+  {
+    "id": "S01819",
+    "en": "<U+0013> HP",
+    "fr": ""
+  },
+  {
+    "id": "S01820",
+    "en": "<U+0013> BRV",
+    "fr": ""
+  },
+  {
+    "id": "S01821",
+    "en": "<U+0013> times",
+    "fr": ""
+  },
+  {
+    "id": "S01822",
+    "en": "<U+0013> meters",
+    "fr": ""
+  },
+  {
+    "id": "S01823",
+    "en": "No. <U+0013>: <U+0013> (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01824",
+    "en": "No. <U+0013>: <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S01825",
+    "en": "FINAL FANTASY I",
+    "fr": ""
+  },
+  {
+    "id": "S01826",
+    "en": "FINAL FANTASY II",
+    "fr": ""
+  },
+  {
+    "id": "S01827",
+    "en": "FINAL FANTASY III",
+    "fr": ""
+  },
+  {
+    "id": "S01828",
+    "en": "FINAL FANTASY IV",
+    "fr": ""
+  },
+  {
+    "id": "S01829",
+    "en": "FINAL FANTASY V",
+    "fr": ""
+  },
+  {
+    "id": "S01830",
+    "en": "FINAL FANTASY VI",
+    "fr": ""
+  },
+  {
+    "id": "S01831",
+    "en": "FINAL FANTASY VII",
+    "fr": ""
+  },
+  {
+    "id": "S01832",
+    "en": "FINAL FANTASY VIII",
+    "fr": ""
+  },
+  {
+    "id": "S01833",
+    "en": "FINAL FANTASY IX",
+    "fr": ""
+  },
+  {
+    "id": "S01834",
+    "en": "FINAL FANTASY X",
+    "fr": ""
+  },
+  {
+    "id": "S01835",
+    "en": "FINAL FANTASY XI",
+    "fr": ""
+  },
+  {
+    "id": "S01836",
+    "en": "FINAL FANTASY XII",
+    "fr": ""
+  },
+  {
+    "id": "S01837",
+    "en": "FINAL FANTASY XIV",
+    "fr": ""
+  },
+  {
+    "id": "S01838",
+    "en": "(FINAL FANTASY I)",
+    "fr": ""
+  },
+  {
+    "id": "S01839",
+    "en": "(FINAL FANTASY II)",
+    "fr": ""
+  },
+  {
+    "id": "S01840",
+    "en": "(FINAL FANTASY III)",
+    "fr": ""
+  },
+  {
+    "id": "S01841",
+    "en": "(FINAL FANTASY IV)",
+    "fr": ""
+  },
+  {
+    "id": "S01842",
+    "en": "(FINAL FANTASY V)",
+    "fr": ""
+  },
+  {
+    "id": "S01843",
+    "en": "(FINAL FANTASY VI)",
+    "fr": ""
+  },
+  {
+    "id": "S01844",
+    "en": "(FINAL FANTASY VII)",
+    "fr": ""
+  },
+  {
+    "id": "S01845",
+    "en": "(FINAL FANTASY VIII)",
+    "fr": ""
+  },
+  {
+    "id": "S01846",
+    "en": "(FINAL FANTASY IX)",
+    "fr": ""
+  },
+  {
+    "id": "S01847",
+    "en": "(FINAL FANTASY X)",
+    "fr": ""
+  },
+  {
+    "id": "S01848",
+    "en": "(FINAL FANTASY XI)",
+    "fr": ""
+  },
+  {
+    "id": "S01849",
+    "en": "(FINAL FANTASY XII)",
+    "fr": ""
+  },
+  {
+    "id": "S01850",
+    "en": "(FINAL FANTASY XIII)",
+    "fr": ""
+  },
+  {
+    "id": "S01851",
+    "en": "(FINAL FANTASY Agito XIII)",
+    "fr": ""
+  },
+  {
+    "id": "S01852",
+    "en": "(FINAL FANTASY Versus XIII)",
+    "fr": ""
+  },
+  {
+    "id": "S01853",
+    "en": "(DISSIDIA FINAL FANTASY)",
+    "fr": ""
+  },
+  {
+    "id": "S01854",
+    "en": "You cannot save any more movie files!\nPlease delete files you no longer need.\n\n<U+0010>ā<U+FF81>*Please delete unnecessary files through\n　the system software. Exit the game, then\n　choose Video, then the storage media from which to\n　delete files.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S01855",
+    "en": "Movie conversion interrupted.\nTo save this data, try selecting\n\"Convert to AVI\" again.",
+    "fr": ""
+  },
+  {
+    "id": "S01856",
+    "en": "Movie conversion complete.\n\n<U+0010>ā<U+FF81>*The movie has been converted to an AVI file.\nThis type of file can be played\nthrough the system software.\nExit the game, choose Video, then the storage media,\nand select the proper folder to play the file.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S01857",
+    "en": "Select the quality of your converted video.\n<U+0010>ā<U+FF81>Using the AC Adaptor is highly recommended.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S01858",
+    "en": "Low Quality (<U+0013> MB)",
+    "fr": ""
+  },
+  {
+    "id": "S01859",
+    "en": "Standard Quality (<U+0013> MB)",
+    "fr": ""
+  },
+  {
+    "id": "S01860",
+    "en": "High Quality (<U+0013> MB)",
+    "fr": ""
+  },
+  {
+    "id": "S01861",
+    "en": "[Conversion Time: approx. <U+0013> min.]\n<U+0010>ā<U+FF41>―――The following cannot be converted―――\nMovies over <U+0013> minutes or larger than <U+0013> MB<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S01862",
+    "en": "At least <U+0013> MB of free space on the storage\nmedia is required to convert this file.",
+    "fr": ""
+  },
+  {
+    "id": "S01863",
+    "en": "Converting this file at high quality\ncould cause replay errors in the future.\n\nTo view this movie through the system\nsoftware, converting at <U+0010>ā<U+FF81>standard\nor low quality<U+001B> is recommended.",
+    "fr": ""
+  },
+  {
+    "id": "S01864",
+    "en": "Quest Select",
+    "fr": ""
+  },
+  {
+    "id": "S01865",
+    "en": "Delete Quest Data",
+    "fr": ""
+  },
+  {
+    "id": "S01866",
+    "en": "Play/Edit Replay Data",
+    "fr": ""
+  },
+  {
+    "id": "S01867",
+    "en": "Convert to AVI",
+    "fr": ""
+  },
+  {
+    "id": "S01868",
+    "en": "Delete Replay Data",
+    "fr": ""
+  },
+  {
+    "id": "S01869",
+    "en": "Load quest data to play\noriginal quest.",
+    "fr": ""
+  },
+  {
+    "id": "S01870",
+    "en": "Delete saved quest data.",
+    "fr": ""
+  },
+  {
+    "id": "S01871",
+    "en": "Load replay data to playback or edit.",
+    "fr": ""
+  },
+  {
+    "id": "S01872",
+    "en": "Convert saved replay data to AVI files.",
+    "fr": ""
+  },
+  {
+    "id": "S01873",
+    "en": "Delete saved replay data.",
+    "fr": ""
+  },
+  {
+    "id": "S01874",
+    "en": "DISSIDIA FINAL FANTASY",
+    "fr": ""
+  },
+  {
+    "id": "S01875",
+    "en": "Used EX Revenge",
+    "fr": ""
+  },
+  {
+    "id": "S01876",
+    "en": "Assists",
+    "fr": ""
+  },
+  {
+    "id": "S01877",
+    "en": "Assist Changes",
+    "fr": ""
+  },
+  {
+    "id": "S01878",
+    "en": "Characters ranked by times they have used EX Revenge.",
+    "fr": ""
+  },
+  {
+    "id": "S01879",
+    "en": "Characters ranked by assist attack count.",
+    "fr": ""
+  },
+  {
+    "id": "S01880",
+    "en": "Characters ranked by number of assist changes made.",
+    "fr": ""
+  },
+  {
+    "id": "S01881",
+    "en": "Assists Locked",
+    "fr": ""
+  },
+  {
+    "id": "S01882",
+    "en": "Characters ranked by successful assist locks.",
+    "fr": ""
+  },
+  {
+    "id": "S01883",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁSwitch Time Line",
+    "fr": ""
+  },
+  {
+    "id": "S01884",
+    "en": "<U+001E>⸁Switch Image: Auto",
+    "fr": ""
+  },
+  {
+    "id": "S01885",
+    "en": "<U+001E>⸁Switch Image: Manual",
+    "fr": ""
+  },
+  {
+    "id": "S01886",
+    "en": "Time Attack - Lv 20",
+    "fr": ""
+  },
+  {
+    "id": "S01887",
+    "en": "Time Attack - Lv 50",
+    "fr": ""
+  },
+  {
+    "id": "S01888",
+    "en": "Time Attack - Lv 100",
+    "fr": ""
+  },
+  {
+    "id": "S01889",
+    "en": "Arcade Mode - Iron Course Time",
+    "fr": ""
+  },
+  {
+    "id": "S01890",
+    "en": "Arcade Mode - Mythril Course Time",
+    "fr": ""
+  },
+  {
+    "id": "S01891",
+    "en": "Arcade Mode - Crystal Course Time",
+    "fr": ""
+  },
+  {
+    "id": "S01892",
+    "en": "Cecil Harvey",
+    "fr": ""
+  },
+  {
+    "id": "S01893",
+    "en": "Bartz Klauser",
+    "fr": ""
+  },
+  {
+    "id": "S01894",
+    "en": "Terra Branford",
+    "fr": ""
+  },
+  {
+    "id": "S01895",
+    "en": "Kefka Palazzo",
+    "fr": ""
+  },
+  {
+    "id": "S01896",
+    "en": "Cloud Strife",
+    "fr": ""
+  },
+  {
+    "id": "S01897",
+    "en": "Squall Leonhart",
+    "fr": ""
+  },
+  {
+    "id": "S01898",
+    "en": "Zidane Tribal",
+    "fr": ""
+  },
+  {
+    "id": "S01899",
+    "en": "A warrior of light clad in armor,\nwielding sword and shield. A\nnoble warrior that fears no\none and faces any foe gallantly.\nHe has taken on the role of a\nleader among the warriors.\n\n<U+0010>䄁<U+FF01>▼DISSIDIA FINAL FANTASY<U+001B>\nHolding no prior memories of his\npast, the Warrior of Light\nbehaves as other warriors\nsummoned by Cosmos, but he\nhimself was not summoned by\nthe goddess. In truth, he is\nthe only warrior created in\nthis realm by the Great Will.\n\nSummoned at a time when the\nwar of the gods had just\nbegun, he was affiliated\nwith neither the forces\nof harmony nor discord.\nPrishe, a former warrior\nof Cosmos, brought him to\nCosmos, and from that point\nforth was reborn as a\nwarrior of harmony.\n\nAt first, his will was faint,\nbut interactions with Cosmos\nand his comrades shaped the\nfamiliar, strong, and\nrighteous attitude he has\ntoday. If Garland, who had\ndiscovered the Warrior as\nPrishe did, were successful\nin taking him back to Chaos,\nhe would have become a\nwarrior of discord, fighting\nagainst his current allies.\n\nThe name given unto him\nby Prishe has long been\nsealed away through the\nmany purifications he has\nendured, but Cosmos called\nout to him with this name\nwhen he faced certain doom\nduring the twelfth cycle.\n\nShouldering the hopes and\ndreams of his fallen comrades\nand Cosmos, the Warrior\nsucceeds in bringing about\na true end to the cycle of\nconflict in the thirteenth\ncycle.\n\nAfter the final cycle\nconcludes, he arises in a\nforeign land―a pristine\nlake with a large castle\nlooming in the distance.\nThe Warrior of Light sets\nout towards the castle\nwith a darkened crystal\nin hand.",
+    "fr": ""
+  }
+]

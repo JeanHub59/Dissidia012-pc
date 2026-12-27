@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S00200",
+    "en": "This area is inaccessible until\ncertain conditions are met.",
+    "fr": ""
+  },
+  {
+    "id": "S00201",
+    "en": "HP is replenished prior to\nengaging in battle.",
+    "fr": ""
+  },
+  {
+    "id": "S00202",
+    "en": "Booster Accessory multiplier\nis quintupled during battle.",
+    "fr": ""
+  },
+  {
+    "id": "S00203",
+    "en": "Breakable accessories will not\nbreak after battle.",
+    "fr": ""
+  },
+  {
+    "id": "S00204",
+    "en": "Chance of a physical hit\ndealing critical damage is\ngreatly improved.",
+    "fr": ""
+  },
+  {
+    "id": "S00205",
+    "en": "Chance of a magic-based\nattack dealing critical\ndamage is increased.",
+    "fr": ""
+  },
+  {
+    "id": "S00206",
+    "en": "Bravery at start of battle\nis set to 0.",
+    "fr": ""
+  },
+  {
+    "id": "S00207",
+    "en": "Equipped item effects are\ndisabled during battle.",
+    "fr": ""
+  },
+  {
+    "id": "S00208",
+    "en": "Physical attacks deal 0\ndamage during battles.",
+    "fr": ""
+  },
+  {
+    "id": "S00209",
+    "en": "Magic-based attacks deal 0\ndamage during battles.",
+    "fr": ""
+  },
+  {
+    "id": "S00210",
+    "en": "Stage bravery is increased at\nstart of battle.",
+    "fr": ""
+  },
+  {
+    "id": "S00211",
+    "en": "Initial bravery for both\nfighters set to 0 at start\nof battle.",
+    "fr": ""
+  },
+  {
+    "id": "S00212",
+    "en": "Initial bravery for both\nfighters is increased at start\nof battle.",
+    "fr": ""
+  },
+  {
+    "id": "S00213",
+    "en": "One bonus KP is received if\nKP Chance conditions are met.",
+    "fr": ""
+  },
+  {
+    "id": "S00214",
+    "en": "Face yourself.\nChains are ineffective.",
+    "fr": ""
+  },
+  {
+    "id": "S00215",
+    "en": "Engaging this piece moves\nto the next floor.",
+    "fr": ""
+  },
+  {
+    "id": "S00216",
+    "en": "I'm only temporary, I'm only here until\nthe Assist Characters are ready.",
+    "fr": ""
+  },
+  {
+    "id": "S00217",
+    "en": "<U+0010>ā<U+FF81>Treasure Chest<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00218",
+    "en": "<U+0010>ā<U+FF81>Rare Chest<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00219",
+    "en": "<U+0010>ā<U+FF81>Potion<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00220",
+    "en": "<U+0010>ā<U+FF81>The Great Will<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00221",
+    "en": "<U+0010>ā<U+FF81>Summonstone<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00222",
+    "en": "<U+0010>ā<U+FF81>Stigma of Chaos<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00223",
+    "en": "<U+0010>ā<U+FF81>Ether<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00224",
+    "en": "<U+0010>ā<U+FF81>Locked Area<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00225",
+    "en": "<U+0010>ā<U+FF81>Emblem<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00226",
+    "en": "<U+0010>ā<U+FF81>Shady Chest<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00227",
+    "en": "<U+0010>ā<U+FF81>KP Silver Cup<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00228",
+    "en": "<U+0010>ā<U+FF81>KP Gold Cup<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00229",
+    "en": "<U+0010>ā<U+FF81>Phoenix Down<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00230",
+    "en": "<U+0010>膁<U+FF81>Recover HP before battle<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00231",
+    "en": "<U+0010>膁<U+FF81>Booster Accessory x5<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00232",
+    "en": "<U+0010>膁<U+FF81>Accessories Protected<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00233",
+    "en": "<U+0010>膁<U+FF81>Physical Critical Rate Up<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00234",
+    "en": "<U+0010>膁<U+FF81>Magic Critical Rate Up<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00235",
+    "en": "<U+0010>膁<U+FF81>Initial BRV 0<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00236",
+    "en": "<U+0010>膁<U+FF81>Items Disabled<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00237",
+    "en": "<U+0010>膁<U+FF81>Physical Damage 0<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00238",
+    "en": "<U+0010>膁<U+FF81>Magic Damage 0<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00239",
+    "en": "<U+0010>膁<U+FF81>Stage BRV Boost<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00240",
+    "en": "<U+0010>膁<U+FF81>Initial BRV Boost<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00241",
+    "en": "<U+0010>膁<U+FF81>KP +1<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00242",
+    "en": "Contains items helpful\nto battle progress.",
+    "fr": ""
+  },
+  {
+    "id": "S00243",
+    "en": "Contains rare\nand precious items.",
+    "fr": ""
+  },
+  {
+    "id": "S00244",
+    "en": "Restores HP and\nEX Gauge to 100%",
+    "fr": ""
+  },
+  {
+    "id": "S00245",
+    "en": "It looks like it wants to\ngive you something.",
+    "fr": ""
+  },
+  {
+    "id": "S00246",
+    "en": "Randomly fills\nempty skill slots.",
+    "fr": ""
+  },
+  {
+    "id": "S00247",
+    "en": "This area cannot be accessed.",
+    "fr": ""
+  },
+  {
+    "id": "S00248",
+    "en": "Gained <U+0013> KP!",
+    "fr": ""
+  },
+  {
+    "id": "S00249",
+    "en": "HP and EX Gauge completely restored!",
+    "fr": ""
+  },
+  {
+    "id": "S00250",
+    "en": "Obtained Summonstone: <U+0010>膁<U+FF01><U+001D><U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S00251",
+    "en": "There are no battle pieces in the area of effect.",
+    "fr": ""
+  },
+  {
+    "id": "S00252",
+    "en": "You do not need to regain any HP.",
+    "fr": ""
+  },
+  {
+    "id": "S00253",
+    "en": "Your EX Gauge is already filled.",
+    "fr": ""
+  },
+  {
+    "id": "S00254",
+    "en": "You have already used this skill.",
+    "fr": ""
+  },
+  {
+    "id": "S00255",
+    "en": "No remaining KP!",
+    "fr": ""
+  },
+  {
+    "id": "S00256",
+    "en": "Reselect skills!",
+    "fr": ""
+  },
+  {
+    "id": "S00257",
+    "en": "<U+0013> KP x <U+0013> chains",
+    "fr": ""
+  },
+  {
+    "id": "S00258",
+    "en": "Obtained <U+0013> KP!",
+    "fr": ""
+  },
+  {
+    "id": "S00259",
+    "en": "Bonus line accepted: Received <U+0013> KP",
+    "fr": ""
+  },
+  {
+    "id": "S00260",
+    "en": "Received <U+0013> KP!",
+    "fr": ""
+  },
+  {
+    "id": "S00261",
+    "en": "Straight Chain",
+    "fr": ""
+  },
+  {
+    "id": "S00262",
+    "en": "Cross Chain",
+    "fr": ""
+  },
+  {
+    "id": "S00263",
+    "en": "Round Chain",
+    "fr": ""
+  },
+  {
+    "id": "S00264",
+    "en": "Jump Chain",
+    "fr": ""
+  },
+  {
+    "id": "S00265",
+    "en": "Multichain",
+    "fr": ""
+  },
+  {
+    "id": "S00266",
+    "en": "BRV Charge",
+    "fr": ""
+  },
+  {
+    "id": "S00267",
+    "en": "BRV Charge (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "S00268",
+    "en": "EX Charge 50 (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "S00269",
+    "en": "EX Charge",
+    "fr": ""
+  },
+  {
+    "id": "S00270",
+    "en": "Assist Charge",
+    "fr": ""
+  },
+  {
+    "id": "S00271",
+    "en": "Team 1 (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "S00272",
+    "en": "Team 2 (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "S00273",
+    "en": "Maser Eye",
+    "fr": ""
+  },
+  {
+    "id": "S00274",
+    "en": "HP -2 (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "S00275",
+    "en": "Regen (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "S00276",
+    "en": "Curaga",
+    "fr": ""
+  },
+  {
+    "id": "S00277",
+    "en": "Drain (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "S00278",
+    "en": "KP Switch",
+    "fr": ""
+  },
+  {
+    "id": "S00279",
+    "en": "Double KP (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "S00280",
+    "en": "Jump",
+    "fr": ""
+  },
+  {
+    "id": "S00281",
+    "en": "Cure",
+    "fr": ""
+  },
+  {
+    "id": "S00282",
+    "en": "Raise",
+    "fr": ""
+  },
+  {
+    "id": "S00283",
+    "en": "Teleport (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "S00284",
+    "en": "Accessory Boost (Vacant)",
+    "fr": ""
+  },
+  {
+    "id": "S00285",
+    "en": "Blind",
+    "fr": ""
+  },
+  {
+    "id": "S00286",
+    "en": "Soundwave",
+    "fr": ""
+  },
+  {
+    "id": "S00287",
+    "en": "KP Bonus",
+    "fr": ""
+  },
+  {
+    "id": "S00288",
+    "en": "KP Gambler",
+    "fr": ""
+  },
+  {
+    "id": "S00289",
+    "en": "BRV Zero",
+    "fr": ""
+  },
+  {
+    "id": "S00290",
+    "en": "Banish/Death",
+    "fr": ""
+  },
+  {
+    "id": "S00291",
+    "en": "Engage opponents in four\ndirections in a chain.",
+    "fr": ""
+  },
+  {
+    "id": "S00292",
+    "en": "Engage opponents in\nfour directions, diagonally\nin a chain.",
+    "fr": ""
+  },
+  {
+    "id": "S00293",
+    "en": "Engage opponents in adjacent\ntiles in a chain.",
+    "fr": ""
+  },
+  {
+    "id": "S00294",
+    "en": "Engage opponents in eight\ndirections in a chain.",
+    "fr": ""
+  },
+  {
+    "id": "S00295",
+    "en": "Engage opponents in all\ndirections in a chain.",
+    "fr": ""
+  },
+  {
+    "id": "S00296",
+    "en": "Start next battle with x 5\nBRV. Effect active in chains.",
+    "fr": ""
+  },
+  {
+    "id": "S00297",
+    "en": "Initial bravery is\nincreased.",
+    "fr": ""
+  },
+  {
+    "id": "S00298",
+    "en": "EX Force is increased.",
+    "fr": ""
+  },
+  {
+    "id": "S00299",
+    "en": "EX Gauge filled.\nEffect active in chains.",
+    "fr": ""
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S01000",
+    "en": "Celes / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S01001",
+    "en": "Setzer / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S01002",
+    "en": "Strago / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S01003",
+    "en": "Relm / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S01004",
+    "en": "Mog / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S01005",
+    "en": "Umaro / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S01006",
+    "en": "Gogo / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S01007",
+    "en": "Locke",
+    "fr": ""
+  },
+  {
+    "id": "S01008",
+    "en": "Edgar",
+    "fr": ""
+  },
+  {
+    "id": "S01009",
+    "en": "Sabin",
+    "fr": ""
+  },
+  {
+    "id": "S01010",
+    "en": "Shadow",
+    "fr": ""
+  },
+  {
+    "id": "S01011",
+    "en": "Cyan",
+    "fr": ""
+  },
+  {
+    "id": "S01012",
+    "en": "Gau",
+    "fr": ""
+  },
+  {
+    "id": "S01013",
+    "en": "Celes",
+    "fr": ""
+  },
+  {
+    "id": "S01014",
+    "en": "Setzer",
+    "fr": ""
+  },
+  {
+    "id": "S01015",
+    "en": "Strago",
+    "fr": ""
+  },
+  {
+    "id": "S01016",
+    "en": "Relm",
+    "fr": ""
+  },
+  {
+    "id": "S01017",
+    "en": "Mog",
+    "fr": ""
+  },
+  {
+    "id": "S01018",
+    "en": "Umaro",
+    "fr": ""
+  },
+  {
+    "id": "S01019",
+    "en": "Gogo",
+    "fr": ""
+  },
+  {
+    "id": "S01020",
+    "en": "Biggs & Wedge",
+    "fr": ""
+  },
+  {
+    "id": "S01021",
+    "en": "Banon",
+    "fr": ""
+  },
+  {
+    "id": "S01022",
+    "en": "Leo",
+    "fr": ""
+  },
+  {
+    "id": "S01023",
+    "en": "Maria (Celes)",
+    "fr": ""
+  },
+  {
+    "id": "S01024",
+    "en": "Rachel",
+    "fr": ""
+  },
+  {
+    "id": "S01025",
+    "en": "Imp",
+    "fr": ""
+  },
+  {
+    "id": "S01026",
+    "en": "Mysidian Rabbit",
+    "fr": ""
+  },
+  {
+    "id": "S01027",
+    "en": "Cactuar",
+    "fr": ""
+  },
+  {
+    "id": "S01028",
+    "en": "Tyrannosaur",
+    "fr": ""
+  },
+  {
+    "id": "S01029",
+    "en": "Brachiosaur",
+    "fr": ""
+  },
+  {
+    "id": "S01030",
+    "en": "Humbaba",
+    "fr": ""
+  },
+  {
+    "id": "S01031",
+    "en": "Chadarnook",
+    "fr": ""
+  },
+  {
+    "id": "S01032",
+    "en": "Curlax",
+    "fr": ""
+  },
+  {
+    "id": "S01033",
+    "en": "Laragorn",
+    "fr": ""
+  },
+  {
+    "id": "S01034",
+    "en": "Moebius",
+    "fr": ""
+  },
+  {
+    "id": "S01035",
+    "en": "Deathgaze",
+    "fr": ""
+  },
+  {
+    "id": "S01036",
+    "en": "Ultros",
+    "fr": ""
+  },
+  {
+    "id": "S01037",
+    "en": "Typhon",
+    "fr": ""
+  },
+  {
+    "id": "S01038",
+    "en": "Siegfried",
+    "fr": ""
+  },
+  {
+    "id": "S01039",
+    "en": "Fiend",
+    "fr": ""
+  },
+  {
+    "id": "S01040",
+    "en": "Demon",
+    "fr": ""
+  },
+  {
+    "id": "S01041",
+    "en": "Goddess",
+    "fr": ""
+  },
+  {
+    "id": "S01042",
+    "en": "Barret",
+    "fr": ""
+  },
+  {
+    "id": "S01043",
+    "en": "Aerith",
+    "fr": ""
+  },
+  {
+    "id": "S01044",
+    "en": "Red XIII",
+    "fr": ""
+  },
+  {
+    "id": "S01045",
+    "en": "Cait Sith",
+    "fr": ""
+  },
+  {
+    "id": "S01046",
+    "en": "Yuffie",
+    "fr": ""
+  },
+  {
+    "id": "S01047",
+    "en": "Vincent",
+    "fr": ""
+  },
+  {
+    "id": "S01048",
+    "en": "Zell",
+    "fr": ""
+  },
+  {
+    "id": "S01049",
+    "en": "Quistis",
+    "fr": ""
+  },
+  {
+    "id": "S01050",
+    "en": "Selphie",
+    "fr": ""
+  },
+  {
+    "id": "S01051",
+    "en": "Rinoa",
+    "fr": ""
+  },
+  {
+    "id": "S01052",
+    "en": "Irvine",
+    "fr": ""
+  },
+  {
+    "id": "S01053",
+    "en": "Kiros",
+    "fr": ""
+  },
+  {
+    "id": "S01054",
+    "en": "Ward",
+    "fr": ""
+  },
+  {
+    "id": "S01055",
+    "en": "Seifer",
+    "fr": ""
+  },
+  {
+    "id": "S01056",
+    "en": "Edea",
+    "fr": ""
+  },
+  {
+    "id": "S01057",
+    "en": "Vivi",
+    "fr": ""
+  },
+  {
+    "id": "S01058",
+    "en": "Garnet",
+    "fr": ""
+  },
+  {
+    "id": "S01059",
+    "en": "Steiner",
+    "fr": ""
+  },
+  {
+    "id": "S01060",
+    "en": "Freya",
+    "fr": ""
+  },
+  {
+    "id": "S01061",
+    "en": "Quina",
+    "fr": ""
+  },
+  {
+    "id": "S01062",
+    "en": "Eiko",
+    "fr": ""
+  },
+  {
+    "id": "S01063",
+    "en": "Amarant",
+    "fr": ""
+  },
+  {
+    "id": "S01064",
+    "en": "Wakka",
+    "fr": ""
+  },
+  {
+    "id": "S01065",
+    "en": "Lulu",
+    "fr": ""
+  },
+  {
+    "id": "S01066",
+    "en": "Kimahri",
+    "fr": ""
+  },
+  {
+    "id": "S01067",
+    "en": "Auron",
+    "fr": ""
+  },
+  {
+    "id": "S01068",
+    "en": "Rikku",
+    "fr": ""
+  },
+  {
+    "id": "S01069",
+    "en": "Seymour",
+    "fr": ""
+  },
+  {
+    "id": "S01070",
+    "en": "Hume Male",
+    "fr": ""
+  },
+  {
+    "id": "S01071",
+    "en": "Hume Female",
+    "fr": ""
+  },
+  {
+    "id": "S01072",
+    "en": "Elvaan Male",
+    "fr": ""
+  },
+  {
+    "id": "S01073",
+    "en": "Elvaan Female",
+    "fr": ""
+  },
+  {
+    "id": "S01074",
+    "en": "Tarutaru Male",
+    "fr": ""
+  },
+  {
+    "id": "S01075",
+    "en": "Tarutaru Female",
+    "fr": ""
+  },
+  {
+    "id": "S01076",
+    "en": "Mithra",
+    "fr": ""
+  },
+  {
+    "id": "S01077",
+    "en": "Galka",
+    "fr": ""
+  },
+  {
+    "id": "S01078",
+    "en": "Penelo",
+    "fr": ""
+  },
+  {
+    "id": "S01079",
+    "en": "Balthier",
+    "fr": ""
+  },
+  {
+    "id": "S01080",
+    "en": "Fran",
+    "fr": ""
+  },
+  {
+    "id": "S01081",
+    "en": "Ashe",
+    "fr": ""
+  },
+  {
+    "id": "S01082",
+    "en": "Basch",
+    "fr": ""
+  },
+  {
+    "id": "S01083",
+    "en": "Larsa",
+    "fr": ""
+  },
+  {
+    "id": "S01084",
+    "en": "Vossler",
+    "fr": ""
+  },
+  {
+    "id": "S01085",
+    "en": "Reddas",
+    "fr": ""
+  },
+  {
+    "id": "S01086",
+    "en": "Reks",
+    "fr": ""
+  },
+  {
+    "id": "S01087",
+    "en": "Snow",
+    "fr": ""
+  },
+  {
+    "id": "S01088",
+    "en": "Sazh",
+    "fr": ""
+  },
+  {
+    "id": "S01089",
+    "en": "Hope",
+    "fr": ""
+  },
+  {
+    "id": "S01090",
+    "en": "Vanille",
+    "fr": ""
+  },
+  {
+    "id": "S01091",
+    "en": "Fang",
+    "fr": ""
+  },
+  {
+    "id": "S01092",
+    "en": "Serah",
+    "fr": ""
+  },
+  {
+    "id": "S01093",
+    "en": "Yaag Rosch",
+    "fr": ""
+  },
+  {
+    "id": "S01094",
+    "en": "Jihl Nabaat",
+    "fr": ""
+  },
+  {
+    "id": "S01095",
+    "en": "Cid Raines",
+    "fr": ""
+  },
+  {
+    "id": "S01096",
+    "en": "Chocobo Chick",
+    "fr": ""
+  },
+  {
+    "id": "S01097",
+    "en": "Asura",
+    "fr": ""
+  },
+  {
+    "id": "S01098",
+    "en": "Shiva",
+    "fr": ""
+  },
+  {
+    "id": "S01099",
+    "en": "Ifrit",
+    "fr": ""
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S04900",
+    "en": "[Rise] Grab foe and throw to\nground. Short horizontal range.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04901",
+    "en": "[Mid] Ultra high-speed kick.\nExtremely quick.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04902",
+    "en": "[Close〜Mid] Unleash a flurry of\nattacks. Increase charge speed\nwith button hold.",
+    "fr": ""
+  },
+  {
+    "id": "S04903",
+    "en": "[Dive] Grab foe and throw to\nground. Short horizontal range.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04904",
+    "en": "[Close〜Mid] A flurry of punches.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04905",
+    "en": "[Mid] Fire machine gun.\nMove with analog stick while\nholding button.",
+    "fr": ""
+  },
+  {
+    "id": "S04906",
+    "en": "[Long] Fire shots that break into\nsmaller pieces after hitting stage.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04907",
+    "en": "[Long] Throw grenade at foe.\nChange distance with button\npresses.",
+    "fr": ""
+  },
+  {
+    "id": "S04908",
+    "en": "[Close] Fire shotgun.\nCharge to change its strength.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04909",
+    "en": "[Long] Blast foe with bazooka.\nPress button to change strength.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04910",
+    "en": "[Long] Throw a sticking time\nbomb at foe.\nCharge to increase distance.",
+    "fr": ""
+  },
+  {
+    "id": "S04911",
+    "en": "[Close] Strike w/machine gun hilt.\nLow power, quick strike.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04912",
+    "en": "[Close] Strike with machine gun\nhilt. Low power, quick strike.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04913",
+    "en": "[Long] Fire multiple missiles.\nCharge to fire six missiles.",
+    "fr": ""
+  },
+  {
+    "id": "S04914",
+    "en": "[Close] Deploy electromagnetic\nshield. Can deflect weak attacks.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04915",
+    "en": "[Mid] Bombard with lasers.\nCharge to adjust timing.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04916",
+    "en": "[Long] Fire laser from orbiting\nsatellite. Stopped by terrain.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04917",
+    "en": "[Mid] Chop with energy blade.\nEffective against any height.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04918",
+    "en": "[Long] Fire high-pressure energy\nbullet. Hold button to continue\nfire, release to split laser.",
+    "fr": ""
+  },
+  {
+    "id": "S04919",
+    "en": "[Mid] Fire machine gun.",
+    "fr": ""
+  },
+  {
+    "id": "S04920",
+    "en": "[Close] Fire shotgun.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04921",
+    "en": "[Close] Summon Ifrit.\nSends foe flying.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04922",
+    "en": "[Mid] Summon Ixion.\nDelay combo to boost hit times.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04923",
+    "en": "[Long] Summon Valefor.\nFire five lasers in wave pattern.",
+    "fr": ""
+  },
+  {
+    "id": "S04924",
+    "en": "[Mid] Summon Valefor.\nGreat for attacking from below.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04925",
+    "en": "[Close] Summon Shiva.\nShort range, quick strike.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04926",
+    "en": "[Long] Summon Bahamut.\nCharge to change strength.",
+    "fr": ""
+  },
+  {
+    "id": "S04927",
+    "en": "[Close] Summon Ifrit.\nShort range, good vertical range.",
+    "fr": ""
+  },
+  {
+    "id": "S04928",
+    "en": "[Long] Summon Valefor.\nInvokes vertically long columns\nof fire.",
+    "fr": ""
+  },
+  {
+    "id": "S04929",
+    "en": "[Mid] Summon Ixion.\nEffective against any height.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04930",
+    "en": "[Close] Summon Shiva.\nShort range, quick execution.",
+    "fr": ""
+  },
+  {
+    "id": "S04931",
+    "en": "[Long] Summon Bahamut.\nVery accurate and powerful.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04932",
+    "en": "[Close] Summon Ifrit.\nShort range, good vertical range.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04933",
+    "en": "[Close] Summon Shiva.\nShort range, good vertical range.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04934",
+    "en": "[Close] Quick three-punch combo.\nGenerates extra EX Force.\nCan combo without hitting.",
+    "fr": ""
+  },
+  {
+    "id": "S04935",
+    "en": "[Mid] Charge at opponent\nwith fists.\nCharge to increase its strength.",
+    "fr": ""
+  },
+  {
+    "id": "S04936",
+    "en": "[Mid] Use a leg sweep.\nCharge for additional hit.",
+    "fr": ""
+  },
+  {
+    "id": "S04937",
+    "en": "[Dodge] Backflip then charge at\nfoe. Evade foe's attack on start.\n<U+0010>Ł<U+FF41>Additional Effect: dodge<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04938",
+    "en": "[Close] Strike down with\na backhand blow.\nUseful for attacking from above.",
+    "fr": ""
+  },
+  {
+    "id": "S04939",
+    "en": "[Close] Lunge upwards with fists.\nGreat for attacking from below.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04940",
+    "en": "[Close] Five-punch combo.\nCan combo without hitting.",
+    "fr": ""
+  },
+  {
+    "id": "S04941",
+    "en": "[Close] Pummel energy shards\ninto foe.\nCharge to increase strength.",
+    "fr": ""
+  },
+  {
+    "id": "S04942",
+    "en": "[Combo] Three-punch combo.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04943",
+    "en": "[Combo] Charge foe with fists.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04944",
+    "en": "[Combo] Use a leg sweep.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04945",
+    "en": "[Combo] Attack with body slam.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04946",
+    "en": "[Combo] Strike w/backhand blow.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04947",
+    "en": "[Combo] Upward lunge attack.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04948",
+    "en": "[Combo] Five-punch combo.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04949",
+    "en": "[Combo] Beat w/energy shards.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04950",
+    "en": "[Long] Fire high-speed pearls\nof light at opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S04951",
+    "en": "[Long] Fire pearls of light.\nSlow speed, strong homing.",
+    "fr": ""
+  },
+  {
+    "id": "S04952",
+    "en": "[Close] Quickly charge and\npummel foe. Good vs any height.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04953",
+    "en": "[Mid] Hit foe with charging\ndropkick. Slow start, good range.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04954",
+    "en": "[Rise] Quick upward punch.\nGreat for attacking from below.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04955",
+    "en": "[Mid] Emit shockwave of light.\nEffective horizontal attack.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04956",
+    "en": "[Mid] Charge at foe with fists.\nCan combo to Raging Fists.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04957",
+    "en": "[Close] Strike w/backhand blow.\nCan combo to Shoulder Tackle.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04958",
+    "en": "[Close] Sword and shield attack.\nBlock attacks while switching.\n<U+0010>Ł<U+FF41>Effects: chase, block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04959",
+    "en": "[Close] Swipe with axe. Break\nfoe's defense while switching.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04960",
+    "en": "[Mid] Two-handed blade slash.\nHold button to change range.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04961",
+    "en": "[Mid] Katana slash. Power rises\nwith slow combo while switching.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04962",
+    "en": "[Mid] Swipe with spear.\nDraw foe near while switching.\n<U+0010>Ł<U+FF41>Effects: wall rush, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04963",
+    "en": "[Mid] Swipe with staff. Generates\nextra EX Force. SW: Move OK.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04964",
+    "en": "[Long] Shoot at foe with bowgun.\nSW: Hold button for rapid-fire.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04965",
+    "en": "[Long] Shoot at foe with gun.\nDodge ability while switching.\n<U+0010>Ł<U+FF41>Effects: wall rush, dodge<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04966",
+    "en": "[Close] Sword and shield attack.\nBlock attacks while switching.\n<U+0010>Ł<U+FF41>Effects: chase, dodge<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04967",
+    "en": "[Mid] Summon multiple boulders\nthat charge at opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S04968",
+    "en": "[Long] Call down water torrents.\nWater fires from magic array.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04969",
+    "en": "[Mid] Focus flames and charge.\nStrong homing capability.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04970",
+    "en": "[Long] Generate tornado.\nDraws in foe for a set time.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04971",
+    "en": "[Mid] Swing with two-handed\nblade.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04972",
+    "en": "[Mid] Swipe with staff.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04973",
+    "en": "[Mid] Summon multiple boulders\nthat charge at opponent.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04974",
+    "en": "[Close] Sword slash sending\nfoe flying vertically upward.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04975",
+    "en": "[Mid] Spinning slash and gun shot.\nBoost hit times when close.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04976",
+    "en": "[Mid] Shoot forth pearls of light.\nDeal damage on hit and explosion.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04977",
+    "en": "[Close] Sword slash knocking\nfoe downwards.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04978",
+    "en": "[Mid] Gun shot & charge slash.\nEffective against any height.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04979",
+    "en": "[Long] Shoot forth pearls of light.\nCan aim with the analog stick.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04980",
+    "en": "[Close] Call down lightning bolts.\nLong duration, keeps foe at bay.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04981",
+    "en": "[Long] Flame projectile.\nEventual speed increase.",
+    "fr": ""
+  },
+  {
+    "id": "S04982",
+    "en": "[Mid] Launch wind projectiles.\nParalyzes foe with multiple\nhits.",
+    "fr": ""
+  },
+  {
+    "id": "S04983",
+    "en": "[Close] Call down lightning bolts.\nShort range, quick execution.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04984",
+    "en": "[Mid] Launch shards of ice\nafter drawing in foe.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04985",
+    "en": "[Long] Launch waterballs.\nSlowly tracks opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S04986",
+    "en": "[Close] Barrage of attacks.\nGenerates extra EX Force.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04987",
+    "en": "Increase bravery. Continue\ncombo for boost.",
+    "fr": ""
+  },
+  {
+    "id": "S04988",
+    "en": "Increase bravery. Successful\ncombo provides greater boost.",
+    "fr": ""
+  },
+  {
+    "id": "S04989",
+    "en": "[Combo] Swing large sword.",
+    "fr": ""
+  },
+  {
+    "id": "S04990",
+    "en": "[Close] Call down lightning bolts.\nGreat against flank attacks.",
+    "fr": ""
+  },
+  {
+    "id": "S04991",
+    "en": "[Long] Shockwave from sword.\nSlow speed, strong homing.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04992",
+    "en": "[Mid] Slashing charge sending\nfoe flying upward.",
+    "fr": ""
+  },
+  {
+    "id": "S04993",
+    "en": "[Long] Drop lightning on foe.\nCan hit with spinning sword.\n<U+0010>Ł<U+FF41>Effects: wall rush, magic block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04994",
+    "en": "[Close] Call down lightning bolts.\nGreat against flank attacks.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04995",
+    "en": "[Close] Bite foe twice.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04996",
+    "en": "[Mid] Charge and pummel foe.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04997",
+    "en": "[Long] Summon magma at foe's\nfeet.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04998",
+    "en": "[Rise] High-speed leap.\nHold button to keep rising.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S04999",
+    "en": "[Close] Swipe with claws and tail.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  }
+]

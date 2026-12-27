@@ -1,0 +1,167 @@
+[
+  {
+    "id": "U0721",
+    "en": "Assist Gauge Duration <TAG:1300>%",
+    "fr": "Durée jauge de Soutien <TAG:1300>%"
+  },
+  {
+    "id": "U0722",
+    "en": "Assist Gauge Charge <TAG:1300>%",
+    "fr": "Charge jauge de Soutien <TAG:1300>%"
+  },
+  {
+    "id": "U0723",
+    "en": "Assist Gauge Unchanged w/Use: <TAG:1300>%",
+    "fr": "Jauge de Soutien intacte : <TAG:1300>%"
+  },
+  {
+    "id": "U0724",
+    "en": "BRV Boost <TAG:1300>% on Block",
+    "fr": "Bonus Bravoure <TAG:1300>% sur garde"
+  },
+  {
+    "id": "U0725",
+    "en": "BRV Boost <TAG:1300>% on Dodge",
+    "fr": "Bonus Bravoure <TAG:1300>% sur esquive"
+  },
+  {
+    "id": "U0726",
+    "en": "BRV Boost <TAG:1300>% on Quickmove",
+    "fr": "Bonus Bravoure <TAG:1300>% sur pas rapide"
+  },
+  {
+    "id": "U0727",
+    "en": "BRV Up <TAG:1300>% when Stage Broken",
+    "fr": "Bravoure +<TAG:1300>% décor détruit"
+  },
+  {
+    "id": "U0728",
+    "en": "BRV Recovery <TAG:1300>%",
+    "fr": "Récupération Bravoure <TAG:1300>%"
+  },
+  {
+    "id": "U0729",
+    "en": "Regen <TAG:1300>%",
+    "fr": "Récup <TAG:1300>%"
+  },
+  {
+    "id": "U0730",
+    "en": "ATK\u0013",
+    "fr": "ATT\u0013"
+  },
+  {
+    "id": "U0731",
+    "en": "DEF\u0013",
+    "fr": "DÉF\u0013"
+  },
+  {
+    "id": "U0732",
+    "en": "BRV\u0013",
+    "fr": "BRV\u0013"
+  },
+  {
+    "id": "U0733",
+    "en": "HP\u0013",
+    "fr": "PV\u0013"
+  },
+  {
+    "id": "U0734",
+    "en": "LUK\u0013",
+    "fr": "CHA\u0013"
+  },
+  {
+    "id": "U0735",
+    "en": "Initial Bravery <TAG:1300>%",
+    "fr": "Bravoure initiale <TAG:1300>%"
+  },
+  {
+    "id": "U0736",
+    "en": "Initial EX Force <TAG:1300>%",
+    "fr": "Force EX initiale <TAG:1300>%"
+  },
+  {
+    "id": "U0737",
+    "en": "Initial Assist Charge <TAG:1300>%",
+    "fr": "Charge de Soutien initiale <TAG:1300>%"
+  },
+  {
+    "id": "U0738",
+    "en": "Warp Defense <TAG:1300>%",
+    "fr": "Warp Défense <TAG:1300>%"
+  },
+  {
+    "id": "U0739",
+    "en": "EX Mode Damage <TAG:1300>%",
+    "fr": "Dégâts Mode EX <TAG:1300>%"
+  },
+  {
+    "id": "U0740",
+    "en": "EX Revenge Damage <TAG:1300>%",
+    "fr": "Dégâts Vengeance EX <TAG:1300>%"
+  },
+  {
+    "id": "U0741",
+    "en": "HP Drain <TAG:1300>% on HP Attack",
+    "fr": "Drain PV <TAG:1300>% sur attaque PV"
+  },
+  {
+    "id": "U0742",
+    "en": "Assist Gauge Charge <TAG:1300>% when damaged",
+    "fr": "Charge Soutien <TAG:1300>% sur dégâts subis"
+  },
+  {
+    "id": "U0743",
+    "en": "Drop Rate <TAG:1300>%",
+    "fr": "Taux de butin <TAG:1300>%"
+  },
+  {
+    "id": "U0744",
+    "en": "Battlegen Rate <TAG:1300>%",
+    "fr": "Taux de matériaux <TAG:1300>%"
+  },
+  {
+    "id": "U0745",
+    "en": "AP <TAG:1300>%",
+    "fr": "PA <TAG:1300>%"
+  },
+  {
+    "id": "U0746",
+    "en": "Gil <TAG:1300>%",
+    "fr": "Gils <TAG:1300>%"
+  },
+  {
+    "id": "U0747",
+    "en": "EXP <TAG:1300>%",
+    "fr": "EXP <TAG:1300>%"
+  },
+  {
+    "id": "U0748",
+    "en": "Stage Defense <TAG:1300>%",
+    "fr": "Défense décor <TAG:1300>%"
+  },
+  {
+    "id": "U0749",
+    "en": "Magic Counter Strength <TAG:1300>%",
+    "fr": "Puissance contre-magie <TAG:1300>%"
+  },
+  {
+    "id": "U0750",
+    "en": "Damage <TAG:1300>% when Near Death",
+    "fr": "Dégâts <TAG:1300>% à l'agonie"
+  },
+  {
+    "id": "U0751",
+    "en": "EX Force Absorption Disabled",
+    "fr": "Absorption Force EX bloquée"
+  },
+  {
+    "id": "U0752",
+    "en": "EX Core Absorption Disabled",
+    "fr": "Absorption EX Core bloquée"
+  },
+  {
+    "id": "U0753",
+    "en": "Assist Gauge Freeze",
+    "fr": "Jauge de Soutien figée"
+  }
+]

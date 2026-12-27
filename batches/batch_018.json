@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S01700",
+    "en": "◆Modes Unlocked!",
+    "fr": ""
+  },
+  {
+    "id": "S01701",
+    "en": "◆New Inventory!",
+    "fr": ""
+  },
+  {
+    "id": "S01702",
+    "en": "◆You Got an Artifact!",
+    "fr": ""
+  },
+  {
+    "id": "S01703",
+    "en": "◆For the Hardened Adventurer",
+    "fr": ""
+  },
+  {
+    "id": "S01704",
+    "en": "This is the <U+0010>膁<U+FF01>Start Menu<U+001B>. Think of this as a\ngateway to access several different menus.\nTry out <U+0010>脁<U+FF81>Story Mode<U+001B> if you want to experience \nthe rich story, or jump into the action with \nthe <U+0010>脁<U+FF81>Battle Mode<U+001B>.\n\nMay your voyage into fantasy be a fortunate one...",
+    "fr": ""
+  },
+  {
+    "id": "S01705",
+    "en": "Everything has been revamped for this game.\n\nWe've prepared a <U+0010>膁<U+FF01>special accessory<U+001B> for <U+0010>脁<U+FF81>players who\nhave converted their save data from the last game<U+001B>!\nWhile <U+0010>膁<U+FF01>a very special Assist Character<U+001B> will join\n<U+0010>膁<U+FF01>those who have downloaded Prologus<U+001B>!\n\nPlease take a minute to look over these items that will\nhopefully give you a slight edge in battle.",
+    "fr": ""
+  },
+  {
+    "id": "S01706",
+    "en": "To summarize features carried over from the last game,\neveryone who converts their save data will have\n<U+0010>膁<U+FF01>some stock in the PP Catalog<U+001B> and\n<U+0010>膁<U+FF01>player icons<U+001B> unlocked.\n\nYou decide to either have <U+0010>脁<U+FF81>character levels\ncarried over or everyone starting from Level 1<U+001B>\nwhen you first start playing. We hope you enjoy your\nnew journey!",
+    "fr": ""
+  },
+  {
+    "id": "S01707",
+    "en": "The <U+0010>膁<U+FF01>PP Catalog<U+001B> has been unlocked! You can use the\n<U+0010>膁<U+FF01>PP<U+001B> gained throughout the game to add new content!\n<U+0010>脁<U+FF81>\n + Add more playable characters and costumes\n + Boost the effectivity of calendar bonuses\n + Unlock various gameplay modes and features\n + Unlock additional friend card icons<U+001B>\n\nTake a minute to look at what's available.",
+    "fr": ""
+  },
+  {
+    "id": "S01708",
+    "en": "The following modes have been unlocked as you\nhave passed hope onto the future:\n<U+0010>膁<U+FF01>\n　★Story Mode: The Final Battle\n　★Battle Mode: Labyrinth\n　★Collection: Museum\n<U+001B>\nYou are free to continue progressing through the\nstory or to go exploring the expansive labyrinth!",
+    "fr": ""
+  },
+  {
+    "id": "S01709",
+    "en": "Several new features have been unlocked in the\n<U+0010>膁<U+FF01>PP Catalog<U+001B> as well!\n<U+0010>脁<U+FF81>\n + Story Mode: An Untold Tale\n + Trade Component Drop\n + Arcade Mode: Time Attack\n<U+001B>\nUnlocking the \"Component Drop\" feature early will\nbecome especially handy later on!",
+    "fr": ""
+  },
+  {
+    "id": "S01710",
+    "en": "You've obtained an <U+0010>膁<U+FF01>Artifact<U+001B>!\n\nArtifacts are <U+0010>膁<U+FF01>special equipment only obtainable\nthrough wireless battles<U+001B>, recognizable by <U+001E>ᐁ\nor <U+001E>ᔁ in the item name.\n\nCheck the <U+0010>脁<U+FF81>Artifacts section of the Communications\nMode menu<U+001B> for more information! Pressing <U+001E>☁<U+001E>✁\nthere will give you a detailed explanation.",
+    "fr": ""
+  },
+  {
+    "id": "S01711",
+    "en": "The <U+0010>膁<U+FF01>Battle Information<U+001B> shown in the upper\nleft of the screen has been upgraded to Normal!\n\nFrom now on, <U+0010>脁<U+FF81>tips on advanced topics like summons\nand abilities will display<U+001B>.\n\nTo continue to see simple control explanations, go\nto the Options menu and change <U+0010>膁<U+FF01>Battle Information<U+001B>\nback to <U+0010>膁<U+FF01>Beginner<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01712",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁCharacter Files",
+    "fr": ""
+  },
+  {
+    "id": "S01713",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁSummon Compendium",
+    "fr": ""
+  },
+  {
+    "id": "S01714",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁSwitch Characters",
+    "fr": ""
+  },
+  {
+    "id": "S01715",
+    "en": "<U+001E>、View Character",
+    "fr": ""
+  },
+  {
+    "id": "S01716",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁSwitch Summons",
+    "fr": ""
+  },
+  {
+    "id": "S01717",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁChaos Reports",
+    "fr": ""
+  },
+  {
+    "id": "S01718",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁCosmos Reports",
+    "fr": ""
+  },
+  {
+    "id": "S01719",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁSwitch Reports",
+    "fr": ""
+  },
+  {
+    "id": "S01720",
+    "en": "<U+001E>老Play",
+    "fr": ""
+  },
+  {
+    "id": "S01721",
+    "en": "<U+001E>⸁Continuous Playback",
+    "fr": ""
+  },
+  {
+    "id": "S01722",
+    "en": "<U+001E>、Stop",
+    "fr": ""
+  },
+  {
+    "id": "S01723",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁScroll Ranking",
+    "fr": ""
+  },
+  {
+    "id": "S01724",
+    "en": "<U+001E>⸁Set Friend Card Icon",
+    "fr": ""
+  },
+  {
+    "id": "S01725",
+    "en": "<U+001E>、Delete",
+    "fr": ""
+  },
+  {
+    "id": "S01726",
+    "en": "Auto",
+    "fr": ""
+  },
+  {
+    "id": "S01727",
+    "en": "Gained a new <U+0010>膁<U+FF01>Chaos Report<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01728",
+    "en": "Gained a new <U+0010>膁<U+FF01>Cosmos Report<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01729",
+    "en": "All collections are <U+0010>膁<U+FF01>complete<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S01730",
+    "en": "There is nothing in this list.",
+    "fr": ""
+  },
+  {
+    "id": "S01731",
+    "en": "Theater",
+    "fr": ""
+  },
+  {
+    "id": "S01732",
+    "en": "Jukebox",
+    "fr": ""
+  },
+  {
+    "id": "S01733",
+    "en": "Character Files",
+    "fr": ""
+  },
+  {
+    "id": "S01734",
+    "en": "Summon Compendium",
+    "fr": ""
+  },
+  {
+    "id": "S01735",
+    "en": "Player Icons",
+    "fr": ""
+  },
+  {
+    "id": "S01736",
+    "en": "Records",
+    "fr": ""
+  },
+  {
+    "id": "S01737",
+    "en": "Create New Quest",
+    "fr": ""
+  },
+  {
+    "id": "S01738",
+    "en": "Edit Quest",
+    "fr": ""
+  },
+  {
+    "id": "S01739",
+    "en": "View cutscene movies from Story Mode.",
+    "fr": ""
+  },
+  {
+    "id": "S01740",
+    "en": "Listen to background music and voice\nsamples purchased from the PP Catalog.",
+    "fr": ""
+  },
+  {
+    "id": "S01741",
+    "en": "View information on the characters; more is\nrevealed as you progress through Story Mode.",
+    "fr": ""
+  },
+  {
+    "id": "S01742",
+    "en": "View information about summoned beasts.\nObtain Summonstones for new entries.",
+    "fr": ""
+  },
+  {
+    "id": "S01743",
+    "en": "View images available as Player Icons\nfor Friend Cards or Original Quests.",
+    "fr": ""
+  },
+  {
+    "id": "S01744",
+    "en": "View records of your various achievements.",
+    "fr": ""
+  },
+  {
+    "id": "S01745",
+    "en": "Create New Original Quest",
+    "fr": ""
+  },
+  {
+    "id": "S01746",
+    "en": "Load quest data and edit as\noriginal quest.",
+    "fr": ""
+  },
+  {
+    "id": "S01747",
+    "en": "Cutscenes",
+    "fr": ""
+  },
+  {
+    "id": "S01748",
+    "en": "Music",
+    "fr": ""
+  },
+  {
+    "id": "S01749",
+    "en": "Voices",
+    "fr": ""
+  },
+  {
+    "id": "S01750",
+    "en": "Press <U+001E>老 to list available cutscenes.",
+    "fr": ""
+  },
+  {
+    "id": "S01751",
+    "en": "Press <U+001E>老 to list available music tracks.",
+    "fr": ""
+  },
+  {
+    "id": "S01752",
+    "en": "Press <U+001E>老 to list available voice samples.",
+    "fr": ""
+  },
+  {
+    "id": "S01753",
+    "en": "Select a cutscene to view. Play with <U+001E>老.",
+    "fr": ""
+  },
+  {
+    "id": "S01754",
+    "en": "Select a music track with <U+001E>⨁<U+001E>⬁. Play with <U+001E>老.",
+    "fr": ""
+  },
+  {
+    "id": "S01755",
+    "en": "Select a voice sample with <U+001E>⨁<U+001E>⬁. Play with <U+001E>老.",
+    "fr": ""
+  },
+  {
+    "id": "S01756",
+    "en": "Battles",
+    "fr": ""
+  },
+  {
+    "id": "S01757",
+    "en": "Wireless Battles",
+    "fr": ""
+  },
+  {
+    "id": "S01758",
+    "en": "Wins",
+    "fr": ""
+  },
+  {
+    "id": "S01759",
+    "en": "Wins by Opponent",
+    "fr": ""
+  },
+  {
+    "id": "S01760",
+    "en": "Wins by Level",
+    "fr": ""
+  },
+  {
+    "id": "S01761",
+    "en": "Losses",
+    "fr": ""
+  },
+  {
+    "id": "S01762",
+    "en": "Losses by Opponent",
+    "fr": ""
+  },
+  {
+    "id": "S01763",
+    "en": "Battle Time",
+    "fr": ""
+  },
+  {
+    "id": "S01764",
+    "en": "Play Time",
+    "fr": ""
+  },
+  {
+    "id": "S01765",
+    "en": "Max. Level",
+    "fr": ""
+  },
+  {
+    "id": "S01766",
+    "en": "Damage Dealt",
+    "fr": ""
+  },
+  {
+    "id": "S01767",
+    "en": "Damage Taken",
+    "fr": ""
+  },
+  {
+    "id": "S01768",
+    "en": "Bravery Gained",
+    "fr": ""
+  },
+  {
+    "id": "S01769",
+    "en": "Bravery Lost",
+    "fr": ""
+  },
+  {
+    "id": "S01770",
+    "en": "Average Damage",
+    "fr": ""
+  },
+  {
+    "id": "S01771",
+    "en": "Max. Bravery",
+    "fr": ""
+  },
+  {
+    "id": "S01772",
+    "en": "<U+001E>⼁Attack Count",
+    "fr": ""
+  },
+  {
+    "id": "S01773",
+    "en": "<U+001E>、Attack Count",
+    "fr": ""
+  },
+  {
+    "id": "S01774",
+    "en": "<U+001E>⼁Attack Hit Rate",
+    "fr": ""
+  },
+  {
+    "id": "S01775",
+    "en": "<U+001E>、Attack Hit Rate",
+    "fr": ""
+  },
+  {
+    "id": "S01776",
+    "en": "Distance Traveled",
+    "fr": ""
+  },
+  {
+    "id": "S01777",
+    "en": "Blows Blocked",
+    "fr": ""
+  },
+  {
+    "id": "S01778",
+    "en": "Blows Evaded",
+    "fr": ""
+  },
+  {
+    "id": "S01779",
+    "en": "EX Cores Obtained",
+    "fr": ""
+  },
+  {
+    "id": "S01780",
+    "en": "Unused",
+    "fr": ""
+  },
+  {
+    "id": "S01781",
+    "en": "Entered EX Mode",
+    "fr": ""
+  },
+  {
+    "id": "S01782",
+    "en": "HP Regenerated",
+    "fr": ""
+  },
+  {
+    "id": "S01783",
+    "en": "EX Burst Finishes",
+    "fr": ""
+  },
+  {
+    "id": "S01784",
+    "en": "Damage to Stage",
+    "fr": ""
+  },
+  {
+    "id": "S01785",
+    "en": "Drops",
+    "fr": ""
+  },
+  {
+    "id": "S01786",
+    "en": "Characters ranked by number of battles fought.",
+    "fr": ""
+  },
+  {
+    "id": "S01787",
+    "en": "Characters ranked by number of wireless battles fought.",
+    "fr": ""
+  },
+  {
+    "id": "S01788",
+    "en": "Characters ranked by number of victories.",
+    "fr": ""
+  },
+  {
+    "id": "S01789",
+    "en": "Number of victories ranked by opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S01790",
+    "en": "Number of victories ranked by opponent's maximum level.",
+    "fr": ""
+  },
+  {
+    "id": "S01791",
+    "en": "Characters ranked by number of losses.",
+    "fr": ""
+  },
+  {
+    "id": "S01792",
+    "en": "Number of losses ranked by opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S01793",
+    "en": "Characters ranked by time in battle.",
+    "fr": ""
+  },
+  {
+    "id": "S01794",
+    "en": "Characters ranked by time played.",
+    "fr": ""
+  },
+  {
+    "id": "S01795",
+    "en": "Characters ranked by their maximum levels.",
+    "fr": ""
+  },
+  {
+    "id": "S01796",
+    "en": "Characters ranked by the amount of damage dealt.",
+    "fr": ""
+  },
+  {
+    "id": "S01797",
+    "en": "Characters ranked by the amount of damage taken.",
+    "fr": ""
+  },
+  {
+    "id": "S01798",
+    "en": "Characters ranked by the amount of bravery gained.",
+    "fr": ""
+  },
+  {
+    "id": "S01799",
+    "en": "Characters ranked by the amount of bravery lost.",
+    "fr": ""
+  }
+]

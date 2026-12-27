@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "K02000",
+    "en": "Flash's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K02001",
+    "en": "Flash's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K02002",
+    "en": "Flash's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K02003",
+    "en": "Utter Chaos's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K02004",
+    "en": "Utter Chaos's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K02005",
+    "en": "Utter Chaos's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K02006",
+    "en": "Order of Emptiness",
+    "fr": ""
+  },
+  {
+    "id": "K02007",
+    "en": "Blackcrystal Sliver",
+    "fr": ""
+  },
+  {
+    "id": "K02008",
+    "en": "Demon Soul",
+    "fr": ""
+  },
+  {
+    "id": "K02009",
+    "en": "Sealed Darkness",
+    "fr": ""
+  },
+  {
+    "id": "K02010",
+    "en": "Moon Stone",
+    "fr": ""
+  },
+  {
+    "id": "K02011",
+    "en": "Voidshard",
+    "fr": ""
+  },
+  {
+    "id": "K02012",
+    "en": "Magicite Shard",
+    "fr": ""
+  },
+  {
+    "id": "K02013",
+    "en": "Materia",
+    "fr": ""
+  },
+  {
+    "id": "K02014",
+    "en": "Time Warp",
+    "fr": ""
+  },
+  {
+    "id": "K02015",
+    "en": "Star's Core",
+    "fr": ""
+  },
+  {
+    "id": "K02016",
+    "en": "Moonflow",
+    "fr": ""
+  },
+  {
+    "id": "K02017",
+    "en": "Entropy's Birth",
+    "fr": ""
+  },
+  {
+    "id": "K02018",
+    "en": "Promyvion Shard",
+    "fr": ""
+  },
+  {
+    "id": "K02019",
+    "en": "Sephira",
+    "fr": ""
+  },
+  {
+    "id": "K02020",
+    "en": "Fal'cie Husk",
+    "fr": ""
+  },
+  {
+    "id": "K02021",
+    "en": "Palamecian Gem",
+    "fr": ""
+  },
+  {
+    "id": "K02022",
+    "en": "Xande's Hatred",
+    "fr": ""
+  },
+  {
+    "id": "K02023",
+    "en": "Ghost",
+    "fr": ""
+  },
+  {
+    "id": "K02024",
+    "en": "Mallet",
+    "fr": ""
+  },
+  {
+    "id": "K02025",
+    "en": "Aries Recipe",
+    "fr": ""
+  },
+  {
+    "id": "K02026",
+    "en": "Taurus Recipe",
+    "fr": ""
+  },
+  {
+    "id": "K02027",
+    "en": "Gemini Recipe",
+    "fr": ""
+  },
+  {
+    "id": "K02028",
+    "en": "Cancer Recipe",
+    "fr": ""
+  },
+  {
+    "id": "K02029",
+    "en": "Leo Recipe",
+    "fr": ""
+  },
+  {
+    "id": "K02030",
+    "en": "Virgo Recipe",
+    "fr": ""
+  },
+  {
+    "id": "K02031",
+    "en": "Libra Recipe",
+    "fr": ""
+  },
+  {
+    "id": "K02032",
+    "en": "Scorpio Recipe",
+    "fr": ""
+  },
+  {
+    "id": "K02033",
+    "en": "Sagittarius Recipe",
+    "fr": ""
+  },
+  {
+    "id": "K02034",
+    "en": "Capricorn Recipe",
+    "fr": ""
+  },
+  {
+    "id": "K02035",
+    "en": "Aquarius Recipe",
+    "fr": ""
+  },
+  {
+    "id": "K02036",
+    "en": "Pisces Recipe",
+    "fr": ""
+  },
+  {
+    "id": "K02037",
+    "en": "Crystal Eye",
+    "fr": ""
+  },
+  {
+    "id": "K02038",
+    "en": "Warp Cube",
+    "fr": ""
+  },
+  {
+    "id": "K02039",
+    "en": "Wild Rose",
+    "fr": ""
+  },
+  {
+    "id": "K02040",
+    "en": "Wyvern Egg",
+    "fr": ""
+  },
+  {
+    "id": "K02041",
+    "en": "Noah's Lute",
+    "fr": ""
+  },
+  {
+    "id": "K02042",
+    "en": "Gnomish Bread",
+    "fr": ""
+  },
+  {
+    "id": "K02043",
+    "en": "Carnelian Signet",
+    "fr": ""
+  },
+  {
+    "id": "K02044",
+    "en": "Whisperweed",
+    "fr": ""
+  },
+  {
+    "id": "K02045",
+    "en": "Dragon Seal",
+    "fr": ""
+  },
+  {
+    "id": "K02046",
+    "en": "Omega Badge",
+    "fr": ""
+  },
+  {
+    "id": "K02047",
+    "en": "Delicious Fish",
+    "fr": ""
+  },
+  {
+    "id": "K02048",
+    "en": "Tintinnabulum",
+    "fr": ""
+  },
+  {
+    "id": "K02049",
+    "en": "Snowboard",
+    "fr": ""
+  },
+  {
+    "id": "K02050",
+    "en": "Shinra Card Key",
+    "fr": ""
+  },
+  {
+    "id": "K02051",
+    "en": "Occult Fan",
+    "fr": ""
+  },
+  {
+    "id": "K02052",
+    "en": "GF Eden",
+    "fr": ""
+  },
+  {
+    "id": "K02053",
+    "en": "Chocograph",
+    "fr": ""
+  },
+  {
+    "id": "K02054",
+    "en": "Strategy Guide",
+    "fr": ""
+  },
+  {
+    "id": "K02055",
+    "en": "Sphere",
+    "fr": ""
+  },
+  {
+    "id": "K02056",
+    "en": "Al Bhed Primer",
+    "fr": ""
+  },
+  {
+    "id": "K02057",
+    "en": "Automaton Parts",
+    "fr": ""
+  },
+  {
+    "id": "K02058",
+    "en": "Nethicite",
+    "fr": ""
+  },
+  {
+    "id": "K02059",
+    "en": "Pebble",
+    "fr": ""
+  },
+  {
+    "id": "K02060",
+    "en": "Tome of Memories",
+    "fr": ""
+  },
+  {
+    "id": "K02061",
+    "en": "Tome of Mysteries",
+    "fr": ""
+  },
+  {
+    "id": "K02062",
+    "en": "Tome of Lies",
+    "fr": ""
+  },
+  {
+    "id": "K02063",
+    "en": "Tome of the Farplane",
+    "fr": ""
+  },
+  {
+    "id": "K02064",
+    "en": "Tome of Men",
+    "fr": ""
+  },
+  {
+    "id": "K02065",
+    "en": "Tome of Silence",
+    "fr": ""
+  },
+  {
+    "id": "K02066",
+    "en": "Tome of the Orator",
+    "fr": ""
+  },
+  {
+    "id": "K02067",
+    "en": "Tome of Adventure",
+    "fr": ""
+  },
+  {
+    "id": "K02068",
+    "en": "Rusted Metal",
+    "fr": ""
+  },
+  {
+    "id": "K02069",
+    "en": "Shiny Metal",
+    "fr": ""
+  },
+  {
+    "id": "K02070",
+    "en": "Corel Ore",
+    "fr": ""
+  },
+  {
+    "id": "K02071",
+    "en": "Narshe Ore",
+    "fr": ""
+  },
+  {
+    "id": "K02072",
+    "en": "Gulg Steel",
+    "fr": ""
+  },
+  {
+    "id": "K02073",
+    "en": "Gagazet Steel",
+    "fr": ""
+  },
+  {
+    "id": "K02074",
+    "en": "Darksteel Ingot",
+    "fr": ""
+  },
+  {
+    "id": "K02075",
+    "en": "Brass Ingot",
+    "fr": ""
+  },
+  {
+    "id": "K02076",
+    "en": "Eureka Metal",
+    "fr": ""
+  },
+  {
+    "id": "K02077",
+    "en": "Figaro Gravel",
+    "fr": ""
+  },
+  {
+    "id": "K02078",
+    "en": "Yaschas Massif Gravel",
+    "fr": ""
+  },
+  {
+    "id": "K02079",
+    "en": "Basilisk Pebble",
+    "fr": ""
+  },
+  {
+    "id": "K02080",
+    "en": "Gargoyle Pebble",
+    "fr": ""
+  },
+  {
+    "id": "K02081",
+    "en": "Epitaph Stone",
+    "fr": ""
+  },
+  {
+    "id": "K02082",
+    "en": "Golem Stone",
+    "fr": ""
+  },
+  {
+    "id": "K02083",
+    "en": "Gorgon Eye",
+    "fr": ""
+  },
+  {
+    "id": "K02084",
+    "en": "Catoblepas Eye",
+    "fr": ""
+  },
+  {
+    "id": "K02085",
+    "en": "Sinspawn",
+    "fr": ""
+  },
+  {
+    "id": "K02086",
+    "en": "Mithra Tooth",
+    "fr": ""
+  },
+  {
+    "id": "K02087",
+    "en": "Bangaa Tooth",
+    "fr": ""
+  },
+  {
+    "id": "K02088",
+    "en": "Wererat Claw",
+    "fr": ""
+  },
+  {
+    "id": "K02089",
+    "en": "Silver Lobo Claw",
+    "fr": ""
+  },
+  {
+    "id": "K02090",
+    "en": "Sphinx Fang",
+    "fr": ""
+  },
+  {
+    "id": "K02091",
+    "en": "Cerberus Fang",
+    "fr": ""
+  },
+  {
+    "id": "K02092",
+    "en": "Kujata Horn",
+    "fr": ""
+  },
+  {
+    "id": "K02093",
+    "en": "Bahamut Horn",
+    "fr": ""
+  },
+  {
+    "id": "K02094",
+    "en": "Shinryu Claw",
+    "fr": ""
+  },
+  {
+    "id": "K02095",
+    "en": "Chocobo Chick Powder",
+    "fr": ""
+  },
+  {
+    "id": "K02096",
+    "en": "Chocobo Powder",
+    "fr": ""
+  },
+  {
+    "id": "K02097",
+    "en": "Skeleton Fragment",
+    "fr": ""
+  },
+  {
+    "id": "K02098",
+    "en": "Skull Knight Shard",
+    "fr": ""
+  },
+  {
+    "id": "K02099",
+    "en": "Unknown's Bone",
+    "fr": ""
+  },
+  {
+    "id": "K02100",
+    "en": "Dragon Lich Bone",
+    "fr": ""
+  },
+  {
+    "id": "K02101",
+    "en": "Bismarck Spine",
+    "fr": ""
+  },
+  {
+    "id": "K02102",
+    "en": "Syldra Spine",
+    "fr": ""
+  },
+  {
+    "id": "K02103",
+    "en": "Omega Skeleton",
+    "fr": ""
+  },
+  {
+    "id": "K02104",
+    "en": "Mandragora Twig",
+    "fr": ""
+  },
+  {
+    "id": "K02105",
+    "en": "Alraune Twig",
+    "fr": ""
+  },
+  {
+    "id": "K02106",
+    "en": "Rafflesia Vine",
+    "fr": ""
+  },
+  {
+    "id": "K02107",
+    "en": "Treant Branch",
+    "fr": ""
+  },
+  {
+    "id": "K02108",
+    "en": "Macalania Timber",
+    "fr": ""
+  },
+  {
+    "id": "K02109",
+    "en": "Golmore Timber",
+    "fr": ""
+  },
+  {
+    "id": "K02110",
+    "en": "Moore Log",
+    "fr": ""
+  },
+  {
+    "id": "K02111",
+    "en": "Elder Log",
+    "fr": ""
+  },
+  {
+    "id": "K02112",
+    "en": "Iifa Tree",
+    "fr": ""
+  },
+  {
+    "id": "K02113",
+    "en": "Flan Membrane",
+    "fr": ""
+  },
+  {
+    "id": "K02114",
+    "en": "Black Flan Membrane",
+    "fr": ""
+  },
+  {
+    "id": "K02115",
+    "en": "Sahagin Skin",
+    "fr": ""
+  },
+  {
+    "id": "K02116",
+    "en": "Lizardman Skin",
+    "fr": ""
+  },
+  {
+    "id": "K02117",
+    "en": "Coeurl Hide",
+    "fr": ""
+  },
+  {
+    "id": "K02118",
+    "en": "Chimera Hide",
+    "fr": ""
+  },
+  {
+    "id": "K02119",
+    "en": "Behemoth Leather",
+    "fr": ""
+  },
+  {
+    "id": "K02120",
+    "en": "Humbaba Leather",
+    "fr": ""
+  },
+  {
+    "id": "K02121",
+    "en": "Demonic Black Leather",
+    "fr": ""
+  },
+  {
+    "id": "K02122",
+    "en": "Glass Beads",
+    "fr": ""
+  },
+  {
+    "id": "K02123",
+    "en": "Oerba Beads",
+    "fr": ""
+  },
+  {
+    "id": "K02124",
+    "en": "Ore",
+    "fr": ""
+  },
+  {
+    "id": "K02125",
+    "en": "Polished Ore",
+    "fr": ""
+  },
+  {
+    "id": "K02126",
+    "en": "Floating Continent Gem",
+    "fr": ""
+  },
+  {
+    "id": "K02127",
+    "en": "Elemental Jewel",
+    "fr": ""
+  },
+  {
+    "id": "K02128",
+    "en": "Carbuncle's Gem",
+    "fr": ""
+  },
+  {
+    "id": "K02129",
+    "en": "Occurian Gem",
+    "fr": ""
+  },
+  {
+    "id": "K02130",
+    "en": "Huge Materia",
+    "fr": ""
+  },
+  {
+    "id": "K02131",
+    "en": "Fish Scale",
+    "fr": ""
+  },
+  {
+    "id": "K02132",
+    "en": "Delicious Fish Scale",
+    "fr": ""
+  },
+  {
+    "id": "K02133",
+    "en": "Aged Turtle Shell",
+    "fr": ""
+  },
+  {
+    "id": "K02134",
+    "en": "Ancient Turtle Shell",
+    "fr": ""
+  },
+  {
+    "id": "K02135",
+    "en": "Scorpion Shell",
+    "fr": ""
+  },
+  {
+    "id": "K02136",
+    "en": "Garchimacera Husk",
+    "fr": ""
+  },
+  {
+    "id": "K02137",
+    "en": "Taharka Husk",
+    "fr": ""
+  },
+  {
+    "id": "K02138",
+    "en": "Tiamat Carapace",
+    "fr": ""
+  },
+  {
+    "id": "K02139",
+    "en": "Eden's Cuirass",
+    "fr": ""
+  },
+  {
+    "id": "K02140",
+    "en": "Zombie Rag",
+    "fr": ""
+  },
+  {
+    "id": "K02141",
+    "en": "Ghost Rag",
+    "fr": ""
+  },
+  {
+    "id": "K02142",
+    "en": "Fine Cloth",
+    "fr": ""
+  },
+  {
+    "id": "K02143",
+    "en": "Silky Cloth",
+    "fr": ""
+  },
+  {
+    "id": "K02144",
+    "en": "Walse Fabric",
+    "fr": ""
+  },
+  {
+    "id": "K02145",
+    "en": "Troian Fabric",
+    "fr": ""
+  },
+  {
+    "id": "K02146",
+    "en": "Siren's Veil",
+    "fr": ""
+  },
+  {
+    "id": "K02147",
+    "en": "Shiva's Veil",
+    "fr": ""
+  },
+  {
+    "id": "K02148",
+    "en": "Rebel Army Flag",
+    "fr": ""
+  },
+  {
+    "id": "K02149",
+    "en": "Mu Fur",
+    "fr": ""
+  },
+  {
+    "id": "K02150",
+    "en": "Moogle Fur",
+    "fr": ""
+  },
+  {
+    "id": "K02151",
+    "en": "Cockatrice Feather",
+    "fr": ""
+  },
+  {
+    "id": "K02152",
+    "en": "Zu Feather",
+    "fr": ""
+  },
+  {
+    "id": "K02153",
+    "en": "Lamia's Locks",
+    "fr": ""
+  },
+  {
+    "id": "K02154",
+    "en": "Queen Lamia's Locks",
+    "fr": ""
+  },
+  {
+    "id": "K02155",
+    "en": "Ixion's Mane",
+    "fr": ""
+  },
+  {
+    "id": "K02156",
+    "en": "Sleipnir's Mane",
+    "fr": ""
+  },
+  {
+    "id": "K02157",
+    "en": "Kluya's Beard",
+    "fr": ""
+  },
+  {
+    "id": "K02158",
+    "en": "Guiding Light",
+    "fr": ""
+  },
+  {
+    "id": "K02159",
+    "en": "Wheel of Darkness",
+    "fr": ""
+  },
+  {
+    "id": "K02160",
+    "en": "The Youth's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K02161",
+    "en": "Lust for Power",
+    "fr": ""
+  },
+  {
+    "id": "K02162",
+    "en": "Onion",
+    "fr": ""
+  },
+  {
+    "id": "K02163",
+    "en": "Roaming Clouds",
+    "fr": ""
+  },
+  {
+    "id": "K02164",
+    "en": "Twin Form",
+    "fr": ""
+  },
+  {
+    "id": "K02165",
+    "en": "Lone Heart",
+    "fr": ""
+  },
+  {
+    "id": "K02166",
+    "en": "Splendor of the Wind",
+    "fr": ""
+  },
+  {
+    "id": "K02167",
+    "en": "Power of the Void",
+    "fr": ""
+  },
+  {
+    "id": "K02168",
+    "en": "Veiled Magic",
+    "fr": ""
+  },
+  {
+    "id": "K02169",
+    "en": "Fanatic's Leer",
+    "fr": ""
+  },
+  {
+    "id": "K02170",
+    "en": "True Past",
+    "fr": ""
+  },
+  {
+    "id": "K02171",
+    "en": "Life of the Planet",
+    "fr": ""
+  },
+  {
+    "id": "K02172",
+    "en": "Unshelled Bullet",
+    "fr": ""
+  },
+  {
+    "id": "K02173",
+    "en": "Gears of Time",
+    "fr": ""
+  },
+  {
+    "id": "K02174",
+    "en": "Theater Ticket",
+    "fr": ""
+  },
+  {
+    "id": "K02175",
+    "en": "God of Destruction",
+    "fr": ""
+  },
+  {
+    "id": "K02176",
+    "en": "Fayth's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K02177",
+    "en": "Medal of Honor",
+    "fr": ""
+  },
+  {
+    "id": "K02178",
+    "en": "Boiling Blood",
+    "fr": ""
+  },
+  {
+    "id": "K02179",
+    "en": "Gates of Judgment",
+    "fr": ""
+  },
+  {
+    "id": "K02180",
+    "en": "Price of Treachery",
+    "fr": ""
+  },
+  {
+    "id": "K02181",
+    "en": "Enkidu Feather",
+    "fr": ""
+  },
+  {
+    "id": "K02182",
+    "en": "Stretch Boxers",
+    "fr": ""
+  },
+  {
+    "id": "K02183",
+    "en": "Toe Jam Tragedy",
+    "fr": ""
+  },
+  {
+    "id": "K02184",
+    "en": "Braska's Sphere",
+    "fr": ""
+  },
+  {
+    "id": "K02185",
+    "en": "Tarragoner",
+    "fr": ""
+  },
+  {
+    "id": "K02186",
+    "en": "Galbana Lilies",
+    "fr": ""
+  },
+  {
+    "id": "K02187",
+    "en": "Survival Knife",
+    "fr": ""
+  },
+  {
+    "id": "K02188",
+    "en": "Scarletite",
+    "fr": ""
+  },
+  {
+    "id": "K02189",
+    "en": "Electrum",
+    "fr": ""
+  },
+  {
+    "id": "K02190",
+    "en": "Growth Seed",
+    "fr": ""
+  },
+  {
+    "id": "K02191",
+    "en": "Pink Tail",
+    "fr": ""
+  },
+  {
+    "id": "K02192",
+    "en": "Dusty Elixir",
+    "fr": ""
+  },
+  {
+    "id": "K02193",
+    "en": "Elixir",
+    "fr": ""
+  },
+  {
+    "id": "K02194",
+    "en": "Hi-Elixir",
+    "fr": ""
+  },
+  {
+    "id": "K02195",
+    "en": "Megalixir",
+    "fr": ""
+  },
+  {
+    "id": "K02196",
+    "en": "Gear Collection",
+    "fr": ""
+  },
+  {
+    "id": "K02197",
+    "en": "Joy of Conflict",
+    "fr": ""
+  },
+  {
+    "id": "K02198",
+    "en": "Rage of Conflict",
+    "fr": ""
+  },
+  {
+    "id": "K02199",
+    "en": "Sorrow of Conflict",
+    "fr": ""
+  },
+  {
+    "id": "K02200",
+    "en": "Delight of Conflict",
+    "fr": ""
+  },
+  {
+    "id": "K02201",
+    "en": "Training Ring",
+    "fr": ""
+  },
+  {
+    "id": "K02202",
+    "en": "Midgar Flower",
+    "fr": ""
+  },
+  {
+    "id": "K02203",
+    "en": "Valor of Qu'Bia",
+    "fr": ""
+  },
+  {
+    "id": "K02204",
+    "en": "Patience of Qu'Bia",
+    "fr": ""
+  },
+  {
+    "id": "K02205",
+    "en": "Spirit of Qu'Bia",
+    "fr": ""
+  },
+  {
+    "id": "K02206",
+    "en": "Frail Life",
+    "fr": ""
+  },
+  {
+    "id": "K02207",
+    "en": "Soul of Qu'Bia",
+    "fr": ""
+  },
+  {
+    "id": "K02208",
+    "en": "Fury of Qu'Bia",
+    "fr": ""
+  },
+  {
+    "id": "K02209",
+    "en": "Shock of Qu'Bia",
+    "fr": ""
+  },
+  {
+    "id": "K02210",
+    "en": "Hopes of Qu'Bia",
+    "fr": ""
+  },
+  {
+    "id": "K02211",
+    "en": "Havoc Soul",
+    "fr": ""
+  },
+  {
+    "id": "K02212",
+    "en": "Qu'Bia Gospel",
+    "fr": ""
+  },
+  {
+    "id": "K02213",
+    "en": "Qu'Bia Ring",
+    "fr": ""
+  },
+  {
+    "id": "K02214",
+    "en": "Qu'Bia Crystal",
+    "fr": ""
+  },
+  {
+    "id": "K02215",
+    "en": "<U+001E>ਁProof of Qu'Bia",
+    "fr": ""
+  },
+  {
+    "id": "K02216",
+    "en": "Qu'Bia Tail",
+    "fr": ""
+  },
+  {
+    "id": "K02217",
+    "en": "Ruin of Qu'Bia",
+    "fr": ""
+  },
+  {
+    "id": "K02218",
+    "en": "<U+001E>ਁAfter 15 Seconds",
+    "fr": ""
+  },
+  {
+    "id": "K02219",
+    "en": "<U+001E>ਁAfter 45 Seconds",
+    "fr": ""
+  },
+  {
+    "id": "K02220",
+    "en": "<U+001E>ਁAfter 60 Seconds",
+    "fr": ""
+  },
+  {
+    "id": "K02221",
+    "en": "<U+001E>ਁAfter 90 Seconds",
+    "fr": ""
+  },
+  {
+    "id": "K02222",
+    "en": "The Rotten",
+    "fr": ""
+  },
+  {
+    "id": "K02223",
+    "en": "The Derelict",
+    "fr": ""
+  },
+  {
+    "id": "K02224",
+    "en": "Soul of the Craven",
+    "fr": ""
+  },
+  {
+    "id": "K02225",
+    "en": "Soul of the Destroyer",
+    "fr": ""
+  },
+  {
+    "id": "K02226",
+    "en": "Soul of the Sovereign",
+    "fr": ""
+  },
+  {
+    "id": "K02227",
+    "en": "Puppeteer's Wheel",
+    "fr": ""
+  },
+  {
+    "id": "K02228",
+    "en": "Troubled Soul",
+    "fr": ""
+  },
+  {
+    "id": "K02229",
+    "en": "Perpetual Discord",
+    "fr": ""
+  },
+  {
+    "id": "K02230",
+    "en": "Eternal Discord",
+    "fr": ""
+  },
+  {
+    "id": "K02231",
+    "en": "Door to Despair",
+    "fr": ""
+  },
+  {
+    "id": "K02232",
+    "en": "Endless Despair",
+    "fr": ""
+  },
+  {
+    "id": "K02233",
+    "en": "Tyranny of Darkness",
+    "fr": ""
+  },
+  {
+    "id": "K02234",
+    "en": "Ruthless Atrocity",
+    "fr": ""
+  },
+  {
+    "id": "K02235",
+    "en": "<U+001E>ਁWakening Darkness",
+    "fr": ""
+  },
+  {
+    "id": "K02236",
+    "en": "Cursed Ring",
+    "fr": ""
+  },
+  {
+    "id": "K02237",
+    "en": "Diamond Necklace",
+    "fr": ""
+  },
+  {
+    "id": "K02238",
+    "en": "Diamond Studs",
+    "fr": ""
+  },
+  {
+    "id": "K02239",
+    "en": "Superstiff",
+    "fr": ""
+  },
+  {
+    "id": "K02240",
+    "en": "Supershine",
+    "fr": ""
+  },
+  {
+    "id": "K02241",
+    "en": "<U+001E>́HP ≦ 50%",
+    "fr": ""
+  },
+  {
+    "id": "K02242",
+    "en": "<U+001E>́HP ≦ 25%",
+    "fr": ""
+  },
+  {
+    "id": "K02243",
+    "en": "<U+001E>܁HP ≦ 50%",
+    "fr": ""
+  },
+  {
+    "id": "K02244",
+    "en": "<U+001E>܁HP ≦ 25%",
+    "fr": ""
+  },
+  {
+    "id": "K02245",
+    "en": "<U+001E>܁Empty EX Gauge",
+    "fr": ""
+  },
+  {
+    "id": "K02246",
+    "en": "Bronze Angel",
+    "fr": ""
+  },
+  {
+    "id": "K02247",
+    "en": "Silver Angel",
+    "fr": ""
+  },
+  {
+    "id": "K02248",
+    "en": "Gold Angel",
+    "fr": ""
+  },
+  {
+    "id": "K02249",
+    "en": "<U+001E>ࠁDamage time ≧ 5 sec",
+    "fr": ""
+  }
+]

@@ -1,0 +1,2781 @@
+[
+  {
+    "id": "PC0000",
+    "file": "port/host\\d012_json.cpp",
+    "type": "u16",
+    "en": ") return fail(",
+    "fr": ""
+  },
+  {
+    "id": "PC0001",
+    "file": "port/host\\d012_manikin_look.cpp",
+    "type": "u16",
+    "en": "Manikin",
+    "fr": ""
+  },
+  {
+    "id": "PC0002",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Hee hee hee hee\\u2015",
+    "fr": ""
+  },
+  {
+    "id": "PC0003",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Hmph.",
+    "fr": ""
+  },
+  {
+    "id": "PC0004",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Why me\\u2015",
+    "fr": ""
+  },
+  {
+    "id": "PC0005",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Aaah!",
+    "fr": ""
+  },
+  {
+    "id": "PC0006",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Ugh...",
+    "fr": ""
+  },
+  {
+    "id": "PC0007",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Tidus...",
+    "fr": ""
+  },
+  {
+    "id": "PC0008",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Ah\\u2015",
+    "fr": ""
+  },
+  {
+    "id": "PC0009",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Ah!",
+    "fr": ""
+  },
+  {
+    "id": "PC0010",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Ngh!",
+    "fr": ""
+  },
+  {
+    "id": "PC0011",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Hm?",
+    "fr": ""
+  },
+  {
+    "id": "PC0012",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Ngh...",
+    "fr": ""
+  },
+  {
+    "id": "PC0013",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Hwaaah-hohohoho!",
+    "fr": ""
+  },
+  {
+    "id": "PC0014",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Ngh\\u2015",
+    "fr": ""
+  },
+  {
+    "id": "PC0015",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Huh?",
+    "fr": ""
+  },
+  {
+    "id": "PC0016",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Ngh\\u2015",
+    "fr": ""
+  },
+  {
+    "id": "PC0017",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Nngh!",
+    "fr": ""
+  },
+  {
+    "id": "PC0018",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Let",
+    "fr": ""
+  },
+  {
+    "id": "PC0019",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Let them",
+    "fr": ""
+  },
+  {
+    "id": "PC0020",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Let them get",
+    "fr": ""
+  },
+  {
+    "id": "PC0021",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Let them get away",
+    "fr": ""
+  },
+  {
+    "id": "PC0022",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Hm!!",
+    "fr": ""
+  },
+  {
+    "id": "PC0023",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Ah!!",
+    "fr": ""
+  },
+  {
+    "id": "PC0024",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Ah...",
+    "fr": ""
+  },
+  {
+    "id": "PC0025",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Gaaah!",
+    "fr": ""
+  },
+  {
+    "id": "PC0026",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Ngh\\u2015",
+    "fr": ""
+  },
+  {
+    "id": "PC0027",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Heh heh heh... Ha ha ha...\\nHa ha ha ha ha!",
+    "fr": ""
+  },
+  {
+    "id": "PC0028",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Let me tell you one thing.",
+    "fr": ""
+  },
+  {
+    "id": "PC0029",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Ah\\u2015",
+    "fr": ""
+  },
+  {
+    "id": "PC0030",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Huh\\u2015?",
+    "fr": ""
+  },
+  {
+    "id": "PC0031",
+    "file": "port/host\\d012_voice_scenes.cpp",
+    "type": "u16",
+    "en": "Huh\\u2015",
+    "fr": ""
+  },
+  {
+    "id": "PC0032",
+    "file": "port/host\\d012_voices.cpp",
+    "type": "u16",
+    "en": "Not set",
+    "fr": ""
+  },
+  {
+    "id": "PC0033",
+    "file": "port/host/d012_versus_menu.cpp",
+    "type": "str",
+    "en": "Player vs Player (1-on-1)",
+    "fr": ""
+  },
+  {
+    "id": "PC0034",
+    "file": "port/host/d012_versus_menu.cpp",
+    "type": "str",
+    "en": "Fight a friend on a second controller, on a split screen.",
+    "fr": ""
+  },
+  {
+    "id": "PC0035",
+    "file": "port/host/d012_versus_menu.cpp",
+    "type": "str",
+    "en": "Player vs Player (Party)",
+    "fr": ""
+  },
+  {
+    "id": "PC0036",
+    "file": "port/host/d012_versus_menu.cpp",
+    "type": "str",
+    "en": "Party battles against a friend on a second controller, on a split screen.",
+    "fr": ""
+  },
+  {
+    "id": "PC0037",
+    "file": "port/host/d012_versus_menu.cpp",
+    "type": "str",
+    "en": "Training",
+    "fr": ""
+  },
+  {
+    "id": "PC0038",
+    "file": "port/host/d012_versus_menu.cpp",
+    "type": "str",
+    "en": "Practise your moves against an opponent, in a battle that never ends.",
+    "fr": ""
+  },
+  {
+    "id": "PC0039",
+    "file": "port/host/d012_versus_menu.cpp",
+    "type": "str",
+    "en": " rows):",
+    "fr": ""
+  },
+  {
+    "id": "PC0040",
+    "file": "port/host/d012_versus_menu.cpp",
+    "type": "str",
+    "en": "make parts",
+    "fr": ""
+  },
+  {
+    "id": "PC0041",
+    "file": "port/host/d012_versus_menu.cpp",
+    "type": "str",
+    "en": "texts on parts",
+    "fr": ""
+  },
+  {
+    "id": "PC0042",
+    "file": "port/host/d012_versus_menu.cpp",
+    "type": "str",
+    "en": "free parts",
+    "fr": ""
+  },
+  {
+    "id": "PC0043",
+    "file": "port/host/d012_versus_menu.cpp",
+    "type": "str",
+    "en": "attach again",
+    "fr": ""
+  },
+  {
+    "id": "PC0044",
+    "file": "port/host/d012_versus_menu.cpp",
+    "type": "str",
+    "en": "place texts",
+    "fr": ""
+  },
+  {
+    "id": "PC0045",
+    "file": "port/host/d012_title_quit.cpp",
+    "type": "str",
+    "en": "Close the game?",
+    "fr": ""
+  },
+  {
+    "id": "PC0046",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "NO_VOICE_OPTIONS",
+    "fr": ""
+  },
+  {
+    "id": "PC0047",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "Choose the Japanese disc image",
+    "fr": ""
+  },
+  {
+    "id": "PC0048",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "Japanese voices",
+    "fr": ""
+  },
+  {
+    "id": "PC0049",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "The .iso image of the Japanese release (NPJH50377). Its voices play in place of the ",
+    "fr": ""
+  },
+  {
+    "id": "PC0050",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "English ones; the text stays as it is.",
+    "fr": ""
+  },
+  {
+    "id": "PC0051",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "Open",
+    "fr": ""
+  },
+  {
+    "id": "PC0052",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "Up a folder",
+    "fr": ""
+  },
+  {
+    "id": "PC0053",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": " MB",
+    "fr": ""
+  },
+  {
+    "id": "PC0054",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "Japanese disc image",
+    "fr": ""
+  },
+  {
+    "id": "PC0055",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "Japanese voices",
+    "fr": ""
+  },
+  {
+    "id": "PC0056",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "Copying the image into the game's storage. This takes a minute or two.",
+    "fr": ""
+  },
+  {
+    "id": "PC0057",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": " of ",
+    "fr": ""
+  },
+  {
+    "id": "PC0058",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "Checking…",
+    "fr": ""
+  },
+  {
+    "id": "PC0059",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "Cancel",
+    "fr": ""
+  },
+  {
+    "id": "PC0060",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "Close",
+    "fr": ""
+  },
+  {
+    "id": "PC0061",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "The copy could not be put in place (",
+    "fr": ""
+  },
+  {
+    "id": "PC0062",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "Cancelled",
+    "fr": ""
+  },
+  {
+    "id": "PC0063",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "Cancelled. Nothing was copied.",
+    "fr": ""
+  },
+  {
+    "id": "PC0064",
+    "file": "port/host/d012_voices_menu.cpp",
+    "type": "str",
+    "en": "NO_VOICE_OPTIONS",
+    "fr": ""
+  },
+  {
+    "id": "PC0065",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " f380 %08X %08X %08X mo540 %d mo180 %d atk %08X hits %08X b5B0 %08X ai %d %d %d r12B4 %02X",
+    "fr": ""
+  },
+  {
+    "id": "PC0066",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Dummy",
+    "fr": ""
+  },
+  {
+    "id": "PC0067",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "CPU",
+    "fr": ""
+  },
+  {
+    "id": "PC0068",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Controller 2",
+    "fr": ""
+  },
+  {
+    "id": "PC0069",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "A dummy that does only what this tab says.",
+    "fr": ""
+  },
+  {
+    "id": "PC0070",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The game's CPU fights you.",
+    "fr": ""
+  },
+  {
+    "id": "PC0071",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "A second controller plays the opponent.",
+    "fr": ""
+  },
+  {
+    "id": "PC0072",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Stand",
+    "fr": ""
+  },
+  {
+    "id": "PC0073",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Jump",
+    "fr": ""
+  },
+  {
+    "id": "PC0074",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The dummy stays where it is.",
+    "fr": ""
+  },
+  {
+    "id": "PC0075",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The dummy jumps again each time it lands.",
+    "fr": ""
+  },
+  {
+    "id": "PC0076",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "None",
+    "fr": ""
+  },
+  {
+    "id": "PC0077",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Block",
+    "fr": ""
+  },
+  {
+    "id": "PC0078",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Dodge",
+    "fr": ""
+  },
+  {
+    "id": "PC0079",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Block after a hit",
+    "fr": ""
+  },
+  {
+    "id": "PC0080",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Dodge after a hit",
+    "fr": ""
+  },
+  {
+    "id": "PC0081",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Random",
+    "fr": ""
+  },
+  {
+    "id": "PC0082",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The dummy lets your attacks land.",
+    "fr": ""
+  },
+  {
+    "id": "PC0083",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The dummy blocks your attacks.",
+    "fr": ""
+  },
+  {
+    "id": "PC0084",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The dummy dodges your attacks.",
+    "fr": ""
+  },
+  {
+    "id": "PC0085",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The dummy blocks once one of your hits lands.",
+    "fr": ""
+  },
+  {
+    "id": "PC0086",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The dummy dodges once one of your hits lands.",
+    "fr": ""
+  },
+  {
+    "id": "PC0087",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The dummy blocks, dodges or does nothing.",
+    "fr": ""
+  },
+  {
+    "id": "PC0088",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Off",
+    "fr": ""
+  },
+  {
+    "id": "PC0089",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Right away",
+    "fr": ""
+  },
+  {
+    "id": "PC0090",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Random",
+    "fr": ""
+  },
+  {
+    "id": "PC0091",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The dummy does not recover when knocked away.",
+    "fr": ""
+  },
+  {
+    "id": "PC0092",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The dummy recovers in the air as soon as it can.",
+    "fr": ""
+  },
+  {
+    "id": "PC0093",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The dummy recovers at a random time, or not at all.",
+    "fr": ""
+  },
+  {
+    "id": "PC0094",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "None",
+    "fr": ""
+  },
+  {
+    "id": "PC0095",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Perfect",
+    "fr": ""
+  },
+  {
+    "id": "PC0096",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Random",
+    "fr": ""
+  },
+  {
+    "id": "PC0097",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "In a chase, the dummy never dodges.",
+    "fr": ""
+  },
+  {
+    "id": "PC0098",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "In a chase, the dummy dodges each attack at the right time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0099",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "In a chase, the dummy dodges with random timing, so some attacks land.",
+    "fr": ""
+  },
+  {
+    "id": "PC0100",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Minimal",
+    "fr": ""
+  },
+  {
+    "id": "PC0101",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Very Low",
+    "fr": ""
+  },
+  {
+    "id": "PC0102",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Low",
+    "fr": ""
+  },
+  {
+    "id": "PC0103",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Average",
+    "fr": ""
+  },
+  {
+    "id": "PC0104",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "High",
+    "fr": ""
+  },
+  {
+    "id": "PC0105",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Very High",
+    "fr": ""
+  },
+  {
+    "id": "PC0106",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Maximum",
+    "fr": ""
+  },
+  {
+    "id": "PC0107",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU plays at its weakest.",
+    "fr": ""
+  },
+  {
+    "id": "PC0108",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU plays very weakly.",
+    "fr": ""
+  },
+  {
+    "id": "PC0109",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU plays weakly.",
+    "fr": ""
+  },
+  {
+    "id": "PC0110",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU plays as it usually does.",
+    "fr": ""
+  },
+  {
+    "id": "PC0111",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU plays well.",
+    "fr": ""
+  },
+  {
+    "id": "PC0112",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU plays very well.",
+    "fr": ""
+  },
+  {
+    "id": "PC0113",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU plays at its best.",
+    "fr": ""
+  },
+  {
+    "id": "PC0114",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Random",
+    "fr": ""
+  },
+  {
+    "id": "PC0115",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Tactician",
+    "fr": ""
+  },
+  {
+    "id": "PC0116",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Valiant",
+    "fr": ""
+  },
+  {
+    "id": "PC0117",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Survivor",
+    "fr": ""
+  },
+  {
+    "id": "PC0118",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Cautious",
+    "fr": ""
+  },
+  {
+    "id": "PC0119",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Calm",
+    "fr": ""
+  },
+  {
+    "id": "PC0120",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Extreme",
+    "fr": ""
+  },
+  {
+    "id": "PC0121",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Conservative",
+    "fr": ""
+  },
+  {
+    "id": "PC0122",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Vicious",
+    "fr": ""
+  },
+  {
+    "id": "PC0123",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU's type is the one the game picked.",
+    "fr": ""
+  },
+  {
+    "id": "PC0124",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU fights as the Tactician type.",
+    "fr": ""
+  },
+  {
+    "id": "PC0125",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU fights as the Valiant type.",
+    "fr": ""
+  },
+  {
+    "id": "PC0126",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU fights as the Survivor type.",
+    "fr": ""
+  },
+  {
+    "id": "PC0127",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU fights as the Cautious type.",
+    "fr": ""
+  },
+  {
+    "id": "PC0128",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU fights as the Calm type.",
+    "fr": ""
+  },
+  {
+    "id": "PC0129",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU fights as the Extreme type.",
+    "fr": ""
+  },
+  {
+    "id": "PC0130",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU fights as the Conservative type.",
+    "fr": ""
+  },
+  {
+    "id": "PC0131",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The CPU fights as the Vicious type.",
+    "fr": ""
+  },
+  {
+    "id": "PC0132",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Normal",
+    "fr": ""
+  },
+  {
+    "id": "PC0133",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Refill",
+    "fr": ""
+  },
+  {
+    "id": "PC0134",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Infinite",
+    "fr": ""
+  },
+  {
+    "id": "PC0135",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "HP as in a battle. A knockout fills it again.",
+    "fr": ""
+  },
+  {
+    "id": "PC0136",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "HP fills again at the refill time and never reaches 0.",
+    "fr": ""
+  },
+  {
+    "id": "PC0137",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "HP stays full.",
+    "fr": ""
+  },
+  {
+    "id": "PC0138",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Normal",
+    "fr": ""
+  },
+  {
+    "id": "PC0139",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The maximum HP of the fighter's build.",
+    "fr": ""
+  },
+  {
+    "id": "PC0140",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The maximum HP is 1,000.",
+    "fr": ""
+  },
+  {
+    "id": "PC0141",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The maximum HP is 3,000.",
+    "fr": ""
+  },
+  {
+    "id": "PC0142",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The maximum HP is 5,000.",
+    "fr": ""
+  },
+  {
+    "id": "PC0143",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The maximum HP is 9,999.",
+    "fr": ""
+  },
+  {
+    "id": "PC0144",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Normal",
+    "fr": ""
+  },
+  {
+    "id": "PC0145",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery as in a battle.",
+    "fr": ""
+  },
+  {
+    "id": "PC0146",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery is set to 0 at the refill time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0147",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery is set to 100 at the refill time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0148",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery is set to 500 at the refill time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0149",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery is set to 1,000 at the refill time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0150",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery is set to 2,000 at the refill time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0151",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery is set to 5,000 at the refill time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0152",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery is set to 9,999 at the refill time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0153",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Normal",
+    "fr": ""
+  },
+  {
+    "id": "PC0154",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Full",
+    "fr": ""
+  },
+  {
+    "id": "PC0155",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Empty",
+    "fr": ""
+  },
+  {
+    "id": "PC0156",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The EX gauge as in a battle.",
+    "fr": ""
+  },
+  {
+    "id": "PC0157",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The EX gauge fills at the refill time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0158",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The EX gauge empties at the refill time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0159",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Normal",
+    "fr": ""
+  },
+  {
+    "id": "PC0160",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Level 1",
+    "fr": ""
+  },
+  {
+    "id": "PC0161",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Full",
+    "fr": ""
+  },
+  {
+    "id": "PC0162",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Empty",
+    "fr": ""
+  },
+  {
+    "id": "PC0163",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Does not drain",
+    "fr": ""
+  },
+  {
+    "id": "PC0164",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The Assist gauge as in a battle.",
+    "fr": ""
+  },
+  {
+    "id": "PC0165",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The Assist gauge is set to one level at the refill time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0166",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The Assist gauge fills at the refill time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0167",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The Assist gauge empties at the refill time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0168",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The Assist gauge does not drain over time.",
+    "fr": ""
+  },
+  {
+    "id": "PC0169",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Right away",
+    "fr": ""
+  },
+  {
+    "id": "PC0170",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "When the combo ends",
+    "fr": ""
+  },
+  {
+    "id": "PC0171",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Only on reset",
+    "fr": ""
+  },
+  {
+    "id": "PC0172",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The gauges are set again at once.",
+    "fr": ""
+  },
+  {
+    "id": "PC0173",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The gauges are set again once a combo ends.",
+    "fr": ""
+  },
+  {
+    "id": "PC0174",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The gauges are set only when the fight starts again.",
+    "fr": ""
+  },
+  {
+    "id": "PC0175",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Normal",
+    "fr": ""
+  },
+  {
+    "id": "PC0176",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Swapped",
+    "fr": ""
+  },
+  {
+    "id": "PC0177",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The fighters start where the stage puts them.",
+    "fr": ""
+  },
+  {
+    "id": "PC0178",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The fighters start in each other's places.",
+    "fr": ""
+  },
+  {
+    "id": "PC0179",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Off",
+    "fr": ""
+  },
+  {
+    "id": "PC0180",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "You",
+    "fr": ""
+  },
+  {
+    "id": "PC0181",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Opponent",
+    "fr": ""
+  },
+  {
+    "id": "PC0182",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Both",
+    "fr": ""
+  },
+  {
+    "id": "PC0183",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "No input display.",
+    "fr": ""
+  },
+  {
+    "id": "PC0184",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Your inputs, on the left.",
+    "fr": ""
+  },
+  {
+    "id": "PC0185",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The opponent's inputs, on the right (not the CPU's).",
+    "fr": ""
+  },
+  {
+    "id": "PC0186",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Your inputs on the left, the opponent's on the right.",
+    "fr": ""
+  },
+  {
+    "id": "PC0187",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "On",
+    "fr": ""
+  },
+  {
+    "id": "PC0188",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Off",
+    "fr": ""
+  },
+  {
+    "id": "PC0189",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Your hits' Bravery and HP damage, at the top right.",
+    "fr": ""
+  },
+  {
+    "id": "PC0190",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "No damage info.",
+    "fr": ""
+  },
+  {
+    "id": "PC0191",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Small",
+    "fr": ""
+  },
+  {
+    "id": "PC0192",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Medium",
+    "fr": ""
+  },
+  {
+    "id": "PC0193",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Large",
+    "fr": ""
+  },
+  {
+    "id": "PC0194",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Original",
+    "fr": ""
+  },
+  {
+    "id": "PC0195",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The pause menu at 60% of the game's size.",
+    "fr": ""
+  },
+  {
+    "id": "PC0196",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The pause menu at 70% of the game's size.",
+    "fr": ""
+  },
+  {
+    "id": "PC0197",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The pause menu at 85% of the game's size.",
+    "fr": ""
+  },
+  {
+    "id": "PC0198",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The pause menu at the game's own size.",
+    "fr": ""
+  },
+  {
+    "id": "PC0199",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Pause",
+    "fr": ""
+  },
+  {
+    "id": "PC0200",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Battle Setup",
+    "fr": ""
+  },
+  {
+    "id": "PC0201",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Opponent",
+    "fr": ""
+  },
+  {
+    "id": "PC0202",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Gauges",
+    "fr": ""
+  },
+  {
+    "id": "PC0203",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Display",
+    "fr": ""
+  },
+  {
+    "id": "PC0204",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Moves",
+    "fr": ""
+  },
+  {
+    "id": "PC0205",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Change fighters",
+    "fr": ""
+  },
+  {
+    "id": "PC0206",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Exit Training",
+    "fr": ""
+  },
+  {
+    "id": "PC0207",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Restore defaults",
+    "fr": ""
+  },
+  {
+    "id": "PC0208",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Save state",
+    "fr": ""
+  },
+  {
+    "id": "PC0209",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Load state",
+    "fr": ""
+  },
+  {
+    "id": "PC0210",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Keep the fight as it is now. Saving again replaces it.",
+    "fr": ""
+  },
+  {
+    "id": "PC0211",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Go back to the state you saved.",
+    "fr": ""
+  },
+  {
+    "id": "PC0212",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "No state saved yet. Choose Save state first.",
+    "fr": ""
+  },
+  {
+    "id": "PC0213",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Start the fight again. Select does the same.",
+    "fr": ""
+  },
+  {
+    "id": "PC0214",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Leave this fight for the character select.",
+    "fr": ""
+  },
+  {
+    "id": "PC0215",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Leave Training for the Battle Mode menu.",
+    "fr": ""
+  },
+  {
+    "id": "PC0216",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Your fighter",
+    "fr": ""
+  },
+  {
+    "id": "PC0217",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Your assist",
+    "fr": ""
+  },
+  {
+    "id": "PC0218",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Opponent",
+    "fr": ""
+  },
+  {
+    "id": "PC0219",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Opponent's assist",
+    "fr": ""
+  },
+  {
+    "id": "PC0220",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Stage",
+    "fr": ""
+  },
+  {
+    "id": "PC0221",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Rules",
+    "fr": ""
+  },
+  {
+    "id": "PC0222",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Judgment",
+    "fr": ""
+  },
+  {
+    "id": "PC0223",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Apply and Reload",
+    "fr": ""
+  },
+  {
+    "id": "PC0224",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Reset to Current",
+    "fr": ""
+  },
+  {
+    "id": "PC0225",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "This battle cannot be set up again.",
+    "fr": ""
+  },
+  {
+    "id": "PC0226",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Set this tab back as it first was.",
+    "fr": ""
+  },
+  {
+    "id": "PC0227",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "OFF4",
+    "fr": ""
+  },
+  {
+    "id": "PC0228",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "UTF8",
+    "fr": ""
+  },
+  {
+    "id": "PC0229",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Empty",
+    "fr": ""
+  },
+  {
+    "id": "PC0230",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "on the ground, ",
+    "fr": ""
+  },
+  {
+    "id": "PC0231",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "in the air, ",
+    "fr": ""
+  },
+  {
+    "id": "PC0232",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " with the stick ",
+    "fr": ""
+  },
+  {
+    "id": "PC0233",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " : type == ta::kHp ? ",
+    "fr": ""
+  },
+  {
+    "id": "PC0234",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " Bravery branch",
+    "fr": ""
+  },
+  {
+    "id": "PC0235",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "HP",
+    "fr": ""
+  },
+  {
+    "id": "PC0236",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery",
+    "fr": ""
+  },
+  {
+    "id": "PC0237",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "None",
+    "fr": ""
+  },
+  {
+    "id": "PC0238",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Fighter ",
+    "fr": ""
+  },
+  {
+    "id": "PC0239",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "This battle's",
+    "fr": ""
+  },
+  {
+    "id": "PC0240",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "None",
+    "fr": ""
+  },
+  {
+    "id": "PC0241",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "No Name",
+    "fr": ""
+  },
+  {
+    "id": "PC0242",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " + std::to_string(c.character) + ",
+    "fr": ""
+  },
+  {
+    "id": "PC0243",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "EN",
+    "fr": ""
+  },
+  {
+    "id": "PC0244",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "EN",
+    "fr": ""
+  },
+  {
+    "id": "PC0245",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "EN",
+    "fr": ""
+  },
+  {
+    "id": "PC0246",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " + error + ",
+    "fr": ""
+  },
+  {
+    "id": "PC0247",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Job",
+    "fr": ""
+  },
+  {
+    "id": "PC0248",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Dark Knight",
+    "fr": ""
+  },
+  {
+    "id": "PC0249",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Paladin",
+    "fr": ""
+  },
+  {
+    "id": "PC0250",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Mode",
+    "fr": ""
+  },
+  {
+    "id": "PC0251",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Normal",
+    "fr": ""
+  },
+  {
+    "id": "PC0252",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "EX Mode",
+    "fr": ""
+  },
+  {
+    "id": "PC0253",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Paradigm",
+    "fr": ""
+  },
+  {
+    "id": "PC0254",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Commando",
+    "fr": ""
+  },
+  {
+    "id": "PC0255",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Ravager",
+    "fr": ""
+  },
+  {
+    "id": "PC0256",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Medic",
+    "fr": ""
+  },
+  {
+    "id": "PC0257",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Form",
+    "fr": ""
+  },
+  {
+    "id": "PC0258",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Form ",
+    "fr": ""
+  },
+  {
+    "id": "PC0259",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery on the ground: ",
+    "fr": ""
+  },
+  {
+    "id": "PC0260",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery in the air: ",
+    "fr": ""
+  },
+  {
+    "id": "PC0261",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "HP on the ground: ",
+    "fr": ""
+  },
+  {
+    "id": "PC0262",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "HP in the air: ",
+    "fr": ""
+  },
+  {
+    "id": "PC0263",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": ", then ",
+    "fr": ""
+  },
+  {
+    "id": "PC0264",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "EX",
+    "fr": ""
+  },
+  {
+    "id": "PC0265",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Assist",
+    "fr": ""
+  },
+  {
+    "id": "PC0266",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Right away",
+    "fr": ""
+  },
+  {
+    "id": "PC0267",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Combo end",
+    "fr": ""
+  },
+  {
+    "id": "PC0268",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "On reset",
+    "fr": ""
+  },
+  {
+    "id": "PC0269",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "No drain",
+    "fr": ""
+  },
+  {
+    "id": "PC0270",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Ground",
+    "fr": ""
+  },
+  {
+    "id": "PC0271",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "  \\u2191",
+    "fr": ""
+  },
+  {
+    "id": "PC0272",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "  \\u2193",
+    "fr": ""
+  },
+  {
+    "id": "PC0273",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Air",
+    "fr": ""
+  },
+  {
+    "id": "PC0274",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "  \\u2191",
+    "fr": ""
+  },
+  {
+    "id": "PC0275",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "  \\u2193",
+    "fr": ""
+  },
+  {
+    "id": "PC0276",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Changes are not applied until you choose Apply and Reload.",
+    "fr": ""
+  },
+  {
+    "id": "PC0277",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Return to Game",
+    "fr": ""
+  },
+  {
+    "id": "PC0278",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Retry",
+    "fr": ""
+  },
+  {
+    "id": "PC0279",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "The attacks used in ",
+    "fr": ""
+  },
+  {
+    "id": "PC0280",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": ", the one in use now.",
+    "fr": ""
+  },
+  {
+    "id": "PC0281",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "    Branch",
+    "fr": ""
+  },
+  {
+    "id": "PC0282",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": ": HP branch of ",
+    "fr": ""
+  },
+  {
+    "id": "PC0283",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": ": Bravery branch of ",
+    "fr": ""
+  },
+  {
+    "id": "PC0284",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " has no HP branch.",
+    "fr": ""
+  },
+  {
+    "id": "PC0285",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " has no Bravery branch.",
+    "fr": ""
+  },
+  {
+    "id": "PC0286",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "HP branch of ",
+    "fr": ""
+  },
+  {
+    "id": "PC0287",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery branch of ",
+    "fr": ""
+  },
+  {
+    "id": "PC0288",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "HP attack ",
+    "fr": ""
+  },
+  {
+    "id": "PC0289",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery attack ",
+    "fr": ""
+  },
+  {
+    "id": "PC0290",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " Equipped now.",
+    "fr": ""
+  },
+  {
+    "id": "PC0291",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "font heap",
+    "fr": ""
+  },
+  {
+    "id": "PC0292",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "font heap: none made",
+    "fr": ""
+  },
+  {
+    "id": "PC0293",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": ") + (o.gauge ? (side == 0 ? ",
+    "fr": ""
+  },
+  {
+    "id": "PC0294",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": ") + o.key + ",
+    "fr": ""
+  },
+  {
+    "id": "PC0295",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Exit Training",
+    "fr": ""
+  },
+  {
+    "id": "PC0296",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Apply and Reload",
+    "fr": ""
+  },
+  {
+    "id": "PC0297",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Change fighters",
+    "fr": ""
+  },
+  {
+    "id": "PC0298",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "held at 0",
+    "fr": ""
+  },
+  {
+    "id": "PC0299",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "kept below the maximum",
+    "fr": ""
+  },
+  {
+    "id": "PC0300",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "State saved",
+    "fr": ""
+  },
+  {
+    "id": "PC0301",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Choose",
+    "fr": ""
+  },
+  {
+    "id": "PC0302",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Close",
+    "fr": ""
+  },
+  {
+    "id": "PC0303",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Change",
+    "fr": ""
+  },
+  {
+    "id": "PC0304",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Choose",
+    "fr": ""
+  },
+  {
+    "id": "PC0305",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Close",
+    "fr": ""
+  },
+  {
+    "id": "PC0306",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Change",
+    "fr": ""
+  },
+  {
+    "id": "PC0307",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Restore defaults",
+    "fr": ""
+  },
+  {
+    "id": "PC0308",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Close",
+    "fr": ""
+  },
+  {
+    "id": "PC0309",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Next value",
+    "fr": ""
+  },
+  {
+    "id": "PC0310",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Value before",
+    "fr": ""
+  },
+  {
+    "id": "PC0311",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Restore defaults",
+    "fr": ""
+  },
+  {
+    "id": "PC0312",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Close",
+    "fr": ""
+  },
+  {
+    "id": "PC0313",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "You",
+    "fr": ""
+  },
+  {
+    "id": "PC0314",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Opponent",
+    "fr": ""
+  },
+  {
+    "id": "PC0315",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Choose an attack",
+    "fr": ""
+  },
+  {
+    "id": "PC0316",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Change ",
+    "fr": ""
+  },
+  {
+    "id": "PC0317",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Opponent's attacks",
+    "fr": ""
+  },
+  {
+    "id": "PC0318",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Your attacks",
+    "fr": ""
+  },
+  {
+    "id": "PC0319",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Default moveset",
+    "fr": ""
+  },
+  {
+    "id": "PC0320",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Close",
+    "fr": ""
+  },
+  {
+    "id": "PC0321",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "You",
+    "fr": ""
+  },
+  {
+    "id": "PC0322",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Opponent",
+    "fr": ""
+  },
+  {
+    "id": "PC0323",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery",
+    "fr": ""
+  },
+  {
+    "id": "PC0324",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "HP",
+    "fr": ""
+  },
+  {
+    "id": "PC0325",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Your attacks > ",
+    "fr": ""
+  },
+  {
+    "id": "PC0326",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Opponent's attacks > ",
+    "fr": ""
+  },
+  {
+    "id": "PC0327",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " : t.pick_form + ",
+    "fr": ""
+  },
+  {
+    "id": "PC0328",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": ") + (t.pick_slot % 6 < 3 ? ",
+    "fr": ""
+  },
+  {
+    "id": "PC0329",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Air",
+    "fr": ""
+  },
+  {
+    "id": "PC0330",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "HP branch",
+    "fr": ""
+  },
+  {
+    "id": "PC0331",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Bravery branch",
+    "fr": ""
+  },
+  {
+    "id": "PC0332",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Equip",
+    "fr": ""
+  },
+  {
+    "id": "PC0333",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Back",
+    "fr": ""
+  },
+  {
+    "id": "PC0334",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Your fighter",
+    "fr": ""
+  },
+  {
+    "id": "PC0335",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Opponent",
+    "fr": ""
+  },
+  {
+    "id": "PC0336",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Choose",
+    "fr": ""
+  },
+  {
+    "id": "PC0337",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Look",
+    "fr": ""
+  },
+  {
+    "id": "PC0338",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Back",
+    "fr": ""
+  },
+  {
+    "id": "PC0339",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Your assist",
+    "fr": ""
+  },
+  {
+    "id": "PC0340",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Opponent's assist",
+    "fr": ""
+  },
+  {
+    "id": "PC0341",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Choose",
+    "fr": ""
+  },
+  {
+    "id": "PC0342",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Look",
+    "fr": ""
+  },
+  {
+    "id": "PC0343",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Back",
+    "fr": ""
+  },
+  {
+    "id": "PC0344",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " hit",
+    "fr": ""
+  },
+  {
+    "id": "PC0345",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " hits",
+    "fr": ""
+  },
+  {
+    "id": "PC0346",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " Bravery",
+    "fr": ""
+  },
+  {
+    "id": "PC0347",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " HP",
+    "fr": ""
+  },
+  {
+    "id": "PC0348",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Last hit: ",
+    "fr": ""
+  },
+  {
+    "id": "PC0349",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " HP",
+    "fr": ""
+  },
+  {
+    "id": "PC0350",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " Bravery",
+    "fr": ""
+  },
+  {
+    "id": "PC0351",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Combo: ",
+    "fr": ""
+  },
+  {
+    "id": "PC0352",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "  Brave Break",
+    "fr": ""
+  },
+  {
+    "id": "PC0353",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "EX +",
+    "fr": ""
+  },
+  {
+    "id": "PC0354",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": ", Assist +",
+    "fr": ""
+  },
+  {
+    "id": "PC0355",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Assist +",
+    "fr": ""
+  },
+  {
+    "id": "PC0356",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "Best combo: ",
+    "fr": ""
+  },
+  {
+    "id": "PC0357",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " | P1",
+    "fr": ""
+  },
+  {
+    "id": "PC0358",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": " | P2",
+    "fr": ""
+  },
+  {
+    "id": "PC0359",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "no music plays",
+    "fr": ""
+  },
+  {
+    "id": "PC0360",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "none at the fight's start",
+    "fr": ""
+  },
+  {
+    "id": "PC0361",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "another track",
+    "fr": ""
+  },
+  {
+    "id": "PC0362",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "a read of it was on at the fight's start",
+    "fr": ""
+  },
+  {
+    "id": "PC0363",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": "State saved",
+    "fr": ""
+  },
+  {
+    "id": "PC0364",
+    "file": "port/host/d012_training.cpp",
+    "type": "str",
+    "en": ", the sides swapped",
+    "fr": ""
+  },
+  {
+    "id": "PC0365",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "LABYRINTH.RUN",
+    "fr": ""
+  },
+  {
+    "id": "PC0366",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "MEMORY_STICK_DIR",
+    "fr": ""
+  },
+  {
+    "id": "PC0367",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "PSP",
+    "fr": ""
+  },
+  {
+    "id": "PC0368",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "SAVEDATA",
+    "fr": ""
+  },
+  {
+    "id": "PC0369",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": " PP; taken back",
+    "fr": ""
+  },
+  {
+    "id": "PC0370",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "no board (object ",
+    "fr": ""
+  },
+  {
+    "id": "PC0371",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "no save folder (\\",
+    "fr": ""
+  },
+  {
+    "id": "PC0372",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": " + text(g, root(g) + kGameName, 13u) + ",
+    "fr": ""
+  },
+  {
+    "id": "PC0373",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": ", memory stick \\",
+    "fr": ""
+  },
+  {
+    "id": "PC0374",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": " + memory_stick().string() + ",
+    "fr": ""
+  },
+  {
+    "id": "PC0375",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": ", pieces worn in the five sets ",
+    "fr": ""
+  },
+  {
+    "id": "PC0376",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "Continue saved run",
+    "fr": ""
+  },
+  {
+    "id": "PC0377",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "Discard run and start new",
+    "fr": ""
+  },
+  {
+    "id": "PC0378",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "Deletes the saved run and starts a new one.",
+    "fr": ""
+  },
+  {
+    "id": "PC0379",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "Cancel",
+    "fr": ""
+  },
+  {
+    "id": "PC0380",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "Returns to Battle Mode.",
+    "fr": ""
+  },
+  {
+    "id": "PC0381",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "Labyrinth",
+    "fr": ""
+  },
+  {
+    "id": "PC0382",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "You have a saved run.",
+    "fr": ""
+  },
+  {
+    "id": "PC0383",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "Your saved run cannot be continued: ",
+    "fr": ""
+  },
+  {
+    "id": "PC0384",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "it could not be read.",
+    "fr": ""
+  },
+  {
+    "id": "PC0385",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "it belongs to another save.",
+    "fr": ""
+  },
+  {
+    "id": "PC0386",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "Save run and exit.",
+    "fr": ""
+  },
+  {
+    "id": "PC0387",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "mode block:",
+    "fr": ""
+  },
+  {
+    "id": "PC0388",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "\\nobject ",
+    "fr": ""
+  },
+  {
+    "id": "PC0389",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": " work ",
+    "fr": ""
+  },
+  {
+    "id": "PC0390",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": " board state ",
+    "fr": ""
+  },
+  {
+    "id": "PC0391",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": " flags ",
+    "fr": ""
+  },
+  {
+    "id": "PC0392",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "\\nsave root ",
+    "fr": ""
+  },
+  {
+    "id": "PC0393",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": " section ",
+    "fr": ""
+  },
+  {
+    "id": "PC0394",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": "\\nboard buffer ",
+    "fr": ""
+  },
+  {
+    "id": "PC0395",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": " from ",
+    "fr": ""
+  },
+  {
+    "id": "PC0396",
+    "file": "port/host/d012_labyrinth.cpp",
+    "type": "str",
+    "en": " flags ",
+    "fr": ""
+  }
+]

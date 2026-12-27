@@ -336,14 +336,14 @@ bool picker_frame() {
     const bool back = layer.take_back();
     const ImGuiKey cancel = layer.confirm_south() ? ImGuiKey_GamepadFaceRight : ImGuiKey_GamepadFaceDown;
     const bool pad_back = ImGui::IsKeyPressed(cancel, false);
-    ui::begin_panel("##japanese-disc", "Choose the Japanese disc image", "Japanese voices", true);
+    ui::begin_panel("##japanese-disc", "Choisir l'image disque japonaise", "Voix japonaises", true);
     ui::begin_content();
     if (!p.error.empty()) ui::paragraph(p.error, ui::colors::kDanger);
     const ui::FileBrowser::Result result = p.browser->frame(back || pad_back);
     layer.set_description("The .iso image of the Japanese release (NPJH50377). Its voices play in place of the "
-                          "English ones; the text stays as it is.");
+                          "anglaises ; le texte reste inchang\u00E9.");
     ui::begin_footer();
-    ui::hints({{ui::Control::Confirm, "Open"}, {ui::Control::Back, "Up a folder"}});
+    ui::hints({{ui::Control::Confirm, "Ouvrir"}, {ui::Control::Back, "Dossier parent"}});
     ui::end_panel();
     if (result == ui::FileBrowser::Result::Browsing && !dropped) return true;
     p.folder = p.browser->folder();
@@ -381,7 +381,7 @@ Copy &copying() {
     return instance;
 }
 
-std::string megabytes(std::uint64_t bytes) { return std::to_string((bytes + (1u << 19)) >> 20) + " MB"; }
+std::string megabytes(std::uint64_t bytes) { return std::to_string((bytes + (1u << 19)) >> 20) + " Mo"; }
 
 bool copy_frame() {
     Copy &c = copying();
@@ -395,20 +395,20 @@ bool copy_frame() {
         error = c.error;
     }
     if (!running && error.empty()) return false;  // copied and chosen
-    ui::begin_panel("##japanese-copy", "Japanese disc image", "Japanese voices", true);
+    ui::begin_panel("##japanese-copy", "Image disque japonaise", "Voix japonaises", true);
     ui::begin_content();
     if (running) {
         const std::uint64_t done = c.progress.done;
         const std::uint64_t total = c.progress.total;
-        ui::paragraph("Copying the image into the game's storage. This takes a minute or two.");
+        ui::paragraph("Copie de l'image dans le stockage du jeu. Cela prend une \u00E0 deux minutes.");
         ui::progress_bar(total != 0u ? static_cast<float>(done) / static_cast<float>(total) : 0.0f,
-                         total != 0u ? megabytes(done) + " of " + megabytes(total) : std::string("Checking…"));
+                         total != 0u ? megabytes(done) + " sur " + megabytes(total) : std::string("V\u00E9rification\u2026"));
         if (back) c.progress.cancel = true;
     } else {
         ui::paragraph(error, ui::colors::kDanger);
     }
     ui::begin_footer();
-    ui::hints({{ui::Control::Back, running ? "Cancel" : "Close"}});
+    ui::hints({{ui::Control::Back, running ? "Annuler" : "Fermer"}});
     ui::end_panel();
     return running || !back;
 }
@@ -448,7 +448,7 @@ void open_picker() {
             std::error_code ec;
             if (!error) {
                 std::filesystem::rename(incoming, target, ec);
-                if (ec) error = "The copy could not be put in place (" + ec.message() + ").";
+                if (ec) error = "La copie n'a pas pu \u00EAtre install\u00E9e (" + ec.message() + ").";
             }
             if (error) std::filesystem::remove(incoming, ec);
             if (!error) {
@@ -461,7 +461,7 @@ void open_picker() {
         if (error) std::cout << "[voices] the Japanese disc not copied: " << *error << std::endl;
         {
             std::lock_guard guard(c.lock);
-            c.error = error ? (*error == "Cancelled" ? std::string("Cancelled. Nothing was copied.") : *error)
+            c.error = error ? (*error == "Annul\u00E9" ? std::string("Annul\u00E9. Rien n'a \u00E9t\u00E9 copi\u00E9.") : *error)
                             : std::string();
         }
         c.running = false;

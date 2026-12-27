@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S03400",
+    "en": "Technical controls",
+    "fr": ""
+  },
+  {
+    "id": "S03401",
+    "en": "A selectable character is chosen at random.",
+    "fr": ""
+  },
+  {
+    "id": "S03402",
+    "en": "<U+001E>老: One slot random\n<U+001E>、: All Random",
+    "fr": ""
+  },
+  {
+    "id": "S03403",
+    "en": "Select this to allow players to\nfreely choose a character to use.",
+    "fr": ""
+  },
+  {
+    "id": "S03404",
+    "en": "<U+001E>老: Reset highlighted slot\n<U+001E>、: Reset all slots",
+    "fr": ""
+  },
+  {
+    "id": "S03405",
+    "en": "A mode where the same character battles\nuntil they are defeated. Defeat the\nopposing team's captain to attain victory.",
+    "fr": ""
+  },
+  {
+    "id": "S03406",
+    "en": "A mode where each character participates\nin battle. The team with more victories wins.",
+    "fr": ""
+  },
+  {
+    "id": "S03407",
+    "en": "Cannot change party roster.\n*Party can be repositioned at any time.",
+    "fr": ""
+  },
+  {
+    "id": "S03408",
+    "en": "Please create a party.\n*Party roster cannot be changed in a gateway.",
+    "fr": ""
+  },
+  {
+    "id": "S03409",
+    "en": "Please choose a member. A party can\nconsist of one or more members.",
+    "fr": ""
+  },
+  {
+    "id": "S03410",
+    "en": "Create a party to fight.\n*Set CPU strength and levels on the next screen.",
+    "fr": ""
+  },
+  {
+    "id": "S03411",
+    "en": "Please create a party.\n*All character slots must be filled.",
+    "fr": ""
+  },
+  {
+    "id": "S03412",
+    "en": "Close the window to have settings reflected.",
+    "fr": ""
+  },
+  {
+    "id": "S03413",
+    "en": "<U+0010>膁<U+FF01>You cannot select this as\nit exceeds the level cap.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03414",
+    "en": "Select which form of Chaos to face.",
+    "fr": ""
+  },
+  {
+    "id": "S03415",
+    "en": "1st Form",
+    "fr": ""
+  },
+  {
+    "id": "S03416",
+    "en": "2nd Form",
+    "fr": ""
+  },
+  {
+    "id": "S03417",
+    "en": "Final Form",
+    "fr": ""
+  },
+  {
+    "id": "S03418",
+    "en": "<U+001E>ⴁJob Settings",
+    "fr": ""
+  },
+  {
+    "id": "S03419",
+    "en": "<U+001E>⸁Edit Party",
+    "fr": ""
+  },
+  {
+    "id": "S03420",
+    "en": "<U+001E>ⰁView Ruleset",
+    "fr": ""
+  },
+  {
+    "id": "S03421",
+    "en": "<U+001E>、Swap format",
+    "fr": ""
+  },
+  {
+    "id": "S03422",
+    "en": "Remove selected character from party\nand return to Battle Setup menu.",
+    "fr": ""
+  },
+  {
+    "id": "S03423",
+    "en": "Round <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S03424",
+    "en": "No Score",
+    "fr": ""
+  },
+  {
+    "id": "S03425",
+    "en": "Customization Menu",
+    "fr": ""
+  },
+  {
+    "id": "S03426",
+    "en": "◆Introduction",
+    "fr": ""
+  },
+  {
+    "id": "S03427",
+    "en": "◆Viewing Your Stats",
+    "fr": ""
+  },
+  {
+    "id": "S03428",
+    "en": "◆Chocobos and EXP Bonuses",
+    "fr": ""
+  },
+  {
+    "id": "S03429",
+    "en": "◆Chocobos and Play Plans",
+    "fr": ""
+  },
+  {
+    "id": "S03430",
+    "en": "◆Chocobos: When Happy",
+    "fr": ""
+  },
+  {
+    "id": "S03431",
+    "en": "◆Chocobos: When Noisy",
+    "fr": ""
+  },
+  {
+    "id": "S03432",
+    "en": "◇Equipping Abilities",
+    "fr": ""
+  },
+  {
+    "id": "S03433",
+    "en": "◇Equipping Items",
+    "fr": ""
+  },
+  {
+    "id": "S03434",
+    "en": "◇Equipping Accessories",
+    "fr": ""
+  },
+  {
+    "id": "S03435",
+    "en": "◇Equipping Summons",
+    "fr": ""
+  },
+  {
+    "id": "S03436",
+    "en": "◇Battlegen",
+    "fr": ""
+  },
+  {
+    "id": "S03437",
+    "en": "◇Accomplishments",
+    "fr": ""
+  },
+  {
+    "id": "S03438",
+    "en": "◇Shops",
+    "fr": ""
+  },
+  {
+    "id": "S03439",
+    "en": "Welcome to the <U+0010>膁<U+FF01>Customization Menu<U+001B>.\nI am your guide, a stone statue with no name.\n\nWhenever you see <U+0015>␹ on the <U+0010>脁<U+FF81>bottom right of the\nscreen<U+001B>, press <U+001E>☁<U+001E>✁ to <U+0010>脁<U+FF81>open the help manual<U+001B>.\n\nWhen the <U+0010>脁<U+FF81>color of the icon is different<U+001B>,\n<U+0010>膁<U+FF01>there is new information<U+001B> for you to read.\nIt's probably a good idea to check <U+0015>⌑ now and then.",
+    "fr": ""
+  },
+  {
+    "id": "S03440",
+    "en": "Below is a summary on how to view your stats.\nI hope you find it useful in your adventures.\n\n<U+0010>膁<U+FF01>★HP (hit points)<U+001B>\n　When HP falls to 0, the battle is lost.\n　<U+0010>脁<U+FF81>Decreases from HP attack damage<U+001B>.\n<U+0010>膁<U+FF01>★BRV (bravery points)<U+001B>\n　The character's <U+0010>脁<U+FF81>bravery at battle start<U+001B>.\n　Affects <U+0010>脁<U+FF81>the damage done by HP attacks<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03441",
+    "en": "<U+0010>膁<U+FF01>★ATK (attack power)<U+001B>\n　Affects <U+0010>脁<U+FF81>the damage dealt by bravery attacks<U+001B>.\n<U+0010>膁<U+FF01>★DEF (defensive power)<U+001B>\n　Affects <U+0010>脁<U+FF81>the damage taken from bravery attacks<U+001B>.\n<U+0010>膁<U+FF01>★CP (capacity points)<U+001B>\n　Necessary to <U+0010>脁<U+FF81>enable abilities<U+001B>.\n<U+0010>膁<U+FF01>★LUK (luck)<U+001B>\n　Affects <U+0010>脁<U+FF81>rates of item drops and Battlegen<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03442",
+    "en": "Me...know Chocobo words.\n\nRight bottom, there Chocobo.\n<U+0010>脁<U+FF81>You one battle, Chocobo one step.<U+001B>\n\nChocobo <U+0010>脁<U+FF81>find gysahl green<U+001B>, you <U+0010>脁<U+FF81>take EXP<U+001B>.\nThis call <U+0010>膁<U+FF01>EXP Bonus<U+001B>.\nChocobo <U+0010>脁<U+FF81>find chest<U+001B>, you <U+0010>脁<U+FF81>take treasure<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03443",
+    "en": "Chest too far walk?\nTreasure no like?\n<U+0010>膁<U+FF01>Play Plan<U+001B> change, you happy.\n\n<U+0010>膁<U+FF01>Play Plan<U+001B> ask you start:\n<U+0010>脁<U+FF81>\"What sort of gamer are you?\"<U+001B>\n\nYou want change Play Plan, this menu.\nYou go <U+0010>膁<U+FF01>Play Plan<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03444",
+    "en": "Chocobo walk one day.\nEnd day, chocobo sleep.\nWake up, start walk path again.\n\n<U+0010>脁<U+FF81>Chest you find path end.\nHow long path, that<U+001B> <U+0010>膁<U+FF01>Play Plan<U+001B>.\n\nCasual, <U+0010>脁<U+FF81>path short, treasure small<U+001B>.\nHardcore, <U+0010>脁<U+FF81>path long, treasure big<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03445",
+    "en": "Chocobo happy, he say \"♪\".\nLike find gysahl green.\nChocobo say <U+0010>脁<U+FF81>\"♪\"<U+001B> you <U+0010>脁<U+FF81>more EXP<U+001B>.\n\nChocobo happy when fly.\n\nYou <U+0010>脁<U+FF81>more battle<U+001B>.\nChocobo <U+0010>脁<U+FF81>more happy<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03446",
+    "en": "<U+0010>脁<U+FF81>Chocobo noisy?<U+001B>\nChocobo no mean harm.\n\nChange <U+0010>膁<U+FF01>Option<U+001B>.\nChocobo no more.\n\nChocobo help, that all.\nMe done. Finally...",
+    "fr": ""
+  },
+  {
+    "id": "S03447",
+    "en": "It looks as though you've learned a new ability.\n\nBut no matter how useful it might look,\nan ability means nothing unless you equip it.\nSo go to <U+0010>膁<U+FF01>Abilities<U+001B> to do just that.\n\nIf you want to learn more details,\ngo to Abilities and press <U+001E>☁<U+001E>✁.\nSOMEONE is just itching to tell you...",
+    "fr": ""
+  },
+  {
+    "id": "S03448",
+    "en": "Hmmm? <U+0010>脁<U+FF81>Obtained an item<U+001B>, have you!?\n\nWhat? You don't know how to equip it?\nThen it's better to show than to tell!\n\nFirst, go to the <U+0010>膁<U+FF01>Equipment<U+001B> menu!\n\nIf you still have no clue, press <U+001E>☁<U+001E>✁!",
+    "fr": ""
+  },
+  {
+    "id": "S03449",
+    "en": "You <U+0010>脁<U+FF81>got an accessory!<U+001B> Good!\n\nThere are many types of accessories,\neach having different effects.\n\nIf you have trouble equipping it,\npress <U+001E>☁<U+001E>✁ while you're in the\n<U+0010>膁<U+FF01>Accessories menu<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S03450",
+    "en": "You should have obtained a <U+0010>膁<U+FF01>Summonstone<U+001B>\nby now, right? You can use these stones to\nsummon friendly monsters that help you in battle.\n\nBe sure to press <U+001E>☁<U+001E>✁ while in the <U+0010>膁<U+FF01>Summons menu<U+001B>,\n'cause there's plenty of information on all of the\nmonsters that lend you a helping hand.",
+    "fr": ""
+  },
+  {
+    "id": "S03451",
+    "en": "I see you have witnessed the birth of <U+0010>膁<U+FF01>battlegen<U+001B>.\n\nWe at PSICOM shall oversee the debriefing in\nregards to the <U+0010>脁<U+FF81>basics of battlegen<U+001B>. How you\nuse this information is completely up to you.\n\nI suggest you move on to the Battlegen screen\nand press <U+001E>☁<U+001E>✁ for further details.",
+    "fr": ""
+  },
+  {
+    "id": "S03452",
+    "en": "Hahaaa! It is I, Biggs, having survived the storm of\nfirings that blew through this new title! <U+0010>脁<U+FF81>Fight\nthe Purge! May the Warring Triad burn those―<U+001B>\n\n...Ahem. Got a little carried away there. Well,\ncongrats on your first <U+0010>膁<U+FF01>accomplishment<U+001B>!\n\nPick Accomplishments from the menu and press<U+001E>☁<U+001E>✁.\nWe'll be nice and thorough with our teachings.",
+    "fr": ""
+  },
+  {
+    "id": "S03453",
+    "en": "Hey! I heard there's a new shop open!\nThat's good news, ya?\n\nHm? Bummed that I'm not Rikku?\n\nDon't be. Rikku's all fired up, ready to explain\neverything you need to know. Be sure to press<U+001E>☁<U+001E>✁\nwhen you get to the shop.",
+    "fr": ""
+  },
+  {
+    "id": "S03454",
+    "en": "Abilities",
+    "fr": ""
+  },
+  {
+    "id": "S03455",
+    "en": "◆Abilities: Basics",
+    "fr": ""
+  },
+  {
+    "id": "S03456",
+    "en": "◆Offensive Abilities: Ground",
+    "fr": ""
+  },
+  {
+    "id": "S03457",
+    "en": "◆Offensive Abilities: Midair",
+    "fr": ""
+  },
+  {
+    "id": "S03458",
+    "en": "◆Basic Abilities",
+    "fr": ""
+  },
+  {
+    "id": "S03459",
+    "en": "◆About CP",
+    "fr": ""
+  },
+  {
+    "id": "S03460",
+    "en": "◆Mastering Abilities",
+    "fr": ""
+  },
+  {
+    "id": "S03461",
+    "en": "◆Branching Abilities",
+    "fr": ""
+  },
+  {
+    "id": "S03462",
+    "en": "◆About the Command Chart",
+    "fr": ""
+  },
+  {
+    "id": "S03463",
+    "en": "◇Command Chart Icons",
+    "fr": ""
+  },
+  {
+    "id": "S03464",
+    "en": "I am Balthier, the leading man in this story.\nNow, about abilities, which is of course\na basic element in this game...<U+0010>脁<U+FF81>\nYou learn abilities as you level up, but you must\nequip them in order to use them<U+001B>. Simple, right?\n\nIf you want to use a variety of attacks,\nor move about freely in the battlefield,\nstart by equipping all the abilities you get.",
+    "fr": ""
+  },
+  {
+    "id": "S03465",
+    "en": "You should know that I focus on attack abilities.\n\nYou know the difference between the attacks, hm?\nBravery attacks use <U+001E>⼁ to take the foe's bravery,\nwhile HP attacks use <U+001E>、 to deal damage.\n\nAbilities must be equipped in appropriate slots.\nCheck <U+0015>⌑ every time you learn a new ability.\nAnd don't waste your energy overthinking things.",
+    "fr": ""
+  },
+  {
+    "id": "S03466",
+    "en": "<U+0010>膁<U+FF01>LAND ABILITY<U+001B> is for ground-based attacks. The\ncontrols will vary based on where it's equipped.\nSet them your way. It's your customization.<U+0010>脁<U+FF81>\n　<U+001E>⼁          Press button\n　<U+0015>⌡<U+001E>⼁  Analog stick towards foe + button\n　<U+0015>⌤<U+001E>⼁  Analog stick away from foe + button<U+001B>\nAsk Fran now about midair attacks. There aren't\nmany Vieras nice enough to teach you.",
+    "fr": ""
+  },
+  {
+    "id": "S03467",
+    "en": "Not many sky pirates who only lecture without\nactually fighting, either.\n\n<U+0010>膁<U+FF01>AIR ABILITY<U+001B> is for midair attacks. The controls\nmay look similar, but are not completely the same.<U+0010>脁<U+FF81>\n\n　<U+001E>⼁      Press button\n　<U+0015>⌱  Analog stick up + button\n　<U+0015>⌳  Analog stick down + button<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03468",
+    "en": "If you're unaccustomed to battle, <U+0010>脁<U+FF81>don't equip\nabilities that need tilting up or towards the\nenemy; only equip abilities that need tilting\ndown or away from the enemy<U+001B>.\nIf you ever <U+0010>脁<U+FF81>disable the Lock-On by accident,\nyou won't be able to use abilities that\ninvolve tilting the analog stick<U+001B>.\n\n...So many students here today.",
+    "fr": ""
+  },
+  {
+    "id": "S03469",
+    "en": "Students? You mean gawkers?\n\nNow I will explain <U+0010>膁<U+FF01>basic abilities<U+001B>. These are\nthe miscellaneous abilities other than attacks.\n\nFirst up are <U+0010>膁<U+FF01>action abilities<U+001B>. Moves such as\n<U+0010>脁<U+FF81>recovering and blocking<U+001B> fall into this category.\nBut you start with the basics already equipped,\nso no need to fret over these for a while.",
+    "fr": ""
+  },
+  {
+    "id": "S03470",
+    "en": "Next up are the <U+0010>膁<U+FF01>support abilities<U+001B>.\n\nThese are comprised of convenient moves that\ndon't get in the way, such as <U+0010>脁<U+FF81>automatic recovery<U+001B>.\n\nRecommended for those kitty cats out there\nwho aren't good at battle.",
+    "fr": ""
+  },
+  {
+    "id": "S03471",
+    "en": "And lastly, there are the <U+0010>膁<U+FF01>extra abilities<U+001B>.\nThe skills that <U+0010>脁<U+FF81>tickle your fetish<U+001B>―\nmuch like a woman full of secrets.\n\nThey require a measure of capacity to obtain.\nYou might not exactly have what it takes.\n\nDo I have what it takes, you ask? I told you\nI'm the leading man. Did you forget already?",
+    "fr": ""
+  },
+  {
+    "id": "S03472",
+    "en": "The leading man in tutorials... At least it's new.\n\nIt's easy to think of what is possible, but\nit's vital to know that some things are not.\n\nThe truth is <U+0010>脁<U+FF81>you need CP to use abilities<U+001B>.\nBecause if you are short on CP, your new\nabilities can't be equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S03473",
+    "en": "<U+0010>脁<U+FF81>You gain CP by leveling up<U+001B>, but\nif you can't wait, you might want to\nconsider unequipping unused abilities.\n\nYou may eventually find accessories that\nadd to your CP. But what's best is for you\nto master your abilities.\n\nAnd for that, it's back to Mr. Spotlight.",
+    "fr": ""
+  },
+  {
+    "id": "S03474",
+    "en": "I beg your pardon, but I'm busier than I look.\nSo let's make this quick―I only have one body.\n\nYou must <U+0010>脁<U+FF81>accrue AP to master an ability<U+001B>.\nMastering lessens the CP needed to equip it.\nYou may even learn a new ability.\n\n<U+0010>脁<U+FF81>AP is gained by winning battles, but only for\nabilities that you have equipped<U+001B>. Make sense?",
+    "fr": ""
+  },
+  {
+    "id": "S03475",
+    "en": "There are some tricks in earning more AP.\n\nOne such trick is to <U+0010>脁<U+FF81>meet the<U+001B> <U+0010>膁<U+FF01>AP Chance<U+001B>\ncondition that shows at the start of battle.\n\nYou can also <U+0010>脁<U+FF81>equip the same attacks in\ntwo slots to double your AP earnings<U+001B>.\nEquip them in three slots to triple it.\nIt's worth trying if you have extra CP.",
+    "fr": ""
+  },
+  {
+    "id": "S03476",
+    "en": "Lastly, let's talk about <U+0010>膁<U+FF01>branching abilities<U+001B>.\n\nSome abilities can immediately be <U+0010>脁<U+FF81>followed\nby a branching ability<U+001B>.\n\nAttacks are most effective when you start with\nfast bravery attacks that lead into HP attacks\n―but you knew that by now, didn't you?",
+    "fr": ""
+  },
+  {
+    "id": "S03477",
+    "en": "<U+0010>脁<U+FF81>Most branching abilities are learned by\nmastering the root attack ability<U+001B>.\n\nWhen you master an ability and another\nbecomes available, <U+0015>⊋ will appear in the\nability's display.\n\nAnd remember to press <U+001E>老 to mark the ability\nwith an \"E\"―or else it's not equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S03478",
+    "en": "Fran, aren't you forgetting the <U+0010>膁<U+FF01>command chart<U+001B>?\n\n<U+0010>脁<U+FF81>Press <U+001E>、 at the attack abilities screen to\nview the combo chart for the selected skill<U+001B>.\n\nControls vary, requiring you to tap rapidly,\nwatch your timing, or hold and release.\n\nNo harm in taking the time to remember.",
+    "fr": ""
+  },
+  {
+    "id": "S03479",
+    "en": "...And that about covers it for abilities.\n\nRemember that customization is about building\na character to your specifications. Do some\nthinking here before regretting it in battle.\n\nI'm off. I'm going to do as I please.\nI suggest you do the same.",
+    "fr": ""
+  },
+  {
+    "id": "S03480",
+    "en": "Here is the command chart...just in case\nour hero fell short in his explanation.\n\n<U+0015>≛ … The attack can crush defenses\n<U+0015>≙ … The attack can block other attacks\n<U+0015>≚ … The attack grants invincibility\n<U+0015>≜ … The attack pulls foe towards you\n<U+0015>≝ … The attack will destroy stage elements",
+    "fr": ""
+  },
+  {
+    "id": "S03481",
+    "en": "<U+0015>≔ … When far from the opponent\n<U+0015>≕ … When near the opponent\n<U+0015>≞ … When foe is at a higher altitude\n<U+0015>≡ … When foe is at a lower altitude\n\n<U+0015>≢ … When you have a high BRV\n<U+0015>≣ … When you have a normal amount of BRV\n<U+0015>≤ … When you have low BRV",
+    "fr": ""
+  },
+  {
+    "id": "S03482",
+    "en": "<U+0015>≋ … Tilting up the analog stick\n<U+0015>≌ … Tilting down the analog stick\n<U+0015>≖ … Tilting analog stick towards the foe\n<U+0015>≗ … Tilting analog stick away from the foe\n<U+0015>≘ … Needs precise timing to succeed\n<U+0015>≑ … Succeeds when attack is blocked\n<U+0015>≍ … Press the button repeatedly\n<U+0015>≎ … Press and hold the button\n<U+0015>⍒ … Hold down the button, then release",
+    "fr": ""
+  },
+  {
+    "id": "S03483",
+    "en": "<U+0015>≁ … <U+001E>⼁ on the ground/weak\n<U+0015>≂ … <U+001E>⼁ on the ground/medium\n<U+0015>≃ … <U+001E>⼁ on the ground/strong\n\n<U+0015>≄ … <U+001E>⼁ in the air/weak\n<U+0015>≅ … <U+001E>⼁ in the air/medium\n<U+0015>≆ … <U+001E>⼁ in the air/strong",
+    "fr": ""
+  },
+  {
+    "id": "S03484",
+    "en": "<U+0015>≇ … Press <U+001E>⼁ while on the ground\n<U+0015>≈ … Press <U+001E>⼁ while in the air\n\n<U+0015>≉ … Press <U+001E>、 while on the ground\n<U+0015>≊ … Press <U+001E>、 while in the air\n\n<U+0015>⊍ … Press <U+001E>㄁ while on the ground\n<U+0015>⊎ … Press <U+001E>㄁ while in the air",
+    "fr": ""
+  },
+  {
+    "id": "S03485",
+    "en": "<U+0015>⊒ … Press <U+001E>⸁ while in the air\n\n<U+0015>⊂ … One additional input\n<U+0015>⊃ … Two additional inputs\n\n<U+0015>⊇ … In EX Mode only\n<U+0015>⊆ … When switching weapons\n<U+0015>⎄ … Forced combo",
+    "fr": ""
+  },
+  {
+    "id": "S03486",
+    "en": "Equipment",
+    "fr": ""
+  },
+  {
+    "id": "S03487",
+    "en": "◆Item Basics",
+    "fr": ""
+  },
+  {
+    "id": "S03488",
+    "en": "◆Restrictions by Category",
+    "fr": ""
+  },
+  {
+    "id": "S03489",
+    "en": "◆Restrictions by Level",
+    "fr": ""
+  },
+  {
+    "id": "S03490",
+    "en": "◆Exclusive Equipment",
+    "fr": ""
+  },
+  {
+    "id": "S03491",
+    "en": "◆Special Effects",
+    "fr": ""
+  },
+  {
+    "id": "S03492",
+    "en": "What? You want to know about items, you say?\nWe went over this in the last title!\n\n　<U+0010>膁<U+FF01><U+001E>ᘁ (weapon): Mainly raises attack\n　<U+001E>ᜁ (hand): Mainly raises defense\n　<U+001E>᠁ (head): Mainly raises bravery\n　<U+001E>ᤁ (body): Mainly raises HP<U+001B>\n\nHave you already forgotten these basics?",
+    "fr": ""
+  },
+  {
+    "id": "S03493",
+    "en": "Do not tell me you need to be reminded that\n<U+0010>脁<U+FF81>you can use gil to buy items at shops<U+001B>, or that\n<U+0010>脁<U+FF81>an item can be simultaneously worn by everyone<U+001B>!\n\nOr do you dare tell me that you recognize not\nthe futility in wearing boots on your hands?\n\nWell, you've no business handling items!\nI've nothing to teach a lout such as you!",
+    "fr": ""
+  },
+  {
+    "id": "S03494",
+    "en": "Just one moment, Steiner!\nWe must lend a hand to those in need.\nDo we need a reason to help someone?\n\nAllow me to explain about <U+0010>膁<U+FF01>equipment limits<U+001B>.\n\nSelect an item and press <U+001E>、.\nI hope you can see a list of the characters\nthat can equip that item.",
+    "fr": ""
+  },
+  {
+    "id": "S03495",
+    "en": "Indeed, <U+0010>脁<U+FF81>not everybody can use every item<U+001B>.\n\nSo do use caution at the shops.\nYou can learn more through <U+0010>脁<U+FF81>Battle Tips<U+001B>\nin the <U+0010>膁<U+FF01>Customization Menu<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03496",
+    "en": "I beg for your forgiveness, Your Highness!\nOf course! To aid the meek is chivalrous!\n\nSo! Have you now the knowledge regarding\nequipment limits? I, of course, am a knight,\nand therefore, I am able to equip all swords―\n\n...except for this blasted Excalibur!?",
+    "fr": ""
+  },
+  {
+    "id": "S03497",
+    "en": "What? My level is insufficient, you say!?\n<U+0010>脁<U+FF81>\nBut of course! I had forgotten that certain\nequipment requires the wearer to be at least\nlevel 30, 60, 90, or 100.\n<U+001B>\nBut you need not fret! All one must do is continue\nto train and level up. There will come a day when\nyou (and I) can truly wield any sword!",
+    "fr": ""
+  },
+  {
+    "id": "S03498",
+    "en": "Steiner... I am sorry to say this, but\nthere are swords that even you can't wield.\n\n<U+0010>膁<U+FF01>Exclusive equipment<U+001B> <U+0010>脁<U+FF81>can only be equipped\nby specific characters<U+001B>. Such items may\nbe weak at first, but with enough materials\nand trading, they can become powerful.\n\nIf you find one, make sure to hold on to it!",
+    "fr": ""
+  },
+  {
+    "id": "S03499",
+    "en": "Your insights are as sharp as ever, Your Highness!\nI am so ashamed of my ineptitude...\nPlease allow me to try explaining about special\neffects on items!\n\n<U+0010>脁<U+FF81>Some items have effects that are similar to the effects\nof an accessory<U+001B>. Be sure to check an item's effects\nbefore equipping them. For further details,\ndo <U+0010>膁<U+FF01>consult the Accessories manual<U+001B>.",
+    "fr": ""
+  }
+]

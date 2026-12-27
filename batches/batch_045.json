@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S04400",
+    "en": "Don't move!",
+    "fr": ""
+  },
+  {
+    "id": "S04401",
+    "en": "Another danger!?",
+    "fr": ""
+  },
+  {
+    "id": "S04402",
+    "en": "Don't worry about it.",
+    "fr": ""
+  },
+  {
+    "id": "S04403",
+    "en": "Get out of the way!",
+    "fr": ""
+  },
+  {
+    "id": "S04404",
+    "en": "Run towards it!",
+    "fr": ""
+  },
+  {
+    "id": "S04405",
+    "en": "Blasted Chocobo head!",
+    "fr": ""
+  },
+  {
+    "id": "S04406",
+    "en": "Follow him.",
+    "fr": ""
+  },
+  {
+    "id": "S04407",
+    "en": "Aren't you hungry?",
+    "fr": ""
+  },
+  {
+    "id": "S04408",
+    "en": "The cafeteria has good hot dogs.",
+    "fr": ""
+  },
+  {
+    "id": "S04409",
+    "en": "They're about to get me!",
+    "fr": ""
+  },
+  {
+    "id": "S04410",
+    "en": "You can lose them!",
+    "fr": ""
+  },
+  {
+    "id": "S04411",
+    "en": "Fight back!",
+    "fr": ""
+  },
+  {
+    "id": "S04412",
+    "en": "Thank you for this meal.",
+    "fr": ""
+  },
+  {
+    "id": "S04413",
+    "en": "Someone's spamming me.",
+    "fr": ""
+  },
+  {
+    "id": "S04414",
+    "en": "Just ignore it.",
+    "fr": ""
+  },
+  {
+    "id": "S04415",
+    "en": "You have the wrong person.",
+    "fr": ""
+  },
+  {
+    "id": "S04416",
+    "en": "All kinds of moogles out there.",
+    "fr": ""
+  },
+  {
+    "id": "S04417",
+    "en": "This has to be spam, too.",
+    "fr": ""
+  },
+  {
+    "id": "S04418",
+    "en": "No more, please.",
+    "fr": ""
+  },
+  {
+    "id": "S04419",
+    "en": "Unsubscribe.",
+    "fr": ""
+  },
+  {
+    "id": "S04420",
+    "en": "Two is enough.",
+    "fr": ""
+  },
+  {
+    "id": "S04421",
+    "en": "Spammer isn't stopping!",
+    "fr": ""
+  },
+  {
+    "id": "S04422",
+    "en": "(What's Mognet doing?)",
+    "fr": ""
+  },
+  {
+    "id": "S04423",
+    "en": "(Commercialism at its worst)",
+    "fr": ""
+  },
+  {
+    "id": "S04424",
+    "en": "(The CEO's gonna hear from me)",
+    "fr": ""
+  },
+  {
+    "id": "S04425",
+    "en": "He's going to tell me a scary story.",
+    "fr": ""
+  },
+  {
+    "id": "S04426",
+    "en": "You? Really?",
+    "fr": ""
+  },
+  {
+    "id": "S04427",
+    "en": "Let's hear it.",
+    "fr": ""
+  },
+  {
+    "id": "S04428",
+    "en": "I want to hear a fun story.",
+    "fr": ""
+  },
+  {
+    "id": "S04429",
+    "en": "He insists on telling a scary story.",
+    "fr": ""
+  },
+  {
+    "id": "S04430",
+    "en": "Fine. Go ahead.",
+    "fr": ""
+  },
+  {
+    "id": "S04431",
+    "en": "Your existence scares me.",
+    "fr": ""
+  },
+  {
+    "id": "S04432",
+    "en": "You don't know what a horror story is.",
+    "fr": ""
+  },
+  {
+    "id": "S04433",
+    "en": "That was his scary story.",
+    "fr": ""
+  },
+  {
+    "id": "S04434",
+    "en": "I have lost all hope in you.",
+    "fr": ""
+  },
+  {
+    "id": "S04435",
+    "en": "You should learn a real horror story.",
+    "fr": ""
+  },
+  {
+    "id": "S04436",
+    "en": "The snap ruined it for me.",
+    "fr": ""
+  },
+  {
+    "id": "S04437",
+    "en": "He's going to tell a fun story now.",
+    "fr": ""
+  },
+  {
+    "id": "S04438",
+    "en": "Looking forward to it.",
+    "fr": ""
+  },
+  {
+    "id": "S04439",
+    "en": "That suits you better.",
+    "fr": ""
+  },
+  {
+    "id": "S04440",
+    "en": "Nah, let's hear the scary story.",
+    "fr": ""
+  },
+  {
+    "id": "S04441",
+    "en": "He still wants to tell a scary story.",
+    "fr": ""
+  },
+  {
+    "id": "S04442",
+    "en": "That last one was scary.",
+    "fr": ""
+  },
+  {
+    "id": "S04443",
+    "en": "You're hopeless.",
+    "fr": ""
+  },
+  {
+    "id": "S04444",
+    "en": "What's a cassette?",
+    "fr": ""
+  },
+  {
+    "id": "S04445",
+    "en": "I'll show you 'scary.'",
+    "fr": ""
+  },
+  {
+    "id": "S04446",
+    "en": "I'm actually a ghost.",
+    "fr": ""
+  },
+  {
+    "id": "S04447",
+    "en": "I like to eat moogles.",
+    "fr": ""
+  },
+  {
+    "id": "S04448",
+    "en": "You don't really exist.",
+    "fr": ""
+  },
+  {
+    "id": "S04449",
+    "en": "Let's scare him.",
+    "fr": ""
+  },
+  {
+    "id": "S04450",
+    "en": "I'm a ghost! Boo!",
+    "fr": ""
+  },
+  {
+    "id": "S04451",
+    "en": "I'm gonna eat ya!",
+    "fr": ""
+  },
+  {
+    "id": "S04452",
+    "en": "You don't really exist...",
+    "fr": ""
+  },
+  {
+    "id": "S04453",
+    "en": "Let's teach him a lesson.",
+    "fr": ""
+  },
+  {
+    "id": "S04454",
+    "en": "I'll tell you a scary story.",
+    "fr": ""
+  },
+  {
+    "id": "S04455",
+    "en": "Too late for apologies.",
+    "fr": ""
+  },
+  {
+    "id": "S04456",
+    "en": "I'll teach you how to tell a scary story.",
+    "fr": ""
+  },
+  {
+    "id": "S04457",
+    "en": "The development staff blues.",
+    "fr": ""
+  },
+  {
+    "id": "S04458",
+    "en": "Scary, but in a different way.",
+    "fr": ""
+  },
+  {
+    "id": "S04459",
+    "en": "That's called dark humor.",
+    "fr": ""
+  },
+  {
+    "id": "S04460",
+    "en": "Still waiting for the horror story.",
+    "fr": ""
+  },
+  {
+    "id": "S04461",
+    "en": "The moogle has no manners.",
+    "fr": ""
+  },
+  {
+    "id": "S04462",
+    "en": "Don't talk about my age.",
+    "fr": ""
+  },
+  {
+    "id": "S04463",
+    "en": "What part of this is horror?",
+    "fr": ""
+  },
+  {
+    "id": "S04464",
+    "en": "Let's get back to the story.",
+    "fr": ""
+  },
+  {
+    "id": "S04465",
+    "en": "The moogle is flustered.",
+    "fr": ""
+  },
+  {
+    "id": "S04466",
+    "en": "No, really. You don't exist.",
+    "fr": ""
+  },
+  {
+    "id": "S04467",
+    "en": "Enough chit-chat.",
+    "fr": ""
+  },
+  {
+    "id": "S04468",
+    "en": "Let's hear a fun story.",
+    "fr": ""
+  },
+  {
+    "id": "S04469",
+    "en": "He's not scared.",
+    "fr": ""
+  },
+  {
+    "id": "S04470",
+    "en": "And neither am I.",
+    "fr": ""
+  },
+  {
+    "id": "S04471",
+    "en": "Hard to convey horror in text, huh?",
+    "fr": ""
+  },
+  {
+    "id": "S04472",
+    "en": "You're the one that doesn't exist.",
+    "fr": ""
+  },
+  {
+    "id": "S04473",
+    "en": "Not nearly scary enough.",
+    "fr": ""
+  },
+  {
+    "id": "S04474",
+    "en": "I'll wring ya!",
+    "fr": ""
+  },
+  {
+    "id": "S04475",
+    "en": "I'll grind ya!",
+    "fr": ""
+  },
+  {
+    "id": "S04476",
+    "en": "You're right.",
+    "fr": ""
+  },
+  {
+    "id": "S04477",
+    "en": "The moogle doesn't exist!?",
+    "fr": ""
+  },
+  {
+    "id": "S04478",
+    "en": "Absolutely.",
+    "fr": ""
+  },
+  {
+    "id": "S04479",
+    "en": "Nah, just kidding.",
+    "fr": ""
+  },
+  {
+    "id": "S04480",
+    "en": "You really don't exist.",
+    "fr": ""
+  },
+  {
+    "id": "S04481",
+    "en": "Say it ain't so!",
+    "fr": ""
+  },
+  {
+    "id": "S04482",
+    "en": "Let's stop with the jokes.",
+    "fr": ""
+  },
+  {
+    "id": "S04483",
+    "en": "And that's how you tell a horror story.",
+    "fr": ""
+  },
+  {
+    "id": "S04484",
+    "en": "You only exist as data.",
+    "fr": ""
+  },
+  {
+    "id": "S04485",
+    "en": "A test of wisdom and courage?",
+    "fr": ""
+  },
+  {
+    "id": "S04486",
+    "en": "I'll take it!",
+    "fr": ""
+  },
+  {
+    "id": "S04487",
+    "en": "No, thank you.",
+    "fr": ""
+  },
+  {
+    "id": "S04488",
+    "en": "Only if it's in Al Bhed.",
+    "fr": ""
+  },
+  {
+    "id": "S04489",
+    "en": "How do you fight against Garuda?",
+    "fr": ""
+  },
+  {
+    "id": "S04490",
+    "en": "Attack while jumping as a dragoon.",
+    "fr": ""
+  },
+  {
+    "id": "S04491",
+    "en": "Use Libra to detect its weak spot.",
+    "fr": ""
+  },
+  {
+    "id": "S04492",
+    "en": "Too easy. Give me another one.",
+    "fr": ""
+  },
+  {
+    "id": "S04493",
+    "en": "Why no more letters, kupo?",
+    "fr": ""
+  },
+  {
+    "id": "S04494",
+    "en": "Just wanted to see how you'd react.",
+    "fr": ""
+  },
+  {
+    "id": "S04495",
+    "en": "You sound pretentious.",
+    "fr": ""
+  },
+  {
+    "id": "S04496",
+    "en": "I don't like anything about you.",
+    "fr": ""
+  },
+  {
+    "id": "S04497",
+    "en": "Ruf tu oui tavayd y Mist Dragon?",
+    "fr": ""
+  },
+  {
+    "id": "S04498",
+    "en": "Yddylg frah ed dygac brocelym vuns.",
+    "fr": ""
+  },
+  {
+    "id": "S04499",
+    "en": "Yddylg frah ed ec eh secd vuns.",
+    "fr": ""
+  }
+]

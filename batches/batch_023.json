@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S02200",
+    "en": "A Puppet That Gets Swept Away",
+    "fr": ""
+  },
+  {
+    "id": "S02201",
+    "en": "Sleep Here",
+    "fr": ""
+  },
+  {
+    "id": "S02202",
+    "en": "Even If I Was Guided",
+    "fr": ""
+  },
+  {
+    "id": "S02203",
+    "en": "Those Who Converge Upon Castle Oblivion",
+    "fr": ""
+  },
+  {
+    "id": "S02204",
+    "en": "FFVII/Epilogue",
+    "fr": ""
+  },
+  {
+    "id": "S02205",
+    "en": "FFVIII/Prologue",
+    "fr": ""
+  },
+  {
+    "id": "S02206",
+    "en": "An Arbitrary Promise",
+    "fr": ""
+  },
+  {
+    "id": "S02207",
+    "en": "Temptation of Solitude",
+    "fr": ""
+  },
+  {
+    "id": "S02208",
+    "en": "The Angel of Death Prepares to Fish",
+    "fr": ""
+  },
+  {
+    "id": "S02209",
+    "en": "Persevering",
+    "fr": ""
+  },
+  {
+    "id": "S02210",
+    "en": "The Dazzling Fellow Appears",
+    "fr": ""
+  },
+  {
+    "id": "S02211",
+    "en": "Insistence on Solitude",
+    "fr": ""
+  },
+  {
+    "id": "S02212",
+    "en": "I'm Ruthless?",
+    "fr": ""
+  },
+  {
+    "id": "S02213",
+    "en": "Working Together While Apart",
+    "fr": ""
+  },
+  {
+    "id": "S02214",
+    "en": "Everything Is an Illusion",
+    "fr": ""
+  },
+  {
+    "id": "S02215",
+    "en": "The Chosen Path of the Crystals",
+    "fr": ""
+  },
+  {
+    "id": "S02216",
+    "en": "Is the Wild Rose a Princess?",
+    "fr": ""
+  },
+  {
+    "id": "S02217",
+    "en": "FFVIII/Epilogue",
+    "fr": ""
+  },
+  {
+    "id": "S02218",
+    "en": "FFIX/Prologue",
+    "fr": ""
+  },
+  {
+    "id": "S02219",
+    "en": "Commence the Treasure Hunt",
+    "fr": ""
+  },
+  {
+    "id": "S02220",
+    "en": "The Vanishing Bartz",
+    "fr": ""
+  },
+  {
+    "id": "S02221",
+    "en": "Smack Dab in the Middle of Enemy Territory",
+    "fr": ""
+  },
+  {
+    "id": "S02222",
+    "en": "Leave This Big Lummox to Me!",
+    "fr": ""
+  },
+  {
+    "id": "S02223",
+    "en": "A Path Back to Friends",
+    "fr": ""
+  },
+  {
+    "id": "S02224",
+    "en": "The Lurking Angel of Death",
+    "fr": ""
+  },
+  {
+    "id": "S02225",
+    "en": "Believing in Friends",
+    "fr": ""
+  },
+  {
+    "id": "S02226",
+    "en": "Closing the Curtains on a Drama",
+    "fr": ""
+  },
+  {
+    "id": "S02227",
+    "en": "Now for the Finale!",
+    "fr": ""
+  },
+  {
+    "id": "S02228",
+    "en": "Returning Home",
+    "fr": ""
+  },
+  {
+    "id": "S02229",
+    "en": "Do You Miss the Light?",
+    "fr": ""
+  },
+  {
+    "id": "S02230",
+    "en": "FFIX/Epilogue",
+    "fr": ""
+  },
+  {
+    "id": "S02231",
+    "en": "FFX/Prologue",
+    "fr": ""
+  },
+  {
+    "id": "S02232",
+    "en": "Defeating the Old Man",
+    "fr": ""
+  },
+  {
+    "id": "S02233",
+    "en": "Apologizing to Firion",
+    "fr": ""
+  },
+  {
+    "id": "S02234",
+    "en": "The Emperor Approaches",
+    "fr": ""
+  },
+  {
+    "id": "S02235",
+    "en": "You Taking Orders?",
+    "fr": ""
+  },
+  {
+    "id": "S02236",
+    "en": "What's with the Confusion?",
+    "fr": ""
+  },
+  {
+    "id": "S02237",
+    "en": "A Special Potion",
+    "fr": ""
+  },
+  {
+    "id": "S02238",
+    "en": "Beating the Best",
+    "fr": ""
+  },
+  {
+    "id": "S02239",
+    "en": "No Tomorrow without Victory Today",
+    "fr": ""
+  },
+  {
+    "id": "S02240",
+    "en": "Testament to a Father's Approval",
+    "fr": ""
+  },
+  {
+    "id": "S02241",
+    "en": "The Story Continues",
+    "fr": ""
+  },
+  {
+    "id": "S02242",
+    "en": "FFX/Epilogue",
+    "fr": ""
+  },
+  {
+    "id": "S02243",
+    "en": "Cosmos's Demise",
+    "fr": ""
+  },
+  {
+    "id": "S02244",
+    "en": "Irretrievable Truth",
+    "fr": ""
+  },
+  {
+    "id": "S02245",
+    "en": "True Discord",
+    "fr": ""
+  },
+  {
+    "id": "S02246",
+    "en": "Truth of the Crystals (I)",
+    "fr": ""
+  },
+  {
+    "id": "S02247",
+    "en": "Truth of the Crystals (II)",
+    "fr": ""
+  },
+  {
+    "id": "S02248",
+    "en": "Truth of the Crystals (III)",
+    "fr": ""
+  },
+  {
+    "id": "S02249",
+    "en": "Truth of the Crystals (IV)",
+    "fr": ""
+  },
+  {
+    "id": "S02250",
+    "en": "Truth of the Crystals (V)",
+    "fr": ""
+  },
+  {
+    "id": "S02251",
+    "en": "Truth of the Crystals (VI)",
+    "fr": ""
+  },
+  {
+    "id": "S02252",
+    "en": "Truth of the Crystals (VII)",
+    "fr": ""
+  },
+  {
+    "id": "S02253",
+    "en": "Truth of the Crystals (VIII)",
+    "fr": ""
+  },
+  {
+    "id": "S02254",
+    "en": "Truth of the Crystals (IX)",
+    "fr": ""
+  },
+  {
+    "id": "S02255",
+    "en": "Truth of the Crystals (X)",
+    "fr": ""
+  },
+  {
+    "id": "S02256",
+    "en": "Last Wishes of Harmony (I)",
+    "fr": ""
+  },
+  {
+    "id": "S02257",
+    "en": "Last Wishes of Harmony (II)",
+    "fr": ""
+  },
+  {
+    "id": "S02258",
+    "en": "Last Wishes of Harmony (III)",
+    "fr": ""
+  },
+  {
+    "id": "S02259",
+    "en": "Last Wishes of Harmony (IV)",
+    "fr": ""
+  },
+  {
+    "id": "S02260",
+    "en": "Last Wishes of Harmony (V)",
+    "fr": ""
+  },
+  {
+    "id": "S02261",
+    "en": "Last Wishes of Harmony (VI)",
+    "fr": ""
+  },
+  {
+    "id": "S02262",
+    "en": "Last Wishes of Harmony (VII)",
+    "fr": ""
+  },
+  {
+    "id": "S02263",
+    "en": "Last Wishes of Harmony (VIII)",
+    "fr": ""
+  },
+  {
+    "id": "S02264",
+    "en": "Last Wishes of Harmony (IX)",
+    "fr": ""
+  },
+  {
+    "id": "S02265",
+    "en": "Last Wishes of Harmony (X)",
+    "fr": ""
+  },
+  {
+    "id": "S02266",
+    "en": "Returning to an Empty Vessel",
+    "fr": ""
+  },
+  {
+    "id": "S02267",
+    "en": "A Body of the Dark and a Heart of Light",
+    "fr": ""
+  },
+  {
+    "id": "S02268",
+    "en": "Revived Emperor (I)",
+    "fr": ""
+  },
+  {
+    "id": "S02269",
+    "en": "Revived Emperor (II)",
+    "fr": ""
+  },
+  {
+    "id": "S02270",
+    "en": "Revived Emperor (III)",
+    "fr": ""
+  },
+  {
+    "id": "S02271",
+    "en": "Revived Emperor (IV)",
+    "fr": ""
+  },
+  {
+    "id": "S02272",
+    "en": "Revived Emperor (V)",
+    "fr": ""
+  },
+  {
+    "id": "S02273",
+    "en": "Revived Emperor (VI)",
+    "fr": ""
+  },
+  {
+    "id": "S02274",
+    "en": "Revived Emperor (VII)",
+    "fr": ""
+  },
+  {
+    "id": "S02275",
+    "en": "Revived Emperor (VIII)",
+    "fr": ""
+  },
+  {
+    "id": "S02276",
+    "en": "Revived Emperor (IX)",
+    "fr": ""
+  },
+  {
+    "id": "S02277",
+    "en": "Revived Emperor (X)",
+    "fr": ""
+  },
+  {
+    "id": "S02278",
+    "en": "The Heart Is Not a Tool (I)",
+    "fr": ""
+  },
+  {
+    "id": "S02279",
+    "en": "The Heart Is Not a Tool (II)",
+    "fr": ""
+  },
+  {
+    "id": "S02280",
+    "en": "The Heart Is Not a Tool (III)",
+    "fr": ""
+  },
+  {
+    "id": "S02281",
+    "en": "The Heart Is Not a Tool (IV)",
+    "fr": ""
+  },
+  {
+    "id": "S02282",
+    "en": "The Heart Is Not a Tool (V)",
+    "fr": ""
+  },
+  {
+    "id": "S02283",
+    "en": "The Heart Is Not a Tool (VI)",
+    "fr": ""
+  },
+  {
+    "id": "S02284",
+    "en": "The Heart Is Not a Tool (VII)",
+    "fr": ""
+  },
+  {
+    "id": "S02285",
+    "en": "The Heart Is Not a Tool (VIII)",
+    "fr": ""
+  },
+  {
+    "id": "S02286",
+    "en": "The Heart Is Not a Tool (IX)",
+    "fr": ""
+  },
+  {
+    "id": "S02287",
+    "en": "The Heart Is Not a Tool (X)",
+    "fr": ""
+  },
+  {
+    "id": "S02288",
+    "en": "Death Throes of a Despot (I)",
+    "fr": ""
+  },
+  {
+    "id": "S02289",
+    "en": "Death Throes of a Despot (II)",
+    "fr": ""
+  },
+  {
+    "id": "S02290",
+    "en": "Death Throes of a Despot (III)",
+    "fr": ""
+  },
+  {
+    "id": "S02291",
+    "en": "Death Throes of a Despot (IV)",
+    "fr": ""
+  },
+  {
+    "id": "S02292",
+    "en": "Death Throes of a Despot (V)",
+    "fr": ""
+  },
+  {
+    "id": "S02293",
+    "en": "Death Throes of a Despot (VI)",
+    "fr": ""
+  },
+  {
+    "id": "S02294",
+    "en": "Death Throes of a Despot (VII)",
+    "fr": ""
+  },
+  {
+    "id": "S02295",
+    "en": "Death Throes of a Despot (VIII)",
+    "fr": ""
+  },
+  {
+    "id": "S02296",
+    "en": "Death Throes of a Despot (IX)",
+    "fr": ""
+  },
+  {
+    "id": "S02297",
+    "en": "Death Throes of a Despot (X)",
+    "fr": ""
+  },
+  {
+    "id": "S02298",
+    "en": "Crystal of Darkness",
+    "fr": ""
+  },
+  {
+    "id": "S02299",
+    "en": "Countdown (I)",
+    "fr": ""
+  }
+]

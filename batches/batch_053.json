@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S05200",
+    "en": "[Close] Slash with sword and\nkatana.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05201",
+    "en": "[Mid] Repeated charges.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05202",
+    "en": "[Close] Shoot ice shards.\nChange combo with analog stick.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05203",
+    "en": "[Mid] Fire large ice block.\nOn hit, add ice shard attack.\n<U+0010>Ł<U+FF41>Effects: magic block, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05204",
+    "en": "[Mid] Shoot low fireballs\nthat home in on foe and explode.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05205",
+    "en": "[Long] Drop gravity sphere.\nCan aim with the analog stick.\n<U+0010>Ł<U+FF41>Effects: absorb, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05206",
+    "en": "[Long] Rain down fire on\nfoe. Powerful, not very accurate.",
+    "fr": ""
+  },
+  {
+    "id": "S05207",
+    "en": "[Long] Shoot light projectiles.\nIf Holy hits, follow with Flare.",
+    "fr": ""
+  },
+  {
+    "id": "S05208",
+    "en": "[Long] Surround foe with\ncontracting ring of lightning.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05209",
+    "en": "[Long] Shoot light projectiles.\nNormal speed, strong homing.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05210",
+    "en": "Terra 10",
+    "fr": ""
+  },
+  {
+    "id": "S05211",
+    "en": "Terra 11",
+    "fr": ""
+  },
+  {
+    "id": "S05212",
+    "en": "Terra 12",
+    "fr": ""
+  },
+  {
+    "id": "S05213",
+    "en": "Terra 13",
+    "fr": ""
+  },
+  {
+    "id": "S05214",
+    "en": "Terra 14",
+    "fr": ""
+  },
+  {
+    "id": "S05215",
+    "en": "Terra 15",
+    "fr": ""
+  },
+  {
+    "id": "S05216",
+    "en": "Terra 16",
+    "fr": ""
+  },
+  {
+    "id": "S05217",
+    "en": "Terra 17",
+    "fr": ""
+  },
+  {
+    "id": "S05218",
+    "en": "Terra 18",
+    "fr": ""
+  },
+  {
+    "id": "S05219",
+    "en": "Terra 19",
+    "fr": ""
+  },
+  {
+    "id": "S05220",
+    "en": "Terra 20",
+    "fr": ""
+  },
+  {
+    "id": "S05221",
+    "en": "[Long] Generate three water\npillars at opponent's position.",
+    "fr": ""
+  },
+  {
+    "id": "S05222",
+    "en": "[Close] Summon tornado\naround self. Can be moved.\n<U+0010>Ł<U+FF41>Effects: absorb, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05223",
+    "en": "[Long] Shoot fireball at foe.\nCharge to change its strength.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05224",
+    "en": "Terra 54",
+    "fr": ""
+  },
+  {
+    "id": "S05225",
+    "en": "Terra 55",
+    "fr": ""
+  },
+  {
+    "id": "S05226",
+    "en": "[Combo] Cast the ultimate spell.\n<U+0010>Ł<U+FF41>Effects: absorb, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05227",
+    "en": "[Combo] Ignite explosions on foe.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05228",
+    "en": "Terra 58",
+    "fr": ""
+  },
+  {
+    "id": "S05229",
+    "en": "Terra 59",
+    "fr": ""
+  },
+  {
+    "id": "S05230",
+    "en": "Terra 60",
+    "fr": ""
+  },
+  {
+    "id": "S05231",
+    "en": "Terra 61",
+    "fr": ""
+  },
+  {
+    "id": "S05232",
+    "en": "Terra 62",
+    "fr": ""
+  },
+  {
+    "id": "S05233",
+    "en": "Terra 63",
+    "fr": ""
+  },
+  {
+    "id": "S05234",
+    "en": "Terra 64",
+    "fr": ""
+  },
+  {
+    "id": "S05235",
+    "en": "Terra 65",
+    "fr": ""
+  },
+  {
+    "id": "S05236",
+    "en": "Terra 66",
+    "fr": ""
+  },
+  {
+    "id": "S05237",
+    "en": "[Long] Drop gravity sphere.\n<U+0010>Ł<U+FF41>Effects: absorb, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05238",
+    "en": "[Long] Generate three water\npillars at opponent's position.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05239",
+    "en": "[Long] Shoot fireball at foe.\nHigh speed, strong homing.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05240",
+    "en": "[Close] Quick slash.\nLow power, fast execution.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05241",
+    "en": "[Close] Strike with three\npowerful blows. Sends foe flying.\n<U+0010>Ł<U+FF41>Effects: wall rush, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05242",
+    "en": "[Mid] Charging attack.\nSlow strike, easy to wall rush.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05243",
+    "en": "[Mid] Launch shockwave.\nFast, but has weak homing.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05244",
+    "en": "[Long] Shoot three fireballs.\nShort range, but can restrain\nopponent with explosions.",
+    "fr": ""
+  },
+  {
+    "id": "S05245",
+    "en": "[Long] Hurl fireball.\nFaster than Fire.",
+    "fr": ""
+  },
+  {
+    "id": "S05246",
+    "en": "[Long] Hurl fireball.\nSlowly tracks opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S05247",
+    "en": "[Close] Powerful slashes.\nChange combo with analog stick.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05248",
+    "en": "Diving attack, scooping foe\nwith sword. Useful from above.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05249",
+    "en": "Powerful upward lunge.\nEffective near ceiling.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05250",
+    "en": "[Close] Break through defenses\nwith cross-shaped slashes.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05251",
+    "en": "[Long] Send countless\nmeteors towards opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S05252",
+    "en": "[Combo] A whirlwind of attacks.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05253",
+    "en": "[Close] Midair charge.\nEffective against any height.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05254",
+    "en": "[Combo] Series of speedy slices.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05255",
+    "en": "[Close] Powerful slashes.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05256",
+    "en": "[Close] Repeated slashes.\nShort range; quick and powerful.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05257",
+    "en": "Help for ground close-range combo.",
+    "fr": ""
+  },
+  {
+    "id": "S05258",
+    "en": "Help for ground mid-range combo.",
+    "fr": ""
+  },
+  {
+    "id": "S05259",
+    "en": "[Mid] Magic barrage.\nCan combo without hitting.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05260",
+    "en": "Help for upwards ground attack.",
+    "fr": ""
+  },
+  {
+    "id": "S05261",
+    "en": "[Mid] Unleash heel drop.\nSlow start, fast movement.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05262",
+    "en": "[Close] Float, then strike down\nfoe. Short reach, but fast.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05263",
+    "en": "[Mid] Lightning that draws\nfoes. Good start for combos.",
+    "fr": ""
+  },
+  {
+    "id": "S05264",
+    "en": "Help for light punch attack.",
+    "fr": ""
+  },
+  {
+    "id": "S05265",
+    "en": "[Close] Leap into the air.\nQuick launch, easy wall rush.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05266",
+    "en": "[Long] Fire one ice bullet.\nLong range, strong homing.",
+    "fr": ""
+  },
+  {
+    "id": "S05267",
+    "en": "[Mid] Magic barrage.\nCan combo without hitting.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05268",
+    "en": "[Long] Launch multiple fireballs.\nNormal speed, strong homing.",
+    "fr": ""
+  },
+  {
+    "id": "S05269",
+    "en": "Squall 13",
+    "fr": ""
+  },
+  {
+    "id": "S05270",
+    "en": "Squall 14",
+    "fr": ""
+  },
+  {
+    "id": "S05271",
+    "en": "Squall 15",
+    "fr": ""
+  },
+  {
+    "id": "S05272",
+    "en": "Squall 16",
+    "fr": ""
+  },
+  {
+    "id": "S05273",
+    "en": "Squall 17",
+    "fr": ""
+  },
+  {
+    "id": "S05274",
+    "en": "Squall 18",
+    "fr": ""
+  },
+  {
+    "id": "S05275",
+    "en": "Squall 19",
+    "fr": ""
+  },
+  {
+    "id": "S05276",
+    "en": "Squall 20",
+    "fr": ""
+  },
+  {
+    "id": "S05277",
+    "en": "[Close] Surround self with\nexplosions. Blocks foe's spells.\n<U+0010>Ł<U+FF41>Magic block, wall rush, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05278",
+    "en": "[Mid] Chop with massive\nblade of light that flies forward.",
+    "fr": ""
+  },
+  {
+    "id": "S05279",
+    "en": "[Mid] Rage-filled charge.\nCan aim with the analog stick.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05280",
+    "en": "[Long] Leap into a charge.\nSlow start, but very fast charge.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05281",
+    "en": "Squall 55",
+    "fr": ""
+  },
+  {
+    "id": "S05282",
+    "en": "Squall 56",
+    "fr": ""
+  },
+  {
+    "id": "S05283",
+    "en": "Squall 57",
+    "fr": ""
+  },
+  {
+    "id": "S05284",
+    "en": "Squall 58",
+    "fr": ""
+  },
+  {
+    "id": "S05285",
+    "en": "Squall 59",
+    "fr": ""
+  },
+  {
+    "id": "S05286",
+    "en": "Squall 60",
+    "fr": ""
+  },
+  {
+    "id": "S05287",
+    "en": "Squall 61",
+    "fr": ""
+  },
+  {
+    "id": "S05288",
+    "en": "Squall 62",
+    "fr": ""
+  },
+  {
+    "id": "S05289",
+    "en": "Squall 63",
+    "fr": ""
+  },
+  {
+    "id": "S05290",
+    "en": "Squall 64",
+    "fr": ""
+  },
+  {
+    "id": "S05291",
+    "en": "Squall 65",
+    "fr": ""
+  },
+  {
+    "id": "S05292",
+    "en": "Squall 66",
+    "fr": ""
+  },
+  {
+    "id": "S05293",
+    "en": "[Mid] Chop with massive\nblade of light that flies forward.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05294",
+    "en": "[Mid] Slice, then kick foe.\nApproach foe during attack.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05295",
+    "en": "[Mid] Spinning approach.\nLimited height; fast approach.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05296",
+    "en": "Vertical spinning approach.\nGreat for attacking from below.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05297",
+    "en": "Gracefully toss knife downwards.\nUseful for attacking from above.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05298",
+    "en": "[Long] Fire energy projectile.\nPerform repeatedly to fire\nmultiple shots at once.",
+    "fr": ""
+  },
+  {
+    "id": "S05299",
+    "en": "[Long] Launch multiple\nenergy projectiles.\nLow accuracy, many projectiles.",
+    "fr": ""
+  }
+]

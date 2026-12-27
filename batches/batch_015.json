@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S01400",
+    "en": "Equip items that mainly raise defense.",
+    "fr": ""
+  },
+  {
+    "id": "S01401",
+    "en": "Equip items that mainly raise bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S01402",
+    "en": "Equip items that mainly increase HP.",
+    "fr": ""
+  },
+  {
+    "id": "S01403",
+    "en": "Select an item to equip.",
+    "fr": ""
+  },
+  {
+    "id": "S01404",
+    "en": "Sort by equipment type.",
+    "fr": ""
+  },
+  {
+    "id": "S01405",
+    "en": "Sort by equipment level (descending).",
+    "fr": ""
+  },
+  {
+    "id": "S01406",
+    "en": "Sort by equipment level (ascending).",
+    "fr": ""
+  },
+  {
+    "id": "S01407",
+    "en": "Sort by equipment stats (descending).",
+    "fr": ""
+  },
+  {
+    "id": "S01408",
+    "en": "Sort by equipment stats (ascending).",
+    "fr": ""
+  },
+  {
+    "id": "S01409",
+    "en": "Remove currently equipped items.",
+    "fr": ""
+  },
+  {
+    "id": "S01410",
+    "en": "Select something to unequip.",
+    "fr": ""
+  },
+  {
+    "id": "S01411",
+    "en": "Remove all currently equipped items.",
+    "fr": ""
+  },
+  {
+    "id": "S01412",
+    "en": "Automatically equip the items with the highest stats.",
+    "fr": ""
+  },
+  {
+    "id": "S01413",
+    "en": "Equip something to this slot.",
+    "fr": ""
+  },
+  {
+    "id": "S01414",
+    "en": "Select an accessory to equip.",
+    "fr": ""
+  },
+  {
+    "id": "S01415",
+    "en": "Sort accessories by type.",
+    "fr": ""
+  },
+  {
+    "id": "S01416",
+    "en": "Sort accessories by rank (descending).",
+    "fr": ""
+  },
+  {
+    "id": "S01417",
+    "en": "Sort accessories by rank (ascending).",
+    "fr": ""
+  },
+  {
+    "id": "S01418",
+    "en": "Sort basic accessories at the top.",
+    "fr": ""
+  },
+  {
+    "id": "S01419",
+    "en": "Sort booster accessories at the top.",
+    "fr": ""
+  },
+  {
+    "id": "S01420",
+    "en": "Sort special accessories at the top.",
+    "fr": ""
+  },
+  {
+    "id": "S01421",
+    "en": "Sort trade accessories at the top.",
+    "fr": ""
+  },
+  {
+    "id": "S01422",
+    "en": "Remove currently equipped accessories.",
+    "fr": ""
+  },
+  {
+    "id": "S01423",
+    "en": "Select an accessory to remove.",
+    "fr": ""
+  },
+  {
+    "id": "S01424",
+    "en": "Remove all currently equipped accessories.",
+    "fr": ""
+  },
+  {
+    "id": "S01425",
+    "en": "Equip Summonstones.",
+    "fr": ""
+  },
+  {
+    "id": "S01426",
+    "en": "Select a Summonstone to equip.",
+    "fr": ""
+  },
+  {
+    "id": "S01427",
+    "en": "Remove currently equipped Summonstones.",
+    "fr": ""
+  },
+  {
+    "id": "S01428",
+    "en": "Set reserves to auto-equip while Summonstones charge.",
+    "fr": ""
+  },
+  {
+    "id": "S01429",
+    "en": "Press <U+001E>老 to set the order.",
+    "fr": ""
+  },
+  {
+    "id": "S01430",
+    "en": "Disable automatic Summonstone equipping.",
+    "fr": ""
+  },
+  {
+    "id": "S01431",
+    "en": "View the character's EX Burst moves.",
+    "fr": ""
+  },
+  {
+    "id": "S01432",
+    "en": "View special effects gained while in EX Mode.",
+    "fr": ""
+  },
+  {
+    "id": "S01433",
+    "en": "View conditions to generate Battlegen prizes.",
+    "fr": ""
+  },
+  {
+    "id": "S01434",
+    "en": "Sort by prize type.",
+    "fr": ""
+  },
+  {
+    "id": "S01435",
+    "en": "Sort by target needed to generate prize.",
+    "fr": ""
+  },
+  {
+    "id": "S01436",
+    "en": "Sort by action needed to generate prize.",
+    "fr": ""
+  },
+  {
+    "id": "S01437",
+    "en": "Sort by likelihood of prize generation.",
+    "fr": ""
+  },
+  {
+    "id": "S01438",
+    "en": "View details of accomplishments.",
+    "fr": ""
+  },
+  {
+    "id": "S01439",
+    "en": "Sort by new items + by type.",
+    "fr": ""
+  },
+  {
+    "id": "S01440",
+    "en": "Sort by accomplishment number.",
+    "fr": ""
+  },
+  {
+    "id": "S01441",
+    "en": "Sort by progress.",
+    "fr": ""
+  },
+  {
+    "id": "S01442",
+    "en": "Sort by reward.",
+    "fr": ""
+  },
+  {
+    "id": "S01443",
+    "en": "Sort by conditions.",
+    "fr": ""
+  },
+  {
+    "id": "S01444",
+    "en": "Purchase items.",
+    "fr": ""
+  },
+  {
+    "id": "S01445",
+    "en": "Select an item to purchase.",
+    "fr": ""
+  },
+  {
+    "id": "S01446",
+    "en": "How many would you like?",
+    "fr": ""
+  },
+  {
+    "id": "S01447",
+    "en": "Sell items.",
+    "fr": ""
+  },
+  {
+    "id": "S01448",
+    "en": "Select an item to sell.",
+    "fr": ""
+  },
+  {
+    "id": "S01449",
+    "en": "How many would you like to sell?",
+    "fr": ""
+  },
+  {
+    "id": "S01450",
+    "en": "You cannot select this yet.",
+    "fr": ""
+  },
+  {
+    "id": "S01451",
+    "en": "You cannot view missions yet.",
+    "fr": ""
+  },
+  {
+    "id": "S01452",
+    "en": "The shop is not open yet.",
+    "fr": ""
+  },
+  {
+    "id": "S01453",
+    "en": "Select an assist character to summon in battle.",
+    "fr": ""
+  },
+  {
+    "id": "S01454",
+    "en": "Change a character's level.",
+    "fr": ""
+  },
+  {
+    "id": "S01455",
+    "en": "View hints and tips related to battles.",
+    "fr": ""
+  },
+  {
+    "id": "S01456",
+    "en": "Configures Play Plan options.",
+    "fr": ""
+  },
+  {
+    "id": "S01457",
+    "en": "Opens the Calendar/Mognet menu.",
+    "fr": ""
+  },
+  {
+    "id": "S01458",
+    "en": "Sets an assist character.",
+    "fr": ""
+  },
+  {
+    "id": "S01459",
+    "en": "Remove currently selected assist.",
+    "fr": ""
+  },
+  {
+    "id": "S01460",
+    "en": "Select an assist character.",
+    "fr": ""
+  },
+  {
+    "id": "S01461",
+    "en": "Change your level.",
+    "fr": ""
+  },
+  {
+    "id": "S01462",
+    "en": "Select a character to customize.",
+    "fr": ""
+  },
+  {
+    "id": "S01463",
+    "en": "Sort by disabled items.",
+    "fr": ""
+  },
+  {
+    "id": "S01464",
+    "en": "Sort by disabled accessories.",
+    "fr": ""
+  },
+  {
+    "id": "S01465",
+    "en": "Displays assist character information.",
+    "fr": ""
+  },
+  {
+    "id": "S01466",
+    "en": "No assist character selected.",
+    "fr": ""
+  },
+  {
+    "id": "S01467",
+    "en": "Configure game options here.",
+    "fr": ""
+  },
+  {
+    "id": "S01468",
+    "en": "You cannot adjust level settings at this time.",
+    "fr": ""
+  },
+  {
+    "id": "S01469",
+    "en": "Press <U+001E>老 and <U+001E>ȁ to change ability button settings.",
+    "fr": ""
+  },
+  {
+    "id": "S01470",
+    "en": "The chocobo will rest while you are in the Labyrinth.",
+    "fr": ""
+  },
+  {
+    "id": "S01471",
+    "en": "Cannot receive bonuses or letters in the Labyrinth.",
+    "fr": ""
+  },
+  {
+    "id": "S01472",
+    "en": "Adjusts battle system and balance settings.",
+    "fr": ""
+  },
+  {
+    "id": "S01473",
+    "en": "Disables selected items.",
+    "fr": ""
+  },
+  {
+    "id": "S01474",
+    "en": "Disables selected accessories.",
+    "fr": ""
+  },
+  {
+    "id": "S01475",
+    "en": "Disables selected Summonstones.",
+    "fr": ""
+  },
+  {
+    "id": "S01476",
+    "en": "Disables selected battle settings.",
+    "fr": ""
+  },
+  {
+    "id": "S01477",
+    "en": "This is a confirmation screen.\nPreset rules cannot be altered.",
+    "fr": ""
+  },
+  {
+    "id": "S01478",
+    "en": "While on the ground, press <U+001E>⼁ + <U+001E>ሁ towards foe.",
+    "fr": ""
+  },
+  {
+    "id": "S01479",
+    "en": "While on the ground, press <U+001E>⼁ + <U+001E>ሁ away from foe.",
+    "fr": ""
+  },
+  {
+    "id": "S01480",
+    "en": "While in midair, press <U+001E>⼁ + <U+001E>ሁ towards foe.",
+    "fr": ""
+  },
+  {
+    "id": "S01481",
+    "en": "While in midair, press <U+001E>⼁ + <U+001E>ሁ away from foe.",
+    "fr": ""
+  },
+  {
+    "id": "S01482",
+    "en": "While on the ground, press <U+001E>、 + <U+001E>ሁ towards foe.",
+    "fr": ""
+  },
+  {
+    "id": "S01483",
+    "en": "While on the ground, press <U+001E>、 + <U+001E>ሁ away from foe.",
+    "fr": ""
+  },
+  {
+    "id": "S01484",
+    "en": "Mission/Battlegen List Help",
+    "fr": ""
+  },
+  {
+    "id": "S01485",
+    "en": "<U+001E>、Display reward",
+    "fr": ""
+  },
+  {
+    "id": "S01486",
+    "en": "<U+001E>、Display conditions",
+    "fr": ""
+  },
+  {
+    "id": "S01487",
+    "en": "<U+001E>、Display target",
+    "fr": ""
+  },
+  {
+    "id": "S01488",
+    "en": "In Progress\nConditions Unknown",
+    "fr": ""
+  },
+  {
+    "id": "S01489",
+    "en": "Conditions Unknown",
+    "fr": ""
+  },
+  {
+    "id": "S01490",
+    "en": "By Order",
+    "fr": ""
+  },
+  {
+    "id": "S01491",
+    "en": "By Progress",
+    "fr": ""
+  },
+  {
+    "id": "S01492",
+    "en": "By Reward",
+    "fr": ""
+  },
+  {
+    "id": "S01493",
+    "en": "By Condition",
+    "fr": ""
+  },
+  {
+    "id": "S01494",
+    "en": "By Target",
+    "fr": ""
+  },
+  {
+    "id": "S01495",
+    "en": "By Action",
+    "fr": ""
+  },
+  {
+    "id": "S01496",
+    "en": "By Probability",
+    "fr": ""
+  },
+  {
+    "id": "S01497",
+    "en": "Casual Gamer",
+    "fr": ""
+  },
+  {
+    "id": "S01498",
+    "en": "Average Gamer",
+    "fr": ""
+  },
+  {
+    "id": "S01499",
+    "en": "Hardcore Gamer",
+    "fr": ""
+  }
+]

@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "K00000",
+    "en": "Close the pause menu.",
+    "fr": ""
+  },
+  {
+    "id": "K00001",
+    "en": "Return to the stage and rule selection screen.",
+    "fr": ""
+  },
+  {
+    "id": "K00002",
+    "en": "Battle against the same opponent on the same stage.",
+    "fr": ""
+  },
+  {
+    "id": "K00003",
+    "en": "Return to the character selection screen.",
+    "fr": ""
+  },
+  {
+    "id": "K00004",
+    "en": "Exit battle and return to the Start Menu.",
+    "fr": ""
+  },
+  {
+    "id": "K00005",
+    "en": "Battle again in the same stage.",
+    "fr": ""
+  },
+  {
+    "id": "K00006",
+    "en": "Exit battle and return to the lobby.",
+    "fr": ""
+  },
+  {
+    "id": "K00007",
+    "en": "Continue to the next battle.",
+    "fr": ""
+  },
+  {
+    "id": "K00008",
+    "en": "Retry this battle.",
+    "fr": ""
+  },
+  {
+    "id": "K00009",
+    "en": "Reselect characters and start battle from the beginning\n<U+0010>Ɓ<U+FF01>A debug selection! This is not in the real game<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00010",
+    "en": "Quit battle and return to character select\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00011",
+    "en": "Exit battle mode and return to start menu\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00012",
+    "en": "Change characters, then battle on the same stage.",
+    "fr": ""
+  },
+  {
+    "id": "K00013",
+    "en": "Return to top menu.",
+    "fr": ""
+  },
+  {
+    "id": "K00014",
+    "en": "Quit battle and display results.",
+    "fr": ""
+  },
+  {
+    "id": "K00015",
+    "en": "Return to battle.",
+    "fr": ""
+  },
+  {
+    "id": "K00016",
+    "en": "Quit battle and return to lobby\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00017",
+    "en": "Fight the same opponent on the same stage\n<U+0010>Ɓ<U+FF01>in the real game, you would return to the Character Select<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00018",
+    "en": "Maintain network status and return to character select\n<U+0010>Ɓ<U+FF01>in the real game you would connect directly to Character Select<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00019",
+    "en": "Change characters and display a window for a rematch\n<U+0010>Ɓ<U+FF01>In the real game you'd return to character select<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00020",
+    "en": "Disconnect from opponent and reconnect to lobby\n<U+0010>Ɓ<U+FF01>In the real game you'd return to character select<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00021",
+    "en": "Disconnect from wireless battle, return to Start Menu\n<U+0010>Ɓ<U+FF01>In the real game you would return to the Character Select<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00022",
+    "en": "Start the current level from the beginning.",
+    "fr": ""
+  },
+  {
+    "id": "K00023",
+    "en": "Exit level and return to the story selection screen.",
+    "fr": ""
+  },
+  {
+    "id": "K00024",
+    "en": "Exit level and return to menu.\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00025",
+    "en": "Select a character.",
+    "fr": ""
+  },
+  {
+    "id": "K00026",
+    "en": "Skip event.",
+    "fr": ""
+  },
+  {
+    "id": "K00027",
+    "en": "Play event.",
+    "fr": ""
+  },
+  {
+    "id": "K00028",
+    "en": "Waiting for opponent...",
+    "fr": ""
+  },
+  {
+    "id": "K00029",
+    "en": "Opponent is selecting a character...",
+    "fr": ""
+  },
+  {
+    "id": "K00030",
+    "en": "Battle will commence with these characters.",
+    "fr": ""
+  },
+  {
+    "id": "K00031",
+    "en": "Quit battle and return to title screen.\n<U+0010>Ɓ<U+FF01>This selection is not used in the real game",
+    "fr": ""
+  },
+  {
+    "id": "K00032",
+    "en": "Try the same battle once more.",
+    "fr": ""
+  },
+  {
+    "id": "K00033",
+    "en": "Return to the title screen.",
+    "fr": ""
+  },
+  {
+    "id": "K00034",
+    "en": "Return to Battle Replay preview.",
+    "fr": ""
+  },
+  {
+    "id": "K00035",
+    "en": "Return to Camera Edit mode.",
+    "fr": ""
+  },
+  {
+    "id": "K00036",
+    "en": "Replay recorded camera data, then\nautomatically switch back to Camera Edit mode.",
+    "fr": ""
+  },
+  {
+    "id": "K00037",
+    "en": "Switch to Camera Edit mode.\nSwitch back with <U+001E>␁<U+001E>━.",
+    "fr": ""
+  },
+  {
+    "id": "K00038",
+    "en": "You cannot edit camera data of\nEX Burst or summon sequences.",
+    "fr": ""
+  },
+  {
+    "id": "K00039",
+    "en": "Switch to Replay Viewing mode.\nSwitch back with <U+001E>␁<U+001E>━.",
+    "fr": ""
+  },
+  {
+    "id": "K00040",
+    "en": "Play replay data from the beginning.",
+    "fr": ""
+  },
+  {
+    "id": "K00041",
+    "en": "Discard all saved camera edits and start over.",
+    "fr": ""
+  },
+  {
+    "id": "K00042",
+    "en": "Save current camera edits\nto the storage media.",
+    "fr": ""
+  },
+  {
+    "id": "K00043",
+    "en": "You cannot save camera data during\nEX Burst sequences.",
+    "fr": ""
+  },
+  {
+    "id": "K00044",
+    "en": "Quit Battle Replay and return to Creation menu.",
+    "fr": ""
+  },
+  {
+    "id": "K00045",
+    "en": "Save edited camera data\nto the storage media.",
+    "fr": ""
+  },
+  {
+    "id": "K00046",
+    "en": "Return to Creation menu.",
+    "fr": ""
+  },
+  {
+    "id": "K00047",
+    "en": "Save current progress and return to the title screen.\nLoad save data to resume play.",
+    "fr": ""
+  },
+  {
+    "id": "K00048",
+    "en": "Configuring Original Rule Settings",
+    "fr": ""
+  },
+  {
+    "id": "K00049",
+    "en": "Display the help manual for gateways.\nCheck here if you're confused about something.",
+    "fr": ""
+  },
+  {
+    "id": "K00050",
+    "en": "Save current progress and return\nto the Start Menu.",
+    "fr": ""
+  },
+  {
+    "id": "K00051",
+    "en": "Configures Original Rule Settings.",
+    "fr": ""
+  },
+  {
+    "id": "K00052",
+    "en": "Display the help manual for the world map.\nCheck here if you're confused about something.",
+    "fr": ""
+  },
+  {
+    "id": "K00053",
+    "en": "Leave the battle with a loss.\nYou may continue to fight if you have an available party member.",
+    "fr": ""
+  },
+  {
+    "id": "K00054",
+    "en": "Allow the next fighter to enter.",
+    "fr": ""
+  },
+  {
+    "id": "K00055",
+    "en": "Player wins, proceeding to next quest.",
+    "fr": ""
+  },
+  {
+    "id": "K00056",
+    "en": "Player loses, loading results.",
+    "fr": ""
+  },
+  {
+    "id": "K00057",
+    "en": "Proceed to next event/battle.",
+    "fr": ""
+  },
+  {
+    "id": "K00058",
+    "en": "Stop movie and return to Theater menu.",
+    "fr": ""
+  },
+  {
+    "id": "K00059",
+    "en": "Quit battle and enter Lose menu.",
+    "fr": ""
+  },
+  {
+    "id": "K00060",
+    "en": "Freelancer",
+    "fr": ""
+  },
+  {
+    "id": "K00061",
+    "en": "Warrior",
+    "fr": ""
+  },
+  {
+    "id": "K00062",
+    "en": "Monk",
+    "fr": ""
+  },
+  {
+    "id": "K00063",
+    "en": "Thief",
+    "fr": ""
+  },
+  {
+    "id": "K00064",
+    "en": "Dark Knight",
+    "fr": ""
+  },
+  {
+    "id": "K00065",
+    "en": "Dragoon",
+    "fr": ""
+  },
+  {
+    "id": "K00066",
+    "en": "White Mage",
+    "fr": ""
+  },
+  {
+    "id": "K00067",
+    "en": "Black Mage",
+    "fr": ""
+  },
+  {
+    "id": "K00068",
+    "en": "Summoner",
+    "fr": ""
+  },
+  {
+    "id": "K00069",
+    "en": "Mime",
+    "fr": ""
+  },
+  {
+    "id": "K00070",
+    "en": "Knight",
+    "fr": ""
+  },
+  {
+    "id": "K00071",
+    "en": "Samurai",
+    "fr": ""
+  },
+  {
+    "id": "K00072",
+    "en": "Berserker",
+    "fr": ""
+  },
+  {
+    "id": "K00073",
+    "en": "Mystic Knight",
+    "fr": ""
+  },
+  {
+    "id": "K00074",
+    "en": "Ninja",
+    "fr": ""
+  },
+  {
+    "id": "K00075",
+    "en": "Sage",
+    "fr": ""
+  },
+  {
+    "id": "K00076",
+    "en": "FL",
+    "fr": ""
+  },
+  {
+    "id": "K00077",
+    "en": "WR",
+    "fr": ""
+  },
+  {
+    "id": "K00078",
+    "en": "MO",
+    "fr": ""
+  },
+  {
+    "id": "K00079",
+    "en": "TF",
+    "fr": ""
+  },
+  {
+    "id": "K00080",
+    "en": "DK",
+    "fr": ""
+  },
+  {
+    "id": "K00081",
+    "en": "DG",
+    "fr": ""
+  },
+  {
+    "id": "K00082",
+    "en": "WM",
+    "fr": ""
+  },
+  {
+    "id": "K00083",
+    "en": "BM",
+    "fr": ""
+  },
+  {
+    "id": "K00084",
+    "en": "SM",
+    "fr": ""
+  },
+  {
+    "id": "K00085",
+    "en": "MM",
+    "fr": ""
+  },
+  {
+    "id": "K00086",
+    "en": "KN",
+    "fr": ""
+  },
+  {
+    "id": "K00087",
+    "en": "SA",
+    "fr": ""
+  },
+  {
+    "id": "K00088",
+    "en": "BR",
+    "fr": ""
+  },
+  {
+    "id": "K00089",
+    "en": "MK",
+    "fr": ""
+  },
+  {
+    "id": "K00090",
+    "en": "NJ",
+    "fr": ""
+  },
+  {
+    "id": "K00091",
+    "en": "SG",
+    "fr": ""
+  },
+  {
+    "id": "K00092",
+    "en": "Basic stats up!",
+    "fr": ""
+  },
+  {
+    "id": "K00093",
+    "en": "Charging <U+001D>...",
+    "fr": ""
+  },
+  {
+    "id": "K00094",
+    "en": "<U+001D> automatically set.",
+    "fr": ""
+  },
+  {
+    "id": "K00095",
+    "en": "<U+0010>Ɓ<U+FF01><U+001A> broke!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00096",
+    "en": "Equipped <U+001A>.",
+    "fr": ""
+  },
+  {
+    "id": "K00097",
+    "en": "Changed to <U+001A>.",
+    "fr": ""
+  },
+  {
+    "id": "K00098",
+    "en": "Bonus:",
+    "fr": ""
+  },
+  {
+    "id": "K00099",
+    "en": "<U+0013> obtained <U+0013> EXP.",
+    "fr": ""
+  },
+  {
+    "id": "K00100",
+    "en": "<U+0013> has leveled up.",
+    "fr": ""
+  },
+  {
+    "id": "K00101",
+    "en": "Your <U+0010>Ɓ<U+FF01><U+0013><U+001B> has disappeared.",
+    "fr": ""
+  },
+  {
+    "id": "K00102",
+    "en": "Opponent has produced <U+0013>.",
+    "fr": ""
+  },
+  {
+    "id": "K00103",
+    "en": "Opponent's <U+0013> has disappeared.",
+    "fr": ""
+  },
+  {
+    "id": "K00104",
+    "en": "Invitation to Destruction",
+    "fr": ""
+  },
+  {
+    "id": "K00105",
+    "en": "Merciful Touch",
+    "fr": ""
+  },
+  {
+    "id": "K00106",
+    "en": "Divine Protection",
+    "fr": ""
+  },
+  {
+    "id": "K00107",
+    "en": "Near death!",
+    "fr": ""
+  },
+  {
+    "id": "K00108",
+    "en": "A Finisher can win it!",
+    "fr": ""
+  },
+  {
+    "id": "K00109",
+    "en": "Beware of a Break!",
+    "fr": ""
+  },
+  {
+    "id": "K00110",
+    "en": "Go for a Break!",
+    "fr": ""
+  },
+  {
+    "id": "K00111",
+    "en": "EX Core in play",
+    "fr": ""
+  },
+  {
+    "id": "K00112",
+    "en": "KP awarded!",
+    "fr": ""
+  },
+  {
+    "id": "K00113",
+    "en": "Discord increases damage!",
+    "fr": ""
+  },
+  {
+    "id": "K00114",
+    "en": "Discord halts the cowardly!",
+    "fr": ""
+  },
+  {
+    "id": "K00115",
+    "en": "Harmony fills the EX Gauge!",
+    "fr": ""
+  },
+  {
+    "id": "K00116",
+    "en": "Harmony restores the summons!",
+    "fr": ""
+  },
+  {
+    "id": "K00117",
+    "en": "EX Core evolution",
+    "fr": ""
+  },
+  {
+    "id": "K00118",
+    "en": "Bravery continues to rise!",
+    "fr": ""
+  },
+  {
+    "id": "K00119",
+    "en": "Prevent Break!",
+    "fr": ""
+  },
+  {
+    "id": "K00120",
+    "en": "Recovering initial bravery value!",
+    "fr": ""
+  },
+  {
+    "id": "K00121",
+    "en": "Bravery frozen!",
+    "fr": ""
+  },
+  {
+    "id": "K00122",
+    "en": "Bravery copied!",
+    "fr": ""
+  },
+  {
+    "id": "K00123",
+    "en": "Summon effects canceled!",
+    "fr": ""
+  },
+  {
+    "id": "K00124",
+    "en": "Break prevented!",
+    "fr": ""
+  },
+  {
+    "id": "K00125",
+    "en": "Assist Gauge full!",
+    "fr": ""
+  },
+  {
+    "id": "K00126",
+    "en": "Assist Gauge filled!",
+    "fr": ""
+  },
+  {
+    "id": "K00127",
+    "en": "Harmony guards the Assist Gauge!",
+    "fr": ""
+  },
+  {
+    "id": "K00128",
+    "en": "Door unlocked!",
+    "fr": ""
+  },
+  {
+    "id": "K00129",
+    "en": "Job",
+    "fr": ""
+  },
+  {
+    "id": "K00130",
+    "en": "Change",
+    "fr": ""
+  },
+  {
+    "id": "K00131",
+    "en": "Weapon",
+    "fr": ""
+  },
+  {
+    "id": "K00132",
+    "en": "Trance",
+    "fr": ""
+  },
+  {
+    "id": "K00133",
+    "en": "Flair",
+    "fr": ""
+  },
+  {
+    "id": "K00134",
+    "en": "Limit",
+    "fr": ""
+  },
+  {
+    "id": "K00135",
+    "en": "Dyne",
+    "fr": ""
+  },
+  {
+    "id": "K00136",
+    "en": "Overdrive",
+    "fr": ""
+  },
+  {
+    "id": "K00137",
+    "en": "Skill",
+    "fr": ""
+  },
+  {
+    "id": "K00138",
+    "en": "Mist",
+    "fr": ""
+  },
+  {
+    "id": "K00139",
+    "en": "License",
+    "fr": ""
+  },
+  {
+    "id": "K00140",
+    "en": "Unleash",
+    "fr": ""
+  },
+  {
+    "id": "K00141",
+    "en": "Gestalt",
+    "fr": ""
+  },
+  {
+    "id": "K00142",
+    "en": "Ruin",
+    "fr": ""
+  },
+  {
+    "id": "K00143",
+    "en": "Cosmos Judgment",
+    "fr": ""
+  },
+  {
+    "id": "K00144",
+    "en": "Chaos Judgment",
+    "fr": ""
+  },
+  {
+    "id": "K00145",
+    "en": "Double Judgment",
+    "fr": ""
+  },
+  {
+    "id": "K00146",
+    "en": "Win within 3 minutes",
+    "fr": ""
+  },
+  {
+    "id": "K00147",
+    "en": "Win with EX Burst",
+    "fr": ""
+  },
+  {
+    "id": "K00148",
+    "en": "Win with assist",
+    "fr": ""
+  },
+  {
+    "id": "K00149",
+    "en": "Win with one blow",
+    "fr": ""
+  },
+  {
+    "id": "K00150",
+    "en": "Lose when warped",
+    "fr": ""
+  },
+  {
+    "id": "K00151",
+    "en": "Lose when rushed into a wall",
+    "fr": ""
+  },
+  {
+    "id": "K00152",
+    "en": "Lose when foe enters EX Mode",
+    "fr": ""
+  },
+  {
+    "id": "K00153",
+    "en": "Lose when damaged by assist",
+    "fr": ""
+  },
+  {
+    "id": "K00154",
+    "en": "Lose via bravery break",
+    "fr": ""
+  },
+  {
+    "id": "K00155",
+    "en": "Lose via EX Break",
+    "fr": ""
+  },
+  {
+    "id": "K00156",
+    "en": "Lose via Assist Break",
+    "fr": ""
+  },
+  {
+    "id": "K00157",
+    "en": "Lose via Break",
+    "fr": ""
+  },
+  {
+    "id": "K00158",
+    "en": "Bravery Break!",
+    "fr": ""
+  },
+  {
+    "id": "K00159",
+    "en": "EX Break!",
+    "fr": ""
+  },
+  {
+    "id": "K00160",
+    "en": "Assist Break!",
+    "fr": ""
+  },
+  {
+    "id": "K00161",
+    "en": "EX Revenge!",
+    "fr": ""
+  },
+  {
+    "id": "K00162",
+    "en": "Assist Lock!",
+    "fr": ""
+  },
+  {
+    "id": "K00163",
+    "en": "Assist Fully Charged!",
+    "fr": ""
+  },
+  {
+    "id": "K00164",
+    "en": "Assist Appears!",
+    "fr": ""
+  },
+  {
+    "id": "K00165",
+    "en": "Assist Charged!",
+    "fr": ""
+  },
+  {
+    "id": "K00166",
+    "en": "Assist Change!",
+    "fr": ""
+  },
+  {
+    "id": "K00167",
+    "en": "More Commands",
+    "fr": ""
+  },
+  {
+    "id": "K00168",
+    "en": "Frame Advance",
+    "fr": ""
+  },
+  {
+    "id": "K00169",
+    "en": "Set Camera Data",
+    "fr": ""
+  },
+  {
+    "id": "K00170",
+    "en": "Change Camera Data",
+    "fr": ""
+  },
+  {
+    "id": "K00171",
+    "en": "Delete Camera Data",
+    "fr": ""
+  },
+  {
+    "id": "K00172",
+    "en": "Reset Camera",
+    "fr": ""
+  },
+  {
+    "id": "K00173",
+    "en": "Rotate Camera",
+    "fr": ""
+  },
+  {
+    "id": "K00174",
+    "en": "Preview Mode",
+    "fr": ""
+  },
+  {
+    "id": "K00175",
+    "en": "Set Cut Data",
+    "fr": ""
+  },
+  {
+    "id": "K00176",
+    "en": "Screen Shot",
+    "fr": ""
+  },
+  {
+    "id": "K00177",
+    "en": "Delete Cut Data",
+    "fr": ""
+  },
+  {
+    "id": "K00178",
+    "en": "Reset Camera Angle",
+    "fr": ""
+  },
+  {
+    "id": "K00179",
+    "en": "Update Camera Data",
+    "fr": ""
+  },
+  {
+    "id": "K00180",
+    "en": "<U+001C><U+001E>ⴁ",
+    "fr": ""
+  },
+  {
+    "id": "K00181",
+    "en": "<U+001C><U+001E>Ⰱ",
+    "fr": ""
+  },
+  {
+    "id": "K00182",
+    "en": "<U+001C><U+001E>⸁",
+    "fr": ""
+  },
+  {
+    "id": "K00183",
+    "en": "<U+001C><U+001E>ȁ",
+    "fr": ""
+  },
+  {
+    "id": "K00184",
+    "en": "<U+001C><U+001E>ሁ",
+    "fr": ""
+  },
+  {
+    "id": "K00185",
+    "en": "<U+001C><U+001E>␁<U+001E>━",
+    "fr": ""
+  },
+  {
+    "id": "K00186",
+    "en": "<U+001C><U+001E>ⴁ<U+001E>⸁",
+    "fr": ""
+  },
+  {
+    "id": "K00187",
+    "en": "<U+001C><U+001E>ⴁ<U+001E>ȁ",
+    "fr": ""
+  },
+  {
+    "id": "K00188",
+    "en": "<U+001C><U+001E>ⴁ<U+001E>ሁ",
+    "fr": ""
+  },
+  {
+    "id": "K00189",
+    "en": "<U+001C><U+001E>Ⰱ<U+001E>ⴁ",
+    "fr": ""
+  },
+  {
+    "id": "K00190",
+    "en": "<U+001C><U+0013>ʹ<U+0013>ʹ<U+0013>ʹ<U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "K00191",
+    "en": "<U+001C><U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "K00192",
+    "en": "Default",
+    "fr": ""
+  },
+  {
+    "id": "K00193",
+    "en": "<U+001E>⌁<U+0010>ā<U+FF81>Bravery Bonus<U+001B>: Lv <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "K00194",
+    "en": "<U+001E>⌁<U+0010>ā<U+FF81>Handicap<U+001B>: <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "K00195",
+    "en": "Time Remaining: <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "K00196",
+    "en": "Lv",
+    "fr": ""
+  },
+  {
+    "id": "K00197",
+    "en": "Player Party",
+    "fr": ""
+  },
+  {
+    "id": "K00198",
+    "en": "Enemy Party",
+    "fr": ""
+  },
+  {
+    "id": "K00199",
+    "en": "Return to Game",
+    "fr": ""
+  },
+  {
+    "id": "K00200",
+    "en": "Retry",
+    "fr": ""
+  },
+  {
+    "id": "K00201",
+    "en": "Forfeit",
+    "fr": ""
+  },
+  {
+    "id": "K00202",
+    "en": "Forfeit this battle?\n<U+0010>ā<U+FF81>*EXP and character settings will be retained.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00203",
+    "en": "Flee",
+    "fr": ""
+  },
+  {
+    "id": "K00204",
+    "en": "Forfeit this battle and return to level?\n<U+0010>ā<U+FF81>*20% of current KP will be deducted.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00205",
+    "en": "Continue to Next Battle",
+    "fr": ""
+  },
+  {
+    "id": "K00206",
+    "en": "Return to top menu",
+    "fr": ""
+  },
+  {
+    "id": "K00207",
+    "en": "Return to arcade select screen?\n<U+0010>ā<U+FF81>Current progress will be lost.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00208",
+    "en": "Return to Battle Setup",
+    "fr": ""
+  },
+  {
+    "id": "K00209",
+    "en": "Return to Character Selection",
+    "fr": ""
+  },
+  {
+    "id": "K00210",
+    "en": "Return to Lobby",
+    "fr": ""
+  },
+  {
+    "id": "K00211",
+    "en": "Rematch",
+    "fr": ""
+  },
+  {
+    "id": "K00212",
+    "en": "Return to Start Menu",
+    "fr": ""
+  },
+  {
+    "id": "K00213",
+    "en": "Quick Select",
+    "fr": ""
+  },
+  {
+    "id": "K00214",
+    "en": "Retry Level",
+    "fr": ""
+  },
+  {
+    "id": "K00215",
+    "en": "Continue",
+    "fr": ""
+  },
+  {
+    "id": "K00216",
+    "en": "Play to next camera data",
+    "fr": ""
+  },
+  {
+    "id": "K00217",
+    "en": "Camera Edit mode",
+    "fr": ""
+  },
+  {
+    "id": "K00218",
+    "en": "Replay mode",
+    "fr": ""
+  },
+  {
+    "id": "K00219",
+    "en": "Play from beginning",
+    "fr": ""
+  },
+  {
+    "id": "K00220",
+    "en": "Reset camera data",
+    "fr": ""
+  },
+  {
+    "id": "K00221",
+    "en": "Save data",
+    "fr": ""
+  },
+  {
+    "id": "K00222",
+    "en": "Return to Creation",
+    "fr": ""
+  },
+  {
+    "id": "K00223",
+    "en": "Skip Cutscene",
+    "fr": ""
+  },
+  {
+    "id": "K00224",
+    "en": "Resume",
+    "fr": ""
+  },
+  {
+    "id": "K00225",
+    "en": "Return to Title Screen",
+    "fr": ""
+  },
+  {
+    "id": "K00226",
+    "en": "Return to the title screen?\n<U+0010>ā<U+FF81>You will lose all current progress.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00227",
+    "en": "Quicksave",
+    "fr": ""
+  },
+  {
+    "id": "K00228",
+    "en": "Exit Gateway",
+    "fr": ""
+  },
+  {
+    "id": "K00229",
+    "en": "Original Rule Settings",
+    "fr": ""
+  },
+  {
+    "id": "K00230",
+    "en": "Help Manual",
+    "fr": ""
+  },
+  {
+    "id": "K00231",
+    "en": "Save current progress and \nreturn to title screen?",
+    "fr": ""
+  },
+  {
+    "id": "K00232",
+    "en": "Exit gateway?\n<U+0010>ā<U+FF81>*KP gained in gateway will be lost.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00233",
+    "en": "Proceed to next battle",
+    "fr": ""
+  },
+  {
+    "id": "K00234",
+    "en": "Forfeit this battle and use next party member?\n<U+0010>ā<U+FF81>*EXP and customizations will be saved.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00235",
+    "en": "Save and Quit",
+    "fr": ""
+  },
+  {
+    "id": "K00236",
+    "en": "Forfeit this battle?\n<U+0010>ā<U+FF81>*Forfeiting will lead to a game over!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00237",
+    "en": "Return to Reports Menu",
+    "fr": ""
+  },
+  {
+    "id": "K00238",
+    "en": "Forfeit and return to the Reports Menu?\n<U+0010>ā<U+FF81>Current progress will be lost.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00239",
+    "en": "Return to Creation Menu",
+    "fr": ""
+  },
+  {
+    "id": "K00240",
+    "en": "Forfeit and return to the Creation Menu?\n<U+0010>ā<U+FF81>Current progress will be lost.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00241",
+    "en": "Win",
+    "fr": ""
+  },
+  {
+    "id": "K00242",
+    "en": "Lose",
+    "fr": ""
+  },
+  {
+    "id": "K00243",
+    "en": "Next Quest",
+    "fr": ""
+  },
+  {
+    "id": "K00244",
+    "en": "Forfeit this battle?\n<U+0010>ā<U+FF81>*Character will be KO'd!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00245",
+    "en": "Return to Theater menu",
+    "fr": ""
+  },
+  {
+    "id": "K00246",
+    "en": "Forfeit this battle?\n<U+0010>ā<U+FF81>*Party member will be KO'd!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00247",
+    "en": "Cancel chain?",
+    "fr": ""
+  },
+  {
+    "id": "K00248",
+    "en": "Forfeit this battle and accept defeat?",
+    "fr": ""
+  },
+  {
+    "id": "K00249",
+    "en": "Save and return to the Start Menu?",
+    "fr": ""
+  }
+]

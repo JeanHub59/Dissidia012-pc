@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S03000",
+    "en": "Cloister of Duels \"4\"",
+    "fr": ""
+  },
+  {
+    "id": "S03001",
+    "en": "Cloister of Rivals \"1\"",
+    "fr": ""
+  },
+  {
+    "id": "S03002",
+    "en": "Cloister of Rivals \"2\"",
+    "fr": ""
+  },
+  {
+    "id": "S03003",
+    "en": "Cloister of Rivals \"3\"",
+    "fr": ""
+  },
+  {
+    "id": "S03004",
+    "en": "Galleria of Speed \"1\"",
+    "fr": ""
+  },
+  {
+    "id": "S03005",
+    "en": "Galleria of Speed \"2\"",
+    "fr": ""
+  },
+  {
+    "id": "S03006",
+    "en": "Galleria of Speed \"3\"",
+    "fr": ""
+  },
+  {
+    "id": "S03007",
+    "en": "Remaining Cards: <U+0013> Cards",
+    "fr": ""
+  },
+  {
+    "id": "S03008",
+    "en": "Unlocked",
+    "fr": ""
+  },
+  {
+    "id": "S03009",
+    "en": "Locked",
+    "fr": ""
+  },
+  {
+    "id": "S03010",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁScroll page",
+    "fr": ""
+  },
+  {
+    "id": "S03011",
+    "en": "<U+001E>、+<U+001E>⨁<U+001E>⬁Jump to Start",
+    "fr": ""
+  },
+  {
+    "id": "S03012",
+    "en": "Begin battle with Chaos (this card cannot be discarded).",
+    "fr": ""
+  },
+  {
+    "id": "S03013",
+    "en": "Temp: Basic Floor for Debug",
+    "fr": ""
+  },
+  {
+    "id": "S03014",
+    "en": "Temp: Locked Doors for Debug",
+    "fr": ""
+  },
+  {
+    "id": "S03015",
+    "en": "Temp:",
+    "fr": ""
+  },
+  {
+    "id": "S03016",
+    "en": "Temp: Endless for Debug",
+    "fr": ""
+  },
+  {
+    "id": "S03017",
+    "en": "Select a battle method.",
+    "fr": ""
+  },
+  {
+    "id": "S03018",
+    "en": "Round-Robin",
+    "fr": ""
+  },
+  {
+    "id": "S03019",
+    "en": "Won against the Party Battle Card!",
+    "fr": ""
+  },
+  {
+    "id": "S03020",
+    "en": "Lost against the Party Battle Card...",
+    "fr": ""
+  },
+  {
+    "id": "S03021",
+    "en": "Drew against the Party Battle Card",
+    "fr": ""
+  },
+  {
+    "id": "S03022",
+    "en": "Returned to <U+0010>Ɓ<U+FF01><U+0013> Floor <U+0013><U+001B>...",
+    "fr": ""
+  },
+  {
+    "id": "S03023",
+    "en": "<U+0010>Ɓ<U+FF01>HP is not replenished after battles here!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03024",
+    "en": "<U+0010>Ɓ<U+FF01>A character with increased CP via accessories is present.\nEither switch to a SET without a CP boosting accessory or unequip\nthe accessory to enter the Labyrinth.<U+001B>\nEntering the Labyrinth with this accessory equipped will\nreset the character's customization to their default.",
+    "fr": ""
+  },
+  {
+    "id": "S03025",
+    "en": "Return to Character Select screen.",
+    "fr": ""
+  },
+  {
+    "id": "S03026",
+    "en": "Enter the Labyrinth.",
+    "fr": ""
+  },
+  {
+    "id": "S03027",
+    "en": "Reset CP-boosted character's abilities to\ninitial ability settings?",
+    "fr": ""
+  },
+  {
+    "id": "S03028",
+    "en": "FFI - Battle",
+    "fr": ""
+  },
+  {
+    "id": "S03029",
+    "en": "FFI - Dungeon",
+    "fr": ""
+  },
+  {
+    "id": "S03030",
+    "en": "FFI - Town",
+    "fr": ""
+  },
+  {
+    "id": "S03031",
+    "en": "FFII - Battle Theme 1",
+    "fr": ""
+  },
+  {
+    "id": "S03032",
+    "en": "FFII - Battle Theme 2",
+    "fr": ""
+  },
+  {
+    "id": "S03033",
+    "en": "FFII - The Rebel Army",
+    "fr": ""
+  },
+  {
+    "id": "S03034",
+    "en": "FFIII - Battle 2",
+    "fr": ""
+  },
+  {
+    "id": "S03035",
+    "en": "FFIII - This Is the Last Battle",
+    "fr": ""
+  },
+  {
+    "id": "S03036",
+    "en": "FFIII - The Crystal Tower",
+    "fr": ""
+  },
+  {
+    "id": "S03037",
+    "en": "FFIV - Battle with the Four Fiends",
+    "fr": ""
+  },
+  {
+    "id": "S03038",
+    "en": "FFIV - Battle 2",
+    "fr": ""
+  },
+  {
+    "id": "S03039",
+    "en": "FFIV - The Red Wings",
+    "fr": ""
+  },
+  {
+    "id": "S03040",
+    "en": "FFV - Battle at the Big Bridge",
+    "fr": ""
+  },
+  {
+    "id": "S03041",
+    "en": "FFV - Battle 1",
+    "fr": ""
+  },
+  {
+    "id": "S03042",
+    "en": "FFV - The Decisive Battle",
+    "fr": ""
+  },
+  {
+    "id": "S03043",
+    "en": "FFVI - The Decisive Battle",
+    "fr": ""
+  },
+  {
+    "id": "S03044",
+    "en": "FFVI - Battle to the Death",
+    "fr": ""
+  },
+  {
+    "id": "S03045",
+    "en": "FFVI - Dancing Mad",
+    "fr": ""
+  },
+  {
+    "id": "S03046",
+    "en": "FFVII - One-Winged Angel",
+    "fr": ""
+  },
+  {
+    "id": "S03047",
+    "en": "FFVII - Fight On!",
+    "fr": ""
+  },
+  {
+    "id": "S03048",
+    "en": "FFVII - Opening - Bombing Mission",
+    "fr": ""
+  },
+  {
+    "id": "S03049",
+    "en": "FFVIII - Don't Be Afraid",
+    "fr": ""
+  },
+  {
+    "id": "S03050",
+    "en": "FFVIII - The Extreme",
+    "fr": ""
+  },
+  {
+    "id": "S03051",
+    "en": "FFVIII - The Man with the Machine Gun",
+    "fr": ""
+  },
+  {
+    "id": "S03052",
+    "en": "FFIX - Battle 1",
+    "fr": ""
+  },
+  {
+    "id": "S03053",
+    "en": "FFIX - Battle 2",
+    "fr": ""
+  },
+  {
+    "id": "S03054",
+    "en": "FFIX - The Darkness of Eternity",
+    "fr": ""
+  },
+  {
+    "id": "S03055",
+    "en": "FFX - Otherworld",
+    "fr": ""
+  },
+  {
+    "id": "S03056",
+    "en": "FFX - Battle Theme",
+    "fr": ""
+  },
+  {
+    "id": "S03057",
+    "en": "FFX - Fight with Seymour",
+    "fr": ""
+  },
+  {
+    "id": "S03058",
+    "en": "FFXI - Battle in Dungeon #2",
+    "fr": ""
+  },
+  {
+    "id": "S03059",
+    "en": "FFXI - Awakening",
+    "fr": ""
+  },
+  {
+    "id": "S03060",
+    "en": "FFXII - Boss Battle",
+    "fr": ""
+  },
+  {
+    "id": "S03061",
+    "en": "FFXII - Fight to the Death",
+    "fr": ""
+  },
+  {
+    "id": "S03062",
+    "en": "DFF - Opening",
+    "fr": ""
+  },
+  {
+    "id": "S03063",
+    "en": "Chaos: Last Battle 1",
+    "fr": ""
+  },
+  {
+    "id": "S03064",
+    "en": "Chaos: Last Battle 2",
+    "fr": ""
+  },
+  {
+    "id": "S03065",
+    "en": "Chaos: Last Battle 3",
+    "fr": ""
+  },
+  {
+    "id": "S03066",
+    "en": "FFI - Main Theme",
+    "fr": ""
+  },
+  {
+    "id": "S03067",
+    "en": "FFII - Main Theme",
+    "fr": ""
+  },
+  {
+    "id": "S03068",
+    "en": "FFIII - Eternal Wind",
+    "fr": ""
+  },
+  {
+    "id": "S03069",
+    "en": "FFIV - Main Theme",
+    "fr": ""
+  },
+  {
+    "id": "S03070",
+    "en": "FFV - Four Hearts",
+    "fr": ""
+  },
+  {
+    "id": "S03071",
+    "en": "FFVI - Terra's Theme",
+    "fr": ""
+  },
+  {
+    "id": "S03072",
+    "en": "FFVII - Main Theme",
+    "fr": ""
+  },
+  {
+    "id": "S03073",
+    "en": "FFVIII - Blue Fields",
+    "fr": ""
+  },
+  {
+    "id": "S03074",
+    "en": "FFIX - Over the Hill",
+    "fr": ""
+  },
+  {
+    "id": "S03075",
+    "en": "FFX - Movement In Green",
+    "fr": ""
+  },
+  {
+    "id": "S03076",
+    "en": "FFXI - Federation of Windurst",
+    "fr": ""
+  },
+  {
+    "id": "S03077",
+    "en": "FFXII - Theme of the Empire",
+    "fr": ""
+  },
+  {
+    "id": "S03078",
+    "en": "Keeping the Peace",
+    "fr": ""
+  },
+  {
+    "id": "S03079",
+    "en": "Answer",
+    "fr": ""
+  },
+  {
+    "id": "S03080",
+    "en": "Prelude",
+    "fr": ""
+  },
+  {
+    "id": "S03081",
+    "en": "At Presentiment's Edge",
+    "fr": ""
+  },
+  {
+    "id": "S03082",
+    "en": "The Troops' Advance",
+    "fr": ""
+  },
+  {
+    "id": "S03083",
+    "en": "Prelude - Menu",
+    "fr": ""
+  },
+  {
+    "id": "S03084",
+    "en": "DFF - Menu",
+    "fr": ""
+  },
+  {
+    "id": "S03085",
+    "en": "Battle Preparations",
+    "fr": ""
+  },
+  {
+    "id": "S03086",
+    "en": "The Quickening",
+    "fr": ""
+  },
+  {
+    "id": "S03087",
+    "en": "Victory Fanfare: Cosmos",
+    "fr": ""
+  },
+  {
+    "id": "S03088",
+    "en": "Victory Fanfare: Chaos",
+    "fr": ""
+  },
+  {
+    "id": "S03089",
+    "en": "Defeat",
+    "fr": ""
+  },
+  {
+    "id": "S03090",
+    "en": "A Brief Respite",
+    "fr": ""
+  },
+  {
+    "id": "S03091",
+    "en": "FFVI - Omen",
+    "fr": ""
+  },
+  {
+    "id": "S03092",
+    "en": "FFVI - Victory Fanfare",
+    "fr": ""
+  },
+  {
+    "id": "S03093",
+    "en": "Warriors of Light",
+    "fr": ""
+  },
+  {
+    "id": "S03094",
+    "en": "No BGM",
+    "fr": ""
+  },
+  {
+    "id": "S03095",
+    "en": "FFI - Chaos Shrine",
+    "fr": ""
+  },
+  {
+    "id": "S03096",
+    "en": "FFII - Castle Pandemonium",
+    "fr": ""
+  },
+  {
+    "id": "S03097",
+    "en": "FFV - The Final Battle",
+    "fr": ""
+  },
+  {
+    "id": "S03098",
+    "en": "FFVI - Battle",
+    "fr": ""
+  },
+  {
+    "id": "S03099",
+    "en": "FFVII - J-E-N-O-V-A",
+    "fr": ""
+  }
+]

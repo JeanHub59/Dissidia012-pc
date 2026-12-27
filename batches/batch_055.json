@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S05400",
+    "en": "Garland 62",
+    "fr": ""
+  },
+  {
+    "id": "S05401",
+    "en": "Garland 63",
+    "fr": ""
+  },
+  {
+    "id": "S05402",
+    "en": "Garland 64",
+    "fr": ""
+  },
+  {
+    "id": "S05403",
+    "en": "Garland 65",
+    "fr": ""
+  },
+  {
+    "id": "S05404",
+    "en": "Garland 66",
+    "fr": ""
+  },
+  {
+    "id": "S05405",
+    "en": "[Close] Broad sword sweep.\nChanges depending on situation.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05406",
+    "en": "[Mid] Hurl chain sword.\nVertically limited, very accurate.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05407",
+    "en": "[Close] Call forth tornado.\nSlow speed, homing ability.\n<U+0010>Ł<U+FF41>Effects: chase, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05408",
+    "en": "[Close] Sweep with staff.\nExtra explosion damage on hit.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05409",
+    "en": "[Close] Lay mine. Multiples OK;\nthey will persist a long time.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05410",
+    "en": "[Mid] Draw vertical light sigil.\nFires when foe enters range;\nlarge vertical range.",
+    "fr": ""
+  },
+  {
+    "id": "S05411",
+    "en": "[Long] Emit bomb from staff\nthat lands and draws in foe.\n<U+0010>Ł<U+FF41>Effects: absorb, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05412",
+    "en": "[Mid] Draw sigil on the ground.\nParalyzes foe when in range.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05413",
+    "en": "[Close] Drop mine. Multiples OK;\nthey will persist a long time.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05414",
+    "en": "[Mid] Draw horizontal light sigil.\nFires when foe enters range;\nfaces opponent's direction.",
+    "fr": ""
+  },
+  {
+    "id": "S05415",
+    "en": "Emperor 08",
+    "fr": ""
+  },
+  {
+    "id": "S05416",
+    "en": "Emperor 09",
+    "fr": ""
+  },
+  {
+    "id": "S05417",
+    "en": "Emperor 10",
+    "fr": ""
+  },
+  {
+    "id": "S05418",
+    "en": "Emperor 11",
+    "fr": ""
+  },
+  {
+    "id": "S05419",
+    "en": "Emperor 12",
+    "fr": ""
+  },
+  {
+    "id": "S05420",
+    "en": "Emperor 13",
+    "fr": ""
+  },
+  {
+    "id": "S05421",
+    "en": "Emperor 14",
+    "fr": ""
+  },
+  {
+    "id": "S05422",
+    "en": "Emperor 15",
+    "fr": ""
+  },
+  {
+    "id": "S05423",
+    "en": "Emperor 16",
+    "fr": ""
+  },
+  {
+    "id": "S05424",
+    "en": "Emperor 17",
+    "fr": ""
+  },
+  {
+    "id": "S05425",
+    "en": "Emperor 18",
+    "fr": ""
+  },
+  {
+    "id": "S05426",
+    "en": "Emperor 19",
+    "fr": ""
+  },
+  {
+    "id": "S05427",
+    "en": "Emperor 20",
+    "fr": ""
+  },
+  {
+    "id": "S05428",
+    "en": "[Long] Call down giant meteor.\nLong cast. Aim with analog stick.\n<U+0010>Ł<U+FF41>Magic block, wall rush, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05429",
+    "en": "[Mid] Gather globe of\nblue light that slowly homes\nin on opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S05430",
+    "en": "[Mid] Gather globe of red light\nthat awaits remote detonation.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05431",
+    "en": "[Close] Set discreet light trap.\nDetonates when foe approaches.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05432",
+    "en": "Emperor 56",
+    "fr": ""
+  },
+  {
+    "id": "S05433",
+    "en": "Emperor 57",
+    "fr": ""
+  },
+  {
+    "id": "S05434",
+    "en": "Emperor 58",
+    "fr": ""
+  },
+  {
+    "id": "S05435",
+    "en": "Emperor 59",
+    "fr": ""
+  },
+  {
+    "id": "S05436",
+    "en": "Emperor 60",
+    "fr": ""
+  },
+  {
+    "id": "S05437",
+    "en": "Emperor 61",
+    "fr": ""
+  },
+  {
+    "id": "S05438",
+    "en": "Emperor 62",
+    "fr": ""
+  },
+  {
+    "id": "S05439",
+    "en": "Emperor 63",
+    "fr": ""
+  },
+  {
+    "id": "S05440",
+    "en": "Emperor 64",
+    "fr": ""
+  },
+  {
+    "id": "S05441",
+    "en": "Emperor 65",
+    "fr": ""
+  },
+  {
+    "id": "S05442",
+    "en": "Emperor 66",
+    "fr": ""
+  },
+  {
+    "id": "S05443",
+    "en": "[Close] Lay mine. They will persist\na long time.\n<U+0010>Ł<U+FF41>Effects: chase, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05444",
+    "en": "Omni-range tentacle attack.\nChange combo with input timing.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05445",
+    "en": "Omni-range tentacle attack.\nChange combo with input timing.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05446",
+    "en": "Omni-range tentacle attack.\nChange combo with input timing.\n<U+0010>Ł<U+FF41>Effects: wall rush, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05447",
+    "en": "Omni-range tentacle attack.\nChange combo with input timing.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05448",
+    "en": "Darkness 04",
+    "fr": ""
+  },
+  {
+    "id": "S05449",
+    "en": "Darkness 05",
+    "fr": ""
+  },
+  {
+    "id": "S05450",
+    "en": "Darkness 06",
+    "fr": ""
+  },
+  {
+    "id": "S05451",
+    "en": "Darkness 07",
+    "fr": ""
+  },
+  {
+    "id": "S05452",
+    "en": "Darkness 08",
+    "fr": ""
+  },
+  {
+    "id": "S05453",
+    "en": "Darkness 09",
+    "fr": ""
+  },
+  {
+    "id": "S05454",
+    "en": "Darkness 10",
+    "fr": ""
+  },
+  {
+    "id": "S05455",
+    "en": "Darkness 11",
+    "fr": ""
+  },
+  {
+    "id": "S05456",
+    "en": "Darkness 12",
+    "fr": ""
+  },
+  {
+    "id": "S05457",
+    "en": "Darkness 13",
+    "fr": ""
+  },
+  {
+    "id": "S05458",
+    "en": "Darkness 14",
+    "fr": ""
+  },
+  {
+    "id": "S05459",
+    "en": "Darkness 15",
+    "fr": ""
+  },
+  {
+    "id": "S05460",
+    "en": "Darkness 16",
+    "fr": ""
+  },
+  {
+    "id": "S05461",
+    "en": "Darkness 17",
+    "fr": ""
+  },
+  {
+    "id": "S05462",
+    "en": "Darkness 18",
+    "fr": ""
+  },
+  {
+    "id": "S05463",
+    "en": "Darkness 19",
+    "fr": ""
+  },
+  {
+    "id": "S05464",
+    "en": "Darkness 20",
+    "fr": ""
+  },
+  {
+    "id": "S05465",
+    "en": "[Close] Fire columns of darkness\naround self.\nShort range, fast deployment.",
+    "fr": ""
+  },
+  {
+    "id": "S05466",
+    "en": "[Long] Fire wall of force straight\nahead. Great vs. flank attacks.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05467",
+    "en": "[Long] Fire force bursts at foe.\nSlow start, homes for long time.",
+    "fr": ""
+  },
+  {
+    "id": "S05468",
+    "en": "[Close] Detonate force sphere.\nCharge to create multiple balls;\ncan aim with the analog stick.",
+    "fr": ""
+  },
+  {
+    "id": "S05469",
+    "en": "[Mid] Fire huge particle beam.\nVery accurate and powerful.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05470",
+    "en": "[Long] Salvo of force bursts.\nEnds if they hit the ground.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05471",
+    "en": "[Dodge] Hide, then fire beam\ncannon. Evades on start.\n<U+0010>Ł<U+FF41>Effects: wall rush, dodge<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05472",
+    "en": "[Block] Create force shield. If\nblock succeeds, attacks HP.\n<U+0010>Ł<U+FF41>Additional Effect: block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05473",
+    "en": "Darkness 59",
+    "fr": ""
+  },
+  {
+    "id": "S05474",
+    "en": "Darkness 60",
+    "fr": ""
+  },
+  {
+    "id": "S05475",
+    "en": "Darkness 61",
+    "fr": ""
+  },
+  {
+    "id": "S05476",
+    "en": "Darkness 62",
+    "fr": ""
+  },
+  {
+    "id": "S05477",
+    "en": "Darkness 63",
+    "fr": ""
+  },
+  {
+    "id": "S05478",
+    "en": "Darkness 64",
+    "fr": ""
+  },
+  {
+    "id": "S05479",
+    "en": "Darkness 65",
+    "fr": ""
+  },
+  {
+    "id": "S05480",
+    "en": "Darkness 66",
+    "fr": ""
+  },
+  {
+    "id": "S05481",
+    "en": "Omni-range tentacle attack.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05482",
+    "en": "Omni-range tentacle attack.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05483",
+    "en": "[Close] Fire columns of darkness\naround self. Short range & fast.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05484",
+    "en": "[Close〜Mid] Uppercut & magic.\nChange combo with button hold.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05485",
+    "en": "[Close〜Mid] Swipe and magic.\nChange combo with button hold.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05486",
+    "en": "[Close〜Long] Unleash dual\ndirect and magic attack.\nCan charge during combo.",
+    "fr": ""
+  },
+  {
+    "id": "S05487",
+    "en": "[Close〜Long] Direct strike\nwhile magic bit fires on foe.",
+    "fr": ""
+  },
+  {
+    "id": "S05488",
+    "en": "[Close〜Long] Warp & attack with\ngravity sphere. Can be aimed.\n<U+0010>Ł<U+FF41>Effects: absorb, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05489",
+    "en": "[Close〜Mid] Direct strike plus\nlaser. Strong downwards homing.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05490",
+    "en": "[Close〜Mid] Direct strike plus\nlaser. Strong upwards homing.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05491",
+    "en": "[Close〜Mid] A darkness attack,\nunleashing magic from the earth.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05492",
+    "en": "[Close〜Long] Summon rubble,\nspin it, then hurl it far away.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05493",
+    "en": "[Combo] Cast lightning attack.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05494",
+    "en": "[Close〜Mid] Deploy multiple orbs.\nOrbs fire at foe with lasers.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05495",
+    "en": "[Close〜Mid] Deploy multiple bits.\nBits fire at foe with lasers.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05496",
+    "en": "[Close〜Mid] Swipe and cast\nmagic.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05497",
+    "en": "[Close〜Long] Direct strike\nwhile magic bit fires on foe.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05498",
+    "en": "[Long] Create black hole that\nattracts all around it for a time.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05499",
+    "en": "Special warp movement attack.\nHold button, release to warp.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  }
+]

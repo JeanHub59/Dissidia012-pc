@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S02400",
+    "en": "vs Bartz",
+    "fr": ""
+  },
+  {
+    "id": "S02401",
+    "en": "vs Terra",
+    "fr": ""
+  },
+  {
+    "id": "S02402",
+    "en": "vs Cloud",
+    "fr": ""
+  },
+  {
+    "id": "S02403",
+    "en": "vs Tifa",
+    "fr": ""
+  },
+  {
+    "id": "S02404",
+    "en": "vs Squall",
+    "fr": ""
+  },
+  {
+    "id": "S02405",
+    "en": "vs Laguna",
+    "fr": ""
+  },
+  {
+    "id": "S02406",
+    "en": "vs Zidane",
+    "fr": ""
+  },
+  {
+    "id": "S02407",
+    "en": "vs Tidus",
+    "fr": ""
+  },
+  {
+    "id": "S02408",
+    "en": "vs Yuna",
+    "fr": ""
+  },
+  {
+    "id": "S02409",
+    "en": "vs Vaan",
+    "fr": ""
+  },
+  {
+    "id": "S02410",
+    "en": "vs Lightning",
+    "fr": ""
+  },
+  {
+    "id": "S02411",
+    "en": "vs Garland",
+    "fr": ""
+  },
+  {
+    "id": "S02412",
+    "en": "vs The Emperor",
+    "fr": ""
+  },
+  {
+    "id": "S02413",
+    "en": "vs Cloud of Darkness",
+    "fr": ""
+  },
+  {
+    "id": "S02414",
+    "en": "vs Golbez",
+    "fr": ""
+  },
+  {
+    "id": "S02415",
+    "en": "vs Exdeath",
+    "fr": ""
+  },
+  {
+    "id": "S02416",
+    "en": "vs Kefka",
+    "fr": ""
+  },
+  {
+    "id": "S02417",
+    "en": "vs Sephiroth",
+    "fr": ""
+  },
+  {
+    "id": "S02418",
+    "en": "vs Ultimecia",
+    "fr": ""
+  },
+  {
+    "id": "S02419",
+    "en": "vs Kuja",
+    "fr": ""
+  },
+  {
+    "id": "S02420",
+    "en": "vs Jecht",
+    "fr": ""
+  },
+  {
+    "id": "S02421",
+    "en": "vs Shantotto",
+    "fr": ""
+  },
+  {
+    "id": "S02422",
+    "en": "vs Prishe",
+    "fr": ""
+  },
+  {
+    "id": "S02423",
+    "en": "vs Gabranth",
+    "fr": ""
+  },
+  {
+    "id": "S02424",
+    "en": "vs Gilgamesh",
+    "fr": ""
+  },
+  {
+    "id": "S02425",
+    "en": "vs Chaos",
+    "fr": ""
+  },
+  {
+    "id": "S02426",
+    "en": "vs Feral Chaos",
+    "fr": ""
+  },
+  {
+    "id": "S02427",
+    "en": "Event Encounter <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02428",
+    "en": "Loss - Battle",
+    "fr": ""
+  },
+  {
+    "id": "S02429",
+    "en": "Assist",
+    "fr": ""
+  },
+  {
+    "id": "S02430",
+    "en": "Secret Voice <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02431",
+    "en": "Sub-Event (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02432",
+    "en": "012 - Prologue (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02433",
+    "en": "012 - Chapter 1 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02434",
+    "en": "012 - Chapter 2 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02435",
+    "en": "012 - Chapter 3 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02436",
+    "en": "012 - Chapter 4 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02437",
+    "en": "012 - Chapter 5 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02438",
+    "en": "012 - Chapter 6 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02439",
+    "en": "012 - Chapter 7 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02440",
+    "en": "012 - Epilogue (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02441",
+    "en": "013 - Prologue (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02442",
+    "en": "013 - Chapter 10 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02443",
+    "en": "013 - Chapter 6 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02444",
+    "en": "013 - Chapter 2 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02445",
+    "en": "013 - Chapter 4 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02446",
+    "en": "013 - Chapter 9 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02447",
+    "en": "013 - Chapter 3 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02448",
+    "en": "013 - Chapter 1 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02449",
+    "en": "013 - Chapter 7 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02450",
+    "en": "013 - Chapter 8 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02451",
+    "en": "013 - Chapter 5 (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02452",
+    "en": "013 - Epilogue (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02453",
+    "en": "\"Very well.\"",
+    "fr": ""
+  },
+  {
+    "id": "S02454",
+    "en": "\"Turtle!\"",
+    "fr": ""
+  },
+  {
+    "id": "S02455",
+    "en": "\"I'm Basch!\"",
+    "fr": ""
+  },
+  {
+    "id": "S02456",
+    "en": "\"You're getting the Cuchi-cuchi treatment!\"",
+    "fr": ""
+  },
+  {
+    "id": "S02457",
+    "en": "\"I will do it without false hope.\"",
+    "fr": ""
+  },
+  {
+    "id": "S02458",
+    "en": "\"I've returned to my senses!\"",
+    "fr": ""
+  },
+  {
+    "id": "S02459",
+    "en": "<U+0011>Z\"Words aren't the only way to convey your feelings.\"<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S02460",
+    "en": "000 - Sage's Path Gateway (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02461",
+    "en": "000 - Land of the Stolen Crown (<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S02462",
+    "en": "◆Museum",
+    "fr": ""
+  },
+  {
+    "id": "S02463",
+    "en": "◆Character Viewer",
+    "fr": ""
+  },
+  {
+    "id": "S02464",
+    "en": "What's that? A bear's on the loose? Hahaha!\nThat's a good one! I, Sabin, will\nexplain the Museum for you.\n\nThe Museum is a collection of <U+0010>脁<U+FF81>\ninformation on people you've met, sounds\nyou've heard, and memories of your\njourney<U+001B>. Take your time reliving your\njourney.",
+    "fr": ""
+  },
+  {
+    "id": "S02465",
+    "en": "When you're reading Character Files, press <U+001E>、 to open\nthe Character Viewer. Here're some more details.\n\n<U+0010>脁<U+FF81>　<U+001E>ȁ　: Move character\n　<U+001E>ሁ　: Rotate character\n　<U+001E>⸁<U+001E>老: Zoom in/out\n　<U+001E>Ⰱ<U+001E>ⴁ: Switch costumes\n　<U+001E>☁<U+001E>✁: Reset character size and position<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02466",
+    "en": "You'll figure this out, but <U+0010>脁<U+FF81>you can't switch between\ncharacters while in the Character Viewer<U+001B>. You'll need to\nback out to the Museum to look at another character.\n\nI don't get it since I spent so much time training, but <U+0010>脁<U+FF81>I\ndon't think you'll be able to rotate the characters in\nthe direction you want<U+001B>. But my brother mentioned\nsomething about <U+0010>膁<U+FF01>battle replay<U+001B> in <U+0010>膁<U+FF01>creation<U+001B>\nbeing useful... What could he have meant?",
+    "fr": ""
+  },
+  {
+    "id": "S02467",
+    "en": "◆Creation",
+    "fr": ""
+  },
+  {
+    "id": "S02468",
+    "en": "◆Original Quest: Play",
+    "fr": ""
+  },
+  {
+    "id": "S02469",
+    "en": "◆Original Quest: Settings",
+    "fr": ""
+  },
+  {
+    "id": "S02470",
+    "en": "◆Original Quest: Creating an Event",
+    "fr": ""
+  },
+  {
+    "id": "S02471",
+    "en": "◆Original Quest: Battle Settings",
+    "fr": ""
+  },
+  {
+    "id": "S02472",
+    "en": "◆Original Quest: Special Victory Conditions",
+    "fr": ""
+  },
+  {
+    "id": "S02473",
+    "en": "◆Original Quest: Getting and Uploading Quests",
+    "fr": ""
+  },
+  {
+    "id": "S02474",
+    "en": "◆Battle Replay: Recording and Playback",
+    "fr": ""
+  },
+  {
+    "id": "S02475",
+    "en": "◆Battle Replay: Exporting Screenshots",
+    "fr": ""
+  },
+  {
+    "id": "S02476",
+    "en": "◆Battle Replay: Exporting Movies",
+    "fr": ""
+  },
+  {
+    "id": "S02477",
+    "en": "◆Battle Replay: Editing Basics",
+    "fr": ""
+  },
+  {
+    "id": "S02478",
+    "en": "◆Battle Replay: Editing Configuration",
+    "fr": ""
+  },
+  {
+    "id": "S02479",
+    "en": "◆Battle Replay: Editing Controls",
+    "fr": ""
+  },
+  {
+    "id": "S02480",
+    "en": "◆Battle Replay: Editing Camera Mode",
+    "fr": ""
+  },
+  {
+    "id": "S02481",
+    "en": "Greetings, I am Edgar, the King of Figaro. Seems you've\ntaken an interest in the Creation feature of DDFF.\n\n<U+0010>膁<U+FF01>Creation<U+001B> is a feature allowing you to <U+0010>脁<U+FF81>create\nyour own unique features in DDFF<U+001B>.\n\nIt consists of <U+0010>膁<U+FF01>original quests<U+001B> and <U+0010>脁<U+FF81>battle replays<U+001B>. I'll\nteach you everything you need to know about these\nfeatures.",
+    "fr": ""
+  },
+  {
+    "id": "S02482",
+    "en": "<U+0010>膁<U+FF01>Original quests<U+001B> allow you to <U+0010>脁<U+FF81>set unique battle rules\nand conversations to create original battles and stories<U+001B>.\n\nIf you've already got a Quest handy, select it\nfrom the list and choose <U+0010>膁<U+FF01>Quest Select<U+001B>.\n\nBut be warned, if you choose a Quest that <U+0010>脁<U+FF81>requires the\nuse of a character you haven't unlocked, you won't be\nable to play it<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S02483",
+    "en": "A quest's format is chosen by the creator. Some\nallow any character to be used, and some have <U+0010>膁<U+FF01>victory\nconditions<U+001B>, <U+0010>膁<U+FF01>Customization<U+001B>, or other options preset.\n\nIn return for a unique game experience, <U+0010>脁<U+FF81>you don't gain\nEXP, dropped items, or Battlegen prizes<U+001B>.\n\nOh, before I forget. <U+0010>脁<U+FF81>You do receive a prize for\nclearing a Quest<U+001B>, so don't get so glum.",
+    "fr": ""
+  },
+  {
+    "id": "S02484",
+    "en": "So you've taken an interest in creating your own\nquests? Then I'll explain each <U+0010>膁<U+FF01>setting<U+001B> in detail.\n\n<U+0010>膁<U+FF01>★Category Icons<U+001B>\n　You can <U+0010>脁<U+FF81>select up to three icons indicating\n　the type of original quest<U+001B> you have created.\n　I suggest you choose icons that make it easier for\n　others to understand what type of quest it is.",
+    "fr": ""
+  },
+  {
+    "id": "S02485",
+    "en": "<U+0010>膁<U+FF01>★Quest Name<U+001B>\n　Basically the name of the tale, the descriptor for your\n　quest. A quest name can be up to <U+0010>脁<U+FF81>12 letters in length<U+001B>.\n\n<U+0010>膁<U+FF01>★Edit Lock<U+001B>\n　This determines whether someone who's downloaded\n　your quest <U+0010>脁<U+FF81>is allowed to edit your quest<U+001B>. Set\n　this to ON to disallow editing, or OFF to allow\n　others to make changes to your masterpiece.",
+    "fr": ""
+  },
+  {
+    "id": "S02486",
+    "en": "<U+0010>膁<U+FF01>★Battle Format<U+001B>\n　This is the same as party battles.\n\n　<U+0010>膁<U+FF01>Tournament<U+001B> refers to a format where if <U+0010>脁<U+FF81>one of your\n　characters falls, another takes their place<U+001B>.\n　<U+0010>膁<U+FF01>Round-Robin<U+001B> is where <U+0010>脁<U+FF81>characters in the same\n　slot face each other<U+001B> to see who wins more rounds.\n　Both affect when an event is unlocked, but you just\n　need to know the differences for now.",
+    "fr": ""
+  },
+  {
+    "id": "S02487",
+    "en": "<U+0010>膁<U+FF01>★Summary<U+001B>\n　This is text explaining the quest. You have up to <U+0010>脁<U+FF81>120\n　letters over 3 lines<U+001B>, but there are no automatic\n　line breaks, so use the space to its fullest.\n\nThese basic settings are what other players see first\nwhen deciding to play your quest. Spend some time on\nthis. Like they say, making a good first impression's\nvery important.",
+    "fr": ""
+  },
+  {
+    "id": "S02488",
+    "en": "Now I'll go over the <U+0010>膁<U+FF01>battle and event settings<U+001B>.\n\nYou don't have to give this too much thought. Just\nchoose the options you want in order from top to\nbottom, and you'll have yourself a quest in no time.\n\nNext we'll go over how to create an event. <U+0010>脁<U+FF81>You do not\nneed to create an event<U+001B>, but they're easy to make,\nso you should give it a shot.",
+    "fr": ""
+  },
+  {
+    "id": "S02489",
+    "en": "Once you've chosen an event to edit by pressing <U+001E>老,\nselect <U+0010>膁<U+FF01>Add<U+001B> to insert lines and effects.\nIf you remember that they <U+0010>脁<U+FF81>play in order from the top<U+001B>,\nyou shouldn't have too many problems.\n\nYou can also choose the BGM and stage to your liking,\nand once you've selected the options you want to use,\nyou have yourself an event. Give it a try to find a\ncombination that you like.",
+    "fr": ""
+  },
+  {
+    "id": "S02490",
+    "en": "By the way, the <U+0010>膁<U+FF01>battle format<U+001B> you choose affects which\nWin/Lose event plays.\n\n<U+0010>脁<U+FF81>I suggest using<U+001B> <U+0010>膁<U+FF01>round-robin<U+001B> <U+0010>脁<U+FF81>if you want to focus\non story-telling<U+001B>, since the pairings for battle are preset,\nit's easier to choose the dialogue between characters.\n\nIt's also great for <U+0010>脁<U+FF81>just playing multiple events<U+001B>, since it\nmakes the situation easier to understand.",
+    "fr": ""
+  },
+  {
+    "id": "S02491",
+    "en": "<U+0010>膁<U+FF01>For tournaments<U+001B>, events will play based\non whether a character continues to win fights or loses.\n\nSo <U+0010>脁<U+FF81>when your first character loses, the first lose event\nwill play regardless if your character lost to the first\nor last opponent<U+001B>.\n\nSince you can't determine who you'll be facing, this\noption is <U+0010>膁<U+FF01>better for quests focusing on fighting<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S02492",
+    "en": "Oh, as for those icons you can use for dialogue,\n<U+0010>脁<U+FF81>you can use player icons in your inventory as well<U+001B>.\n\n...Hm!? <U+0010>脁<U+FF81>That means I can make an appearance in\nDDFF as well!<U+001B>\n\n...Naturally, <U+0010>脁<U+FF81>I can't take part in battles<U+001B>, but\nyou can create a story where \"several beautiful ladies\nfight over me\" if you wanted. Hehehe...",
+    "fr": ""
+  },
+  {
+    "id": "S02493",
+    "en": "<U+0010>膁<U+FF01>Battles<U+001B> are the focus of original quests. <U+0010>脁<U+FF81>You can't\ncreate an original quest without battles.<U+001B>\n\nSimply put, <U+0010>脁<U+FF81>you can create an original quest so long as\nyou include one fight<U+001B>.\n\nI have a proposition for those of you who aren't great at\ncoming up with your own unique stories; what about\ncreating battles of historic proportions?",
+    "fr": ""
+  },
+  {
+    "id": "S02494",
+    "en": "Now let's go on to editing a battle. I've said this before,\nbut press <U+001E>ⴁ on the basic settings screen to\nenter the <U+0010>膁<U+FF01>Battle and Event Settings<U+001B>.\n\nThis is where you choose who'll fight who and the rules\nof engagement. Just remember that <U+0010>脁<U+FF81>you can only\nchoose options that are available to you at present<U+001B>. If\nyou want to use a strong character, then you have to\nget stronger first.",
+    "fr": ""
+  },
+  {
+    "id": "S02495",
+    "en": "Next we'll go over the three forms of character settings.\n<U+0010>脁<U+FF81>・The characters and customizations\nused are chosen by the creator.\n\n・Only the selectable character is chosen, while\ncustomizations are left to the player of the quest.\n\n・The player is free to choose who they will use.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02496",
+    "en": "As for customizing the opponents, <U+0010>脁<U+FF81>you can either\nhave them preset by selecting \"Auto\" or customize\nthem yourself<U+001B>.\n\nChoosing a stage and rulesets <U+0010>脁<U+FF81>are done in the same\nway as when you set up a battle<U+001B>, so you shouldn't have\nany problems.",
+    "fr": ""
+  },
+  {
+    "id": "S02497",
+    "en": "On top of the usual battle settings, there are special\n<U+0010>膁<U+FF01>Victory and Defeat Conditions<U+001B> that are only\neffective in original quests.\n\nConfused? Here's an example. Say you completely\ndeplete an enemy's HP, but <U+0010>脁<U+FF81>if a certain victory\ncondition isn't met, you'll still end up losing<U+001B>.\n\nUse this info to create a unique and challenging battle!",
+    "fr": ""
+  },
+  {
+    "id": "S02498",
+    "en": "There are two main ways to get new quests or to\ndistribute your own quest to other players.\n\nOne is using <U+0010>膁<U+FF01>Communications Mode<U+001B>\nand the other is to <U+0010>膁<U+FF01>directly give a friend\na copy of your save data<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S02499",
+    "en": "If you want to use <U+0010>膁<U+FF01>Communications Mode<U+001B>, select\n\"Original Quest\" from the <U+0010>膁<U+FF01>Communications<U+001B>\noption in the main menu.\n\nJust send your friend card data to receive data.\n\nThere are technologies that even my advanced\nkingdom of Figaro hasn't seen.",
+    "fr": ""
+  }
+]

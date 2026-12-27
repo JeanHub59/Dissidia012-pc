@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S01500",
+    "en": "Grind-lover",
+    "fr": ""
+  },
+  {
+    "id": "S01501",
+    "en": "Falcon",
+    "fr": ""
+  },
+  {
+    "id": "S01502",
+    "en": "Invincible",
+    "fr": ""
+  },
+  {
+    "id": "S01503",
+    "en": "Lunar Whale",
+    "fr": ""
+  },
+  {
+    "id": "S01504",
+    "en": "Player Icon <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S01505",
+    "en": "Adds player icons themed\non previous Final Fantasy\ngames.",
+    "fr": ""
+  },
+  {
+    "id": "S01506",
+    "en": "Recommended target:\nlevel <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S01507",
+    "en": "Battlegen with a\n<U+0010>Ɓ<U+FF01>bravery attack finish<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01508",
+    "en": "Battlegen with a\n<U+0010>Ɓ<U+FF01>successful HP attack<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01509",
+    "en": "Battlegen by\n<U+0010>Ɓ<U+FF01>inflicting Break<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01510",
+    "en": "Battlegen by <U+0010>Ɓ<U+FF01>destroying\nstage elements<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01511",
+    "en": "Battlegen with an\n<U+0010>Ɓ<U+FF01>EX Burst hit<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01512",
+    "en": "Clear 012 <U+0010>Ɓ<U+FF01>Prologue - Path to\nSanctuary<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01513",
+    "en": "Clear 012 <U+0010>Ɓ<U+FF01>Chapter 1 - A New Threat<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01514",
+    "en": "Clear 012 <U+0010>Ɓ<U+FF01> Chapter 2 - Stern Eyes<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01515",
+    "en": "Clear 012 <U+0010>Ɓ<U+FF01>Chapter 3 - Clues<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01516",
+    "en": "Clear 012 <U+0010>Ɓ<U+FF01>Chapter 4 - Where\nMemories Wait<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01517",
+    "en": "Clear 012 <U+0010>Ɓ<U+FF01>Chapter 5 - Decision<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01518",
+    "en": "Clear 012 <U+0010>Ɓ<U+FF01>Chapter 6 - Indiscernible\nTruth<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01519",
+    "en": "Clear 012 <U+0010>Ɓ<U+FF01>Chapter 7 - Ally<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01520",
+    "en": "Clear 012 <U+0010>Ɓ<U+FF01>Epilogue - An\nUndocumented Battle<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01521",
+    "en": "Earn a total of\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> KP.\n(Current: <U+0013> KP)",
+    "fr": ""
+  },
+  {
+    "id": "S01522",
+    "en": "Earn at least <U+0010>Ɓ<U+FF01><U+0013><U+001B> KP\nin a single gateway.\n(Record: <U+0013> KP)",
+    "fr": ""
+  },
+  {
+    "id": "S01523",
+    "en": "Use at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> chains.\n(Current chain count: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01524",
+    "en": "Achieve a chain count of\n<U+0010>Ɓ<U+FF01><U+0013><U+001B>.\n(Current count: <U+0013> chains)",
+    "fr": ""
+  },
+  {
+    "id": "S01525",
+    "en": "Open at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> treasure chests.\n(Current chests: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01526",
+    "en": "Achieve a level difference of <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nwith the bonus line.\n(Current Lv Difference: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01527",
+    "en": "Clear dungeons at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> times.\n(Current: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01528",
+    "en": "Clear 013 <U+0010>Ɓ<U+FF01>Prologue<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01529",
+    "en": "Clear 013 <U+0010>Ɓ<U+FF01>Chapters 1-10<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01530",
+    "en": "Clear 013 <U+0010>Ɓ<U+FF01>Epilogue<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01531",
+    "en": "Clear <U+0010>Ɓ<U+FF01>Land of the Stolen Crown<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01532",
+    "en": "Clear <U+0010>Ɓ<U+FF01>Chasm in the Rotting Land<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01533",
+    "en": "Clear <U+0010>Ɓ<U+FF01>Ancient Curses and Hopes of\nYore<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01534",
+    "en": "Clear <U+0010>Ɓ<U+FF01>Southern Lufenia Gateway<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01535",
+    "en": "Clear <U+0010>Ɓ<U+FF01>The Forsaken Lands<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01536",
+    "en": "Clear <U+0010>Ɓ<U+FF01>Dreams of a Flying Castle<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01537",
+    "en": "Clear <U+0010>Ɓ<U+FF01>The Dragon King's Gateway<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01538",
+    "en": "Clear <U+0010>Ɓ<U+FF01>Edge of Discord<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01539",
+    "en": "Obtain at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> reports.\n(Current reports: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01540",
+    "en": "Clear Arcade Mode at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> times.\n(Current: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01541",
+    "en": "Clear an Arcade Mode Time Attack\nwithin <U+0010>Ɓ<U+FF01>900<U+001B> seconds.",
+    "fr": ""
+  },
+  {
+    "id": "S01542",
+    "en": "Participate in at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> battles.\n(Current battles: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01543",
+    "en": "Win at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> battles.\n(Current wins: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01544",
+    "en": "Win at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> party battles.\n(Current wins: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01545",
+    "en": "Fight against every character.",
+    "fr": ""
+  },
+  {
+    "id": "S01546",
+    "en": "Fight on every stage.",
+    "fr": ""
+  },
+  {
+    "id": "S01547",
+    "en": "Play for at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> hours.\n(Current hours played: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01548",
+    "en": "Battle for at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> hours.\n(Current hours battled: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01549",
+    "en": "Deal at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> points of damage.\n(Current damage dealt: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01550",
+    "en": "Gain at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> points of bravery.\n(Current bravery gained: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01551",
+    "en": "Deliver at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> bravery attacks.\n(Current bravery attacks: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01552",
+    "en": "Deliver at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> HP attacks.\n(Current HP attacks dealt: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01553",
+    "en": "Successfully block at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> blows.\n(Current blocks: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01554",
+    "en": "Successfully dodge at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> times.\n(Current dodges: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01555",
+    "en": "Collect at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> EX Cores.\n(Current cores: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01556",
+    "en": "Enter EX Mode at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> times.\n(Current: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01557",
+    "en": "Use EX Revenge at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> times.\n(Current: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01558",
+    "en": "Regenerate at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> HP.\n(Current: <U+0013> HP)",
+    "fr": ""
+  },
+  {
+    "id": "S01559",
+    "en": "Finish a match with an\nEX Burst at least <U+0010>Ɓ<U+FF01><U+0013><U+001B> times.\n(Current finishes: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01560",
+    "en": "Travel at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> kilometers.\n(Current distance traveled: <U+0013> km)",
+    "fr": ""
+  },
+  {
+    "id": "S01561",
+    "en": "Deliver at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> assist attacks.\n(Current assist attacks dealt: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01562",
+    "en": "Deal at least <U+0010>Ɓ<U+FF01><U+0013><U+001B>\npoints of damage with assist attacks.\n(Current damage dealt: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01563",
+    "en": "Gain at least <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nfrom bravery assist attacks.\n(Current bravery gained: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01564",
+    "en": "Change Assists at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> times.\n(Current: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01565",
+    "en": "Have all characters\nreach level <U+0010>Ɓ<U+FF01>50<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01566",
+    "en": "Reach the <U+0010>Ɓ<U+FF01>goal to the\nGreenhorn<U+001B> Labyrinth route.",
+    "fr": ""
+  },
+  {
+    "id": "S01567",
+    "en": "Reach the <U+0010>Ɓ<U+FF01>goal to the\nIntermediary<U+001B> Labyrinth route.",
+    "fr": ""
+  },
+  {
+    "id": "S01568",
+    "en": "Reach the <U+0010>Ɓ<U+FF01>goal to the\nVirtuoso<U+001B> Labyrinth route.",
+    "fr": ""
+  },
+  {
+    "id": "S01569",
+    "en": "Obtain at least <U+0010>Ɓ<U+FF01><U+0013><U+001B>\ntypes of Labyrinth items.\n(Types obtained: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01570",
+    "en": "Reach the Labyrinth goal at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> times.\n(Current goals: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01571",
+    "en": "Explore at least <U+0010>Ɓ<U+FF01>70%<U+001B>\nof the Labyrinth.",
+    "fr": ""
+  },
+  {
+    "id": "S01572",
+    "en": "Achieve <U+0010>Ɓ<U+FF01><U+0013><U+001B> consecutive\nwins in the Labyrinth.\n(Current consecutive wins: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01573",
+    "en": "Earn <U+0010>Ɓ<U+FF01><U+0013><U+001B> points\nin the Labyrinth.\n(Current points: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01574",
+    "en": "Win at least <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nmedals in the Labyrinth.\n(Current medals: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01575",
+    "en": "Create a Group Battle room.",
+    "fr": ""
+  },
+  {
+    "id": "S01576",
+    "en": "Create an original quest.",
+    "fr": ""
+  },
+  {
+    "id": "S01577",
+    "en": "Create an original rule.",
+    "fr": ""
+  },
+  {
+    "id": "S01578",
+    "en": "Receive at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> gil.\n(Current: <U+0013> gil)",
+    "fr": ""
+  },
+  {
+    "id": "S01579",
+    "en": "Receive at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> AP.\n(Current: <U+0013> AP)",
+    "fr": ""
+  },
+  {
+    "id": "S01580",
+    "en": "Have a successful AP bonus\nat least <U+0010>Ɓ<U+FF01><U+0013><U+001B> times.\n(Current bonuses: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01581",
+    "en": "Earn at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> PP.\n(Current: <U+0013> PP)",
+    "fr": ""
+  },
+  {
+    "id": "S01582",
+    "en": "Obtain alternate look of all characters.",
+    "fr": ""
+  },
+  {
+    "id": "S01583",
+    "en": "Master more than <U+0010>Ɓ<U+FF01><U+0013><U+001B> abilities\n(Current: <U+0013> abilities)",
+    "fr": ""
+  },
+  {
+    "id": "S01584",
+    "en": "Obtain at least <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nitems outside of the Shop.\n(Current items: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01585",
+    "en": "Obtain at least <U+0010>Ɓ<U+FF01><U+0013><U+001B>\naccessories outside of the Shop.\n(Current accessories: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01586",
+    "en": "Obtain at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> summons.\n(Current summons: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01587",
+    "en": "Battlegen at least \n<U+0010>Ɓ<U+FF01><U+0013><U+001B> times.\n(Current: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01588",
+    "en": "Battlegen an item\nfrom each character.",
+    "fr": ""
+  },
+  {
+    "id": "S01589",
+    "en": "In one battle, create\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> accessories.\n(Current accessories: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01590",
+    "en": "Booster accessory multiplier\nat least <U+0010>Ɓ<U+FF01><U+0013><U+001B>.\n(Current multiplier: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01591",
+    "en": "Break at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> accessories.\n(Current broken count: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01592",
+    "en": "Obtain at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> dropped items.\n(Current drops: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01593",
+    "en": "Trade at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> times.\n(Current trades: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01594",
+    "en": "Spend at least <U+0010>Ɓ<U+FF01><U+0013><U+001B> gil on\ntrade goods after materials cost.\n(Current balance: <U+0013> gil)",
+    "fr": ""
+  },
+  {
+    "id": "S01595",
+    "en": "Receive at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> letters from moogles.\n(Current letters: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01596",
+    "en": "Play for at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> days straight.\n(Current: <U+0013> days)",
+    "fr": ""
+  },
+  {
+    "id": "S01597",
+    "en": "From starting the game, have\nat least <U+0010>Ɓ<U+FF01><U+0013><U+001B> days pass.\n(Current days passed: <U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S01598",
+    "en": "Shop stock percentage\nat least <U+0010>Ɓ<U+FF01><U+0013><U+001B>%.\n(Current stock: <U+0013>%)",
+    "fr": ""
+  },
+  {
+    "id": "S01599",
+    "en": "Spend at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> gil at the shop.\n(Current: <U+0013> gil)",
+    "fr": ""
+  }
+]

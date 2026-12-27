@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S06000",
+    "en": "<U+001E> Enables sword, dagger,\ngreatsword, katana use",
+    "fr": ""
+  },
+  {
+    "id": "S06001",
+    "en": "<U+001E> Enables spear, axe, grappling\nweapon use",
+    "fr": ""
+  },
+  {
+    "id": "S06002",
+    "en": "<U+001E> Enables rod, staff, pole use",
+    "fr": ""
+  },
+  {
+    "id": "S06003",
+    "en": "<U+001E> Enables thrown weapon,\ninstrument, gun use",
+    "fr": ""
+  },
+  {
+    "id": "S06004",
+    "en": "<U+001E> Enables shield, large shield\nuse",
+    "fr": ""
+  },
+  {
+    "id": "S06005",
+    "en": "<U+001E> Enables bangle, gauntlet,\nparrying weapon use",
+    "fr": ""
+  },
+  {
+    "id": "S06006",
+    "en": "<U+001E> Enables helm, hat use",
+    "fr": ""
+  },
+  {
+    "id": "S06007",
+    "en": "<U+001E> Enables hairpin, headband\nuse",
+    "fr": ""
+  },
+  {
+    "id": "S06008",
+    "en": "<U+001E> Enables light armor, heavy\narmor, chestplate use",
+    "fr": ""
+  },
+  {
+    "id": "S06009",
+    "en": "<U+001E> Enables clothing, robe use",
+    "fr": ""
+  },
+  {
+    "id": "S06010",
+    "en": "◆Buying and Selling Items",
+    "fr": ""
+  },
+  {
+    "id": "S06011",
+    "en": "◆Trading",
+    "fr": ""
+  },
+  {
+    "id": "S06012",
+    "en": "◆The \"Etc.\" Category",
+    "fr": ""
+  },
+  {
+    "id": "S06013",
+    "en": "◆Stocking Items",
+    "fr": ""
+  },
+  {
+    "id": "S06014",
+    "en": "Heya! How ya doing? It's merriest of the merry, Rikku!\nAnd I'm ready to tell ya all about the Shop Menu!\n\nSimply put, the <U+0010>膁<U+FF01>shop<U+001B> is where <U+0010>脁<U+FF81>you use gil to buy\nor sell items and accessories!<U+001B>\n\nHuuuh? You don't know how to look at a category\nbesides weapons? That's simple! <U+0010>脁<U+FF81>Press <U+001E>Ⰱ or <U+001E>ⴁ\nto switch categories!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S06015",
+    "en": "Oh yeah! <U+0010>膁<U+FF01>Summonstones<U+001B> and <U+0010>膁<U+FF01>artifacts<U+001B>\n<U+0010>脁<U+FF81>don't show up in the list<U+001B>.\n\nYou can't go selling a Summonstone, right?\nAnd artifacts are sold in the Artifacts menu.\n\nThat just about covers the basics! But before I forget,\nlook out for <U+0010>膁<U+FF01>special sale days<U+001B> to save some gil!",
+    "fr": ""
+  },
+  {
+    "id": "S06016",
+    "en": "Hey, wanna know the secret about those items with\n<U+0015>␒ tags?\n\nYou might've noticed, but these are items you can't\njust buy. They're <U+0010>膁<U+FF01>trade goods<U+001B>! Besides using gil,\nyou'll need to <U+0010>脁<U+FF81>trade in some of your accessories or\nitems to purchase<U+001B> these goods. That make sense?",
+    "fr": ""
+  },
+  {
+    "id": "S06017",
+    "en": "That item you think is a piece of junk just might be a\ntrade good! Use <U+001E>老 to see if that item's worth\nsomething!\n\nRemember, you can always check out items or\naccessories that you can't buy to see what you'll\nneed to trade in!",
+    "fr": ""
+  },
+  {
+    "id": "S06018",
+    "en": "<U+0010>膁<U+FF01><U+0015>∑ category<U+001B> items <U+0010>脁<U+FF81>make your character even\nstronger<U+001B>!\n\nThese sweeet items can boost your inventory or level.\n\nOne more thing! <U+0010>脁<U+FF81>If you wanna give another\ncharacter a boost, make sure you're using them before\nentering the shop<U+001B> or else they won't get any\nstronger!",
+    "fr": ""
+  },
+  {
+    "id": "S06019",
+    "en": "Alrighty, so here's what the different items can do!\n\n　<U+0010>膁<U+FF01>Extra Slots<U+001B>\n　　<U+0010>脁<U+FF81>Increases accessory slots by 1<U+001B>.\n　<U+0010>膁<U+FF01>Enable Equipment<U+001B>\n　　<U+0010>脁<U+FF81>Lets your character equip things they normally\n　　couldn't<U+001B>.\n\nNow go make the strongest character out there!",
+    "fr": ""
+  },
+  {
+    "id": "S06020",
+    "en": "Now let's go over <U+0010>膁<U+FF01>when new stock<U+001B> becomes available.\n\nOne way <U+0010>脁<U+FF81>is to save up a certain amount of gil<U+001B>, while\nanother way is to <U+0010>脁<U+FF81>get new trade items and accessories<U+001B>!\nSo new stock'll appear depending on what you do!\n\n<U+0010>脁<U+FF81>Saving up your gil and getting new items or accessories<U+001B>\nis the quickest way to get your shop fully stocked!",
+    "fr": ""
+  },
+  {
+    "id": "S06021",
+    "en": "Close Window (Top)",
+    "fr": ""
+  },
+  {
+    "id": "S06022",
+    "en": "Fade Out (White)",
+    "fr": ""
+  },
+  {
+    "id": "S06023",
+    "en": "Fade-In (White)",
+    "fr": ""
+  },
+  {
+    "id": "S06024",
+    "en": "Fade Out (Black)",
+    "fr": ""
+  },
+  {
+    "id": "S06025",
+    "en": "Fade-In (Black)",
+    "fr": ""
+  },
+  {
+    "id": "S06026",
+    "en": "Wait (Long)",
+    "fr": ""
+  },
+  {
+    "id": "S06027",
+    "en": "Confirm",
+    "fr": ""
+  },
+  {
+    "id": "S06028",
+    "en": "On",
+    "fr": ""
+  },
+  {
+    "id": "S06029",
+    "en": "Off",
+    "fr": ""
+  },
+  {
+    "id": "S06030",
+    "en": "Save",
+    "fr": ""
+  },
+  {
+    "id": "S06031",
+    "en": "Edited",
+    "fr": ""
+  },
+  {
+    "id": "S06032",
+    "en": "Title Entry",
+    "fr": ""
+  },
+  {
+    "id": "S06033",
+    "en": "Detail Entry",
+    "fr": ""
+  },
+  {
+    "id": "S06034",
+    "en": "Message Entry",
+    "fr": ""
+  },
+  {
+    "id": "S06035",
+    "en": "This quest has not been saved.\nReturn to Creation Room without saving?",
+    "fr": ""
+  },
+  {
+    "id": "S06036",
+    "en": "Delete selected event?",
+    "fr": ""
+  },
+  {
+    "id": "S06037",
+    "en": "Which setting would you like to add?",
+    "fr": ""
+  },
+  {
+    "id": "S06038",
+    "en": "Dialogue <U+0013>/<U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S06039",
+    "en": "Effect <U+0013>/<U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S06040",
+    "en": "Quit editing event without saving?",
+    "fr": ""
+  },
+  {
+    "id": "S06041",
+    "en": "This quest cannot be edited as the Edit Lock is set to ON.",
+    "fr": ""
+  },
+  {
+    "id": "S06042",
+    "en": "Customization Locked",
+    "fr": ""
+  },
+  {
+    "id": "S06043",
+    "en": "Free Customization",
+    "fr": ""
+  },
+  {
+    "id": "S06044",
+    "en": "Auto Customization",
+    "fr": ""
+  },
+  {
+    "id": "S06045",
+    "en": "Customize a character.",
+    "fr": ""
+  },
+  {
+    "id": "S06046",
+    "en": "Player uses own customized character.",
+    "fr": ""
+  },
+  {
+    "id": "S06047",
+    "en": "Use a preset character.",
+    "fr": ""
+  },
+  {
+    "id": "S06048",
+    "en": "Select a set.",
+    "fr": ""
+  },
+  {
+    "id": "S06049",
+    "en": "Select a strength setting.",
+    "fr": ""
+  },
+  {
+    "id": "S06050",
+    "en": "Select character level.",
+    "fr": ""
+  },
+  {
+    "id": "S06051",
+    "en": "Select behavior.",
+    "fr": ""
+  },
+  {
+    "id": "S06052",
+    "en": "Confirm settings.",
+    "fr": ""
+  },
+  {
+    "id": "S06053",
+    "en": "No Settings",
+    "fr": ""
+  },
+  {
+    "id": "S06054",
+    "en": "Add",
+    "fr": ""
+  },
+  {
+    "id": "S06055",
+    "en": "Start Test",
+    "fr": ""
+  },
+  {
+    "id": "S06056",
+    "en": "Pair",
+    "fr": ""
+  },
+  {
+    "id": "S06057",
+    "en": "Top",
+    "fr": ""
+  },
+  {
+    "id": "S06058",
+    "en": "Bottom",
+    "fr": ""
+  },
+  {
+    "id": "S06059",
+    "en": "Character Select",
+    "fr": ""
+  },
+  {
+    "id": "S06060",
+    "en": "Edit Message",
+    "fr": ""
+  },
+  {
+    "id": "S06061",
+    "en": "Delete this feature?",
+    "fr": ""
+  },
+  {
+    "id": "S06062",
+    "en": "Start test?",
+    "fr": ""
+  },
+  {
+    "id": "S06063",
+    "en": "<U+001E>⸁Copy",
+    "fr": ""
+  },
+  {
+    "id": "S06064",
+    "en": "<U+001E>老Paste",
+    "fr": ""
+  },
+  {
+    "id": "S06065",
+    "en": "<U+001E>⸁Change",
+    "fr": ""
+  },
+  {
+    "id": "S06066",
+    "en": "Start Quest",
+    "fr": ""
+  },
+  {
+    "id": "S06067",
+    "en": "<U+001E>ⰁConfirm Original Rules",
+    "fr": ""
+  },
+  {
+    "id": "S06068",
+    "en": "<U+0011>PDefault Settings<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S06069",
+    "en": "No character has been selected.\nAt least one character for both teams\nmust be selected for a tournament.",
+    "fr": ""
+  },
+  {
+    "id": "S06070",
+    "en": "No CPU character has been selected.\nAt least one character for both teams\nmust be selected for a tournament.",
+    "fr": ""
+  },
+  {
+    "id": "S06071",
+    "en": "No battles have been set.\nAt least one battle must be set for Round-Robin.",
+    "fr": ""
+  },
+  {
+    "id": "S06072",
+    "en": "A character has not been selected for Slot <U+0013>.\nA character must be selected for Round-Robin.",
+    "fr": ""
+  },
+  {
+    "id": "S06073",
+    "en": "Makes a white flash appear.",
+    "fr": ""
+  },
+  {
+    "id": "S06074",
+    "en": "Makes a white flash appear for longer.",
+    "fr": ""
+  },
+  {
+    "id": "S06075",
+    "en": "Makes the screen shake.",
+    "fr": ""
+  },
+  {
+    "id": "S06076",
+    "en": "Makes the screen shake for longer.",
+    "fr": ""
+  },
+  {
+    "id": "S06077",
+    "en": "Close the active dialogue window.",
+    "fr": ""
+  },
+  {
+    "id": "S06078",
+    "en": "Close dialogue window beneath active window.",
+    "fr": ""
+  },
+  {
+    "id": "S06079",
+    "en": "Close all dialogue windows.",
+    "fr": ""
+  },
+  {
+    "id": "S06080",
+    "en": "Sets screen color to sepia.",
+    "fr": ""
+  },
+  {
+    "id": "S06081",
+    "en": "Sets screen color to monochrome.",
+    "fr": ""
+  },
+  {
+    "id": "S06082",
+    "en": "Returns screen color to default setting.",
+    "fr": ""
+  },
+  {
+    "id": "S06083",
+    "en": "Changes screen to a white screen.",
+    "fr": ""
+  },
+  {
+    "id": "S06084",
+    "en": "Return from white screen to normal screen display.",
+    "fr": ""
+  },
+  {
+    "id": "S06085",
+    "en": "Changes screen to a black screen.",
+    "fr": ""
+  },
+  {
+    "id": "S06086",
+    "en": "Return from black screen to normal screen display.",
+    "fr": ""
+  },
+  {
+    "id": "S06087",
+    "en": "Set time between start of next effect or dialogue.",
+    "fr": ""
+  },
+  {
+    "id": "S06088",
+    "en": "Set a long break before the start\nof next effect or dialogue.",
+    "fr": ""
+  },
+  {
+    "id": "S06089",
+    "en": "Confirm effect settings.",
+    "fr": ""
+  },
+  {
+    "id": "S06090",
+    "en": "Display window above other windows.",
+    "fr": ""
+  },
+  {
+    "id": "S06091",
+    "en": "Display window below other windows.",
+    "fr": ""
+  },
+  {
+    "id": "S06092",
+    "en": "Select a character from your icons.",
+    "fr": ""
+  },
+  {
+    "id": "S06093",
+    "en": "Edit messages.",
+    "fr": ""
+  },
+  {
+    "id": "S06094",
+    "en": "Confirm dialogue settings.",
+    "fr": ""
+  },
+  {
+    "id": "S06095",
+    "en": "A fighter for the first battle has not been selected.\nTournaments require a fighter in Slot 1.",
+    "fr": ""
+  },
+  {
+    "id": "S06096",
+    "en": "Locked data has been selected.\nDelete this entry to continue editing.",
+    "fr": ""
+  },
+  {
+    "id": "S06097",
+    "en": "This character cannot be customized.\nDelete this entry to continue editing.",
+    "fr": ""
+  },
+  {
+    "id": "S06098",
+    "en": "You cannot select this for the player.",
+    "fr": ""
+  },
+  {
+    "id": "S06099",
+    "en": "You cannot select this for the CPU.",
+    "fr": ""
+  }
+]

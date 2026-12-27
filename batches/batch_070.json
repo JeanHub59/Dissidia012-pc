@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "K01250",
+    "en": "Emperor61",
+    "fr": ""
+  },
+  {
+    "id": "K01251",
+    "en": "Emperor62",
+    "fr": ""
+  },
+  {
+    "id": "K01252",
+    "en": "Emperor63",
+    "fr": ""
+  },
+  {
+    "id": "K01253",
+    "en": "Emperor64",
+    "fr": ""
+  },
+  {
+    "id": "K01254",
+    "en": "Emperor65",
+    "fr": ""
+  },
+  {
+    "id": "K01255",
+    "en": "Emperor66",
+    "fr": ""
+  },
+  {
+    "id": "K01256",
+    "en": "Emperor67",
+    "fr": ""
+  },
+  {
+    "id": "K01257",
+    "en": "Emperor68",
+    "fr": ""
+  },
+  {
+    "id": "K01258",
+    "en": "Emperor69",
+    "fr": ""
+  },
+  {
+    "id": "K01259",
+    "en": "Emperor70",
+    "fr": ""
+  },
+  {
+    "id": "K01260",
+    "en": "Tentacle of Pain",
+    "fr": ""
+  },
+  {
+    "id": "K01261",
+    "en": "Tentacle of Suffering",
+    "fr": ""
+  },
+  {
+    "id": "K01262",
+    "en": "Tentacle of Spite",
+    "fr": ""
+  },
+  {
+    "id": "K01263",
+    "en": "Tentacle of Scorn",
+    "fr": ""
+  },
+  {
+    "id": "K01264",
+    "en": "Darkness04",
+    "fr": ""
+  },
+  {
+    "id": "K01265",
+    "en": "Darkness05",
+    "fr": ""
+  },
+  {
+    "id": "K01266",
+    "en": "Darkness06",
+    "fr": ""
+  },
+  {
+    "id": "K01267",
+    "en": "Darkness07",
+    "fr": ""
+  },
+  {
+    "id": "K01268",
+    "en": "Darkness08",
+    "fr": ""
+  },
+  {
+    "id": "K01269",
+    "en": "Darkness09",
+    "fr": ""
+  },
+  {
+    "id": "K01270",
+    "en": "Darkness10",
+    "fr": ""
+  },
+  {
+    "id": "K01271",
+    "en": "Darkness11",
+    "fr": ""
+  },
+  {
+    "id": "K01272",
+    "en": "Darkness12",
+    "fr": ""
+  },
+  {
+    "id": "K01273",
+    "en": "Darkness13",
+    "fr": ""
+  },
+  {
+    "id": "K01274",
+    "en": "Darkness14",
+    "fr": ""
+  },
+  {
+    "id": "K01275",
+    "en": "Darkness15",
+    "fr": ""
+  },
+  {
+    "id": "K01276",
+    "en": "Darkness16",
+    "fr": ""
+  },
+  {
+    "id": "K01277",
+    "en": "Darkness17",
+    "fr": ""
+  },
+  {
+    "id": "K01278",
+    "en": "Darkness18",
+    "fr": ""
+  },
+  {
+    "id": "K01279",
+    "en": "Darkness19",
+    "fr": ""
+  },
+  {
+    "id": "K01280",
+    "en": "Darkness20",
+    "fr": ""
+  },
+  {
+    "id": "K01281",
+    "en": "[Anti-air] Particle Beam",
+    "fr": ""
+  },
+  {
+    "id": "K01282",
+    "en": "[Wide-Angle] Particle Beam",
+    "fr": ""
+  },
+  {
+    "id": "K01283",
+    "en": "[Long-Range] Particle Beam",
+    "fr": ""
+  },
+  {
+    "id": "K01284",
+    "en": "Aura Ball",
+    "fr": ""
+  },
+  {
+    "id": "K01285",
+    "en": "[O-form] Particle Beam",
+    "fr": ""
+  },
+  {
+    "id": "K01286",
+    "en": "[Fusillade] Particle Beam",
+    "fr": ""
+  },
+  {
+    "id": "K01287",
+    "en": "[Feint] Particle Beam",
+    "fr": ""
+  },
+  {
+    "id": "K01288",
+    "en": "[Wrath] Particle Beam <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01289",
+    "en": "[Wrath] Particle Beam <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01290",
+    "en": "Darkness59",
+    "fr": ""
+  },
+  {
+    "id": "K01291",
+    "en": "Darkness60",
+    "fr": ""
+  },
+  {
+    "id": "K01292",
+    "en": "Darkness61",
+    "fr": ""
+  },
+  {
+    "id": "K01293",
+    "en": "Darkness62",
+    "fr": ""
+  },
+  {
+    "id": "K01294",
+    "en": "Darkness63",
+    "fr": ""
+  },
+  {
+    "id": "K01295",
+    "en": "Darkness64",
+    "fr": ""
+  },
+  {
+    "id": "K01296",
+    "en": "Darkness65",
+    "fr": ""
+  },
+  {
+    "id": "K01297",
+    "en": "Darkness66",
+    "fr": ""
+  },
+  {
+    "id": "K01298",
+    "en": "Darkness67",
+    "fr": ""
+  },
+  {
+    "id": "K01299",
+    "en": "Darkness68",
+    "fr": ""
+  },
+  {
+    "id": "K01300",
+    "en": "Darkness69",
+    "fr": ""
+  },
+  {
+    "id": "K01301",
+    "en": "Darkness70",
+    "fr": ""
+  },
+  {
+    "id": "K01302",
+    "en": "Rising Wave",
+    "fr": ""
+  },
+  {
+    "id": "K01303",
+    "en": "Glare Hand",
+    "fr": ""
+  },
+  {
+    "id": "K01304",
+    "en": "Shadow Ball",
+    "fr": ""
+  },
+  {
+    "id": "K01305",
+    "en": "Attack System <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01306",
+    "en": "Gravity Force",
+    "fr": ""
+  },
+  {
+    "id": "K01307",
+    "en": "Gravity System",
+    "fr": ""
+  },
+  {
+    "id": "K01308",
+    "en": "Float System",
+    "fr": ""
+  },
+  {
+    "id": "K01309",
+    "en": "Attack System <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01310",
+    "en": "Golbez8",
+    "fr": ""
+  },
+  {
+    "id": "K01311",
+    "en": "Golbez9",
+    "fr": ""
+  },
+  {
+    "id": "K01312",
+    "en": "Golbez10",
+    "fr": ""
+  },
+  {
+    "id": "K01313",
+    "en": "Golbez11",
+    "fr": ""
+  },
+  {
+    "id": "K01314",
+    "en": "Golbez12",
+    "fr": ""
+  },
+  {
+    "id": "K01315",
+    "en": "Golbez13",
+    "fr": ""
+  },
+  {
+    "id": "K01316",
+    "en": "Golbez14",
+    "fr": ""
+  },
+  {
+    "id": "K01317",
+    "en": "Golbez15",
+    "fr": ""
+  },
+  {
+    "id": "K01318",
+    "en": "Golbez16",
+    "fr": ""
+  },
+  {
+    "id": "K01319",
+    "en": "Golbez17",
+    "fr": ""
+  },
+  {
+    "id": "K01320",
+    "en": "Golbez18",
+    "fr": ""
+  },
+  {
+    "id": "K01321",
+    "en": "Golbez19",
+    "fr": ""
+  },
+  {
+    "id": "K01322",
+    "en": "Golbez20",
+    "fr": ""
+  },
+  {
+    "id": "K01323",
+    "en": "Nightglow",
+    "fr": ""
+  },
+  {
+    "id": "K01324",
+    "en": "Genesis Rock",
+    "fr": ""
+  },
+  {
+    "id": "K01325",
+    "en": "Cosmic Ray <U+0011>PA<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01326",
+    "en": "Cosmic Ray <U+0011>PB<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01327",
+    "en": "Cosmic Ray <U+0011>PC<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01328",
+    "en": "Cosmic Ray <U+0011>PD<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01329",
+    "en": "Cosmic Ray <U+0011>PE<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01330",
+    "en": "Cosmic Ray <U+0011>PF<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01331",
+    "en": "Cosmic Ray <U+0011>PG<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01332",
+    "en": "Sector Ray <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01333",
+    "en": "Sector Ray <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01334",
+    "en": "Golbez61",
+    "fr": ""
+  },
+  {
+    "id": "K01335",
+    "en": "Golbez62",
+    "fr": ""
+  },
+  {
+    "id": "K01336",
+    "en": "Golbez63",
+    "fr": ""
+  },
+  {
+    "id": "K01337",
+    "en": "Golbez64",
+    "fr": ""
+  },
+  {
+    "id": "K01338",
+    "en": "Golbez65",
+    "fr": ""
+  },
+  {
+    "id": "K01339",
+    "en": "Golbez66",
+    "fr": ""
+  },
+  {
+    "id": "K01340",
+    "en": "Golbez67",
+    "fr": ""
+  },
+  {
+    "id": "K01341",
+    "en": "Golbez68",
+    "fr": ""
+  },
+  {
+    "id": "K01342",
+    "en": "Golbez69",
+    "fr": ""
+  },
+  {
+    "id": "K01343",
+    "en": "Golbez70",
+    "fr": ""
+  },
+  {
+    "id": "K01344",
+    "en": "Black Hole <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01345",
+    "en": "Reverse Polarity <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01346",
+    "en": "Shell Guard <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01347",
+    "en": "Protect Guard <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01348",
+    "en": "Turn Guard <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01349",
+    "en": "Omni Block <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01350",
+    "en": "Sword Dance <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01351",
+    "en": "Vacuum Wave <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01352",
+    "en": "Hurricane <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01353",
+    "en": "Black Hole <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01354",
+    "en": "Reverse Polarity <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01355",
+    "en": "Shell Guard <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01356",
+    "en": "Protect Guard <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01357",
+    "en": "Turn Guard <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01358",
+    "en": "Omni Block <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01359",
+    "en": "Sword Dance <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01360",
+    "en": "Vacuum Wave <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01361",
+    "en": "Hurricane <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01362",
+    "en": "High Block <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01363",
+    "en": "Ex20",
+    "fr": ""
+  },
+  {
+    "id": "K01364",
+    "en": "Delta Attack <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01365",
+    "en": "Almagest <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01366",
+    "en": "Grand Cross <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01367",
+    "en": "Delta Attack <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01368",
+    "en": "Almagest <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01369",
+    "en": "Grand Cross <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01370",
+    "en": "Maelstrom <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01371",
+    "en": "Maelstrom <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01372",
+    "en": "Ex58",
+    "fr": ""
+  },
+  {
+    "id": "K01373",
+    "en": "Ex59",
+    "fr": ""
+  },
+  {
+    "id": "K01374",
+    "en": "Ex60",
+    "fr": ""
+  },
+  {
+    "id": "K01375",
+    "en": "Ex61",
+    "fr": ""
+  },
+  {
+    "id": "K01376",
+    "en": "Ex62",
+    "fr": ""
+  },
+  {
+    "id": "K01377",
+    "en": "Ex63",
+    "fr": ""
+  },
+  {
+    "id": "K01378",
+    "en": "Ex64",
+    "fr": ""
+  },
+  {
+    "id": "K01379",
+    "en": "Ex65",
+    "fr": ""
+  },
+  {
+    "id": "K01380",
+    "en": "Ex66",
+    "fr": ""
+  },
+  {
+    "id": "K01381",
+    "en": "Ex67",
+    "fr": ""
+  },
+  {
+    "id": "K01382",
+    "en": "Ex68",
+    "fr": ""
+  },
+  {
+    "id": "K01383",
+    "en": "Ex69",
+    "fr": ""
+  },
+  {
+    "id": "K01384",
+    "en": "Ex70",
+    "fr": ""
+  },
+  {
+    "id": "K01385",
+    "en": "<U+0011>ZTwisty-Turny Blizzaga<U+0011>d <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01386",
+    "en": "<U+0011>ZTwisty-Turny Blizzaga<U+0011>d <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01387",
+    "en": "<U+0011>ZScatter Spray Blizzaga<U+0011>d <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01388",
+    "en": "<U+0011>ZScatter Spray Blizzaga<U+0011>d <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01389",
+    "en": "Extra-Crispy Firaga <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01390",
+    "en": "Extra-Crispy Firaga <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01391",
+    "en": "<U+0011>ZWaggle-Wobbly Firaga<U+0011>d <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01392",
+    "en": "<U+0011>ZWaggle-Wobbly Firaga<U+0011>d <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01393",
+    "en": "<U+0011>ZLickety-Split Thundaga<U+0011>d <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01394",
+    "en": "<U+0011>ZLickety-Split Thundaga<U+0011>d <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01395",
+    "en": "Zap-Trap Thundaga <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01396",
+    "en": "Zap-Trap Thundaga <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01397",
+    "en": "Meteor <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01398",
+    "en": "Meteor <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01399",
+    "en": "Ultima <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01400",
+    "en": "Ultima <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01401",
+    "en": "Kefka16",
+    "fr": ""
+  },
+  {
+    "id": "K01402",
+    "en": "Kefka17",
+    "fr": ""
+  },
+  {
+    "id": "K01403",
+    "en": "Kefka18",
+    "fr": ""
+  },
+  {
+    "id": "K01404",
+    "en": "Kefka19",
+    "fr": ""
+  },
+  {
+    "id": "K01405",
+    "en": "Kefka20",
+    "fr": ""
+  },
+  {
+    "id": "K01406",
+    "en": "Havoc Wing <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01407",
+    "en": "Havoc Wing <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01408",
+    "en": "Hyperdrive",
+    "fr": ""
+  },
+  {
+    "id": "K01409",
+    "en": "Trine <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01410",
+    "en": "Trine <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01411",
+    "en": "Forsaken Null <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01412",
+    "en": "Forsaken Null <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01413",
+    "en": "Kefka57",
+    "fr": ""
+  },
+  {
+    "id": "K01414",
+    "en": "Kefka58",
+    "fr": ""
+  },
+  {
+    "id": "K01415",
+    "en": "Kefka59",
+    "fr": ""
+  },
+  {
+    "id": "K01416",
+    "en": "Kefka60",
+    "fr": ""
+  },
+  {
+    "id": "K01417",
+    "en": "Kefka61",
+    "fr": ""
+  },
+  {
+    "id": "K01418",
+    "en": "Kefka62",
+    "fr": ""
+  },
+  {
+    "id": "K01419",
+    "en": "Kefka63",
+    "fr": ""
+  },
+  {
+    "id": "K01420",
+    "en": "Kefka64",
+    "fr": ""
+  },
+  {
+    "id": "K01421",
+    "en": "Kefka65",
+    "fr": ""
+  },
+  {
+    "id": "K01422",
+    "en": "Kefka66",
+    "fr": ""
+  },
+  {
+    "id": "K01423",
+    "en": "Kefka67",
+    "fr": ""
+  },
+  {
+    "id": "K01424",
+    "en": "Kefka68",
+    "fr": ""
+  },
+  {
+    "id": "K01425",
+    "en": "Kefka69",
+    "fr": ""
+  },
+  {
+    "id": "K01426",
+    "en": "Kefka70",
+    "fr": ""
+  },
+  {
+    "id": "K01427",
+    "en": "Reaper",
+    "fr": ""
+  },
+  {
+    "id": "K01428",
+    "en": "Fervent Blow",
+    "fr": ""
+  },
+  {
+    "id": "K01429",
+    "en": "Sudden Cruelty",
+    "fr": ""
+  },
+  {
+    "id": "K01430",
+    "en": "Godspeed",
+    "fr": ""
+  },
+  {
+    "id": "K01431",
+    "en": "Oblivion",
+    "fr": ""
+  },
+  {
+    "id": "K01432",
+    "en": "Shadow Flare <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01433",
+    "en": "Shadow Flare <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01434",
+    "en": "Transience",
+    "fr": ""
+  },
+  {
+    "id": "K01435",
+    "en": "Sephiroth08",
+    "fr": ""
+  },
+  {
+    "id": "K01436",
+    "en": "Sephiroth09",
+    "fr": ""
+  },
+  {
+    "id": "K01437",
+    "en": "Sephiroth10",
+    "fr": ""
+  },
+  {
+    "id": "K01438",
+    "en": "Sephiroth11",
+    "fr": ""
+  },
+  {
+    "id": "K01439",
+    "en": "Sephiroth12",
+    "fr": ""
+  },
+  {
+    "id": "K01440",
+    "en": "Sephiroth13",
+    "fr": ""
+  },
+  {
+    "id": "K01441",
+    "en": "Sephiroth14",
+    "fr": ""
+  },
+  {
+    "id": "K01442",
+    "en": "Sephiroth15",
+    "fr": ""
+  },
+  {
+    "id": "K01443",
+    "en": "Sephiroth16",
+    "fr": ""
+  },
+  {
+    "id": "K01444",
+    "en": "Sephiroth17",
+    "fr": ""
+  },
+  {
+    "id": "K01445",
+    "en": "Sephiroth18",
+    "fr": ""
+  },
+  {
+    "id": "K01446",
+    "en": "Sephiroth19",
+    "fr": ""
+  },
+  {
+    "id": "K01447",
+    "en": "Sephiroth20",
+    "fr": ""
+  },
+  {
+    "id": "K01448",
+    "en": "Black Materia",
+    "fr": ""
+  },
+  {
+    "id": "K01449",
+    "en": "Hell's Gate",
+    "fr": ""
+  },
+  {
+    "id": "K01450",
+    "en": "Scintilla <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01451",
+    "en": "Octaslash <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01452",
+    "en": "Octaslash <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01453",
+    "en": "Scintilla <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01454",
+    "en": "Heaven's Light",
+    "fr": ""
+  },
+  {
+    "id": "K01455",
+    "en": "Sephiroth57",
+    "fr": ""
+  },
+  {
+    "id": "K01456",
+    "en": "Sephiroth58",
+    "fr": ""
+  },
+  {
+    "id": "K01457",
+    "en": "Sephiroth59",
+    "fr": ""
+  },
+  {
+    "id": "K01458",
+    "en": "Sephiroth60",
+    "fr": ""
+  },
+  {
+    "id": "K01459",
+    "en": "Sephiroth61",
+    "fr": ""
+  },
+  {
+    "id": "K01460",
+    "en": "Sephiroth62",
+    "fr": ""
+  },
+  {
+    "id": "K01461",
+    "en": "Sephiroth63",
+    "fr": ""
+  },
+  {
+    "id": "K01462",
+    "en": "Sephiroth64",
+    "fr": ""
+  },
+  {
+    "id": "K01463",
+    "en": "Sephiroth65",
+    "fr": ""
+  },
+  {
+    "id": "K01464",
+    "en": "Sephiroth66",
+    "fr": ""
+  },
+  {
+    "id": "K01465",
+    "en": "Sephiroth67",
+    "fr": ""
+  },
+  {
+    "id": "K01466",
+    "en": "Sephiroth68",
+    "fr": ""
+  },
+  {
+    "id": "K01467",
+    "en": "Sephiroth69",
+    "fr": ""
+  },
+  {
+    "id": "K01468",
+    "en": "Sephiroth70",
+    "fr": ""
+  },
+  {
+    "id": "K01469",
+    "en": "Knight's Blade <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01470",
+    "en": "Knight's Axe <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01471",
+    "en": "Knight's Arrow - Old",
+    "fr": ""
+  },
+  {
+    "id": "K01472",
+    "en": "Time Compression",
+    "fr": ""
+  },
+  {
+    "id": "K01473",
+    "en": "Knight's Arrow <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01474",
+    "en": "Knight's Blade <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01475",
+    "en": "Knight's Axe <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01476",
+    "en": "Knight's Arrow <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01477",
+    "en": "Time Crush",
+    "fr": ""
+  },
+  {
+    "id": "K01478",
+    "en": "Knight's Lance <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01479",
+    "en": "Knight's Lance <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01480",
+    "en": "Ultimecia14",
+    "fr": ""
+  },
+  {
+    "id": "K01481",
+    "en": "Ultimecia15",
+    "fr": ""
+  },
+  {
+    "id": "K01482",
+    "en": "Ultimecia16",
+    "fr": ""
+  },
+  {
+    "id": "K01483",
+    "en": "Ultimecia17",
+    "fr": ""
+  },
+  {
+    "id": "K01484",
+    "en": "Ultimecia18",
+    "fr": ""
+  },
+  {
+    "id": "K01485",
+    "en": "Ultimecia19",
+    "fr": ""
+  },
+  {
+    "id": "K01486",
+    "en": "Ultimecia20",
+    "fr": ""
+  },
+  {
+    "id": "K01487",
+    "en": "Great Attractor <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01488",
+    "en": "Shockwave Pulsar <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01489",
+    "en": "Apocalypse <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01490",
+    "en": "Great Attractor <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01491",
+    "en": "Shockwave Pulsar <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01492",
+    "en": "Apocalypse <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01493",
+    "en": "Hell's Judgement <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01494",
+    "en": "Hell's Judgement <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01495",
+    "en": "Ultimecia58",
+    "fr": ""
+  },
+  {
+    "id": "K01496",
+    "en": "Ultimecia59",
+    "fr": ""
+  },
+  {
+    "id": "K01497",
+    "en": "Ultimecia60",
+    "fr": ""
+  },
+  {
+    "id": "K01498",
+    "en": "Ultimecia61",
+    "fr": ""
+  },
+  {
+    "id": "K01499",
+    "en": "Ultimecia62",
+    "fr": ""
+  }
+]

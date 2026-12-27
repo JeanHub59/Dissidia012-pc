@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "K02250",
+    "en": "<U+001A>",
+    "fr": ""
+  },
+  {
+    "id": "K02251",
+    "en": "<U+001E>ᰁ<U+001A>",
+    "fr": ""
+  },
+  {
+    "id": "K02252",
+    "en": "<U+001E>ᬁ<U+001A>",
+    "fr": ""
+  },
+  {
+    "id": "K02253",
+    "en": "<U+001E>ḁ<U+001A>",
+    "fr": ""
+  },
+  {
+    "id": "K02254",
+    "en": "<U+001E>ᴁ<U+001A>",
+    "fr": ""
+  },
+  {
+    "id": "K02255",
+    "en": "<U+001E>ā<U+001A>",
+    "fr": ""
+  },
+  {
+    "id": "K02256",
+    "en": "Last Chance/Second Chance",
+    "fr": ""
+  },
+  {
+    "id": "K02257",
+    "en": "Lv Gap Booster Accessory",
+    "fr": ""
+  },
+  {
+    "id": "K02258",
+    "en": "ATK Preset Accessory",
+    "fr": ""
+  },
+  {
+    "id": "K02259",
+    "en": "DEF Preset Accessory",
+    "fr": ""
+  },
+  {
+    "id": "K02260",
+    "en": "BRV Preset Accessory",
+    "fr": ""
+  },
+  {
+    "id": "K02261",
+    "en": "Broadsword",
+    "fr": ""
+  },
+  {
+    "id": "K02262",
+    "en": "Iron Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02263",
+    "en": "Serpent Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02264",
+    "en": "Saber",
+    "fr": ""
+  },
+  {
+    "id": "K02265",
+    "en": "Rapier",
+    "fr": ""
+  },
+  {
+    "id": "K02266",
+    "en": "Estoc",
+    "fr": ""
+  },
+  {
+    "id": "K02267",
+    "en": "Falchion",
+    "fr": ""
+  },
+  {
+    "id": "K02268",
+    "en": "Knife",
+    "fr": ""
+  },
+  {
+    "id": "K02269",
+    "en": "Dagger",
+    "fr": ""
+  },
+  {
+    "id": "K02270",
+    "en": "Khukuri",
+    "fr": ""
+  },
+  {
+    "id": "K02271",
+    "en": "Piercing Dagger",
+    "fr": ""
+  },
+  {
+    "id": "K02272",
+    "en": "Valiant Knife",
+    "fr": ""
+  },
+  {
+    "id": "K02273",
+    "en": "Longsword",
+    "fr": ""
+  },
+  {
+    "id": "K02274",
+    "en": "Greatsword",
+    "fr": ""
+  },
+  {
+    "id": "K02275",
+    "en": "Claymore",
+    "fr": ""
+  },
+  {
+    "id": "K02276",
+    "en": "Royal Swordsman's Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02277",
+    "en": "Katana",
+    "fr": ""
+  },
+  {
+    "id": "K02278",
+    "en": "Uchigatana",
+    "fr": ""
+  },
+  {
+    "id": "K02279",
+    "en": "Spear",
+    "fr": ""
+  },
+  {
+    "id": "K02280",
+    "en": "Javelin",
+    "fr": ""
+  },
+  {
+    "id": "K02281",
+    "en": "Heavy Lance",
+    "fr": ""
+  },
+  {
+    "id": "K02282",
+    "en": "Obelisk",
+    "fr": ""
+  },
+  {
+    "id": "K02283",
+    "en": "Radiant Lance",
+    "fr": ""
+  },
+  {
+    "id": "K02284",
+    "en": "Axe",
+    "fr": ""
+  },
+  {
+    "id": "K02285",
+    "en": "Light Axe",
+    "fr": ""
+  },
+  {
+    "id": "K02286",
+    "en": "Battle Axe",
+    "fr": ""
+  },
+  {
+    "id": "K02287",
+    "en": "Francisca",
+    "fr": ""
+  },
+  {
+    "id": "K02288",
+    "en": "Rod",
+    "fr": ""
+  },
+  {
+    "id": "K02289",
+    "en": "Guard Stick",
+    "fr": ""
+  },
+  {
+    "id": "K02290",
+    "en": "Healing Rod",
+    "fr": ""
+  },
+  {
+    "id": "K02291",
+    "en": "Rod of Wisdom",
+    "fr": ""
+  },
+  {
+    "id": "K02292",
+    "en": "Wizard's Rod",
+    "fr": ""
+  },
+  {
+    "id": "K02293",
+    "en": "Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02294",
+    "en": "Oak Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02295",
+    "en": "Healing Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02296",
+    "en": "Cloud Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02297",
+    "en": "Juji Shuriken",
+    "fr": ""
+  },
+  {
+    "id": "K02298",
+    "en": "Boomerang",
+    "fr": ""
+  },
+  {
+    "id": "K02299",
+    "en": "Pinwheel",
+    "fr": ""
+  },
+  {
+    "id": "K02300",
+    "en": "Moonring Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02301",
+    "en": "Leather Gloves",
+    "fr": ""
+  },
+  {
+    "id": "K02302",
+    "en": "Metal Knuckles",
+    "fr": ""
+  },
+  {
+    "id": "K02303",
+    "en": "Sonic Knuckles",
+    "fr": ""
+  },
+  {
+    "id": "K02304",
+    "en": "Diamond Bell",
+    "fr": ""
+  },
+  {
+    "id": "K02305",
+    "en": "Tanegashima",
+    "fr": ""
+  },
+  {
+    "id": "K02306",
+    "en": "Altair",
+    "fr": ""
+  },
+  {
+    "id": "K02307",
+    "en": "Vega",
+    "fr": ""
+  },
+  {
+    "id": "K02308",
+    "en": "Sirius",
+    "fr": ""
+  },
+  {
+    "id": "K02309",
+    "en": "Spica",
+    "fr": ""
+  },
+  {
+    "id": "K02310",
+    "en": "Oaken Pole",
+    "fr": ""
+  },
+  {
+    "id": "K02311",
+    "en": "Iron Pole",
+    "fr": ""
+  },
+  {
+    "id": "K02312",
+    "en": "Battle Bamboo",
+    "fr": ""
+  },
+  {
+    "id": "K02313",
+    "en": "Gokuu Pole",
+    "fr": ""
+  },
+  {
+    "id": "K02314",
+    "en": "Kunai",
+    "fr": ""
+  },
+  {
+    "id": "K02315",
+    "en": "Wakizashi",
+    "fr": ""
+  },
+  {
+    "id": "K02316",
+    "en": "Kodachi",
+    "fr": ""
+  },
+  {
+    "id": "K02317",
+    "en": "Shinobi-Gatana",
+    "fr": ""
+  },
+  {
+    "id": "K02318",
+    "en": "Buckler",
+    "fr": ""
+  },
+  {
+    "id": "K02319",
+    "en": "Iron Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02320",
+    "en": "Knight's Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02321",
+    "en": "Faerie Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02322",
+    "en": "Force Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02323",
+    "en": "Bronze Bangle",
+    "fr": ""
+  },
+  {
+    "id": "K02324",
+    "en": "Power Armlet",
+    "fr": ""
+  },
+  {
+    "id": "K02325",
+    "en": "Silver Bangles",
+    "fr": ""
+  },
+  {
+    "id": "K02326",
+    "en": "Hyper Wrist",
+    "fr": ""
+  },
+  {
+    "id": "K02327",
+    "en": "Precious Watch",
+    "fr": ""
+  },
+  {
+    "id": "K02328",
+    "en": "Hide Armlet",
+    "fr": ""
+  },
+  {
+    "id": "K02329",
+    "en": "Iron Armlet",
+    "fr": ""
+  },
+  {
+    "id": "K02330",
+    "en": "Gauntlets",
+    "fr": ""
+  },
+  {
+    "id": "K02331",
+    "en": "Heavy Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02332",
+    "en": "Jennet Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02333",
+    "en": "Hard Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02334",
+    "en": "Iron Ram Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02335",
+    "en": "Royal Knight Army Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02336",
+    "en": "Leather Hat",
+    "fr": ""
+  },
+  {
+    "id": "K02337",
+    "en": "Plumed Hat",
+    "fr": ""
+  },
+  {
+    "id": "K02338",
+    "en": "Wizard's Hat",
+    "fr": ""
+  },
+  {
+    "id": "K02339",
+    "en": "Beret",
+    "fr": ""
+  },
+  {
+    "id": "K02340",
+    "en": "Hairpin",
+    "fr": ""
+  },
+  {
+    "id": "K02341",
+    "en": "Tiara",
+    "fr": ""
+  },
+  {
+    "id": "K02342",
+    "en": "Bronze Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02343",
+    "en": "Iron Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02344",
+    "en": "Knight Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02345",
+    "en": "Heavy Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02346",
+    "en": "Sallet",
+    "fr": ""
+  },
+  {
+    "id": "K02347",
+    "en": "Headband",
+    "fr": ""
+  },
+  {
+    "id": "K02348",
+    "en": "Hairband",
+    "fr": ""
+  },
+  {
+    "id": "K02349",
+    "en": "Twisted Headband",
+    "fr": ""
+  },
+  {
+    "id": "K02350",
+    "en": "Bandana",
+    "fr": ""
+  },
+  {
+    "id": "K02351",
+    "en": "Pirate Hat",
+    "fr": ""
+  },
+  {
+    "id": "K02352",
+    "en": "Leather Clothing",
+    "fr": ""
+  },
+  {
+    "id": "K02353",
+    "en": "Poncho",
+    "fr": ""
+  },
+  {
+    "id": "K02354",
+    "en": "Silken Shirt",
+    "fr": ""
+  },
+  {
+    "id": "K02355",
+    "en": "Kenpo Gi",
+    "fr": ""
+  },
+  {
+    "id": "K02356",
+    "en": "Black Belt's Gi",
+    "fr": ""
+  },
+  {
+    "id": "K02357",
+    "en": "Robe",
+    "fr": ""
+  },
+  {
+    "id": "K02358",
+    "en": "Cotton Robes",
+    "fr": ""
+  },
+  {
+    "id": "K02359",
+    "en": "Silk Robes",
+    "fr": ""
+  },
+  {
+    "id": "K02360",
+    "en": "Wizard's Robes",
+    "fr": ""
+  },
+  {
+    "id": "K02361",
+    "en": "Traveler's Vestment",
+    "fr": ""
+  },
+  {
+    "id": "K02362",
+    "en": "Leather Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02363",
+    "en": "Chainmail",
+    "fr": ""
+  },
+  {
+    "id": "K02364",
+    "en": "Survival Vest",
+    "fr": ""
+  },
+  {
+    "id": "K02365",
+    "en": "Bronze Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02366",
+    "en": "Iron Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02367",
+    "en": "Knight's Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02368",
+    "en": "Heavy Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02369",
+    "en": "Leather Chest Plate",
+    "fr": ""
+  },
+  {
+    "id": "K02370",
+    "en": "Bronze Chest Plate",
+    "fr": ""
+  },
+  {
+    "id": "K02371",
+    "en": "Silver Chest Plate",
+    "fr": ""
+  },
+  {
+    "id": "K02372",
+    "en": "Breastplate",
+    "fr": ""
+  },
+  {
+    "id": "K02373",
+    "en": "Rigid Chest Plate",
+    "fr": ""
+  },
+  {
+    "id": "K02374",
+    "en": "Mythril Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02375",
+    "en": "Gold Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02376",
+    "en": "Crystal Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02377",
+    "en": "Diamond Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02378",
+    "en": "Mythril Spear",
+    "fr": ""
+  },
+  {
+    "id": "K02379",
+    "en": "Crystal Lance",
+    "fr": ""
+  },
+  {
+    "id": "K02380",
+    "en": "Mythril Axe",
+    "fr": ""
+  },
+  {
+    "id": "K02381",
+    "en": "Mythril Rod",
+    "fr": ""
+  },
+  {
+    "id": "K02382",
+    "en": "Golden Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02383",
+    "en": "Mythril Claw",
+    "fr": ""
+  },
+  {
+    "id": "K02384",
+    "en": "Mythril Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02385",
+    "en": "Golden Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02386",
+    "en": "Crystal Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02387",
+    "en": "Diamond Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02388",
+    "en": "Mythril Bangle",
+    "fr": ""
+  },
+  {
+    "id": "K02389",
+    "en": "Gold Bangle",
+    "fr": ""
+  },
+  {
+    "id": "K02390",
+    "en": "Crystal Bangle",
+    "fr": ""
+  },
+  {
+    "id": "K02391",
+    "en": "Diamond Cuff",
+    "fr": ""
+  },
+  {
+    "id": "K02392",
+    "en": "Gold Armlet",
+    "fr": ""
+  },
+  {
+    "id": "K02393",
+    "en": "Mythril Hairpin",
+    "fr": ""
+  },
+  {
+    "id": "K02394",
+    "en": "Gold Hairpin",
+    "fr": ""
+  },
+  {
+    "id": "K02395",
+    "en": "Crystal Hairpin",
+    "fr": ""
+  },
+  {
+    "id": "K02396",
+    "en": "Diamond Hairpin",
+    "fr": ""
+  },
+  {
+    "id": "K02397",
+    "en": "Mythril Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02398",
+    "en": "Golden Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02399",
+    "en": "Crystal Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02400",
+    "en": "Diamond Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02401",
+    "en": "Mythril Vest",
+    "fr": ""
+  },
+  {
+    "id": "K02402",
+    "en": "Golden Vest",
+    "fr": ""
+  },
+  {
+    "id": "K02403",
+    "en": "Crystal Vest",
+    "fr": ""
+  },
+  {
+    "id": "K02404",
+    "en": "Diamond Vest",
+    "fr": ""
+  },
+  {
+    "id": "K02405",
+    "en": "Mythril Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02406",
+    "en": "Golden Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02407",
+    "en": "Crystal Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02408",
+    "en": "Diamond Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02409",
+    "en": "Adamant Vest",
+    "fr": ""
+  },
+  {
+    "id": "K02410",
+    "en": "Adamant Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02411",
+    "en": "Adamant Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02412",
+    "en": "Adamant Knife",
+    "fr": ""
+  },
+  {
+    "id": "K02413",
+    "en": "Flametongue",
+    "fr": ""
+  },
+  {
+    "id": "K02414",
+    "en": "Icebrand",
+    "fr": ""
+  },
+  {
+    "id": "K02415",
+    "en": "Coral Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02416",
+    "en": "Ancient Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02417",
+    "en": "Rune Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02418",
+    "en": "Enhancer",
+    "fr": ""
+  },
+  {
+    "id": "K02419",
+    "en": "Save the Queen",
+    "fr": ""
+  },
+  {
+    "id": "K02420",
+    "en": "Dragon Slayer",
+    "fr": ""
+  },
+  {
+    "id": "K02421",
+    "en": "Brave Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02422",
+    "en": "Excalibur",
+    "fr": ""
+  },
+  {
+    "id": "K02423",
+    "en": "Main Gauche",
+    "fr": ""
+  },
+  {
+    "id": "K02424",
+    "en": "Man-Eater",
+    "fr": ""
+  },
+  {
+    "id": "K02425",
+    "en": "Mage Masher",
+    "fr": ""
+  },
+  {
+    "id": "K02426",
+    "en": "Air Knife",
+    "fr": ""
+  },
+  {
+    "id": "K02427",
+    "en": "Assassin's Dagger",
+    "fr": ""
+  },
+  {
+    "id": "K02428",
+    "en": "Thief's Knife",
+    "fr": ""
+  },
+  {
+    "id": "K02429",
+    "en": "Orichalcum Dirk",
+    "fr": ""
+  },
+  {
+    "id": "K02430",
+    "en": "Gladius",
+    "fr": ""
+  },
+  {
+    "id": "K02431",
+    "en": "Zwill Crossblade",
+    "fr": ""
+  },
+  {
+    "id": "K02432",
+    "en": "Flamberge",
+    "fr": ""
+  },
+  {
+    "id": "K02433",
+    "en": "Zweihander",
+    "fr": ""
+  },
+  {
+    "id": "K02434",
+    "en": "Inferno Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02435",
+    "en": "Defender",
+    "fr": ""
+  },
+  {
+    "id": "K02436",
+    "en": "Apocalypse",
+    "fr": ""
+  },
+  {
+    "id": "K02437",
+    "en": "Ogrenix",
+    "fr": ""
+  },
+  {
+    "id": "K02438",
+    "en": "Ragnarok",
+    "fr": ""
+  },
+  {
+    "id": "K02439",
+    "en": "Nodachi",
+    "fr": ""
+  },
+  {
+    "id": "K02440",
+    "en": "Kiku-ichimonji",
+    "fr": ""
+  },
+  {
+    "id": "K02441",
+    "en": "Murasame",
+    "fr": ""
+  },
+  {
+    "id": "K02442",
+    "en": "Kazekiri",
+    "fr": ""
+  },
+  {
+    "id": "K02443",
+    "en": "Heaven's Cloud",
+    "fr": ""
+  },
+  {
+    "id": "K02444",
+    "en": "Flame Lance",
+    "fr": ""
+  },
+  {
+    "id": "K02445",
+    "en": "Ice Lance",
+    "fr": ""
+  },
+  {
+    "id": "K02446",
+    "en": "Partisan",
+    "fr": ""
+  },
+  {
+    "id": "K02447",
+    "en": "Wind Spear",
+    "fr": ""
+  },
+  {
+    "id": "K02448",
+    "en": "Trident",
+    "fr": ""
+  },
+  {
+    "id": "K02449",
+    "en": "Holy Lance",
+    "fr": ""
+  },
+  {
+    "id": "K02450",
+    "en": "Wyvern Lance",
+    "fr": ""
+  },
+  {
+    "id": "K02451",
+    "en": "Gae Bolg",
+    "fr": ""
+  },
+  {
+    "id": "K02452",
+    "en": "Tomahawk",
+    "fr": ""
+  },
+  {
+    "id": "K02453",
+    "en": "Dwarven Axe",
+    "fr": ""
+  },
+  {
+    "id": "K02454",
+    "en": "Death Sickle",
+    "fr": ""
+  },
+  {
+    "id": "K02455",
+    "en": "Rune Axe",
+    "fr": ""
+  },
+  {
+    "id": "K02456",
+    "en": "Dual Tomahawk",
+    "fr": ""
+  },
+  {
+    "id": "K02457",
+    "en": "Dual Haken",
+    "fr": ""
+  },
+  {
+    "id": "K02458",
+    "en": "Giant's Axe",
+    "fr": ""
+  },
+  {
+    "id": "K02459",
+    "en": "Earthbreaker",
+    "fr": ""
+  },
+  {
+    "id": "K02460",
+    "en": "Flame Rod",
+    "fr": ""
+  },
+  {
+    "id": "K02461",
+    "en": "Ice Rod",
+    "fr": ""
+  },
+  {
+    "id": "K02462",
+    "en": "Faerie Rod",
+    "fr": ""
+  },
+  {
+    "id": "K02463",
+    "en": "Crown Scepter",
+    "fr": ""
+  },
+  {
+    "id": "K02464",
+    "en": "Holy Rod",
+    "fr": ""
+  },
+  {
+    "id": "K02465",
+    "en": "Empyrean Rod",
+    "fr": ""
+  },
+  {
+    "id": "K02466",
+    "en": "Stardust Rod",
+    "fr": ""
+  },
+  {
+    "id": "K02467",
+    "en": "Flamescepter",
+    "fr": ""
+  },
+  {
+    "id": "K02468",
+    "en": "Elder Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02469",
+    "en": "Snowscepter",
+    "fr": ""
+  },
+  {
+    "id": "K02470",
+    "en": "Power Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02471",
+    "en": "Rune Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02472",
+    "en": "Judicer's Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02473",
+    "en": "Staff of the Magi",
+    "fr": ""
+  },
+  {
+    "id": "K02474",
+    "en": "Staff of Light",
+    "fr": ""
+  },
+  {
+    "id": "K02475",
+    "en": "Zeus Mace",
+    "fr": ""
+  },
+  {
+    "id": "K02476",
+    "en": "Nirvana",
+    "fr": ""
+  },
+  {
+    "id": "K02477",
+    "en": "Chakram",
+    "fr": ""
+  },
+  {
+    "id": "K02478",
+    "en": "Rising Sun",
+    "fr": ""
+  },
+  {
+    "id": "K02479",
+    "en": "Fuma Shuriken",
+    "fr": ""
+  },
+  {
+    "id": "K02480",
+    "en": "Wing Edge",
+    "fr": ""
+  },
+  {
+    "id": "K02481",
+    "en": "Cleaver",
+    "fr": ""
+  },
+  {
+    "id": "K02482",
+    "en": "Darksteel Claws",
+    "fr": ""
+  },
+  {
+    "id": "K02483",
+    "en": "Tigerfangs",
+    "fr": ""
+  },
+  {
+    "id": "K02484",
+    "en": "Burning Fist",
+    "fr": ""
+  },
+  {
+    "id": "K02485",
+    "en": "Cat Claws",
+    "fr": ""
+  },
+  {
+    "id": "K02486",
+    "en": "Inferno Claws",
+    "fr": ""
+  },
+  {
+    "id": "K02487",
+    "en": "Ehrgeiz",
+    "fr": ""
+  },
+  {
+    "id": "K02488",
+    "en": "Gaia Bell",
+    "fr": ""
+  },
+  {
+    "id": "K02489",
+    "en": "Rune Bell",
+    "fr": ""
+  },
+  {
+    "id": "K02490",
+    "en": "Madhura Harp",
+    "fr": ""
+  },
+  {
+    "id": "K02491",
+    "en": "Dream Harp",
+    "fr": ""
+  },
+  {
+    "id": "K02492",
+    "en": "Lamia Harp",
+    "fr": ""
+  },
+  {
+    "id": "K02493",
+    "en": "Apollo's Harp",
+    "fr": ""
+  },
+  {
+    "id": "K02494",
+    "en": "Loki's Lute",
+    "fr": ""
+  },
+  {
+    "id": "K02495",
+    "en": "Valiant",
+    "fr": ""
+  },
+  {
+    "id": "K02496",
+    "en": "Capella",
+    "fr": ""
+  },
+  {
+    "id": "K02497",
+    "en": "Betelgeuse",
+    "fr": ""
+  },
+  {
+    "id": "K02498",
+    "en": "Ras Algethi",
+    "fr": ""
+  },
+  {
+    "id": "K02499",
+    "en": "Aldebaran",
+    "fr": ""
+  }
+]

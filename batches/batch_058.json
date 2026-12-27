@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S05700",
+    "en": "Gabranth 61",
+    "fr": ""
+  },
+  {
+    "id": "S05701",
+    "en": "Gabranth 62",
+    "fr": ""
+  },
+  {
+    "id": "S05702",
+    "en": "Gabranth 63",
+    "fr": ""
+  },
+  {
+    "id": "S05703",
+    "en": "Gabranth 64",
+    "fr": ""
+  },
+  {
+    "id": "S05704",
+    "en": "Gabranth 65",
+    "fr": ""
+  },
+  {
+    "id": "S05705",
+    "en": "Gabranth 66",
+    "fr": ""
+  },
+  {
+    "id": "S05706",
+    "en": "[Mid] Quick slash w/shortsword.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05707",
+    "en": "[Mid] Thrust sword; set off\nlarge explosion at sword tip.\n<U+0010>Ł<U+FF41>Efx: chase, magic block, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05708",
+    "en": "[Mid] Emit shockwave.\n<U+0010>Ł<U+FF41>Effects: wall rush, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05709",
+    "en": "Close range on ground.",
+    "fr": ""
+  },
+  {
+    "id": "S05710",
+    "en": "Midrange on ground.",
+    "fr": ""
+  },
+  {
+    "id": "S05711",
+    "en": "Midrange on ground, 3 times.",
+    "fr": ""
+  },
+  {
+    "id": "S05712",
+    "en": "Close range in air.",
+    "fr": ""
+  },
+  {
+    "id": "S05713",
+    "en": "Midrange in air.",
+    "fr": ""
+  },
+  {
+    "id": "S05714",
+    "en": "Downward from midair.",
+    "fr": ""
+  },
+  {
+    "id": "S05715",
+    "en": "Long range on ground.",
+    "fr": ""
+  },
+  {
+    "id": "S05716",
+    "en": "Long range in air.",
+    "fr": ""
+  },
+  {
+    "id": "S05717",
+    "en": "Any range on ground.",
+    "fr": ""
+  },
+  {
+    "id": "S05718",
+    "en": "Any range in air.",
+    "fr": ""
+  },
+  {
+    "id": "S05719",
+    "en": "Chaos 10",
+    "fr": ""
+  },
+  {
+    "id": "S05720",
+    "en": "Chaos 11",
+    "fr": ""
+  },
+  {
+    "id": "S05721",
+    "en": "Chaos 12",
+    "fr": ""
+  },
+  {
+    "id": "S05722",
+    "en": "Chaos 13",
+    "fr": ""
+  },
+  {
+    "id": "S05723",
+    "en": "Chaos 14",
+    "fr": ""
+  },
+  {
+    "id": "S05724",
+    "en": "Chaos 15",
+    "fr": ""
+  },
+  {
+    "id": "S05725",
+    "en": "Chaos 16",
+    "fr": ""
+  },
+  {
+    "id": "S05726",
+    "en": "Chaos 17",
+    "fr": ""
+  },
+  {
+    "id": "S05727",
+    "en": "Chaos 18",
+    "fr": ""
+  },
+  {
+    "id": "S05728",
+    "en": "Chaos 19",
+    "fr": ""
+  },
+  {
+    "id": "S05729",
+    "en": "Chaos 20",
+    "fr": ""
+  },
+  {
+    "id": "S05730",
+    "en": "Huge growth.",
+    "fr": ""
+  },
+  {
+    "id": "S05731",
+    "en": "Chaos 60",
+    "fr": ""
+  },
+  {
+    "id": "S05732",
+    "en": "Chaos 61",
+    "fr": ""
+  },
+  {
+    "id": "S05733",
+    "en": "Chaos 62",
+    "fr": ""
+  },
+  {
+    "id": "S05734",
+    "en": "Chaos 63",
+    "fr": ""
+  },
+  {
+    "id": "S05735",
+    "en": "Chaos 64",
+    "fr": ""
+  },
+  {
+    "id": "S05736",
+    "en": "Chaos 65",
+    "fr": ""
+  },
+  {
+    "id": "S05737",
+    "en": "Chaos 66",
+    "fr": ""
+  },
+  {
+    "id": "S05738",
+    "en": "Chaos 67",
+    "fr": ""
+  },
+  {
+    "id": "S05739",
+    "en": "Chaos 68",
+    "fr": ""
+  },
+  {
+    "id": "S05740",
+    "en": "Chaos 69",
+    "fr": ""
+  },
+  {
+    "id": "S05741",
+    "en": "Chaos 70",
+    "fr": ""
+  },
+  {
+    "id": "S05742",
+    "en": "Battle Tips",
+    "fr": ""
+  },
+  {
+    "id": "S05743",
+    "en": "◆TIP 1: For Starters",
+    "fr": ""
+  },
+  {
+    "id": "S05744",
+    "en": "◆TIP 3: Connect with Attacks!",
+    "fr": ""
+  },
+  {
+    "id": "S05745",
+    "en": "◆TIP 4: Work the Chase!",
+    "fr": ""
+  },
+  {
+    "id": "S05746",
+    "en": "◆TIP 5: Dodging and Blocking",
+    "fr": ""
+  },
+  {
+    "id": "S05747",
+    "en": "◆TIP 6: Crush Dodgers and Blockers!",
+    "fr": ""
+  },
+  {
+    "id": "S05748",
+    "en": "◆TIP 8: Getting Stronger",
+    "fr": ""
+  },
+  {
+    "id": "S05749",
+    "en": "◆TIP 9: Revived...",
+    "fr": ""
+  },
+  {
+    "id": "S05750",
+    "en": "◆TIP 10: Assist Attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05751",
+    "en": "◆TIP 11: When to Use Assist Attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05752",
+    "en": "◆TIP 12: Assist Gauge Stagnate!",
+    "fr": ""
+  },
+  {
+    "id": "S05753",
+    "en": "◆TIP 13: Tried Assist Lock?",
+    "fr": ""
+  },
+  {
+    "id": "S05754",
+    "en": "◆TIP 15: Three Types of Breaks",
+    "fr": ""
+  },
+  {
+    "id": "S05755",
+    "en": "◆TIP 16: EX Cores and EX Mode",
+    "fr": ""
+  },
+  {
+    "id": "S05756",
+    "en": "◆TIP 17: EX Revenge for a Cool Scene!",
+    "fr": ""
+  },
+  {
+    "id": "S05757",
+    "en": "◆TIP 18: Sorry! Assist Change!",
+    "fr": ""
+  },
+  {
+    "id": "S05758",
+    "en": "◆TIP 19: Secrets of Quickmoves & Air Dashing!",
+    "fr": ""
+  },
+  {
+    "id": "S05759",
+    "en": "◆TIP 20: Making Lemonade from Lemons",
+    "fr": ""
+  },
+  {
+    "id": "S05760",
+    "en": "◆TIP 21: Take Advantage of Banish Traps!",
+    "fr": ""
+  },
+  {
+    "id": "S05761",
+    "en": "◆TIP 22: The Amazing Wall Rush!",
+    "fr": ""
+  },
+  {
+    "id": "S05762",
+    "en": "◆TIP 23: Summonstones Are Great!",
+    "fr": ""
+  },
+  {
+    "id": "S05763",
+    "en": "◆TIP 24: Kick Butt on Chaos! (part 1)",
+    "fr": ""
+  },
+  {
+    "id": "S05764",
+    "en": "◆TIP 25: Kick Butt on Chaos! (part 2)",
+    "fr": ""
+  },
+  {
+    "id": "S05765",
+    "en": "◆TIP 26: Mastering Customization!",
+    "fr": ""
+  },
+  {
+    "id": "S05766",
+    "en": "◆TIP 27: Lastly...",
+    "fr": ""
+  },
+  {
+    "id": "S05767",
+    "en": "◇Character Info: FINAL FANTASY I",
+    "fr": ""
+  },
+  {
+    "id": "S05768",
+    "en": "◇Character Info: FINAL FANTASY II",
+    "fr": ""
+  },
+  {
+    "id": "S05769",
+    "en": "◇Character Info: FINAL FANTASY III",
+    "fr": ""
+  },
+  {
+    "id": "S05770",
+    "en": "◇Character Info: FINAL FANTASY IV",
+    "fr": ""
+  },
+  {
+    "id": "S05771",
+    "en": "◇Character Info: FINAL FANTASY V",
+    "fr": ""
+  },
+  {
+    "id": "S05772",
+    "en": "◇Character Info: FINAL FANTASY VI",
+    "fr": ""
+  },
+  {
+    "id": "S05773",
+    "en": "◇Character Info: FINAL FANTASY VII",
+    "fr": ""
+  },
+  {
+    "id": "S05774",
+    "en": "◇Character Info: FINAL FANTASY VIII",
+    "fr": ""
+  },
+  {
+    "id": "S05775",
+    "en": "◇Character Info: FINAL FANTASY IX",
+    "fr": ""
+  },
+  {
+    "id": "S05776",
+    "en": "◇Character Info: FINAL FANTASY X",
+    "fr": ""
+  },
+  {
+    "id": "S05777",
+    "en": "◇Character Info: FINAL FANTASY XI",
+    "fr": ""
+  },
+  {
+    "id": "S05778",
+    "en": "◇Character Info: Secrets (part 1)",
+    "fr": ""
+  },
+  {
+    "id": "S05779",
+    "en": "◇Character Info: FINAL FANTASY XII (part 1)",
+    "fr": ""
+  },
+  {
+    "id": "S05780",
+    "en": "◇Character Info: FINAL FANTASY XII (part 2)",
+    "fr": ""
+  },
+  {
+    "id": "S05781",
+    "en": "◇Character Info: FINAL FANTASY XIII",
+    "fr": ""
+  },
+  {
+    "id": "S05782",
+    "en": "◇Character Info: Secrets (part 2)",
+    "fr": ""
+  },
+  {
+    "id": "S05783",
+    "en": "◇Character Info: Secrets (part 3)",
+    "fr": ""
+  },
+  {
+    "id": "S05784",
+    "en": "◆TIP 2: Making Use of the RPG Mode",
+    "fr": ""
+  },
+  {
+    "id": "S05785",
+    "en": "◆TIP 7: RPG Mode Pointers",
+    "fr": ""
+  },
+  {
+    "id": "S05786",
+    "en": "◆TIP 14: EX and Assist Are Opposites!?",
+    "fr": ""
+  },
+  {
+    "id": "S05787",
+    "en": "<U+0010>膁<U+FF01>Booyaka!<U+001B> (It's a lingo I wanna spread.)\n\nMy public diary was a major hit! I've received so many\nwonderful letters from the fans!\n\nNow it's time to share some of the letters!",
+    "fr": ""
+  },
+  {
+    "id": "S05788",
+    "en": "I'm having fun in battles thanks to you! (15 y/o girl)\n　⇒　Thank you! I love getting this kind of response!\n\nYou're so cute! Would you marry me? (39 y/o male)\n　⇒　Thanks for the sentiment, but I think I'll pass...\n\nPenelo butts in too much! (22 y/o girl)\n　⇒　She's changed her ways, so please forgive her!",
+    "fr": ""
+  },
+  {
+    "id": "S05789",
+    "en": "Anyway, I've decided to start a public diary for this\ngame too!\n\nI hope that I can pass along some useful pointers to\neveryone! I'm going to do my best to get used to this\nnew system, too, so wish me luck!\n\nFor now, let's get things started!",
+    "fr": ""
+  },
+  {
+    "id": "S05790",
+    "en": "Haaah... It's been so long that my attacks aren't\nconnecting at all.\n\nThose slow starting HP attacks are the worst!\nWhy do those stupid manikins have to keep dodging?\n\nIn times like these, it's best to go back to basics!",
+    "fr": ""
+  },
+  {
+    "id": "S05791",
+    "en": "Here's a great tip to scoring a hit!\n<U+0010>脁<U+FF81>\n　★Attack right after the other guy misses!\n　★Attack right after the other guy blocks!\n　★Attack right after the other guy dodges!<U+001B>\n\nAttacking blindly's not gonna do you any good, so\nkeep a close eye on the enemy and time your attacks!\nSee, isn't fighting just like romance?",
+    "fr": ""
+  },
+  {
+    "id": "S05792",
+    "en": "If you just sit around waiting for a reply after you ask\nsomeone out, you'll never get anywhere!\n\nIt's the same with fighting; you gotta chase after them!\nYou need to use <U+001E>㄁ to get super-duper close!\nAnd this time, it's so much faster.\n\nAaand! If you close in on an enemy, you get the bonus\nof collecting more EX Force!",
+    "fr": ""
+  },
+  {
+    "id": "S05793",
+    "en": "Might as well get my dodging down now!\n\n<U+0010>脁<U+FF81>　★Bravery attack: Press <U+001E>㄁ the instant the other\n　　guy moves!\n　★HP attack: Press <U+001E>㄁ just after the foe moves!<U+001B>\n\nUse the analog stick to slide around, or aim with up\nand down during bravery attacks to corner a foe...\nRemember to think one step ahead of your enemy!",
+    "fr": ""
+  },
+  {
+    "id": "S05794",
+    "en": "DDFF sure is fun, isn't it?\nHere's something I figured out.\n\n<U+0010>脁<U+FF81>◎Amazing Finds\n　★Dodge HP attacks with <U+001E>ⴁ+<U+001E>㄁!\n　　　⇒　There're a lot of hits you can't block, so dodge!\n\n　★Laguna's in DDFF!\n　　　⇒　I just found out! I'm soooooo excited!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05795",
+    "en": "I'm still having a hard time...\n\n<U+0010>脁<U+FF81>◎Head-scratchers\n　★I can't block with <U+001E>ⴁ!\n　　　⇒　A lot of bravery attacks can be blocked.\n　　　⇒　It feels great to pull off a block!<U+001B>\n\nIt might be better to block before an enemy attacks.\nMaybe I should start blocking when they get close...",
+    "fr": ""
+  },
+  {
+    "id": "S05796",
+    "en": "If you keep blocking and dodging, the Assist Gauge\nwon't fill up, and it's no fun if you can't have your\nattacks connect, now is it?\n\nThat's where HP attacks come in!\n\n<U+0010>脁<U+FF81>　★Use HP attacks to change the flow of battle!\n　　⇒　Attack right after the opponent dodges!\n　　⇒　It might even crush their guard!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05797",
+    "en": "The key to making fights flow in your favor is to\nbreak the other guy's rhythm and use a balanced\nattack!\n\nYup, it's all about balance and control.\n\nEven us girls need control... Who am I kidding?\nI wanna dress up!",
+    "fr": ""
+  },
+  {
+    "id": "S05798",
+    "en": "You'll have to excuse me. I'm feeling down in the dumps\nsince I just failed my exam...\n\nWhat's \"Cura,\" you say? Like I know!\n\nI need to play some DDFF to cheer me up. But I get\nstuck at the boss fights and just get frustrated...\n\nHow can I get stronger?",
+    "fr": ""
+  },
+  {
+    "id": "S05799",
+    "en": "　<U+0010>脁<U+FF81>★Buy items at the shop!\n　　⇒　Use those saved up gil!<U+001B>\n\n　<U+0010>脁<U+FF81>★End a battle with an EX Burst!\n　　⇒　You'll get a sweet EXP bonus!<U+001B>\n\n　<U+0010>脁<U+FF81>★Use the chocobo and the calendar!\n　　⇒　Check their in-game manuals for details!<U+001B>",
+    "fr": ""
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S03800",
+    "en": "Player Name Entry",
+    "fr": ""
+  },
+  {
+    "id": "S03801",
+    "en": "Enter a nickname.<U+0010>ā<U+FF81>\nOther players can see your nickname during\nwireless play. Avoid entering any sensitive\ninformation.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03802",
+    "en": "What sort of gamer are you?",
+    "fr": ""
+  },
+  {
+    "id": "S03803",
+    "en": "Which day of the week do you play the most?",
+    "fr": ""
+  },
+  {
+    "id": "S03804",
+    "en": "Select a category to edit.",
+    "fr": ""
+  },
+  {
+    "id": "S03805",
+    "en": "Proceed with these settings?",
+    "fr": ""
+  },
+  {
+    "id": "S03806",
+    "en": "This will change your play plan. Proceed?",
+    "fr": ""
+  },
+  {
+    "id": "S03807",
+    "en": "This will change your Bonus Day. Proceed?",
+    "fr": ""
+  },
+  {
+    "id": "S03808",
+    "en": "Play plan changed.",
+    "fr": ""
+  },
+  {
+    "id": "S03809",
+    "en": "Bonus Day changed.",
+    "fr": ""
+  },
+  {
+    "id": "S03810",
+    "en": "Casual",
+    "fr": ""
+  },
+  {
+    "id": "S03811",
+    "en": "Hardcore",
+    "fr": ""
+  },
+  {
+    "id": "S03812",
+    "en": "Create New Data",
+    "fr": ""
+  },
+  {
+    "id": "S03813",
+    "en": "Transfer save data",
+    "fr": ""
+  },
+  {
+    "id": "S03814",
+    "en": "Creates new \"DISSIDIA 012 FINAL FANTASY\"\ngame save data.",
+    "fr": ""
+  },
+  {
+    "id": "S03815",
+    "en": "Transfers \"DISSIDIA FINAL FANTASY\" game save data\nfor use with \"DISSIDIA 012 FINAL FANTASY\" game save\ndata.\n<U+0010>Ɓ<U+FF01>*Data Install does not transfer over.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03816",
+    "en": "Character Lv",
+    "fr": ""
+  },
+  {
+    "id": "S03817",
+    "en": "Import Bonus",
+    "fr": ""
+  },
+  {
+    "id": "S03818",
+    "en": "Select a transfer method.",
+    "fr": ""
+  },
+  {
+    "id": "S03819",
+    "en": "Full Set",
+    "fr": ""
+  },
+  {
+    "id": "S03820",
+    "en": "Simple Transfer",
+    "fr": ""
+  },
+  {
+    "id": "S03821",
+    "en": "Transfers a set containing most features you have\nunlocked in DISSIDIA: FINAL FANTASY.\nFor those who want to quickly <U+0010>ā<U+FF81>fight\nother players<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03822",
+    "en": "Transfer Cap: Lv 50",
+    "fr": ""
+  },
+  {
+    "id": "S03823",
+    "en": "Transfers a set of levels and well-rounded\ncustomizations. For those who want to make\nuse of their preivous game data and features.",
+    "fr": ""
+  },
+  {
+    "id": "S03824",
+    "en": "Reset character levels",
+    "fr": ""
+  },
+  {
+    "id": "S03825",
+    "en": "Reset to Lv 1",
+    "fr": ""
+  },
+  {
+    "id": "S03826",
+    "en": "Elixir Pack",
+    "fr": ""
+  },
+  {
+    "id": "S03827",
+    "en": "Features in blue text will be\ntransferred over:\n<U+0010>慡<U+FF61>Abilities<U+001B> <U+0010>ā<U+FF81>Accessory Slots<U+001B>\n<U+0010>慡<U+FF61>AP<U+001B> <U+0010>ā<U+FF81>Player Icons,\nPP Catalog Inventory (partial)<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03828",
+    "en": "New Game +",
+    "fr": ""
+  },
+  {
+    "id": "S03829",
+    "en": "Features in blue text will be\ntransferred over:\n<U+0010>ā<U+FF81>Abilities, Accessory Slots,\nAP, Player Icons,\nPP Catalog Inventory (partial)<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03830",
+    "en": "Friend Card",
+    "fr": ""
+  },
+  {
+    "id": "S03831",
+    "en": "Original Rules",
+    "fr": ""
+  },
+  {
+    "id": "S03832",
+    "en": "Party Name Entry",
+    "fr": ""
+  },
+  {
+    "id": "S03833",
+    "en": "Rule Name Entry",
+    "fr": ""
+  },
+  {
+    "id": "S03834",
+    "en": "Transfer save data (Russian game).",
+    "fr": ""
+  },
+  {
+    "id": "S03835",
+    "en": "Transfers \"DISSIDIA FINAL FANTASY\" (Russian) game\nsave data for use with \"DISSIDIA 012 FINAL FANTASY\" \ngame save data.\n<U+0010>Ɓ<U+FF01>*Data Install does not transfer over.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03836",
+    "en": "Proceed with selecting source save data from\n\"DISSIDIA 012 Prologus FINAL FANTASY\"?",
+    "fr": ""
+  },
+  {
+    "id": "S03837",
+    "en": "\"DISSIDIA Duodecim Prologus FINAL FANTASY\" \nsave data can also be transferred.\nTransfer this data as well?",
+    "fr": ""
+  },
+  {
+    "id": "S03838",
+    "en": "<U+0010>ā<U+FF81>*Refer to \"DISSIDIA Duodecim Prologus FINAL\nFANTASY\" data for transferred data details.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03839",
+    "en": "\"DISSIDIA Duodecim Prologus FINAL FANTASY\" \ndata transfer completed!",
+    "fr": ""
+  },
+  {
+    "id": "S03840",
+    "en": "Mogweb",
+    "fr": ""
+  },
+  {
+    "id": "S03841",
+    "en": "Data Install",
+    "fr": ""
+  },
+  {
+    "id": "S03842",
+    "en": "\"Prologus\" Data Transfer",
+    "fr": ""
+  },
+  {
+    "id": "S03843",
+    "en": "Connect to the official site and upload/download\nOriginal Quests and Friend Cards.\n<U+0010>ā<U+FF81>*DDFF save data required!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03844",
+    "en": "Installs data from game disc to improve\nload times. Installation will take\napproximately 40-100 minutes.",
+    "fr": ""
+  },
+  {
+    "id": "S03845",
+    "en": "Transfers rewards obtained in \"DISSIDIA \nDuodecim Prologus FINAL FANTASY\".\n<U+0010>ā<U+FF81>*DDFF save data required!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03846",
+    "en": "Which battle style will you use?",
+    "fr": ""
+  },
+  {
+    "id": "S03847",
+    "en": "<U+0010>ā<U+FF81>\"Prologus Reward Transfer\"<U+001B>\nRewards obtained in\n\"DISSIDIA 012 Prologus FINAL FANTASY\"\ncan be transferred to the retail version.\nSelect transfer destination save data.\n\n<U+0010>ā<U+FF81>Save data for \"DISSIDIA 012 FINAL FANTASY\"\n(retail version) is required. Select \"NEW GAME\"\nfrom the title screen if you have not created\na save data file yet.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03848",
+    "en": "Select difficulty of opponents in Story Mode.\n<U+0010>脁<U+FF81>*Events and rewards obtained will be unchanged.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03849",
+    "en": "Strong",
+    "fr": ""
+  },
+  {
+    "id": "S03850",
+    "en": "Moderate",
+    "fr": ""
+  },
+  {
+    "id": "S03851",
+    "en": "<U+0010>脁<U+FF81>AP Chance: <U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03852",
+    "en": "First <U+001E>、 attack over <U+0013>: <U+0010>膁<U+FF01>+1<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03853",
+    "en": "First <U+001E>、 attack over <U+0013>: <U+0010>膁<U+FF01>+2<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03854",
+    "en": "First <U+001E>、 attack over <U+0013>: <U+0010>膁<U+FF01>+3<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03855",
+    "en": "Win within 3 minutes",
+    "fr": ""
+  },
+  {
+    "id": "S03856",
+    "en": "Win with EX Burst",
+    "fr": ""
+  },
+  {
+    "id": "S03857",
+    "en": "Win with assist",
+    "fr": ""
+  },
+  {
+    "id": "S03858",
+    "en": "Win with one blow",
+    "fr": ""
+  },
+  {
+    "id": "S03859",
+    "en": "Lose when warped",
+    "fr": ""
+  },
+  {
+    "id": "S03860",
+    "en": "Lose when rushed into a wall",
+    "fr": ""
+  },
+  {
+    "id": "S03861",
+    "en": "Lose when foe enters EX Mode",
+    "fr": ""
+  },
+  {
+    "id": "S03862",
+    "en": "Lose when damaged by assist",
+    "fr": ""
+  },
+  {
+    "id": "S03863",
+    "en": "Lose via bravery break",
+    "fr": ""
+  },
+  {
+    "id": "S03864",
+    "en": "Lose via EX Break",
+    "fr": ""
+  },
+  {
+    "id": "S03865",
+    "en": "Lose via Assist Break",
+    "fr": ""
+  },
+  {
+    "id": "S03866",
+    "en": "Lose via Break",
+    "fr": ""
+  },
+  {
+    "id": "S03867",
+    "en": "Auto Berserk explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03868",
+    "en": "Auto Reraise explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03869",
+    "en": "Auto Regen explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03870",
+    "en": "Auto Hold explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03871",
+    "en": "Auto Copy explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03872",
+    "en": "Auto Dispel explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03873",
+    "en": "Berserk explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03874",
+    "en": "Reraise explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03875",
+    "en": "Regen explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03876",
+    "en": "Hold explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03877",
+    "en": "Copy explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03878",
+    "en": "Dispel explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03879",
+    "en": "Temper explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03880",
+    "en": "Bubble explanation",
+    "fr": ""
+  },
+  {
+    "id": "S03881",
+    "en": "Bravery shielded for a time.\nDuration longer than Auto.",
+    "fr": ""
+  },
+  {
+    "id": "S03882",
+    "en": "Bravery shielded for a time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when BRV = 50% base value.<U+0011>d<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03883",
+    "en": "Protected from Break for a time.\nBRV is restored to base value.\nDuration longer than Auto.",
+    "fr": ""
+  },
+  {
+    "id": "S03884",
+    "en": "Protected from Break for a time.\nBRV is restored to base value.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when BRV = 50% base value.<U+0011>d<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03885",
+    "en": "Bravery frozen for a short time.\nDuration is shorter than Auto, but\ncan be devastating if timed right.",
+    "fr": ""
+  },
+  {
+    "id": "S03886",
+    "en": "Bravery frozen for a short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when stage bravery gained.<U+0011>d<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03887",
+    "en": "Bravery rises for a short time.\nMore effective than Auto.",
+    "fr": ""
+  },
+  {
+    "id": "S03888",
+    "en": "Bravery rises for a short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when BRV = 50% base value.<U+0011>d<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03889",
+    "en": "Opponent's bravery prevented\nfrom rising for a short time.\nDuration longer than Auto.",
+    "fr": ""
+  },
+  {
+    "id": "S03890",
+    "en": "Opponent's bravery prevented\nfrom rising for a short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto summon when foe's BRV = 0.<U+0011>d<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03891",
+    "en": "Opponent's bravery halved for a\nshort time. Base bravery halved.\nDuration longer than Auto.",
+    "fr": ""
+  },
+  {
+    "id": "S03892",
+    "en": "Opponent's bravery halved for a\nshort time. Base bravery halved.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe gains stage BRV.<U+0011>d<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03893",
+    "en": "Opponent's summons sealed for\na short time. Duration longer\nthan Auto.",
+    "fr": ""
+  },
+  {
+    "id": "S03894",
+    "en": "Opponent's summons sealed for\na short time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe gains stage bravery.<U+0011>d<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03895",
+    "en": "Opponent's bravery decreases\nfor a short period of time.\nMore effective than Auto.",
+    "fr": ""
+  },
+  {
+    "id": "S03896",
+    "en": "Opponent's bravery decreases\nfor a short period of time.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe gains stage bravery.<U+0011>d<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03897",
+    "en": "Copies opponent's bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S03898",
+    "en": "Copies opponent's bravery.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when foe's BRV = 3x base.<U+0011>d<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03899",
+    "en": "Matches opponent's bravery to\nyours.",
+    "fr": ""
+  }
+]

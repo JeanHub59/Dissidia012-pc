@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "K01750",
+    "en": "<U+001E>ࠁPre-Bravery Attack",
+    "fr": ""
+  },
+  {
+    "id": "K01751",
+    "en": "<U+001E>ࠁPre-HP Attack",
+    "fr": ""
+  },
+  {
+    "id": "K01752",
+    "en": "<U+001E>ँNear Opponent",
+    "fr": ""
+  },
+  {
+    "id": "K01753",
+    "en": "<U+001E>ँFar from Opponent",
+    "fr": ""
+  },
+  {
+    "id": "K01754",
+    "en": "<U+001E>ਁAfter 30 Seconds",
+    "fr": ""
+  },
+  {
+    "id": "K01755",
+    "en": "<U+001E>܁HP = 100%",
+    "fr": ""
+  },
+  {
+    "id": "K01756",
+    "en": "<U+001E>܁HP ≧ 10000",
+    "fr": ""
+  },
+  {
+    "id": "K01757",
+    "en": "<U+001E>܁BRV ≧ Base Value",
+    "fr": ""
+  },
+  {
+    "id": "K01758",
+    "en": "<U+001E>܁BRV ≦ Base Value",
+    "fr": ""
+  },
+  {
+    "id": "K01759",
+    "en": "<U+001E>܁Break",
+    "fr": ""
+  },
+  {
+    "id": "K01760",
+    "en": "<U+001E>܁EX Gauge Full",
+    "fr": ""
+  },
+  {
+    "id": "K01761",
+    "en": "<U+001E>܁Assist Gauge Full",
+    "fr": ""
+  },
+  {
+    "id": "K01762",
+    "en": "<U+001E>܁Assists Locked",
+    "fr": ""
+  },
+  {
+    "id": "K01763",
+    "en": "<U+001E>܁After Summon",
+    "fr": ""
+  },
+  {
+    "id": "K01764",
+    "en": "<U+001E>܁Summon Unused",
+    "fr": ""
+  },
+  {
+    "id": "K01765",
+    "en": "<U+001E>܁EX Mode",
+    "fr": ""
+  },
+  {
+    "id": "K01766",
+    "en": "<U+001E>܁EX Revenge",
+    "fr": ""
+  },
+  {
+    "id": "K01767",
+    "en": "<U+001E>܁Assist",
+    "fr": ""
+  },
+  {
+    "id": "K01768",
+    "en": "<U+001E>܁Pre-HP Damage",
+    "fr": ""
+  },
+  {
+    "id": "K01769",
+    "en": "<U+001E>ԁMaintain EX Mode",
+    "fr": ""
+  },
+  {
+    "id": "K01770",
+    "en": "<U+001E>؁Maintain Assist",
+    "fr": ""
+  },
+  {
+    "id": "K01771",
+    "en": "<U+001E>ँGrounded",
+    "fr": ""
+  },
+  {
+    "id": "K01772",
+    "en": "<U+001E>ँAerial",
+    "fr": ""
+  },
+  {
+    "id": "K01773",
+    "en": "<U+001E>܁No Damage",
+    "fr": ""
+  },
+  {
+    "id": "K01774",
+    "en": "<U+001E>ࠁPre-Jump",
+    "fr": ""
+  },
+  {
+    "id": "K01775",
+    "en": "<U+001E>ࠁPre-Guard",
+    "fr": ""
+  },
+  {
+    "id": "K01776",
+    "en": "<U+001E>ࠁPre-Evasion",
+    "fr": ""
+  },
+  {
+    "id": "K01777",
+    "en": "<U+001E>ࠁPre-Air Dash",
+    "fr": ""
+  },
+  {
+    "id": "K01778",
+    "en": "<U+001E>ࠁPre-EX Mode",
+    "fr": ""
+  },
+  {
+    "id": "K01779",
+    "en": "<U+001E>ࠁPre-EX Revenge",
+    "fr": ""
+  },
+  {
+    "id": "K01780",
+    "en": "<U+001E>ࠁPre-Assist",
+    "fr": ""
+  },
+  {
+    "id": "K01781",
+    "en": "<U+001E>܁Empty Assist Gauge",
+    "fr": ""
+  },
+  {
+    "id": "K01782",
+    "en": "<U+001E>ଁWeaponless",
+    "fr": ""
+  },
+  {
+    "id": "K01783",
+    "en": "<U+001E>ଁGloveless",
+    "fr": ""
+  },
+  {
+    "id": "K01784",
+    "en": "<U+001E>ଁHatless",
+    "fr": ""
+  },
+  {
+    "id": "K01785",
+    "en": "<U+001E>ଁArmorless",
+    "fr": ""
+  },
+  {
+    "id": "K01786",
+    "en": "<U+001E>āLevel 1-9",
+    "fr": ""
+  },
+  {
+    "id": "K01787",
+    "en": "<U+001E>āLevel 10-19",
+    "fr": ""
+  },
+  {
+    "id": "K01788",
+    "en": "<U+001E>āLevel 20-29",
+    "fr": ""
+  },
+  {
+    "id": "K01789",
+    "en": "<U+001E>āLevel 30-39",
+    "fr": ""
+  },
+  {
+    "id": "K01790",
+    "en": "<U+001E>āLevel 40-49",
+    "fr": ""
+  },
+  {
+    "id": "K01791",
+    "en": "<U+001E>āLevel 50-59",
+    "fr": ""
+  },
+  {
+    "id": "K01792",
+    "en": "<U+001E>āLevel 60-69",
+    "fr": ""
+  },
+  {
+    "id": "K01793",
+    "en": "<U+001E>āLevel 70-79",
+    "fr": ""
+  },
+  {
+    "id": "K01794",
+    "en": "<U+001E>āLevel 80-89",
+    "fr": ""
+  },
+  {
+    "id": "K01795",
+    "en": "<U+001E>āLevel 90-99",
+    "fr": ""
+  },
+  {
+    "id": "K01796",
+    "en": "<U+001E>āLevel Gap ≧ 10",
+    "fr": ""
+  },
+  {
+    "id": "K01797",
+    "en": "<U+001E>āLevel Gap ≧ 20",
+    "fr": ""
+  },
+  {
+    "id": "K01798",
+    "en": "<U+001E>āLevel Gap ≧ 30",
+    "fr": ""
+  },
+  {
+    "id": "K01799",
+    "en": "<U+001E>āLevel Gap ≧ 40",
+    "fr": ""
+  },
+  {
+    "id": "K01800",
+    "en": "<U+001E>āLevel Gap ≧ 50",
+    "fr": ""
+  },
+  {
+    "id": "K01801",
+    "en": "<U+001E>āLevel Gap ≧ 60",
+    "fr": ""
+  },
+  {
+    "id": "K01802",
+    "en": "<U+001E>āLevel Gap ≧ 70",
+    "fr": ""
+  },
+  {
+    "id": "K01803",
+    "en": "<U+001E>āLevel Gap ≧ 80",
+    "fr": ""
+  },
+  {
+    "id": "K01804",
+    "en": "<U+001E>āLevel Gap ≧ 90",
+    "fr": ""
+  },
+  {
+    "id": "K01805",
+    "en": "<U+001E>܁Pre-Bravery Damage",
+    "fr": ""
+  },
+  {
+    "id": "K01806",
+    "en": "Iifa Leaf",
+    "fr": ""
+  },
+  {
+    "id": "K01807",
+    "en": "Iifa Dew",
+    "fr": ""
+  },
+  {
+    "id": "K01808",
+    "en": "Valor Incense",
+    "fr": ""
+  },
+  {
+    "id": "K01809",
+    "en": "Valor Resin",
+    "fr": ""
+  },
+  {
+    "id": "K01810",
+    "en": "Arcane Incense",
+    "fr": ""
+  },
+  {
+    "id": "K01811",
+    "en": "Arcane Resin",
+    "fr": ""
+  },
+  {
+    "id": "K01812",
+    "en": "Destruction Incense",
+    "fr": ""
+  },
+  {
+    "id": "K01813",
+    "en": "Destruction Resin",
+    "fr": ""
+  },
+  {
+    "id": "K01814",
+    "en": "Patience Incense",
+    "fr": ""
+  },
+  {
+    "id": "K01815",
+    "en": "Patience Resin",
+    "fr": ""
+  },
+  {
+    "id": "K01816",
+    "en": "Life Incense",
+    "fr": ""
+  },
+  {
+    "id": "K01817",
+    "en": "Life Resin",
+    "fr": ""
+  },
+  {
+    "id": "K01818",
+    "en": "Mystery Incense",
+    "fr": ""
+  },
+  {
+    "id": "K01819",
+    "en": "Mystery Resin",
+    "fr": ""
+  },
+  {
+    "id": "K01820",
+    "en": "Friendship Incense",
+    "fr": ""
+  },
+  {
+    "id": "K01821",
+    "en": "Friendship Resin",
+    "fr": ""
+  },
+  {
+    "id": "K01822",
+    "en": "Chocobo Down",
+    "fr": ""
+  },
+  {
+    "id": "K01823",
+    "en": "Chocobo Wing",
+    "fr": ""
+  },
+  {
+    "id": "K01824",
+    "en": "Chocobo Feather",
+    "fr": ""
+  },
+  {
+    "id": "K01825",
+    "en": "Superslick",
+    "fr": ""
+  },
+  {
+    "id": "K01826",
+    "en": "Mog's Amulet",
+    "fr": ""
+  },
+  {
+    "id": "K01827",
+    "en": "Diamond Ring",
+    "fr": ""
+  },
+  {
+    "id": "K01828",
+    "en": "Soul of Destruction",
+    "fr": ""
+  },
+  {
+    "id": "K01829",
+    "en": "Soul of Patience",
+    "fr": ""
+  },
+  {
+    "id": "K01830",
+    "en": "Soul of Valor",
+    "fr": ""
+  },
+  {
+    "id": "K01831",
+    "en": "Soul of Unrivaled Valor",
+    "fr": ""
+  },
+  {
+    "id": "K01832",
+    "en": "Chocobo Cologne",
+    "fr": ""
+  },
+  {
+    "id": "K01833",
+    "en": "White Drop",
+    "fr": ""
+  },
+  {
+    "id": "K01834",
+    "en": "Red Drop",
+    "fr": ""
+  },
+  {
+    "id": "K01835",
+    "en": "Orange Drop",
+    "fr": ""
+  },
+  {
+    "id": "K01836",
+    "en": "Yellow Drop",
+    "fr": ""
+  },
+  {
+    "id": "K01837",
+    "en": "Green Drop",
+    "fr": ""
+  },
+  {
+    "id": "K01838",
+    "en": "Blue Drop",
+    "fr": ""
+  },
+  {
+    "id": "K01839",
+    "en": "Cyan Drop",
+    "fr": ""
+  },
+  {
+    "id": "K01840",
+    "en": "Purple Drop",
+    "fr": ""
+  },
+  {
+    "id": "K01841",
+    "en": "Red Gem",
+    "fr": ""
+  },
+  {
+    "id": "K01842",
+    "en": "Orange Gem",
+    "fr": ""
+  },
+  {
+    "id": "K01843",
+    "en": "Yellow Gem",
+    "fr": ""
+  },
+  {
+    "id": "K01844",
+    "en": "Green Gem",
+    "fr": ""
+  },
+  {
+    "id": "K01845",
+    "en": "Blue Gem",
+    "fr": ""
+  },
+  {
+    "id": "K01846",
+    "en": "Cyan Gem",
+    "fr": ""
+  },
+  {
+    "id": "K01847",
+    "en": "Purple Gem",
+    "fr": ""
+  },
+  {
+    "id": "K01848",
+    "en": "White Gem",
+    "fr": ""
+  },
+  {
+    "id": "K01849",
+    "en": "Hero's Spirit",
+    "fr": ""
+  },
+  {
+    "id": "K01850",
+    "en": "Hero's Essence",
+    "fr": ""
+  },
+  {
+    "id": "K01851",
+    "en": "Desert Boots",
+    "fr": ""
+  },
+  {
+    "id": "K01852",
+    "en": "Tenacious Attacker",
+    "fr": ""
+  },
+  {
+    "id": "K01853",
+    "en": "Blazing Totema",
+    "fr": ""
+  },
+  {
+    "id": "K01854",
+    "en": "Growth Egg",
+    "fr": ""
+  },
+  {
+    "id": "K01855",
+    "en": "Strength to Courage",
+    "fr": ""
+  },
+  {
+    "id": "K01856",
+    "en": "Force to Courage",
+    "fr": ""
+  },
+  {
+    "id": "K01857",
+    "en": "Vengeful Soul",
+    "fr": ""
+  },
+  {
+    "id": "K01858",
+    "en": "Rebellious Soul",
+    "fr": ""
+  },
+  {
+    "id": "K01859",
+    "en": "Final Position",
+    "fr": ""
+  },
+  {
+    "id": "K01860",
+    "en": "Final Decision",
+    "fr": ""
+  },
+  {
+    "id": "K01861",
+    "en": "Destroyer",
+    "fr": ""
+  },
+  {
+    "id": "K01862",
+    "en": "Glutton",
+    "fr": ""
+  },
+  {
+    "id": "K01863",
+    "en": "Inner Peace",
+    "fr": ""
+  },
+  {
+    "id": "K01864",
+    "en": "Winged Boots",
+    "fr": ""
+  },
+  {
+    "id": "K01865",
+    "en": "Platinum Hourglass",
+    "fr": ""
+  },
+  {
+    "id": "K01866",
+    "en": "Spider Web",
+    "fr": ""
+  },
+  {
+    "id": "K01867",
+    "en": "Ruby Hourglass",
+    "fr": ""
+  },
+  {
+    "id": "K01868",
+    "en": "Spider's Bane",
+    "fr": ""
+  },
+  {
+    "id": "K01869",
+    "en": "Aggressor",
+    "fr": ""
+  },
+  {
+    "id": "K01870",
+    "en": "Avenger",
+    "fr": ""
+  },
+  {
+    "id": "K01871",
+    "en": "Glimmering Crystal",
+    "fr": ""
+  },
+  {
+    "id": "K01872",
+    "en": "Badge of Trust",
+    "fr": ""
+  },
+  {
+    "id": "K01873",
+    "en": "Great Gospel",
+    "fr": ""
+  },
+  {
+    "id": "K01874",
+    "en": "Steel Curtain",
+    "fr": ""
+  },
+  {
+    "id": "K01875",
+    "en": "Berserker Ring",
+    "fr": ""
+  },
+  {
+    "id": "K01876",
+    "en": "Close to You",
+    "fr": ""
+  },
+  {
+    "id": "K01877",
+    "en": "Center of the World",
+    "fr": ""
+  },
+  {
+    "id": "K01878",
+    "en": "First to Victory",
+    "fr": ""
+  },
+  {
+    "id": "K01879",
+    "en": "Hero's Seal",
+    "fr": ""
+  },
+  {
+    "id": "K01880",
+    "en": "Beckoning Cat",
+    "fr": ""
+  },
+  {
+    "id": "K01881",
+    "en": "Sturm und Drang",
+    "fr": ""
+  },
+  {
+    "id": "K01882",
+    "en": "Soul of Thamasa",
+    "fr": ""
+  },
+  {
+    "id": "K01883",
+    "en": "Fake Mustache",
+    "fr": ""
+  },
+  {
+    "id": "K01884",
+    "en": "Back-Breaking Straw",
+    "fr": ""
+  },
+  {
+    "id": "K01885",
+    "en": "Together As One",
+    "fr": ""
+  },
+  {
+    "id": "K01886",
+    "en": "Side By Side",
+    "fr": ""
+  },
+  {
+    "id": "K01887",
+    "en": "Mystic Guard",
+    "fr": ""
+  },
+  {
+    "id": "K01888",
+    "en": "Fiery Spirit",
+    "fr": ""
+  },
+  {
+    "id": "K01889",
+    "en": "A Comrade's Vow",
+    "fr": ""
+  },
+  {
+    "id": "K01890",
+    "en": "<U+001E>ਁEasy Come, Easy Go",
+    "fr": ""
+  },
+  {
+    "id": "K01891",
+    "en": "<U+001E>́Strong Against Adversity",
+    "fr": ""
+  },
+  {
+    "id": "K01892",
+    "en": "Miracle Shoes",
+    "fr": ""
+  },
+  {
+    "id": "K01893",
+    "en": "Dangerously Lucky",
+    "fr": ""
+  },
+  {
+    "id": "K01894",
+    "en": "Rosetta Stone",
+    "fr": ""
+  },
+  {
+    "id": "K01895",
+    "en": "Mythril",
+    "fr": ""
+  },
+  {
+    "id": "K01896",
+    "en": "Gold",
+    "fr": ""
+  },
+  {
+    "id": "K01897",
+    "en": "Diamond",
+    "fr": ""
+  },
+  {
+    "id": "K01898",
+    "en": "Crystal",
+    "fr": ""
+  },
+  {
+    "id": "K01899",
+    "en": "Adamantite",
+    "fr": ""
+  },
+  {
+    "id": "K01900",
+    "en": "Dragon's Tear",
+    "fr": ""
+  },
+  {
+    "id": "K01901",
+    "en": "Titan's Tear",
+    "fr": ""
+  },
+  {
+    "id": "K01902",
+    "en": "Samurai Spirit",
+    "fr": ""
+  },
+  {
+    "id": "K01903",
+    "en": "Knight Lore",
+    "fr": ""
+  },
+  {
+    "id": "K01904",
+    "en": "Marksman Lore",
+    "fr": ""
+  },
+  {
+    "id": "K01905",
+    "en": "Sage Lore",
+    "fr": ""
+  },
+  {
+    "id": "K01906",
+    "en": "Gunner Lore",
+    "fr": ""
+  },
+  {
+    "id": "K01907",
+    "en": "Samurai Lore",
+    "fr": ""
+  },
+  {
+    "id": "K01908",
+    "en": "Dancer Lore",
+    "fr": ""
+  },
+  {
+    "id": "K01909",
+    "en": "Chemist Lore",
+    "fr": ""
+  },
+  {
+    "id": "K01910",
+    "en": "Hero's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01911",
+    "en": "Hero's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01912",
+    "en": "Hero's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01913",
+    "en": "Liegeman's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01914",
+    "en": "Liegeman's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01915",
+    "en": "Liegeman's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01916",
+    "en": "Youth's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01917",
+    "en": "Youth's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01918",
+    "en": "Youth's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01919",
+    "en": "Knight's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01920",
+    "en": "Knight's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01921",
+    "en": "Knight's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01922",
+    "en": "Wanderer's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01923",
+    "en": "Wanderer's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01924",
+    "en": "Wanderer's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01925",
+    "en": "Girl's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01926",
+    "en": "Girl's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01927",
+    "en": "Girl's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01928",
+    "en": "Soldier's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01929",
+    "en": "Soldier's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01930",
+    "en": "Soldier's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01931",
+    "en": "Lion's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01932",
+    "en": "Lion's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01933",
+    "en": "Lion's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01934",
+    "en": "Thief's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01935",
+    "en": "Thief's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01936",
+    "en": "Thief's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01937",
+    "en": "Vision's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01938",
+    "en": "Vision's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01939",
+    "en": "Vision's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01940",
+    "en": "Lady's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01941",
+    "en": "Lady's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01942",
+    "en": "Lady's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01943",
+    "en": "Stalwart's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01944",
+    "en": "Stalwart's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01945",
+    "en": "Stalwart's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01946",
+    "en": "Despot's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01947",
+    "en": "Despot's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01948",
+    "en": "Despot's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01949",
+    "en": "Wraith's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01950",
+    "en": "Wraith's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01951",
+    "en": "Wraith's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01952",
+    "en": "Warlock's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01953",
+    "en": "Warlock's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01954",
+    "en": "Warlock's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01955",
+    "en": "Tree's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01956",
+    "en": "Tree's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01957",
+    "en": "Tree's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01958",
+    "en": "Harlequin's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01959",
+    "en": "Harlequin's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01960",
+    "en": "Harlequin's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01961",
+    "en": "Champion's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01962",
+    "en": "Champion's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01963",
+    "en": "Champion's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01964",
+    "en": "Witch's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01965",
+    "en": "Witch's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01966",
+    "en": "Witch's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01967",
+    "en": "Reaper's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01968",
+    "en": "Reaper's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01969",
+    "en": "Reaper's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01970",
+    "en": "Phantom's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01971",
+    "en": "Phantom's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01972",
+    "en": "Phantom's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01973",
+    "en": "Warrior's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01974",
+    "en": "Warrior's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01975",
+    "en": "Warrior's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01976",
+    "en": "Discord's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01977",
+    "en": "Discord's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01978",
+    "en": "Discord's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01979",
+    "en": "Dragoon's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01980",
+    "en": "Dragoon's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01981",
+    "en": "Dragoon's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01982",
+    "en": "Giant's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01983",
+    "en": "Giant's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01984",
+    "en": "Giant's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01985",
+    "en": "Brawler's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01986",
+    "en": "Brawler's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01987",
+    "en": "Brawler's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01988",
+    "en": "Gunner's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01989",
+    "en": "Gunner's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01990",
+    "en": "Gunner's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01991",
+    "en": "Summoner's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01992",
+    "en": "Summoner's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01993",
+    "en": "Summoner's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01994",
+    "en": "Horror's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01995",
+    "en": "Horror's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01996",
+    "en": "Horror's Hopes",
+    "fr": ""
+  },
+  {
+    "id": "K01997",
+    "en": "Sky Pirate's Desire",
+    "fr": ""
+  },
+  {
+    "id": "K01998",
+    "en": "Sky Pirate's Dream",
+    "fr": ""
+  },
+  {
+    "id": "K01999",
+    "en": "Sky Pirate's Hopes",
+    "fr": ""
+  }
+]

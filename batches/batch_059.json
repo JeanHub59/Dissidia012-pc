@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S05800",
+    "en": "A lot of material's been prepared.\n\nBut...I don't think I can become stronger.\n\nThink I'll quit now. If I keep playing,\nI feel like I'll just get worse and worse.\nI'll probably stop writing this public diary, too.",
+    "fr": ""
+  },
+  {
+    "id": "S05801",
+    "en": "I said I was going to quit, but...you shouldn't leave\nsomething unfinished, right?\n\nI hope everyone's doing well. I haven't even explained\nthe new Assist system yet.\n\nI'm thinking of coming back...",
+    "fr": ""
+  },
+  {
+    "id": "S05802",
+    "en": "Booyaka! Sorry to worry you! I was just a little down.\n\nSomething good happened, so I'm feeling great!\n(But what happened's a secret, hehe.)\n\nAnyway, let's talk about assist attacks! It's a new\nfeature that enhances the battle experience!",
+    "fr": ""
+  },
+  {
+    "id": "S05803",
+    "en": "First, for the basics on assist attacks!<U+0010>脁<U+FF81>\n　★Press <U+001E>Ⰱ+<U+001E>⼁ for a bravery attack!\n　　(Consumes 1 bar)\n　★Press <U+001E>Ⰱ+<U+001E>、 for an HP attack!\n　　(Consumes 2 bars)\n<U+001B>\nNot sure when to use these attacks? Don't worry, I\nwas the same when I first started using this feature.\nWe'll get to that stuff in my next entry! (Stay tuned!)",
+    "fr": ""
+  },
+  {
+    "id": "S05804",
+    "en": "I'm gonna fill ya in on some important info,\nso pay attention!\n\nIf your Assist Gauge is full and you use an\nassist attack, it's usually dodged.\n\nBut, if you time your attack just right,\nit'll become a very useful strategy!",
+    "fr": ""
+  },
+  {
+    "id": "S05805",
+    "en": "What's important is to \"combo an assist with your\nown attack\"!\n\nFor starters, try using an bravery assist attack\nfollowed by an HP attack from yourself. Once you get\nthe hang of things, try using your own bravery\nattack followed by an HP assist attack, too!\n\nRemember, practice makes perfect! Good luck!",
+    "fr": ""
+  },
+  {
+    "id": "S05806",
+    "en": "Booyaka! (It's not catching on!)\n\nYou might notice that your assist gauge is full, but\nhave you ever thought about how it fills up?\n\nTurns out, it fills up when you attack an opponent!\nOn the other hand, if you stop attacking to get an\nEX Core or do something else, it starts depleting!",
+    "fr": ""
+  },
+  {
+    "id": "S05807",
+    "en": "Some additional pointers: the gauge won't fill up\nwhen you use EX Burst or EX Revenge, but there are\nsome attacks that make the gauge fill up faster!\n\nLook at me. Even if I have Squall as my assist\ncharacter, he won't help me if I don't strategize.\n\nHe can be such a meany at times, but he's actually\na nice guy on the inside. Trust me, I know!",
+    "fr": ""
+  },
+  {
+    "id": "S05808",
+    "en": "Bad news! Squall came in to help me out,\nbut he took a hit and then disappeared!\n\nHm... Think I made a big mistake.\n\nThat's when I learned some vital information!\nIf you lock onto an opponent's assist character\nby pressing <U+001E>Ⰱ, you can attack them!\n(Don't forget to equip the ability!)",
+    "fr": ""
+  },
+  {
+    "id": "S05809",
+    "en": "Aaand! If you hit an assist character, your opponent\nwill be in Assist Lock status, so their assist gauge\nwon't fill up for a time. An added bonus is that you\ncan get even more EX Force!\n\nSquall's probably mad at me now...coming in to save\nme only to be blown away. Squall's actually quite\nsensitive, you know. But he can do anything he sets\nhis mind to, trust me!",
+    "fr": ""
+  },
+  {
+    "id": "S05810",
+    "en": "A new Break status has been added to this game!\n<U+0010>脁<U+FF81>\n　★Bravery Break: Opponent's BRV<0\n　★Assist Break: Attack assist while in EX Mode\n　★EX Break: Attack opponent in EX Mode with an\n　　　　　　　assist attack\n<U+001B>\nI'm sure you've figured out the relationship between\nEX and assists. Remember what we talked about?",
+    "fr": ""
+  },
+  {
+    "id": "S05811",
+    "en": "A key tip, assist is weak against EX attacks,\nwhile EX is weak against assist attacks.\n<U+0010>脁<U+FF81>\n　★Use an assist against an opponent's EX Mode!\n　★Use EX Mode against an opponent's assists!\n<U+001B>\nBattles should be easier if you keep this in mind!\nKeep practicing and master your timing!",
+    "fr": ""
+  },
+  {
+    "id": "S05812",
+    "en": "Everyone's EX Bursts are so unique. Some start\ndancing, while others start playing slots, and one\neven turns into a blazing comet!\n\nBut first, be sure to stay alert for appearing EX Cores!\n\n<U+0010>脁<U+FF81>　★Look for a flashing screen and EX Force moving.\n　　⇒　You'll know when an EX Core is present because\n　　　　the EX Force will be drawn to one location!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05813",
+    "en": "Once you're in EX Mode, use its special effects to\nbeat up on your opponent!\n\n<U+0010>脁<U+FF81> ★Each character has unique abilities!\n　　⇒Regen isn't the only bonus!\n　　⇒Check the Customization Menu for details!<U+001B>\n\nFinally, use an HP attack to lead into an EX Burst for\nmassive damage! Master this to master DDFF!",
+    "fr": ""
+  },
+  {
+    "id": "S05814",
+    "en": "<U+0010>膁<U+FF01>News flash! I got married!<U+001B>\nKidding! But I do have some more tips for you!\n\nDid you know the other way to use the EX Gauge?\nIt's called EX Revenge!\n\n<U+0010>脁<U+FF81> ★Press <U+001E>ⴁ+<U+001E>、 while you're getting hit!\n　　⇒Your opponent will be in slow motion for a set\n　　　 time or until you hit them with an HP attack!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05815",
+    "en": "Once activated, assists are removed from the scene!\nThe downside is that you can't use any EX Force...but\nthere's no opening after an attack!\n\nIf it were me, I'd want to hit my opponent with a cool\ncombo while they're moving in slow-mo.\n\nTry out some different combos to figure out the best\nand most effective combo for you!",
+    "fr": ""
+  },
+  {
+    "id": "S05816",
+    "en": "Want to get out of a beating, but don't have any EX\nGauge left? Use a full assist gauge for Assist Change\nto do just that!\n\n<U+0010>脁<U+FF81> ★Press <U+001E>Ⰱ+<U+001E>⼁ while being damaged!\n　　⇒Sacrifice your assist to get out of a beating!<U+001B>\n\n<U+0010>脁<U+FF81> ★Press <U+001E>Ⰱ+<U+001E>、 while being damaged!\n　　⇒Even better! Time it right to reflect an attack, too!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05817",
+    "en": "One thing to remember, if you use the <U+001E>Ⰱ+<U+001E>⼁ combo,\nyour gauge will be frozen. This can also happen if you\nmistime when to use the <U+001E>Ⰱ+<U+001E>、 combo, too. On top\nof that, if your opponent is in EX Mode, you'll\nexperience an Assist Break...\n\nSquall'll get mad if I just call him in to take damage for\nme. Squall sure is sensitive, but I know that he's a\nskilled guy!",
+    "fr": ""
+  },
+  {
+    "id": "S05818",
+    "en": "Hey, it's your Dissidia expert, Selphie! But I seem\nto have forgotten some tips from the last game, so I'm\nenjoying this game like it's a whole new experience.\n\n<U+0010>脁<U+FF81>　★Air Dash, Quickmove, and Glide deflect magic.\n　　⇒　Don't worry about casters, just get in close!\n　　⇒　It works just as well for running away!<U+001B>\n\n<U+0010>脁<U+FF81>　★Remember, there're multiple Air Dashes to use!",
+    "fr": ""
+  },
+  {
+    "id": "S05819",
+    "en": "Plus, Air Dash has another super-special awesome\nthing it can do!\n\n<U+0010>脁<U+FF81>　★Lock onto an EX Core, then Air Dash!\n　　⇒　You'll go whizzing towards the EX Core!<U+001B>\n\n<U+0010>脁<U+FF81>　★Lock onto an assist, then Air Dash!\n　　⇒　You'll get right up to the assist character!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05820",
+    "en": "Ever feel that you waste time in timed battles\nwhen you're low on bravery? I sure do!\n\nIn that case, use an HP attack!\n\n<U+0010>脁<U+FF81>　★When bravery is low, connect with an\n　　HP attack to return to base bravery!\n　★This works after you've had Break inflicted, too!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05821",
+    "en": "Or, land critical hits to quickly regain your bravery!\n<U+0010>脁<U+FF81>　★Normal occurrence rate: 1/64\n　★While recovering bravery post-HP attack: 100%\n　★During EX Burst: 100%\n　★During EX Mode: 1/2\n　★After a successful block: 1/4\n　★Foe stiffens to block: 100%<U+001B>\n\nDon't get cocky and get hit with a counterattack!",
+    "fr": ""
+  },
+  {
+    "id": "S05822",
+    "en": "I just beat a guy using the environment to my favor!\nYup, you guessed it! I used the banish traps!\n\n<U+0010>脁<U+FF81>　★Push enemies with high BRV into banish traps!\n　　⇒　Knock them in with an attack, and they\n　　　　can't escape, even if they prepare for the hit!<U+001B>\n\nOn the other hand, if you see cloudy black stuff\ngathering around you, dodge to clear it away!",
+    "fr": ""
+  },
+  {
+    "id": "S05823",
+    "en": "Now for the good stuff! I'll let you in on some\nsecret techniques! You can use the banish traps\nto run away from an enemy's attacks, too!\n\nSort of like when you only focus on the bad\nthings when you're feeling down...\n\nThere's no use in dragging your feet in battle.\nSometimes it's best to just wing it!",
+    "fr": ""
+  },
+  {
+    "id": "S05824",
+    "en": "Now on to <U+0010>膁<U+FF01>Wall Rush<U+001B> and dealing 25% more\ndamage by knocking enemies into part of the stage.\n\nDealing 25% more damage after landing a heavy\nHP attack is great and all, but you can use the\nopening from the additional damage to get another\nhit in!",
+    "fr": ""
+  },
+  {
+    "id": "S05825",
+    "en": "<U+0010>脁<U+FF81>One great way to use the Wall Rush is to use an\nHP assist attack after that, or go Wall Rush to\nbravery assist to HP attack<U+001B> to keep the heat on your\nenemy and use the assist feature to its fullest!\n\nIf only I had done that sooner, Squall wouldn't have\nhad to have such a bad time.",
+    "fr": ""
+  },
+  {
+    "id": "S05826",
+    "en": "Guess what? There are some new <U+0010>膁<U+FF01>Summonstones<U+001B>!\n\nI should try out some of these new guys and not just\nuse the Magic Pot, huh? So, I did some research to\nsee when it's best to use each!\n\n<U+0010>脁<U+FF81>　★Use Calcabrina after inflicting Break on an enemy!<U+001B>\n　⇒　Connect with another bravery attack to break\n　　　them again!",
+    "fr": ""
+  },
+  {
+    "id": "S05827",
+    "en": "<U+0010>脁<U+FF81>　★Use Brynhildr when an enemy's close to breaking!<U+001B>\n　⇒　The stage bravery you gain greatly increases!\n\n<U+0010>脁<U+FF81>　★Hecatoncheir is great to avoid a Break!<U+001B>\n　⇒　Like I'm gonna let them get the stage bravery!\n\nSummonstones are great for people like me who aren't\ngreat in battle! One of the great things about DDFF\nis that Summonstones can help you even beat a pro!",
+    "fr": ""
+  },
+  {
+    "id": "S05828",
+    "en": "I went through a lot of trouble to give you advice\non beating Chaos last time. Did you read my tips?\n\nLet me refresh your memories!\n\nUsing an assist should make things much easier\nthis time around! If you stay calm, you're sure\nto see a way to victory!",
+    "fr": ""
+  },
+  {
+    "id": "S05829",
+    "en": "<U+0010>脁<U+FF81>★Condemn\n　　⇒　This attack really sucks you in! Annoying!\n　　⇒　The instant he attacks, do a backstep!<U+001B>\n\n　<U+0010>脁<U+FF81>★Divine Punishment\n　　⇒　Don't get hit by those weird balls, okay?\n　　⇒　If you could only stop and get your bearings...\n　　⇒　Try dodging right when he draws his sword!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05830",
+    "en": "　<U+0010>脁<U+FF81>　★Soul of Oblivion\n　　⇒　This... If this happens you're done for, sorry.\n　　⇒　Just...beat him before he does this? Urg...<U+001B>\n\n　<U+0010>脁<U+FF81>　★Demonsdance\n　　⇒　Just dodge everything! (Easy for me to say...)\n　　⇒　If you get hit, dodge with an aerial recovery?<U+001B>\n\nSee how that works... More next time!",
+    "fr": ""
+  },
+  {
+    "id": "S05831",
+    "en": "Man, what a jerk! Chaos is too strong!!!\nBut I just have to see the ending!\n\nLaguna's sacrifice in the twelfth cycle would\nhave been for nothing if I don't beat Chaos in\nthe thirteenth cycle!\n\nTime for my grand plan!\nHere goes!",
+    "fr": ""
+  },
+  {
+    "id": "S05832",
+    "en": "　<U+0010>脁<U+FF81>★Scarlet Rain\n　　⇒　Try a midair dodge to avoid the initial blasts!\n　　⇒　Block the projectile magic!\n　　⇒　The last attack you've gotta block...\n　　　　except it won't work, so dodge!<U+001B>\n\n　<U+0010>脁<U+FF81>★Brink of Delusion (the big explosion!)\n　　⇒　This thing moves around randomly!\n　　⇒　I know it's easy to freak out, but stay cool!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05833",
+    "en": "　<U+0010>脁<U+FF81>　★Utter Chaos (that really big one)\n　　⇒　Avoid his strikes by dodging left and right!\n　　⇒　As for the slash...flee to the air, I guess.\n　　⇒　When he goes to spear you, dodge\n　　　　somewhere that isn't covered in flames!<U+001B>\n\nAnd I was finally able to beat him in the last game...\nGuess I just gotta keep trying! Just a little more\nuntil I can see the emotional finale!",
+    "fr": ""
+  },
+  {
+    "id": "S05834",
+    "en": "You'd think that combining accessories or abilities\nwould give you a strong advantage, right? But it's\na little more complicated than that.\n\nIf you're new to this game, it's best to <U+0010>脁<U+FF81>narrow down\nwhat you want and put all your resources into it<U+001B>.\n\nHm...sounds like a plan, yeah? So we'll focus on <U+0010>脁<U+FF81>thinking\nof some customizations for assist and EX Mode!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05835",
+    "en": "<U+0010>脁<U+FF81>★For the assist specialist!<U+001B>\nSave up that Assist Gauge and get help often! While\nwe're at it, let's power up with the energy we have!<U+0010>脁<U+FF81>\n　　⇒　First up's the \"Friendship Resin\" accessory!<U+001B>\n　　　　 Be careful, this breaks after one battle!<U+0010>脁<U+FF81>\n　　⇒　Next are \"A Comrade's Vow\" and \"Battle Gem\"<U+001B>\n　　　　 These might be better if you have them!<U+0010>脁<U+FF81>\n　　⇒　Equip the booster accessory \"Full Assist Gauge\"<U+001B>\n　　　　 This'll help you be a real assist specialist!",
+    "fr": ""
+  },
+  {
+    "id": "S05836",
+    "en": "<U+0010>脁<U+FF81>★For EX Mode mastery!<U+001B>\nThis is for those of you who want to quickly enter EX\nMode and get buffed up!<U+0010>脁<U+FF81>\n　　⇒　Boost EX Force absorption!<U+001B>\n　　　　You gotta make it easier to enter EX Mode first!<U+0010>脁<U+FF81>\n　　⇒　Bravery Regen is learned at Lv 50.<U+001B>\n　　　　This will help boost your bravery in EX Mode!<U+0010>脁<U+FF81>\n　　⇒　Lastly, the booster accessory \"EX Mode\" is great!<U+001B>\n　　　　This boosts various stats sky high!",
+    "fr": ""
+  },
+  {
+    "id": "S05837",
+    "en": "Now listen up! It's really difficult to boost both <U+0010>膁<U+FF01>EX<U+001B>\nand <U+0010>膁<U+FF01>Assist<U+001B> at the same time!\n\n<U+0010>脁<U+FF81>If you focus on boosting your EX Mode, you won't be\nable to use assists that often, and if you boost your\nassist stats, then you can't enter EX Mode that much.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05838",
+    "en": "Booyaka! (It'll never catch on...)\n\nHow's it going? Having fun? I hope that my public\ndiary's been of great help to you. That would be\nsuper!\n\nBut, the game isn't over just because you beat the\nStory Mode, you know? That's the beauty of this game!",
+    "fr": ""
+  },
+  {
+    "id": "S05839",
+    "en": "I've been having fun playing wireless battles and\nplaying around with the original quests.\n\nThis game is more fun if you play with others. Some\npeople forget about this, but remember to play\nagainst your friends for even more fun!\n\nI hope you guys enjoy this game for a super-duper\nlong time!",
+    "fr": ""
+  },
+  {
+    "id": "S05840",
+    "en": "If all of you support this game, there may be another,\nyou know? If the series continues, you never know, I\njust might make an appearance!\n\nI've made up my mind! I'm gonna do my best to get\ninto the game!\n\nAlthough... If I made it in, no rotating the camera\naround during replays, alright?",
+    "fr": ""
+  },
+  {
+    "id": "S05841",
+    "en": "Anyway, let's get to it and talk about <U+0010>膁<U+FF01>RPG Mode<U+001B>!\n\nThis is great for those of us who aren't good at action\ngames, and will make the game even more fun!\n\nIt's gotten some major improvements over the last\ngame, so RPG lovers can play to their heart's content!",
+    "fr": ""
+  },
+  {
+    "id": "S05842",
+    "en": "Just remember, there are four basic commands!\n<U+0010>脁<U+FF81>\n　★Attack: Steal your enemy's bravery!\n　★Finisher: This will deal HP damage!\n　★Move: Stand at a distance from your enemy.\n　★Defend: Block an on-coming attack!\n<U+001B>\n\"Move\" can be used to <U+0010>膁<U+FF01>get EX Cores<U+001B>, too! Try giving\nRPG Mode a spin, even if you're good at action games!",
+    "fr": ""
+  },
+  {
+    "id": "S05843",
+    "en": "Hey there! Today we cover some more info on\nthe RPG Mode. Did you ever wonder if you could\nblock an attack whenever you wanted in RPG Mode?\n\nHeheheh.\nJust like with action-style play, there are a\ncouple hints to perfecting playing in RPG Mode!",
+    "fr": ""
+  },
+  {
+    "id": "S05844",
+    "en": "Equipping the ability <U+0010>膁<U+FF01>\"RPG Mode Boost\"<U+001B>\nwill allow you to use the following tricks!\n<U+0010>脁<U+FF81>\n　★Choose \"Move\" while moving to close in!\n　★Then select \"Attack\" while attacking for a strike!\n　★Select \"Finisher\" twice to deal big damage!\n　★Select \"Defend\" twice to block an attack!\n<U+001B>\nTry them out once you get the hang of things!",
+    "fr": ""
+  },
+  {
+    "id": "S05845",
+    "en": "Hey-ya! Have you figured out that assist and EX are\nopposites? Here are some examples.\n\nLike, if you use an assist attack and your enemy isn't in\nEX Mode, you'll <U+0010>脁<U+FF81>deplete their EX Gauge with bravery\ndamage!<U+001B>\n\nOr, going into EX Mode can <U+0010>脁<U+FF81>completely deplete your\nenemy's Assist Gauge!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05846",
+    "en": "I guess it's like the relationship between\nSquall and Seifer. They just don't get along...\n\nSoooo! You can use that to your advantage!\n\nUse assist attacks against someone who's\ncustomized to focus on EX attacks! Or use\nEX attacks against someone who's skilled with\nassist attacks!",
+    "fr": ""
+  },
+  {
+    "id": "S05847",
+    "en": "<U+0010>膁<U+FF01>◆Warrior of Light<U+001B>\n　★Profile\n　　　He's picked up some ground and aerial abilities,\n　　　so he can take on anyone.\n\n　　　He doesn't question himself at all.\n　　　I wish I could be that confident in myself.",
+    "fr": ""
+  },
+  {
+    "id": "S05848",
+    "en": "　★Equipment\n　　　Weapons: swords, daggers, greatswords, katana,\n　　　　　　　 axes\n　　　Armor: shields, gauntlets, large shields, helms,\n　　　　　　 light armor, heavy armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Evenly learns ground and midair attacks\n　　　HP: Has several attacks branching from combos",
+    "fr": ""
+  },
+  {
+    "id": "S05849",
+    "en": "<U+0010>膁<U+FF01>◆Garland<U+001B>\n　★Profile\n　　　Still a little difficult to master, but he\n　　　can now attack from a variety of distances.\n\n　　　The man beneath the mask is revealed!?\n　　　He's...really something else underneath...",
+    "fr": ""
+  },
+  {
+    "id": "S05850",
+    "en": "　★Equipment\n　　　Weapons: greatswords, katana, spears, axes\n　　　Armor: shields, gauntlets, large shields, helms,\n　　　　　　 light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Learns more and more as he levels\n　　　HP: Very strong, but he doesn't have many",
+    "fr": ""
+  },
+  {
+    "id": "S05851",
+    "en": "<U+0010>膁<U+FF01>◆Firion<U+001B>\n　★Profile\n　　　Firion is a versatile player on the ground.\n　　　It seems he's gotten stronger this time around...\n\n　　　He's a very straightforward type of guy, and\n　　　seeing him carry all those weapons is really manly!",
+    "fr": ""
+  },
+  {
+    "id": "S05852",
+    "en": "　★Equipment\n　　　Weapons: all\n　　　Armor: parrying weapons, shields, bangles,\n　　　　　　 hats, helms, headbands, clothing,\n　　　　　　 light armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Only ground attacks until level 24\n　　　HP: Learns several branching ground attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05853",
+    "en": "<U+0010>膁<U+FF01>◆The Emperor<U+001B>\n　★Profile\n　　　He's gotten stronger with a new trap that's\n　　　camouflaged as EX Force.\n\n　　　Still the same old nasty guy, but his\n　　　new costume looks pretty cool...",
+    "fr": ""
+  },
+  {
+    "id": "S05854",
+    "en": "　★Equipment\n　　　Weapons: daggers, rods, staves, poles\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes\n\n　★Attack Abilities\n　　　Bravery: Learns many different types of traps\n　　　HP: Learns several upon leveling up",
+    "fr": ""
+  },
+  {
+    "id": "S05855",
+    "en": "<U+0010>膁<U+FF01>◆Onion Knight<U+001B>\n　★Profile\n　　　He's picked up a few steps this time\n　　　and learned a couple skills to improve\n　　　his abilities.\n\n　　　The tiny and adorable Onion Knight!\n　　　He'll get upset if I say that too much...",
+    "fr": ""
+  },
+  {
+    "id": "S05856",
+    "en": "　★Equipment\n　　　Weapons: swords, daggers, rods, staves,\n　　　　　　　 thrown weapons\n　　　Armor: parrying weapons, bangles, gauntlets,\n　　　　　　 hats, hairpins, headbands, clothing,\n　　　　　　 light armor, chestplates",
+    "fr": ""
+  },
+  {
+    "id": "S05857",
+    "en": "<U+0010>膁<U+FF01>◆Cloud of Darkness<U+001B>\n　★Profile\n　　　On top of her arsenal of HP attacks, she's gained\n　　　a few new bravery attacks, which really change\n　　　based on when a combo is used.\n\n　　　She's as sexy and as dangerous as ever! Oh, and\n　　　those snake things make a really strong showing\n　　　too!",
+    "fr": ""
+  },
+  {
+    "id": "S05858",
+    "en": "　★Equipment\n　　　Weapons: rods, staves, thrown weapons,\n　　　　　　　 poles\n　　　Armor: bangles, hats, hairpins, clothing, robes\n\n　★Attack Abilities\n　　　Bravery: Only a couple, but they change in\n　　　　　　　 effectiveness\n　　　HP: Learns several Particle Beam attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05859",
+    "en": "<U+0010>膁<U+FF01>◆Cecil<U+001B>\n　★Profile\n　　　Using an HP attack on the ground will change\n　　　his job to dark knight, while an HP attack in\n　　　midair will change him to a paladin. A couple\n　　　attacks can only be used by a certain job.\n\n　　　He can freely use the powers of both the light\n　　　and darkness, but I really dig that paladin look!",
+    "fr": ""
+  },
+  {
+    "id": "S05860",
+    "en": "　★Equipment\n　　　Weapons: swords, greatswords, katana, spears,\n　　　　　　　 axes\n　　　Armor: shields, gauntlets, large shields, helms,\n　　　　　　 light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Learns several when he reaches level 15\n　　　HP: Affect his job. Gains no branching attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05861",
+    "en": "<U+0010>膁<U+FF01>◆Golbez<U+001B>\n　★Profile\n　　　He can attack both near and far enemies with\n　　　a single attack. Not only that, he's added\n　　　some mid-range attacks to his arsenal now!\n\n　　　I can't believe he's showing off his face\n　　　(skin?) this time! He really has a kind face.",
+    "fr": ""
+  },
+  {
+    "id": "S05862",
+    "en": "　★Equipment\n　　　Weapons: greatswords, spears, axes, rods\n　　　Armor: shields, gauntlets, large shields, helms,\n　　　　　　 light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Learns many attacks covering large areas\n　　　HP: Learns branching attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05863",
+    "en": "<U+0010>膁<U+FF01>◆Kain<U+001B>\n　★Profile\n　　　A midair specialist and master of jumping!\n　　　Using Air Dash makes him able to do some \n　　　amazing things!\n\n　　　The ever-popular Kain finally makes his debut!\n　　　Guys who shoulder a burden sure are intriguing.",
+    "fr": ""
+  },
+  {
+    "id": "S05864",
+    "en": "　★Equipment\n　　　Weapons: swords, daggers, greatswords, katana,\n　　　　　　　 spears\n　　　Armor: shields, gauntlets, large shields, helms,\n　　　　　　 light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Mostly learns mid-ranged attacks\n　　　HP: Learns plenty that inflict wall rush",
+    "fr": ""
+  },
+  {
+    "id": "S05865",
+    "en": "<U+0010>膁<U+FF01>◆Bartz<U+001B>\n　★Profile\n　　　He mimics other characters and uses their\n　　　weapons. He's managed to mimic moves from\n　　　a couple of the new fighters, too! You'll need\n　　　to keep these skills in mind now as well.\n\n　　　He's got an upbeat personality like Vaan,\n　　　and he's wearing that fan-favorite get-up, too!",
+    "fr": ""
+  },
+  {
+    "id": "S05866",
+    "en": "　★Equipment\n　　　Weapons: almost all\n　　　Armor: almost all\n\n　★Attack Abilities\n　　　Bravery: Learns more as he levels up\n　　　HP: Learns fewer than other characters",
+    "fr": ""
+  },
+  {
+    "id": "S05867",
+    "en": "<U+0010>膁<U+FF01>◆Exdeath<U+001B>\n　★Profile\n　　　His basic attack pattern is to block and then\n　　　counterattack! He can cancel some attacks with\n　　　a block too and he seems to learn a really strong\n　　　HP attack later on.\n\n　　　His face is pretty...scary...",
+    "fr": ""
+  },
+  {
+    "id": "S05868",
+    "en": "　★Equipment\n　　　Weapons: swords, greatswords, rods, staves\n　　　Armor: shields, gauntlets, large shields, helms,\n　　　　　　 light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Learns many blocking attacks\n　　　HP: Most are slow to enact",
+    "fr": ""
+  },
+  {
+    "id": "S05869",
+    "en": "<U+0010>膁<U+FF01>◆Terra<U+001B>\n　★Profile\n　　　She's a long-range magic specialist. Spells\n　　　that activate at the feet of a foe are fierce\n　　　and she's learned a couple branching spells too!\n\n　　　Her new outfit is so cute! Now, now,\n　　　no peeking, you guys!",
+    "fr": ""
+  },
+  {
+    "id": "S05870",
+    "en": "　★Equipment\n　　　Weapons: daggers, rods, staves, instruments\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes, ribbons\n\n　★Attack Abilities\n　　　Bravery: Learns more as she levels up\n　　　HP: Mainly has a few fallback attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05871",
+    "en": "<U+0010>膁<U+FF01>◆Kefka<U+001B>\n　★Profile\n　　　He mocks enemies with his tricky long-range\n　　　magic spells! But they might be easier to read\n　　　now.\n\n　　　He still uses that annoying dance, but the\n　　　more you look at him, the fonder he becomes...",
+    "fr": ""
+  },
+  {
+    "id": "S05872",
+    "en": "　★Equipment\n　　　Weapons: rods, staves, instruments, poles\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes, ribbons\n\n　★Attack Abilities\n　　　Bravery: Learns a good balance of ground\n　　　　　　　 and midair attacks\n　　　HP: Mainly has a few repetitive attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05873",
+    "en": "<U+0010>膁<U+FF01>◆Cloud<U+001B>\n　★Profile\n　　　He sends enemies flying with that huge sword\n　　　and has learned some new midair attacks.\n\n　　　The popular Mister Cloud. He's so cool.",
+    "fr": ""
+  },
+  {
+    "id": "S05874",
+    "en": "　★Equipment\n　　　Weapons: swords, greatswords, katana, spears\n　　　Armor: shields, bangles, large shields, hats,\n　　　　　　 helms, clothing, light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Gains a wide array of attacks\n　　　HP: Balanced between top-level and branching",
+    "fr": ""
+  },
+  {
+    "id": "S05875",
+    "en": "<U+0010>膁<U+FF01>◆Sephiroth<U+001B>\n　★Profile\n　　　He uses his really long sword to attack\n　　　from a distance and can now use quick\n　　　mid-range attacks.\n\n　　　Another popular character in the series.\n　　　He's quite dreamy...",
+    "fr": ""
+  },
+  {
+    "id": "S05876",
+    "en": "　★Equipment\n　　　Weapons: greatswords, katana\n　　　Armor: shields, gauntlets, helms, light\n　　　　　　 armor, heavy armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Many easy-to-use attacks\n　　　HP: Learns some strong projectile attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05877",
+    "en": "<U+0010>膁<U+FF01>◆Tifa<U+001B>\n　★Profile\n　　　A brawler with many quick-hitting attacks!\n　　　Press <U+001E>㄁ before landing a blow\n　　　to use a feint and fake out opponents!\n\n　　　She's very energetic! There're so many\n　　　traits she has that I wish I had...",
+    "fr": ""
+  },
+  {
+    "id": "S05878",
+    "en": "　★Equipment\n　　　Weapons: rods, staves, grappling weapons,\n　　　　　　　 poles\n　　　Armor: parrying weapons, bangles, gauntlets, hats,\n　　　　　　 hairpins, clothing, light armor,\n　　　　　　 chestplates\n\n　★Attack Abilities\n　　　Bravery: Many physical midair attacks\n　　　HP: Learns mostly ground attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05879",
+    "en": "<U+0010>膁<U+FF01>◆Squall<U+001B>\n　★Profile\n　　　He's skilled in close-range attacks and\n　　　mid-range magic. He's improved his skill,\n　　　making it easier to connect on attacks.\n\n　　　He has a great masculine tank-top outfit...\n　　　Fans have to check it out!",
+    "fr": ""
+  },
+  {
+    "id": "S05880",
+    "en": "　★Equipment\n　　　Weapons: swords, daggers, katana, guns\n　　　Armor: shields, bangles, large shields, hats,\n　　　　　　 helms, clothing, light armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Evenly learns ground and midair attacks\n　　　HP: Learns no branching attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05881",
+    "en": "<U+0010>膁<U+FF01>◆Ultimecia<U+001B>\n　★Profile\n　　　She casts powerful spells by methods such\n　　　as quickly tapping or charging buttons. Her\n　　　new bravery attack can be used as a shield!\n\n　　　Looks like she's picked up a teacher's outfit\n　　　and is willing to exhibit her sorceress powers!",
+    "fr": ""
+  },
+  {
+    "id": "S05882",
+    "en": "　★Equipment\n　　　Weapons: daggers, rods, staves, thrown weapons,\n　　　　　　　 instruments\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes\n\n　★Attack Abilities\n　　　Bravery: Learns close-range attacks after level 22\n　　　HP: Learns surprisingly strong attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05883",
+    "en": "<U+0010>膁<U+FF01>◆Laguna<U+001B>\n　★Profile\n　　　He uses a plethora of mid-range attacks by\n　　　methods such as quickly tapping or\n　　　charging buttons to chase his enemies around!\n\n　　　He's a happy-go-lucky man, but he's the type\n　　　of person you can really trust.",
+    "fr": ""
+  },
+  {
+    "id": "S05884",
+    "en": "　★Equipment\n　　　Weapons: swords, daggers, greatswords, guns\n　　　Armor: shields, bangles, hats, helms, clothing,\n　　　　　　 light armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Learns a balanced variety of attacks\n　　　HP: Only learns mid and long-range attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05885",
+    "en": "<U+0010>膁<U+FF01>◆Zidane<U+001B>\n　★Profile\n　　　If midair combat's for you, he's your man!\n　　　His magic attacks have become easier to control.\n\n　　　And he's disguised himself as a Knight of Pluto!\n　　　Seeing him in such understated clothes is pretty\n　　　refreshing.",
+    "fr": ""
+  },
+  {
+    "id": "S05886",
+    "en": "　★Equipment\n　　　Weapons: swords, daggers, thrown weapons, poles\n　　　Armor: parrying weapons, bangles, gauntlets, hats,\n　　　　　　 hairpins, headbands, clothing, light armor,\n　　　　　　 chestplates\n\n　★Attack Abilities\n　　　Bravery: Many midair attacks\n　　　HP: Balanced between solo and branching",
+    "fr": ""
+  },
+  {
+    "id": "S05887",
+    "en": "<U+0010>膁<U+FF01>◆Kuja<U+001B>\n　★Profile\n　　　He still likes to glide around and fire off spells. He\n　　　can now bombard his opponents from above, too!\n\n　　　He still acts too cool for my liking, but he's\n　　　actually someone to pity with all the trouble\n　　　he's faced...",
+    "fr": ""
+  },
+  {
+    "id": "S05888",
+    "en": "　★Equipment\n　　　Weapons: daggers, rods, staves, poles\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes, chestplates\n\n　★Attack Abilities\n　　　Bravery: Learns many as he levels up\n　　　HP: Can hit from any distance",
+    "fr": ""
+  },
+  {
+    "id": "S05889",
+    "en": "<U+0010>膁<U+FF01>◆Tidus<U+001B>\n　★Profile\n　　　Dodging and then counterattacking? He's\n　　　definitely your man! He's also learned a new\n　　　trick to use some attacks in the air now, too!\n\n　　　Talk about young! His youth is on full display\n　　　when he comes running in with no shirt!",
+    "fr": ""
+  },
+  {
+    "id": "S05890",
+    "en": "　★Equipment\n　　　Weapons: swords, daggers, thrown weapons,\n　　　　　　　 grappling weapons\n　　　Armor: shields, bangles, hats, helms, headbands,\n　　　　　　 clothing, light armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Learns many from early on\n　　　HP: Learns both basic and branching",
+    "fr": ""
+  },
+  {
+    "id": "S05891",
+    "en": "<U+0010>膁<U+FF01>◆Jecht<U+001B>\n　★Profile\n　　　Time your attacks just right to make them\n　　　stronger, and chain it just right to deal HP damage!\n　　　The kicker? He fires beams from his eyes!\n\n　　　He's a little hard around the edges, but he's really\n　　　a softy inside. I'm jealous that Tidus had such a\n　　　dad to look over him.",
+    "fr": ""
+  },
+  {
+    "id": "S05892",
+    "en": "　★Equipment\n　　　Weapons: greatswords, axes, thrown weapons,\n　　　　　　　 grappling weapons\n　　　Armor: shields, bangles, hats, helms, headbands,\n　　　　　　 clothing, light armor, chestplates\n\n　★Attack Abilities\n　　　Bravery: Few, but they are quite powerful\n　　　HP: Effective from close-to-mid range",
+    "fr": ""
+  },
+  {
+    "id": "S05893",
+    "en": "<U+0010>膁<U+FF01>◆Yuna<U+001B>\n　★Profile\n　　　She calls on her many Aeons to fight for\n　　　her. Each has its own distinct trait.\n\n　　　She's such a nice person, I wish\n　　　I can become friends with her...",
+    "fr": ""
+  },
+  {
+    "id": "S05894",
+    "en": "　★Equipment\n　　　Weapons: rods, staves, guns, poles\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes, ribbons\n\n　★Attack Abilities\n　　　Bravery: Can hit from any distance\n　　　HP: Easy to use from any distance",
+    "fr": ""
+  },
+  {
+    "id": "S05895",
+    "en": "<U+0010>膁<U+FF01>◆Shantotto<U+001B>\n　★Profile\n　　　She strings together HP attacks with combos. She\n　　　can make easy work of any opponent if she can\n　　　string together a chain of spells. It's rumored\n　　　that she's learned a jamming spell.\n\n　　　She's definitely tiny and probably gets stepped on\n　　　all the time.",
+    "fr": ""
+  },
+  {
+    "id": "S05896",
+    "en": "　★Equipment\n　　　Weapons: rods, staves, poles\n　　　Armor: bangles, hats, hairpins, headbands,\n　　　　　　 clothing, robes, ribbons\n\n　★Attack Abilities\n　　　Bravery: Mainly learns diversionary spells\n　　　HP: Knows all she'll learn from the beginning",
+    "fr": ""
+  },
+  {
+    "id": "S05897",
+    "en": "<U+0010>膁<U+FF01>◆Prishe<U+001B>\n　★Profile\n　　　She's a feisty girl who's skilled\n　　　at chaining together flashy combos.\n　　　Spend some time customizing her!\n\n　　　She's got to be reliable with all that\n　　　spunk! I think we can become fast friends...",
+    "fr": ""
+  },
+  {
+    "id": "S05898",
+    "en": "　★Equipment\n　　　Weapons: thrown weapons, grappling weapons,\n　　　　　　　 instruments, poles\n　　　Armor: parrying weapons, bangles, gauntlets, hats,\n　　　　　　 hairpins, headbands, clothing, light armor,\n　　　　　　 chestplates",
+    "fr": ""
+  },
+  {
+    "id": "S05899",
+    "en": "<U+0010>膁<U+FF01>◆Vaan<U+001B>\n　★Profile\n　　　Skilled in using a variety of weapons, he can use\n　　　a special attack when switching (SW) between\n　　　them!\n\n　　　Finally he turns up! My hero! I'm just glad that\n　　　he seems to be staying out of trouble...",
+    "fr": ""
+  }
+]

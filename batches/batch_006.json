@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S00500",
+    "en": "<U+001E>ⰁAbilities",
+    "fr": ""
+  },
+  {
+    "id": "S00501",
+    "en": "<U+001E>、Characters",
+    "fr": ""
+  },
+  {
+    "id": "S00502",
+    "en": "<U+001E>、Details",
+    "fr": ""
+  },
+  {
+    "id": "S00503",
+    "en": "<U+001E>ⴁSummons",
+    "fr": ""
+  },
+  {
+    "id": "S00504",
+    "en": "<U+001E>ⰁEquipment",
+    "fr": ""
+  },
+  {
+    "id": "S00505",
+    "en": "<U+001E>ⴁAbilities",
+    "fr": ""
+  },
+  {
+    "id": "S00506",
+    "en": "<U+001E>ⰁAccessories",
+    "fr": ""
+  },
+  {
+    "id": "S00507",
+    "en": "<U+001E>ⴁChange Play Plan",
+    "fr": ""
+  },
+  {
+    "id": "S00508",
+    "en": "<U+001E>、Mognet",
+    "fr": ""
+  },
+  {
+    "id": "S00509",
+    "en": "<U+001E>⸁Look",
+    "fr": ""
+  },
+  {
+    "id": "S00510",
+    "en": "<U+001E>脁Back",
+    "fr": ""
+  },
+  {
+    "id": "S00511",
+    "en": "<U+001E>老Set order",
+    "fr": ""
+  },
+  {
+    "id": "S00512",
+    "en": "<U+001E>、Confirm",
+    "fr": ""
+  },
+  {
+    "id": "S00513",
+    "en": "<U+001E>老Close",
+    "fr": ""
+  },
+  {
+    "id": "S00514",
+    "en": "<U+001E>ⰁBattle tips",
+    "fr": ""
+  },
+  {
+    "id": "S00515",
+    "en": "<U+001E>老Next",
+    "fr": ""
+  },
+  {
+    "id": "S00516",
+    "en": "<U+001E>脁Close",
+    "fr": ""
+  },
+  {
+    "id": "S00517",
+    "en": "Equip",
+    "fr": ""
+  },
+  {
+    "id": "S00518",
+    "en": "Unequip",
+    "fr": ""
+  },
+  {
+    "id": "S00519",
+    "en": "Remove All",
+    "fr": ""
+  },
+  {
+    "id": "S00520",
+    "en": "Optimize",
+    "fr": ""
+  },
+  {
+    "id": "S00521",
+    "en": "AP (descending)",
+    "fr": ""
+  },
+  {
+    "id": "S00522",
+    "en": "AP (ascending)",
+    "fr": ""
+  },
+  {
+    "id": "S00523",
+    "en": "Equipped",
+    "fr": ""
+  },
+  {
+    "id": "S00524",
+    "en": "Default",
+    "fr": ""
+  },
+  {
+    "id": "S00525",
+    "en": "Rank (descending)",
+    "fr": ""
+  },
+  {
+    "id": "S00526",
+    "en": "Rank (ascending)",
+    "fr": ""
+  },
+  {
+    "id": "S00527",
+    "en": "Basic",
+    "fr": ""
+  },
+  {
+    "id": "S00528",
+    "en": "Booster",
+    "fr": ""
+  },
+  {
+    "id": "S00529",
+    "en": "Special",
+    "fr": ""
+  },
+  {
+    "id": "S00530",
+    "en": "Trade",
+    "fr": ""
+  },
+  {
+    "id": "S00531",
+    "en": "Equip Level (descending)",
+    "fr": ""
+  },
+  {
+    "id": "S00532",
+    "en": "Equip Level (ascending)",
+    "fr": ""
+  },
+  {
+    "id": "S00533",
+    "en": "Stats (descending)",
+    "fr": ""
+  },
+  {
+    "id": "S00534",
+    "en": "Stats (ascending)",
+    "fr": ""
+  },
+  {
+    "id": "S00535",
+    "en": "Category",
+    "fr": ""
+  },
+  {
+    "id": "S00536",
+    "en": "Disable all currently enabled abilities?",
+    "fr": ""
+  },
+  {
+    "id": "S00537",
+    "en": "Return abilities to their default arrangement?",
+    "fr": ""
+  },
+  {
+    "id": "S00538",
+    "en": "Remove all currently equipped accessories?",
+    "fr": ""
+  },
+  {
+    "id": "S00539",
+    "en": "Remove all equipment?",
+    "fr": ""
+  },
+  {
+    "id": "S00540",
+    "en": "Optimize equipment?",
+    "fr": ""
+  },
+  {
+    "id": "S00541",
+    "en": "Offensive Abilities",
+    "fr": ""
+  },
+  {
+    "id": "S00542",
+    "en": "<U+001E>⼁Bravery Attacks",
+    "fr": ""
+  },
+  {
+    "id": "S00543",
+    "en": "<U+001E>、HP Attacks",
+    "fr": ""
+  },
+  {
+    "id": "S00544",
+    "en": "Basic Abilities",
+    "fr": ""
+  },
+  {
+    "id": "S00545",
+    "en": "Actions",
+    "fr": ""
+  },
+  {
+    "id": "S00546",
+    "en": "Support",
+    "fr": ""
+  },
+  {
+    "id": "S00547",
+    "en": "Extra",
+    "fr": ""
+  },
+  {
+    "id": "S00548",
+    "en": "List",
+    "fr": ""
+  },
+  {
+    "id": "S00549",
+    "en": "<U+0011>UBranching from <U+0013><U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00550",
+    "en": "AP",
+    "fr": ""
+  },
+  {
+    "id": "S00551",
+    "en": "Disable",
+    "fr": ""
+  },
+  {
+    "id": "S00552",
+    "en": "Dark Knight",
+    "fr": ""
+  },
+  {
+    "id": "S00553",
+    "en": "Paladin",
+    "fr": ""
+  },
+  {
+    "id": "S00554",
+    "en": "Normal",
+    "fr": ""
+  },
+  {
+    "id": "S00555",
+    "en": "EX Mode",
+    "fr": ""
+  },
+  {
+    "id": "S00556",
+    "en": "Equip Level",
+    "fr": ""
+  },
+  {
+    "id": "S00557",
+    "en": "<U+0011>PSword<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00558",
+    "en": "<U+0011>PDagger<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00559",
+    "en": "<U+0011>PGreatsword<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00560",
+    "en": "<U+0011>PKatana<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00561",
+    "en": "<U+0011>PSpear<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00562",
+    "en": "<U+0011>PAxe<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00563",
+    "en": "<U+0011>PRod<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00564",
+    "en": "<U+0011>PStaff<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00565",
+    "en": "<U+0011>PThrown<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00566",
+    "en": "<U+0011>PGrappling<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00567",
+    "en": "<U+0011>PInstrument<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00568",
+    "en": "<U+0011>PParrying<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00569",
+    "en": "<U+0011>PShield<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00570",
+    "en": "<U+0011>PBangle<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00571",
+    "en": "<U+0011>PGauntlet<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00572",
+    "en": "<U+0011>PHat<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00573",
+    "en": "<U+0011>PHairpin<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00574",
+    "en": "<U+0011>PHelm<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00575",
+    "en": "<U+0011>PClothing<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00576",
+    "en": "<U+0011>PRobe<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00577",
+    "en": "<U+0011>PLight Armor<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00578",
+    "en": "<U+0011>PHeavy Armor<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00579",
+    "en": "<U+0011>PExclusive<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00580",
+    "en": "<U+0011>PSpecial<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00581",
+    "en": "<U+0011>PMachine<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00582",
+    "en": "<U+0011>PRibbon<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00583",
+    "en": "Can be equipped by:",
+    "fr": ""
+  },
+  {
+    "id": "S00584",
+    "en": "HP",
+    "fr": ""
+  },
+  {
+    "id": "S00585",
+    "en": "CP",
+    "fr": ""
+  },
+  {
+    "id": "S00586",
+    "en": "BRV",
+    "fr": ""
+  },
+  {
+    "id": "S00587",
+    "en": "ATK",
+    "fr": ""
+  },
+  {
+    "id": "S00588",
+    "en": "DEF",
+    "fr": ""
+  },
+  {
+    "id": "S00589",
+    "en": "LUK",
+    "fr": ""
+  },
+  {
+    "id": "S00590",
+    "en": "x",
+    "fr": ""
+  },
+  {
+    "id": "S00591",
+    "en": "Can't Equip",
+    "fr": ""
+  },
+  {
+    "id": "S00592",
+    "en": "Maximum <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nyou may equip: <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S00593",
+    "en": "You only have\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> x <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S00594",
+    "en": "C",
+    "fr": ""
+  },
+  {
+    "id": "S00595",
+    "en": "Set reserves",
+    "fr": ""
+  },
+  {
+    "id": "S00596",
+    "en": "Clear reserves",
+    "fr": ""
+  },
+  {
+    "id": "S00597",
+    "en": "Select an order for your Summonstones.",
+    "fr": ""
+  },
+  {
+    "id": "S00598",
+    "en": "Is this the order you want?",
+    "fr": ""
+  },
+  {
+    "id": "S00599",
+    "en": "Will you change this order?",
+    "fr": ""
+  }
+]

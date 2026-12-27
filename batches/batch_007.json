@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S00600",
+    "en": "The current Summonstone order will be\ndiscarded. Proceed without reserves?",
+    "fr": ""
+  },
+  {
+    "id": "S00601",
+    "en": "This ability affects your equipment.\nRemove all equipment?",
+    "fr": ""
+  },
+  {
+    "id": "S00602",
+    "en": "<U+0019> cannot be enabled\nat the same time as <U+0019>.\n<U+0019> was removed.",
+    "fr": ""
+  },
+  {
+    "id": "S00603",
+    "en": "This affects your CP and cannot be removed.\nPlease adjust your enabled abilities.",
+    "fr": ""
+  },
+  {
+    "id": "S00604",
+    "en": "A currently equipped accessory affects your CP &\ncannot be removed. Please adjust your abilities.",
+    "fr": ""
+  },
+  {
+    "id": "S00605",
+    "en": "You don't have any HP attacks enabled.\nPlease enable at least one HP attack in each set.",
+    "fr": ""
+  },
+  {
+    "id": "S00606",
+    "en": "You cannot enable any more abilities.",
+    "fr": ""
+  },
+  {
+    "id": "S00607",
+    "en": "This affects your CP and cannot be exchanged.\nPlease adjust your enabled abilities.",
+    "fr": ""
+  },
+  {
+    "id": "S00608",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁChange Character",
+    "fr": ""
+  },
+  {
+    "id": "S00609",
+    "en": "<U+0011>PGun<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00610",
+    "en": "<U+0011>PPole<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00611",
+    "en": "<U+0011>PLarge Shield<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00612",
+    "en": "<U+0011>PHeadband<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00613",
+    "en": "<U+0011>PChestplate<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "S00614",
+    "en": "Commando",
+    "fr": ""
+  },
+  {
+    "id": "S00615",
+    "en": "Ravager",
+    "fr": ""
+  },
+  {
+    "id": "S00616",
+    "en": "Medic",
+    "fr": ""
+  },
+  {
+    "id": "S00617",
+    "en": "Change Assist",
+    "fr": ""
+  },
+  {
+    "id": "S00618",
+    "en": "Remove Assist",
+    "fr": ""
+  },
+  {
+    "id": "S00619",
+    "en": "<U+001E>、Default Level",
+    "fr": ""
+  },
+  {
+    "id": "S00620",
+    "en": "<U+001E>老Confirm",
+    "fr": ""
+  },
+  {
+    "id": "S00621",
+    "en": "Change level settings.",
+    "fr": ""
+  },
+  {
+    "id": "S00622",
+    "en": "Change Lv",
+    "fr": ""
+  },
+  {
+    "id": "S00623",
+    "en": "Optimize equipment after level adjustment?",
+    "fr": ""
+  },
+  {
+    "id": "S00624",
+    "en": "<U+001E>、Edit Party",
+    "fr": ""
+  },
+  {
+    "id": "S00625",
+    "en": "Can only equip one ability\nbranching from <U+0019>.\n<U+0019> has been removed.",
+    "fr": ""
+  },
+  {
+    "id": "S00626",
+    "en": "Disabled",
+    "fr": ""
+  },
+  {
+    "id": "S00627",
+    "en": "<U+001E>脁Cancel wireless",
+    "fr": ""
+  },
+  {
+    "id": "S00628",
+    "en": "<U+001E>、Card Info",
+    "fr": ""
+  },
+  {
+    "id": "S00629",
+    "en": "<U+001E>␁<U+001E>━Artifacts",
+    "fr": ""
+  },
+  {
+    "id": "S00630",
+    "en": "<U+001E>⸁Customization",
+    "fr": ""
+  },
+  {
+    "id": "S00631",
+    "en": "<U+001E>脁Cancel battle",
+    "fr": ""
+  },
+  {
+    "id": "S00632",
+    "en": "<U+001E>⸁Sell",
+    "fr": ""
+  },
+  {
+    "id": "S00633",
+    "en": "<U+001E>␁<U+001E>━Lobby",
+    "fr": ""
+  },
+  {
+    "id": "S00634",
+    "en": "<U+001E>、Info",
+    "fr": ""
+  },
+  {
+    "id": "S00635",
+    "en": "<U+001E>⸁Display offline cards",
+    "fr": ""
+  },
+  {
+    "id": "S00636",
+    "en": "<U+001E>⸁Hide offline cards",
+    "fr": ""
+  },
+  {
+    "id": "S00637",
+    "en": "Cornelia",
+    "fr": ""
+  },
+  {
+    "id": "S00638",
+    "en": "Fynn",
+    "fr": ""
+  },
+  {
+    "id": "S00639",
+    "en": "Palamecia",
+    "fr": ""
+  },
+  {
+    "id": "S00640",
+    "en": "Sasune",
+    "fr": ""
+  },
+  {
+    "id": "S00641",
+    "en": "Baron",
+    "fr": ""
+  },
+  {
+    "id": "S00642",
+    "en": "Tycoon",
+    "fr": ""
+  },
+  {
+    "id": "S00643",
+    "en": "Bal",
+    "fr": ""
+  },
+  {
+    "id": "S00644",
+    "en": "Figaro",
+    "fr": ""
+  },
+  {
+    "id": "S00645",
+    "en": "Midgar",
+    "fr": ""
+  },
+  {
+    "id": "S00646",
+    "en": "Balamb",
+    "fr": ""
+  },
+  {
+    "id": "S00647",
+    "en": "Galbadia",
+    "fr": ""
+  },
+  {
+    "id": "S00648",
+    "en": "Esthar",
+    "fr": ""
+  },
+  {
+    "id": "S00649",
+    "en": "Alexandria",
+    "fr": ""
+  },
+  {
+    "id": "S00650",
+    "en": "Lindblum",
+    "fr": ""
+  },
+  {
+    "id": "S00651",
+    "en": "Besaid",
+    "fr": ""
+  },
+  {
+    "id": "S00652",
+    "en": "Zanarkand",
+    "fr": ""
+  },
+  {
+    "id": "S00653",
+    "en": "Offline",
+    "fr": ""
+  },
+  {
+    "id": "S00654",
+    "en": "For customized characters",
+    "fr": ""
+  },
+  {
+    "id": "S00655",
+    "en": "For preset characters",
+    "fr": ""
+  },
+  {
+    "id": "S00656",
+    "en": "Lobbies for characters you've worked hard to make your own.",
+    "fr": ""
+  },
+  {
+    "id": "S00657",
+    "en": "Lobbies for preset characters.",
+    "fr": ""
+  },
+  {
+    "id": "S00658",
+    "en": "You'll receive the Friend Cards of players in the same room",
+    "fr": ""
+  },
+  {
+    "id": "S00659",
+    "en": "Connecting to lobby...",
+    "fr": ""
+  },
+  {
+    "id": "S00660",
+    "en": "Challenging <U+0013>\nto an online match!",
+    "fr": ""
+  },
+  {
+    "id": "S00661",
+    "en": "<U+0010>ā<U+FF81><U+0013><U+001B> wants to battle!\nWill you accept the challenge?",
+    "fr": ""
+  },
+  {
+    "id": "S00662",
+    "en": "The challenge was canceled.",
+    "fr": ""
+  },
+  {
+    "id": "S00663",
+    "en": "Preparing for online battle...",
+    "fr": ""
+  },
+  {
+    "id": "S00664",
+    "en": "Closing connection...",
+    "fr": ""
+  },
+  {
+    "id": "S00665",
+    "en": "Wireless battle was canceled.",
+    "fr": ""
+  },
+  {
+    "id": "S00666",
+    "en": "Date Gained:",
+    "fr": ""
+  },
+  {
+    "id": "S00667",
+    "en": "Last Changed:",
+    "fr": ""
+  },
+  {
+    "id": "S00668",
+    "en": "Online Record:",
+    "fr": ""
+  },
+  {
+    "id": "S00669",
+    "en": "Battle Request [1-on-1]",
+    "fr": ""
+  },
+  {
+    "id": "S00670",
+    "en": "Ghost Battle [1-on-1]",
+    "fr": ""
+  },
+  {
+    "id": "S00671",
+    "en": "Lock Card Data",
+    "fr": ""
+  },
+  {
+    "id": "S00672",
+    "en": "Unlock Card Data",
+    "fr": ""
+  },
+  {
+    "id": "S00673",
+    "en": "Delete",
+    "fr": ""
+  },
+  {
+    "id": "S00674",
+    "en": "Received Friend Card",
+    "fr": ""
+  },
+  {
+    "id": "S00675",
+    "en": "You've been challenged to an online match!",
+    "fr": ""
+  },
+  {
+    "id": "S00676",
+    "en": "The match was canceled.",
+    "fr": ""
+  },
+  {
+    "id": "S00677",
+    "en": "Received <U+0010>膁<U+FF01><U+0013><U+001B> gil!",
+    "fr": ""
+  },
+  {
+    "id": "S00678",
+    "en": "Received <U+0010>脁<U+FF81><U+0013><U+001B> PP!",
+    "fr": ""
+  },
+  {
+    "id": "S00679",
+    "en": "Received ghost battle results and <U+0010>膁<U+FF01>friend reward<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S00680",
+    "en": "Your ghost record: <U+0010>膁<U+FF01><U+0013><U+001B> Wins  <U+0010>Ɓ<U+FF01><U+0013><U+001B> Losses!",
+    "fr": ""
+  },
+  {
+    "id": "S00681",
+    "en": "Disconnect wireless and return to the Start Menu?",
+    "fr": ""
+  },
+  {
+    "id": "S00682",
+    "en": "Delete this Friend Card?",
+    "fr": ""
+  },
+  {
+    "id": "S00683",
+    "en": "You can't save any more Friend Cards!",
+    "fr": ""
+  },
+  {
+    "id": "S00684",
+    "en": "Welcome to the <U+0010>膁<U+FF01><U+0013><U+001B> lobby.",
+    "fr": ""
+  },
+  {
+    "id": "S00685",
+    "en": "By putting your system into Sleep Mode, you can\nexchange your quests and Friend Card with people\nyou pass. You can receive up to 16 players' data.\nYou may send your data to as many people as you like.",
+    "fr": ""
+  },
+  {
+    "id": "S00686",
+    "en": "While in sleep mode, the screen will go blank.\nThe system sometimes briefly exits sleep mode,\nsuch as during card exchange. When you wish\nto start playing again, turn off sleep mode.",
+    "fr": ""
+  },
+  {
+    "id": "S00687",
+    "en": "Begin player exchange?",
+    "fr": ""
+  },
+  {
+    "id": "S00688",
+    "en": "Searching for players to exchange with...\nWhen your system is in sleep mode,\nresume gameplay with the power/hold switch.",
+    "fr": ""
+  },
+  {
+    "id": "S00689",
+    "en": "Searching for players to exchange with...\nCancel wireless with <U+001E>脁\nReceiving data from <U+0010>Ɓ<U+FF01><U+0013> players<U+001B>...",
+    "fr": ""
+  },
+  {
+    "id": "S00690",
+    "en": "Player found!\nExchanging data...",
+    "fr": ""
+  },
+  {
+    "id": "S00691",
+    "en": "No data has been received.\nContinue data transfer?",
+    "fr": ""
+  },
+  {
+    "id": "S00692",
+    "en": "Data received: <U+0010>Ɓ<U+FF01><U+0013><U+001B>\nContinue data transfer?",
+    "fr": ""
+  },
+  {
+    "id": "S00693",
+    "en": "<U+0010>膁<U+FF01>SSS<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S00694",
+    "en": "SS",
+    "fr": ""
+  },
+  {
+    "id": "S00695",
+    "en": "S",
+    "fr": ""
+  },
+  {
+    "id": "S00696",
+    "en": "A",
+    "fr": ""
+  },
+  {
+    "id": "S00697",
+    "en": "B",
+    "fr": ""
+  },
+  {
+    "id": "S00698",
+    "en": "D",
+    "fr": ""
+  },
+  {
+    "id": "S00699",
+    "en": "E",
+    "fr": ""
+  }
+]

@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "K00250",
+    "en": "Return to top menu?\n<U+0010>ā<U+FF81>Current progress will be lost.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "K00251",
+    "en": "FFI - Battle",
+    "fr": ""
+  },
+  {
+    "id": "K00252",
+    "en": "FFI - Dungeon",
+    "fr": ""
+  },
+  {
+    "id": "K00253",
+    "en": "FFI - Town",
+    "fr": ""
+  },
+  {
+    "id": "K00254",
+    "en": "FFII - Battle Theme 1",
+    "fr": ""
+  },
+  {
+    "id": "K00255",
+    "en": "FFII - Battle Theme 2",
+    "fr": ""
+  },
+  {
+    "id": "K00256",
+    "en": "FFII - The Rebel Army",
+    "fr": ""
+  },
+  {
+    "id": "K00257",
+    "en": "FFIII - Battle 2",
+    "fr": ""
+  },
+  {
+    "id": "K00258",
+    "en": "FFIII - This Is the Last Battle",
+    "fr": ""
+  },
+  {
+    "id": "K00259",
+    "en": "FFIII - The Crystal Tower",
+    "fr": ""
+  },
+  {
+    "id": "K00260",
+    "en": "FFIV - Battle with the Four Fiends",
+    "fr": ""
+  },
+  {
+    "id": "K00261",
+    "en": "FFIV - Battle 2",
+    "fr": ""
+  },
+  {
+    "id": "K00262",
+    "en": "FFIV - The Red Wings",
+    "fr": ""
+  },
+  {
+    "id": "K00263",
+    "en": "FFV - Battle at the Big Bridge",
+    "fr": ""
+  },
+  {
+    "id": "K00264",
+    "en": "FFV - Battle 1",
+    "fr": ""
+  },
+  {
+    "id": "K00265",
+    "en": "FFV - The Decisive Battle",
+    "fr": ""
+  },
+  {
+    "id": "K00266",
+    "en": "FFVI - The Decisive Battle",
+    "fr": ""
+  },
+  {
+    "id": "K00267",
+    "en": "FFVI - Battle to the Death",
+    "fr": ""
+  },
+  {
+    "id": "K00268",
+    "en": "FFVI - Dancing Mad",
+    "fr": ""
+  },
+  {
+    "id": "K00269",
+    "en": "FFVII - One-Winged Angel",
+    "fr": ""
+  },
+  {
+    "id": "K00270",
+    "en": "FFVII - Fight On!",
+    "fr": ""
+  },
+  {
+    "id": "K00271",
+    "en": "FFVII - Opening - Bombing Mission",
+    "fr": ""
+  },
+  {
+    "id": "K00272",
+    "en": "FFVIII - Don't Be Afraid",
+    "fr": ""
+  },
+  {
+    "id": "K00273",
+    "en": "FFVIII - The Extreme",
+    "fr": ""
+  },
+  {
+    "id": "K00274",
+    "en": "FFVIII - The Man with the Machine Gun",
+    "fr": ""
+  },
+  {
+    "id": "K00275",
+    "en": "FFIX - Battle 1",
+    "fr": ""
+  },
+  {
+    "id": "K00276",
+    "en": "FFIX - Battle 2",
+    "fr": ""
+  },
+  {
+    "id": "K00277",
+    "en": "FFIX - The Darkness of Eternity",
+    "fr": ""
+  },
+  {
+    "id": "K00278",
+    "en": "FFX - Otherworld",
+    "fr": ""
+  },
+  {
+    "id": "K00279",
+    "en": "FFX - Battle Theme",
+    "fr": ""
+  },
+  {
+    "id": "K00280",
+    "en": "FFX - Fight with Seymour",
+    "fr": ""
+  },
+  {
+    "id": "K00281",
+    "en": "FFXI - Battle in Dungeon #2",
+    "fr": ""
+  },
+  {
+    "id": "K00282",
+    "en": "FFXI - Awakening",
+    "fr": ""
+  },
+  {
+    "id": "K00283",
+    "en": "FFXII - Boss Battle",
+    "fr": ""
+  },
+  {
+    "id": "K00284",
+    "en": "FFXII - Fight to the Death",
+    "fr": ""
+  },
+  {
+    "id": "K00285",
+    "en": "DFF - Opening",
+    "fr": ""
+  },
+  {
+    "id": "K00286",
+    "en": "Chaos: Last Battle 1",
+    "fr": ""
+  },
+  {
+    "id": "K00287",
+    "en": "Chaos: Last Battle 2",
+    "fr": ""
+  },
+  {
+    "id": "K00288",
+    "en": "Chaos: Last Battle 3",
+    "fr": ""
+  },
+  {
+    "id": "K00289",
+    "en": "FFI - Main Theme",
+    "fr": ""
+  },
+  {
+    "id": "K00290",
+    "en": "FFII - Main Theme",
+    "fr": ""
+  },
+  {
+    "id": "K00291",
+    "en": "FFIII - Eternal Wind",
+    "fr": ""
+  },
+  {
+    "id": "K00292",
+    "en": "FFIV - Main Theme",
+    "fr": ""
+  },
+  {
+    "id": "K00293",
+    "en": "FFV - Four Hearts",
+    "fr": ""
+  },
+  {
+    "id": "K00294",
+    "en": "FFVI - Terra's Theme",
+    "fr": ""
+  },
+  {
+    "id": "K00295",
+    "en": "FFVII - Main Theme",
+    "fr": ""
+  },
+  {
+    "id": "K00296",
+    "en": "FFVIII - Blue Fields",
+    "fr": ""
+  },
+  {
+    "id": "K00297",
+    "en": "FFIX - Over the Hill",
+    "fr": ""
+  },
+  {
+    "id": "K00298",
+    "en": "FFX - Movement In Green",
+    "fr": ""
+  },
+  {
+    "id": "K00299",
+    "en": "FFXI - Federation of Windurst",
+    "fr": ""
+  },
+  {
+    "id": "K00300",
+    "en": "FFXII - Theme of the Empire",
+    "fr": ""
+  },
+  {
+    "id": "K00301",
+    "en": "Keeping the Peace",
+    "fr": ""
+  },
+  {
+    "id": "K00302",
+    "en": "Answer",
+    "fr": ""
+  },
+  {
+    "id": "K00303",
+    "en": "Prelude",
+    "fr": ""
+  },
+  {
+    "id": "K00304",
+    "en": "At Presentiment's Edge",
+    "fr": ""
+  },
+  {
+    "id": "K00305",
+    "en": "The Troops' Advance",
+    "fr": ""
+  },
+  {
+    "id": "K00306",
+    "en": "Prelude - Menu",
+    "fr": ""
+  },
+  {
+    "id": "K00307",
+    "en": "DFF - Menu",
+    "fr": ""
+  },
+  {
+    "id": "K00308",
+    "en": "Battle Preparations",
+    "fr": ""
+  },
+  {
+    "id": "K00309",
+    "en": "The Quickening",
+    "fr": ""
+  },
+  {
+    "id": "K00310",
+    "en": "Victory Fanfare: Cosmos",
+    "fr": ""
+  },
+  {
+    "id": "K00311",
+    "en": "Victory Fanfare: Chaos",
+    "fr": ""
+  },
+  {
+    "id": "K00312",
+    "en": "Defeat",
+    "fr": ""
+  },
+  {
+    "id": "K00313",
+    "en": "A Brief Respite",
+    "fr": ""
+  },
+  {
+    "id": "K00314",
+    "en": "FFVI - Omen",
+    "fr": ""
+  },
+  {
+    "id": "K00315",
+    "en": "FFVI - Victory Fanfare",
+    "fr": ""
+  },
+  {
+    "id": "K00316",
+    "en": "Warriors of Light",
+    "fr": ""
+  },
+  {
+    "id": "K00317",
+    "en": "No BGM",
+    "fr": ""
+  },
+  {
+    "id": "K00318",
+    "en": "FFI - Chaos Shrine",
+    "fr": ""
+  },
+  {
+    "id": "K00319",
+    "en": "FFII - Castle Pandemonium",
+    "fr": ""
+  },
+  {
+    "id": "K00320",
+    "en": "FFV - The Final Battle",
+    "fr": ""
+  },
+  {
+    "id": "K00321",
+    "en": "FFVI - Battle",
+    "fr": ""
+  },
+  {
+    "id": "K00322",
+    "en": "FFVII - J-E-N-O-V-A",
+    "fr": ""
+  },
+  {
+    "id": "K00323",
+    "en": "FFVIII - Force Your Way",
+    "fr": ""
+  },
+  {
+    "id": "K00324",
+    "en": "FFXIII - Blinded by Light",
+    "fr": ""
+  },
+  {
+    "id": "K00325",
+    "en": "FFI - Mt. Gulg",
+    "fr": ""
+  },
+  {
+    "id": "K00326",
+    "en": "FFIII - Let Me Know the Truth",
+    "fr": ""
+  },
+  {
+    "id": "K00327",
+    "en": "FFIV - Theme of Love",
+    "fr": ""
+  },
+  {
+    "id": "K00328",
+    "en": "FFV - Home, Sweet Home",
+    "fr": ""
+  },
+  {
+    "id": "K00329",
+    "en": "FFVI - Searching for Friends",
+    "fr": ""
+  },
+  {
+    "id": "K00330",
+    "en": "FFVII - Let the Battles Begin!",
+    "fr": ""
+  },
+  {
+    "id": "K00331",
+    "en": "FFVIII - Premonition",
+    "fr": ""
+  },
+  {
+    "id": "K00332",
+    "en": "FFIX - Not Alone",
+    "fr": ""
+  },
+  {
+    "id": "K00333",
+    "en": "FFX - A Fleeting Dream",
+    "fr": ""
+  },
+  {
+    "id": "K00334",
+    "en": "FFXI - Iron Colossus",
+    "fr": ""
+  },
+  {
+    "id": "K00335",
+    "en": "FFXII - The Battle for Freedom",
+    "fr": ""
+  },
+  {
+    "id": "K00336",
+    "en": "FFXIII - Nascent Requiem",
+    "fr": ""
+  },
+  {
+    "id": "K00337",
+    "en": "FFII - The Imperial Army",
+    "fr": ""
+  },
+  {
+    "id": "K00338",
+    "en": "FFV - Mambo de Chocobo",
+    "fr": ""
+  },
+  {
+    "id": "K00339",
+    "en": "FFIII - Battle 1",
+    "fr": ""
+  },
+  {
+    "id": "K00340",
+    "en": "FFIV - Battle 1",
+    "fr": ""
+  },
+  {
+    "id": "K00341",
+    "en": "FFIX - The Final Battle",
+    "fr": ""
+  },
+  {
+    "id": "K00342",
+    "en": "FFX - Summoned Beast Battle",
+    "fr": ""
+  },
+  {
+    "id": "K00343",
+    "en": "FFXI - A Realm of Emptiness",
+    "fr": ""
+  },
+  {
+    "id": "K00344",
+    "en": "FFXII - Esper Battle",
+    "fr": ""
+  },
+  {
+    "id": "K00345",
+    "en": "FFXIII - Saber's Edge",
+    "fr": ""
+  },
+  {
+    "id": "K00346",
+    "en": "Cantata Mortis & God in Fire",
+    "fr": ""
+  },
+  {
+    "id": "K00347",
+    "en": "FFIV - Suspicion",
+    "fr": ""
+  },
+  {
+    "id": "K00348",
+    "en": "FFVII - Tifa's Theme",
+    "fr": ""
+  },
+  {
+    "id": "K00349",
+    "en": "FFVIII - Julia",
+    "fr": ""
+  },
+  {
+    "id": "K00350",
+    "en": "FFX - Yuna's Theme",
+    "fr": ""
+  },
+  {
+    "id": "K00351",
+    "en": "FFXI - Ronfaure",
+    "fr": ""
+  },
+  {
+    "id": "K00352",
+    "en": "FFXII - East Dalmasca Desert",
+    "fr": ""
+  },
+  {
+    "id": "K00353",
+    "en": "FFXIII - The Archylte Steppe",
+    "fr": ""
+  },
+  {
+    "id": "K00354",
+    "en": "An Undocumented Battle",
+    "fr": ""
+  },
+  {
+    "id": "K00355",
+    "en": "FFI - Matoya's Cave",
+    "fr": ""
+  },
+  {
+    "id": "K00356",
+    "en": "FFII - Dungeon",
+    "fr": ""
+  },
+  {
+    "id": "K00357",
+    "en": "FFIII - Crystal Cave",
+    "fr": ""
+  },
+  {
+    "id": "K00358",
+    "en": "FFIV - Into the Darkness",
+    "fr": ""
+  },
+  {
+    "id": "K00359",
+    "en": "FFV - Dungeon",
+    "fr": ""
+  },
+  {
+    "id": "K00360",
+    "en": "FFVI - Phantom Forest",
+    "fr": ""
+  },
+  {
+    "id": "K00361",
+    "en": "FFVII - Forested Temple",
+    "fr": ""
+  },
+  {
+    "id": "K00362",
+    "en": "FFVIII - Find Your Way",
+    "fr": ""
+  },
+  {
+    "id": "K00363",
+    "en": "FFIX - A Place to Call Home",
+    "fr": ""
+  },
+  {
+    "id": "K00364",
+    "en": "FFX - Via Purifico",
+    "fr": ""
+  },
+  {
+    "id": "K00365",
+    "en": "FFXII - The Golmore Jungle",
+    "fr": ""
+  },
+  {
+    "id": "K00366",
+    "en": "FFXIII - The Hanging Edge",
+    "fr": ""
+  },
+  {
+    "id": "K00367",
+    "en": "Gate to the Rift",
+    "fr": ""
+  },
+  {
+    "id": "K00368",
+    "en": "Endless Horde",
+    "fr": ""
+  },
+  {
+    "id": "K00369",
+    "en": "Tension",
+    "fr": ""
+  },
+  {
+    "id": "K00370",
+    "en": "Final Resolve",
+    "fr": ""
+  },
+  {
+    "id": "K00371",
+    "en": "Counterattack",
+    "fr": ""
+  },
+  {
+    "id": "K00372",
+    "en": "The Threat",
+    "fr": ""
+  },
+  {
+    "id": "K00373",
+    "en": "Peace of Mind",
+    "fr": ""
+  },
+  {
+    "id": "K00374",
+    "en": "Event - 07",
+    "fr": ""
+  },
+  {
+    "id": "K00375",
+    "en": "Gentle Breath",
+    "fr": ""
+  },
+  {
+    "id": "K00376",
+    "en": "Reform",
+    "fr": ""
+  },
+  {
+    "id": "K00377",
+    "en": "Heroes",
+    "fr": ""
+  },
+  {
+    "id": "K00378",
+    "en": "FFXI - Heavens Tower",
+    "fr": ""
+  },
+  {
+    "id": "K00379",
+    "en": "Moggo",
+    "fr": ""
+  },
+  {
+    "id": "K00380",
+    "en": "So dry and withered, kupo...",
+    "fr": ""
+  },
+  {
+    "id": "K00381",
+    "en": "This is your friend card.\nPersonalize it with your \nmessage!",
+    "fr": ""
+  },
+  {
+    "id": "K00382",
+    "en": "Outing Mog",
+    "fr": ""
+  },
+  {
+    "id": "K00383",
+    "en": "Things forgotten become  \nmore valuable over time, \nkupo.",
+    "fr": ""
+  },
+  {
+    "id": "K00384",
+    "en": "Shopping Mog",
+    "fr": ""
+  },
+  {
+    "id": "K00385",
+    "en": "This is the weapons shop,\nkupo! Never mind, my     \nmistake, kupo.",
+    "fr": ""
+  },
+  {
+    "id": "K00386",
+    "en": "Wise Old Mog",
+    "fr": ""
+  },
+  {
+    "id": "K00387",
+    "en": "True wisdom is to know   \nthat you know not at all,\nkupo.",
+    "fr": ""
+  },
+  {
+    "id": "K00388",
+    "en": "Farplane Mog",
+    "fr": ""
+  },
+  {
+    "id": "K00389",
+    "en": "I pursued both my love   \nand my ambition―and lost \nboth.",
+    "fr": ""
+  },
+  {
+    "id": "K00390",
+    "en": "Famed Moogle",
+    "fr": ""
+  },
+  {
+    "id": "K00391",
+    "en": "You know not my name?    \nEveryone knows only the  \noctopus...",
+    "fr": ""
+  },
+  {
+    "id": "K00392",
+    "en": "Karmic Mog",
+    "fr": ""
+  },
+  {
+    "id": "K00393",
+    "en": "All begin and end with   \nhim.",
+    "fr": ""
+  },
+  {
+    "id": "K00394",
+    "en": "No. 1 Moogle",
+    "fr": ""
+  },
+  {
+    "id": "K00395",
+    "en": "One remembers friends and\nhesitates in battle...   \nor do we?",
+    "fr": ""
+  },
+  {
+    "id": "K00396",
+    "en": "Evening Mog",
+    "fr": ""
+  },
+  {
+    "id": "K00397",
+    "en": "With a piercing gaze...  \nand passion for his      \nfriends...",
+    "fr": ""
+  },
+  {
+    "id": "K00398",
+    "en": "TEST_00",
+    "fr": ""
+  },
+  {
+    "id": "K00399",
+    "en": "Ground Evasion",
+    "fr": ""
+  },
+  {
+    "id": "K00400",
+    "en": "Midair Evasion",
+    "fr": ""
+  },
+  {
+    "id": "K00401",
+    "en": "Ground Block",
+    "fr": ""
+  },
+  {
+    "id": "K00402",
+    "en": "Midair Block",
+    "fr": ""
+  },
+  {
+    "id": "K00403",
+    "en": "Aerial Recovery",
+    "fr": ""
+  },
+  {
+    "id": "K00404",
+    "en": "Recovery Attack",
+    "fr": ""
+  },
+  {
+    "id": "K00405",
+    "en": "Air Dash",
+    "fr": ""
+  },
+  {
+    "id": "K00406",
+    "en": "Reverse Air Dash",
+    "fr": ""
+  },
+  {
+    "id": "K00407",
+    "en": "Omni Air Dash",
+    "fr": ""
+  },
+  {
+    "id": "K00408",
+    "en": "Glide",
+    "fr": ""
+  },
+  {
+    "id": "K00409",
+    "en": "Free Air Dash",
+    "fr": ""
+  },
+  {
+    "id": "K00410",
+    "en": "Reverse Free Air Dash",
+    "fr": ""
+  },
+  {
+    "id": "K00411",
+    "en": "Multi Air Slide",
+    "fr": ""
+  },
+  {
+    "id": "K00412",
+    "en": "Multi Air Slide +",
+    "fr": ""
+  },
+  {
+    "id": "K00413",
+    "en": "Speed Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00414",
+    "en": "Speed Boost +",
+    "fr": ""
+  },
+  {
+    "id": "K00415",
+    "en": "Speed Boost + +",
+    "fr": ""
+  },
+  {
+    "id": "K00416",
+    "en": "Jump Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00417",
+    "en": "Jump Boost +",
+    "fr": ""
+  },
+  {
+    "id": "K00418",
+    "en": "Jump Boost + +",
+    "fr": ""
+  },
+  {
+    "id": "K00419",
+    "en": "Glide Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00420",
+    "en": "EX Glide Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00421",
+    "en": "Jump Times Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00422",
+    "en": "Jump Times Boost +",
+    "fr": ""
+  },
+  {
+    "id": "K00423",
+    "en": "Jump Times Boost + +",
+    "fr": ""
+  },
+  {
+    "id": "K00424",
+    "en": "Controlled Recovery",
+    "fr": ""
+  },
+  {
+    "id": "K00425",
+    "en": "Rolling Dash",
+    "fr": ""
+  },
+  {
+    "id": "K00426",
+    "en": "Midair Evasion Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00427",
+    "en": "Ground Dash",
+    "fr": ""
+  },
+  {
+    "id": "K00428",
+    "en": "Reverse Ground Dash",
+    "fr": ""
+  },
+  {
+    "id": "K00429",
+    "en": "Omni Ground Dash",
+    "fr": ""
+  },
+  {
+    "id": "K00430",
+    "en": "Ground Evasion Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00431",
+    "en": "Air Dash Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00432",
+    "en": "Free Air Dash Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00433",
+    "en": "Descent Speed Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00434",
+    "en": "Zero Gravity",
+    "fr": ""
+  },
+  {
+    "id": "K00435",
+    "en": "Omni Air Dash +",
+    "fr": ""
+  },
+  {
+    "id": "K00436",
+    "en": "Omni Ground Dash +",
+    "fr": ""
+  },
+  {
+    "id": "K00437",
+    "en": "Wall Jump",
+    "fr": ""
+  },
+  {
+    "id": "K00438",
+    "en": "Assist Gauge Up Dash",
+    "fr": ""
+  },
+  {
+    "id": "K00439",
+    "en": "Lock On Plus",
+    "fr": ""
+  },
+  {
+    "id": "K00440",
+    "en": "Always Target Indicator",
+    "fr": ""
+  },
+  {
+    "id": "K00441",
+    "en": "Quickmove Indicator",
+    "fr": ""
+  },
+  {
+    "id": "K00442",
+    "en": "Lock On",
+    "fr": ""
+  },
+  {
+    "id": "K00443",
+    "en": "EX Core Lock On",
+    "fr": ""
+  },
+  {
+    "id": "K00444",
+    "en": "Assist Lock On",
+    "fr": ""
+  },
+  {
+    "id": "K00445",
+    "en": "Auto Chase",
+    "fr": ""
+  },
+  {
+    "id": "K00446",
+    "en": "Auto Evade",
+    "fr": ""
+  },
+  {
+    "id": "K00447",
+    "en": "Auto Block",
+    "fr": ""
+  },
+  {
+    "id": "K00448",
+    "en": "Auto Recovery",
+    "fr": ""
+  },
+  {
+    "id": "K00449",
+    "en": "Auto EX Burst",
+    "fr": ""
+  },
+  {
+    "id": "K00450",
+    "en": "Auto EX Command",
+    "fr": ""
+  },
+  {
+    "id": "K00451",
+    "en": "Auto EX Command Ω",
+    "fr": ""
+  },
+  {
+    "id": "K00452",
+    "en": "Auto EX Defense",
+    "fr": ""
+  },
+  {
+    "id": "K00453",
+    "en": "Auto EX Defense Ω",
+    "fr": ""
+  },
+  {
+    "id": "K00454",
+    "en": "Auto Assist Lock On",
+    "fr": ""
+  },
+  {
+    "id": "K00455",
+    "en": "RPG Mode Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00456",
+    "en": "RPG Mode Boost +",
+    "fr": ""
+  },
+  {
+    "id": "K00457",
+    "en": "RPG Mode Boost + +",
+    "fr": ""
+  },
+  {
+    "id": "K00458",
+    "en": "Auto Assist",
+    "fr": ""
+  },
+  {
+    "id": "K00459",
+    "en": "Evasion Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00460",
+    "en": "Precision Block",
+    "fr": ""
+  },
+  {
+    "id": "K00461",
+    "en": "Precision Jump",
+    "fr": ""
+  },
+  {
+    "id": "K00462",
+    "en": "Alert II",
+    "fr": ""
+  },
+  {
+    "id": "K00463",
+    "en": "Alert III",
+    "fr": ""
+  },
+  {
+    "id": "K00464",
+    "en": "Concentration",
+    "fr": ""
+  },
+  {
+    "id": "K00465",
+    "en": "Concentration +",
+    "fr": ""
+  },
+  {
+    "id": "K00466",
+    "en": "Concentration + +",
+    "fr": ""
+  },
+  {
+    "id": "K00467",
+    "en": "Snooze and Lose",
+    "fr": ""
+  },
+  {
+    "id": "K00468",
+    "en": "Achy",
+    "fr": ""
+  },
+  {
+    "id": "K00469",
+    "en": "Achy +",
+    "fr": ""
+  },
+  {
+    "id": "K00470",
+    "en": "Magic Shield",
+    "fr": ""
+  },
+  {
+    "id": "K00471",
+    "en": "Physical Shield",
+    "fr": ""
+  },
+  {
+    "id": "K00472",
+    "en": "Bravery Regen",
+    "fr": ""
+  },
+  {
+    "id": "K00473",
+    "en": "Sneak Attack",
+    "fr": ""
+  },
+  {
+    "id": "K00474",
+    "en": "First Strike",
+    "fr": ""
+  },
+  {
+    "id": "K00475",
+    "en": "EX Critical Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00476",
+    "en": "Cat Nip",
+    "fr": ""
+  },
+  {
+    "id": "K00477",
+    "en": "Riposte",
+    "fr": ""
+  },
+  {
+    "id": "K00478",
+    "en": "Back to the Wall",
+    "fr": ""
+  },
+  {
+    "id": "K00479",
+    "en": "Gambler's Spirit",
+    "fr": ""
+  },
+  {
+    "id": "K00480",
+    "en": "Anti-EX",
+    "fr": ""
+  },
+  {
+    "id": "K00481",
+    "en": "Disable Counterattack",
+    "fr": ""
+  },
+  {
+    "id": "K00482",
+    "en": "Disable Sneak Attack",
+    "fr": ""
+  },
+  {
+    "id": "K00483",
+    "en": "Disable First Strike",
+    "fr": ""
+  },
+  {
+    "id": "K00484",
+    "en": "Disable EX Critical Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00485",
+    "en": "Disable Cat Nip",
+    "fr": ""
+  },
+  {
+    "id": "K00486",
+    "en": "Disable Riposte",
+    "fr": ""
+  },
+  {
+    "id": "K00487",
+    "en": "Disable Back to the Wall",
+    "fr": ""
+  },
+  {
+    "id": "K00488",
+    "en": "Disable Gambler's Spirit",
+    "fr": ""
+  },
+  {
+    "id": "K00489",
+    "en": "Disable Anti-EX",
+    "fr": ""
+  },
+  {
+    "id": "K00490",
+    "en": "EXP to HP",
+    "fr": ""
+  },
+  {
+    "id": "K00491",
+    "en": "EXP to Bravery",
+    "fr": ""
+  },
+  {
+    "id": "K00492",
+    "en": "EXP to EX Force",
+    "fr": ""
+  },
+  {
+    "id": "K00493",
+    "en": "Spite",
+    "fr": ""
+  },
+  {
+    "id": "K00494",
+    "en": "Anxiety",
+    "fr": ""
+  },
+  {
+    "id": "K00495",
+    "en": "Fragile Pride",
+    "fr": ""
+  },
+  {
+    "id": "K00496",
+    "en": "Assist Critical Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00497",
+    "en": "Disable Spite",
+    "fr": ""
+  },
+  {
+    "id": "K00498",
+    "en": "Disable Anxiety",
+    "fr": ""
+  },
+  {
+    "id": "K00499",
+    "en": "Disable Fragile Pride",
+    "fr": ""
+  }
+]

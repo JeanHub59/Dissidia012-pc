@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S05300",
+    "en": "[Close] Quick slices.\nLow power, fast launch.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05301",
+    "en": "[Mid] Charge at opponent.\nIf it hits, can quickly combo\nwith another attack.",
+    "fr": ""
+  },
+  {
+    "id": "S05302",
+    "en": "Zidane 10",
+    "fr": ""
+  },
+  {
+    "id": "S05303",
+    "en": "Zidane 11",
+    "fr": ""
+  },
+  {
+    "id": "S05304",
+    "en": "Zidane 12",
+    "fr": ""
+  },
+  {
+    "id": "S05305",
+    "en": "Zidane 13",
+    "fr": ""
+  },
+  {
+    "id": "S05306",
+    "en": "Zidane 14",
+    "fr": ""
+  },
+  {
+    "id": "S05307",
+    "en": "Zidane 15",
+    "fr": ""
+  },
+  {
+    "id": "S05308",
+    "en": "Zidane 16",
+    "fr": ""
+  },
+  {
+    "id": "S05309",
+    "en": "Zidane 17",
+    "fr": ""
+  },
+  {
+    "id": "S05310",
+    "en": "Zidane 18",
+    "fr": ""
+  },
+  {
+    "id": "S05311",
+    "en": "Zidane 19",
+    "fr": ""
+  },
+  {
+    "id": "S05312",
+    "en": "Zidane 20",
+    "fr": ""
+  },
+  {
+    "id": "S05313",
+    "en": "[Combo] Fire laser from blade.",
+    "fr": ""
+  },
+  {
+    "id": "S05314",
+    "en": "[Close] Fire energy wave.\nShort range, quick execution.",
+    "fr": ""
+  },
+  {
+    "id": "S05315",
+    "en": "[Long] Fire low-flying flame\nprojectile that homes in on\nfoe at high speed.",
+    "fr": ""
+  },
+  {
+    "id": "S05316",
+    "en": "[Close] Create cyclone.\nShort range, but offers cover.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05317",
+    "en": "[Long] Keep foe off balance with\nwater columns and lightning.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05318",
+    "en": "[Mid] Charge filled with energy.\nVertically limited, long duration.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05319",
+    "en": "Zidane 60",
+    "fr": ""
+  },
+  {
+    "id": "S05320",
+    "en": "Zidane 61",
+    "fr": ""
+  },
+  {
+    "id": "S05321",
+    "en": "Zidane 62",
+    "fr": ""
+  },
+  {
+    "id": "S05322",
+    "en": "Zidane 63",
+    "fr": ""
+  },
+  {
+    "id": "S05323",
+    "en": "Zidane 64",
+    "fr": ""
+  },
+  {
+    "id": "S05324",
+    "en": "Zidane 65",
+    "fr": ""
+  },
+  {
+    "id": "S05325",
+    "en": "Zidane 66",
+    "fr": ""
+  },
+  {
+    "id": "S05326",
+    "en": "Zidane 67",
+    "fr": ""
+  },
+  {
+    "id": "S05327",
+    "en": "Zidane 68",
+    "fr": ""
+  },
+  {
+    "id": "S05328",
+    "en": "[Close] Create cyclone.\nShort range, but offers cover.\n<U+0010>Ł<U+FF41>Effects: chase, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05329",
+    "en": "[Close] Fire energy wave.\nShort range, quick execution.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05330",
+    "en": "[Close] Distance self\nfrom foe. Weak but fast.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05331",
+    "en": "[Mid] Charging tackle.\nDeal more damage when close.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05332",
+    "en": "[Mid] Midair charge.\nDeal more damage when close.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05333",
+    "en": "[Long] Throw blitzball;\nricochets off environment.",
+    "fr": ""
+  },
+  {
+    "id": "S05334",
+    "en": "[Long] Hurl ball blazingly fast.\nDeal more damage when close.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05335",
+    "en": "[Dodge] Turn, then throw sword.\nEvade foe's attack on start.\n<U+0010>Ł<U+FF41>Effects: chase, dodge<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05336",
+    "en": "[Dodge] Leap, then dive at high\nspeed. Evade attack on start.\n<U+0010>Ł<U+FF41>Effects: chase, dodge<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05337",
+    "en": "One-off ground evasion (movement OK).\nVaulting alternative action.\nChase OK, midpoint evasion OK.",
+    "fr": ""
+  },
+  {
+    "id": "S05338",
+    "en": "One-off midair evasion (movement OK).\nVaulting alternative action.\nChase OK, midpoint evasion OK.",
+    "fr": ""
+  },
+  {
+    "id": "S05339",
+    "en": "[Dodge] Retreat, then quickly\ncharge. Evade attack on start.\n<U+0010>Ł<U+FF41>Effects: chase, dodge<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05340",
+    "en": "Tidus 15",
+    "fr": ""
+  },
+  {
+    "id": "S05341",
+    "en": "Tidus 16",
+    "fr": ""
+  },
+  {
+    "id": "S05342",
+    "en": "Tidus 17",
+    "fr": ""
+  },
+  {
+    "id": "S05343",
+    "en": "Tidus 18",
+    "fr": ""
+  },
+  {
+    "id": "S05344",
+    "en": "Tidus 19",
+    "fr": ""
+  },
+  {
+    "id": "S05345",
+    "en": "Tidus 20",
+    "fr": ""
+  },
+  {
+    "id": "S05346",
+    "en": "[Mid] Spinning approach.\nBreaks down foe's defenses.\n<U+0010>Ł<U+FF41>Additional Effect: magic block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05347",
+    "en": "[Combo] All-out flurry of attacks.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05348",
+    "en": "Rush forwards.\nTry for wall rush.",
+    "fr": ""
+  },
+  {
+    "id": "S05349",
+    "en": "[Combo] Rush forwards with\nswimming movement.",
+    "fr": ""
+  },
+  {
+    "id": "S05350",
+    "en": "[Close] Kick foe, then fire magic.\nSlow, effective vs. any height.",
+    "fr": ""
+  },
+  {
+    "id": "S05351",
+    "en": "[Long] Powerful triple kick.\nLong opening, but great range.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05352",
+    "en": "[Mid] Rush forward with\nswimming movement. Vertically\nlimited, but charges a long way.",
+    "fr": ""
+  },
+  {
+    "id": "S05353",
+    "en": "Tidus 65",
+    "fr": ""
+  },
+  {
+    "id": "S05354",
+    "en": "Tidus 66",
+    "fr": ""
+  },
+  {
+    "id": "S05355",
+    "en": "[Mid] Spinning approach.\nBreaks down foe's defenses.\n<U+0010>Ł<U+FF41>Effects: chase, magic block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05356",
+    "en": "[Combo] Rush forward with\nswimming movement.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05357",
+    "en": "[Close] Triple two-handed strike\nwith scepter, sending foe flying.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05358",
+    "en": "[Mid] Spinning two-handed blow,\nhurling opponent forward.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05359",
+    "en": "[Special] Cancel foe's attack.\nNo attack strength, but instant.\nDifferent attack frees foe.",
+    "fr": ""
+  },
+  {
+    "id": "S05360",
+    "en": "[Long] Darkness eats away at\nopponent's body, continuously\nstealing bravery for a set period.",
+    "fr": ""
+  },
+  {
+    "id": "S05361",
+    "en": "[Long] Send boulders flying.\nStrength depends on bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S05362",
+    "en": "[Long] Shoot forth flame sphere.\nStrength depends on bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S05363",
+    "en": "[Mid] Call down lightning on foe.\nStrength depends on bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S05364",
+    "en": "[Long] Engulf opponent in water.\nStrength depends on bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S05365",
+    "en": "[Long] Batter foe w/violent winds.\nStrength depends on bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S05366",
+    "en": "[Long] Hurl ice shards forwards.\nStrength depends on bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S05367",
+    "en": "[Long] Send boulders flying.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05368",
+    "en": "Hurl ice shards forwards.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05369",
+    "en": "[Close] Broad sword sweep.\nChange combo with input timing.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05370",
+    "en": "[Mid] Swing sword upwards.\nChange combo with input timing.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05371",
+    "en": "[Mid] High-speed sword thrust.\nVertically limited, good range.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05372",
+    "en": "[Mid] Swift upwards sword swipe.\nLow accuracy, quick strike.",
+    "fr": ""
+  },
+  {
+    "id": "S05373",
+    "en": "[Mid] Swipe with twin blades.\nApproaches foe; limited height.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05374",
+    "en": "[Dive] Mighty axe swing.\nGreat for attacking from above.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05375",
+    "en": "[Mid] Swing chain. Low accuracy,\nbut effective against any height.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05376",
+    "en": "[Rise] Upwards lunge with sword.\nGreat for attacking from below.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05377",
+    "en": "[Long] Call down lightning strikes\nthat home in on opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S05378",
+    "en": "Garland 10",
+    "fr": ""
+  },
+  {
+    "id": "S05379",
+    "en": "Garland 11",
+    "fr": ""
+  },
+  {
+    "id": "S05380",
+    "en": "Garland 12",
+    "fr": ""
+  },
+  {
+    "id": "S05381",
+    "en": "Garland 13",
+    "fr": ""
+  },
+  {
+    "id": "S05382",
+    "en": "Garland 14",
+    "fr": ""
+  },
+  {
+    "id": "S05383",
+    "en": "Garland 15",
+    "fr": ""
+  },
+  {
+    "id": "S05384",
+    "en": "Garland 16",
+    "fr": ""
+  },
+  {
+    "id": "S05385",
+    "en": "Garland 17",
+    "fr": ""
+  },
+  {
+    "id": "S05386",
+    "en": "Garland 18",
+    "fr": ""
+  },
+  {
+    "id": "S05387",
+    "en": "Garland 19",
+    "fr": ""
+  },
+  {
+    "id": "S05388",
+    "en": "Garland 20",
+    "fr": ""
+  },
+  {
+    "id": "S05389",
+    "en": "[Long] Shoot multiple fireballs\nthat chase opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S05390",
+    "en": "[Close] Split ground with axe.\nSteals bravery, then takes HP.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05391",
+    "en": "[Mid] Hurl chain sword.\nVertically limited, very accurate.",
+    "fr": ""
+  },
+  {
+    "id": "S05392",
+    "en": "[Close] Call forth tornado.\nSlow speed, homing ability.\n<U+0010>Ł<U+FF41>Additional Effect: absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05393",
+    "en": "[Mid] Strike with greatsword,\ncausing large explosion on hit.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05394",
+    "en": "Garland 56",
+    "fr": ""
+  },
+  {
+    "id": "S05395",
+    "en": "Garland 57",
+    "fr": ""
+  },
+  {
+    "id": "S05396",
+    "en": "Garland 58",
+    "fr": ""
+  },
+  {
+    "id": "S05397",
+    "en": "Garland 59",
+    "fr": ""
+  },
+  {
+    "id": "S05398",
+    "en": "Garland 60",
+    "fr": ""
+  },
+  {
+    "id": "S05399",
+    "en": "Garland 61",
+    "fr": ""
+  }
+]

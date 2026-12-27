@@ -1,0 +1,402 @@
+[
+  {
+    "id": "U0481",
+    "en": "<TAG:1000410101ff>Initial EX Force<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Force EX initiale<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0482",
+    "en": "<TAG:1000410101ff>Initial EX Force<TAG:1b00>+15%",
+    "fr": "<TAG:1000410101ff>Force EX initiale<TAG:1b00>+15%"
+  },
+  {
+    "id": "U0483",
+    "en": "<TAG:1000410101ff>Initial EX Force<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Force EX initiale<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0484",
+    "en": "<TAG:1000410101ff>Physical Damage<TAG:1b00>+3%",
+    "fr": "<TAG:1000410101ff>Dégâts physiques<TAG:1b00>+3%"
+  },
+  {
+    "id": "U0485",
+    "en": "<TAG:1000410101ff>Physical Damage<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Dégâts physiques<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0486",
+    "en": "<TAG:1000410101ff>Physical Damage<TAG:1b00>+7%",
+    "fr": "<TAG:1000410101ff>Dégâts physiques<TAG:1b00>+7%"
+  },
+  {
+    "id": "U0487",
+    "en": "<TAG:1000410101ff>Physical Damage<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Dégâts physiques<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0488",
+    "en": "<TAG:1000410101ff>EX Intake Range<TAG:1b00>+1m",
+    "fr": "<TAG:1000410101ff>Portée d'attraction EX<TAG:1b00>+1m"
+  },
+  {
+    "id": "U0489",
+    "en": "<TAG:1000410101ff>EX Intake Range<TAG:1b00>+2m",
+    "fr": "<TAG:1000410101ff>Portée d'attraction EX<TAG:1b00>+2m"
+  },
+  {
+    "id": "U0490",
+    "en": "<TAG:1000410101ff>EX Intake Range<TAG:1b00>+3m",
+    "fr": "<TAG:1000410101ff>Portée d'attraction EX<TAG:1b00>+3m"
+  },
+  {
+    "id": "U0491",
+    "en": "<TAG:1000410101ff>Wall Rush BRV Damage<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Dégâts Bravoure projection<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0492",
+    "en": "<TAG:1000410101ff>Wall Rush BRV Damage<TAG:1b00>+30%",
+    "fr": "<TAG:1000410101ff>Dégâts Bravoure projection<TAG:1b00>+30%"
+  },
+  {
+    "id": "U0493",
+    "en": "<TAG:1000410101ff>Wall Rush BRV Damage<TAG:1b00>+40%",
+    "fr": "<TAG:1000410101ff>Dégâts Bravoure projection<TAG:1b00>+40%"
+  },
+  {
+    "id": "U0494",
+    "en": "<TAG:1000410101ff>Wall Rush BRV Damage<TAG:1b00>+50%",
+    "fr": "<TAG:1000410101ff>Dégâts Bravoure projection<TAG:1b00>+50%"
+  },
+  {
+    "id": "U0495",
+    "en": "<TAG:1000410101ff>Wall Rush HP Damage<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Dégâts PV projection<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0496",
+    "en": "<TAG:1000410101ff>Wall Rush HP Damage<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Dégâts PV projection<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0497",
+    "en": "<TAG:1000410101ff>Wall Rush HP Damage<TAG:1b00>+15%",
+    "fr": "<TAG:1000410101ff>Dégâts PV projection<TAG:1b00>+15%"
+  },
+  {
+    "id": "U0498",
+    "en": "<TAG:1e000122><TAG:1000410101ff>Pride of the Titans<TAG:1b00> (1/3)",
+    "fr": "<TAG:1e000122><TAG:1000410101ff>Fierté des Titans<TAG:1b00> (1/3)"
+  },
+  {
+    "id": "U0499",
+    "en": "<TAG:1000410101ff>Wall Rush HP Damage<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Dégâts PV projection<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0500",
+    "en": "<TAG:1000410101ff>Magic Damage<TAG:1b00>+3%",
+    "fr": "<TAG:1000410101ff>Dégâts magiques<TAG:1b00>+3%"
+  },
+  {
+    "id": "U0501",
+    "en": "<TAG:1000410101ff>Magic Damage<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Dégâts magiques<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0502",
+    "en": "<TAG:1000410101ff>Magic Damage<TAG:1b00>+7%",
+    "fr": "<TAG:1000410101ff>Dégâts magiques<TAG:1b00>+7%"
+  },
+  {
+    "id": "U0503",
+    "en": "<TAG:1000410101ff>Magic Damage<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Dégâts magiques<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0504",
+    "en": "<TAG:1000410101ff>EX Mode Duration<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Durée Mode EX<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0505",
+    "en": "<TAG:1000410101ff>EX Mode Duration<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Durée Mode EX<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0506",
+    "en": "<TAG:1000410101ff>EX Mode Duration<TAG:1b00>+15%",
+    "fr": "<TAG:1000410101ff>Durée Mode EX<TAG:1b00>+15%"
+  },
+  {
+    "id": "U0507",
+    "en": "<TAG:1000410101ff>EX Mode Duration<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Durée Mode EX<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0508",
+    "en": "<TAG:1000410101ff>EX Force Absorption<TAG:1b00>+3%",
+    "fr": "<TAG:1000410101ff>Absorption Force EX<TAG:1b00>+3%"
+  },
+  {
+    "id": "U0509",
+    "en": "<TAG:1000410101ff>EX Force Absorption<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Absorption Force EX<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0510",
+    "en": "<TAG:1000410101ff>EX Force Absorption<TAG:1b00>+7%",
+    "fr": "<TAG:1000410101ff>Absorption Force EX<TAG:1b00>+7%"
+  },
+  {
+    "id": "U0511",
+    "en": "<TAG:1000410101ff>EX Force Absorption<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Absorption Force EX<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0512",
+    "en": "<TAG:1000410101ff>Chase BRV Damage<TAG:1b00>+3%",
+    "fr": "<TAG:1000410101ff>Dégâts Bravoure poursuite<TAG:1b00>+3%"
+  },
+  {
+    "id": "U0513",
+    "en": "<TAG:1000410101ff>Chase BRV Damage<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Dégâts Bravoure poursuite<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0514",
+    "en": "<TAG:1000410101ff>Chase BRV Damage<TAG:1b00>+7%",
+    "fr": "<TAG:1000410101ff>Dégâts Bravoure poursuite<TAG:1b00>+7%"
+  },
+  {
+    "id": "U0515",
+    "en": "<TAG:1000410101ff>Chase BRV Damage<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Dégâts Bravoure poursuite<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0516",
+    "en": "<TAG:1000410101ff>EX Core Absorption<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Absorption EX Core<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0517",
+    "en": "<TAG:1000410101ff>EX Core Absorption<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Absorption EX Core<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0518",
+    "en": "<TAG:1000410101ff>EX Core Absorption<TAG:1b00>+15%",
+    "fr": "<TAG:1000410101ff>Absorption EX Core<TAG:1b00>+15%"
+  },
+  {
+    "id": "U0519",
+    "en": "<TAG:1000410101ff>EX Core Absorption<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Absorption EX Core<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0520",
+    "en": "<TAG:1000410101ff>Assist Gauge Duration<TAG:1b00>+15%",
+    "fr": "<TAG:1000410101ff>Durée jauge de Soutien<TAG:1b00>+15%"
+  },
+  {
+    "id": "U0521",
+    "en": "<TAG:1000410101ff>Assist Gauge Duration<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Durée jauge de Soutien<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0522",
+    "en": "<TAG:1000410101ff>Assist Gauge Duration<TAG:1b00>+25%",
+    "fr": "<TAG:1000410101ff>Durée jauge de Soutien<TAG:1b00>+25%"
+  },
+  {
+    "id": "U0523",
+    "en": "<TAG:1000410101ff>Assist Gauge Duration<TAG:1b00>+30%",
+    "fr": "<TAG:1000410101ff>Durée jauge de Soutien<TAG:1b00>+30%"
+  },
+  {
+    "id": "U0524",
+    "en": "<TAG:1000410101ff>Initial Assist Charge<TAG:1b00>+15%",
+    "fr": "<TAG:1000410101ff>Charge de Soutien initiale<TAG:1b00>+15%"
+  },
+  {
+    "id": "U0525",
+    "en": "<TAG:1000410101ff>Initial Assist Charge<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Charge de Soutien initiale<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0526",
+    "en": "<TAG:1000410101ff>Initial Assist Charge<TAG:1b00>+30%",
+    "fr": "<TAG:1000410101ff>Charge de Soutien initiale<TAG:1b00>+30%"
+  },
+  {
+    "id": "U0527",
+    "en": "<TAG:1000410101ff>Initial Assist Charge<TAG:1b00>+40%",
+    "fr": "<TAG:1000410101ff>Charge de Soutien initiale<TAG:1b00>+40%"
+  },
+  {
+    "id": "U0528",
+    "en": "<TAG:1000410101ff>BRV Boost on Block<TAG:1b00>+2%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure garde<TAG:1b00>+2%"
+  },
+  {
+    "id": "U0529",
+    "en": "<TAG:1000410101ff>BRV Boost on Block<TAG:1b00>+3%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure garde<TAG:1b00>+3%"
+  },
+  {
+    "id": "U0530",
+    "en": "<TAG:1000410101ff>BRV Boost on Block<TAG:1b00>+4%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure garde<TAG:1b00>+4%"
+  },
+  {
+    "id": "U0531",
+    "en": "<TAG:1000410101ff>BRV Boost on Block<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure garde<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0532",
+    "en": "<TAG:1000410101ff>Wall Rush HP Defense<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Défense PV projection<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0533",
+    "en": "<TAG:1000410101ff>Wall Rush HP Defense<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Défense PV projection<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0534",
+    "en": "<TAG:1000410101ff>Wall Rush HP Defense<TAG:1b00>+15%",
+    "fr": "<TAG:1000410101ff>Défense PV projection<TAG:1b00>+15%"
+  },
+  {
+    "id": "U0535",
+    "en": "<TAG:1000410101ff>Wall Rush HP Defense<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Défense PV projection<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0536",
+    "en": "<TAG:1000410101ff>Regen<TAG:1b00>+15%",
+    "fr": "<TAG:1000410101ff>Récup<TAG:1b00>+15%"
+  },
+  {
+    "id": "U0537",
+    "en": "<TAG:1000410101ff>Regen<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Récup<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0538",
+    "en": "<TAG:1000410101ff>Magic Counter Strength<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Puissance contre-magie<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0539",
+    "en": "<TAG:1000410101ff>Magic Counter Strength<TAG:1b00>+30%",
+    "fr": "<TAG:1000410101ff>Puissance contre-magie<TAG:1b00>+30%"
+  },
+  {
+    "id": "U0540",
+    "en": "<TAG:1000410101ff>Drop Rate<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Taux de butin<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0541",
+    "en": "<TAG:1000410101ff>Magic Counter Strength<TAG:1b00>+40%",
+    "fr": "<TAG:1000410101ff>Puissance contre-magie<TAG:1b00>+40%"
+  },
+  {
+    "id": "U0542",
+    "en": "<TAG:1000410101ff>Magic Counter Strength<TAG:1b00>+50%",
+    "fr": "<TAG:1000410101ff>Puissance contre-magie<TAG:1b00>+50%"
+  },
+  {
+    "id": "U0543",
+    "en": "<TAG:1000410101ff>Warp Defense<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Warp Défense<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0544",
+    "en": "<TAG:1000410101ff>Warp Defense<TAG:1b00>+20%",
+    "fr": "<TAG:1000410101ff>Warp Défense<TAG:1b00>+20%"
+  },
+  {
+    "id": "U0545",
+    "en": "<TAG:1000410101ff>Warp Defense<TAG:1b00>+40%",
+    "fr": "<TAG:1000410101ff>Warp Défense<TAG:1b00>+40%"
+  },
+  {
+    "id": "U0546",
+    "en": "<TAG:1000410101ff>Warp Defense<TAG:1b00>+60%",
+    "fr": "<TAG:1000410101ff>Warp Défense<TAG:1b00>+60%"
+  },
+  {
+    "id": "U0547",
+    "en": "<TAG:1000410101ff>BRV Boost on Dodge<TAG:1b00>+1%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure esquive<TAG:1b00>+1%"
+  },
+  {
+    "id": "U0548",
+    "en": "<TAG:1000410101ff>BRV Boost on Dodge<TAG:1b00>+2%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure esquive<TAG:1b00>+2%"
+  },
+  {
+    "id": "U0549",
+    "en": "<TAG:1000410101ff>BRV Boost on Dodge<TAG:1b00>+3%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure esquive<TAG:1b00>+3%"
+  },
+  {
+    "id": "U0550",
+    "en": "<TAG:1000410101ff>BRV Recovery<TAG:1b00>+25%",
+    "fr": "<TAG:1000410101ff>Récupération Bravoure<TAG:1b00>+25%"
+  },
+  {
+    "id": "U0551",
+    "en": "<TAG:1000410101ff>BRV Recovery<TAG:1b00>+50%",
+    "fr": "<TAG:1000410101ff>Récupération Bravoure<TAG:1b00>+50%"
+  },
+  {
+    "id": "U0552",
+    "en": "<TAG:1000410101ff>BRV Recovery<TAG:1b00>+75%",
+    "fr": "<TAG:1000410101ff>Récupération Bravoure<TAG:1b00>+75%"
+  },
+  {
+    "id": "U0553",
+    "en": "<TAG:1000410101ff>BRV Recovery<TAG:1b00>+100%",
+    "fr": "<TAG:1000410101ff>Récupération Bravoure<TAG:1b00>+100%"
+  },
+  {
+    "id": "U0554",
+    "en": "<TAG:1000410101ff>Chase BRV Defense<TAG:1b00>+3%",
+    "fr": "<TAG:1000410101ff>Défense Bravoure poursuite<TAG:1b00>+3%"
+  },
+  {
+    "id": "U0555",
+    "en": "<TAG:1000410101ff>Chase BRV Defense<TAG:1b00>+5%",
+    "fr": "<TAG:1000410101ff>Défense Bravoure poursuite<TAG:1b00>+5%"
+  },
+  {
+    "id": "U0556",
+    "en": "<TAG:1000410101ff>Chase BRV Defense<TAG:1b00>+7%",
+    "fr": "<TAG:1000410101ff>Défense Bravoure poursuite<TAG:1b00>+7%"
+  },
+  {
+    "id": "U0557",
+    "en": "<TAG:1000410101ff>Chase BRV Defense<TAG:1b00>+10%",
+    "fr": "<TAG:1000410101ff>Défense Bravoure poursuite<TAG:1b00>+10%"
+  },
+  {
+    "id": "U0558",
+    "en": "<TAG:1000410101ff>BRV Boost on Quickmove<TAG:1b00>+1%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure pas rapide<TAG:1b00>+1%"
+  },
+  {
+    "id": "U0559",
+    "en": "<TAG:1000410101ff>BRV Boost on Quickmove<TAG:1b00>+3%",
+    "fr": "<TAG:1000410101ff>Bonus Bravoure pas rapide<TAG:1b00>+3%"
+  },
+  {
+    "id": "U0560",
+    "en": "<TAG:1000410101ff>Stage Defense<TAG:1b00>+25%",
+    "fr": "<TAG:1000410101ff>Défense décor<TAG:1b00>+25%"
+  }
+]

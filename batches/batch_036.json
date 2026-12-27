@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S03500",
+    "en": "Lastly, I must talk about <U+0010>膁<U+FF01>combinations<U+001B> that\nproduce special effects.\n\n<U+0010>Ɓ<U+FF81>　<U+001E>∁Glorious Gold (1/3)<U+001B>\n\nIf you see a special effect like this, pay attention!\n<U+0010>脁<U+FF81>When you equip all items of a combination, their\neffect will become evident<U+001B>.\nIt will be most amazing, I assure you!",
+    "fr": ""
+  },
+  {
+    "id": "S03501",
+    "en": "Accessories",
+    "fr": ""
+  },
+  {
+    "id": "S03502",
+    "en": "◆Accessory Basics",
+    "fr": ""
+  },
+  {
+    "id": "S03503",
+    "en": "◆Categories (Booster & Basic)",
+    "fr": ""
+  },
+  {
+    "id": "S03504",
+    "en": "◆Trade Accessories and Slots",
+    "fr": ""
+  },
+  {
+    "id": "S03505",
+    "en": "◆Equipment Restrictions and Conditions",
+    "fr": ""
+  },
+  {
+    "id": "S03506",
+    "en": "◆Breakable Accessories and Sorting",
+    "fr": ""
+  },
+  {
+    "id": "S03507",
+    "en": "◇Special Effects List (1)",
+    "fr": ""
+  },
+  {
+    "id": "S03508",
+    "en": "◇Special Effects List (2)",
+    "fr": ""
+  },
+  {
+    "id": "S03509",
+    "en": "◇Special Effects List (3)",
+    "fr": ""
+  },
+  {
+    "id": "S03510",
+    "en": "◇Special Effects List (4)",
+    "fr": ""
+  },
+  {
+    "id": "S03511",
+    "en": "Thought you wouldn't see me again?\nI've got more lives than I do arms!\n\nThere are four categories of accessories.\nDid you know that? Huh? Did you?\n<U+0010>脁<U+FF81>\n　<U+0015>∗Basic Accessories　　<U+0015>∘Booster Accessories\n　<U+0015>∙Special Accessories　<U+0015>√Trade Accessories\n<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03512",
+    "en": "Newbies can stick with special accessories\nthat don't depend on other accessories.\n\nI don't know all the details.\nI'm just a summon in this title.\n\nI know what you're thinking...\nYou're just a washed-up old octopus!\nSorry, so sorry!",
+    "fr": ""
+  },
+  {
+    "id": "S03513",
+    "en": "Oh, Ulty... Now you got everyone confused.\nLet me handle this.\n\nThe effects of <U+0010>膁<U+FF01><U+0015>∗basic accessories<U+001B>\ncan be boosted by booster accessories.\n\nAnd <U+0010>膁<U+FF01><U+0015>∘booster accessories<U+001B> have conditions\nwhich, when they're met in battle, will\nmultiply the boost!",
+    "fr": ""
+  },
+  {
+    "id": "S03514",
+    "en": "By themselves, basic accessories have little\neffect, and booster accessories have none, but\ntogether, they can be really powerful.\n\nSay you have a basic that gives you 7% more\nphysical damage, and a booster that boosts that\nby 1.5, you get 10.5% more physical damage.\n\nSo then, if you meet 9 conditions of x1.5―",
+    "fr": ""
+  },
+  {
+    "id": "S03515",
+    "en": "I guess that's a boost by...30 times,\nso you deal...3 times more damage?\n\nHmmm, the math is kind of complicated,\nbut you know you're packing a wallop!\n\nRight, Ulty?",
+    "fr": ""
+  },
+  {
+    "id": "S03516",
+    "en": "Ult...Ulty!?\nThe nerve of this brat!\n\nI can explain a thing or two about accessories\nif I really wanted to. Just you watch!\n\nDo you know how to get more slots? Hm? Hm?",
+    "fr": ""
+  },
+  {
+    "id": "S03517",
+    "en": "You start with only 3 slots for accessories.\nBut! If you take a Rosetta Stone to a shop\nand trade it for an extra slot...\n\nBam! You can gain up to a maximum of 10 slots!\n\nThe Rosetta Stone is a type of <U+0010>膁<U+FF01><U+0015>√trade accessory<U+001B>!\nUse trade accessories for <U+0010>脁<U+FF81>bartering at shops<U+001B>.\nGot it? Got it?",
+    "fr": ""
+  },
+  {
+    "id": "S03518",
+    "en": "<U+0015>∗Basic accessories give you new effects.\n<U+0015>∘Booster accessories punch up the effects.\n<U+0015>∙Special accessories do exactly as written.\n<U+0015>√Trade accessories are used for barter.\n\nAnd that's all I know! But a buddy of mine\nshould be able to explain the rest.\nMr. Typhon! Come on down!!!",
+    "fr": ""
+  },
+  {
+    "id": "S03519",
+    "en": "Fungahhh!!!\n(Accessories are categorized by rank.)\n\nFungahhh!!!\n(The rank depends on how many you can equip.)\n\nFungahhh!!!\n(Only one of <U+001E>ഁ can be equipped at a time.)",
+    "fr": ""
+  },
+  {
+    "id": "S03520",
+    "en": "Fungahhh!!!\n(You can equip up to two of <U+001E>ก.)\n\nFungahhh!!!\n(You can equip up to three of <U+001E>༁.)\n\nFungahhh!!!\n(You can equip an unlimited number of <U+001E>ခ.)",
+    "fr": ""
+  },
+  {
+    "id": "S03521",
+    "en": "Fungahhh!!!\n(<U+0010>膁<U+FF01><U+0015>∘Booster accessories<U+001B> are categorized as follows.)\n\n<U+0010>脁<U+FF81>★Booster Accessory types 1<U+001B>\n　<U+001E>ā Level-related boosts\n　<U+001E>́ HP-related boosts\n　<U+001E>Ё Bravery-related boosts\n　<U+001E>ԁ EX-related boosts\n　<U+001E>؁ Assist-related boosts",
+    "fr": ""
+  },
+  {
+    "id": "S03522",
+    "en": "<U+0010>脁<U+FF81>★Booster Accessory types 2<U+001B>\n　<U+001E>ࠁ Action-related boosts\n　<U+001E>܁ Status-related boosts\n　<U+001E>ँ Location-related boosts\n　<U+001E>ਁ Time-related boosts\n　<U+001E>ଁ Other boosts",
+    "fr": ""
+  },
+  {
+    "id": "S03523",
+    "en": "Stop! You guys are just mucking up things!\nGet outta here!\n\n...Phew. Now then, how about I explain\nabout breakable accessories?\n\nIf you see <U+0010>膁<U+FF01>Breakability XX%<U+001B> in the help text\nof an accessory, it means <U+0010>脁<U+FF81>it might break\nduring battle<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03524",
+    "en": "If an accessory is 100% breakable, then\nit's absolutely going to break in battle.\n\nBut there's no benefit in just keeping it.\nUse it before you die an old man (or woman)!\n\nAfter you choose a slot, you can press\n<U+001E>⸁ to change the order of accessories.\nDon't be afraid to use them!",
+    "fr": ""
+  },
+  {
+    "id": "S03525",
+    "en": "Fungahhh!!! (Here's a list of some special effects.)\n\n<U+0010>脁<U+FF81>★Status-affecting Effects 1<U+001B>\n　<U+0010>膁<U+FF01>HP<U+FF0B>○○%  / HP−○○%<U+001B>  Changes your HP\n　<U+0010>膁<U+FF01>BRV<U+FF0B>○○% / BRV−○○%<U+001B> Changes your BRV\n　<U+0010>膁<U+FF01>ATK<U+FF0B>○○% / ATK−○○%<U+001B> Changes your ATK\n　<U+0010>膁<U+FF01>DEF<U+FF0B>○○% / DEF−○○%<U+001B> Changes your DEF\n　<U+0010>膁<U+FF01>LUK<U+FF0B>○○% / LUK−○○%<U+001B> Changes your LUK\n　<U+0010>膁<U+FF01>CP<U+FF0B>○○%  / CP−○○%<U+001B>  Changes your CP",
+    "fr": ""
+  },
+  {
+    "id": "S03526",
+    "en": "<U+0010>脁<U+FF81>★Status-affecting Effects 2<U+001B>\n　<U+0010>膁<U+FF01>HP=○○<U+001B> HP is hard-set.\n　<U+0010>膁<U+FF01>BRV=○○<U+001B> BRV is hard-set.\n　<U+0010>膁<U+FF01>ATK=○○<U+001B> ATK is hard-set.\n　<U+0010>膁<U+FF01>DEF=○○<U+001B> DEF is hard-set.\n　<U+0010>膁<U+FF01>Initial BRV=○○<U+001B> Initial BRV is hard-set.\n\nFungahhh!!! (The \"=○○\" effects listed here take\n precedence over other status-affecting effects.)",
+    "fr": ""
+  },
+  {
+    "id": "S03527",
+    "en": "<U+0010>脁<U+FF81>★EX Force・EX Core Effects<U+001B>\n　<U+0010>膁<U+FF01>EX Intake Range+○○m<U+001B>\n　　Can absorb EX Force from a farther distance.\n　<U+0010>膁<U+FF01>EX Force Absorption +○○%<U+001B> <U+0010>脁<U+FF81>(+50% = 1.5x)<U+001B>\n　　EX Force raises the EX Gauge by more.\n　<U+0010>膁<U+FF01>EX Core Absorption +○○%<U+001B>\n　　EX Cores raise the EX Gauge by more.\n　<U+0010>膁<U+FF01>EX Core Appearance Boost<U+001B>\n　　EX Cores appear more often.",
+    "fr": ""
+  },
+  {
+    "id": "S03528",
+    "en": "<U+0010>脁<U+FF81>★EX Mode・EX Revenge Effects<U+001B>\n　<U+0010>膁<U+FF01>EX Mode Duration +○○%<U+001B>\n　　EX Mode lasts longer.\n　<U+0010>膁<U+FF01>EX Mode Damage +○○%<U+001B>\n　　Deals greater damage during EX Mode.\n　<U+0010>膁<U+FF01>EX Revenge Duration +○○%<U+001B>\n　　Extends slow time during EX Revenge.\n　<U+0010>膁<U+FF01>EX Revenge Damage +○○%<U+001B>\n　　Deals greater damage during EX Revenge.",
+    "fr": ""
+  },
+  {
+    "id": "S03529",
+    "en": "<U+0010>脁<U+FF81>★EX Gauge Effects<U+001B>\n　<U+0010>膁<U+FF01>EX Gauge Freeze<U+001B>\n　　EX Gauge does not increase at all.\n\n<U+0010>脁<U+FF81>★Assist Effects<U+001B>\n　<U+0010>膁<U+FF01>Assist Gauge Duration +○○%<U+001B>\n　　Extends time until Assist Gauge starts to decrease.\n　<U+0010>膁<U+FF01>Assist Gauge Charge +○○%<U+001B>\n　　Assist Gauge increases at a higher rate.",
+    "fr": ""
+  },
+  {
+    "id": "S03530",
+    "en": "　<U+0010>膁<U+FF01>Assist Charge on damage +○○%<U+001B>\n　　Assist Gauge increases when damage received.\n　<U+0010>膁<U+FF01>AST Gauge Charge on HP attack<U+001B>\n　　Assist Gauge increases with successful HP attack.\n　<U+0010>膁<U+FF01>Free Assist<U+001B>\n　　5% chance Assist Gauge does not decrease\n　　with assist attack.\n　<U+0010>膁<U+FF01>Assist Gauge Freeze<U+001B>\n　　Assist Gauge does not increase at all.",
+    "fr": ""
+  },
+  {
+    "id": "S03531",
+    "en": "<U+0010>脁<U+FF81>★Damage Effects<U+001B>\n　<U+0010>膁<U+FF01>Damage +○○%<U+001B>\n　　Deal more bravery damage with attacks.\n　　Types include physical, magic, and chase damage.\n　<U+0010>膁<U+FF01>Defense +○○%<U+001B>\n　　Take less bravery damage from attacks.\n　　Includes physical, magic, and chase damage.",
+    "fr": ""
+  },
+  {
+    "id": "S03532",
+    "en": "　<U+0010>膁<U+FF01>Wall Rush Damage +○○%<U+001B>\n　　Deal more damage with Wall Rushes.\n　　Could increase BRV damage, HP damage, or both.\n　<U+0010>膁<U+FF01>Wall Rush Defense +○○%<U+001B>\n　　Take less damage from Wall Rushes.\n　　Could increase BRV damage, HP damage, or both.",
+    "fr": ""
+  },
+  {
+    "id": "S03533",
+    "en": "　<U+0010>膁<U+FF01>Stage Defense +○○%<U+001B>\n　　Take less BRV damage from stage hazards.\n　<U+0010>膁<U+FF01>Warp Defense +○○%<U+001B>\n　　Take less damage when warped in\n　　banish traps.\n　<U+0010>膁<U+FF01>Banish Trap Damage Defense +○○%<U+001B>\n　　Take less damage while caught in\n　　banish traps.",
+    "fr": ""
+  },
+  {
+    "id": "S03534",
+    "en": "　<U+0010>膁<U+FF01>Tolerance<U+001B>\n　　4% chance all damage received is reduced to 1.\n　<U+0010>膁<U+FF01>Foe's Critical Hit Rate -○○%<U+001B>\n　　Decrease chance of opponent's critical rate.",
+    "fr": ""
+  },
+  {
+    "id": "S03535",
+    "en": "<U+0010>脁<U+FF81>★Bravery-boosting Effects<U+001B>\n　<U+0010>膁<U+FF01>BRV Boost on Dodge +○○%<U+001B>\n　　Bravery increases when attacks are dodged.\n　　Increase is calculated from base bravery,\n　　ignoring boosts due to equipment.\n　<U+0010>膁<U+FF01>BRV Boost on Block +○○%<U+001B>\n　　Bravery increases when attacks are blocked.\n　　Increase is calculated from base bravery,\n　　ignoring boosts due to equipment.",
+    "fr": ""
+  },
+  {
+    "id": "S03536",
+    "en": "　<U+0010>膁<U+FF01>BRV Boost on Quickmove +○○%<U+001B>\n　　Bravery slowly increases during Quickmove.\n　　Increase is calculated from base bravery,\n　　ignoring boosts due to equipment.\n　<U+0010>膁<U+FF01>BRV Boost on Stage Destruction +○○%<U+001B>\n　　Bravery increases when stage elements are\n　　destroyed. Increase is calculated from base\n　　bravery, ignoring boosts due to equipment.\"",
+    "fr": ""
+  },
+  {
+    "id": "S03537",
+    "en": "<U+0010>脁<U+FF81>★Ability-boosting Effects<U+001B>\n　<U+0010>膁<U+FF01>BRV Recovery +○○%<U+001B>\n　　Bravery is recovered to its base value more\n　　quickly after HP attacks or Break.\n　<U+0010>膁<U+FF01>Magic Counter Strength +○○%<U+001B>\n　　Deal more BRV damage when counterattacking\n　　bravery magic.\n　<U+0010>膁<U+FF01>Regen +○○%<U+001B>\n　　The EX Effect, <U+0010>膁<U+FF01>Regen<U+001B>, restores more HP.",
+    "fr": ""
+  },
+  {
+    "id": "S03538",
+    "en": "<U+0010>脁<U+FF81>★Reward Effects<U+001B>\n　<U+0010>膁<U+FF01>Battlegen Rate +○○%<U+001B>\n　　Successful Battlegen is more likely.\n　<U+0010>膁<U+FF01>EXP +○○%<U+001B>\n　　Gain more EXP from battles.\n　<U+0010>膁<U+FF01>Gil +○○%<U+001B>\n　　Gain more gil from battles.\n　<U+0010>膁<U+FF01>AP +○○%<U+001B>\n　　Gain more AP from battles.",
+    "fr": ""
+  },
+  {
+    "id": "S03539",
+    "en": "　<U+0010>膁<U+FF01>PP +○○%<U+001B>\n　　Increase PP obtained.\n　<U+0010>膁<U+FF01>Drop Rate +○○%<U+001B>\n　　Greater chance of the enemy dropping items.\n　<U+0010>膁<U+FF01>Accessory Breakability +○○%<U+001B>\n　　Currently equipped <U+0010>膁<U+FF01>breakable accessories<U+001B>\n　　become more likely to break.",
+    "fr": ""
+  },
+  {
+    "id": "S03540",
+    "en": "<U+0010>脁<U+FF81>★Summon Effects<U+001B>\n　<U+0010>膁<U+FF01>Summon Recharge+○<U+001B>\n　　Summons recharge faster.\n　<U+0010>膁<U+FF01>Absorb EX Force on Summon<U+001B>\n　　Absorb all EX Force in the stage after summon.",
+    "fr": ""
+  },
+  {
+    "id": "S03541",
+    "en": "<U+0010>脁<U+FF81>★Battle Start Effects<U+001B>\n　<U+0010>膁<U+FF01>Initial Assist Gauge +○○%<U+001B>\n　　Start battle with a fuller Assist Gauge.\n　<U+0010>膁<U+FF01>Initial HP -○○%<U+001B>\n　　Start battle with reduced HP.\n　<U+0010>膁<U+FF01>Initial Bravery +○○%<U+001B>\n　　Start battle with increased bravery.\n　<U+0010>膁<U+FF01>Initial EX Force +○○%<U+001B>\n　　Start battle with a fuller EX Gauge.",
+    "fr": ""
+  },
+  {
+    "id": "S03542",
+    "en": "<U+0010>脁<U+FF81>★Chance Effects<U+001B>\n　<U+0010>膁<U+FF01>Last Chance+○○%<U+001B>\n　　What would be a felling blow instead leaves 1 HP\n　　remaining. Ineffective if HP is already 1.\n　<U+0010>膁<U+FF01>Second Chance<U+001B>\n　　When HP becomes 0,\n　　BRV and HP values are swapped.\n　<U+0010>膁<U+FF01>No Chance<U+001B>\n　　Disables opponent's chance effects.",
+    "fr": ""
+  },
+  {
+    "id": "S03543",
+    "en": "　<U+0010>膁<U+FF01>BRV Last Chance<U+001B>\n　　Attacks that would inflict Break are endured\n　　with 0 BRV remaining. Ineffective if bravery is\n　　already 0.\n　<U+0010>膁<U+FF01>BRV Combo Chance<U+001B>\n　　Combos that inflict enough damage to cause\n　　Break are endured with 0 BRV.\n　　Ineffective if bravery is already 0.",
+    "fr": ""
+  },
+  {
+    "id": "S03544",
+    "en": "　<U+0010>膁<U+FF01>EX Break Chance<U+001B>\n　　Endure one EX Break.\n　<U+0010>膁<U+FF01>Assist Armor<U+001B>\n　　Assist endures one attack by opponent.",
+    "fr": ""
+  },
+  {
+    "id": "S03545",
+    "en": "<U+0010>脁<U+FF81>★Other Effects<U+001B>\n　<U+0010>膁<U+FF01>Extra HP to BRV<U+001B>\n　　While using the EX Effect <U+0010>膁<U+FF01>Regen<U+001B>, if HP is maxed\n　　out, any additional HP gained becomes bravery.\n　<U+0010>膁<U+FF01>EX Core & EX Force to BRV<U+001B>\n　　Bravery increases instead of the EX Gauge.\n　<U+0010>膁<U+FF01>Iai Strike +○○%<U+001B>\n　　An attack may randomly inflict Break.",
+    "fr": ""
+  },
+  {
+    "id": "S03546",
+    "en": "　<U+0010>膁<U+FF01>EX Iai Strike +○○%<U+001B>\n　　An attack may randomly inflict EX Break.\n　<U+0010>膁<U+FF01>Assist Iai Strike +○○%<U+001B>\n　　An attack may randomly inflict Assist Break.\n　<U+0010>膁<U+FF01>Bonecrusher<U+001B>\n　　When near death, bravery increases by 20%\n　　of max HP.",
+    "fr": ""
+  },
+  {
+    "id": "S03547",
+    "en": "　<U+0010>膁<U+FF01>Eye for an Eye<U+001B>\n　　When countering a magical HP attack, you\n　　gain the HP damage from the spell as bravery.\n　<U+0010>膁<U+FF01>EX Gauge Depletion +○○%<U+001B>\n　　When you connect with an HP attack, your\n　　opponent's EX Gauge decreases.\n　<U+0010>膁<U+FF01>Assist Gauge Depletion +○○%<U+001B>\n　　When you connect with an HP attack, your\n　　opponent's Assist Gauge decreases.",
+    "fr": ""
+  },
+  {
+    "id": "S03548",
+    "en": "　<U+0010>膁<U+FF01>Absorb EX Force during attacks<U+001B>\n　　Can absorb EX Force while dealing damage.\n　<U+0010>膁<U+FF01>Absorb EX Force when taking damage<U+001B>\n　　Can absorb EX Force while taking damage.\n　<U+0010>膁<U+FF01>Always Absorb EX Force<U+001B>\n　　Can absorb EX Force while dealing or taking damage.",
+    "fr": ""
+  },
+  {
+    "id": "S03549",
+    "en": "　<U+0010>膁<U+FF01>EX Force Absorption Disabled<U+001B>\n　　Disable EX Force absorption.\n　<U+0010>膁<U+FF01>EX Core Absorption Disabled<U+001B>\n　　Disable EX Core absorption.",
+    "fr": ""
+  },
+  {
+    "id": "S03550",
+    "en": "Summons",
+    "fr": ""
+  },
+  {
+    "id": "S03551",
+    "en": "◆Summonstone Basics",
+    "fr": ""
+  },
+  {
+    "id": "S03552",
+    "en": "◆Summonstone Icons and Activation",
+    "fr": ""
+  },
+  {
+    "id": "S03553",
+    "en": "◆Usage and Charging",
+    "fr": ""
+  },
+  {
+    "id": "S03554",
+    "en": "◆Reserving Summons",
+    "fr": ""
+  },
+  {
+    "id": "S03555",
+    "en": "Master Edge here, talking about the Summonstone!\n\nFirst, go to <U+0010>膁<U+FF01>Summons<U+001B> and equip a <U+001E>ἁ<U+0010>膁<U+FF01>Summonstone<U+001B>.\nYou can only use one per battle, okay?\nNow, when you go into battle, press <U+0010>脁<U+FF81><U+001E>ⴁand<U+001E>⼁\nsimultaneously<U+001B>. Of course, some can be\nset up to appear automatically.\n\nNever mind the details. Just try it once!",
+    "fr": ""
+  },
+  {
+    "id": "S03556",
+    "en": "Oh, you're not even trying, Edge! I guess\nI have to fill in some of the details.\n\n<U+0010>膁<U+FF01>Summonstones<U+001B> are used to <U+0010>脁<U+FF81>manipulate bravery\nto gain the advantage<U+001B> in battle. You can raise\nyour own, or lower your opponent's bravery.\n\nYou can activate a Summonstone anytime during\nbattle as long as you have one equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S03557",
+    "en": "Icons help you tell apart the different ways\nSummonstones are activated:\n<U+0015>≥ … Press buttons (<U+001E>ⴁ<U+FF0B><U+001E>⼁).\n<U+0015>≦ … Automatic. Each summon is activated at a\n　　　different timing.\n<U+0015>≨ … Automatic after your foe calls a summon.\n\nBy the way, all Summonstones <U+0010>膁<U+FF01>can only be used a\nlimited number of times<U+001B>. Did you know that, Edge?",
+    "fr": ""
+  },
+  {
+    "id": "S03558",
+    "en": "Of course I knew that! Who do you think I am?\n\nI also know that a <U+0010>脁<U+FF81>Summonstone can be used\nonly once per battle<U+001B>, but you can keep using\nit as long as there is <U+0010>膁<U+FF01>remaining usage<U+001B>.\nAlso, a stone can't be used while it <U+0010>膁<U+FF01>recharges<U+001B>.\n\nI'm not your ordinary spoiled prince, you know!",
+    "fr": ""
+  },
+  {
+    "id": "S03559",
+    "en": "Once the remaining usage is gone, a Summonstone\n<U+0010>脁<U+FF81>recharges one block per battle<U+001B>.\n\n<U+0010>脁<U+FF81>It recharges even if you don't equip it for battle<U+001B>,\nso you might want to equip a <U+0010>脁<U+FF81>Summonstone that\nhas remaining usage<U+001B> before going into battle.\n\nHow do you like me now, Rydia? I'm not just\nabout dashing looks and mystifying skills!",
+    "fr": ""
+  },
+  {
+    "id": "S03560",
+    "en": "Hmmm. Not bad at all.\nThen let's finish up by talking about reserves.\n\nWhen one Summonstone is used up, <U+0010>脁<U+FF81>another stone\nautomatically takes its place<U+001B> from your <U+0010>膁<U+FF01>reserves<U+001B>.\n\n<U+0010>脁<U+FF81>You can set up to five stones and prioritize them\nfor use<U+001B>. After you go through a few of them,\nthe first one should be ready for use again.",
+    "fr": ""
+  },
+  {
+    "id": "S03561",
+    "en": "A little something to remember about <U+0010>脁<U+FF81>the priority of\nyour reserves.<U+001B>\n\nWhen the equipped Summonstone needs to be charged,\nthe next up will be the stone you set as priority\nNo. 1. <U+0010>脁<U+FF81>When No. 1 finishes charging while you\nhave No. 2 equipped, No. 1 immediately replaces No. 2<U+001B>.\n\nFind your favorite Summonstones! Happy fighting!",
+    "fr": ""
+  },
+  {
+    "id": "S03562",
+    "en": "◆What Are Assists?",
+    "fr": ""
+  },
+  {
+    "id": "S03563",
+    "en": "◆Where They Appear",
+    "fr": ""
+  },
+  {
+    "id": "S03564",
+    "en": "◆In Story Mode",
+    "fr": ""
+  },
+  {
+    "id": "S03565",
+    "en": "Please allow me to explain about Assists.\n\nThis is where you can set up a character that\ncomes to <U+0010>膁<U+FF01>assist<U+001B> you in battle.\n\nSet up is easy: just choose a character. Then during\nbattle, <U+0010>脁<U+FF81>press <U+001E>Ⰱ+<U+001E>⼁ or <U+001E>Ⰱ+<U+001E>、 to call\non your Assist<U+001B>. See <U+0010>膁<U+FF01>Battle Tips<U+001B> on ways to use your\nAssist.",
+    "fr": ""
+  },
+  {
+    "id": "S03566",
+    "en": "The skill names displayed under the character are\nthe skills used by the Assist character.\n<U+0010>脁<U+FF81>The bravery assist attack is shown on the top,\nwhile the HP assist attack is shown on the bottom<U+001B>.\n\nNotice the <U+0015>≫ icons flanking the skill names?\n\nThese indicate <U+0010>脁<U+FF81>where and under what circumstances\nthey appear to use those skills<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03567",
+    "en": "Icons <U+0010>膁<U+FF01>heading<U+001B> the skill name:\n<U+0015>≫ … Player character is on the ground\n<U+0015>≪ … Player character is in the air\n<U+0015>≮ … Opponent is on the ground\n<U+0015>≭ … Opponent is in the air\n\nIcons <U+0010>膁<U+FF01>behind<U+001B> the skill name:\n<U+0015>≩ … Use near the player character\n<U+0015>≬ … Use near the opponent",
+    "fr": ""
+  },
+  {
+    "id": "S03568",
+    "en": "Let us say I have Lightning and <U+0010>脁<U+FF81><U+0015>≮ Aerora<U+0015>≬<U+001B>\nwhere the bravery assist attack name is shown.\n\nIf <U+0010>脁<U+FF81>my opponent is on the ground when I issue\nan bravery assist attack<U+001B>, Lightning would\n<U+0010>脁<U+FF81>appear near the opponent and use Aerora<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03569",
+    "en": "If you're in the middle of Story Mode,\nyou should listen to what I have to say.\n\nDuring Story Mode, <U+0010>脁<U+FF81>your Assist character will\nbasically be fixed<U+001B>. And <U+0010>脁<U+FF81>if you're traveling alone,\nyou won't be able to set up an Assist<U+001B>.\n\nOf course, <U+0010>脁<U+FF81>none of Chaos's warriors will be available<U+001B>.\nIt'd be odd to have the enemy rush to your aid, no?",
+    "fr": ""
+  },
+  {
+    "id": "S03570",
+    "en": "<U+0010>脁<U+FF81>You can choose a non-party member as an Assist\nCharacter<U+001B> but those who assist you in a gateway\nseem to be <U+0010>脁<U+FF81>chosen at random<U+001B>.\n\nThe point is, if you're traveling alone,\nwatch your own back.\n\nIf you want to try calling out all kinds of characters,\ngo ahead and dive into the Battle Mode.",
+    "fr": ""
+  },
+  {
+    "id": "S03571",
+    "en": "Adjust Level",
+    "fr": ""
+  },
+  {
+    "id": "S03572",
+    "en": "◆Adjusting Levels",
+    "fr": ""
+  },
+  {
+    "id": "S03573",
+    "en": "◆Gaining EXP",
+    "fr": ""
+  },
+  {
+    "id": "S03574",
+    "en": "Might you be the one who has disturbed my slumber?\n\nThis place allows you to <U+0010>脁<U+FF81>temporarily lower your\ncharacter's level<U+001B>.\n\nWhy? So that <U+0010>膁<U+FF01>you may meet the bonus line upon\nentering a gateway<U+001B>. Is that not why you're here?",
+    "fr": ""
+  },
+  {
+    "id": "S03575",
+    "en": "Perhaps I should remind you... Once you enter a\ngateway, <U+0010>脁<U+FF81>you cannot switch sets inside<U+001B>.\n\nAre there any other uses to this you ask? I've heard\nrumors that <U+0010>脁<U+FF81>entering some maze with a\nlower level will earn you more medals<U+001B>.\n\nTest this out to see what you're comfortable with.\nNow leave me be, wily human!",
+    "fr": ""
+  },
+  {
+    "id": "S03576",
+    "en": "With what else would you pester me!?\n\n<U+0010>脁<U+FF81>Even if you adjusted your level, the EXP you gain\nremains the same as with your original level!<U+001B>\n\n<U+0010>脁<U+FF81>You will continue to level up with EXP<U+001B>! But that\ndoes not cancel your level adjust. In other words,\n<U+0010>脁<U+FF81>you will not become stronger in that gateway<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03577",
+    "en": "<U+0010>脁<U+FF81>If you are fighting as a party, your party members\nwill gain EXP as well<U+001B>. You should know that by now.\n<U+0010>脁<U+FF81>This remains the same during level adjust<U+001B>!\n\n<U+0010>膁<U+FF01>That is all there is on the subject<U+001B>!\n\nIf you should choose to linger any longer,\nmy flames shall burn you to a crisp!",
+    "fr": ""
+  },
+  {
+    "id": "S03578",
+    "en": "Alt 1",
+    "fr": ""
+  },
+  {
+    "id": "S03579",
+    "en": "Alt 2",
+    "fr": ""
+  },
+  {
+    "id": "S03580",
+    "en": "DLC 1",
+    "fr": ""
+  },
+  {
+    "id": "S03581",
+    "en": "DLC 2",
+    "fr": ""
+  },
+  {
+    "id": "S03582",
+    "en": "DLC 3",
+    "fr": ""
+  },
+  {
+    "id": "S03583",
+    "en": "DLC 4",
+    "fr": ""
+  },
+  {
+    "id": "S03584",
+    "en": "DLC 5",
+    "fr": ""
+  },
+  {
+    "id": "S03585",
+    "en": "DLC 6",
+    "fr": ""
+  },
+  {
+    "id": "S03586",
+    "en": "DLC 7",
+    "fr": ""
+  },
+  {
+    "id": "S03587",
+    "en": "DLC 8",
+    "fr": ""
+  },
+  {
+    "id": "S03588",
+    "en": "DLC 9",
+    "fr": ""
+  },
+  {
+    "id": "S03589",
+    "en": "「 Shade Impulse 」\n　秩序と混沌の果て集結した十人の戦士　\n　最後の幻想が 今ここに刻まれる　",
+    "fr": ""
+  },
+  {
+    "id": "S03590",
+    "en": "途中までのデータを破棄してChapterの最初から始めます\nよろしいですか<U+FF1F>",
+    "fr": ""
+  },
+  {
+    "id": "S03591",
+    "en": "XI−",
+    "fr": ""
+  },
+  {
+    "id": "S03592",
+    "en": "XII−",
+    "fr": ""
+  },
+  {
+    "id": "S03593",
+    "en": "I.C−",
+    "fr": ""
+  },
+  {
+    "id": "S03594",
+    "en": "P−",
+    "fr": ""
+  },
+  {
+    "id": "S03595",
+    "en": "C1−",
+    "fr": ""
+  },
+  {
+    "id": "S03596",
+    "en": "C2−",
+    "fr": ""
+  },
+  {
+    "id": "S03597",
+    "en": "C3−",
+    "fr": ""
+  },
+  {
+    "id": "S03598",
+    "en": "C4−",
+    "fr": ""
+  },
+  {
+    "id": "S03599",
+    "en": "CHAPTER　1",
+    "fr": ""
+  }
+]

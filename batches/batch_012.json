@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S01100",
+    "en": "Ramuh",
+    "fr": ""
+  },
+  {
+    "id": "S01101",
+    "en": "Sylph",
+    "fr": ""
+  },
+  {
+    "id": "S01102",
+    "en": "Syldra",
+    "fr": ""
+  },
+  {
+    "id": "S01103",
+    "en": "Leviathan",
+    "fr": ""
+  },
+  {
+    "id": "S01104",
+    "en": "Phoenix",
+    "fr": ""
+  },
+  {
+    "id": "S01105",
+    "en": "Fenrir",
+    "fr": ""
+  },
+  {
+    "id": "S01106",
+    "en": "Odin",
+    "fr": ""
+  },
+  {
+    "id": "S01107",
+    "en": "Raiden",
+    "fr": ""
+  },
+  {
+    "id": "S01108",
+    "en": "Alexander",
+    "fr": ""
+  },
+  {
+    "id": "S01109",
+    "en": "Bahamut",
+    "fr": ""
+  },
+  {
+    "id": "S01110",
+    "en": "Ragnarok",
+    "fr": ""
+  },
+  {
+    "id": "S01111",
+    "en": "Item Shop",
+    "fr": ""
+  },
+  {
+    "id": "S01112",
+    "en": "Weapon Shop",
+    "fr": ""
+  },
+  {
+    "id": "S01113",
+    "en": "Armor Shop",
+    "fr": ""
+  },
+  {
+    "id": "S01114",
+    "en": "Floating Continent",
+    "fr": ""
+  },
+  {
+    "id": "S01115",
+    "en": "Moai Statue",
+    "fr": ""
+  },
+  {
+    "id": "S01116",
+    "en": "Treasure Chest",
+    "fr": ""
+  },
+  {
+    "id": "S01117",
+    "en": "Tent",
+    "fr": ""
+  },
+  {
+    "id": "S01118",
+    "en": "Crystal",
+    "fr": ""
+  },
+  {
+    "id": "S01119",
+    "en": "Fish",
+    "fr": ""
+  },
+  {
+    "id": "S01120",
+    "en": "Airship",
+    "fr": ""
+  },
+  {
+    "id": "S01121",
+    "en": "The Invincible",
+    "fr": ""
+  },
+  {
+    "id": "S01122",
+    "en": "Red Wings",
+    "fr": ""
+  },
+  {
+    "id": "S01123",
+    "en": "Wyvern",
+    "fr": ""
+  },
+  {
+    "id": "S01124",
+    "en": "The Lunar Whale",
+    "fr": ""
+  },
+  {
+    "id": "S01125",
+    "en": "The Blackjack",
+    "fr": ""
+  },
+  {
+    "id": "S01126",
+    "en": "Fat Chocobo",
+    "fr": ""
+  },
+  {
+    "id": "S01127",
+    "en": "Chocobo World",
+    "fr": ""
+  },
+  {
+    "id": "S01128",
+    "en": "Chocobo",
+    "fr": ""
+  },
+  {
+    "id": "S01129",
+    "en": "Moogle",
+    "fr": ""
+  },
+  {
+    "id": "S01130",
+    "en": "FINAL FANTASY XIII",
+    "fr": ""
+  },
+  {
+    "id": "S01131",
+    "en": "FINAL FANTASY Agito XIII",
+    "fr": ""
+  },
+  {
+    "id": "S01132",
+    "en": "FINAL FANTASY Versus XIII",
+    "fr": ""
+  },
+  {
+    "id": "S01133",
+    "en": "Midlander",
+    "fr": ""
+  },
+  {
+    "id": "S01134",
+    "en": "Highlander",
+    "fr": ""
+  },
+  {
+    "id": "S01135",
+    "en": "Seeker of the Sun",
+    "fr": ""
+  },
+  {
+    "id": "S01136",
+    "en": "Keeper of the Moon",
+    "fr": ""
+  },
+  {
+    "id": "S01137",
+    "en": "Plainsfolk",
+    "fr": ""
+  },
+  {
+    "id": "S01138",
+    "en": "Dunesfolk",
+    "fr": ""
+  },
+  {
+    "id": "S01139",
+    "en": "Wildwood",
+    "fr": ""
+  },
+  {
+    "id": "S01140",
+    "en": "Duskwight",
+    "fr": ""
+  },
+  {
+    "id": "S01141",
+    "en": "Sea Wolf",
+    "fr": ""
+  },
+  {
+    "id": "S01142",
+    "en": "Hellsguard",
+    "fr": ""
+  },
+  {
+    "id": "S01143",
+    "en": "Quest: ???",
+    "fr": ""
+  },
+  {
+    "id": "S01144",
+    "en": "Quest: No Character",
+    "fr": ""
+  },
+  {
+    "id": "S01145",
+    "en": "012 - Prologue",
+    "fr": ""
+  },
+  {
+    "id": "S01146",
+    "en": "012 - Chapter 1",
+    "fr": ""
+  },
+  {
+    "id": "S01147",
+    "en": "012 - Chapter 2",
+    "fr": ""
+  },
+  {
+    "id": "S01148",
+    "en": "012 - Chapter 3",
+    "fr": ""
+  },
+  {
+    "id": "S01149",
+    "en": "012 - Chapter 4",
+    "fr": ""
+  },
+  {
+    "id": "S01150",
+    "en": "012 - Chapter 5",
+    "fr": ""
+  },
+  {
+    "id": "S01151",
+    "en": "012 - Chapter 6",
+    "fr": ""
+  },
+  {
+    "id": "S01152",
+    "en": "012 - Chapter 7",
+    "fr": ""
+  },
+  {
+    "id": "S01153",
+    "en": "012 - Epilogue",
+    "fr": ""
+  },
+  {
+    "id": "S01154",
+    "en": "KP Baron",
+    "fr": ""
+  },
+  {
+    "id": "S01155",
+    "en": "KP Millionaire",
+    "fr": ""
+  },
+  {
+    "id": "S01156",
+    "en": "Chain Czar",
+    "fr": ""
+  },
+  {
+    "id": "S01157",
+    "en": "Chain Striker",
+    "fr": ""
+  },
+  {
+    "id": "S01158",
+    "en": "Treasure Hunter",
+    "fr": ""
+  },
+  {
+    "id": "S01159",
+    "en": "High Stakes",
+    "fr": ""
+  },
+  {
+    "id": "S01160",
+    "en": "Excavator",
+    "fr": ""
+  },
+  {
+    "id": "S01161",
+    "en": "013 - Prologue",
+    "fr": ""
+  },
+  {
+    "id": "S01162",
+    "en": "013 - Epilogue Challenger",
+    "fr": ""
+  },
+  {
+    "id": "S01163",
+    "en": "013 - Epilogue",
+    "fr": ""
+  },
+  {
+    "id": "S01164",
+    "en": "Legionnaire",
+    "fr": ""
+  },
+  {
+    "id": "S01165",
+    "en": "Time Keeper",
+    "fr": ""
+  },
+  {
+    "id": "S01166",
+    "en": "Mark of a Lady",
+    "fr": ""
+  },
+  {
+    "id": "S01167",
+    "en": "Gaia Shard",
+    "fr": ""
+  },
+  {
+    "id": "S01168",
+    "en": "Lufenian Chime",
+    "fr": ""
+  },
+  {
+    "id": "S01169",
+    "en": "The Dragon King",
+    "fr": ""
+  },
+  {
+    "id": "S01170",
+    "en": "Miracle Worker",
+    "fr": ""
+  },
+  {
+    "id": "S01171",
+    "en": "Bookworm",
+    "fr": ""
+  },
+  {
+    "id": "S01172",
+    "en": "Arcade Rat",
+    "fr": ""
+  },
+  {
+    "id": "S01173",
+    "en": "Time Attacker",
+    "fr": ""
+  },
+  {
+    "id": "S01174",
+    "en": "I Love a Brawl",
+    "fr": ""
+  },
+  {
+    "id": "S01175",
+    "en": "The Road to Conquest",
+    "fr": ""
+  },
+  {
+    "id": "S01176",
+    "en": "World Champs",
+    "fr": ""
+  },
+  {
+    "id": "S01177",
+    "en": "Battle 'Em All",
+    "fr": ""
+  },
+  {
+    "id": "S01178",
+    "en": "World Warrior",
+    "fr": ""
+  },
+  {
+    "id": "S01179",
+    "en": "Hard Habit to Break",
+    "fr": ""
+  },
+  {
+    "id": "S01180",
+    "en": "Time for Some Action",
+    "fr": ""
+  },
+  {
+    "id": "S01181",
+    "en": "Two Piece and a Biscuit",
+    "fr": ""
+  },
+  {
+    "id": "S01182",
+    "en": "The Most Valiant of All",
+    "fr": ""
+  },
+  {
+    "id": "S01183",
+    "en": "Test One's Mettle",
+    "fr": ""
+  },
+  {
+    "id": "S01184",
+    "en": "Hit Where It Hurts",
+    "fr": ""
+  },
+  {
+    "id": "S01185",
+    "en": "Impenetrable Defense",
+    "fr": ""
+  },
+  {
+    "id": "S01186",
+    "en": "Artful Dodger",
+    "fr": ""
+  },
+  {
+    "id": "S01187",
+    "en": "Core Blimey",
+    "fr": ""
+  },
+  {
+    "id": "S01188",
+    "en": "Modus EX-perandi",
+    "fr": ""
+  },
+  {
+    "id": "S01189",
+    "en": "Out for Revenge",
+    "fr": ""
+  },
+  {
+    "id": "S01190",
+    "en": "Rejuvenation",
+    "fr": ""
+  },
+  {
+    "id": "S01191",
+    "en": "Go Out With a Bang",
+    "fr": ""
+  },
+  {
+    "id": "S01192",
+    "en": "Road Trip",
+    "fr": ""
+  },
+  {
+    "id": "S01193",
+    "en": "Tag-Team",
+    "fr": ""
+  },
+  {
+    "id": "S01194",
+    "en": "Suckerpunch",
+    "fr": ""
+  },
+  {
+    "id": "S01195",
+    "en": "Bravery Bandits",
+    "fr": ""
+  },
+  {
+    "id": "S01196",
+    "en": "Shilly-shally",
+    "fr": ""
+  },
+  {
+    "id": "S01197",
+    "en": "On the Level",
+    "fr": ""
+  },
+  {
+    "id": "S01198",
+    "en": "Greenhorn",
+    "fr": ""
+  },
+  {
+    "id": "S01199",
+    "en": "Intermediary",
+    "fr": ""
+  }
+]

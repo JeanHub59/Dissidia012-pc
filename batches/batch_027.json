@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S02600",
+    "en": "<U+0010>脁<U+FF81>　★Collect four to gain a skill.\n　★Colored aura surrounds you when attacking an orb.\n　★Color changes with each orb collected.\n　★Skill gained depends on the aura's color\n　　after collecting four orbs.<U+001B>\n\nThe color of the aura won't turn into anything\nbad, so hit those orbs with abandon, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S02601",
+    "en": "You're forced into battle if <U+0010>膁<U+FF01>manikins<U+001B> outside\nof the gateways attack and hit you. <U+0010>脁<U+FF81>If you\ndon't want to fight, stay away from them<U+001B>, kupo!\n\n<U+0010>脁<U+FF81>By initiating the attack, you can start the\nbattle with the enemy's bravery at zero<U+001B>, kupo.\n\n<U+0010>脁<U+FF81>If you escape a battle, you lose your KP by 20%<U+001B>,\nbut the enemy disappears, too, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S02602",
+    "en": "Talk to a moogle in the field to spend your KP\nto shop at the <U+0010>膁<U+FF01>Moogle Shops<U+001B>, kupo.\n\n<U+0010>脁<U+FF81>The merchandise lineup differs by branch<U+001B>, but\nthe <U+0010>膁<U+FF01>Rosetta Stone<U+001B> is sold in all shops. It adds\nan accessory slot! Highly recommended, kupo!\n\nThe apprentice who only sold rocks? While you were\n<U+0010>脁<U+FF81>earning KP<U+001B>, he's been working hard, too, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S02603",
+    "en": "The apprentice's shop has <U+0010>膁<U+FF01>limited items<U+001B>\nthat you can buy only one at a time, kupo.\n\nLimited items are added when:<U+0010>脁<U+FF81>\n・you have enough KP for the item to be stocked, and\n・the stock is scheduled to arrive that day<U+001B>.\n\nItems are stocked <U+0010>膁<U+FF01>the day after Bonus Day<U+001B>, kupo!\nCheck the <U+0010>膁<U+FF01>calendar<U+001B> on the customization screen, kupo.",
+    "fr": ""
+  },
+  {
+    "id": "S02604",
+    "en": "Oh, and keep this in mind, kupo.\nLimited items can be <U+0010>脁<U+FF81>things you can buy and\nthe shop will restock the following week<U+001B>,\nsuch as Elixirs, or <U+0010>脁<U+FF81>one-of-a-kind items<U+001B>,\nsuch as Summonstones, kupo.",
+    "fr": ""
+  },
+  {
+    "id": "S02605",
+    "en": "Oh yeah! Just like the shop in the customization menu,\nMoogle Shops have <U+0010>膁<U+FF01>special sale days<U+001B>, too, kupo!\n\nDiscount rates differ by item, but some items\ncan be purchased at <U+0010>脁<U+FF81>up to half price<U+001B>, kupo!\n\nSo which day is it, you ask?\n<U+0010>脁<U+FF81>Every Bonus Day is a special sale day<U+001B>, kupo!\nLooking forward to serving you, kupo.",
+    "fr": ""
+  },
+  {
+    "id": "S02606",
+    "en": "Gateways have a level of strength at which they are\nto be entered. <U+0010>膁<U+FF01>The bonus line<U+001B> indicates that level, kupo!\n\nFight battles at a level <U+0010>脁<U+FF81>lower than the bonus line\nto earn bonuses<U+001B>, kupo. But if your level is <U+0010>脁<U+FF81>over\nthe bonus line, you lose KP<U+001B>, kupo...\n\n<U+0010>膁<U+FF01>Adjust your level<U+001B> to earn KP in the gateways, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S02607",
+    "en": "In the 13th conflict, you can use <U+0010>膁<U+FF01>Teleport\nStones<U+001B> to enter Chaos's lair, kupo!\n\nApproach one and touch it to show the map;\npress <U+001E>ȁ to select your destination,\nand BAM! You're there, kupo!\n\nIf you see a lot of Teleport Stones, you might <U+0010>脁<U+FF81>gain\nmore destinations as you progress the story<U+001B>, kupo.",
+    "fr": ""
+  },
+  {
+    "id": "S02608",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁChange categories",
+    "fr": ""
+  },
+  {
+    "id": "S02609",
+    "en": "Use PP to obtain this item?",
+    "fr": ""
+  },
+  {
+    "id": "S02610",
+    "en": "You can now play as <U+0010>膁<U+FF01><U+0013><U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S02611",
+    "en": "<U+0013> help",
+    "fr": ""
+  },
+  {
+    "id": "S02612",
+    "en": "Alt 1 - <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02613",
+    "en": "Boost Level Up",
+    "fr": ""
+  },
+  {
+    "id": "S02614",
+    "en": "EXP Icon Boost Lv <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02615",
+    "en": "PP Icon Boost Lv <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02616",
+    "en": "Gil Icon Boost Lv <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02617",
+    "en": "AP Icon Boost Lv <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02618",
+    "en": "Icon Likelihood Lv <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02619",
+    "en": "Voice - <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02620",
+    "en": "Encounter Voice - <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02621",
+    "en": "Secret Voice - <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02622",
+    "en": "Unlock all Cutscenes",
+    "fr": ""
+  },
+  {
+    "id": "S02623",
+    "en": "Stage - <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02624",
+    "en": "Ruleset - <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02625",
+    "en": "Chaos (CPU)",
+    "fr": ""
+  },
+  {
+    "id": "S02626",
+    "en": "Story Mode - Skill Slots Lv <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02627",
+    "en": "Story Mode - Initial DP Bonus <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02628",
+    "en": "Colosseum - <U+0013> Unlocked",
+    "fr": ""
+  },
+  {
+    "id": "S02629",
+    "en": "Arcade Mode - <U+0013> Unlocked",
+    "fr": ""
+  },
+  {
+    "id": "S02630",
+    "en": "CPU Level Cap + <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02631",
+    "en": "[FFI] Set of 4",
+    "fr": ""
+  },
+  {
+    "id": "S02632",
+    "en": "[FFII] Set of 5",
+    "fr": ""
+  },
+  {
+    "id": "S02633",
+    "en": "[FFII] Set of 4",
+    "fr": ""
+  },
+  {
+    "id": "S02634",
+    "en": "[FFIII] Set of 4",
+    "fr": ""
+  },
+  {
+    "id": "S02635",
+    "en": "[FFIII] Set of 3",
+    "fr": ""
+  },
+  {
+    "id": "S02636",
+    "en": "[FFIV] Set of 2",
+    "fr": ""
+  },
+  {
+    "id": "S02637",
+    "en": "[FFIV] Set of 4",
+    "fr": ""
+  },
+  {
+    "id": "S02638",
+    "en": "[FFIV] Set of 3",
+    "fr": ""
+  },
+  {
+    "id": "S02639",
+    "en": "[FFV] Set of 3",
+    "fr": ""
+  },
+  {
+    "id": "S02640",
+    "en": "[FFV] Set of 4",
+    "fr": ""
+  },
+  {
+    "id": "S02641",
+    "en": "[FFVI] Set of 4",
+    "fr": ""
+  },
+  {
+    "id": "S02642",
+    "en": "[FFVII] Set of 2",
+    "fr": ""
+  },
+  {
+    "id": "S02643",
+    "en": "[FFVII] Set of 4",
+    "fr": ""
+  },
+  {
+    "id": "S02644",
+    "en": "[FFVIII] Set of 4",
+    "fr": ""
+  },
+  {
+    "id": "S02645",
+    "en": "[FFVIII] Set of 3",
+    "fr": ""
+  },
+  {
+    "id": "S02646",
+    "en": "[FFIX] Set of 4",
+    "fr": ""
+  },
+  {
+    "id": "S02647",
+    "en": "[FFIX] Set of 3",
+    "fr": ""
+  },
+  {
+    "id": "S02648",
+    "en": "[FFX] Set of 2",
+    "fr": ""
+  },
+  {
+    "id": "S02649",
+    "en": "[FFX] Set of 3",
+    "fr": ""
+  },
+  {
+    "id": "S02650",
+    "en": "[FFXI] Set of 4",
+    "fr": ""
+  },
+  {
+    "id": "S02651",
+    "en": "[FFXII] Set of 3",
+    "fr": ""
+  },
+  {
+    "id": "S02652",
+    "en": "Shop - Trade Accessories Added",
+    "fr": ""
+  },
+  {
+    "id": "S02653",
+    "en": "Shop - Pretty Princess Series Added",
+    "fr": ""
+  },
+  {
+    "id": "S02654",
+    "en": "Shop - Genji Series Added",
+    "fr": ""
+  },
+  {
+    "id": "S02655",
+    "en": "Shop - Diamond Ring Added",
+    "fr": ""
+  },
+  {
+    "id": "S02656",
+    "en": "Shop - Airship Course Added",
+    "fr": ""
+  },
+  {
+    "id": "S02657",
+    "en": "Shop - Falcon Course Added",
+    "fr": ""
+  },
+  {
+    "id": "S02658",
+    "en": "Shop - Invincible Course Added",
+    "fr": ""
+  },
+  {
+    "id": "S02659",
+    "en": "Shop - Lunar Whale Course Added",
+    "fr": ""
+  },
+  {
+    "id": "S02660",
+    "en": "Shop - Series 8 Added",
+    "fr": ""
+  },
+  {
+    "id": "S02661",
+    "en": "Shop - Series 9 Added",
+    "fr": ""
+  },
+  {
+    "id": "S02662",
+    "en": "Item Drop Rate Up",
+    "fr": ""
+  },
+  {
+    "id": "S02663",
+    "en": "Item Drop Rate Up (10 pack)",
+    "fr": ""
+  },
+  {
+    "id": "S02664",
+    "en": "Battlegen Rate Up",
+    "fr": ""
+  },
+  {
+    "id": "S02665",
+    "en": "Battlegen Rate Up (10 pack)",
+    "fr": ""
+  },
+  {
+    "id": "S02666",
+    "en": "Friend Reward Boost Lv <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02667",
+    "en": "Play Plan - Black Chocobo Course",
+    "fr": ""
+  },
+  {
+    "id": "S02668",
+    "en": "Play Plan - Fat Chocobo Course",
+    "fr": ""
+  },
+  {
+    "id": "S02669",
+    "en": "BGM - <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02670",
+    "en": "Online Match - Gain AP After Loss",
+    "fr": ""
+  },
+  {
+    "id": "S02671",
+    "en": "Online Match - Gain Gil After Loss",
+    "fr": ""
+  },
+  {
+    "id": "S02672",
+    "en": "Online Match - Gain Item After Loss",
+    "fr": ""
+  },
+  {
+    "id": "S02673",
+    "en": "Online Match - Gain Accessories After Loss",
+    "fr": ""
+  },
+  {
+    "id": "S02674",
+    "en": "Online Match - Battlegen OK",
+    "fr": ""
+  },
+  {
+    "id": "S02675",
+    "en": "Ghost Match - Battlegen OK",
+    "fr": ""
+  },
+  {
+    "id": "S02676",
+    "en": "Trade Component Drop OK",
+    "fr": ""
+  },
+  {
+    "id": "S02677",
+    "en": "Alt 2 - <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S02678",
+    "en": "Preset - Lv 50",
+    "fr": ""
+  },
+  {
+    "id": "S02679",
+    "en": "Preset - Lv 100",
+    "fr": ""
+  },
+  {
+    "id": "S02680",
+    "en": "Nostalgic Foes",
+    "fr": ""
+  },
+  {
+    "id": "S02681",
+    "en": "Memorable Enemies - 1",
+    "fr": ""
+  },
+  {
+    "id": "S02682",
+    "en": "Memorable Enemies - 2",
+    "fr": ""
+  },
+  {
+    "id": "S02683",
+    "en": "Esper Collection",
+    "fr": ""
+  },
+  {
+    "id": "S02684",
+    "en": "Airships - Set of 3",
+    "fr": ""
+  },
+  {
+    "id": "S02685",
+    "en": "[FFXIII] Set",
+    "fr": ""
+  },
+  {
+    "id": "S02686",
+    "en": "[FFXIV] Set",
+    "fr": ""
+  },
+  {
+    "id": "S02687",
+    "en": "[Avatar] Warrior of Light",
+    "fr": ""
+  },
+  {
+    "id": "S02688",
+    "en": "[Avatar] Firion",
+    "fr": ""
+  },
+  {
+    "id": "S02689",
+    "en": "[Avatar] Onion Knight",
+    "fr": ""
+  },
+  {
+    "id": "S02690",
+    "en": "[Avatar] Cecil",
+    "fr": ""
+  },
+  {
+    "id": "S02691",
+    "en": "[Avatar] Kain",
+    "fr": ""
+  },
+  {
+    "id": "S02692",
+    "en": "[Avatar] Bartz",
+    "fr": ""
+  },
+  {
+    "id": "S02693",
+    "en": "[Avatar] Terra",
+    "fr": ""
+  },
+  {
+    "id": "S02694",
+    "en": "[Avatar] Cloud",
+    "fr": ""
+  },
+  {
+    "id": "S02695",
+    "en": "[Avatar] Tifa",
+    "fr": ""
+  },
+  {
+    "id": "S02696",
+    "en": "[Avatar] Squall",
+    "fr": ""
+  },
+  {
+    "id": "S02697",
+    "en": "[Avatar] Laguna",
+    "fr": ""
+  },
+  {
+    "id": "S02698",
+    "en": "[Avatar] Zidane",
+    "fr": ""
+  },
+  {
+    "id": "S02699",
+    "en": "[Avatar] Tidus",
+    "fr": ""
+  }
+]

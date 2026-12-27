@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "K02500",
+    "en": "Antares",
+    "fr": ""
+  },
+  {
+    "id": "K02501",
+    "en": "Arcturus",
+    "fr": ""
+  },
+  {
+    "id": "K02502",
+    "en": "Fomalhaut",
+    "fr": ""
+  },
+  {
+    "id": "K02503",
+    "en": "Death Penalty",
+    "fr": ""
+  },
+  {
+    "id": "K02504",
+    "en": "Cypress Pole",
+    "fr": ""
+  },
+  {
+    "id": "K02505",
+    "en": "Six-fluted Pole",
+    "fr": ""
+  },
+  {
+    "id": "K02506",
+    "en": "Musk Stick",
+    "fr": ""
+  },
+  {
+    "id": "K02507",
+    "en": "Zephyr Pole",
+    "fr": ""
+  },
+  {
+    "id": "K02508",
+    "en": "Iron Fan",
+    "fr": ""
+  },
+  {
+    "id": "K02509",
+    "en": "Ivory Pole",
+    "fr": ""
+  },
+  {
+    "id": "K02510",
+    "en": "Eight-fluted Pole",
+    "fr": ""
+  },
+  {
+    "id": "K02511",
+    "en": "Dragon's Tail",
+    "fr": ""
+  },
+  {
+    "id": "K02512",
+    "en": "Mjollnir",
+    "fr": ""
+  },
+  {
+    "id": "K02513",
+    "en": "Supreme Pole",
+    "fr": ""
+  },
+  {
+    "id": "K02514",
+    "en": "Sakura",
+    "fr": ""
+  },
+  {
+    "id": "K02515",
+    "en": "Sasuke",
+    "fr": ""
+  },
+  {
+    "id": "K02516",
+    "en": "Kagenui",
+    "fr": ""
+  },
+  {
+    "id": "K02517",
+    "en": "Mimizuku",
+    "fr": ""
+  },
+  {
+    "id": "K02518",
+    "en": "Blurry Moon",
+    "fr": ""
+  },
+  {
+    "id": "K02519",
+    "en": "Flame Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02520",
+    "en": "Ice Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02521",
+    "en": "Demon Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02522",
+    "en": "Lustrous Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02523",
+    "en": "Thunder Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02524",
+    "en": "Dragon Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02525",
+    "en": "Master Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02526",
+    "en": "Hero's Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02527",
+    "en": "Chocobracelet",
+    "fr": ""
+  },
+  {
+    "id": "K02528",
+    "en": "Rune Armlet",
+    "fr": ""
+  },
+  {
+    "id": "K02529",
+    "en": "Imperial Guard",
+    "fr": ""
+  },
+  {
+    "id": "K02530",
+    "en": "Protective Armlet",
+    "fr": ""
+  },
+  {
+    "id": "K02531",
+    "en": "Dragon Armlet",
+    "fr": ""
+  },
+  {
+    "id": "K02532",
+    "en": "Mystile",
+    "fr": ""
+  },
+  {
+    "id": "K02533",
+    "en": "Seydlitz",
+    "fr": ""
+  },
+  {
+    "id": "K02534",
+    "en": "Battle Gloves",
+    "fr": ""
+  },
+  {
+    "id": "K02535",
+    "en": "Demon Gloves",
+    "fr": ""
+  },
+  {
+    "id": "K02536",
+    "en": "Thief Gloves",
+    "fr": ""
+  },
+  {
+    "id": "K02537",
+    "en": "Hades Gloves",
+    "fr": ""
+  },
+  {
+    "id": "K02538",
+    "en": "Dragon Gloves",
+    "fr": ""
+  },
+  {
+    "id": "K02539",
+    "en": "Bracer",
+    "fr": ""
+  },
+  {
+    "id": "K02540",
+    "en": "Giant's Gloves",
+    "fr": ""
+  },
+  {
+    "id": "K02541",
+    "en": "Borghertz's Hands",
+    "fr": ""
+  },
+  {
+    "id": "K02542",
+    "en": "Divine Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02543",
+    "en": "Darksteel Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02544",
+    "en": "Legion Scutum",
+    "fr": ""
+  },
+  {
+    "id": "K02545",
+    "en": "Januwiyah",
+    "fr": ""
+  },
+  {
+    "id": "K02546",
+    "en": "Riot Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02547",
+    "en": "Dynamis Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02548",
+    "en": "Ancile",
+    "fr": ""
+  },
+  {
+    "id": "K02549",
+    "en": "Aegis Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02550",
+    "en": "Green Beret",
+    "fr": ""
+  },
+  {
+    "id": "K02551",
+    "en": "Red Cap",
+    "fr": ""
+  },
+  {
+    "id": "K02552",
+    "en": "Dark Hat",
+    "fr": ""
+  },
+  {
+    "id": "K02553",
+    "en": "Tiger Mask",
+    "fr": ""
+  },
+  {
+    "id": "K02554",
+    "en": "Glass Mask",
+    "fr": ""
+  },
+  {
+    "id": "K02555",
+    "en": "Thief's Cap",
+    "fr": ""
+  },
+  {
+    "id": "K02556",
+    "en": "Dueling Mask",
+    "fr": ""
+  },
+  {
+    "id": "K02557",
+    "en": "Extension",
+    "fr": ""
+  },
+  {
+    "id": "K02558",
+    "en": "Lamia's Tiara",
+    "fr": ""
+  },
+  {
+    "id": "K02559",
+    "en": "Cat-ear Hood",
+    "fr": ""
+  },
+  {
+    "id": "K02560",
+    "en": "Hypnocrown",
+    "fr": ""
+  },
+  {
+    "id": "K02561",
+    "en": "Circlet",
+    "fr": ""
+  },
+  {
+    "id": "K02562",
+    "en": "Royal Crown",
+    "fr": ""
+  },
+  {
+    "id": "K02563",
+    "en": "Barbut",
+    "fr": ""
+  },
+  {
+    "id": "K02564",
+    "en": "Winged Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02565",
+    "en": "Burgonet",
+    "fr": ""
+  },
+  {
+    "id": "K02566",
+    "en": "Close Helmet",
+    "fr": ""
+  },
+  {
+    "id": "K02567",
+    "en": "Platinum Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02568",
+    "en": "Dragon's Crest",
+    "fr": ""
+  },
+  {
+    "id": "K02569",
+    "en": "Magepower Shishak",
+    "fr": ""
+  },
+  {
+    "id": "K02570",
+    "en": "Giant's Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02571",
+    "en": "Kaiser Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02572",
+    "en": "Grand Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02573",
+    "en": "Headgear",
+    "fr": ""
+  },
+  {
+    "id": "K02574",
+    "en": "Iron Visor",
+    "fr": ""
+  },
+  {
+    "id": "K02575",
+    "en": "Headguard",
+    "fr": ""
+  },
+  {
+    "id": "K02576",
+    "en": "Chakra Band",
+    "fr": ""
+  },
+  {
+    "id": "K02577",
+    "en": "Black Cowl",
+    "fr": ""
+  },
+  {
+    "id": "K02578",
+    "en": "Mystery Veil",
+    "fr": ""
+  },
+  {
+    "id": "K02579",
+    "en": "Oath Veil",
+    "fr": ""
+  },
+  {
+    "id": "K02580",
+    "en": "Bard's Tunic",
+    "fr": ""
+  },
+  {
+    "id": "K02581",
+    "en": "Power Vest",
+    "fr": ""
+  },
+  {
+    "id": "K02582",
+    "en": "Ninja Gear",
+    "fr": ""
+  },
+  {
+    "id": "K02583",
+    "en": "Black Garb",
+    "fr": ""
+  },
+  {
+    "id": "K02584",
+    "en": "Red Jacket",
+    "fr": ""
+  },
+  {
+    "id": "K02585",
+    "en": "Crimson Vest",
+    "fr": ""
+  },
+  {
+    "id": "K02586",
+    "en": "Brave Suit",
+    "fr": ""
+  },
+  {
+    "id": "K02587",
+    "en": "Sage's Surplice",
+    "fr": ""
+  },
+  {
+    "id": "K02588",
+    "en": "Gaia Gear",
+    "fr": ""
+  },
+  {
+    "id": "K02589",
+    "en": "Sage's Robe",
+    "fr": ""
+  },
+  {
+    "id": "K02590",
+    "en": "Luminous Robes",
+    "fr": ""
+  },
+  {
+    "id": "K02591",
+    "en": "Lordly Robes",
+    "fr": ""
+  },
+  {
+    "id": "K02592",
+    "en": "Rainbow Robes",
+    "fr": ""
+  },
+  {
+    "id": "K02593",
+    "en": "Linen Cuirass",
+    "fr": ""
+  },
+  {
+    "id": "K02594",
+    "en": "Assassin's Vest",
+    "fr": ""
+  },
+  {
+    "id": "K02595",
+    "en": "Mirage Vest",
+    "fr": ""
+  },
+  {
+    "id": "K02596",
+    "en": "Carabineer Mail",
+    "fr": ""
+  },
+  {
+    "id": "K02597",
+    "en": "Vishnu Vest",
+    "fr": ""
+  },
+  {
+    "id": "K02598",
+    "en": "Brigandine",
+    "fr": ""
+  },
+  {
+    "id": "K02599",
+    "en": "Flame Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02600",
+    "en": "Ice Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02601",
+    "en": "Shielded Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02602",
+    "en": "Demon Mail",
+    "fr": ""
+  },
+  {
+    "id": "K02603",
+    "en": "Platinum Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02604",
+    "en": "Dragon Mail",
+    "fr": ""
+  },
+  {
+    "id": "K02605",
+    "en": "Grand Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02606",
+    "en": "Giant's Harness",
+    "fr": ""
+  },
+  {
+    "id": "K02607",
+    "en": "Maximillian",
+    "fr": ""
+  },
+  {
+    "id": "K02608",
+    "en": "Bone Plate",
+    "fr": ""
+  },
+  {
+    "id": "K02609",
+    "en": "Enyo's Breastplate",
+    "fr": ""
+  },
+  {
+    "id": "K02610",
+    "en": "Shadow Plate",
+    "fr": ""
+  },
+  {
+    "id": "K02611",
+    "en": "Banded Chestplate",
+    "fr": ""
+  },
+  {
+    "id": "K02612",
+    "en": "Hydra Mail",
+    "fr": ""
+  },
+  {
+    "id": "K02613",
+    "en": "Valkyrie Plate",
+    "fr": ""
+  },
+  {
+    "id": "K02614",
+    "en": "Mirror Mail",
+    "fr": ""
+  },
+  {
+    "id": "K02615",
+    "en": "Viking Mail",
+    "fr": ""
+  },
+  {
+    "id": "K02616",
+    "en": "Demon's Vest",
+    "fr": ""
+  },
+  {
+    "id": "K02617",
+    "en": "Ribbon",
+    "fr": ""
+  },
+  {
+    "id": "K02618",
+    "en": "Super Ribbon",
+    "fr": ""
+  },
+  {
+    "id": "K02619",
+    "en": "Flame Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02620",
+    "en": "Braveheart",
+    "fr": ""
+  },
+  {
+    "id": "K02621",
+    "en": "Barbarian's Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02622",
+    "en": "Ogrekiller",
+    "fr": ""
+  },
+  {
+    "id": "K02623",
+    "en": "Viking Axe",
+    "fr": ""
+  },
+  {
+    "id": "K02624",
+    "en": "Gigant Axe",
+    "fr": ""
+  },
+  {
+    "id": "K02625",
+    "en": "Rebellion Army",
+    "fr": ""
+  },
+  {
+    "id": "K02626",
+    "en": "Longinus",
+    "fr": ""
+  },
+  {
+    "id": "K02627",
+    "en": "Diamond Mace",
+    "fr": ""
+  },
+  {
+    "id": "K02628",
+    "en": "Demon's Rod",
+    "fr": ""
+  },
+  {
+    "id": "K02629",
+    "en": "Mateus's Malice",
+    "fr": ""
+  },
+  {
+    "id": "K02630",
+    "en": "Tyrfing",
+    "fr": ""
+  },
+  {
+    "id": "K02631",
+    "en": "Royal Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02632",
+    "en": "Onion Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02633",
+    "en": "Calcite Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02634",
+    "en": "Bizarre Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02635",
+    "en": "Everdark",
+    "fr": ""
+  },
+  {
+    "id": "K02636",
+    "en": "Dark Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02637",
+    "en": "Dark Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02638",
+    "en": "Dark Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02639",
+    "en": "Dark Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02640",
+    "en": "Mythgraven Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02641",
+    "en": "Lustrous Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02642",
+    "en": "Lightbringer",
+    "fr": ""
+  },
+  {
+    "id": "K02643",
+    "en": "Cimmerian Edge",
+    "fr": ""
+  },
+  {
+    "id": "K02644",
+    "en": "Lilith Rod",
+    "fr": ""
+  },
+  {
+    "id": "K02645",
+    "en": "Asura's Rod",
+    "fr": ""
+  },
+  {
+    "id": "K02646",
+    "en": "Zeromus Shard",
+    "fr": ""
+  },
+  {
+    "id": "K02647",
+    "en": "Chocoblade",
+    "fr": ""
+  },
+  {
+    "id": "K02648",
+    "en": "Dayspring",
+    "fr": ""
+  },
+  {
+    "id": "K02649",
+    "en": "Dorgann's Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02650",
+    "en": "Ghido's Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02651",
+    "en": "Moore Branch",
+    "fr": ""
+  },
+  {
+    "id": "K02652",
+    "en": "Enuo's Scourge",
+    "fr": ""
+  },
+  {
+    "id": "K02653",
+    "en": "Chain Flail",
+    "fr": ""
+  },
+  {
+    "id": "K02654",
+    "en": "Morning Star",
+    "fr": ""
+  },
+  {
+    "id": "K02655",
+    "en": "Maduin's Horn",
+    "fr": ""
+  },
+  {
+    "id": "K02656",
+    "en": "Lamia's Flute",
+    "fr": ""
+  },
+  {
+    "id": "K02657",
+    "en": "Nephilim Flute",
+    "fr": ""
+  },
+  {
+    "id": "K02658",
+    "en": "Dancing Mad",
+    "fr": ""
+  },
+  {
+    "id": "K02659",
+    "en": "Buster Sword",
+    "fr": ""
+  },
+  {
+    "id": "K02660",
+    "en": "Force Stealer",
+    "fr": ""
+  },
+  {
+    "id": "K02661",
+    "en": "Butterfly Edge",
+    "fr": ""
+  },
+  {
+    "id": "K02662",
+    "en": "Fenrir",
+    "fr": ""
+  },
+  {
+    "id": "K02663",
+    "en": "Masamune Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02664",
+    "en": "Masamune",
+    "fr": ""
+  },
+  {
+    "id": "K02665",
+    "en": "One-Winged Angel",
+    "fr": ""
+  },
+  {
+    "id": "K02666",
+    "en": "Revolver",
+    "fr": ""
+  },
+  {
+    "id": "K02667",
+    "en": "Twin Lance",
+    "fr": ""
+  },
+  {
+    "id": "K02668",
+    "en": "Punishment",
+    "fr": ""
+  },
+  {
+    "id": "K02669",
+    "en": "Lionheart",
+    "fr": ""
+  },
+  {
+    "id": "K02670",
+    "en": "Valkyrie",
+    "fr": ""
+  },
+  {
+    "id": "K02671",
+    "en": "Cardinal",
+    "fr": ""
+  },
+  {
+    "id": "K02672",
+    "en": "Shooting Star",
+    "fr": ""
+  },
+  {
+    "id": "K02673",
+    "en": "Sargatanas",
+    "fr": ""
+  },
+  {
+    "id": "K02674",
+    "en": "The Tower",
+    "fr": ""
+  },
+  {
+    "id": "K02675",
+    "en": "Ozma's Splinter",
+    "fr": ""
+  },
+  {
+    "id": "K02676",
+    "en": "Punisher",
+    "fr": ""
+  },
+  {
+    "id": "K02677",
+    "en": "Whale Whisker",
+    "fr": ""
+  },
+  {
+    "id": "K02678",
+    "en": "Terra's Legacy",
+    "fr": ""
+  },
+  {
+    "id": "K02679",
+    "en": "Official Ball",
+    "fr": ""
+  },
+  {
+    "id": "K02680",
+    "en": "Striker",
+    "fr": ""
+  },
+  {
+    "id": "K02681",
+    "en": "Grand Slam",
+    "fr": ""
+  },
+  {
+    "id": "K02682",
+    "en": "World Champion",
+    "fr": ""
+  },
+  {
+    "id": "K02683",
+    "en": "Kaiser Knuckles",
+    "fr": ""
+  },
+  {
+    "id": "K02684",
+    "en": "Sin's Talon",
+    "fr": ""
+  },
+  {
+    "id": "K02685",
+    "en": "Sin's Fang",
+    "fr": ""
+  },
+  {
+    "id": "K02686",
+    "en": "Jupiter's Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02687",
+    "en": "Laevateinn",
+    "fr": ""
+  },
+  {
+    "id": "K02688",
+    "en": "Claustrum",
+    "fr": ""
+  },
+  {
+    "id": "K02689",
+    "en": "Demonsbane",
+    "fr": ""
+  },
+  {
+    "id": "K02690",
+    "en": "Deathbringer",
+    "fr": ""
+  },
+  {
+    "id": "K02691",
+    "en": "Chaos Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02692",
+    "en": "Highway Star",
+    "fr": ""
+  },
+  {
+    "id": "K02693",
+    "en": "Black Dragon Spear",
+    "fr": ""
+  },
+  {
+    "id": "K02694",
+    "en": "Holy Dragon Spear",
+    "fr": ""
+  },
+  {
+    "id": "K02695",
+    "en": "Abel's Lance",
+    "fr": ""
+  },
+  {
+    "id": "K02696",
+    "en": "Highwind",
+    "fr": ""
+  },
+  {
+    "id": "K02697",
+    "en": "Osafune",
+    "fr": ""
+  },
+  {
+    "id": "K02698",
+    "en": "Kotetsu",
+    "fr": ""
+  },
+  {
+    "id": "K02699",
+    "en": "Yoshiyuki",
+    "fr": ""
+  },
+  {
+    "id": "K02700",
+    "en": "Godhand",
+    "fr": ""
+  },
+  {
+    "id": "K02701",
+    "en": "Premium Heart",
+    "fr": ""
+  },
+  {
+    "id": "K02702",
+    "en": "Seventh Heaven",
+    "fr": ""
+  },
+  {
+    "id": "K02703",
+    "en": "High-Power Machine Gun",
+    "fr": ""
+  },
+  {
+    "id": "K02704",
+    "en": "Ragnarok Pistol",
+    "fr": ""
+  },
+  {
+    "id": "K02705",
+    "en": "Yevon's Will",
+    "fr": ""
+  },
+  {
+    "id": "K02706",
+    "en": "Yunalesca's Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02707",
+    "en": "Spira's Hope",
+    "fr": ""
+  },
+  {
+    "id": "K02708",
+    "en": "Koenigs Knuckles",
+    "fr": ""
+  },
+  {
+    "id": "K02709",
+    "en": "Spharai",
+    "fr": ""
+  },
+  {
+    "id": "K02710",
+    "en": "Glanzfaust",
+    "fr": ""
+  },
+  {
+    "id": "K02711",
+    "en": "Reks's Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02712",
+    "en": "Sword of Kings",
+    "fr": ""
+  },
+  {
+    "id": "K02713",
+    "en": "Zodiac Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02714",
+    "en": "Blazefire Saber",
+    "fr": ""
+  },
+  {
+    "id": "K02715",
+    "en": "Omega Weapon",
+    "fr": ""
+  },
+  {
+    "id": "K02716",
+    "en": "Zantetsuken",
+    "fr": ""
+  },
+  {
+    "id": "K02717",
+    "en": "Axis Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02718",
+    "en": "Enkindler",
+    "fr": ""
+  },
+  {
+    "id": "K02719",
+    "en": "Barrage Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02720",
+    "en": "Odin Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02721",
+    "en": "Talons of Despair",
+    "fr": ""
+  },
+  {
+    "id": "K02722",
+    "en": "Aegis of Strife",
+    "fr": ""
+  },
+  {
+    "id": "K02723",
+    "en": "Calamitous Rage",
+    "fr": ""
+  },
+  {
+    "id": "K02724",
+    "en": "Deafening Fissure",
+    "fr": ""
+  },
+  {
+    "id": "K02725",
+    "en": "Endless Oblivion",
+    "fr": ""
+  },
+  {
+    "id": "K02726",
+    "en": "Eternal Despair",
+    "fr": ""
+  },
+  {
+    "id": "K02727",
+    "en": "Phantasmal Abyss",
+    "fr": ""
+  },
+  {
+    "id": "K02728",
+    "en": "Cycle's End",
+    "fr": ""
+  },
+  {
+    "id": "K02729",
+    "en": "Air Anchor",
+    "fr": ""
+  },
+  {
+    "id": "K02730",
+    "en": "Chainsaw",
+    "fr": ""
+  },
+  {
+    "id": "K02731",
+    "en": "Drill",
+    "fr": ""
+  },
+  {
+    "id": "K02732",
+    "en": "Auto Crossbow",
+    "fr": ""
+  },
+  {
+    "id": "K02733",
+    "en": "Slasher",
+    "fr": ""
+  },
+  {
+    "id": "K02734",
+    "en": "Scorpion",
+    "fr": ""
+  },
+  {
+    "id": "K02735",
+    "en": "Full Metal Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02736",
+    "en": "Shell Armor",
+    "fr": ""
+  },
+  {
+    "id": "K02737",
+    "en": "Shell Shield",
+    "fr": ""
+  },
+  {
+    "id": "K02738",
+    "en": "Mage's Staff",
+    "fr": ""
+  },
+  {
+    "id": "K02739",
+    "en": "Hardedge",
+    "fr": ""
+  },
+  {
+    "id": "K02740",
+    "en": "Sun Blade",
+    "fr": ""
+  },
+  {
+    "id": "K02741",
+    "en": "Triton's Dagger",
+    "fr": ""
+  },
+  {
+    "id": "K02742",
+    "en": "Healing Helm",
+    "fr": ""
+  },
+  {
+    "id": "K02743",
+    "en": "Frying Pan",
+    "fr": ""
+  },
+  {
+    "id": "K02744",
+    "en": "Toque Blanche",
+    "fr": ""
+  },
+  {
+    "id": "K02745",
+    "en": "Kitchen Timer",
+    "fr": ""
+  },
+  {
+    "id": "K02746",
+    "en": "Iron Apron",
+    "fr": ""
+  },
+  {
+    "id": "K02747",
+    "en": "Nail Bat",
+    "fr": ""
+  },
+  {
+    "id": "K02748",
+    "en": "Skull Wristlet",
+    "fr": ""
+  },
+  {
+    "id": "K02749",
+    "en": "Spirit Band",
+    "fr": ""
+  }
+]

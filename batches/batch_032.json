@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S03100",
+    "en": "FFVIII - Force Your Way",
+    "fr": ""
+  },
+  {
+    "id": "S03101",
+    "en": "FFXIII - Blinded by Light",
+    "fr": ""
+  },
+  {
+    "id": "S03102",
+    "en": "FFI - Mt. Gulg",
+    "fr": ""
+  },
+  {
+    "id": "S03103",
+    "en": "FFIII - Let Me Know the Truth",
+    "fr": ""
+  },
+  {
+    "id": "S03104",
+    "en": "FFIV - Theme of Love",
+    "fr": ""
+  },
+  {
+    "id": "S03105",
+    "en": "FFV - Home, Sweet Home",
+    "fr": ""
+  },
+  {
+    "id": "S03106",
+    "en": "FFVI - Searching for Friends",
+    "fr": ""
+  },
+  {
+    "id": "S03107",
+    "en": "FFVII - Let the Battles Begin!",
+    "fr": ""
+  },
+  {
+    "id": "S03108",
+    "en": "FFVIII - Premonition",
+    "fr": ""
+  },
+  {
+    "id": "S03109",
+    "en": "FFIX - Not Alone",
+    "fr": ""
+  },
+  {
+    "id": "S03110",
+    "en": "FFX - A Fleeting Dream",
+    "fr": ""
+  },
+  {
+    "id": "S03111",
+    "en": "FFXI - Iron Colossus",
+    "fr": ""
+  },
+  {
+    "id": "S03112",
+    "en": "FFXII - The Battle for Freedom",
+    "fr": ""
+  },
+  {
+    "id": "S03113",
+    "en": "FFXIII - Nascent Requiem",
+    "fr": ""
+  },
+  {
+    "id": "S03114",
+    "en": "FFII - The Imperial Army",
+    "fr": ""
+  },
+  {
+    "id": "S03115",
+    "en": "FFV - Mambo de Chocobo",
+    "fr": ""
+  },
+  {
+    "id": "S03116",
+    "en": "FFIII - Battle 1",
+    "fr": ""
+  },
+  {
+    "id": "S03117",
+    "en": "FFIV - Battle 1",
+    "fr": ""
+  },
+  {
+    "id": "S03118",
+    "en": "FFIX - The Final Battle",
+    "fr": ""
+  },
+  {
+    "id": "S03119",
+    "en": "FFX - Summoned Beast Battle",
+    "fr": ""
+  },
+  {
+    "id": "S03120",
+    "en": "FFXI - A Realm of Emptiness",
+    "fr": ""
+  },
+  {
+    "id": "S03121",
+    "en": "FFXII - Esper Battle",
+    "fr": ""
+  },
+  {
+    "id": "S03122",
+    "en": "FFXIII - Saber's Edge",
+    "fr": ""
+  },
+  {
+    "id": "S03123",
+    "en": "Cantata Mortis & God in Fire",
+    "fr": ""
+  },
+  {
+    "id": "S03124",
+    "en": "FFIV - Suspicion",
+    "fr": ""
+  },
+  {
+    "id": "S03125",
+    "en": "FFVII - Tifa's Theme",
+    "fr": ""
+  },
+  {
+    "id": "S03126",
+    "en": "FFVIII - Julia",
+    "fr": ""
+  },
+  {
+    "id": "S03127",
+    "en": "FFX - Yuna's Theme",
+    "fr": ""
+  },
+  {
+    "id": "S03128",
+    "en": "FFXI - Ronfaure",
+    "fr": ""
+  },
+  {
+    "id": "S03129",
+    "en": "FFXII - East Dalmasca Desert",
+    "fr": ""
+  },
+  {
+    "id": "S03130",
+    "en": "FFXIII - The Archylte Steppe",
+    "fr": ""
+  },
+  {
+    "id": "S03131",
+    "en": "An Undocumented Battle",
+    "fr": ""
+  },
+  {
+    "id": "S03132",
+    "en": "FFI - Matoya's Cave",
+    "fr": ""
+  },
+  {
+    "id": "S03133",
+    "en": "FFII - Dungeon",
+    "fr": ""
+  },
+  {
+    "id": "S03134",
+    "en": "FFIII - Crystal Cave",
+    "fr": ""
+  },
+  {
+    "id": "S03135",
+    "en": "FFIV - Into the Darkness",
+    "fr": ""
+  },
+  {
+    "id": "S03136",
+    "en": "FFV - Dungeon",
+    "fr": ""
+  },
+  {
+    "id": "S03137",
+    "en": "FFVI - Phantom Forest",
+    "fr": ""
+  },
+  {
+    "id": "S03138",
+    "en": "FFVII - Forested Temple",
+    "fr": ""
+  },
+  {
+    "id": "S03139",
+    "en": "FFVIII - Find Your Way",
+    "fr": ""
+  },
+  {
+    "id": "S03140",
+    "en": "FFIX - A Place to Call Home",
+    "fr": ""
+  },
+  {
+    "id": "S03141",
+    "en": "FFX - Via Purifico",
+    "fr": ""
+  },
+  {
+    "id": "S03142",
+    "en": "FFXII - The Golmore Jungle",
+    "fr": ""
+  },
+  {
+    "id": "S03143",
+    "en": "FFXIII - The Hanging Edge",
+    "fr": ""
+  },
+  {
+    "id": "S03144",
+    "en": "Gate to the Rift",
+    "fr": ""
+  },
+  {
+    "id": "S03145",
+    "en": "Endless Horde",
+    "fr": ""
+  },
+  {
+    "id": "S03146",
+    "en": "Tension",
+    "fr": ""
+  },
+  {
+    "id": "S03147",
+    "en": "Final Resolve",
+    "fr": ""
+  },
+  {
+    "id": "S03148",
+    "en": "Counterattack",
+    "fr": ""
+  },
+  {
+    "id": "S03149",
+    "en": "The Threat",
+    "fr": ""
+  },
+  {
+    "id": "S03150",
+    "en": "Peace of Mind",
+    "fr": ""
+  },
+  {
+    "id": "S03151",
+    "en": "Event - 07",
+    "fr": ""
+  },
+  {
+    "id": "S03152",
+    "en": "Gentle Breath",
+    "fr": ""
+  },
+  {
+    "id": "S03153",
+    "en": "Reform",
+    "fr": ""
+  },
+  {
+    "id": "S03154",
+    "en": "Heroes",
+    "fr": ""
+  },
+  {
+    "id": "S03155",
+    "en": "FFXI - Heavens Tower",
+    "fr": ""
+  },
+  {
+    "id": "S03156",
+    "en": "You cannot select this character yet.",
+    "fr": ""
+  },
+  {
+    "id": "S03157",
+    "en": "[Paragon]\n　Crushes enemies with deft, balanced\n　sword techniques.",
+    "fr": ""
+  },
+  {
+    "id": "S03158",
+    "en": "[Nemesis]\n　Destroys foes with heavy attacks\n　from a multiform weapon.",
+    "fr": ""
+  },
+  {
+    "id": "S03159",
+    "en": "[Weapons Specialist]\n　Reels distant and aerial opponents in\n　for melee combat on solid ground.",
+    "fr": ""
+  },
+  {
+    "id": "S03160",
+    "en": "[Trap Master]\n　Ensnares foes, then batters them with\n　HP attacks.",
+    "fr": ""
+  },
+  {
+    "id": "S03161",
+    "en": "[Mystic Fencer]\n　Hails light, speedy attacks down upon\n　opponents.",
+    "fr": ""
+  },
+  {
+    "id": "S03162",
+    "en": "[Bane of Life]\n　Harries foes from afar with a wide\n　variety of HP attacking energy beams.",
+    "fr": ""
+  },
+  {
+    "id": "S03163",
+    "en": "[Split Soul]\n　Shifts between the opposing strengths\n　of paladin and dark knight.",
+    "fr": ""
+  },
+  {
+    "id": "S03164",
+    "en": "[Thaumaturge]\n　Uses techniques that simultaneously\n　strike physically and magically.",
+    "fr": ""
+  },
+  {
+    "id": "S03165",
+    "en": "[Mimic]\n　Mimes the attacks of his companions,\n　adding his own special touches.",
+    "fr": ""
+  },
+  {
+    "id": "S03166",
+    "en": "[Entropic Adversary]\n　Unmatched in guards and counters,\n　he draws foes to inevitable defeat.",
+    "fr": ""
+  },
+  {
+    "id": "S03167",
+    "en": "[Esperkin]\n　Fires spells that always find their mark.",
+    "fr": ""
+  },
+  {
+    "id": "S03168",
+    "en": "[Mad Mage] \n　Ensorcels opponents, confusing them\n　with unpredictable spells.",
+    "fr": ""
+  },
+  {
+    "id": "S03169",
+    "en": "[Buster Basher]\n　Can send foes flying with a single\n　swipe of his massive sword.",
+    "fr": ""
+  },
+  {
+    "id": "S03170",
+    "en": "[Focused Blade]\n　Uses peerless swordsmanship to\n　deliver precise strikes.",
+    "fr": ""
+  },
+  {
+    "id": "S03171",
+    "en": "[Relentless Revolver]\n　Corners enemies with chained combos.",
+    "fr": ""
+  },
+  {
+    "id": "S03172",
+    "en": "[Sorcerous Fusileer]\n　Keeps opponents at a distance with\n　magical barrages.",
+    "fr": ""
+  },
+  {
+    "id": "S03173",
+    "en": "[Aerial Ace]\n　Unequaled in midair combat.",
+    "fr": ""
+  },
+  {
+    "id": "S03174",
+    "en": "[Graceful Glider]\n　Can freely change his distance from\n　foes to set up devastating attacks.",
+    "fr": ""
+  },
+  {
+    "id": "S03175",
+    "en": "[Spry Striker]\n　Dazzles opponents with swift dodges\n　and speedy counters.",
+    "fr": ""
+  },
+  {
+    "id": "S03176",
+    "en": "[Brutal Blitzer]\n　His ferocious melee strikes can be\n　charged to savage extremes.",
+    "fr": ""
+  },
+  {
+    "id": "S03177",
+    "en": "[Chainspeller]\n　Batters foes with incredibly powerful\n　magical HP attacks.",
+    "fr": ""
+  },
+  {
+    "id": "S03178",
+    "en": "[EXecutioner] \n　Passes sentence from beneath the\n　Judge's helm.",
+    "fr": ""
+  },
+  {
+    "id": "S03179",
+    "en": "[Master of Bedlam]\n　Instills ultimate despair through the\n　power of chaos.",
+    "fr": ""
+  },
+  {
+    "id": "S03180",
+    "en": "[Tactical Striker]\n　Freely moves about in the air to\n　stay above his opponents.",
+    "fr": ""
+  },
+  {
+    "id": "S03181",
+    "en": "[Feint Brawler]\n　Batters foes with a flurry of quick punches\n　after disorienting them with feints.",
+    "fr": ""
+  },
+  {
+    "id": "S03182",
+    "en": "[Tactical Gunner]\n　Strategically attacks from long range,\n　utilizing his various firearms.",
+    "fr": ""
+  },
+  {
+    "id": "S03183",
+    "en": "[Grand Summoner]\n　Summons Aeons for varied attack\n　patterns.",
+    "fr": ""
+  },
+  {
+    "id": "S03184",
+    "en": "[Adroit Attacker]\n　Keeps opponents on their toes by\n　switching weapons quickly.",
+    "fr": ""
+  },
+  {
+    "id": "S03185",
+    "en": "[Paradigm Commando]\n　Uses one of three roles to adapt to\n　the pace of battle.",
+    "fr": ""
+  },
+  {
+    "id": "S03186",
+    "en": "[Combo Blitzer]\n　Effortlessly creates original combos\n　leading up to devastating finishers.",
+    "fr": ""
+  },
+  {
+    "id": "S03187",
+    "en": "[Frenzied Swordsman]\n　Strikes foes with a random weapon.\n　Damage dealt is unknown to all.",
+    "fr": ""
+  },
+  {
+    "id": "S03188",
+    "en": "[The Omega and the Alpha]\n　Instills boundless despair through the\n　power of chaos.",
+    "fr": ""
+  },
+  {
+    "id": "S03189",
+    "en": "Normal Mode",
+    "fr": ""
+  },
+  {
+    "id": "S03190",
+    "en": "Hard Mode",
+    "fr": ""
+  },
+  {
+    "id": "S03191",
+    "en": "Time Attack",
+    "fr": ""
+  },
+  {
+    "id": "S03192",
+    "en": "Defeat a lineup of 5 opponents.\nRewards await you if you can last 'til the end.",
+    "fr": ""
+  },
+  {
+    "id": "S03193",
+    "en": "Defeat a lineup of 8 opponents.\nOpponents are fiercer than in Normal Mode.",
+    "fr": ""
+  },
+  {
+    "id": "S03194",
+    "en": "Select a character to use to defeat 10 opponents\nin timed matches. The quicker you win, the better\nthe rewards.",
+    "fr": ""
+  },
+  {
+    "id": "S03195",
+    "en": "Applies the \"Official Rules\" preset rule to all modes.",
+    "fr": ""
+  },
+  {
+    "id": "S03196",
+    "en": "A mode for experienced DISSIDIA players.\nTry out the improved battle system!!",
+    "fr": ""
+  },
+  {
+    "id": "S03197",
+    "en": "A mode for experienced DISSIDIA players.\nSuggested for those you have mastered Normal mode.",
+    "fr": ""
+  },
+  {
+    "id": "S03198",
+    "en": "Trial Mode",
+    "fr": ""
+  },
+  {
+    "id": "S03199",
+    "en": "A mode for new players to DISSIDIA or\nthose who haven't played in a while.\nTest your skills here first!",
+    "fr": ""
+  }
+]

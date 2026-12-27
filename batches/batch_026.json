@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S02500",
+    "en": "If you want another way to trade data, you can\nobviously give a friend your own original quest\ndata directly, too!\n\nYou can transfer your original quest data onto\nyour PC to share with friends as well.\n\nEither way, you can't play quest data that includes a\nfeature you haven't unlocked yet, so be careful!",
+    "fr": ""
+  },
+  {
+    "id": "S02501",
+    "en": "<U+0010>膁<U+FF01>Original quests<U+001B> <U+0010>脁<U+FF81>expand the possibilities of\nDDFF to their fullest<U+001B>. There's no end to your\njourney as long as you keep creating new stories.\nI hope you enjoy this game for a really long time.",
+    "fr": ""
+  },
+  {
+    "id": "S02502",
+    "en": "<U+0010>膁<U+FF01>Battle Replay<U+001B> is a function <U+0010>脁<U+FF81>that saves video of your\nbattles so that you can watch them at any time!<U+001B>\n\nHere's how to save and watch replay videos.\n1: Set \"Save Battle Replays\" in <U+0010>膁<U+FF01>Options<U+001B> to on.\n2: During the battle results display of any battle,\n　 press <U+001E>、 to save a battle replay.\n3: From the \"Battle Replay\" option in the Creation\n　 menu, select \"Play/Edit\" to play your saved battles.",
+    "fr": ""
+  },
+  {
+    "id": "S02503",
+    "en": "You can view your battle replays from several angles.\nThis may <U+0010>脁<U+FF81>come in handy to research battles<U+001B>. Let's talk\nabout the different angles and some other controls.\n\n　<U+0010>脁<U+FF81><U+001E>Ⰱ: player 1's viewpoint\n　<U+001E>ⴁ: player 2's viewpoint<U+001B>\n\nThe first option is obviously from your viewpoint,\nwhile the second will show what your opponent saw.",
+    "fr": ""
+  },
+  {
+    "id": "S02504",
+    "en": "　<U+0010>脁<U+FF81><U+001E>⨁<U+001E>⬁: fixed camera 1/switch cameras\n　<U+001E>⠁: fixed camera 2/toggle free camera\n　<U+001E>⤁: fixed camera 3/toggle auto camera<U+001B>\n\nFixed cameras are set for each map, and\ngive you a new view of your battles. Remember,\nyou can use <U+001E>ȁ to switch between\ncameras.",
+    "fr": ""
+  },
+  {
+    "id": "S02505",
+    "en": "　<U+0010>脁<U+FF81><U+001E>ሁ: character view/camera rotation<U+001B>\n　The camera will rotate around the player's character\n　you selected before rotating the camera.\n\n　<U+0010>脁<U+FF81><U+001E>、: toggle menu display<U+001B>\n　This shows or hides HP and other information.\n\n　<U+0010>脁<U+FF81><U+001E>⸁: review edited replay data<U+001B>\n　...This is advanced stuff, so let's go over it in a bit.",
+    "fr": ""
+  },
+  {
+    "id": "S02506",
+    "en": "While playing battle replays, press either <U+001E>␁<U+001E>━ or\nopen up the pause menu to <U+0010>膁<U+FF01>enter Camera Edit\nMode<U+001B>, then press <U+001E>ⴁ+<U+001E>⸁ <U+0010>脁<U+FF81>to capture a screenshot.<U+001B>\n\nScreenshots are like pictures and save the action\nat any given moment.\n\nI'll go over some notes, so be sure to read them\nbefore trying this out.",
+    "fr": ""
+  },
+  {
+    "id": "S02507",
+    "en": "Press <U+001E>␁<U+001E>━ to enter Camera Edit Mode during replays\nand then press <U+001E>ⴁ+<U+001E>⸁ to capture the screen to the\nstorage media. You must have sufficient space on the\nstorage media.\n<U+0010>脁<U+FF81>\nScreenshots are kept in the /PSP/SCREENSHOT folder\nof the storage media<U+001B>. They're automatically saved,\nso you don't need to come up with a name for them.\nAlso note that screenshots are saved in <U+0010>脁<U+FF81>JPEG<U+001B> format.",
+    "fr": ""
+  },
+  {
+    "id": "S02508",
+    "en": "Want to look at screenshots through the system\nsoftware? Then exit the game, choose Photo,\nthen the storage media, and then select the\nproper folder to view a screenshot.\n\nUse the various cameras during battle replays to take\na pic of an awesome moment you normally wouldn't see!",
+    "fr": ""
+  },
+  {
+    "id": "S02509",
+    "en": "Huh? You want to upload your battle replays\nto show off to your unlucky pals who don't own DDFF?\nHahaha, interesting indeed.\n\nIf that's the case, <U+0010>脁<U+FF81>just export your\nbattle replay as an AVI file<U+001B>.\n\nIt's quite easy if you don't use Camera Edit, so\ncarefully listen to what I'm about to say.",
+    "fr": ""
+  },
+  {
+    "id": "S02510",
+    "en": "Select <U+0010>膁<U+FF01>Convert to AVI<U+001B> from the Creation menu\nand then load a file you would like to convert.\nDoing this will export the movie to your\n<U+0010>脁<U+FF81>/VIDEO<U+001B> folder of your storage media.\n\nMovies are saved in <U+0010>脁<U+FF81>AVI<U+001B> format, and are\nautomatically saved. You must have sufficient\nspace remaining on the storage media.",
+    "fr": ""
+  },
+  {
+    "id": "S02511",
+    "en": "Naturally, movies can be played through the system\nsoftware. Exit the game, choose Video, then the\nstorage media, and then the folder to play the file.\n\nNote that <U+0010>脁<U+FF81>in-progress cutscenes cannot be exported.<U+001B>\nWhat? You're interested in camera editing are you?\n\n...It's a difficult feature to master, but I'll explain it\nif you are interested.",
+    "fr": ""
+  },
+  {
+    "id": "S02512",
+    "en": "So curiosity over the forbidden camera editing feature\nhas brought another kitten along has it?\n\nJust as the name implies, Dissidia allows you to <U+0010>脁<U+FF81>take\ndata saved as battle replays and re-edit it into your\nown original movies<U+001B>.\n\nI'm warning you, <U+0010>Ɓ<U+FF01>you're entering forbidden territory<U+001B>.\n<U+0010>脁<U+FF81>How forbidden you ask? I've been turned into an imp!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02513",
+    "en": "Yet you still press on? <U+0010>脁<U+FF81>I take it you want to impress\nthe ladies with an amazing video...\n<U+001B>\nYour desire has struck a chord with me.\nThen I, the King of Figaro, and the world's\nbest machinist, shall do my best to explain\nthis feature. Although I won't be of much\nhelp since I'm an imp at the moment!",
+    "fr": ""
+  },
+  {
+    "id": "S02514",
+    "en": "Despite the fact that I'm an imp, you still want me to\nteach you about camera editing? <U+0010>脁<U+FF81>It might be\nquicker to connect to the internet, you know?<U+001B>\n\nFine, fine. I shall do my best.\n\nTo begin camera editing, load a battle replay and\n<U+0010>脁<U+FF81>select \"Camera Edit Mode\" from the pause menu\nor press <U+001E>␁<U+001E>━.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02515",
+    "en": "While in Camera Edit Mode, a <U+0010>膁<U+FF01>time bar<U+001B> runs across\nthe top of the screen. Below that is the <U+0010>膁<U+FF01>frame bar<U+001B>.\nEach line on the bar marks off 200 frames. The number\nat the top right is the <U+0010>膁<U+FF01>current frame<U+001B>.\n\nThe number beside the camera icon displays the\n<U+0010>脁<U+FF81>number of remaining camera cuts<U+001B>. You may use\nup to 200 cuts in each edited replay.",
+    "fr": ""
+  },
+  {
+    "id": "S02516",
+    "en": "Here is the general flow of editing cutscenes:<U+0010>脁<U+FF81>\n1: Record camera data on the replay frame bar by\n　　pressing <U+001E>Ⰱ to scroll through the frames<U+001B>\n　　(data cannot be rewound during recording, you'll\n　　 need to start over to change a cut).\n<U+0010>脁<U+FF81>2: After editing, save the replay data.\n3: After selecting \"Play/Edit,\" press <U+001E>⸁ and select\n　　Camera Edit Data Replay Mode to view your edited\n　　masterpiece!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02517",
+    "en": "If the help text disappears while you're editing, press\n<U+001E>ⴁ to bring them right back up.\nWhile editing, the controls are as follows:\n<U+0010>脁<U+FF81>\n<U+001E>ሁ: adjust X+Y axis\n<U+001E>ȁ: rotate camera\n<U+001E>Ⰱ: frame advance\n<U+001E>ⴁ: switch movement controls (can press and hold)<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02518",
+    "en": "<U+0010>脁<U+FF81><U+001E>老: save camera data\n<U+001E>脁: reset camera\n<U+001E>⸁: switch camera edit mode\n<U+001E>、: delete camera data\n<U+001E>␁<U+001E>━: switch preview output\n<U+001E>☁<U+001E>✁: pause menu<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02519",
+    "en": "<U+0010>脁<U+FF81><U+001E>ⴁ+<U+001E>ሁ: adjust X+Z axis\n<U+001E>ⴁ+<U+001E>ȁ: roll/zoom\n<U+001E>ⴁ+<U+001E>脁: reset camera angle\n<U+001E>ⴁ+<U+001E>Ⰱ: save current camera data\n<U+001E>ⴁ+<U+001E>老: cut selected frame\n<U+001E>ⴁ+<U+001E>、: delete frame<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02520",
+    "en": "I've put together information on the different\ncameras you may record data from. I've split up\nthe controls for each camera by type, as the controls\ndiffer slightly, so you should find this useful.\n\n<U+0010>膁<U+FF01>★Stationary Camera<U+001B>\n<U+0010>脁<U+FF81>+ 01/Free Camera<U+001B>\n　　This camera can be freely positioned,\n　　but won't move once set.",
+    "fr": ""
+  },
+  {
+    "id": "S02521",
+    "en": "<U+0010>膁<U+FF01>★Moveable Cameras<U+001B>\n<U+0010>脁<U+FF81>+ 02/Player 1 Camera<U+001B>\n　　Camera that focuses primarily on player 1.\n<U+0010>脁<U+FF81>+ 03/Player 2 Camera<U+001B>\n　　Camera that focuses primarily on player 2.\n<U+0010>脁<U+FF81>+ 04/Both Players 1 and 2<U+001B>\n　　Camera positioned to see both players 1 and 2.\n　　But if players 1 and 2 get too far away from\n　　each other, a blank battlefield will be shown.",
+    "fr": ""
+  },
+  {
+    "id": "S02522",
+    "en": "<U+0010>膁<U+FF01>★Auxiliary Cameras<U+001B>\n　Normally frames will switch between multiple cameras,\n　but if you set an auxiliary camera, the camera will\n　move to get a shot for a set period of time.\n　Try them out to see how useful they are.\n\n<U+0010>脁<U+FF81>+ 05/Additional Free Camera<U+001B>\n　　Auxiliary camera that can be freely positioned.",
+    "fr": ""
+  },
+  {
+    "id": "S02523",
+    "en": "<U+0010>脁<U+FF81>+ 06/Additional Player 1 Camera<U+001B>\n　　Auxiliary camera focusing primarily on player 1.\n<U+0010>脁<U+FF81>+ 07/Additional Player 2 Camera<U+001B>\n　　Auxiliary camera focusing primarily on player 2.\n<U+0010>脁<U+FF81>+ 08/Additional Both Players<U+001B>\n　　Auxiliary camera positioned to see both players.",
+    "fr": ""
+  },
+  {
+    "id": "S02524",
+    "en": "<U+0010>膁<U+FF01>★Battle Cameras<U+001B>\n<U+0010>脁<U+FF81>+ 09/Battlecam: Player 1<U+001B>\n<U+0010>脁<U+FF81>+ 10/Battlecam: Player 2<U+001B>\n　Cameras showing each respective player's viewpoint.\n\nThat is all I can do in my current imp form. My saucer's\ndrying up... Camera editing is a thorny path to take, but\nthe troubles are worth it once you master editing. I hope\nthat your efforts create a masterpiece for all to adore.",
+    "fr": ""
+  },
+  {
+    "id": "S02525",
+    "en": "The Twelfth Cycle",
+    "fr": ""
+  },
+  {
+    "id": "S02526",
+    "en": "An Untold Tale",
+    "fr": ""
+  },
+  {
+    "id": "S02527",
+    "en": "Reports",
+    "fr": ""
+  },
+  {
+    "id": "S02528",
+    "en": "In the midst of battle, Cosmos recalls her warriors to Sanctuary.",
+    "fr": ""
+  },
+  {
+    "id": "S02529",
+    "en": "Cosmos entrusts her warriors with a special \"power\" at Sanctuary.",
+    "fr": ""
+  },
+  {
+    "id": "S02530",
+    "en": "Vaan successfully flees from the hordes of manikins...",
+    "fr": ""
+  },
+  {
+    "id": "S02531",
+    "en": "Laguna ends up within a gateway during his return to Sanctuary...",
+    "fr": ""
+  },
+  {
+    "id": "S02532",
+    "en": "Yuna heads eastward with Jecht. There she meets...",
+    "fr": ""
+  },
+  {
+    "id": "S02533",
+    "en": "Lightning arrives at the Cornelia Plains, where Sanctuary is located.",
+    "fr": ""
+  },
+  {
+    "id": "S02534",
+    "en": "Kain works behind the scenes to prevent the warriors' demise.",
+    "fr": ""
+  },
+  {
+    "id": "S02535",
+    "en": "Fighting the manikins alone, Tifa decides to rush back to Sanctuary.",
+    "fr": ""
+  },
+  {
+    "id": "S02536",
+    "en": "Following the manikins' \"aura\", our heroes reach the land of discord.",
+    "fr": ""
+  },
+  {
+    "id": "S02537",
+    "en": "Difficulty: ★☆☆☆☆",
+    "fr": ""
+  },
+  {
+    "id": "S02538",
+    "en": "Difficulty: ★★★★★",
+    "fr": ""
+  },
+  {
+    "id": "S02539",
+    "en": "Difficulty: ★★★☆☆",
+    "fr": ""
+  },
+  {
+    "id": "S02540",
+    "en": "Difficulty: ★★☆☆☆",
+    "fr": ""
+  },
+  {
+    "id": "S02541",
+    "en": "Difficulty: ★★★★☆",
+    "fr": ""
+  },
+  {
+    "id": "S02542",
+    "en": "Difficulty: ★★★★★★",
+    "fr": ""
+  },
+  {
+    "id": "S02543",
+    "en": "<U+001E>、Highlight",
+    "fr": ""
+  },
+  {
+    "id": "S02544",
+    "en": "Party cannot be changed.\nArrange party alignment and confirm.",
+    "fr": ""
+  },
+  {
+    "id": "S02545",
+    "en": "Select members to join your party.\nMembers can be used as Assist Characters.",
+    "fr": ""
+  },
+  {
+    "id": "S02546",
+    "en": "Select members to join your party.\nEvents will not be affected.",
+    "fr": ""
+  },
+  {
+    "id": "S02547",
+    "en": "Play this story?\n<U+0010>ā<U+FF81><U+001E>⸁: Open the Customization menu.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02548",
+    "en": "Depart on a journey?",
+    "fr": ""
+  },
+  {
+    "id": "S02549",
+    "en": "There is a story in progress.",
+    "fr": ""
+  },
+  {
+    "id": "S02550",
+    "en": "Continue",
+    "fr": ""
+  },
+  {
+    "id": "S02551",
+    "en": "Return to story selection menu.",
+    "fr": ""
+  },
+  {
+    "id": "S02552",
+    "en": "Continue this story?",
+    "fr": ""
+  },
+  {
+    "id": "S02553",
+    "en": "Restart this story?",
+    "fr": ""
+  },
+  {
+    "id": "S02554",
+    "en": "Do you wish to abandon the\ncurrent story in progress?",
+    "fr": ""
+  },
+  {
+    "id": "S02555",
+    "en": "Chapter 1",
+    "fr": ""
+  },
+  {
+    "id": "S02556",
+    "en": "Chapter 2",
+    "fr": ""
+  },
+  {
+    "id": "S02557",
+    "en": "Chapter 3",
+    "fr": ""
+  },
+  {
+    "id": "S02558",
+    "en": "Chapter 4",
+    "fr": ""
+  },
+  {
+    "id": "S02559",
+    "en": "Chapter 5",
+    "fr": ""
+  },
+  {
+    "id": "S02560",
+    "en": "Chapter 6",
+    "fr": ""
+  },
+  {
+    "id": "S02561",
+    "en": "Chapter 7",
+    "fr": ""
+  },
+  {
+    "id": "S02562",
+    "en": "Chapter 8",
+    "fr": ""
+  },
+  {
+    "id": "S02563",
+    "en": "A new tale has been added to Story Mode!",
+    "fr": ""
+  },
+  {
+    "id": "S02564",
+    "en": "A new report has been added!",
+    "fr": ""
+  },
+  {
+    "id": "S02565",
+    "en": "A new tale has been added to the Reports!",
+    "fr": ""
+  },
+  {
+    "id": "S02566",
+    "en": "<U+0010>ā<U+FF81>[Bonus Line: Lv 2]<U+001B>\nPlay this story?",
+    "fr": ""
+  },
+  {
+    "id": "S02567",
+    "en": "<U+0010>ā<U+FF81>[Bonus Line: Lv 23]<U+001B>\nPlay this story?",
+    "fr": ""
+  },
+  {
+    "id": "S02568",
+    "en": "<U+0010>ā<U+FF81>[Bonus Line: Lv 14]<U+001B>\nPlay this story?",
+    "fr": ""
+  },
+  {
+    "id": "S02569",
+    "en": "Destination",
+    "fr": ""
+  },
+  {
+    "id": "S02570",
+    "en": "Back <U+001E>⼁",
+    "fr": ""
+  },
+  {
+    "id": "S02571",
+    "en": "Teleport?",
+    "fr": ""
+  },
+  {
+    "id": "S02572",
+    "en": "Castle Cornelia",
+    "fr": ""
+  },
+  {
+    "id": "S02573",
+    "en": "Pravoka",
+    "fr": ""
+  },
+  {
+    "id": "S02574",
+    "en": "Crescent Lake",
+    "fr": ""
+  },
+  {
+    "id": "S02575",
+    "en": "Elven Castle",
+    "fr": ""
+  },
+  {
+    "id": "S02576",
+    "en": "Marsh Cave",
+    "fr": ""
+  },
+  {
+    "id": "S02577",
+    "en": "Melmond",
+    "fr": ""
+  },
+  {
+    "id": "S02578",
+    "en": "Cavern of Earth",
+    "fr": ""
+  },
+  {
+    "id": "S02579",
+    "en": "Lufenia",
+    "fr": ""
+  },
+  {
+    "id": "S02580",
+    "en": "Mirage Tower",
+    "fr": ""
+  },
+  {
+    "id": "S02581",
+    "en": "Gaia",
+    "fr": ""
+  },
+  {
+    "id": "S02582",
+    "en": "Citadel of Trials",
+    "fr": ""
+  },
+  {
+    "id": "S02583",
+    "en": "Dragon Caves",
+    "fr": ""
+  },
+  {
+    "id": "S02584",
+    "en": "Onrac",
+    "fr": ""
+  },
+  {
+    "id": "S02585",
+    "en": "Shinryu's Isle",
+    "fr": ""
+  },
+  {
+    "id": "S02586",
+    "en": "Western Keep",
+    "fr": ""
+  },
+  {
+    "id": "S02587",
+    "en": "World Map",
+    "fr": ""
+  },
+  {
+    "id": "S02588",
+    "en": "◆The Basics",
+    "fr": ""
+  },
+  {
+    "id": "S02589",
+    "en": "◆Saves",
+    "fr": ""
+  },
+  {
+    "id": "S02590",
+    "en": "◆Light Orbs (Powers of the Dead)",
+    "fr": ""
+  },
+  {
+    "id": "S02591",
+    "en": "◆Battles",
+    "fr": ""
+  },
+  {
+    "id": "S02592",
+    "en": "◆Moogle Shops",
+    "fr": ""
+  },
+  {
+    "id": "S02593",
+    "en": "◆Bonus Lines",
+    "fr": ""
+  },
+  {
+    "id": "S02594",
+    "en": "◆Teleport Stones",
+    "fr": ""
+  },
+  {
+    "id": "S02595",
+    "en": "Now let's go over the basic world map controls, kupo!\n<U+0010>脁<U+FF81>\n　・<U+001E>⼁: Attack\n　・<U+001E>㄁: Dodge/Enter Gateway\n　・<U+001E>Ⰱ<U+001E>ⴁ: Rotate camera\n　・<U+001E>␁<U+001E>━: Bring up world map\n<U+001B>\nWhen you see a button icon appear, press it\nto enact a conditional action, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S02596",
+    "en": "Honestly, I want to stay outside where it's safe,\nkupo...but then the fight would never end, kupo!\nYou can progress the story by <U+0010>脁<U+FF81>unlocking gateways,\nkupo<U+001B>.\n\nIf you get lost, remember to look for\n<U+0010>脁<U+FF81>black-trimmed gateways emitting red light<U+001B>, kupo!\nRed gateways have to be explored to progress\nthe story; there's no getting around it, kupo.",
+    "fr": ""
+  },
+  {
+    "id": "S02597",
+    "en": "Another type of gateway you'll see are the\n<U+0010>脁<U+FF81>blue gateways<U+001B>, kupo. These don't\naffect the story, but can be <U+0010>脁<U+FF81>reentered as\nmany times as you like<U+001B>, kupo.\nThese gateways are also known to have the\n<U+0010>膁<U+FF01>Stigma of Chaos<U+001B> <U+0010>脁<U+FF81>right by the entrance<U+001B>, kupo.\n\nIn either case, <U+0010>脁<U+FF81>you can return to\nthe world map by selecting \"Exit Gateway\"<U+001B>, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S02598",
+    "en": "If you want to exit the Story Mode, press <U+0010>膁<U+FF01>Save and Quit<U+001B>,\nkupo. It's a useful feature that saves all your progress\nand allows you to try out the other game modes, kupo!\n\nBut you can only save <U+0010>脁<U+FF81>once per battle<U+001B>, so if you're\nplaying another chapter, you'll lose your existing save,\nkupo.\n\nOh, but <U+0010>脁<U+FF81>any prizes you've received will be kept<U+001B>, kupo!",
+    "fr": ""
+  },
+  {
+    "id": "S02599",
+    "en": "The <U+0010>膁<U+FF01>orbs of light<U+001B> you see everywhere\n<U+0010>脁<U+FF81>turn into power if you attack them<U+001B>, kupo.\n\nNothing happens with just one orb, but you'll <U+0010>脁<U+FF81>\ngain a skill if you collect four orbs<U+001B>, kupo!\nThey seem to create a <U+0010>膁<U+FF01>chain skill<U+001B>.\n\nEven I don't know the exact principles, but I'll\nsummarize what I do know, kupo!",
+    "fr": ""
+  }
+]

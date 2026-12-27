@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S01600",
+    "en": "Spend at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B> PP in the PP Catalog.\n(Current: <U+0013> PP)",
+    "fr": ""
+  },
+  {
+    "id": "S01601",
+    "en": "PP Catalog at least\n<U+0010>Ɓ<U+FF01><U+0013><U+001B>% complete.\n(Current: <U+0013>% complete)",
+    "fr": ""
+  },
+  {
+    "id": "S01602",
+    "en": "Hint: <U+0010>Ɓ<U+FF01>No matter how long\nit takes<U+001B> to meet you",
+    "fr": ""
+  },
+  {
+    "id": "S01603",
+    "en": "Hint: A <U+0010>Ɓ<U+FF01>secret<U+001B> shop",
+    "fr": ""
+  },
+  {
+    "id": "S01604",
+    "en": "Hint: <U+0010>Ɓ<U+FF01>Ring ring<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S01605",
+    "en": "Hint: The <U+0010>Ɓ<U+FF01>monster's<U+001B> gravestone",
+    "fr": ""
+  },
+  {
+    "id": "S01606",
+    "en": "Hint: <U+0010>Ɓ<U+FF01>Strength<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S01607",
+    "en": "Hint: Forgotten <U+0010>Ɓ<U+FF01>treasure<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S01608",
+    "en": "Hint: An unsurmountable <U+0010>Ɓ<U+FF01>triumph<U+001B> alone",
+    "fr": ""
+  },
+  {
+    "id": "S01609",
+    "en": "Hint: Something was <U+0010>Ɓ<U+FF01>happening<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S01610",
+    "en": "Hint: Risky <U+0010>Ɓ<U+FF01>kupo<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S01611",
+    "en": "Hint: <U+0010>Ɓ<U+FF01>Lufenian Lute<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S01612",
+    "en": "Receive at least <U+0010>Ɓ<U+FF01><U+0013><U+001B>\ntemporary help messages.\n(Current: <U+0013> messages)",
+    "fr": ""
+  },
+  {
+    "id": "S01613",
+    "en": "Accomplishments",
+    "fr": ""
+  },
+  {
+    "id": "S01614",
+    "en": "◆Accomplishment Fundamentals",
+    "fr": ""
+  },
+  {
+    "id": "S01615",
+    "en": "◆Categories and Progress",
+    "fr": ""
+  },
+  {
+    "id": "S01616",
+    "en": "◆Unlocking Accomplishments",
+    "fr": ""
+  },
+  {
+    "id": "S01617",
+    "en": "◆Secret Accomplishments",
+    "fr": ""
+  },
+  {
+    "id": "S01618",
+    "en": "I am Biggs, with the imperial army.\nAllow me to explain the basics of <U+0010>膁<U+FF01>accomplishments<U+001B>!\n\nAccomplishments are <U+0010>脁<U+FF81>tasks you've completed and\nreceived rewards for while playing DDFF<U+001B>.\n\nThe accomplishment conditions vary from beating\nStory Mode, to battling a number of times, to\nhow many items you've obtained.",
+    "fr": ""
+  },
+  {
+    "id": "S01619",
+    "en": "Apprehensive about the many accomplishments?\n<U+0010>脁<U+FF81>Don't worry! You receive rewards automatically\nwhen you meet a condition!<U+001B>\n\nHighlight an accomplishment to bring up the <U+0010>脁<U+FF81>conditions\nand reward on the left side of the screen<U+001B>, and\npress <U+001E>、 to switch to a list of rewards.\n\nThat it, Wedge? I covered the basics, right? Right!?",
+    "fr": ""
+  },
+  {
+    "id": "S01620",
+    "en": "...What happened to your personality? Tryin' to be\nsomeone else now? Or were you scared of being\nrelieved of your duties?\n\nI'll cover the icons next to the number, which indicate\nthe <U+0010>膁<U+FF01>condition categories<U+001B>.\n　<U+0010>脁<U+FF81><U+0015>∑ These are battle conditions.\n　<U+0015>− These are game system conditions.\n　<U+0015>∓ These are other conditions.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S01621",
+    "en": "The <U+0010>脁<U+FF81>gauge next to the condition icon shows your\nprogress<U+001B>. For example, if a condition is to participate\nin at least 500 battles and you've participated in 250\nbattles, the gauge will be half full. Once the gauge\nis full, you'll receive a reward for your efforts.",
+    "fr": ""
+  },
+  {
+    "id": "S01622",
+    "en": "Uh..huh... That is correct, sir... Yes...\n(No one'll be able to tell us apart if I speak normally...)\n\nHere're a few ways to have accomplishments shown.\n<U+0010>脁<U+FF81>\n　+ display if over 50% complete\n　+ display only if 100% complete<U+001B>\n\nThese are the main conditions to keep in mind.",
+    "fr": ""
+  },
+  {
+    "id": "S01623",
+    "en": "You don't need to look at the list all the time,\nbecause the <U+0010>脁<U+FF81>customization menu will alert you when\nyou should view the list<U+001B>.\n\nTake a quick look when you see a notice and you'll be\nfine. If you keep the conditions in mind, you should\nbe able to have a bunch of accomplishments in no time.\n\nHuh? That's not enough info on the conditions?",
+    "fr": ""
+  },
+  {
+    "id": "S01624",
+    "en": "Like Biggs said, some accomplishments only give you\n<U+0010>脁<U+FF81>hints to fulfilling them<U+001B>.\n\nThose fall under the <U+0010>膁<U+FF01>secret accomplishment<U+001B>\ncategory. <U+0010>脁<U+FF81>They say you receive a player icon\nif you meet the conditions<U+001B>.\n\nThat's all we can disclose. It seems that <U+0010>膁<U+FF01>plenty of new\naccomplishments have been added<U+001B>. Good luck to you!",
+    "fr": ""
+  },
+  {
+    "id": "S01625",
+    "en": "Battlegen",
+    "fr": ""
+  },
+  {
+    "id": "S01626",
+    "en": "◆Battlegen Fundamentals",
+    "fr": ""
+  },
+  {
+    "id": "S01627",
+    "en": "◆What Is Battlegen?",
+    "fr": ""
+  },
+  {
+    "id": "S01628",
+    "en": "◆The Battlegen List",
+    "fr": ""
+  },
+  {
+    "id": "S01629",
+    "en": "◆About the Enemy Info Screen",
+    "fr": ""
+  },
+  {
+    "id": "S01630",
+    "en": "◆How to Boost Your Chances of Battlegen",
+    "fr": ""
+  },
+  {
+    "id": "S01631",
+    "en": "◆Battlegen Online",
+    "fr": ""
+  },
+  {
+    "id": "S01632",
+    "en": "I am Jihl Nabaat of the PSICOM Division. Don't\nhesitate to ask me about <U+0010>膁<U+FF01>Battlegen<U+001B>.\n\nBattlegen refers to when <U+0010>脁<U+FF81>accessories form during\nbattle<U+001B>. This is called \"creation.\"\n\nSome say this occurs when strong powers collide and\ncrystallize. Whatever the cause, it is important to\nunderstand how and what will be formed.",
+    "fr": ""
+  },
+  {
+    "id": "S01633",
+    "en": "The following conditions can all be reviewed\non this menu.\n<U+0010>脁<U+FF81>\n　・Which character or stage will create an accessory.\n　・Which actions will create an accessory.\n　・The probability of creating an accessory.\n　・Which accessory is created.<U+001B>\n\nAny questions?",
+    "fr": ""
+  },
+  {
+    "id": "S01634",
+    "en": "Nabaat... your report is lacking in detail.\nTake the following actions to obtain a <U+0010>膁<U+FF01>Battlegen<U+001B>.\nI shall go over the icons as well, so take careful aim.\n\n　<U+001E>ᰁ: Performing <U+001E>⼁ BRV attacks\n　<U+001E>ᬁ: Performing <U+001E>、 HP attacks\n　<U+001E>ḁ: Breaking opponent's bravery\n　<U+001E>ᴁ: Destroying parts of the stage or using\n　　Wall Rush on an opponent",
+    "fr": ""
+  },
+  {
+    "id": "S01635",
+    "en": "For instance, if the list details <U+0010>脁<U+FF81><U+001E>ᬁ Hero's Desire 20%<U+001B>,\nwith the \"Target\" listed as the \"Warrior of Light,\" <U+0010>脁<U+FF81>\nyou have a 20% chance of obtaining the \"Hero's Desire\"\naccessory when you use a <U+001E>⼁ attack against the\nWarrior of Light<U+001B>.\n\nA message should appear if you are successful in\ncreating an accessory, and you will obtain that\naccessory if you are <U+0010>脁<U+FF81>victorious in battle<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01636",
+    "en": "Director Rosch, please be careful how you address\nothers while on duty.\n\nWell then, let's go over the list of Battlegen we have.\n<U+0010>脁<U+FF81>Not all hints are viewable from the beginning<U+001B>.\n\n<U+0010>脁<U+FF81>New entries to the list are often added when you\nsuccessfully create an accessory<U+001B>, so pay close\nattention to the messages in battle.",
+    "fr": ""
+  },
+  {
+    "id": "S01637",
+    "en": "For those poor souls who can't seem to remember the\nconditions and chances of a Battlegen occurring, I\nsuggest <U+0010>脁<U+FF81>reviewing the Enemy Info Screen<U+001B>.\n\nThe <U+0010>脁<U+FF81>Battlegen<U+001B> page lists the accessories\nand chances of obtaining an accessory for that battle.\n\nPhew, I'm starting to tire of \"politely\" explaining this\nintel. I'll leave the rest to you, Rosch.",
+    "fr": ""
+  },
+  {
+    "id": "S01638",
+    "en": "So you've given up and want me to cover for you,\nNabaat!? Just because we're from the same class\ndoesn't mean I'll stand for this behavior... Excuse me.\n\nRegardless if an accessory is listed or not, you won't\nbe able to create an accessory without the proper luck.\nBut, there is a way to change fate. First, you should\n<U+0010>膁<U+FF01>raise your level<U+001B>. <U+0010>脁<U+FF81>As your level rises, your chances\nincrease as well.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S01639",
+    "en": "Facing <U+0010>脁<U+FF81>stronger foes increases your chances as well<U+001B>.\nIt's best to be at a level above the one detailed in the\n\"Target\" section.\n\nYour <U+0010>膁<U+FF01>luck<U+001B> <U+0010>脁<U+FF81>affects your chances as well<U+001B>. One way to\nincrease your luck is to equip luck-boosting accessories.\n\nSome <U+0010>脁<U+FF81>basic accessories boost your Battlegen Rate<U+001B>.\n<U+0010>脁<U+FF81>Use with booster accessories for an even bigger bonus<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S01640",
+    "en": "There's also the <U+0010>脁<U+FF81>Battlegen Rate Up<U+001B> item in the\n<U+0010>膁<U+FF01>PP Catalog<U+001B>.\n\nThey <U+0010>脁<U+FF81>are consumed after one battle<U+001B>, so I suggest\npurchasing some before you attempt to Battlegen.\n\nUse the proper strategy, and you're sure to obtain\nthe item you're searching for. Do not rely on luck,\nbut rather, make luck side with you.",
+    "fr": ""
+  },
+  {
+    "id": "S01641",
+    "en": "You must <U+0010>脁<U+FF81>purchase the \"Online Match - Battlegen OK\"\nlicense<U+001B> from the <U+0010>膁<U+FF01>PP Catalog<U+001B> to Battlegen\naccessories in online matches.\n\nYou can Battlegen <U+0010>膁<U+FF01>your foe's accessories<U+001B> in online\nmatches, and get that accessory you've been wanting.\n\nBattlegen is sure to be useful to you in future\nbattles. Take solid aim and never give up. Over.",
+    "fr": ""
+  },
+  {
+    "id": "S01642",
+    "en": "Arcade Mode",
+    "fr": ""
+  },
+  {
+    "id": "S01643",
+    "en": "Labyrinth",
+    "fr": ""
+  },
+  {
+    "id": "S01644",
+    "en": "Quick Battle (1-on-1)",
+    "fr": ""
+  },
+  {
+    "id": "S01645",
+    "en": "Online Lobby",
+    "fr": ""
+  },
+  {
+    "id": "S01646",
+    "en": "Friend Cards",
+    "fr": ""
+  },
+  {
+    "id": "S01647",
+    "en": "Friend Card Settings",
+    "fr": ""
+  },
+  {
+    "id": "S01648",
+    "en": "Communications",
+    "fr": ""
+  },
+  {
+    "id": "S01649",
+    "en": "PP Catalog",
+    "fr": ""
+  },
+  {
+    "id": "S01650",
+    "en": "Collection",
+    "fr": ""
+  },
+  {
+    "id": "S01651",
+    "en": "Options",
+    "fr": ""
+  },
+  {
+    "id": "S01652",
+    "en": "Save Data",
+    "fr": ""
+  },
+  {
+    "id": "S01653",
+    "en": "Load Data",
+    "fr": ""
+  },
+  {
+    "id": "S01654",
+    "en": "Delete Saved Data",
+    "fr": ""
+  },
+  {
+    "id": "S01655",
+    "en": "Unlock gateways around the world map to progress through the story.",
+    "fr": ""
+  },
+  {
+    "id": "S01656",
+    "en": "Use preset or custom characters to run a gauntlet of battles.",
+    "fr": ""
+  },
+  {
+    "id": "S01657",
+    "en": "Leave the baggage behind and explore your way through a vast maze.",
+    "fr": ""
+  },
+  {
+    "id": "S01658",
+    "en": "Engage in customizable one-on-one battles against the computer.",
+    "fr": ""
+  },
+  {
+    "id": "S01659",
+    "en": "Various modes to connect with other players.",
+    "fr": ""
+  },
+  {
+    "id": "S01660",
+    "en": "Enter a room and engage in battles against friends.",
+    "fr": ""
+  },
+  {
+    "id": "S01661",
+    "en": "View your Friend Cards and battle against ghost opponents.",
+    "fr": ""
+  },
+  {
+    "id": "S01662",
+    "en": "Change your Friend Card info. Your message and icon can be changed.",
+    "fr": ""
+  },
+  {
+    "id": "S01663",
+    "en": "View Artifact history, or rename them, changing their effects.",
+    "fr": ""
+  },
+  {
+    "id": "S01664",
+    "en": "Enter Communications Mode or import Friend Cards.",
+    "fr": ""
+  },
+  {
+    "id": "S01665",
+    "en": "Exchange PP you've received to unlock various options and bonuses.",
+    "fr": ""
+  },
+  {
+    "id": "S01666",
+    "en": "View or add new items to your collection.",
+    "fr": ""
+  },
+  {
+    "id": "S01667",
+    "en": "Change various player settings like player name, Play Plan, or Bonus Day.",
+    "fr": ""
+  },
+  {
+    "id": "S01668",
+    "en": "Change control and environmental settings, or view battle tutorials.",
+    "fr": ""
+  },
+  {
+    "id": "S01669",
+    "en": "Save the game.",
+    "fr": ""
+  },
+  {
+    "id": "S01670",
+    "en": "Load a previously saved game.",
+    "fr": ""
+  },
+  {
+    "id": "S01671",
+    "en": "Delete a previously saved game.",
+    "fr": ""
+  },
+  {
+    "id": "S01672",
+    "en": "A <U+0010>膁<U+FF01>new tale<U+001B> has been added to Story Mode!",
+    "fr": ""
+  },
+  {
+    "id": "S01673",
+    "en": "Gained access to the <U+0010>膁<U+FF01>Labyrinth<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S01674",
+    "en": "<U+0010>膁<U+FF01>New items<U+001B> added to the PP Catalog!",
+    "fr": ""
+  },
+  {
+    "id": "S01675",
+    "en": "Received mail from moogles!",
+    "fr": ""
+  },
+  {
+    "id": "S01676",
+    "en": "Received <U+0010>膁<U+FF01><U+0013><U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S01677",
+    "en": "Sun",
+    "fr": ""
+  },
+  {
+    "id": "S01678",
+    "en": "Mon",
+    "fr": ""
+  },
+  {
+    "id": "S01679",
+    "en": "Tue",
+    "fr": ""
+  },
+  {
+    "id": "S01680",
+    "en": "Wed",
+    "fr": ""
+  },
+  {
+    "id": "S01681",
+    "en": "Thu",
+    "fr": ""
+  },
+  {
+    "id": "S01682",
+    "en": "Fri",
+    "fr": ""
+  },
+  {
+    "id": "S01683",
+    "en": "Sat",
+    "fr": ""
+  },
+  {
+    "id": "S01684",
+    "en": "Save and return to the title screen?",
+    "fr": ""
+  },
+  {
+    "id": "S01685",
+    "en": "Saving...\nPlease do not remove the storage\nmedia or turn off the power.",
+    "fr": ""
+  },
+  {
+    "id": "S01686",
+    "en": "Battle Mode",
+    "fr": ""
+  },
+  {
+    "id": "S01687",
+    "en": "Museum",
+    "fr": ""
+  },
+  {
+    "id": "S01688",
+    "en": "Creation",
+    "fr": ""
+  },
+  {
+    "id": "S01689",
+    "en": "Engage in various types of battles.",
+    "fr": ""
+  },
+  {
+    "id": "S01690",
+    "en": "View various information such as cutscenes or accomplishments.",
+    "fr": ""
+  },
+  {
+    "id": "S01691",
+    "en": "Create and view battle replay data or original quests.",
+    "fr": ""
+  },
+  {
+    "id": "S01692",
+    "en": "Group Battle",
+    "fr": ""
+  },
+  {
+    "id": "S01693",
+    "en": "Team up with friends to take part in party battles.",
+    "fr": ""
+  },
+  {
+    "id": "S01694",
+    "en": "Quick Battle (Party)",
+    "fr": ""
+  },
+  {
+    "id": "S01695",
+    "en": "Engage in customizable party battles against the computer.",
+    "fr": ""
+  },
+  {
+    "id": "S01696",
+    "en": "Start Menu",
+    "fr": ""
+  },
+  {
+    "id": "S01697",
+    "en": "◆Welcome to DISSIDIA 012 FINAL FANTASY!",
+    "fr": ""
+  },
+  {
+    "id": "S01698",
+    "en": "◆Converting Save Data",
+    "fr": ""
+  },
+  {
+    "id": "S01699",
+    "en": "◆PP Catalog Unlocked!",
+    "fr": ""
+  }
+]

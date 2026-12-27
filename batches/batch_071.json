@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "K01500",
+    "en": "Ultimecia63",
+    "fr": ""
+  },
+  {
+    "id": "K01501",
+    "en": "Ultimecia64",
+    "fr": ""
+  },
+  {
+    "id": "K01502",
+    "en": "Ultimecia65",
+    "fr": ""
+  },
+  {
+    "id": "K01503",
+    "en": "Ultimecia66",
+    "fr": ""
+  },
+  {
+    "id": "K01504",
+    "en": "Ultimecia67",
+    "fr": ""
+  },
+  {
+    "id": "K01505",
+    "en": "Ultimecia68",
+    "fr": ""
+  },
+  {
+    "id": "K01506",
+    "en": "Ultimecia69",
+    "fr": ""
+  },
+  {
+    "id": "K01507",
+    "en": "Ultimecia70",
+    "fr": ""
+  },
+  {
+    "id": "K01508",
+    "en": "Burst Energy <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01509",
+    "en": "Snatch Blow <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01510",
+    "en": "Ring Holy <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01511",
+    "en": "Burst Energy <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01512",
+    "en": "Snatch Blow <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01513",
+    "en": "Ring Holy <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01514",
+    "en": "Strike Energy <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01515",
+    "en": "Snatch Shot <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01516",
+    "en": "Remote Flare <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01517",
+    "en": "Strike Energy <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01518",
+    "en": "Snatch Shot <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01519",
+    "en": "Remote Flare <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01520",
+    "en": "Kuja12",
+    "fr": ""
+  },
+  {
+    "id": "K01521",
+    "en": "Kuja13",
+    "fr": ""
+  },
+  {
+    "id": "K01522",
+    "en": "Kuja14",
+    "fr": ""
+  },
+  {
+    "id": "K01523",
+    "en": "Kuja15",
+    "fr": ""
+  },
+  {
+    "id": "K01524",
+    "en": "Kuja16",
+    "fr": ""
+  },
+  {
+    "id": "K01525",
+    "en": "Kuja17",
+    "fr": ""
+  },
+  {
+    "id": "K01526",
+    "en": "Kuja18",
+    "fr": ""
+  },
+  {
+    "id": "K01527",
+    "en": "Kuja19",
+    "fr": ""
+  },
+  {
+    "id": "K01528",
+    "en": "Kuja20",
+    "fr": ""
+  },
+  {
+    "id": "K01529",
+    "en": "Flare Star <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01530",
+    "en": "Flare Star <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01531",
+    "en": "Seraphic Star <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01532",
+    "en": "Seraphic Star <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01533",
+    "en": "Force Symphony",
+    "fr": ""
+  },
+  {
+    "id": "K01534",
+    "en": "Kuja57",
+    "fr": ""
+  },
+  {
+    "id": "K01535",
+    "en": "Kuja58",
+    "fr": ""
+  },
+  {
+    "id": "K01536",
+    "en": "Kuja59",
+    "fr": ""
+  },
+  {
+    "id": "K01537",
+    "en": "Kuja60",
+    "fr": ""
+  },
+  {
+    "id": "K01538",
+    "en": "Kuja61",
+    "fr": ""
+  },
+  {
+    "id": "K01539",
+    "en": "Kuja62",
+    "fr": ""
+  },
+  {
+    "id": "K01540",
+    "en": "Kuja63",
+    "fr": ""
+  },
+  {
+    "id": "K01541",
+    "en": "Kuja64",
+    "fr": ""
+  },
+  {
+    "id": "K01542",
+    "en": "Kuja65",
+    "fr": ""
+  },
+  {
+    "id": "K01543",
+    "en": "Kuja66",
+    "fr": ""
+  },
+  {
+    "id": "K01544",
+    "en": "Kuja67",
+    "fr": ""
+  },
+  {
+    "id": "K01545",
+    "en": "Kuja68",
+    "fr": ""
+  },
+  {
+    "id": "K01546",
+    "en": "Kuja69",
+    "fr": ""
+  },
+  {
+    "id": "K01547",
+    "en": "Kuja70",
+    "fr": ""
+  },
+  {
+    "id": "K01548",
+    "en": "Jecht Rush",
+    "fr": ""
+  },
+  {
+    "id": "K01549",
+    "en": "Jecht Stream",
+    "fr": ""
+  },
+  {
+    "id": "K01550",
+    "en": "Jecht Block <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01551",
+    "en": "Jecht Block #3 <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01552",
+    "en": "Jecht Block <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01553",
+    "en": "Jecht Block #3 <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01554",
+    "en": "Jecht06",
+    "fr": ""
+  },
+  {
+    "id": "K01555",
+    "en": "Jecht07",
+    "fr": ""
+  },
+  {
+    "id": "K01556",
+    "en": "Jecht08",
+    "fr": ""
+  },
+  {
+    "id": "K01557",
+    "en": "Jecht09",
+    "fr": ""
+  },
+  {
+    "id": "K01558",
+    "en": "Jecht10",
+    "fr": ""
+  },
+  {
+    "id": "K01559",
+    "en": "Jecht11",
+    "fr": ""
+  },
+  {
+    "id": "K01560",
+    "en": "Jecht12",
+    "fr": ""
+  },
+  {
+    "id": "K01561",
+    "en": "Jecht13",
+    "fr": ""
+  },
+  {
+    "id": "K01562",
+    "en": "Jecht14",
+    "fr": ""
+  },
+  {
+    "id": "K01563",
+    "en": "Jecht15",
+    "fr": ""
+  },
+  {
+    "id": "K01564",
+    "en": "Jecht16",
+    "fr": ""
+  },
+  {
+    "id": "K01565",
+    "en": "Jecht17",
+    "fr": ""
+  },
+  {
+    "id": "K01566",
+    "en": "Jecht18",
+    "fr": ""
+  },
+  {
+    "id": "K01567",
+    "en": "Jecht19",
+    "fr": ""
+  },
+  {
+    "id": "K01568",
+    "en": "Jecht20",
+    "fr": ""
+  },
+  {
+    "id": "K01569",
+    "en": "Triumphant Grasp",
+    "fr": ""
+  },
+  {
+    "id": "K01570",
+    "en": "Jecht Blade <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01571",
+    "en": "Jecht Blade <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01572",
+    "en": "Ultimate Jecht Shot",
+    "fr": ""
+  },
+  {
+    "id": "K01573",
+    "en": "Jecht Beam <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01574",
+    "en": "Jecht Beam <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01575",
+    "en": "Jecht56",
+    "fr": ""
+  },
+  {
+    "id": "K01576",
+    "en": "Jecht57",
+    "fr": ""
+  },
+  {
+    "id": "K01577",
+    "en": "Jecht58",
+    "fr": ""
+  },
+  {
+    "id": "K01578",
+    "en": "Jecht59",
+    "fr": ""
+  },
+  {
+    "id": "K01579",
+    "en": "Jecht60",
+    "fr": ""
+  },
+  {
+    "id": "K01580",
+    "en": "Jecht61",
+    "fr": ""
+  },
+  {
+    "id": "K01581",
+    "en": "Jecht62",
+    "fr": ""
+  },
+  {
+    "id": "K01582",
+    "en": "Jecht63",
+    "fr": ""
+  },
+  {
+    "id": "K01583",
+    "en": "Jecht64",
+    "fr": ""
+  },
+  {
+    "id": "K01584",
+    "en": "Jecht65",
+    "fr": ""
+  },
+  {
+    "id": "K01585",
+    "en": "Jecht66",
+    "fr": ""
+  },
+  {
+    "id": "K01586",
+    "en": "Jecht67",
+    "fr": ""
+  },
+  {
+    "id": "K01587",
+    "en": "Jecht68",
+    "fr": ""
+  },
+  {
+    "id": "K01588",
+    "en": "Jecht69",
+    "fr": ""
+  },
+  {
+    "id": "K01589",
+    "en": "Jecht70",
+    "fr": ""
+  },
+  {
+    "id": "K01590",
+    "en": "Sentence <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01591",
+    "en": "Lunge",
+    "fr": ""
+  },
+  {
+    "id": "K01592",
+    "en": "Enrage",
+    "fr": ""
+  },
+  {
+    "id": "K01593",
+    "en": "Aero <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01594",
+    "en": "Relentless Lunge",
+    "fr": ""
+  },
+  {
+    "id": "K01595",
+    "en": "Sentence <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01596",
+    "en": "Circle of Judgment",
+    "fr": ""
+  },
+  {
+    "id": "K01597",
+    "en": "Dual Rend",
+    "fr": ""
+  },
+  {
+    "id": "K01598",
+    "en": "Rupture",
+    "fr": ""
+  },
+  {
+    "id": "K01599",
+    "en": "Gabra09",
+    "fr": ""
+  },
+  {
+    "id": "K01600",
+    "en": "Gabra10",
+    "fr": ""
+  },
+  {
+    "id": "K01601",
+    "en": "Aero <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01602",
+    "en": "Vortex of Judgment",
+    "fr": ""
+  },
+  {
+    "id": "K01603",
+    "en": "Gaia Breach",
+    "fr": ""
+  },
+  {
+    "id": "K01604",
+    "en": "Gabra14",
+    "fr": ""
+  },
+  {
+    "id": "K01605",
+    "en": "Gabra15",
+    "fr": ""
+  },
+  {
+    "id": "K01606",
+    "en": "Gabra16",
+    "fr": ""
+  },
+  {
+    "id": "K01607",
+    "en": "Gabra17",
+    "fr": ""
+  },
+  {
+    "id": "K01608",
+    "en": "Gabra18",
+    "fr": ""
+  },
+  {
+    "id": "K01609",
+    "en": "Gabra19",
+    "fr": ""
+  },
+  {
+    "id": "K01610",
+    "en": "Gabra20",
+    "fr": ""
+  },
+  {
+    "id": "K01611",
+    "en": "EX Charge <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01612",
+    "en": "Execution",
+    "fr": ""
+  },
+  {
+    "id": "K01613",
+    "en": "Innocence <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01614",
+    "en": "EX Charge <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01615",
+    "en": "Hatred",
+    "fr": ""
+  },
+  {
+    "id": "K01616",
+    "en": "Innocence <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01617",
+    "en": "Gabra56",
+    "fr": ""
+  },
+  {
+    "id": "K01618",
+    "en": "Gabra57",
+    "fr": ""
+  },
+  {
+    "id": "K01619",
+    "en": "Gabra58",
+    "fr": ""
+  },
+  {
+    "id": "K01620",
+    "en": "Gabra59",
+    "fr": ""
+  },
+  {
+    "id": "K01621",
+    "en": "Gabra60",
+    "fr": ""
+  },
+  {
+    "id": "K01622",
+    "en": "Gabra61",
+    "fr": ""
+  },
+  {
+    "id": "K01623",
+    "en": "Gabra62",
+    "fr": ""
+  },
+  {
+    "id": "K01624",
+    "en": "Gabra63",
+    "fr": ""
+  },
+  {
+    "id": "K01625",
+    "en": "Gabra64",
+    "fr": ""
+  },
+  {
+    "id": "K01626",
+    "en": "Gabra65",
+    "fr": ""
+  },
+  {
+    "id": "K01627",
+    "en": "Gabra66",
+    "fr": ""
+  },
+  {
+    "id": "K01628",
+    "en": "Gabra67",
+    "fr": ""
+  },
+  {
+    "id": "K01629",
+    "en": "Gabra68",
+    "fr": ""
+  },
+  {
+    "id": "K01630",
+    "en": "Gabra69",
+    "fr": ""
+  },
+  {
+    "id": "K01631",
+    "en": "Gabra70",
+    "fr": ""
+  },
+  {
+    "id": "K01632",
+    "en": "Darkflame Talon",
+    "fr": ""
+  },
+  {
+    "id": "K01633",
+    "en": "Earthwalker",
+    "fr": ""
+  },
+  {
+    "id": "K01634",
+    "en": "Earthcrusher",
+    "fr": ""
+  },
+  {
+    "id": "K01635",
+    "en": "Darkflame Fang",
+    "fr": ""
+  },
+  {
+    "id": "K01636",
+    "en": "Negashock",
+    "fr": ""
+  },
+  {
+    "id": "K01637",
+    "en": "The Fall",
+    "fr": ""
+  },
+  {
+    "id": "K01638",
+    "en": "Darkflame Blast <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01639",
+    "en": "Darkflame Blast <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01640",
+    "en": "Onslaught <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01641",
+    "en": "Onslaught <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01642",
+    "en": "Chaos10",
+    "fr": ""
+  },
+  {
+    "id": "K01643",
+    "en": "Chaos11",
+    "fr": ""
+  },
+  {
+    "id": "K01644",
+    "en": "Chaos12",
+    "fr": ""
+  },
+  {
+    "id": "K01645",
+    "en": "Chaos13",
+    "fr": ""
+  },
+  {
+    "id": "K01646",
+    "en": "Chaos14",
+    "fr": ""
+  },
+  {
+    "id": "K01647",
+    "en": "Chaos15",
+    "fr": ""
+  },
+  {
+    "id": "K01648",
+    "en": "Chaos16",
+    "fr": ""
+  },
+  {
+    "id": "K01649",
+    "en": "Chaos17",
+    "fr": ""
+  },
+  {
+    "id": "K01650",
+    "en": "Chaos18",
+    "fr": ""
+  },
+  {
+    "id": "K01651",
+    "en": "Chaos19",
+    "fr": ""
+  },
+  {
+    "id": "K01652",
+    "en": "Chaos20",
+    "fr": ""
+  },
+  {
+    "id": "K01653",
+    "en": "Condemn",
+    "fr": ""
+  },
+  {
+    "id": "K01654",
+    "en": "Divine Punishment <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01655",
+    "en": "Divine Punishment <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01656",
+    "en": "Soul of Oblivion <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01657",
+    "en": "Soul of Oblivion <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01658",
+    "en": "Demonsdance <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01659",
+    "en": "Demonsdance <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01660",
+    "en": "Scarlet Rain <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01661",
+    "en": "Scarlet Rain <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K01662",
+    "en": "Utter Chaos",
+    "fr": ""
+  },
+  {
+    "id": "K01663",
+    "en": "Chaos60",
+    "fr": ""
+  },
+  {
+    "id": "K01664",
+    "en": "Chaos61",
+    "fr": ""
+  },
+  {
+    "id": "K01665",
+    "en": "Chaos62",
+    "fr": ""
+  },
+  {
+    "id": "K01666",
+    "en": "Chaos63",
+    "fr": ""
+  },
+  {
+    "id": "K01667",
+    "en": "Chaos64",
+    "fr": ""
+  },
+  {
+    "id": "K01668",
+    "en": "Chaos65",
+    "fr": ""
+  },
+  {
+    "id": "K01669",
+    "en": "Chaos66",
+    "fr": ""
+  },
+  {
+    "id": "K01670",
+    "en": "Chaos67",
+    "fr": ""
+  },
+  {
+    "id": "K01671",
+    "en": "Chaos68",
+    "fr": ""
+  },
+  {
+    "id": "K01672",
+    "en": "Chaos69",
+    "fr": ""
+  },
+  {
+    "id": "K01673",
+    "en": "Chaos70",
+    "fr": ""
+  },
+  {
+    "id": "K01674",
+    "en": "<U+0019>",
+    "fr": ""
+  },
+  {
+    "id": "K01675",
+    "en": "Power Ring",
+    "fr": ""
+  },
+  {
+    "id": "K01676",
+    "en": "Hyper Ring",
+    "fr": ""
+  },
+  {
+    "id": "K01677",
+    "en": "Muscle Belt",
+    "fr": ""
+  },
+  {
+    "id": "K01678",
+    "en": "Earring",
+    "fr": ""
+  },
+  {
+    "id": "K01679",
+    "en": "Protect Stud",
+    "fr": ""
+  },
+  {
+    "id": "K01680",
+    "en": "White Cape",
+    "fr": ""
+  },
+  {
+    "id": "K01681",
+    "en": "Guard Ring",
+    "fr": ""
+  },
+  {
+    "id": "K01682",
+    "en": "Block Ring",
+    "fr": ""
+  },
+  {
+    "id": "K01683",
+    "en": "Guardian Bangle",
+    "fr": ""
+  },
+  {
+    "id": "K01684",
+    "en": "Booster",
+    "fr": ""
+  },
+  {
+    "id": "K01685",
+    "en": "Sniper Eye",
+    "fr": ""
+  },
+  {
+    "id": "K01686",
+    "en": "Defense Veil",
+    "fr": ""
+  },
+  {
+    "id": "K01687",
+    "en": "Decoy",
+    "fr": ""
+  },
+  {
+    "id": "K01688",
+    "en": "Jet Engine",
+    "fr": ""
+  },
+  {
+    "id": "K01689",
+    "en": "Amulet",
+    "fr": ""
+  },
+  {
+    "id": "K01690",
+    "en": "Prayer Beads",
+    "fr": ""
+  },
+  {
+    "id": "K01691",
+    "en": "Mindbreak",
+    "fr": ""
+  },
+  {
+    "id": "K01692",
+    "en": "Angel Brooch",
+    "fr": ""
+  },
+  {
+    "id": "K01693",
+    "en": "Attractorb",
+    "fr": ""
+  },
+  {
+    "id": "K01694",
+    "en": "Pearl Necklace",
+    "fr": ""
+  },
+  {
+    "id": "K01695",
+    "en": "Dragonfly Orb",
+    "fr": ""
+  },
+  {
+    "id": "K01696",
+    "en": "Silver Hourglass",
+    "fr": ""
+  },
+  {
+    "id": "K01697",
+    "en": "Pendant",
+    "fr": ""
+  },
+  {
+    "id": "K01698",
+    "en": "Spider Silk",
+    "fr": ""
+  },
+  {
+    "id": "K01699",
+    "en": "Battle Gem",
+    "fr": ""
+  },
+  {
+    "id": "K01700",
+    "en": "Battle Ring",
+    "fr": ""
+  },
+  {
+    "id": "K01701",
+    "en": "Zephyr Cloak",
+    "fr": ""
+  },
+  {
+    "id": "K01702",
+    "en": "Heart's Ease",
+    "fr": ""
+  },
+  {
+    "id": "K01703",
+    "en": "Bravery Orb",
+    "fr": ""
+  },
+  {
+    "id": "K01704",
+    "en": "Reflect Strand",
+    "fr": ""
+  },
+  {
+    "id": "K01705",
+    "en": "Angel's Bell",
+    "fr": ""
+  },
+  {
+    "id": "K01706",
+    "en": "Lucky Charm",
+    "fr": ""
+  },
+  {
+    "id": "K01707",
+    "en": "Rabbit's Foot",
+    "fr": ""
+  },
+  {
+    "id": "K01708",
+    "en": "Sunrise",
+    "fr": ""
+  },
+  {
+    "id": "K01709",
+    "en": "Dismay Shock",
+    "fr": ""
+  },
+  {
+    "id": "K01710",
+    "en": "Battle Hammer",
+    "fr": ""
+  },
+  {
+    "id": "K01711",
+    "en": "Safety Bit",
+    "fr": ""
+  },
+  {
+    "id": "K01712",
+    "en": "Smiting Soul",
+    "fr": ""
+  },
+  {
+    "id": "K01713",
+    "en": "EX Breaker",
+    "fr": ""
+  },
+  {
+    "id": "K01714",
+    "en": "Bond Breaker",
+    "fr": ""
+  },
+  {
+    "id": "K01715",
+    "en": "<U+001E>́HP = 100%",
+    "fr": ""
+  },
+  {
+    "id": "K01716",
+    "en": "<U+001E>́HP ≧ 10000",
+    "fr": ""
+  },
+  {
+    "id": "K01717",
+    "en": "<U+001E>́HP = 1",
+    "fr": ""
+  },
+  {
+    "id": "K01718",
+    "en": "<U+001E>́Near Death",
+    "fr": ""
+  },
+  {
+    "id": "K01719",
+    "en": "<U+001E>́Near Loss",
+    "fr": ""
+  },
+  {
+    "id": "K01720",
+    "en": "<U+001E>́Large Gap in HP",
+    "fr": ""
+  },
+  {
+    "id": "K01721",
+    "en": "<U+001E>́HP is a Prime Number",
+    "fr": ""
+  },
+  {
+    "id": "K01722",
+    "en": "<U+001E>ЁBRV ≧ Base Value",
+    "fr": ""
+  },
+  {
+    "id": "K01723",
+    "en": "<U+001E>ЁBRV ≦ Base Value",
+    "fr": ""
+  },
+  {
+    "id": "K01724",
+    "en": "<U+001E>ЁBreak",
+    "fr": ""
+  },
+  {
+    "id": "K01725",
+    "en": "<U+001E>ЁVictory Chance",
+    "fr": ""
+  },
+  {
+    "id": "K01726",
+    "en": "<U+001E>ЁLarge Gap in BRV",
+    "fr": ""
+  },
+  {
+    "id": "K01727",
+    "en": "<U+001E>ЁNo BRV Damage",
+    "fr": ""
+  },
+  {
+    "id": "K01728",
+    "en": "<U+001E>ЁBRV = 0",
+    "fr": ""
+  },
+  {
+    "id": "K01729",
+    "en": "<U+001E>ЁBRV is a Prime Number",
+    "fr": ""
+  },
+  {
+    "id": "K01730",
+    "en": "<U+001E>ԁFull EX Gauge",
+    "fr": ""
+  },
+  {
+    "id": "K01731",
+    "en": "<U+001E>ԁEmpty EX Gauge",
+    "fr": ""
+  },
+  {
+    "id": "K01732",
+    "en": "<U+001E>ԁEX Core Present",
+    "fr": ""
+  },
+  {
+    "id": "K01733",
+    "en": "<U+001E>ԁEX Revenge",
+    "fr": ""
+  },
+  {
+    "id": "K01734",
+    "en": "<U+001E>؁Full Assist Gauge",
+    "fr": ""
+  },
+  {
+    "id": "K01735",
+    "en": "<U+001E>؁Empty Assist Gauge",
+    "fr": ""
+  },
+  {
+    "id": "K01736",
+    "en": "<U+001E>ԁFull EX & Assist Gauge",
+    "fr": ""
+  },
+  {
+    "id": "K01737",
+    "en": "<U+001E>ଁAfter Summon",
+    "fr": ""
+  },
+  {
+    "id": "K01738",
+    "en": "<U+001E>ଁSummon Unused",
+    "fr": ""
+  },
+  {
+    "id": "K01739",
+    "en": "<U+001E>ࠁAttacking Bravery",
+    "fr": ""
+  },
+  {
+    "id": "K01740",
+    "en": "<U+001E>ࠁAttacking HP",
+    "fr": ""
+  },
+  {
+    "id": "K01741",
+    "en": "<U+001E>ࠁTaking Damage",
+    "fr": ""
+  },
+  {
+    "id": "K01742",
+    "en": "<U+001E>ࠁBlocking",
+    "fr": ""
+  },
+  {
+    "id": "K01743",
+    "en": "<U+001E>ࠁEvading",
+    "fr": ""
+  },
+  {
+    "id": "K01744",
+    "en": "<U+001E>ࠁQuickmove",
+    "fr": ""
+  },
+  {
+    "id": "K01745",
+    "en": "<U+001E>ࠁChasing",
+    "fr": ""
+  },
+  {
+    "id": "K01746",
+    "en": "<U+001E>ԁEX Mode",
+    "fr": ""
+  },
+  {
+    "id": "K01747",
+    "en": "<U+001E>؁Assist",
+    "fr": ""
+  },
+  {
+    "id": "K01748",
+    "en": "<U+001E>ࠁStaggering",
+    "fr": ""
+  },
+  {
+    "id": "K01749",
+    "en": "<U+001E>؁Assists Locked",
+    "fr": ""
+  }
+]

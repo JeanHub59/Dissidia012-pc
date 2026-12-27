@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S05900",
+    "en": "　★Equipment\n　　　Weapons: Almost anything except instruments\n　　　Armor: parrying weapons, shields, bangles, hats,\n　　　　　　 helms, headbands, clothing, light armor,\n　　　　　　 chestplates\n\n　★Attack Abilities\n　　　Bravery: Powerful when switching weapons\n　　　HP: Few, but easy to use",
+    "fr": ""
+  },
+  {
+    "id": "S05901",
+    "en": "<U+0010>膁<U+FF01>◆Gabranth<U+001B>\n　★Profile\n　　　Once he enters EX Mode, he really gets going!\n　　　Good luck filling up that EX Gauge! He now\n　　　has a long-range bravery attack that can\n　　　hit enemies in midair.\n\n　　　He appears as he did when he framed Basch.\n　　　I...this brings back too many memories for me...",
+    "fr": ""
+  },
+  {
+    "id": "S05902",
+    "en": "　★Equipment\n　　　Weapons: swords, daggers, greatswords, axes,\n　　　　　　　 guns\n　　　Armor: shields, gauntlets, large shields,\n　　　　　　 helms, light armor, heavy armor\n\n　★Attack Abilities\n　　　Bravery: Knows most from the beginning\n　　　HP: Knows most from the beginning",
+    "fr": ""
+  },
+  {
+    "id": "S05903",
+    "en": "<U+0010>膁<U+FF01>◆Lightning<U+001B>\n　★Profile\n　　　A well-balanced fighter who switches her roles\n　　　(whatever that is) to match the situation, but\n　　　distance seems to be the key factor in when to\n　　　change roles...\n\n　　　I wonder if people will think I'm more\n　　　mature if I change my name too...",
+    "fr": ""
+  },
+  {
+    "id": "S05904",
+    "en": "　★Equipment\n　　　Weapons: swords, daggers, greatswords, katana,\n　　　　　　　 guns\n　　　Armor: parrying weapons, shields, bangles,\n　　　　　　 gauntlets, hats, helms, headbands,\n　　　　　　 ribbons, clothing, light armor,\n　　　　　　 chestplates",
+    "fr": ""
+  },
+  {
+    "id": "S05905",
+    "en": "<U+0010>膁<U+FF01>◆Gilgamesh<U+001B>\n　★Profile\n　　　You never know what weapon this kook will use,\n　　　and you might need to be very lucky for him to\n　　　be effective...\n\n　　　I can't bring myself to dislike this guy with\n　　　his clumsy actions.",
+    "fr": ""
+  },
+  {
+    "id": "S05906",
+    "en": "　★Equipment\n　　　Weapons: swords, daggers, greatswords, katana,\n　　　　　　　 spears, axes, thrown weapons\n　　　Armor: parrying weapons, shields, gauntlets, large\n　　　　　　 shields, helms, light armor, heavy armor,\n　　　　　　 chestplates",
+    "fr": ""
+  },
+  {
+    "id": "S05907",
+    "en": "First, we have to cover these weapons.\n\n　<U+0010>膁<U+FF01>★Excalibur<U+001B>\n　　　A sword with an orange blade and a sun motif\n　　　on the guard. Damage dealt is doubled.\n\n　<U+0010>膁<U+FF01>★Excalipoor<U+001B>\n　　　A blue version of the Excalibur, but it's a fake!\n　　　Only deals 1 damage.",
+    "fr": ""
+  },
+  {
+    "id": "S05908",
+    "en": "These next weapons make attacking so much easier.\n\n　<U+0010>膁<U+FF01>★Naginata<U+001B>\n　　　A spear with a long shaft, giving it\n　　　the greatest range of any of his weapons.\n\n　<U+0010>膁<U+FF01>★Masamune<U+001B>\n　　　A Japanese sword with a soft curved blade.\n　　　It causes lots of EX Force to appear.",
+    "fr": ""
+  },
+  {
+    "id": "S05909",
+    "en": "Now these weapons have great bonus effects!\n\n　<U+0010>膁<U+FF01>★Genji Blade<U+001B>\n　　　A silver sword with a thick blade, it depletes\n　　　the opponent's EX Gauge.",
+    "fr": ""
+  },
+  {
+    "id": "S05910",
+    "en": "And finally, his last two weapons!\n\n　<U+0010>膁<U+FF01>★Battle Axe<U+001B>\n　　　A small, yet heavy one-handed axe. Damage\n　　　changes, but it will deal large damage if\n　　　you're lucky.",
+    "fr": ""
+  },
+  {
+    "id": "S05911",
+    "en": "<U+0010>膁<U+FF01>◆Feral Chaos<U+001B>\n　★Profile\n　　　He can do almost anything and is amazingly strong,\n　　　but his attacks require lots of CP. Customizing\n　　　him is where the truly talented will shine.\n\n　　　Can you believe it? Feral Chaos is selectable!?\n　　　Watching him move around on all fours is actually\n　　　kind of cute.",
+    "fr": ""
+  },
+  {
+    "id": "S05912",
+    "en": "　★Equipment\n　　　Weapons: greatswords, axes, grappling weapons\n　　　Armor: gauntlets, large shields, helms,\n　　　　　　 heavy armor\n\n　★Attack Abilities\n　　　Bravery: Fierce attacks from any distance\n　　　HP: Powerful yet varied attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05913",
+    "en": "You have to figure out what you want to focus on, and\nthen customize to your liking. Personally, I prefer\nfocusing on assists since I like to have company.",
+    "fr": ""
+  },
+  {
+    "id": "S05914",
+    "en": "　★Attack Abilities\n　　　Bravery: Gains several after mastering others\n　　　HP: Learns attacks branching from combos",
+    "fr": ""
+  },
+  {
+    "id": "S05915",
+    "en": "　★Attack Abilities\n　　　Bravery: Learns a variety of combos\n　　　HP: Only learns close-to-mid-range attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05916",
+    "en": "　★Attack Abilities\n　　　Bravery: Learns a balanced variety of attacks\n　　　HP: Good balance of mid- to long-range attacks",
+    "fr": ""
+  },
+  {
+    "id": "S05917",
+    "en": "　★Attack Abilities\n　　　Bravery: Damage varies based on weapon\n　　　HP: A good set of varied attacks\n\nOh, I need to explain this guy's weapons, huh?",
+    "fr": ""
+  },
+  {
+    "id": "S05918",
+    "en": "　<U+0010>膁<U+FF01>★Zantetsuken<U+001B>\n　　　A curved sword with large patterns and a deep\n　　　blue blade. Occasionally induces Iai Strike to\n　　　immediately inflict Break on opponents.",
+    "fr": ""
+  },
+  {
+    "id": "S05919",
+    "en": "　<U+0010>膁<U+FF01>★Chicken Knife?<U+001B>\n　　　A dagger in the shape of a chicken that\n　　　cries like a chicken... The lower your remaining HP,\n　　　the greater the attack power! If you think this\n　　　bonus mimics that of another knife, you're\n　　　probably just mistaken.",
+    "fr": ""
+  },
+  {
+    "id": "S05920",
+    "en": "Shop",
+    "fr": ""
+  },
+  {
+    "id": "S05921",
+    "en": "<U+0010>膁<U+FF01>New inventory<U+001B> in the shop!",
+    "fr": ""
+  },
+  {
+    "id": "S05922",
+    "en": "<U+0010>膁<U+FF01>New prizes<U+001B> creatable through Battlegen!",
+    "fr": ""
+  },
+  {
+    "id": "S05923",
+    "en": "Play plan reset!",
+    "fr": ""
+  },
+  {
+    "id": "S05924",
+    "en": "Obtained <U+0010>膁<U+FF01><U+0018><U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S05925",
+    "en": "Obtained <U+0010>膁<U+FF01><U+001A><U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S05926",
+    "en": "Obtained <U+0010>膁<U+FF01><U+0013>LP><U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05927",
+    "en": "Obtained <U+0010>膁<U+FF01><U+0013> gil<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S05928",
+    "en": "The chocobo found a <U+0010>膁<U+FF01>treasure chest<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S05929",
+    "en": "<U+0010>膁<U+FF01>New accomplishments<U+001B> added!",
+    "fr": ""
+  },
+  {
+    "id": "S05930",
+    "en": "Successfully accomplished <U+0010>膁<U+FF01><U+0013><U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S05931",
+    "en": "Gained player icon: <U+0010>膁<U+FF01><U+0013><U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05932",
+    "en": "Gained <U+0010>膁<U+FF01>new battle tip<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S05933",
+    "en": "Copy Sets",
+    "fr": ""
+  },
+  {
+    "id": "S05934",
+    "en": "Select the set you would like to copy.",
+    "fr": ""
+  },
+  {
+    "id": "S05935",
+    "en": "Select the set you would like to paste into.",
+    "fr": ""
+  },
+  {
+    "id": "S05936",
+    "en": "Copied <U+0013> into <U+0013>.",
+    "fr": ""
+  },
+  {
+    "id": "S05937",
+    "en": "Play Plan",
+    "fr": ""
+  },
+  {
+    "id": "S05938",
+    "en": "Buy",
+    "fr": ""
+  },
+  {
+    "id": "S05939",
+    "en": "Sell",
+    "fr": ""
+  },
+  {
+    "id": "S05940",
+    "en": "Held",
+    "fr": ""
+  },
+  {
+    "id": "S05941",
+    "en": "This gear is currently equipped.\nSell anyway?",
+    "fr": ""
+  },
+  {
+    "id": "S05942",
+    "en": "This accessory is currently equipped.\nSell anyway?",
+    "fr": ""
+  },
+  {
+    "id": "S05943",
+    "en": "This affects your CP and cannot be sold.\nPlease adjust your abilities.",
+    "fr": ""
+  },
+  {
+    "id": "S05944",
+    "en": "Will you equip this now?",
+    "fr": ""
+  },
+  {
+    "id": "S05945",
+    "en": "Gear equipped.",
+    "fr": ""
+  },
+  {
+    "id": "S05946",
+    "en": "<U+001E>Ⰱ<U+001E>ⴁSwitch category",
+    "fr": ""
+  },
+  {
+    "id": "S05947",
+    "en": "You can trade for these items.",
+    "fr": ""
+  },
+  {
+    "id": "S05948",
+    "en": "Accept this trade?",
+    "fr": ""
+  },
+  {
+    "id": "S05949",
+    "en": "This gear is currently equipped.\nTrade it anyway?",
+    "fr": ""
+  },
+  {
+    "id": "S05950",
+    "en": "GIL <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S05951",
+    "en": "Gained an accessory slot!",
+    "fr": ""
+  },
+  {
+    "id": "S05952",
+    "en": "Learned <U+0019>!",
+    "fr": ""
+  },
+  {
+    "id": "S05953",
+    "en": "<U+0010>膁<U+FF01>Level increased by <U+0013>! (<U+0013>→<U+0013>)",
+    "fr": ""
+  },
+  {
+    "id": "S05954",
+    "en": "Learned <U+0010>脁<U+FF81><U+0019><U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S05955",
+    "en": "Skill slots full.\nSelect a skill to discard.",
+    "fr": ""
+  },
+  {
+    "id": "S05956",
+    "en": "New <U+0010>膁<U+FF01>Limited Item<U+001B> in the shop!",
+    "fr": ""
+  },
+  {
+    "id": "S05957",
+    "en": "My Rules",
+    "fr": ""
+  },
+  {
+    "id": "S05958",
+    "en": "Preset Rules",
+    "fr": ""
+  },
+  {
+    "id": "S05959",
+    "en": "Last Update: <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S05960",
+    "en": "Edit",
+    "fr": ""
+  },
+  {
+    "id": "S05961",
+    "en": "Assign to Battles",
+    "fr": ""
+  },
+  {
+    "id": "S05962",
+    "en": "Return category settings to default?",
+    "fr": ""
+  },
+  {
+    "id": "S05963",
+    "en": "Delete this rule?",
+    "fr": ""
+  },
+  {
+    "id": "S05964",
+    "en": "Disable this category",
+    "fr": ""
+  },
+  {
+    "id": "S05965",
+    "en": "<U+001E>、Default (All)",
+    "fr": ""
+  },
+  {
+    "id": "S05966",
+    "en": "Calendar Bonus",
+    "fr": ""
+  },
+  {
+    "id": "S05967",
+    "en": "No Rule",
+    "fr": ""
+  },
+  {
+    "id": "S05968",
+    "en": "No Name",
+    "fr": ""
+  },
+  {
+    "id": "S05969",
+    "en": "Disable all calendar bonuses",
+    "fr": ""
+  },
+  {
+    "id": "S05970",
+    "en": "Disable all artifacts",
+    "fr": ""
+  },
+  {
+    "id": "S05971",
+    "en": "<U+001E>、Return to default",
+    "fr": ""
+  },
+  {
+    "id": "S05972",
+    "en": "Disable all entries in this category?",
+    "fr": ""
+  },
+  {
+    "id": "S05973",
+    "en": "Enable all entries in this category?",
+    "fr": ""
+  },
+  {
+    "id": "S05974",
+    "en": "<U+001E>、Disable All",
+    "fr": ""
+  },
+  {
+    "id": "S05975",
+    "en": "<U+001E>、Enable All",
+    "fr": ""
+  },
+  {
+    "id": "S05976",
+    "en": "Remove from Wireless",
+    "fr": ""
+  },
+  {
+    "id": "S05977",
+    "en": "Extra Slot",
+    "fr": ""
+  },
+  {
+    "id": "S05978",
+    "en": "Level Up",
+    "fr": ""
+  },
+  {
+    "id": "S05979",
+    "en": "<U+001E> Use Machines",
+    "fr": ""
+  },
+  {
+    "id": "S05980",
+    "en": "<U+001E> Dancer's Garb",
+    "fr": ""
+  },
+  {
+    "id": "S05981",
+    "en": "<U+001E> RPG Mode Boost",
+    "fr": ""
+  },
+  {
+    "id": "S05982",
+    "en": "<U+001E> Peltast's Gear",
+    "fr": ""
+  },
+  {
+    "id": "S05983",
+    "en": "<U+001E> Hopelite's Gear",
+    "fr": ""
+  },
+  {
+    "id": "S05984",
+    "en": "<U+001E> Mage's Gear",
+    "fr": ""
+  },
+  {
+    "id": "S05985",
+    "en": "<U+001E> Ranger's Gear",
+    "fr": ""
+  },
+  {
+    "id": "S05986",
+    "en": "<U+001E> Knight's Gear",
+    "fr": ""
+  },
+  {
+    "id": "S05987",
+    "en": "<U+001E> Thief's Gear",
+    "fr": ""
+  },
+  {
+    "id": "S05988",
+    "en": "<U+001E> Infantry Gear",
+    "fr": ""
+  },
+  {
+    "id": "S05989",
+    "en": "<U+001E> Bard's Gear",
+    "fr": ""
+  },
+  {
+    "id": "S05990",
+    "en": "<U+001E> Cavalier's Gear",
+    "fr": ""
+  },
+  {
+    "id": "S05991",
+    "en": "<U+001E> Evoker's Gear",
+    "fr": ""
+  },
+  {
+    "id": "S05992",
+    "en": "Adds 1 accessory slot",
+    "fr": ""
+  },
+  {
+    "id": "S05993",
+    "en": "Adds 1 level",
+    "fr": ""
+  },
+  {
+    "id": "S05994",
+    "en": "Cannot learn anything else!",
+    "fr": ""
+  },
+  {
+    "id": "S05995",
+    "en": "Cannot gain any more slots!",
+    "fr": ""
+  },
+  {
+    "id": "S05996",
+    "en": "Cannot purchase any more levels!",
+    "fr": ""
+  },
+  {
+    "id": "S05997",
+    "en": "<U+001E> Strengthens RPG Mode",
+    "fr": ""
+  },
+  {
+    "id": "S05998",
+    "en": "<U+001E> Enables dancer's garb use",
+    "fr": ""
+  },
+  {
+    "id": "S05999",
+    "en": "<U+001E> Enables machine use",
+    "fr": ""
+  }
+]

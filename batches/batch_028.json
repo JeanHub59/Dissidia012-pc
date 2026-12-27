@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S02700",
+    "en": "[Avatar] Yuna",
+    "fr": ""
+  },
+  {
+    "id": "S02701",
+    "en": "[Avatar] Shantotto",
+    "fr": ""
+  },
+  {
+    "id": "S02702",
+    "en": "[Avatar] Prishe",
+    "fr": ""
+  },
+  {
+    "id": "S02703",
+    "en": "[Avatar] Vaan",
+    "fr": ""
+  },
+  {
+    "id": "S02704",
+    "en": "[Avatar] Lightning",
+    "fr": ""
+  },
+  {
+    "id": "S02705",
+    "en": "Master Destroyer",
+    "fr": ""
+  },
+  {
+    "id": "S02706",
+    "en": "Avenger",
+    "fr": ""
+  },
+  {
+    "id": "S02707",
+    "en": "Walker of the Path Less Taken",
+    "fr": ""
+  },
+  {
+    "id": "S02708",
+    "en": "Great General",
+    "fr": ""
+  },
+  {
+    "id": "S02709",
+    "en": "Troubled Hero",
+    "fr": ""
+  },
+  {
+    "id": "S02710",
+    "en": "Wayfarer",
+    "fr": ""
+  },
+  {
+    "id": "S02711",
+    "en": "EX Core Collector",
+    "fr": ""
+  },
+  {
+    "id": "S02712",
+    "en": "Medal King",
+    "fr": ""
+  },
+  {
+    "id": "S02713",
+    "en": "Cultivator",
+    "fr": ""
+  },
+  {
+    "id": "S02714",
+    "en": "God of Destruction",
+    "fr": ""
+  },
+  {
+    "id": "S02715",
+    "en": "Technician",
+    "fr": ""
+  },
+  {
+    "id": "S02716",
+    "en": "Esper Lord",
+    "fr": ""
+  },
+  {
+    "id": "S02717",
+    "en": "Connoisseur",
+    "fr": ""
+  },
+  {
+    "id": "S02718",
+    "en": "El Dorado",
+    "fr": ""
+  },
+  {
+    "id": "S02719",
+    "en": "Gillionaire",
+    "fr": ""
+  },
+  {
+    "id": "S02720",
+    "en": "Main Scenario: An Untold Tale [Unlocked]",
+    "fr": ""
+  },
+  {
+    "id": "S02721",
+    "en": "Unlocks <U+0013> as a playable character.",
+    "fr": ""
+  },
+  {
+    "id": "S02722",
+    "en": "Unlocks voice data for <U+0013>.\n<U+0010>ā<U+FF81>Playable in the Jukebox.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02723",
+    "en": "Unlocks encounter voice data for <U+0013>.\n<U+0010>ā<U+FF81>Playable in the Jukebox.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02724",
+    "en": "Unlocks secret voice data for <U+0013>.\n<U+0010>ā<U+FF81>Playable in the Jukebox.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02725",
+    "en": "Unlocks all cutscenes in the game.\n<U+0010>ā<U+FF81>Playable in the Theater.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02726",
+    "en": "Adds <U+0013> to available\nstages in Battle Setup.",
+    "fr": ""
+  },
+  {
+    "id": "S02727",
+    "en": "Adds <U+0013> to available\nrulesets in Battle Setup.",
+    "fr": ""
+  },
+  {
+    "id": "S02728",
+    "en": "Adds Chaos as a computer opponent.\n<U+0010>ā<U+FF81>Chaos can be selected in Original Quests.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02729",
+    "en": "Increases available skill slots in Story Mode by one.",
+    "fr": ""
+  },
+  {
+    "id": "S02730",
+    "en": "Help for level bonuses.",
+    "fr": ""
+  },
+  {
+    "id": "S02731",
+    "en": "Adds <U+0013> to available courses\nin the Labyrinth.",
+    "fr": ""
+  },
+  {
+    "id": "S02732",
+    "en": "Adds \"Time Attack\" to Arcade Mode.",
+    "fr": ""
+  },
+  {
+    "id": "S02733",
+    "en": "Unlocks the ability to increase the maximum\ncomputer opponent level to the player's level + <U+0013>.\n<U+0010>ā<U+FF81>Note: Base CPU level cannot exceed 100.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02734",
+    "en": "Increases the bonus to EXP when the\nappropriate icon appears on the calendar.",
+    "fr": ""
+  },
+  {
+    "id": "S02735",
+    "en": "Increases the bonus to PP when the\nappropriate icon appears on the calendar.",
+    "fr": ""
+  },
+  {
+    "id": "S02736",
+    "en": "Increases the bonus to gil when the\nappropriate icon appears on the calendar.",
+    "fr": ""
+  },
+  {
+    "id": "S02737",
+    "en": "Increases the bonus to AP when the\nappropriate icon appears on the calendar.",
+    "fr": ""
+  },
+  {
+    "id": "S02738",
+    "en": "Calendar bonus icons occur more often.",
+    "fr": ""
+  },
+  {
+    "id": "S02739",
+    "en": "Makes new items available at the shop.",
+    "fr": ""
+  },
+  {
+    "id": "S02740",
+    "en": "Increases drop rate of items. (1 use)\n(Multiple purchases OK - Expires after battle)",
+    "fr": ""
+  },
+  {
+    "id": "S02741",
+    "en": "Increases drop rate of items. (10 uses)\n(Multiple purchases OK - Expires after battle)",
+    "fr": ""
+  },
+  {
+    "id": "S02742",
+    "en": "Increases chance of Battlegen. (1 use)\n(Multiple purchases OK - Expires after battle)",
+    "fr": ""
+  },
+  {
+    "id": "S02743",
+    "en": "Increases chance of Battlegen. (10 uses)\n(Multiple purchases OK - Expires after battle)",
+    "fr": ""
+  },
+  {
+    "id": "S02744",
+    "en": "Increases drop rate of items. (1 use)\n(Multiple purchases OK - Expires after battle)\n<U+0010>Ɓ<U+FF01>Current Stock: <U+0013><U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02745",
+    "en": "Increases drop rate of items. (10 uses)\n(Multiple purchases OK - Expires after battle)\n<U+0010>Ɓ<U+FF01>Current Stock: <U+0013><U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02746",
+    "en": "Increases chance of Battlegen. (1 use)\n(Multiple purchases OK - Expires after battle)\n<U+0010>Ɓ<U+FF01>Current Stock: <U+0013><U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02747",
+    "en": "Increases chance of Battlegen. (10 uses)\n(Multiple purchases OK - Expires after battle)\n<U+0010>Ɓ<U+FF01>Current Stock: <U+0013><U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02748",
+    "en": "Increases Friend Rewards for battling the\nghost player of someone whose Friend Card\nyou possess.",
+    "fr": ""
+  },
+  {
+    "id": "S02749",
+    "en": "Adds \"Grind-lover\" play plan.",
+    "fr": ""
+  },
+  {
+    "id": "S02750",
+    "en": "Adds \"Treasure Hunter\" play plan.",
+    "fr": ""
+  },
+  {
+    "id": "S02751",
+    "en": "Unlocks new battle background music.\n<U+0010>ā<U+FF81>Playable in the Jukebox.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02752",
+    "en": "May gain AP even after losing an online battle.",
+    "fr": ""
+  },
+  {
+    "id": "S02753",
+    "en": "May obtain gil even after losing an online battle.",
+    "fr": ""
+  },
+  {
+    "id": "S02754",
+    "en": "May obtain items even after losing an online battle.\n<U+0010>ā<U+FF81>Includes dropped trade accessories.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02755",
+    "en": "May obtain accessories even after\nlosing an online battle.",
+    "fr": ""
+  },
+  {
+    "id": "S02756",
+    "en": "Can Battlegen accessories worn by\nopponents in an online battle.",
+    "fr": ""
+  },
+  {
+    "id": "S02757",
+    "en": "Can Battlegen accessories worn by\nopponents in a ghost battle.",
+    "fr": ""
+  },
+  {
+    "id": "S02758",
+    "en": "Causes trade components for items and\naccessories that opponents wear to drop\nafter battles.",
+    "fr": ""
+  },
+  {
+    "id": "S02759",
+    "en": "Unlocks alternate look,\n\"Midnight Cloak,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02760",
+    "en": "Unlocks alternate look,\n\"Guardian Corps Uniform,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02761",
+    "en": "Unlocks alternate look,\n\"Gunmetal Vest,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02762",
+    "en": "Unlocks alternate look,\n\"Conflicted Hero,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02763",
+    "en": "Unlocks alternate look,\n\"Galbadian Soldier,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02764",
+    "en": "Unlocks alternate look,\n\"President,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02765",
+    "en": "Unlocks alternate look,\n\"Violet Hakama,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02766",
+    "en": "Unlocks alternate look,\n\"Wedding Dress,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02767",
+    "en": "Unlocks alternate look,\n\"Noir Dragoon,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02768",
+    "en": "Unlocks alternate look,\n\"Light Seeker,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02769",
+    "en": "Unlocks alternate look,\n\"Leather Suit,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02770",
+    "en": "Unlocks alternate look,\n\"Nibelheim Guide,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02771",
+    "en": "Unlocks alternate look,\n\"Amethyst Armor,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02772",
+    "en": "Unlocks alternate look,\n\"Classic Red,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02773",
+    "en": "Unlocks alternate look,\n\"Spikey Hair,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02774",
+    "en": "Unlocks alternate look,\n\"Bone Band,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02775",
+    "en": "Unlocks alternate look,\n\"Luneth,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02776",
+    "en": "Unlocks alternate look,\n\"Slasher,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02777",
+    "en": "Unlocks alternate look,\n\"Knight of the Red Moon,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02778",
+    "en": "Unlocks alternate look,\n\"Knight of the Silver Moon,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02779",
+    "en": "Unlocks alternate look,\n\"White Mist Cape,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02780",
+    "en": "Unlocks alternate look,\n\"Freelancer,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02781",
+    "en": "Unlocks alternate look,\n\"Emerald Locks,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02782",
+    "en": "Unlocks alternate look,\n\"Narshean Princess,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02783",
+    "en": "Unlocks alternate look,\n\"Cloudy Wolf,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02784",
+    "en": "Unlocks alternate look,\n\"Steady Light,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02785",
+    "en": "Unlocks alternate look,\n\"SeeD Uniform,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02786",
+    "en": "Unlocks alternate look,\n\"Steely Blade,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02787",
+    "en": "Unlocks alternate look,\n\"Navy Gilet,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02788",
+    "en": "Unlocks alternate look,\n\"Pluto Uniform,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02789",
+    "en": "Unlocks alternate look,\n\"Zanarkand Abes Uni,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02790",
+    "en": "Unlocks alternate look,\n\"A Fleeting Dream,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02791",
+    "en": "Unlocks alternate look,\n\"Stalwart's Armor,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02792",
+    "en": "Unlocks alternate look,\n\"Discord Incarnate,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02793",
+    "en": "Unlocks alternate look,\n\"Silver Despot,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02794",
+    "en": "Unlocks alternate look,\n\"Violet Robe,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02795",
+    "en": "Unlocks alternate look,\n\"Dark Robe,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02796",
+    "en": "Unlocks alternate look,\n\"Lucent Robe,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02797",
+    "en": "Unlocks alternate look,\n\"Cloak of Flame,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02798",
+    "en": "Unlocks alternate look,\n\"Man in Black,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 2\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S02799",
+    "en": "Unlocks alternate look,\n\"Santalum Robe,\" for <U+0013>.\n<U+0010>ā<U+FF81>Select \"Alt 1\" in Form Select to switch looks.<U+001B>",
+    "fr": ""
+  }
+]

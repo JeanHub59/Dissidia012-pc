@@ -1,5 +1,5 @@
 // Circle on the title screen's menu (New Game, Load Game, Extras) asks
-// "Close the game?"; Yes closes it as the port's menu's Quit does
+// "Quitter le jeu ?"; Yes closes it as the port's menu's Quit does
 // (docs/port/title-quit.md). On a PSP circle does nothing there.
 //
 // The title screen is a step of the boot sequence in the menu overlay; its
@@ -59,7 +59,7 @@ constexpr std::uint32_t kBack = kCircle | combo_moves::kMenuBack;
 
 namespace ui = portablekit::ui;
 
-// Circle asks "Close the game?" (not D012_NO_TITLE_QUIT).
+// Circle asks "Quitter le jeu ?" (not D012_NO_TITLE_QUIT).
 bool quit_enabled() {
     static const bool on = std::getenv("D012_NO_TITLE_QUIT") == nullptr;
     return on;
@@ -83,7 +83,7 @@ bool screen_clear() {
 
 void ask() {
     ui::MessageRequest request;
-    request.text = "Close the game?";
+    request.text = "Quitter le jeu ?";
     request.question = true;
     request.default_no = true;
     request.allow_back = true;

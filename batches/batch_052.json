@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S05100",
+    "en": "Onion 17",
+    "fr": ""
+  },
+  {
+    "id": "S05101",
+    "en": "Onion 18",
+    "fr": ""
+  },
+  {
+    "id": "S05102",
+    "en": "Onion 19",
+    "fr": ""
+  },
+  {
+    "id": "S05103",
+    "en": "Onion 20",
+    "fr": ""
+  },
+  {
+    "id": "S05104",
+    "en": "[Close] Ultra high-speed\nslice. Can be done in midair.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05105",
+    "en": "[Long] Launch fireballs.\nWide-range explosion on impact.",
+    "fr": ""
+  },
+  {
+    "id": "S05106",
+    "en": "[Close] Spin at high speed.\nMove with the analog stick.\n<U+0010>Ł<U+FF41>Effects: wall rush, absorb<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05107",
+    "en": "[Long] Fire off tiny meteors.\nAim with the analog stick.",
+    "fr": ""
+  },
+  {
+    "id": "S05108",
+    "en": "[Combo] Rain blades of light.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05109",
+    "en": "[Combo] Cause earthquake.",
+    "fr": ""
+  },
+  {
+    "id": "S05110",
+    "en": "[Combo] Fire speedy light blades.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05111",
+    "en": "[Combo] Create huge explosions.",
+    "fr": ""
+  },
+  {
+    "id": "S05112",
+    "en": "Combo from Blizzard (Weak)\nNo change in abilities.",
+    "fr": ""
+  },
+  {
+    "id": "S05113",
+    "en": "Onion 59",
+    "fr": ""
+  },
+  {
+    "id": "S05114",
+    "en": "Onion 60",
+    "fr": ""
+  },
+  {
+    "id": "S05115",
+    "en": "Onion 61",
+    "fr": ""
+  },
+  {
+    "id": "S05116",
+    "en": "Onion 62",
+    "fr": ""
+  },
+  {
+    "id": "S05117",
+    "en": "Onion 63",
+    "fr": ""
+  },
+  {
+    "id": "S05118",
+    "en": "Onion 64",
+    "fr": ""
+  },
+  {
+    "id": "S05119",
+    "en": "Onion 65",
+    "fr": ""
+  },
+  {
+    "id": "S05120",
+    "en": "Onion 66",
+    "fr": ""
+  },
+  {
+    "id": "S05121",
+    "en": "[Long] Shoot frost projectiles.\nLimited height, but high speed.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05122",
+    "en": "[Close] High-speed slash.\nWeak, effective vs any height.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05123",
+    "en": "[Long] Fire off tiny meteors.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05124",
+    "en": "[Close] Jab foe with\nblade. Can send foe flying.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05125",
+    "en": "[Close] Hit foe upwards.\nSlow, but very accurate strike.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05126",
+    "en": "[Mid] Throw weapon. Major\ndamage if lands near opponent.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05127",
+    "en": "[Long] Draw foe with projectile.\nGood start for other combos.\n<U+0010>Ł<U+FF41>Additional Effect: magic block<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05128",
+    "en": "[Mid] Fire off gravity ball.\nGood start for ground attacks.\n<U+0010>Ł<U+FF41>Additional Effects: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05129",
+    "en": "[Close] Splendid swordplay.\nLong reach, fast strike speed.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05130",
+    "en": "[Long] Launch magic orb.\nOrb fires projectiles. Effective\nvs. any height, good diversion.",
+    "fr": ""
+  },
+  {
+    "id": "S05131",
+    "en": "[Mid] Charge, then leap.\nGood start for midair attacks.\n<U+0010>Ł<U+FF41>Effects: magic block, chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05132",
+    "en": "[Close] High-speed dive.\nUseful for quick descents.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05133",
+    "en": "Vertical charge.\nDirection depends on position.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05134",
+    "en": "[Close] Change job to\nDark Knight during combo.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05135",
+    "en": "[Mid] Change job to\nPaladin during combo.",
+    "fr": ""
+  },
+  {
+    "id": "S05136",
+    "en": "Cecil 12",
+    "fr": ""
+  },
+  {
+    "id": "S05137",
+    "en": "Cecil 13",
+    "fr": ""
+  },
+  {
+    "id": "S05138",
+    "en": "Cecil 14",
+    "fr": ""
+  },
+  {
+    "id": "S05139",
+    "en": "Cecil 15",
+    "fr": ""
+  },
+  {
+    "id": "S05140",
+    "en": "Cecil 16",
+    "fr": ""
+  },
+  {
+    "id": "S05141",
+    "en": "Cecil 17",
+    "fr": ""
+  },
+  {
+    "id": "S05142",
+    "en": "Cecil 18",
+    "fr": ""
+  },
+  {
+    "id": "S05143",
+    "en": "Cecil 19",
+    "fr": ""
+  },
+  {
+    "id": "S05144",
+    "en": "Cecil 20",
+    "fr": ""
+  },
+  {
+    "id": "S05145",
+    "en": "[Close] Stab foe and devour his\nsoul. Limited height, quick strike.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05146",
+    "en": "[Long] Summon dark fire.\nSlow speed, strong homing.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05147",
+    "en": "[Mid] Focus light and charge.\nFrom afar, good vs. any height.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05148",
+    "en": "[Close] Holy sword magic.\nEffective against any height.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05149",
+    "en": "[Ultra-close] Dark sword slash.\n<U+0010>Ł<U+FF01>Dark Knight BRV damage<U+001B> +3%,\n<U+0010>Ł<U+FF01>Paladin BRV damage<U+001B> -3%",
+    "fr": ""
+  },
+  {
+    "id": "S05150",
+    "en": "[Long] Shoot light projectiles.\n<U+0010>Ł<U+FF01>Paladin BRV damage<U+001B> +3%\n<U+0010>Ł<U+FF01>Dark Knight BRV damage<U+001B> -3%",
+    "fr": ""
+  },
+  {
+    "id": "S05151",
+    "en": "Cecil 56",
+    "fr": ""
+  },
+  {
+    "id": "S05152",
+    "en": "Cecil 57",
+    "fr": ""
+  },
+  {
+    "id": "S05153",
+    "en": "Cecil 58",
+    "fr": ""
+  },
+  {
+    "id": "S05154",
+    "en": "Cecil 59",
+    "fr": ""
+  },
+  {
+    "id": "S05155",
+    "en": "Cecil 60",
+    "fr": ""
+  },
+  {
+    "id": "S05156",
+    "en": "Cecil 61",
+    "fr": ""
+  },
+  {
+    "id": "S05157",
+    "en": "Cecil 62",
+    "fr": ""
+  },
+  {
+    "id": "S05158",
+    "en": "Cecil 63",
+    "fr": ""
+  },
+  {
+    "id": "S05159",
+    "en": "Cecil 64",
+    "fr": ""
+  },
+  {
+    "id": "S05160",
+    "en": "Cecil 65",
+    "fr": ""
+  },
+  {
+    "id": "S05161",
+    "en": "Cecil 66",
+    "fr": ""
+  },
+  {
+    "id": "S05162",
+    "en": "[Close] Slash with two swords.\nMinor <U+0010>ā<U+FF81>Speed Boost<U+001B> effect.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05163",
+    "en": "[Close] Repeated slashes.\nMinor <U+0010>ā<U+FF81>Physical Shield<U+001B> effect.\n<U+0010>Ł<U+FF41>Effects: chase, wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05164",
+    "en": "[Mid] Charge and pummel foe.\n<U+0010>Ł<U+FF01>Chase bravery damage<U+001B> +10%.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05165",
+    "en": "[Long] Throw axe forwards.\n<U+0010>Ł<U+FF01>EX intake range<U+001B> +1 m.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05166",
+    "en": "[Close] Wield spear and sword.\n<U+0010>ā<U+FF81>Jump Times Boost<U+001B> effect.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05167",
+    "en": "[Mid] Charge repeatedly.\n<U+0010>Ł<U+FF01>Wall rush bravery damage<U+001B> +10%.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05168",
+    "en": "[Long] Emit light projectiles.\nMinor <U+0010>ā<U+FF81>Jump Boost<U+001B> effect.\n<U+0010>Ł<U+FF41>Additional Effect: chase<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05169",
+    "en": "Bartz 07",
+    "fr": ""
+  },
+  {
+    "id": "S05170",
+    "en": "Bartz 08",
+    "fr": ""
+  },
+  {
+    "id": "S05171",
+    "en": "Bartz 09",
+    "fr": ""
+  },
+  {
+    "id": "S05172",
+    "en": "Bartz 10",
+    "fr": ""
+  },
+  {
+    "id": "S05173",
+    "en": "Bartz 11",
+    "fr": ""
+  },
+  {
+    "id": "S05174",
+    "en": "Bartz 12",
+    "fr": ""
+  },
+  {
+    "id": "S05175",
+    "en": "Bartz 13",
+    "fr": ""
+  },
+  {
+    "id": "S05176",
+    "en": "Bartz 14",
+    "fr": ""
+  },
+  {
+    "id": "S05177",
+    "en": "Bartz 15",
+    "fr": ""
+  },
+  {
+    "id": "S05178",
+    "en": "Bartz 16",
+    "fr": ""
+  },
+  {
+    "id": "S05179",
+    "en": "Bartz 17",
+    "fr": ""
+  },
+  {
+    "id": "S05180",
+    "en": "Bartz 18",
+    "fr": ""
+  },
+  {
+    "id": "S05181",
+    "en": "Bartz 19",
+    "fr": ""
+  },
+  {
+    "id": "S05182",
+    "en": "Bartz 20",
+    "fr": ""
+  },
+  {
+    "id": "S05183",
+    "en": "[Close] Summon Ifrit.\n<U+0010>Ł<U+FF01>Assist Gauge time<U+001B> +10%",
+    "fr": ""
+  },
+  {
+    "id": "S05184",
+    "en": "[Long] Summon dark fire.\nMinor <U+0010>ā<U+FF81>Ground Evasion Boost<U+001B>.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05185",
+    "en": "[Mid] Chop with energy blade.\n<U+0010>Ł<U+FF01>Wall rush HP damage<U+001B> +5%.\n<U+0010>Ł<U+FF41>Additional Effect: wall rush<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S05186",
+    "en": "[Long] Shoot light projectiles.\nMinor <U+0010>ā<U+FF81>Midair Evasion Boost<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S05187",
+    "en": "Bartz 54",
+    "fr": ""
+  },
+  {
+    "id": "S05188",
+    "en": "Bartz 55",
+    "fr": ""
+  },
+  {
+    "id": "S05189",
+    "en": "Minor <U+0010>ā<U+FF81>Magic Shield<U+001B> effect.",
+    "fr": ""
+  },
+  {
+    "id": "S05190",
+    "en": "Bartz 57",
+    "fr": ""
+  },
+  {
+    "id": "S05191",
+    "en": "Bartz 58",
+    "fr": ""
+  },
+  {
+    "id": "S05192",
+    "en": "Bartz 59",
+    "fr": ""
+  },
+  {
+    "id": "S05193",
+    "en": "Bartz 60",
+    "fr": ""
+  },
+  {
+    "id": "S05194",
+    "en": "Bartz 61",
+    "fr": ""
+  },
+  {
+    "id": "S05195",
+    "en": "Bartz 62",
+    "fr": ""
+  },
+  {
+    "id": "S05196",
+    "en": "Bartz 63",
+    "fr": ""
+  },
+  {
+    "id": "S05197",
+    "en": "Bartz 64",
+    "fr": ""
+  },
+  {
+    "id": "S05198",
+    "en": "Bartz 65",
+    "fr": ""
+  },
+  {
+    "id": "S05199",
+    "en": "Bartz 66",
+    "fr": ""
+  }
+]

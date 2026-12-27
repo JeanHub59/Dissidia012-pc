@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S03300",
+    "en": "Sharp, repeated strikes like\nflashes of light.\n<U+001E>⠁<U+001E>⤁<U+001E>⨁<U+001E>⬁\nEach directional button\ncorresponds to one attack.",
+    "fr": ""
+  },
+  {
+    "id": "S03301",
+    "en": "A chain of attacks releasing the\npower of his weapons. Damage\ndealt adds to his own HP.\nEnter the commands that\ndisplay before the attack.",
+    "fr": ""
+  },
+  {
+    "id": "S03302",
+    "en": "Throw the ninja's strongest\nweapon―the shuriken.\nFind and select \"Shuriken\"\nfrom the menu that displays.",
+    "fr": ""
+  },
+  {
+    "id": "S03303",
+    "en": "Cast the sage's strongest\nspell―Holy.\nFind and select \"Holy\"\nfrom the menu that displays.",
+    "fr": ""
+  },
+  {
+    "id": "S03304",
+    "en": "A chain of attacks combining\nthe power of light and darkness.\nEnter the commands that\nappear on both sides of the\nscreen at the same time.",
+    "fr": ""
+  },
+  {
+    "id": "S03305",
+    "en": "Adds the strength of his allies\nto his own job abilities for a\nseries of masterful blows.\n<U+001E>⠁<U+001E>⤁<U+001E>⨁<U+001E>⬁―each directional\nbutton corresponds to 1 hit.",
+    "fr": ""
+  },
+  {
+    "id": "S03306",
+    "en": "Power is focused in both hands\nand fired as countless blades.\nRepeatedly press <U+001E>⨁ and <U+001E>⼁\nto raise the gauges on the left\nand right.",
+    "fr": ""
+  },
+  {
+    "id": "S03307",
+    "en": "An attack slicing the opponent\nover and over.\nRepeatedly press <U+001E>⼁ to raise the\ngauge.",
+    "fr": ""
+  },
+  {
+    "id": "S03308",
+    "en": "A flurry of attacks ending in one\nshattering blow.\nWatch your timing and press <U+001E>ⴁ\nwhen the cursor is in the frame.",
+    "fr": ""
+  },
+  {
+    "id": "S03309",
+    "en": "A chain of attacks that grows\nfaster with each blow.\nRepeatedly press <U+001E>⼁ to increase\nthe number of hits.",
+    "fr": ""
+  },
+  {
+    "id": "S03310",
+    "en": "A flurry of attacks leading to a\nmagnificent shot.\nWatch your timing and press <U+001E>⼁\nwhen the cursor hits the center.",
+    "fr": ""
+  },
+  {
+    "id": "S03311",
+    "en": "An attack terrible enough to\nshake the heavens.\nRepeatedly press <U+001E>⼁ to add\nstrength to the attack.",
+    "fr": ""
+  },
+  {
+    "id": "S03312",
+    "en": "An attack that takes over\nthe opponent's mind.\nAbsorbs HP damage dealt.\nEnter the commands that\ndisplay on the screen.",
+    "fr": ""
+  },
+  {
+    "id": "S03313",
+    "en": "A particle beam that leaves only\ndust in its wake.\nFill the gauge by pressing <U+001E>⼁.\nRelease when it reaches 120%.",
+    "fr": ""
+  },
+  {
+    "id": "S03314",
+    "en": "Casts a powerful spell along\nwith a Shadow Dragon.\nEnter the commands that\nappear on both sides of the\nscreen at the same time.",
+    "fr": ""
+  },
+  {
+    "id": "S03315",
+    "en": "At his command, all is absorbed\nby the darkness and returned to\nthe Void.\nPress <U+001E>⼁ to deplete the gauge.\nRelease when it reaches 0.",
+    "fr": ""
+  },
+  {
+    "id": "S03316",
+    "en": "A light comes from the heavens,\ncleansing all in its wake.\nMemorize the commands that\ndisplay then enter them in order.",
+    "fr": ""
+  },
+  {
+    "id": "S03317",
+    "en": "A blast of such despair that it\ncan send destruction even into\nother dimensions.\nRepeatedly press <U+001E>⼁\nto raise the gauge.",
+    "fr": ""
+  },
+  {
+    "id": "S03318",
+    "en": "A flurry of attacks ending in one\ncrushing blow.\nWatch your timing and press <U+001E>⼁\nwhen the cursor is in the frame.",
+    "fr": ""
+  },
+  {
+    "id": "S03319",
+    "en": "A chain of attacks that grows\nstronger with each blow.\nRepeatedly press <U+001E>⼁ to increase\nthe strength of each hit.",
+    "fr": ""
+  },
+  {
+    "id": "S03320",
+    "en": "A flurry of attacks leading to a\nsplendidly impressive shot.\nWatch your timing and press <U+001E>⼁\nwhen the cursor hits the center.",
+    "fr": ""
+  },
+  {
+    "id": "S03321",
+    "en": "A flurry of attacks leading to a\nblast of terribly strong magic.\nSelect spells from the menu.\nFire-Water-Thunder-Earth-Wind-\nIce order deals maximal damage.",
+    "fr": ""
+  },
+  {
+    "id": "S03322",
+    "en": "Blows embodying wrath itself.\nShuffle options with <U+001E>ⴁ.\nPress <U+001E>老 to select moves to\nuse.",
+    "fr": ""
+  },
+  {
+    "id": "S03323",
+    "en": "[Always active while in EX Mode]\nVigor and stamina recover\nlittle by little, restoring HP.",
+    "fr": ""
+  },
+  {
+    "id": "S03324",
+    "en": "[Active while attacking]\nA wall of light appears while\nattacking, repelling weak\nmagical attacks.",
+    "fr": ""
+  },
+  {
+    "id": "S03325",
+    "en": "[Always active while in EX Mode]\nAn aura of light covers the body,\nraising defense.",
+    "fr": ""
+  },
+  {
+    "id": "S03326",
+    "en": "[Activates when combo hits]\nSwords of light appear,\ndealing additional damage.",
+    "fr": ""
+  },
+  {
+    "id": "S03327",
+    "en": "[Activates when HP attack hits]\nAbsorbs HP equivalent to\ndamage dealt.",
+    "fr": ""
+  },
+  {
+    "id": "S03328",
+    "en": "[Job changes to Ninja when\nperforming a physical attack]\nAttacks move faster than the\neye can see to snatch a greater\namount of bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S03329",
+    "en": "[Job changes to Sage when\nperforming a magic attack]\nReleases sealed mystic power,\nmaking spells stronger.",
+    "fr": ""
+  },
+  {
+    "id": "S03330",
+    "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nBridles light and darkness to\ninstantly change jobs without\nattacking.",
+    "fr": ""
+  },
+  {
+    "id": "S03331",
+    "en": "[Always active while in EX Mode]\nEach attack is 1.5 times as\npowerful.",
+    "fr": ""
+  },
+  {
+    "id": "S03332",
+    "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nAttack bravery, then perform an\nHP attack. If you are the same\nlevel as the foe, your power\nmassively increases.",
+    "fr": ""
+  },
+  {
+    "id": "S03333",
+    "en": "[<U+0010>Ł<U+FF41>Activate by holding <U+001E>㄁ in midair<U+001B>]\nUses the esper power hidden\nwithin to move freely through\nthe air.",
+    "fr": ""
+  },
+  {
+    "id": "S03334",
+    "en": "[<U+0010>Ł<U+FF41>Cast, then press <U+001E>⼁ or <U+001E>、\nto activate<U+001B>]\nEmbraces the spirit of a magus\nto raise magical power and cast\nthe same spell again.",
+    "fr": ""
+  },
+  {
+    "id": "S03335",
+    "en": "[Always active while in EX Mode]\nEach attack becomes even\nheavier, crushing all attempts at\nblocking.",
+    "fr": ""
+  },
+  {
+    "id": "S03336",
+    "en": "[Always active while in EX Mode]\nThe higher the user's HP,\nthe sharper the weapon's blade.",
+    "fr": ""
+  },
+  {
+    "id": "S03337",
+    "en": "[Always active while in EX Mode]\nTransfers the heart of a lion to\nthe weapon, increasing its range.",
+    "fr": ""
+  },
+  {
+    "id": "S03338",
+    "en": "[Always active while in EX Mode]\nPushes the weapon's specs to\nthe limit, increasing the force\nof each blast.",
+    "fr": ""
+  },
+  {
+    "id": "S03339",
+    "en": "[Always active while in EX Mode]\nDormant potential is unlocked,\nenabling nimble leaps to be\nperformed while in midair.",
+    "fr": ""
+  },
+  {
+    "id": "S03340",
+    "en": "[Always active while in EX Mode]\nGrants invincibility for the period\nbetween touching the ground\nand leaping into the air.",
+    "fr": ""
+  },
+  {
+    "id": "S03341",
+    "en": "[Active while running]\nTop running speed increases,\ndeflecting weak magical attacks.",
+    "fr": ""
+  },
+  {
+    "id": "S03342",
+    "en": "[Always active while in EX Mode]\nThe period of invincibility\nbetween dodging and attacking\nincreases.",
+    "fr": ""
+  },
+  {
+    "id": "S03343",
+    "en": "[Active while attacking]\nEven while taking damage,\nattacks can be performed\nwithout flinching.",
+    "fr": ""
+  },
+  {
+    "id": "S03344",
+    "en": "[Always active while in EX Mode]\nThe recovery time after all\nattacks can be cancelled by\nperforming an HP attack.",
+    "fr": ""
+  },
+  {
+    "id": "S03345",
+    "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nBreaks opponent in one hit.\nCan only gain stage bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S03346",
+    "en": "[Always active while in EX Mode]\nTime necessary to block an\nattack decreases.\nCounterattack chance increases.",
+    "fr": ""
+  },
+  {
+    "id": "S03347",
+    "en": "[<U+0010>Ł<U+FF41>Activate by holding <U+001E>㄁ in midair<U+001B>]\nIncreases the magus power\nwithin to move freely through\nthe air.",
+    "fr": ""
+  },
+  {
+    "id": "S03348",
+    "en": "[Always active while in EX Mode]\nAll spells become more chaotic―\nmultiple projectiles, magic\nrebounds, and other\nunpredictable effects.",
+    "fr": ""
+  },
+  {
+    "id": "S03349",
+    "en": "[<U+0010>Ł<U+FF41>Activate by holding <U+001E>㄁ in midair<U+001B>]\nDraws spiritual energy within\nto move freely through the air.",
+    "fr": ""
+  },
+  {
+    "id": "S03350",
+    "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nBravery cannot be gained,\nbut opponent's bravery falls to 1.",
+    "fr": ""
+  },
+  {
+    "id": "S03351",
+    "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nOpponent's movements are\ncompletely frozen for a set\ntime. However, this has a long\ncasting time.",
+    "fr": ""
+  },
+  {
+    "id": "S03352",
+    "en": "[<U+0010>Ł<U+FF41>Activate by holding <U+001E>㄁ in midair<U+001B>]\nMaintains altitude longer than\nthe normal Glide.",
+    "fr": ""
+  },
+  {
+    "id": "S03353",
+    "en": "[Always active while in EX Mode]\nCasts Holy and Flare while\njumping, falling, touching down,\nor gliding.",
+    "fr": ""
+  },
+  {
+    "id": "S03354",
+    "en": "[Always active while in EX Mode]\nEven if the first hit misses the\nopponent, combos can be\ncompleted.",
+    "fr": ""
+  },
+  {
+    "id": "S03355",
+    "en": "[Always active while in EX Mode]\nBravery is instantly replenished\nafter landing a successful HP\nattack.",
+    "fr": ""
+  },
+  {
+    "id": "S03356",
+    "en": "[Always active while in EX Mode]\nBoosts stats and abilities, and\ngreatly strengthens attacks.",
+    "fr": ""
+  },
+  {
+    "id": "S03357",
+    "en": "A chain of attacks imbued with\nthe powers of Odin. Enter the\ncommands as shown on the\nscreen to initiate an attack.",
+    "fr": ""
+  },
+  {
+    "id": "S03358",
+    "en": "A powerful attack infused with\nMist. Shuffle options with <U+001E>ⴁ.\nPress <U+001E>老 to select moves to\nuse.",
+    "fr": ""
+  },
+  {
+    "id": "S03359",
+    "en": "A furious bombardment of\nbullets. Take aim and press\n<U+001E>ⴁ to shoot or hold down\nthe button for rapid-fire.",
+    "fr": ""
+  },
+  {
+    "id": "S03360",
+    "en": "Sends foe to another dimension\nafter attacking with the\nsummoned Aeon. Enter the\ncommands that appear to\nsummon another Aeon.",
+    "fr": ""
+  },
+  {
+    "id": "S03361",
+    "en": "The ultimate dragoon jump.\nRepeatedly press command\ndisplayed on the screen to\nraise the gauge. The command\nwill change twice at random.",
+    "fr": ""
+  },
+  {
+    "id": "S03362",
+    "en": "A flurry of attacks ending in one\nferocious tackle. Watch your\ntiming and stop the reels. The\nbetter the combo, the more\ndamage dealt.",
+    "fr": ""
+  },
+  {
+    "id": "S03363",
+    "en": "Throws a glowing shard of\nMagicite at an opponent. Enter\nthe commands shown in\nclockwise fashion to increase\nthe number of blows dealt.",
+    "fr": ""
+  },
+  {
+    "id": "S03364",
+    "en": "A flurry of attacks using the\ngreatest sword ever known.\nSelect Excalibur to deal great\ndamage. Select Excalipoor to...",
+    "fr": ""
+  },
+  {
+    "id": "S03365",
+    "en": "An insurmountable force drags\nfoes into a vortex of discord.\nPress <U+001E>ⴁ+<U+001E>、 to deal a\ndamaging HP attack. Damage\nincreases with greater bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S03366",
+    "en": "[Always active while in EX Mode]\nIncreases chance of bravery\nattacks dealing critical hits.",
+    "fr": ""
+  },
+  {
+    "id": "S03367",
+    "en": "[Activates with bravery attack]\nInstantly causes a Bravery\nBreak if an opponent is near\nBreak status.",
+    "fr": ""
+  },
+  {
+    "id": "S03368",
+    "en": "[Always active while in EX Mode]\nThe Grav-con Unit activates to\nautomatically avoid Wall Rush\ndamage.",
+    "fr": ""
+  },
+  {
+    "id": "S03369",
+    "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nRevert to unarmed attacks at\nany time.",
+    "fr": ""
+  },
+  {
+    "id": "S03370",
+    "en": "[Always active while in EX Mode]\nThe recovery time after bravery\nattacks can be cancelled by\nperforming any attack.",
+    "fr": ""
+  },
+  {
+    "id": "S03371",
+    "en": "[Always active while in EX Mode]\nTwo Aeons are simultaneously\nsummoned with one BRV attack.",
+    "fr": ""
+  },
+  {
+    "id": "S03372",
+    "en": "[<U+0010>Ł<U+FF41>Activate with <U+001E>ⴁ+<U+001E>、<U+001B>]\nDamage dealt absorbed as HP\nand immediately recovers\nspent BRV. Cancel action\nwith Air Dash.",
+    "fr": ""
+  },
+  {
+    "id": "S03373",
+    "en": "[Always active while in EX Mode]\nThe fuller the EX Gauge,\nthe more damage dealt.",
+    "fr": ""
+  },
+  {
+    "id": "S03374",
+    "en": "[Always active while in EX Mode]\nChains up to three weapon skills\nand increases movement speed.",
+    "fr": ""
+  },
+  {
+    "id": "S03375",
+    "en": "[Always active while in EX Mode]\nWields a weapon in each of his\neight arms. Which weapons he\nwields is unknown until\nentering EX Mode.",
+    "fr": ""
+  },
+  {
+    "id": "S03376",
+    "en": "[Always active while in EX Mode]\nAll movement speeds are greatly\nincreased.",
+    "fr": ""
+  },
+  {
+    "id": "S03377",
+    "en": "[Always active while in EX Mode]\nGreatly increases ATK and DEF\nstats.",
+    "fr": ""
+  },
+  {
+    "id": "S03378",
+    "en": "[Activates after EX Break]\nPrevents opponent from gaining\nstage bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S03379",
+    "en": "Play as this character?",
+    "fr": ""
+  },
+  {
+    "id": "S03380",
+    "en": "Fight against this character?",
+    "fr": ""
+  },
+  {
+    "id": "S03381",
+    "en": "Check abilities and equipment?",
+    "fr": ""
+  },
+  {
+    "id": "S03382",
+    "en": "<U+001E>、All Random",
+    "fr": ""
+  },
+  {
+    "id": "S03383",
+    "en": "<U+001E>☁<U+001E>✁Random",
+    "fr": ""
+  },
+  {
+    "id": "S03384",
+    "en": "Enter Battle",
+    "fr": ""
+  },
+  {
+    "id": "S03385",
+    "en": "<U+001E>、Default",
+    "fr": ""
+  },
+  {
+    "id": "S03386",
+    "en": "<U+001E>、Even",
+    "fr": ""
+  },
+  {
+    "id": "S03387",
+    "en": "Enter battle.",
+    "fr": ""
+  },
+  {
+    "id": "S03388",
+    "en": "Select a stage.",
+    "fr": ""
+  },
+  {
+    "id": "S03389",
+    "en": "Set your opponent's strength.",
+    "fr": ""
+  },
+  {
+    "id": "S03390",
+    "en": "Set your opponent's level.",
+    "fr": ""
+  },
+  {
+    "id": "S03391",
+    "en": "Select your opponent's behavior.",
+    "fr": ""
+  },
+  {
+    "id": "S03392",
+    "en": "Set match rules.",
+    "fr": ""
+  },
+  {
+    "id": "S03393",
+    "en": "This is your opponent's behavior.",
+    "fr": ""
+  },
+  {
+    "id": "S03394",
+    "en": "Disconnect and return to lobby?",
+    "fr": ""
+  },
+  {
+    "id": "S03395",
+    "en": "Network connection disconnected.\nReturning to the lobby.",
+    "fr": ""
+  },
+  {
+    "id": "S03396",
+    "en": "Select a difficulty",
+    "fr": ""
+  },
+  {
+    "id": "S03397",
+    "en": "A basic mode anyone can handle.\nPerfect for those just starting out.",
+    "fr": ""
+  },
+  {
+    "id": "S03398",
+    "en": "A mode aimed at pros familiar with the game.\nIf you find Normal mode a breeze, give this a\ntry.",
+    "fr": ""
+  },
+  {
+    "id": "S03399",
+    "en": "Standard controls",
+    "fr": ""
+  }
+]

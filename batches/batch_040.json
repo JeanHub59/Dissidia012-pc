@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S03900",
+    "en": "Matches opponent's bravery to\nyours.\n<U+0010>Ł<U+FF41><U+0011>ZAuto summon when bravery = 0.<U+0011>d<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03901",
+    "en": "50% chance of inflicting Break.",
+    "fr": ""
+  },
+  {
+    "id": "S03902",
+    "en": "50% chance of inflicting Break.\n<U+0010>Ł<U+FF41><U+0011>ZAuto summon when near death.<U+0011>d<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03903",
+    "en": "Bravery boosted to 150%.",
+    "fr": ""
+  },
+  {
+    "id": "S03904",
+    "en": "Bravery boosted to 150%.\n<U+0010>Ł<U+FF41><U+0011>ZAuto when stage bravery gained.<U+0011>d<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03905",
+    "en": "Opponent's bravery falls to 0\nafter a set period of time.",
+    "fr": ""
+  },
+  {
+    "id": "S03906",
+    "en": "Opponent's bravery frozen\nafter a set period of time.",
+    "fr": ""
+  },
+  {
+    "id": "S03907",
+    "en": "Opponent's bravery switched\nwith yours after a set period\nof time.",
+    "fr": ""
+  },
+  {
+    "id": "S03908",
+    "en": "Bravery tripled after a set\nperiod of time.",
+    "fr": ""
+  },
+  {
+    "id": "S03909",
+    "en": "When opponent calls a summon,\ntheir bravery falls to 0.",
+    "fr": ""
+  },
+  {
+    "id": "S03910",
+    "en": "When opponent calls a summon,\ntheir bravery is frozen.",
+    "fr": ""
+  },
+  {
+    "id": "S03911",
+    "en": "When opponent calls a summon,\ntheir bravery swaps with yours.",
+    "fr": ""
+  },
+  {
+    "id": "S03912",
+    "en": "When opponent calls a summon,\nyour bravery is tripled.",
+    "fr": ""
+  },
+  {
+    "id": "S03913",
+    "en": "For a period of time, bravery\ntripled when you take HP\ndamage.",
+    "fr": ""
+  },
+  {
+    "id": "S03914",
+    "en": "For a period of time, absorb\ndouble the opponent's bravery\nwhen you take HP damage.",
+    "fr": ""
+  },
+  {
+    "id": "S03915",
+    "en": "For a period of time, when you\ndeal HP damage, opponent's\nbravery is halved.",
+    "fr": ""
+  },
+  {
+    "id": "S03916",
+    "en": "Will either seal summons,\ninduce a summon, or destroy\nopponent's Summonstone.",
+    "fr": ""
+  },
+  {
+    "id": "S03917",
+    "en": "Both fighters' bravery values\nare randomly shuffled.",
+    "fr": ""
+  },
+  {
+    "id": "S03918",
+    "en": "Who knows what will happen...",
+    "fr": ""
+  },
+  {
+    "id": "S03919",
+    "en": "After a set period of time,\nopponent takes BRV damage\ncorresponding to your bravery.",
+    "fr": ""
+  },
+  {
+    "id": "S03920",
+    "en": "One digit of the opponent's\nbravery is blown away.",
+    "fr": ""
+  },
+  {
+    "id": "S03921",
+    "en": "Opponent cannot see bravery\nfor a short period.",
+    "fr": ""
+  },
+  {
+    "id": "S03922",
+    "en": "After a set period of time,\nopponent loses bravery equal\nto the HP damage you take.",
+    "fr": ""
+  },
+  {
+    "id": "S03923",
+    "en": "Inflicts Break if opponent's\nbravery is a multiple of 5.",
+    "fr": ""
+  },
+  {
+    "id": "S03924",
+    "en": "Opponent's bravery is\nreduced by 1000.",
+    "fr": ""
+  },
+  {
+    "id": "S03925",
+    "en": "Constantly reduces foe's\nbravery. The closer you are,\nthe greater the reduction.",
+    "fr": ""
+  },
+  {
+    "id": "S03926",
+    "en": "Bravery doubled, but\nafterwards, quickly falls.",
+    "fr": ""
+  },
+  {
+    "id": "S03927",
+    "en": "Bravery halved, but\nafterwards, quickly rises.",
+    "fr": ""
+  },
+  {
+    "id": "S03928",
+    "en": "For a short period, recover BRV\nto base value more quickly.",
+    "fr": ""
+  },
+  {
+    "id": "S03929",
+    "en": "A strike with the strongest of\nswords triples your bravery.\nBut if you're unlucky...",
+    "fr": ""
+  },
+  {
+    "id": "S03930",
+    "en": "Focuses a massive energy beam\nat the foe, inflicting Break\nafter a set period of time.",
+    "fr": ""
+  },
+  {
+    "id": "S03931",
+    "en": "For a short period, opponent's\nbravery severely decreases.",
+    "fr": ""
+  },
+  {
+    "id": "S03932",
+    "en": "Constantly reduces foe's\nBRV. The farther you are,\nthe greater the reduction.",
+    "fr": ""
+  },
+  {
+    "id": "S03933",
+    "en": "Cancels opponent's Break status.",
+    "fr": ""
+  },
+  {
+    "id": "S03934",
+    "en": "Transfers 30% of both\nfighters' bravery to stage\nbravery.",
+    "fr": ""
+  },
+  {
+    "id": "S03935",
+    "en": "Nullifies active summon effects.",
+    "fr": ""
+  },
+  {
+    "id": "S03936",
+    "en": "For a short period, receive stage\nbravery after suffering an Assist\nBreak or EX Break.",
+    "fr": ""
+  },
+  {
+    "id": "S03937",
+    "en": "Inflicts Break if opponent's\nbravery value is 9999.",
+    "fr": ""
+  },
+  {
+    "id": "S03938",
+    "en": "Doubles stage bravery and\ndoubles base bravery for a set\nperiod.",
+    "fr": ""
+  },
+  {
+    "id": "S03939",
+    "en": "Resets stage bravery to 0.",
+    "fr": ""
+  },
+  {
+    "id": "S03940",
+    "en": "One of the four Fiends's powers\nare activated at random.",
+    "fr": ""
+  },
+  {
+    "id": "S03941",
+    "en": "◆What Is the Labyrinth",
+    "fr": ""
+  },
+  {
+    "id": "S03942",
+    "en": "◆Basic Flow",
+    "fr": ""
+  },
+  {
+    "id": "S03943",
+    "en": "◆Battles & Party",
+    "fr": ""
+  },
+  {
+    "id": "S03944",
+    "en": "◆Medals & Treasure Chests",
+    "fr": ""
+  },
+  {
+    "id": "S03945",
+    "en": "◆Doors, Goals, and Tents",
+    "fr": ""
+  },
+  {
+    "id": "S03946",
+    "en": "◆Card Luck & Level Adjustment",
+    "fr": ""
+  },
+  {
+    "id": "S03947",
+    "en": "◆Job Cards (One-Time Use)",
+    "fr": ""
+  },
+  {
+    "id": "S03948",
+    "en": "◆Job Cards (Ongoing Effects)",
+    "fr": ""
+  },
+  {
+    "id": "S03949",
+    "en": "◆Job Cards (Status Ailments)",
+    "fr": ""
+  },
+  {
+    "id": "S03950",
+    "en": "Off with your equipment... <U+0010>脁<U+FF81>All of your items\nand accessories are now in my possession<U+001B>...\n\nTravel alone... <U+0010>脁<U+FF81>I will not allow any retries<U+001B>...\n<U+0010>膁<U+FF01>Seek the right card<U+001B> for allies and equipment...\n\n<U+0010>脁<U+FF81>Once you enter, you cannot save until you exit<U+001B>...\nHow far down can the likes of you go? Savor the\ndepths to which the <U+0010>膁<U+FF01>labyrinths<U+001B> can take you!",
+    "fr": ""
+  },
+  {
+    "id": "S03951",
+    "en": "Kakakaka! Is that supposed to be an explanation of\nthe Labyrinth? I will not be as ungainly as Scarmiglione.\n\nAs the bag of rotten flesh said, you are entering a maze\nwhere you <U+0010>脁<U+FF81>fight without the use of your items or\naccessories, nor with the aid of a party or assist\ncharacters!<U+001B> First, bring up the <U+0010>脁<U+FF81>map<U+001B> to select the\nstarting point and <U+0010>脁<U+FF81>enter a corridor<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03952",
+    "en": "Have you noticed the cards upon your entry?\nThis <U+0010>脁<U+FF81>maze's paths are made of those cards<U+001B>.\n\nSelect a card within the blue square, known as your\n<U+0010>脁<U+FF81>Hand<U+001B>. You'll see that any cards you did not select\nwill be discarded, with new ones appearing in your hand\nas you progress forward with each card. The basics of\nthe Labyrinth consists of <U+0010>脁<U+FF81>selecting cards and\nattempting to reach the depths of this maze<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S03953",
+    "en": "Now here's a list of the icons you'll see on the map.<U+0010>脁<U+FF81>\n<U+0015>∕: Corridor start point\n<U+0015>∙: Player's current location\n<U+0015>√: Doors leading to other floors\n<U+0015>∛: Doors with conditions to unlock\n<U+0015>∜: Doors with unknown unlocking conditions\n<U+0015>∖: Tent\n<U+0015>∗: Cottage\n<U+0015>∘: Goal within the corridor<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03954",
+    "en": "Read the following entries if you want to know\nwhat all this means, 'cause I'm not speaking!\n\nYou'll probably explore the maze several times\nand forget which doors you've opened or where you\nplaced a tent. If so, press <U+001E>␁<U+001E>━. 'Cause doing so\n<U+0010>脁<U+FF81>allows you to bring up the map while you're\nexploring the maze<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03955",
+    "en": "Kakaka... Thought you could save your progress\nthrough Options and restart from there?\n\n<U+0010>脁<U+FF81>Powering down is equivalent to being annihilated<U+001B>.\nAll you have gained or brought in <U+0010>脁<U+FF81>will be lost<U+001B>!\nJust be glad you won't be crushed by the walls!\n\nIf you don't like that, just behave and select<U+0010>膁<U+FF01>\nEXIT<U+001B>! You can <U+0010>脁<U+FF81>pitch a tent and save your records<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03956",
+    "en": "Like I said, this maze consists of <U+0010>脁<U+FF81>Battle Cards<U+001B>.\nWinning a battle will earn you <U+0010>脁<U+FF81>medals<U+001B>.\n\nYou'll need these precious medals to purchase\ntreasures, as that's the only way to strengthen\nyourself here.\n\n<U+0010>脁<U+FF81>Your wounds are slightly healed when you win a battle<U+001B>,\nbut there might be times when you are not healed at all!",
+    "fr": ""
+  },
+  {
+    "id": "S03957",
+    "en": "Just to warn you, there are cards that trigger battles\nagainst multiple enemies. These are called <U+0010>脁<U+FF81>Party\nBattle Cards<U+001B>! If you leave these <U+0010>脁<U+FF81>Party Battle Cards<U+001B>\nbe, they'll remain in your hand until you select to\nengage them.\n\nWhen you engage in battles within the Labyrinth,\n<U+0010>脁<U+FF81>you won't be able to flee<U+001B>! Once you decide\nto engage, you'd better fight till the bitter end.",
+    "fr": ""
+  },
+  {
+    "id": "S03958",
+    "en": "Your opponents aren't the only ones who can form\na party. The <U+0010>脁<U+FF81>Party Cards<U+001B> allow you to gain allies\nto join your journey, for lonely guys like me...\n\nWhen you select these cards, you can have the\ncharacter depicted on the card either <U+0010>脁<U+FF81>join your\nparty<U+001B> or <U+0010>脁<U+FF81>provide support as an Assist Character<U+001B>.\n\nAsk Barbariccia if you want more details!",
+    "fr": ""
+  },
+  {
+    "id": "S03959",
+    "en": "Don't you dare address me in such a manner, Cagnazzo!\n\nNow then... You can use <U+0010>脁<U+FF81>medals you've gained<U+001B>\nin the Labyrinth through cards or battles to <U+0010>脁<U+FF81>purchase\na Treasure Card and gain its item or accessory to\nassist you<U+001B>.\n\nAnd you're in luck, since <U+0010>脁<U+FF81>items in the Labyrinth can\nbe equipped by a character regardless of their level<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03960",
+    "en": "Items and accessories gained in the Labyrinth\ngenerally <U+0010>脁<U+FF81>cannot be removed from the Labyrinth<U+001B>.\n\nBut <U+0010>脁<U+FF81>items with the <U+001E>ᄁ icon<U+001B> are different. These items\ncan be taken with you on your departure and used in\nother game modes when you reach the goal.\n\nI'll go over the goal in my next entry, so be sure to\ncome back.",
+    "fr": ""
+  },
+  {
+    "id": "S03961",
+    "en": "You'll encounter <U+0010>脁<U+FF81>Door Cards<U+001B> during your journey.\nSelecting a Door Card takes you to another corridor.\n\nSome Door Cards are locked―<U+0010>脁<U+FF81>which open when certain\nconditions are met<U+001B>. But, some <U+0010>脁<U+FF81>doors do not disclose\nthese conditions<U+001B>.\n\nMost conditions deal with fighting in some manner.\nBe courageous and you may open many paths.",
+    "fr": ""
+  },
+  {
+    "id": "S03962",
+    "en": "You can find the <U+0010>脁<U+FF81>Goal<U+001B> at the end of a corridor. Reaching\na goal allows you to exit the Labyrinth and <U+0010>脁<U+FF81>take back\nany items with the <U+001E>ᄁ icon<U+001B>. Items with this icon can\nbe used in other game modes as well.\n\nIf you're lucky enough to have gained one of these\nitems, you'll <U+0010>脁<U+FF81>have access to them from the start of your\nnext journey within the Labyrinth<U+001B>, but you have to\nreach a goal to retain these items.",
+    "fr": ""
+  },
+  {
+    "id": "S03963",
+    "en": "Items other than those with the <U+001E>ᄁ icon\nare stored using the <U+0010>脁<U+FF81>Cottage Card<U+001B>\nupon reaching a goal.\n\nAlthough you <U+0010>脁<U+FF81>never know where these are\nplaced<U+001B>, the contents will be useful when you\nfind the cottage the next time you're in the Labyrinth.",
+    "fr": ""
+  },
+  {
+    "id": "S03964",
+    "en": "There is another way of saving your equipment.\n<U+0010>脁<U+FF81>Leave a tent card upon exiting the labyrinth<U+001B>.\n<U+0010>脁<U+FF81>Return to the same place, and you gain everything back<U+001B>.\n\nYou know by now there is no autosave in the\nlabyrinth, but <U+0010>脁<U+FF81>your possessions will be saved\non the spot<U+001B> if you recover a cottage or a tent.\n\nJust don't let your entire party be KO'd. Hehehe...",
+    "fr": ""
+  },
+  {
+    "id": "S03965",
+    "en": "I respect men like you. Men with courage.\nNow, allow me to explain what <U+0010>脁<U+FF81>Card Luck<U+001B> is.\n\nThe <U+0010>膁<U+FF01>Card Luck<U+001B> <U+0015>∑ increases when you are\nvictorious in battle. You shall be endowed\nwith better cards the higher this number is.\n\nIt seems that facing <U+0010>脁<U+FF81>stronger opponents\nincreases the <U+0015>∑ more rapidly<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S03966",
+    "en": "Here is a special tip, the <U+0010>脁<U+FF81>greater the\ndifference between you and your opponent's levels,\nthe more medals can be obtained<U+001B>. So, <U+0010>脁<U+FF81>if you wish\nto gain a large number of medals quickly, it is\nbest to set your level low<U+001B>.\n\nObviously only those of great skill and strength\nshould attempt this, but I look forward to your\ndisplay of human courage.",
+    "fr": ""
+  },
+  {
+    "id": "S03967",
+    "en": "...Job Cards possess many useful effects to\nassist exploring the Labyrinth...\nRetrieving Job Card data...\n\n<U+0010>脁<U+FF81>★Consumable Job Cards<U+001B>\n　<U+0010>膁<U+FF01>White Mage: White Magic<U+001B>\n　　Completely restores character 1's HP.\n　<U+0010>膁<U+FF01>Bard: Sing<U+001B>\n　　Revives KO'd party members.",
+    "fr": ""
+  },
+  {
+    "id": "S03968",
+    "en": "　<U+0010>膁<U+FF01>Monk: Focus<U+001B>\n　　The next Battle Cards are Minimal strength.\n　<U+0010>膁<U+FF01>Beastmaster: Catch<U+001B>\n　　The next Battle Cards are Maximum strength.\n　　Medals obtained are doubled.\n　<U+0010>膁<U+FF01>Summoner: Summon<U+001B>\n　　The next set of cards shown become\n　　Treasure or Job Cards.",
+    "fr": ""
+  },
+  {
+    "id": "S03969",
+    "en": "　<U+0010>膁<U+FF01>Dancer: Dance<U+001B>\n　　Locked doors in Hand become unlocked, but\n　　doors with unknown conditions remain locked.\n　<U+0010>膁<U+FF01>Samurai: Iainuki<U+001B>\n　　Discards any Boss or Party Battle Cards.\n　<U+0010>膁<U+FF01>Dragoon: Jump<U+001B>\n　　A Dragoon Card will appear again in your Hand.\n　　Effects are nullified if only one Card is\n　　available in your hand.",
+    "fr": ""
+  },
+  {
+    "id": "S03970",
+    "en": "　<U+0010>膁<U+FF01>Freelancer<U+001B>\n　　All visible cards are discarded, except for\n　　<U+0010>脁<U+FF81>Door, Boss, Party Battle, Tent,\n　　Cottage, Goal, and Chaos<U+001B> Cards.\n　<U+0010>膁<U+FF01>Mime: Mimic<U+001B>\n　　A random Job Card goes into effect.",
+    "fr": ""
+  },
+  {
+    "id": "S03971",
+    "en": "<U+0010>脁<U+FF81>★Ongoing Job Cards<U+001B>\n　<U+0010>膁<U+FF01>Thief: Find Passages<U+001B>\n　　Treasure Cards are drawn more often.\n　<U+0010>膁<U+FF01>Mystic Knight: Spellblade<U+001B>\n　　Party Cards are drawn more often.\n　<U+0010>膁<U+FF01>Blue Mage: Learning<U+001B>\n　　Job Cards are drawn more often.\n　<U+0010>膁<U+FF01>Black Mage: Black Magic<U+001B>\n　　Secret Battle Cards are drawn more often.",
+    "fr": ""
+  },
+  {
+    "id": "S03972",
+    "en": "　<U+0010>膁<U+FF01>Red Mage: Chainspell<U+001B>\n　　Treasure Cards cost half price. (Does not stack)\n　<U+0010>膁<U+FF01>Time Mage: Time Magic<U+001B>\n　　Card Luck increases by 1.\n　<U+0010>膁<U+FF01>Ninja: Mirage<U+001B>\n　　Card Luck does not decrease after a loss.",
+    "fr": ""
+  },
+  {
+    "id": "S03973",
+    "en": "　<U+0010>膁<U+FF01>Ranger: Animals<U+001B>\n　　Receive more medals from victories.\n　<U+0010>膁<U+FF01>Berserker: Berserk<U+001B>\n　　EX Gauge fills quickly after every battle.\n　　Increases after card is selected.\n　<U+0010>膁<U+FF01>Knight: Guard<U+001B>\n　　Can hold 1 more card in the Hand.",
+    "fr": ""
+  },
+  {
+    "id": "S03974",
+    "en": "　<U+0010>膁<U+FF01>Chemist: Pharmacology<U+001B>\n　　1: Currently held status ailments are cleared.\n　　2: Status Ailment Cards don't appear.\n　<U+0010>膁<U+FF01>Geomancer: Find Pits<U+001B>\n　　<U+001E>ᄁ items are kept upon exiting.",
+    "fr": ""
+  },
+  {
+    "id": "S03975",
+    "en": "<U+0010>脁<U+FF81>★Status Ailment Job Cards<U+001B>\n　<U+0010>膁<U+FF01>Pig (One-Use)<U+001B>\n　　Value of medals rewarded is halved.\n　<U+0010>膁<U+FF01>Petrify (Ongoing)<U+001B>\n　　Hand decreases by 1.\n　<U+0010>膁<U+FF01>Mini (Ongoing)<U+001B>\n　　HP does not replenish after battle.",
+    "fr": ""
+  },
+  {
+    "id": "S03976",
+    "en": "　<U+0010>膁<U+FF01>Toad (Ongoing)<U+001B>\n　　Treasure Cards are not drawn.\n　<U+0010>膁<U+FF01>Imp (Ongoing)<U+001B>\n　　Nullifies effects of Job Cards.\n　　<U+0010>脁<U+FF81>Cancelled by a Chemist's \"Pharmacology\"!<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03977",
+    "en": "Ah, what the heck. I'll give you one more piece of advice.\nYour <U+0010>脁<U+FF81>adventures in the maze will come to an\nend when all your characters are KO'd<U+001B>, regardless\nof whether you're using a single character or in a party.\n\nYou <U+0010>脁<U+FF81>won't be able to take back anything you've\ngained<U+001B> when your entire party falls.\n\nAlright Barbaricia, take care of the rest!",
+    "fr": ""
+  },
+  {
+    "id": "S03978",
+    "en": "Test",
+    "fr": ""
+  },
+  {
+    "id": "S03979",
+    "en": "<U+0013>x",
+    "fr": ""
+  },
+  {
+    "id": "S03980",
+    "en": "<U+0013> days until Bonus Day.",
+    "fr": ""
+  },
+  {
+    "id": "S03981",
+    "en": "Tomorrow is Bonus Day!",
+    "fr": ""
+  },
+  {
+    "id": "S03982",
+    "en": "Today is Bonus Day!",
+    "fr": ""
+  },
+  {
+    "id": "S03983",
+    "en": "All items at the shop are on sale!",
+    "fr": ""
+  },
+  {
+    "id": "S03984",
+    "en": "The shop is buying items at high prices!",
+    "fr": ""
+  },
+  {
+    "id": "S03985",
+    "en": "Opponents drop items more often!",
+    "fr": ""
+  },
+  {
+    "id": "S03986",
+    "en": "Higher chance of Battlegen!",
+    "fr": ""
+  },
+  {
+    "id": "S03987",
+    "en": "The date has changed! Updating the calendar.",
+    "fr": ""
+  },
+  {
+    "id": "S03988",
+    "en": "<U+001E>、Reread mail",
+    "fr": ""
+  },
+  {
+    "id": "S03989",
+    "en": "<U+0010>憞<U+FF01>Friend Card<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03990",
+    "en": "<U+0010>憞<U+FF01>Friend Card \"<U+0013>\"<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S03991",
+    "en": "Received <U+0010>膁<U+FF01><U+0018><U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S03992",
+    "en": "Received <U+0010>膁<U+FF01><U+001A><U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S03993",
+    "en": "Received <U+0010>膁<U+FF01><U+0013> PP<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S03994",
+    "en": "Received <U+0010>膁<U+FF01><U+0013> gil<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S03995",
+    "en": "Received <U+0010>膁<U+FF01>Friend Card<U+001B>!",
+    "fr": ""
+  },
+  {
+    "id": "S03996",
+    "en": "Present",
+    "fr": ""
+  },
+  {
+    "id": "S03997",
+    "en": "Mognet Superintendent",
+    "fr": ""
+  },
+  {
+    "id": "S03998",
+    "en": "Artemicion",
+    "fr": ""
+  },
+  {
+    "id": "S03999",
+    "en": "Linaly",
+    "fr": ""
+  }
+]

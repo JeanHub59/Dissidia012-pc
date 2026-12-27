@@ -1,0 +1,342 @@
+[
+  {
+    "id": "S06100",
+    "en": "Cannot be selected as a Free Character.",
+    "fr": ""
+  },
+  {
+    "id": "S06101",
+    "en": "Cannot be selected for Chaos.",
+    "fr": ""
+  },
+  {
+    "id": "S06102",
+    "en": "Event data has been saved.",
+    "fr": ""
+  },
+  {
+    "id": "S06103",
+    "en": "<U+001E>脁Cancel Copy",
+    "fr": ""
+  },
+  {
+    "id": "S06104",
+    "en": "Free",
+    "fr": ""
+  },
+  {
+    "id": "S06105",
+    "en": "Auto Lv <U+0013>",
+    "fr": ""
+  },
+  {
+    "id": "S06106",
+    "en": "Auto Lv",
+    "fr": ""
+  },
+  {
+    "id": "S06107",
+    "en": "<U+001E>␁<U+001E>━Move",
+    "fr": ""
+  },
+  {
+    "id": "S06108",
+    "en": "<U+001E>␁<U+001E>━Insert",
+    "fr": ""
+  },
+  {
+    "id": "S06109",
+    "en": "Close Window (Bottom)",
+    "fr": ""
+  },
+  {
+    "id": "S06110",
+    "en": "Close Window (Both)",
+    "fr": ""
+  },
+  {
+    "id": "S06111",
+    "en": "Color (Sepia)",
+    "fr": ""
+  },
+  {
+    "id": "S06112",
+    "en": "Color (Monochrome)",
+    "fr": ""
+  },
+  {
+    "id": "S06113",
+    "en": "Color (Normal)",
+    "fr": ""
+  },
+  {
+    "id": "S06114",
+    "en": "Flash",
+    "fr": ""
+  },
+  {
+    "id": "S06115",
+    "en": "Shake",
+    "fr": ""
+  },
+  {
+    "id": "S06116",
+    "en": "Wait",
+    "fr": ""
+  },
+  {
+    "id": "S06117",
+    "en": "Flash (Long)",
+    "fr": ""
+  },
+  {
+    "id": "S06118",
+    "en": "Shake (Long)",
+    "fr": ""
+  },
+  {
+    "id": "S06119",
+    "en": "Win within <U+0013> minutes",
+    "fr": ""
+  },
+  {
+    "id": "S06120",
+    "en": "Lose via any Break",
+    "fr": ""
+  },
+  {
+    "id": "S06121",
+    "en": "Lose when your bravery is broken",
+    "fr": ""
+  },
+  {
+    "id": "S06122",
+    "en": "Customize",
+    "fr": ""
+  },
+  {
+    "id": "S06123",
+    "en": "◆What Is Arcade Mode?",
+    "fr": ""
+  },
+  {
+    "id": "S06124",
+    "en": "◆Custom & Preset Characters",
+    "fr": ""
+  },
+  {
+    "id": "S06125",
+    "en": "◆Rewards",
+    "fr": ""
+  },
+  {
+    "id": "S06126",
+    "en": "◆Time Attack",
+    "fr": ""
+  },
+  {
+    "id": "S06127",
+    "en": "Hoots mon! This your first time trying out <U+0010>膁<U+FF01>Arcade\nMode<U+001B>? I'll be filling you in, so pay attention!\n\nArcade Mode is a mode where you <U+0010>脁<U+FF81>fight through\nconsecutive battles to win a prize!<U+001B>\n\n<U+0010>脁<U+FF81>We've prepared some pre-customized characters for\nyou here<U+001B> so you can jump straight to the fisticuffs!",
+    "fr": ""
+  },
+  {
+    "id": "S06128",
+    "en": "There're two modes for you to play from first. There's\n<U+0010>脁<U+FF81>Quick Mode<U+001B>, where yae use a randomly selected\ncharacter, and <U+0010>脁<U+FF81>Standard Mode<U+001B>, where yae can choose\na character of yer liking. Meeting certain\nconditions'll unlock <U+0010>脁<U+FF81>Time Attack Mode<U+001B>, where you have\nto beat a number of foes in a specified time.\n\nEach option has courses of differing difficulty,\nso don't be shy if you have weak characters.",
+    "fr": ""
+  },
+  {
+    "id": "S06129",
+    "en": "As for Arcade Mode, <U+0010>脁<U+FF81>\"Official Rules,\"\na type of preset rules, are used<U+001B> to make\nthings funner.\n\nSimply put, these rules <U+0010>脁<U+FF81>prohibit ye from\nusing breakable accessories or strong summons<U+001B>.\n\nCheck out the Original Rules bit in the <U+0010>膁<U+FF01>Data\nConfig<U+001B> if yer interested in the details.",
+    "fr": ""
+  },
+  {
+    "id": "S06130",
+    "en": "Now for Standard and Time Attack Mode, you can\nchoose to use either <U+0010>膁<U+FF01>Preset<U+001B> or <U+0010>膁<U+FF01>Custom<U+001B> characters.\n\n<U+0010>膁<U+FF01>Preset<U+001B> refers to <U+0010>脁<U+FF81>characters that have undergone\ncustomization to meet yer needs<U+001B> while <U+0010>膁<U+FF01>Custom<U+001B> is where\n<U+0010>脁<U+FF81>you use characters that you've customized yerself<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S06131",
+    "en": "At first only Lv 20 characters are selectable in\nPreset, but you can use the <U+0010>膁<U+FF01>PP Catalog<U+001B> <U+0010>脁<U+FF81>to\nunlock higher level characters!<U+001B>\n\nWhat's that? Ye can't select a warrior of Chaos?\nThen go back to the <U+0010>膁<U+FF01>PP Catalog<U+001B> lad! Unlocking a\ncharacter there'll allow ye to use them in\nArcade Mode.",
+    "fr": ""
+  },
+  {
+    "id": "S06132",
+    "en": "You get EXP and items after battle, aye?\n\nBut Arcade Mode's different! You'll <U+0010>脁<U+FF81>nae get any EXP or\nitems no matter how much you fight!<U+001B>\n\nStill, it's not a waste of time. <U+0010>脁<U+FF81>You'll get a prize for\nyour efforts, though it's nae in coin<U+001B>...",
+    "fr": ""
+  },
+  {
+    "id": "S06133",
+    "en": "First, there's <U+0010>脁<U+FF81>equipment to make gaining EXP\nand AP a snap<U+001B>.\n\nThen, there're <U+0010>脁<U+FF81>items that can be sold in the shop\nfor gil<U+001B>. You may be lucky and get a trade accessory.\n\nTry out Arcade Mode as a way to help yae\nstrengthen your characters!",
+    "fr": ""
+  },
+  {
+    "id": "S06134",
+    "en": "Unlike the other modes, Time Attack keeps track of\nthe <U+0010>膁<U+FF01>time to beat an opponent<U+001B>. <U+0010>脁<U+FF81>The better the\ntime, the better your prize!<U+001B> Remember, losing is\nno option since <U+0010>脁<U+FF81>retries are counted towards your\noverall time, too<U+001B>!\n\nOch aye, the <U+0010>脁<U+FF81>battle order disnae change in this mode!<U+001B>\nThat means if ye practice, you can make some good\nrecords!",
+    "fr": ""
+  },
+  {
+    "id": "S06135",
+    "en": "Battle Setup",
+    "fr": ""
+  },
+  {
+    "id": "S06136",
+    "en": "◆About Your Opponent",
+    "fr": ""
+  },
+  {
+    "id": "S06137",
+    "en": "◆Starting a Quick Battle",
+    "fr": ""
+  },
+  {
+    "id": "S06138",
+    "en": "◆Battling in Communications Mode",
+    "fr": ""
+  },
+  {
+    "id": "S06139",
+    "en": "◆Party Battles",
+    "fr": ""
+  },
+  {
+    "id": "S06140",
+    "en": "◆Job Bonuses",
+    "fr": ""
+  },
+  {
+    "id": "S06141",
+    "en": "◆Bravery Bonuses",
+    "fr": ""
+  },
+  {
+    "id": "S06142",
+    "en": "◆The Judgment System",
+    "fr": ""
+  },
+  {
+    "id": "S06143",
+    "en": "◆Job Icons",
+    "fr": ""
+  },
+  {
+    "id": "S06144",
+    "en": "Welcome to the <U+0010>膁<U+FF01>Battle Setup screen<U+001B>. You may <U+0010>脁<U+FF81>freely\nset up battles<U+001B> here. I, Lenna, the Princess of Tycoon,\nshall be your guide.\n\n...Pardon me? There are only a few characters to face?\nYou can unlock more opponents from the <U+0010>膁<U+FF01>PP Catalog<U+001B>.\n\nIt seems the <U+0010>膁<U+FF01>PP Catalog inventory increases as you\nprogress through the Story Mode<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S06145",
+    "en": "Now I shall teach you about Quick Battles. This is a\n<U+0010>脁<U+FF81>mode where you face computer opponents.<U+001B>\n\n<U+0010>膁<U+FF01>★Stage<U+001B>\n　The area you duel in. The stages <U+0010>脁<U+FF81>where stage\n　bravery fluctuates, Ω stages, can be purchased\n　and unlocked from the PP Catalog.<U+001B>\n<U+0010>膁<U+FF01>★Strength (CPU)<U+001B>\n　This sets <U+0010>脁<U+FF81>the strength of your opponent<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S06146",
+    "en": "　<U+0010>膁<U+FF01>Minimal<U+001B>: You should win if you know the controls.\n　<U+0010>膁<U+FF01>Very Low<U+001B>: Start here if you lack confidence.\n　<U+0010>膁<U+FF01>Low (Actions)<U+001B>: Great for a sparring partner.\n　<U+0010>膁<U+FF01>Low (Equipment)<U+001B>: Easy wins vs poorly equipped foes.\n　<U+0010>膁<U+FF01>Average<U+001B>: Try this when you're comfortable.\n　<U+0010>膁<U+FF01>High (Equipment)<U+001B>: The enemies are now well-equipped.\n　<U+0010>膁<U+FF01>High (Actions)<U+001B>: Look for an opening to strike!\n　<U+0010>膁<U+FF01>Very High<U+001B>: Remember to prepare properly.\n　<U+0010>膁<U+FF01>Maximum<U+001B>: Superhuman? No, I'm sure you can win.",
+    "fr": ""
+  },
+  {
+    "id": "S06147",
+    "en": "<U+0010>膁<U+FF01>★Level (CPU)<U+001B>\n　Your opponent's level <U+0010>脁<U+FF81>cannot be set higher\n　than your own<U+001B>. This level limit can be removed\n　in the PP Catalog. Set to <U+0010>膁<U+FF01>Auto<U+001B>, <U+0010>脁<U+FF81>the level will\n　adjust according to the selected<U+001B> <U+0010>膁<U+FF01>CPU strength<U+001B>.\n<U+0010>膁<U+FF01>★Type (CPU)<U+001B>\n　This sets your opponent's behavior. They can stand at\n　the front line or lie in wait for an opportune chance\n　to strike you. Try your luck if you dare.",
+    "fr": ""
+  },
+  {
+    "id": "S06148",
+    "en": "<U+0010>膁<U+FF01>★Rules<U+001B>\n　<U+0010>脁<U+FF81>Original rules<U+001B> can be configured within\n　the <U+0010>脁<U+FF81>Data Config<U+001B> menu.\n<U+0010>膁<U+FF01>★Judgment<U+001B>\n　Judgment rules unlocked from the <U+0010>脁<U+FF81>PP Catalog<U+001B>\n　can be used. My sister will cover the details, so be\n　sure to check in with her.",
+    "fr": ""
+  },
+  {
+    "id": "S06149",
+    "en": "Let's review before we move onto battle settings!\n\nFirst, <U+0010>脁<U+FF81>if anyone loses connection<U+001B> during an Online\nMatch, <U+0010>脁<U+FF81>the battle ends immediately<U+001B>. Also, be\ncareful during Group Battles as <U+0010>脁<U+FF81>everyone will be\ndisconnected if even a spectator decides to disconnect<U+001B>!\n\nIf you want to disconnect while viewing a match, <U+0010>脁<U+FF81>press\n<U+001E>Ⰱ + <U+001E>ⴁ + <U+001E>☁<U+001E>✁ + <U+001E>␁<U+001E>━<U+001B> to exit out.",
+    "fr": ""
+  },
+  {
+    "id": "S06150",
+    "en": "Now I shall explain the <U+0010>膁<U+FF01>Communications Mode<U+001B> settings.\n\nYou will obviously be facing another person, so they will\n<U+0010>脁<U+FF81>set up their characters on their own<U+001B>.\n\nBoth human and <U+0010>膁<U+FF01>ghost opponents<U+001B> have characters\n(signified by Friend Cards) set in advance<U+001B>, so you cannot\nalter an opponent's settings like in Quick Battles.",
+    "fr": ""
+  },
+  {
+    "id": "S06151",
+    "en": "The settings for online battles are the same\nas the settings for 1-on-1 and party battles.\n<U+0010>膁<U+FF01>★Stage<U+001B>\n　The area you will battle in.\n<U+0010>膁<U+FF01>★Rules<U+001B>\n　Select the original rules to be applied in battle.\n　The settings you select to be used in online battles\n　will be in effect for Group Battles.",
+    "fr": ""
+  },
+  {
+    "id": "S06152",
+    "en": "<U+0010>膁<U+FF01>★Judgment<U+001B>\nTurn the Judgment system on or off.\n\nIf you are fighting against an opponent of a different\nlevel, you can <U+0010>膁<U+FF01>adjust your level<U+001B> in the Customization\nmenu.\n\nYou can use the <U+0010>膁<U+FF01>preset option<U+001B> if it's a\nbother to adjust your level manually as well.",
+    "fr": ""
+  },
+  {
+    "id": "S06153",
+    "en": "I take it that you're preparing for a party battle if\nyou've entered this menu, right?\n\nThat's right, you can now <U+0010>脁<U+FF81>create a party<U+001B>!\n\nThere's a <U+0010>膁<U+FF01>tournament<U+001B> <U+0010>脁<U+FF81>where the combatants\nchange out when the previous warrior is defeated<U+001B>\nand a <U+0010>膁<U+FF01>round-robin mode<U+001B> <U+0010>脁<U+FF81>where the warriors\nface their respective counterparts.<U+001B>",
+    "fr": ""
+  },
+  {
+    "id": "S06154",
+    "en": "Now I'll teach you about creating a party...but it's quite\nsimple, really. <U+0010>脁<U+FF81>You just select characters you\nwant in your party.<U+001B> But, <U+0010>脁<U+FF81>you cannot\nchoose a character that has not been unlocked.<U+001B>\n\nFor the record, <U+0010>脁<U+FF81>party members gain EXP<U+001B>\nwhen fighting as a party, so keep that in mind.",
+    "fr": ""
+  },
+  {
+    "id": "S06155",
+    "en": "Once you've created a party, you can <U+0010>脁<U+FF81>alter the battle\nsettings for each match<U+001B>.\n\nOh right, <U+0010>脁<U+FF81>an icon will appear over a character whose\ncustomization may have been disabled<U+001B> with the\nOriginal Rules set. Keep an eye out for this icon to help\nyou out. <U+0010>脁<U+FF81>Original Rules can be set for each individual\nbattle<U+001B> and you can review the details by pressing <U+001E>Ⰱ.",
+    "fr": ""
+  },
+  {
+    "id": "S06156",
+    "en": "A party you create here is <U+0010>脁<U+FF81>saved as\n\"My Party\"<U+001B> and can be selected from the\n<U+0010>膁<U+FF01>Data Config menu<U+001B>.\n\nIt might be a good idea to create and save a party\nthat you really like ahead of time.",
+    "fr": ""
+  },
+  {
+    "id": "S06157",
+    "en": "Me comment? You've got to be kidding me!\nWell, if I've gotta do this, I'm gonna teach ya right!\n\nOnce you've created a party, select a <U+0010>膁<U+FF01>Job Bonus<U+001B>\nfor each party member.\n\nThere're plenty of bonuses for setting a job on a\ncharacter like <U+0010>脁<U+FF81>attack bonuses for a warrior,\nor increased physical attacks for monks<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S06158",
+    "en": "Notice those <U+0010>脁<U+FF81>jobs you can't select<U+001B>?\nKnight, ninja, and sage are some of those jobs.\n\nThese are <U+0010>膁<U+FF01>Advanced Jobs<U+001B> created\nby <U+0010>脁<U+FF81>merging the jobs of your party members<U+001B>.\n\nTake note of the combinations mentioned in the\nhelp text!",
+    "fr": ""
+  },
+  {
+    "id": "S06159",
+    "en": "Once a member's battle concludes, their\n<U+0010>脁<U+FF81>job abilities are left behind<U+001B>.\n\n<U+0010>脁<U+FF81>The left behind job abilities have\na chosen combination<U+001B> and if <U+0010>脁<U+FF81>any\nparty member who left behind their power wins<U+001B>,\nan <U+0010>膁<U+FF01>advanced job<U+001B> is created.",
+    "fr": ""
+  },
+  {
+    "id": "S06160",
+    "en": "If you're lucky enough to create an advanced job, you'll\nreceive the advanced job's bonuses from the next\nbattle.\n\nAn advanced job's bonus <U+0010>脁<U+FF81>is combined\nwith the bonus from a basic job<U+001B>, but\nthe advanced job will be lost if you <U+0010>脁<U+FF81>lose\na battle<U+001B>, so be careful.",
+    "fr": ""
+  },
+  {
+    "id": "S06161",
+    "en": "Ever see the <U+0010>膁<U+FF01><U+001E>⌁BRV Bonus: Lv +5<U+001B> icon on a load\nscreen before battle?\n\n<U+0010>脁<U+FF81>If there's a difference in level between the two fighters,\nthe higher leveled character receives a bravery bonus<U+001B>.\nThe larger the number, the greater the bonus received.\n\nBe careful if <U+0010>脁<U+FF81>your foe's at a higher level, 'cause they'll\nget a huge BRV bonus to overpower you<U+001B>...",
+    "fr": ""
+  },
+  {
+    "id": "S06162",
+    "en": "<U+0010>膁<U+FF01>Rulesets<U+001B> are a special system to make battles more\ninteresting. They'll become available in the <U+0010>膁<U+FF01>PP Catalog<U+001B>\nonce you clear the story mode.\n\nThe <U+0010>膁<U+FF01>Cosmos Judgment<U+001B> ruleset aids players in need,\nwhile the <U+0010>膁<U+FF01>Chaos Judgment<U+001B> ruleset rewards those\nwho end battles quickly. I'll go over the details on the\nnext page.",
+    "fr": ""
+  },
+  {
+    "id": "S06163",
+    "en": "<U+0010>膁<U+FF01>★Cosmos Judgment<U+001B>\n　<U+0010>膁<U+FF01>Merciful Touch<U+001B>\n　Activates when near-death. <U+0010>脁<U+FF81>EX Gauge fills to 100%.<U+001B>\n　<U+0010>膁<U+FF01>Retribution's Path<U+001B>\n　If Break gives the foe enough BRV to win, <U+0010>脁<U+FF81>\n　Summonstones are restored to unused status.<U+001B>\n　<U+0010>膁<U+FF01>Divine Protection<U+001B>\n　When a fighter enters EX Mode and the foe's BRV is\n　below their base BRV, <U+0010>脁<U+FF81>the foe's AST Gauge is not reset<U+001B>.",
+    "fr": ""
+  },
+  {
+    "id": "S06164",
+    "en": "<U+0010>膁<U+FF01>★Chaos Judgment<U+001B>\n　<U+0010>膁<U+FF01>Invitation to Destruction<U+001B>\n　　After enough time has passed from battle start,\n　　<U+0010>脁<U+FF81>both players' critical hit rate increases<U+001B>.\n　<U+0010>膁<U+FF01>Coward's Punishment<U+001B>\n　　If a player goes too long without attacking, <U+0010>脁<U+FF81>they\n　　are Stopped<U+001B>―unable to move for a short period\n　　of time.",
+    "fr": ""
+  },
+  {
+    "id": "S06165",
+    "en": "<U+0010>膁<U+FF01>★Double Judgment<U+001B>\n　The ultimate duel where both <U+0010>膁<U+FF01>Cosmos<U+001B> and\n　<U+0010>膁<U+FF01>Chaos<U+001B> rules are put into effect.\n\nThe judgment system <U+0010>脁<U+FF81>applies to both fighters<U+001B>,\nthe CPU is no exemption.\n\nTry using these rules once you feel confident\nin your skills.",
+    "fr": ""
+  },
+  {
+    "id": "S06166",
+    "en": "Now here's a list of the job icons.\n\n<U+0010>膁<U+FF01>★Basic Jobs (part 1)<U+001B>\n<U+0015>∜<U+0010>脁<U+FF81>Freelancer<U+001B>: No bonus effects\n<U+0015>∝<U+0010>脁<U+FF81>Warrior<U+001B>: ATK +3\n<U+0015>∞<U+0010>脁<U+FF81>Monk<U+001B>: Physical attack x 1.5\n<U+0015>∡<U+0010>脁<U+FF81>Thief<U+001B>: Initial EX & Assist Gauge +50%\n<U+0015>∢<U+0010>脁<U+FF81>Dark Knight<U+001B>: ATK +5, DEF -3",
+    "fr": ""
+  },
+  {
+    "id": "S06167",
+    "en": "<U+0010>膁<U+FF01>★Advanced Jobs (part 2)<U+001B>\n<U+0015>∬<U+0010>脁<U+FF81>Ninja<U+001B>: WR+MO+TF\n　　Assist Gauge completely filled and depletes at\n　　a slower rate\n<U+0015>∭<U+0010>脁<U+FF81>Sage<U+001B>: WM+BM+SM\n　　EX Gauge fills twice as fast",
+    "fr": ""
+  }
+]

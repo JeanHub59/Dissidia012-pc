@@ -1,0 +1,502 @@
+[
+  {
+    "id": "S00900",
+    "en": "Edward / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00901",
+    "en": "Rosa / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00902",
+    "en": "Palom / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00903",
+    "en": "Porom / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00904",
+    "en": "Tellah / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00905",
+    "en": "Yang / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00906",
+    "en": "Cid / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00907",
+    "en": "Rydia / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00908",
+    "en": "Edge / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00909",
+    "en": "Fusoya / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00910",
+    "en": "Fusoya (KO)",
+    "fr": ""
+  },
+  {
+    "id": "S00911",
+    "en": "Golbez / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00912",
+    "en": "Golbez's Hand",
+    "fr": ""
+  },
+  {
+    "id": "S00913",
+    "en": "Cecil (Dark Knight)",
+    "fr": ""
+  },
+  {
+    "id": "S00914",
+    "en": "Rydia (Child)",
+    "fr": ""
+  },
+  {
+    "id": "S00915",
+    "en": "Edward",
+    "fr": ""
+  },
+  {
+    "id": "S00916",
+    "en": "Rosa",
+    "fr": ""
+  },
+  {
+    "id": "S00917",
+    "en": "Palom",
+    "fr": ""
+  },
+  {
+    "id": "S00918",
+    "en": "Porom",
+    "fr": ""
+  },
+  {
+    "id": "S00919",
+    "en": "Tellah",
+    "fr": ""
+  },
+  {
+    "id": "S00920",
+    "en": "Yang",
+    "fr": ""
+  },
+  {
+    "id": "S00921",
+    "en": "Cid",
+    "fr": ""
+  },
+  {
+    "id": "S00922",
+    "en": "Rydia",
+    "fr": ""
+  },
+  {
+    "id": "S00923",
+    "en": "Edge",
+    "fr": ""
+  },
+  {
+    "id": "S00924",
+    "en": "Fusoya",
+    "fr": ""
+  },
+  {
+    "id": "S00925",
+    "en": "Namingway",
+    "fr": ""
+  },
+  {
+    "id": "S00926",
+    "en": "Pig",
+    "fr": ""
+  },
+  {
+    "id": "S00927",
+    "en": "Toad",
+    "fr": ""
+  },
+  {
+    "id": "S00928",
+    "en": "Mini",
+    "fr": ""
+  },
+  {
+    "id": "S00929",
+    "en": "Mist Dragon",
+    "fr": ""
+  },
+  {
+    "id": "S00930",
+    "en": "Antlion",
+    "fr": ""
+  },
+  {
+    "id": "S00931",
+    "en": "Mom Bomb",
+    "fr": ""
+  },
+  {
+    "id": "S00932",
+    "en": "Magus Sisters",
+    "fr": ""
+  },
+  {
+    "id": "S00933",
+    "en": "Calcabrina",
+    "fr": ""
+  },
+  {
+    "id": "S00934",
+    "en": "Dr. Lugae",
+    "fr": ""
+  },
+  {
+    "id": "S00935",
+    "en": "Demon Wall",
+    "fr": ""
+  },
+  {
+    "id": "S00936",
+    "en": "Scarmiglione",
+    "fr": ""
+  },
+  {
+    "id": "S00937",
+    "en": "Cagnazzo",
+    "fr": ""
+  },
+  {
+    "id": "S00938",
+    "en": "Barbariccia",
+    "fr": ""
+  },
+  {
+    "id": "S00939",
+    "en": "Rubicante",
+    "fr": ""
+  },
+  {
+    "id": "S00940",
+    "en": "CPU",
+    "fr": ""
+  },
+  {
+    "id": "S00941",
+    "en": "Deathmask",
+    "fr": ""
+  },
+  {
+    "id": "S00942",
+    "en": "Zemus's Breath",
+    "fr": ""
+  },
+  {
+    "id": "S00943",
+    "en": "Flan Princess",
+    "fr": ""
+  },
+  {
+    "id": "S00944",
+    "en": "White Dragon",
+    "fr": ""
+  },
+  {
+    "id": "S00945",
+    "en": "Zemus",
+    "fr": ""
+  },
+  {
+    "id": "S00946",
+    "en": "Zeromus",
+    "fr": ""
+  },
+  {
+    "id": "S00947",
+    "en": "Bartz / Freelancer",
+    "fr": ""
+  },
+  {
+    "id": "S00948",
+    "en": "Lenna / Freelancer",
+    "fr": ""
+  },
+  {
+    "id": "S00949",
+    "en": "Galuf / Freelancer",
+    "fr": ""
+  },
+  {
+    "id": "S00950",
+    "en": "Faris / Freelancer",
+    "fr": ""
+  },
+  {
+    "id": "S00951",
+    "en": "Krile / Freelancer",
+    "fr": ""
+  },
+  {
+    "id": "S00952",
+    "en": "Bartz / Knight",
+    "fr": ""
+  },
+  {
+    "id": "S00953",
+    "en": "Lenna / Monk",
+    "fr": ""
+  },
+  {
+    "id": "S00954",
+    "en": "Galuf / Thief",
+    "fr": ""
+  },
+  {
+    "id": "S00955",
+    "en": "Krile / Dragoon",
+    "fr": ""
+  },
+  {
+    "id": "S00956",
+    "en": "Faris / Ninja",
+    "fr": ""
+  },
+  {
+    "id": "S00957",
+    "en": "Galuf / Samurai",
+    "fr": ""
+  },
+  {
+    "id": "S00958",
+    "en": "Krile / Berserker",
+    "fr": ""
+  },
+  {
+    "id": "S00959",
+    "en": "Lenna / Ranger",
+    "fr": ""
+  },
+  {
+    "id": "S00960",
+    "en": "Faris / Mystic Knight",
+    "fr": ""
+  },
+  {
+    "id": "S00961",
+    "en": "Krile / White Mage",
+    "fr": ""
+  },
+  {
+    "id": "S00962",
+    "en": "Bartz / Black Mage",
+    "fr": ""
+  },
+  {
+    "id": "S00963",
+    "en": "Lenna / Time Mage",
+    "fr": ""
+  },
+  {
+    "id": "S00964",
+    "en": "Faris / Summoner",
+    "fr": ""
+  },
+  {
+    "id": "S00965",
+    "en": "Lenna / Blue Mage",
+    "fr": ""
+  },
+  {
+    "id": "S00966",
+    "en": "Faris / Red Mage",
+    "fr": ""
+  },
+  {
+    "id": "S00967",
+    "en": "Galuf / Beastmaster",
+    "fr": ""
+  },
+  {
+    "id": "S00968",
+    "en": "Galuf / Chemist",
+    "fr": ""
+  },
+  {
+    "id": "S00969",
+    "en": "Krile / Geomancer",
+    "fr": ""
+  },
+  {
+    "id": "S00970",
+    "en": "Bartz / Bard",
+    "fr": ""
+  },
+  {
+    "id": "S00971",
+    "en": "Bartz / Dancer",
+    "fr": ""
+  },
+  {
+    "id": "S00972",
+    "en": "Bartz / Mimic",
+    "fr": ""
+  },
+  {
+    "id": "S00973",
+    "en": "Boko",
+    "fr": ""
+  },
+  {
+    "id": "S00974",
+    "en": "The Dawn Warriors",
+    "fr": ""
+  },
+  {
+    "id": "S00975",
+    "en": "Sage Ghido",
+    "fr": ""
+  },
+  {
+    "id": "S00976",
+    "en": "Mr. Clio",
+    "fr": ""
+  },
+  {
+    "id": "S00977",
+    "en": "Magic Pot",
+    "fr": ""
+  },
+  {
+    "id": "S00978",
+    "en": "Famed Mimic Gogo",
+    "fr": ""
+  },
+  {
+    "id": "S00979",
+    "en": "Nutkin",
+    "fr": ""
+  },
+  {
+    "id": "S00980",
+    "en": "Soul Cannon",
+    "fr": ""
+  },
+  {
+    "id": "S00981",
+    "en": "Atomos",
+    "fr": ""
+  },
+  {
+    "id": "S00982",
+    "en": "Melusine",
+    "fr": ""
+  },
+  {
+    "id": "S00983",
+    "en": "Tonberry",
+    "fr": ""
+  },
+  {
+    "id": "S00984",
+    "en": "Calofisteri",
+    "fr": ""
+  },
+  {
+    "id": "S00985",
+    "en": "Catastrophe",
+    "fr": ""
+  },
+  {
+    "id": "S00986",
+    "en": "Twintania",
+    "fr": ""
+  },
+  {
+    "id": "S00987",
+    "en": "Mover",
+    "fr": ""
+  },
+  {
+    "id": "S00988",
+    "en": "Necrophobe",
+    "fr": ""
+  },
+  {
+    "id": "S00989",
+    "en": "Neo Exdeath",
+    "fr": ""
+  },
+  {
+    "id": "S00990",
+    "en": "Omega",
+    "fr": ""
+  },
+  {
+    "id": "S00991",
+    "en": "Shinryu",
+    "fr": ""
+  },
+  {
+    "id": "S00992",
+    "en": "Terra / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00993",
+    "en": "Terra (Esper) / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00994",
+    "en": "Locke / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00995",
+    "en": "Edgar / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00996",
+    "en": "Sabin / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00997",
+    "en": "Shadow / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00998",
+    "en": "Cyan / Battle",
+    "fr": ""
+  },
+  {
+    "id": "S00999",
+    "en": "Gau / Battle",
+    "fr": ""
+  }
+]

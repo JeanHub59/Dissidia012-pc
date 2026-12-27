@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "K00500",
+    "en": "Disable Assist Critical Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00501",
+    "en": "Perseverance",
+    "fr": ""
+  },
+  {
+    "id": "K00502",
+    "en": "Reflect Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00503",
+    "en": "EXP to Assist",
+    "fr": ""
+  },
+  {
+    "id": "K00504",
+    "en": "Precision Evasion",
+    "fr": ""
+  },
+  {
+    "id": "K00505",
+    "en": "Reverse Paradigm",
+    "fr": ""
+  },
+  {
+    "id": "K00506",
+    "en": "Disable Bravery Reduction",
+    "fr": ""
+  },
+  {
+    "id": "K00507",
+    "en": "Disable EX Gauge Lock",
+    "fr": ""
+  },
+  {
+    "id": "K00508",
+    "en": "Disable Assist Lock",
+    "fr": ""
+  },
+  {
+    "id": "K00509",
+    "en": "Equip Swords",
+    "fr": ""
+  },
+  {
+    "id": "K00510",
+    "en": "Equip Daggers",
+    "fr": ""
+  },
+  {
+    "id": "K00511",
+    "en": "Equip Greatswords",
+    "fr": ""
+  },
+  {
+    "id": "K00512",
+    "en": "Equip Katana",
+    "fr": ""
+  },
+  {
+    "id": "K00513",
+    "en": "Equip Spears",
+    "fr": ""
+  },
+  {
+    "id": "K00514",
+    "en": "Equip Axes",
+    "fr": ""
+  },
+  {
+    "id": "K00515",
+    "en": "Equip Rods",
+    "fr": ""
+  },
+  {
+    "id": "K00516",
+    "en": "Equip Staves",
+    "fr": ""
+  },
+  {
+    "id": "K00517",
+    "en": "Equip Throwing Weapons",
+    "fr": ""
+  },
+  {
+    "id": "K00518",
+    "en": "Equip Grappling Weapons",
+    "fr": ""
+  },
+  {
+    "id": "K00519",
+    "en": "Equip Instruments",
+    "fr": ""
+  },
+  {
+    "id": "K00520",
+    "en": "Equip Parrying Weapons",
+    "fr": ""
+  },
+  {
+    "id": "K00521",
+    "en": "Equip Shields",
+    "fr": ""
+  },
+  {
+    "id": "K00522",
+    "en": "Equip Bangles",
+    "fr": ""
+  },
+  {
+    "id": "K00523",
+    "en": "Equip Gauntlets",
+    "fr": ""
+  },
+  {
+    "id": "K00524",
+    "en": "Equip Hats",
+    "fr": ""
+  },
+  {
+    "id": "K00525",
+    "en": "Equip Hairpins",
+    "fr": ""
+  },
+  {
+    "id": "K00526",
+    "en": "Equip Helms",
+    "fr": ""
+  },
+  {
+    "id": "K00527",
+    "en": "Equip Clothes",
+    "fr": ""
+  },
+  {
+    "id": "K00528",
+    "en": "Equip Robes",
+    "fr": ""
+  },
+  {
+    "id": "K00529",
+    "en": "Equip Light Armor",
+    "fr": ""
+  },
+  {
+    "id": "K00530",
+    "en": "Equip Heavy Armor",
+    "fr": ""
+  },
+  {
+    "id": "K00531",
+    "en": "Sword Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00532",
+    "en": "Dagger Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00533",
+    "en": "Greatsword Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00534",
+    "en": "Katana Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00535",
+    "en": "Spear Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00536",
+    "en": "Axe Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00537",
+    "en": "Rod Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00538",
+    "en": "Staff Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00539",
+    "en": "Thrown Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00540",
+    "en": "Grappling Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00541",
+    "en": "Instrument Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00542",
+    "en": "Parrying Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00543",
+    "en": "Shield Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00544",
+    "en": "Bangle Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00545",
+    "en": "Gauntlet Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00546",
+    "en": "Hat Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00547",
+    "en": "Hairpin Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00548",
+    "en": "Helm Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00549",
+    "en": "Clothing Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00550",
+    "en": "Robe Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00551",
+    "en": "Light Armor Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00552",
+    "en": "Heavy Armor Adept",
+    "fr": ""
+  },
+  {
+    "id": "K00553",
+    "en": "Equip Machines",
+    "fr": ""
+  },
+  {
+    "id": "K00554",
+    "en": "Dancer's Garb",
+    "fr": ""
+  },
+  {
+    "id": "K00555",
+    "en": "Machinery",
+    "fr": ""
+  },
+  {
+    "id": "K00556",
+    "en": "Master Dancer",
+    "fr": ""
+  },
+  {
+    "id": "K00557",
+    "en": "Peltast's Gear",
+    "fr": ""
+  },
+  {
+    "id": "K00558",
+    "en": "Hoplite's Gear",
+    "fr": ""
+  },
+  {
+    "id": "K00559",
+    "en": "Mage's Gear",
+    "fr": ""
+  },
+  {
+    "id": "K00560",
+    "en": "Ranger's Gear",
+    "fr": ""
+  },
+  {
+    "id": "K00561",
+    "en": "Knight's Gear",
+    "fr": ""
+  },
+  {
+    "id": "K00562",
+    "en": "Thief's Gear",
+    "fr": ""
+  },
+  {
+    "id": "K00563",
+    "en": "Infantry Gear",
+    "fr": ""
+  },
+  {
+    "id": "K00564",
+    "en": "Bard's Gear",
+    "fr": ""
+  },
+  {
+    "id": "K00565",
+    "en": "Cavalier's Gear",
+    "fr": ""
+  },
+  {
+    "id": "K00566",
+    "en": "Evoker's Gear",
+    "fr": ""
+  },
+  {
+    "id": "K00567",
+    "en": "Master Swordsman",
+    "fr": ""
+  },
+  {
+    "id": "K00568",
+    "en": "Master Fighter",
+    "fr": ""
+  },
+  {
+    "id": "K00569",
+    "en": "Master Sorcerer",
+    "fr": ""
+  },
+  {
+    "id": "K00570",
+    "en": "Master Sniper",
+    "fr": ""
+  },
+  {
+    "id": "K00571",
+    "en": "Master Defender",
+    "fr": ""
+  },
+  {
+    "id": "K00572",
+    "en": "Master Attacker",
+    "fr": ""
+  },
+  {
+    "id": "K00573",
+    "en": "Master Protector",
+    "fr": ""
+  },
+  {
+    "id": "K00574",
+    "en": "Best Dresser",
+    "fr": ""
+  },
+  {
+    "id": "K00575",
+    "en": "Master Guardsman",
+    "fr": ""
+  },
+  {
+    "id": "K00576",
+    "en": "Master Mage",
+    "fr": ""
+  },
+  {
+    "id": "K00577",
+    "en": "Counter",
+    "fr": ""
+  },
+  {
+    "id": "K00578",
+    "en": "Auto Protect",
+    "fr": ""
+  },
+  {
+    "id": "K00579",
+    "en": "Alert",
+    "fr": ""
+  },
+  {
+    "id": "K00580",
+    "en": "Movement Speed Boost",
+    "fr": ""
+  },
+  {
+    "id": "K00581",
+    "en": "Cure",
+    "fr": ""
+  },
+  {
+    "id": "K00582",
+    "en": "Seal Evil",
+    "fr": ""
+  },
+  {
+    "id": "K00583",
+    "en": "Planet Protector",
+    "fr": ""
+  },
+  {
+    "id": "K00584",
+    "en": "Holy",
+    "fr": ""
+  },
+  {
+    "id": "K00585",
+    "en": "Spiral Blow",
+    "fr": ""
+  },
+  {
+    "id": "K00586",
+    "en": "Lance Burst",
+    "fr": ""
+  },
+  {
+    "id": "K00587",
+    "en": "Cyclone <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00588",
+    "en": "Lance Barrage",
+    "fr": ""
+  },
+  {
+    "id": "K00589",
+    "en": "Celestial Shooter",
+    "fr": ""
+  },
+  {
+    "id": "K00590",
+    "en": "Crashing Dive",
+    "fr": ""
+  },
+  {
+    "id": "K00591",
+    "en": "Cyclone <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00592",
+    "en": "Jump",
+    "fr": ""
+  },
+  {
+    "id": "K00593",
+    "en": "Dragon's Fang <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00594",
+    "en": "Dragon's Fang <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00595",
+    "en": "Gungnir",
+    "fr": ""
+  },
+  {
+    "id": "K00596",
+    "en": "Rising Drive",
+    "fr": ""
+  },
+  {
+    "id": "K00597",
+    "en": "Sky Rave",
+    "fr": ""
+  },
+  {
+    "id": "K00598",
+    "en": "Dual Thrust",
+    "fr": ""
+  },
+  {
+    "id": "K00599",
+    "en": "Cross Slash",
+    "fr": ""
+  },
+  {
+    "id": "K00600",
+    "en": "Whirlwind Slash <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00601",
+    "en": "Wind Slash",
+    "fr": ""
+  },
+  {
+    "id": "K00602",
+    "en": "Double Trouble",
+    "fr": ""
+  },
+  {
+    "id": "K00603",
+    "en": "Tsubamegaeshi",
+    "fr": ""
+  },
+  {
+    "id": "K00604",
+    "en": "Whirlwind Slash <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00605",
+    "en": "Electrocute",
+    "fr": ""
+  },
+  {
+    "id": "K00606",
+    "en": "Death Claw",
+    "fr": ""
+  },
+  {
+    "id": "K00607",
+    "en": "Rocket Punch",
+    "fr": ""
+  },
+  {
+    "id": "K00608",
+    "en": "Hurricane",
+    "fr": ""
+  },
+  {
+    "id": "K00609",
+    "en": "Sword Dance",
+    "fr": ""
+  },
+  {
+    "id": "K00610",
+    "en": "Missile",
+    "fr": ""
+  },
+  {
+    "id": "K00611",
+    "en": "Waterkick",
+    "fr": ""
+  },
+  {
+    "id": "K00612",
+    "en": "Beat Rush",
+    "fr": ""
+  },
+  {
+    "id": "K00613",
+    "en": "Elbow Smash",
+    "fr": ""
+  },
+  {
+    "id": "K00614",
+    "en": "Dolphin Blow",
+    "fr": ""
+  },
+  {
+    "id": "K00615",
+    "en": "Falcon's Dive",
+    "fr": ""
+  },
+  {
+    "id": "K00616",
+    "en": "Moonsault Kick",
+    "fr": ""
+  },
+  {
+    "id": "K00617",
+    "en": "Blizzard <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00618",
+    "en": "Blizzard <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00619",
+    "en": "Blizzara",
+    "fr": ""
+  },
+  {
+    "id": "K00620",
+    "en": "Blizzaga",
+    "fr": ""
+  },
+  {
+    "id": "K00621",
+    "en": "Somersault",
+    "fr": ""
+  },
+  {
+    "id": "K00622",
+    "en": "Meteodrive",
+    "fr": ""
+  },
+  {
+    "id": "K00623",
+    "en": "Meteor Strike",
+    "fr": ""
+  },
+  {
+    "id": "K00624",
+    "en": "Rolling Blaze <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00625",
+    "en": "Burning Arrow",
+    "fr": ""
+  },
+  {
+    "id": "K00626",
+    "en": "Meteor Crusher",
+    "fr": ""
+  },
+  {
+    "id": "K00627",
+    "en": "Rolling Blaze <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00628",
+    "en": "Machine Gun",
+    "fr": ""
+  },
+  {
+    "id": "K00629",
+    "en": "Ricochet Shot",
+    "fr": ""
+  },
+  {
+    "id": "K00630",
+    "en": "Grenade Bomb",
+    "fr": ""
+  },
+  {
+    "id": "K00631",
+    "en": "Shotgun",
+    "fr": ""
+  },
+  {
+    "id": "K00632",
+    "en": "Homing Bazooka",
+    "fr": ""
+  },
+  {
+    "id": "K00633",
+    "en": "Sticky Bomb",
+    "fr": ""
+  },
+  {
+    "id": "K00634",
+    "en": "Pummel <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00635",
+    "en": "Pummel <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00636",
+    "en": "Missile Barrage <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00637",
+    "en": "Missile Barrage <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00638",
+    "en": "Electroshield <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00639",
+    "en": "Electroshield <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00640",
+    "en": "Ragnarok Buster",
+    "fr": ""
+  },
+  {
+    "id": "K00641",
+    "en": "Satellite Laser",
+    "fr": ""
+  },
+  {
+    "id": "K00642",
+    "en": "Ragnarok Blade",
+    "fr": ""
+  },
+  {
+    "id": "K00643",
+    "en": "Split Laser",
+    "fr": ""
+  },
+  {
+    "id": "K00644",
+    "en": "Aerospark",
+    "fr": ""
+  },
+  {
+    "id": "K00645",
+    "en": "Energy Blast",
+    "fr": ""
+  },
+  {
+    "id": "K00646",
+    "en": "Sonic Wings",
+    "fr": ""
+  },
+  {
+    "id": "K00647",
+    "en": "Heavenly Strike",
+    "fr": ""
+  },
+  {
+    "id": "K00648",
+    "en": "Impulse",
+    "fr": ""
+  },
+  {
+    "id": "K00649",
+    "en": "Hellfire",
+    "fr": ""
+  },
+  {
+    "id": "K00650",
+    "en": "Energy Ray",
+    "fr": ""
+  },
+  {
+    "id": "K00651",
+    "en": "Thor's Hammer",
+    "fr": ""
+  },
+  {
+    "id": "K00652",
+    "en": "Diamond Dust",
+    "fr": ""
+  },
+  {
+    "id": "K00653",
+    "en": "Mega Flare",
+    "fr": ""
+  },
+  {
+    "id": "K00654",
+    "en": "Combo <U+0011>P(One)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00655",
+    "en": "Howling Fist <U+0011>P(One)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00656",
+    "en": "Dragon Kick <U+0011>P(One)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00657",
+    "en": "Shoulder Tackle <U+0011>P(One)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00658",
+    "en": "Backhand Blow <U+0011>P(One)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00659",
+    "en": "Spinning Attack <U+0011>P(One)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00660",
+    "en": "Raging Fists <U+0011>P(One)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00661",
+    "en": "One Inch Punch <U+0011>P(One)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00662",
+    "en": "Combo <U+0011>P(Two)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00663",
+    "en": "Howling Fists <U+0011>P(Two)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00664",
+    "en": "Dragon Kick <U+0011>P(Two)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00665",
+    "en": "Shoulder Tackle <U+0011>P(Two)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00666",
+    "en": "Backhand Blow <U+0011>P(Two)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00667",
+    "en": "Spinning Attack <U+0011>P(Two)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00668",
+    "en": "Raging Fists <U+0011>P(Two)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00669",
+    "en": "One Inch Punch <U+0011>P(Two)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00670",
+    "en": "Banish",
+    "fr": ""
+  },
+  {
+    "id": "K00671",
+    "en": "Asuran Fists",
+    "fr": ""
+  },
+  {
+    "id": "K00672",
+    "en": "Nullifying Dropkick",
+    "fr": ""
+  },
+  {
+    "id": "K00673",
+    "en": "Auroral Uppercut",
+    "fr": ""
+  },
+  {
+    "id": "K00674",
+    "en": "Banishga",
+    "fr": ""
+  },
+  {
+    "id": "K00675",
+    "en": "Sword & Shield <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00676",
+    "en": "Axe & Shield <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00677",
+    "en": "Greatsword <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00678",
+    "en": "Katana <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00679",
+    "en": "Spear <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00680",
+    "en": "Staff <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00681",
+    "en": "Crossbow <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00682",
+    "en": "Rifle <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00683",
+    "en": "Sword & Shield <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00684",
+    "en": "Axe & Shield <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00685",
+    "en": "Greatsword <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00686",
+    "en": "Katana <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00687",
+    "en": "Spear <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00688",
+    "en": "Staff <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00689",
+    "en": "Crossbow <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00690",
+    "en": "Rifle <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00691",
+    "en": "Cataclysm",
+    "fr": ""
+  },
+  {
+    "id": "K00692",
+    "en": "Torrent",
+    "fr": ""
+  },
+  {
+    "id": "K00693",
+    "en": "Inferno",
+    "fr": ""
+  },
+  {
+    "id": "K00694",
+    "en": "Windburst",
+    "fr": ""
+  },
+  {
+    "id": "K00695",
+    "en": "Launch",
+    "fr": ""
+  },
+  {
+    "id": "K00696",
+    "en": "Blitz",
+    "fr": ""
+  },
+  {
+    "id": "K00697",
+    "en": "Ruinga",
+    "fr": ""
+  },
+  {
+    "id": "K00698",
+    "en": "Smite",
+    "fr": ""
+  },
+  {
+    "id": "K00699",
+    "en": "Blaze Rush",
+    "fr": ""
+  },
+  {
+    "id": "K00700",
+    "en": "Thundaga",
+    "fr": ""
+  },
+  {
+    "id": "K00701",
+    "en": "Fire",
+    "fr": ""
+  },
+  {
+    "id": "K00702",
+    "en": "Aerora",
+    "fr": ""
+  },
+  {
+    "id": "K00703",
+    "en": "Thunder",
+    "fr": ""
+  },
+  {
+    "id": "K00704",
+    "en": "Watera",
+    "fr": ""
+  },
+  {
+    "id": "K00705",
+    "en": "Army of One <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00706",
+    "en": "Army of One <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00707",
+    "en": "Cure <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00708",
+    "en": "Cure <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00709",
+    "en": "Cura <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00710",
+    "en": "Cura <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00711",
+    "en": "Flourish of Steel",
+    "fr": ""
+  },
+  {
+    "id": "K00712",
+    "en": "Lightning Strike",
+    "fr": ""
+  },
+  {
+    "id": "K00713",
+    "en": "Razor Gale",
+    "fr": ""
+  },
+  {
+    "id": "K00714",
+    "en": "Crushing Blow",
+    "fr": ""
+  },
+  {
+    "id": "K00715",
+    "en": "Thunderfall",
+    "fr": ""
+  },
+  {
+    "id": "K00716",
+    "en": "Snarl",
+    "fr": ""
+  },
+  {
+    "id": "K00717",
+    "en": "Vicious",
+    "fr": ""
+  },
+  {
+    "id": "K00718",
+    "en": "Spew",
+    "fr": ""
+  },
+  {
+    "id": "K00719",
+    "en": "Erupt",
+    "fr": ""
+  },
+  {
+    "id": "K00720",
+    "en": "Destroy",
+    "fr": ""
+  },
+  {
+    "id": "K00721",
+    "en": "Brute Force",
+    "fr": ""
+  },
+  {
+    "id": "K00722",
+    "en": "Splinter",
+    "fr": ""
+  },
+  {
+    "id": "K00723",
+    "en": "Raid",
+    "fr": ""
+  },
+  {
+    "id": "K00724",
+    "en": "Deus Iratus",
+    "fr": ""
+  },
+  {
+    "id": "K00725",
+    "en": "Quo Vadis",
+    "fr": ""
+  },
+  {
+    "id": "K00726",
+    "en": "Via Dolorosa",
+    "fr": ""
+  },
+  {
+    "id": "K00727",
+    "en": "Ventus Ire",
+    "fr": ""
+  },
+  {
+    "id": "K00728",
+    "en": "Flagro Maximus",
+    "fr": ""
+  },
+  {
+    "id": "K00729",
+    "en": "Lux Magnus",
+    "fr": ""
+  },
+  {
+    "id": "K00730",
+    "en": "Ascension",
+    "fr": ""
+  },
+  {
+    "id": "K00731",
+    "en": "Sword Thrust",
+    "fr": ""
+  },
+  {
+    "id": "K00732",
+    "en": "wol02",
+    "fr": ""
+  },
+  {
+    "id": "K00733",
+    "en": "Red Fang",
+    "fr": ""
+  },
+  {
+    "id": "K00734",
+    "en": "Blue Fang",
+    "fr": ""
+  },
+  {
+    "id": "K00735",
+    "en": "White Fang",
+    "fr": ""
+  },
+  {
+    "id": "K00736",
+    "en": "Crossover",
+    "fr": ""
+  },
+  {
+    "id": "K00737",
+    "en": "Rising Buckler",
+    "fr": ""
+  },
+  {
+    "id": "K00738",
+    "en": "Shield Strike",
+    "fr": ""
+  },
+  {
+    "id": "K00739",
+    "en": "Dayflash <U+0011>P(ground)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00740",
+    "en": "Dayflash <U+0011>P(midair)<U+0011>d",
+    "fr": ""
+  },
+  {
+    "id": "K00741",
+    "en": "wol11",
+    "fr": ""
+  },
+  {
+    "id": "K00742",
+    "en": "wol12",
+    "fr": ""
+  },
+  {
+    "id": "K00743",
+    "en": "wol13",
+    "fr": ""
+  },
+  {
+    "id": "K00744",
+    "en": "wol14",
+    "fr": ""
+  },
+  {
+    "id": "K00745",
+    "en": "wol15",
+    "fr": ""
+  },
+  {
+    "id": "K00746",
+    "en": "wol16",
+    "fr": ""
+  },
+  {
+    "id": "K00747",
+    "en": "wol17",
+    "fr": ""
+  },
+  {
+    "id": "K00748",
+    "en": "wol18",
+    "fr": ""
+  },
+  {
+    "id": "K00749",
+    "en": "wol19",
+    "fr": ""
+  }
+]
