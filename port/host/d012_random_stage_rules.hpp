@@ -40,6 +40,31 @@ inline std::vector<std::uint8_t> with_no_omega(std::span<const std::uint8_t> lis
     return out;
 }
 
+// The choice a list remembers is an entry, or kRememberedRandom. Back in an
+// online room after a battle the game puts the place there instead, which is
+// the same number only without ours in the list: marked, so that the fill can
+// tell the two apart.
+inline constexpr std::uint8_t kRememberedRandom = 0xFFu;
+inline constexpr std::uint8_t kPlaceMark = 0x80u;
+inline constexpr bool marked(std::uint8_t remembered) { return remembered >= kPlaceMark && remembered < kPlaceMark + kListRoom; }
+inline constexpr std::uint8_t mark_place(std::uint8_t remembered) {
+    return remembered < kListRoom ? static_cast<std::uint8_t>(remembered | kPlaceMark) : remembered;
+}
+// Where a marked choice is in `list`; the game's Random when it is not there.
+inline std::size_t marked_place(std::span<const std::uint8_t> list, std::uint8_t remembered) {
+    const std::size_t place = remembered & 0x7Fu;
+    return place < list.size() ? place : 0u;
+}
+inline std::uint8_t to_remember(std::span<const std::uint8_t> list, std::size_t place) {
+    return place < list.size() && list[place] != kRandom ? list[place] : kRememberedRandom;
+}
+
+// What a roll made for the entry at `place` stands for: ours when it is chosen,
+// else the game's Random.
+inline int random_at(std::span<const std::uint8_t> list, std::size_t place) {
+    return place < list.size() && list[place] == kNoOmega ? kNoOmega : kRandom;
+}
+
 // The stages that `choice` (Random or ours) chooses from, in the list's order.
 inline std::vector<std::uint8_t> pool(std::span<const std::uint8_t> list, int choice) {
     std::vector<std::uint8_t> out;

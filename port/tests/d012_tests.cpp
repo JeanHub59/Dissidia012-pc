@@ -4369,7 +4369,18 @@ void test_random_stage() {
     expect(rs::with_no_omega(full) == full, "a full list has no room");
     // What each chooses from; neither chooses a Random.
     expect(rs::pool(with, rs::kNoOmega) == List({1, 2, 19}), "it leaves the Ω stages out");
+    expect(rs::random_at(with, 1) == rs::kNoOmega && rs::random_at(with, 0) == rs::kRandom, "a roll follows the Random chosen");
+    expect(rs::random_at(with, 2) == rs::kRandom && rs::random_at(with, with.size()) == rs::kRandom && rs::random_at(some, 1) == rs::kRandom,
+           "any other entry rolls as the game does");
     expect(rs::pool(with, rs::kRandom) == List({1, 2, 19, 20, 34}), "Random has them all, as before");
+    // Back in a room: every place comes back as itself, and is remembered as its entry.
+    for (std::uint8_t place = 0; place < with.size(); ++place) {
+        const std::uint8_t kept = rs::mark_place(place);
+        expect(rs::marked(kept) && rs::mark_place(kept) == kept && rs::marked_place(with, kept) == place, "a place comes back as itself");
+    }
+    expect(rs::to_remember(with, 0) == 0xFF && rs::to_remember(with, 1) == 64 && rs::to_remember(with, 2) == 1, "and is remembered as its entry");
+    expect(rs::marked_place(with, rs::mark_place(40)) == 0, "a place the list does not have is Random");
+    expect(!rs::marked(0xFF) && rs::mark_place(0xFF) == 0xFF && !rs::marked(rs::kNoOmega) && !rs::marked(34), "an entry is not a place");
     expect(!rs::omega(19) && rs::omega(20) && rs::omega(34) && !rs::omega(35), "the Ω entries");
 }
 
