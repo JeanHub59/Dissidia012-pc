@@ -39,6 +39,7 @@
 #include "d012_stick_round.hpp"
 #include "d012_survey_rules.hpp"
 #include "d012_opponent_level_rules.hpp"
+#include "d012_ruleset_marks_rules.hpp"
 #include "d012_skill_pages_rules.hpp"
 #include "d012_stick_rest.hpp"
 #include "d012_summon_slot_rules.hpp"
@@ -4558,6 +4559,75 @@ void test_labyrinth_rules() {
            "labyrinth: no assists reads None");
 }
 
+// The ruleset's banned marks on Customize's lists (d012_ruleset_marks_rules.hpp).
+void test_ruleset_marks() {
+    namespace rm = d012::ruleset_marks;
+    const rm::List &equipment = rm::kLists[0], &accessories = rm::kLists[1], &summons = rm::kLists[2];
+    // The rows' icons, by part; the parts between them are other things.
+    expect(rm::row_of(equipment, 0x4D) == 0 && rm::row_of(equipment, 0x50) == 1 && rm::row_of(equipment, 0x65) == 8,
+           "ruleset marks: the equipment rows' icons");
+    expect(rm::row_of(equipment, 0x4C) == -1 && rm::row_of(equipment, 0x4E) == -1 && rm::row_of(equipment, 0x68) == -1,
+           "ruleset marks: other parts are no row's icon");
+    expect(rm::row_of(accessories, 0x61) == 0 && rm::row_of(accessories, 0x81) == 8 && rm::row_of(accessories, 0x82) == -1,
+           "ruleset marks: the accessory rows' icons");
+    expect(rm::row_of(summons, 0x47) == 0 && rm::row_of(summons, 0x6F) == 8 && rm::row_of(summons, 0x74) == -1,
+           "ruleset marks: the summon rows' gauges");
+
+    std::vector<std::uint8_t> work(0xA000, std::uint8_t{0});
+    const auto put16 = [&](std::size_t at, std::uint16_t v) { std::memcpy(work.data() + at, &v, 2u); };
+    const auto put32 = [&](std::size_t at, std::uint32_t v) { std::memcpy(work.data() + at, &v, 4u); };
+    const auto get16 = [&](std::uint32_t at) {
+        std::uint16_t v = 0;
+        std::memcpy(&v, &work.at(at), 2u);
+        return static_cast<std::uint32_t>(v);
+    };
+    const auto get32 = [&](std::uint32_t at) {
+        std::uint32_t v = 0;
+        std::memcpy(&v, &work.at(at), 4u);
+        return v;
+    };
+    const auto item = [&](rm::Kind kind, int row) {
+        return rm::row_at(kind, row, [&](std::uint32_t at) { return static_cast<std::uint32_t>(work.at(at)); }, get16, get32).item;
+    };
+    // Equipment: the second slot's tab, scrolled one down, three things in it.
+    put32(0x2698, 1u);
+    put32(0x25CC, 1u);
+    put32(0x26A4, 3u);
+    put16(0x7EC0 + 0x57E + 2, 5u);
+    put16(0x7EC0 + 0x57E + 4, 9u);
+    put16(0x26B8 + 0x15F8 + 8 * 5, 0x123u);
+    put16(0x26B8 + 0x15F8 + 8 * 9, 0x456u);
+    expect(item(rm::Kind::Equipment, 0) == 0x123 && item(rm::Kind::Equipment, 1) == 0x456,
+           "ruleset marks: equipment by tab, scroll and order");
+    put16(0x26B8 + 0x15F8 + 8 * 9 + 2, 0x2002u);
+    const auto artifact = [&](int row) {
+        return rm::row_at(rm::Kind::Equipment, row, [&](std::uint32_t at) { return static_cast<std::uint32_t>(work.at(at)); },
+                          get16, get32).artifact;
+    };
+    expect(!artifact(0) && artifact(1), "ruleset marks: an artifact, by its status");
+    expect(item(rm::Kind::Equipment, 2) == rm::kNoItem, "ruleset marks: no item past the end of the list");
+    put32(0x2698, 4u);
+    expect(item(rm::Kind::Equipment, 0) == rm::kNoItem, "ruleset marks: no fifth tab");
+
+    std::fill(work.begin(), work.end(), std::uint8_t{0});
+    put32(0x1BFC, 2u);
+    put32(0x1CB0, 3u);
+    put16(0x30C8 + 4, 7u);
+    put16(0x1CB4 + 8 * 7, 0x2ABu);
+    expect(item(rm::Kind::Accessories, 0) == 0x2AB, "ruleset marks: accessories by scroll and order");
+    expect(item(rm::Kind::Accessories, 1) == rm::kNoItem, "ruleset marks: an empty accessory row");
+
+    std::fill(work.begin(), work.end(), std::uint8_t{0});
+    work[0x1D12] = 3u;
+    work[0x1D13] = 4u;
+    put16(0x19E0 + 0xC * 3, 0x21u);
+    put16(0x19E0 + 0xC * 4, 0x7FFFu);
+    expect(item(rm::Kind::Summons, 0) == 0x21, "ruleset marks: Summonstones by order");
+    expect(item(rm::Kind::Summons, 1) == rm::kNoItem, "ruleset marks: an empty summon row");
+    expect(item(rm::Kind::Summons, 9) == rm::kNoItem && item(rm::Kind::Summons, -1) == rm::kNoItem,
+           "ruleset marks: nine rows");
+}
+
 // The Labyrinth's map cursor and held Job Cards (d012_labyrinth_view_rules.hpp).
 void test_labyrinth_view_rules() {
     namespace vr = d012::labyrinth_view_rules;
@@ -4735,6 +4805,7 @@ int main(int argc, char **argv) {
     test_training_panel();
     test_training_assists();
     test_random_stage();
+    test_ruleset_marks();
     test_training_setup();
     test_mod_scan();
     if (g_failures == 0) std::cout << "all passed\n";

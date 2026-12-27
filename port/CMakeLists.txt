@@ -169,6 +169,7 @@ portablekit_add_game(D012Native ${d012_corpus}
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_ap_cheat.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_opponent_level.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_random_stage.cpp"
+            "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_ruleset_marks.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_skill_pages.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_jecht_timing.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_training.cpp"
