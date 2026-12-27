@@ -2530,13 +2530,15 @@ BindRow bind_row(const State &t, std::int32_t id) {
                                   : control_binding::key_names(reset_combo_action());
     r.bound = !names.empty();
     if (t.binding == id) {
-        r.value = pad ? "Press a button" : "Press a key";
-        r.help = pad ? "Press a button on a controller. Esc cancels." : "Press a key or a mouse button. Esc cancels.";
+        r.value = pad ? "Press on gamepad" : "Press on keyboard";
+        r.help = pad ? "Press a button on the gamepad. Esc cancels."
+                     : "Press a key on the keyboard, or a mouse button. Esc cancels.";
         return r;
     }
     r.value = r.bound ? names : "None";
     if (t.bind_said_row == id && !t.bind_said.empty()) r.help = t.bind_said;
-    else r.help = pad ? "The button that resets the best combo in the fight." : "The key that resets the best combo in the fight.";
+    else r.help = pad ? "The gamepad button that resets the best combo in the fight."
+                      : "The keyboard key that resets the best combo in the fight.";
     return r;
 }
 
@@ -2625,7 +2627,7 @@ void fill_page(Guest *g, State &t) {
                 const BindRow b = bind_row(t, id);
                 const bool said = t.binding == id || (t.bind_said_row == id && !t.bind_said.empty());
                 const std::int32_t help = said ? kFirstBindHelp + t.bind_help % kBindHelps : id + kHelpOf;
-                PanelRow &r = row(id, help, plain(id == kRowResetButton ? "Reset combo button" : "Reset combo key"));
+                PanelRow &r = row(id, help, plain(id == kRowResetButton ? "Reset combo (gamepad)" : "Reset combo (keyboard)"));
                 r.values[0] = plain(b.value, !b.bound && t.binding != id);
                 r.values[0].front().yellow = t.binding == id;
                 r.value_count = 1;
@@ -3181,7 +3183,7 @@ std::string signs_as_words(std::string text) {
 std::string bind_result(const control_binding::Change &change, bool pad) {
     using control_binding::Outcome;
     using portablekit::input::Action;
-    const std::string what = pad ? "button" : "key";
+    const std::string what = pad ? "gamepad button" : "key";
     if (change.outcome == Outcome::Refused)
         return signs_as_words(control_binding::control_name(change.other) + " has no other " + what +
                               ", so it keeps that one.");
@@ -3197,7 +3199,7 @@ bool bind_frame() {
     portablekit::ui::Layer &layer = portablekit::ui::Layer::get();
     const bool pad = t.binding == kRowResetButton;
     control_binding::Change change;
-    bool done = false;
+    bool done = false, wrong_device = false;
     if (!t.bind_armed) {
         // The game reads the pad before the window's events are handled, so
         // the press that chose the row may still be on its way here as an
@@ -3220,6 +3222,8 @@ bool bind_frame() {
     } else {
         if (const auto pressed = layer.take_captured_binding()) {
             change = control_binding::set_key(reset_combo_action(), static_cast<portablekit::input::Binding>(*pressed));
+            // A pad's button ends the wait for a key as Esc does.
+            wrong_device = *pressed == portablekit::input::kNone && control_binding::pad_held();
             done = true;
         }
         done = done || !layer.capturing_binding();
@@ -3230,7 +3234,7 @@ bool bind_frame() {
         display_draw();
         return true;
     }
-    t.bind_said = bind_result(change, pad);
+    t.bind_said = wrong_device ? "That was a gamepad button. Use Reset combo (gamepad) for it." : bind_result(change, pad);
     t.bind_said_row = t.binding;
     t.binding = 0;
     ++t.bind_help;

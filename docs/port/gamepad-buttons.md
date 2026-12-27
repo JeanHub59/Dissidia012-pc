@@ -34,7 +34,7 @@ One row per control, in this order:
 A key can be on Confirm (menus only) or Back (menus only) and on another control at once (see
 [keyboard-controls.md](keyboard-controls.md#confirm-and-back-in-the-menus-alone)), but a pad button cannot: choosing
 one for either row takes it from the control it was on, as for every other row. The one pair that shares a pad
-button is L2 or R2 with one of the seven moves ([below](#l2-and-r2-beside-the-moves)).
+button is L2 or R2 with one of the seven moves or Reset best combo ([below](#l2-and-r2-beside-the-moves)).
 
 The extra buttons are listed only when the game reads them (`GameProfile::extra_buttons`; Dissidia 012 reads L2, R2
 and R3, so L3 has no row but is free for any other), with the profile's labels (`GameProfile::extra_labels`, new). The moves
@@ -51,6 +51,33 @@ clicks, the D-pad, Menu and View, and where the pad has them its share or mic bu
 and the back paddles (Xbox Elite, DualSense Edge, the Steam Deck's L4, L5, R4, R5 when the game sees the Deck
 itself rather than Steam's virtual pad). Not the Guide or PS button, which the system takes. The sticks stay the
 sticks.
+
+## Which buttons can be shared
+
+One button on two controls at once, on the gamepad:
+
+| Control | Can share its button with |
+| --- | --- |
+| L2, R2 | One battle move, or Reset best combo. With a disc mod on, only L2 |
+| Dodge, Dash, EX Mode, Summon, Brave assist, HP assist, Paradigm Shift | L2 or R2. Never each other |
+| Reset best combo (Training) | L2 or R2 |
+| ×, ○, □, △, L, R, START, SELECT, D-pad directions | Nothing |
+| R3 (recentre camera) | Nothing |
+| Confirm (menus only), Back (menus only) | Nothing |
+
+**Buttons a control cannot give up.** ×, ○, □, △, L, R, START, SELECT and the four D-pad directions must each keep a
+button. When one has a single button, a move or the reset cannot simply take it: give that control another button
+first. A row that already has a button of its own trades it for the other on the Gamepad buttons page; Training's
+pause never trades these, and says which control has the button. Any other control can be left with none.
+
+**Not usable at all:** the Guide or PS button, and the sticks' directions.
+
+On the keyboard and mouse, the same pairs share a key, and one more: Confirm (menus only) and Back (menus only) can be
+on a key any other control has, but not on the same key as each other. On Keys and mouse buttons every other key
+moves to the row it is pressed for, and may leave the control it was on with none. Training's pause does not take the
+only key of the game's own controls.
+
+`test_control_binding` in `d012_tests` checks every pair of controls against this list.
 
 ## Changing a row
 

@@ -262,7 +262,8 @@ The most useful rows:
 | **Restore control defaults** | Puts every control back the way it came. |
 
 **Gamepad buttons.** Choose a row, then press the button you want for it. If another control had that button, the two
-swap. Each control can have two buttons, so a back paddle can be a second ×, or a dodge. **Default buttons** at the
+swap. Each control can have two buttons, so a back paddle can be a second ×, or a dodge. L2 and R2 can share a button
+with a battle move ([the full list](gamepad-buttons.md#which-buttons-can-be-shared)). **Default buttons** at the
 top puts them all back. The picture shows where everything is.
 
 ![The Gamepad buttons page: each PSP control with its button (× on A, ○ on B, and so on) and a picture of the controller](../images/beginners/menu-gamepad-buttons.png)
