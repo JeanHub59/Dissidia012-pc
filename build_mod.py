@@ -726,6 +726,88 @@ def main():
     if built_raw_tables:
         print(f"  - world_map_tables: {built_raw_tables}")
 
+    pause_extra_path = Path('extracted_all/pause_extra_fr.json')
+    if pause_extra_path.exists():
+        pe_map = json.loads(pause_extra_path.read_text(encoding='utf-8'))
+        # 1) Patcher B1E92C5E.bin sub=1
+        b1_path = by_crc_dir / 'B1E92C5E.bin'
+        if b1_path.exists():
+            b1_raw = b1_path.read_bytes()
+            _, soff, ssz, _ = struct.unpack_from('<IIII', b1_raw, 16 + 1 * 16)
+            sub1_items = ct.read_table(b1_raw[soff:soff+ssz])
+            new_sub1 = []
+            for it in sub1_items:
+                if isinstance(it, bytes):
+                    en_s = decode_u16_tagged(it)
+                    new_sub1.append(encode_u16_tagged(pe_map[en_s]) if en_s in pe_map else it)
+                else:
+                    new_sub1.append(it)
+            _, soff0, ssz0, _ = struct.unpack_from('<IIII', b1_raw, 16 + 0 * 16)
+            sub0_items = ct.read_table(b1_raw[soff0:soff0+ssz0])
+            new_sub0 = [encode_u16_tagged(pe_map[decode_u16_tagged(x)]) if (isinstance(x, bytes) and decode_u16_tagged(x) in pe_map) else x for x in sub0_items]
+            b1_path.write_bytes(rebuild_mpk_generic(b1_raw, {0: write_table_sequential(new_sub0), 1: write_table_sequential(new_sub1)}))
+        # Extraire les sous-tables traduites de 80005D29 (sub=1,2,4,6..11) pour ses 4 clones
+        m8_subs = {}
+        p8_bin = by_crc_dir / '80005D29.bin'
+        if p8_bin.exists():
+            r8 = p8_bin.read_bytes()
+            for si in (1, 2, 4, 6, 7, 8, 9, 10, 11):
+                _, o8, s8, _ = struct.unpack_from('<IIII', r8, 16 + si * 16)
+                m8_subs[si] = r8[o8:o8+s8]
+        # 2) Patcher les tables mlng des menus pause (1A216977, 7C4AB0C6, 80005D29, AB48541C, AFD32F13, B53F4068, B811C3CE)
+        for h_pause in (0x1A216977, 0x7C4AB0C6, 0x80005D29, 0xAB48541C, 0xAFD32F13, 0xB53F4068, 0xB6E31C13, 0xB811C3CE):
+            if h_pause not in archive.records:
+                continue
+            cname = f'{h_pause:08X}.bin'
+            p_file = by_crc_dir / cname
+            if p_file.exists():
+                craw = p_file.read_bytes()
+            else:
+                sec, sz = archive.records[h_pause]
+                craw = archive.iso.read(archive.package['extent_lba'] * 2048 + sec * 2048, sz)
+            if craw[:4] == b'MPK ':
+                mcnt = struct.unpack_from('<I', craw, 8)[0]
+                rep = {}
+                for si in range(mcnt):
+                    _, s_off, s_sz, _ = struct.unpack_from('<IIII', craw, 16 + si * 16)
+                    ch = craw[s_off:s_off+s_sz]
+                    if ch[:4] == b'mlng':
+                        rep[si] = patch_mlng_to_clean_fr(ch, pe_map)
+                    elif si == 3:
+                        s3_items = ct.read_table(ch)
+                        new_s3 = [encode_u16_tagged(pe_map[decode_u16_tagged(x)]) if (isinstance(x, bytes) and decode_u16_tagged(x) in pe_map) else x for x in s3_items]
+                        rep[si] = write_table_sequential(new_s3)
+                    elif h_pause in (0xAB48541C, 0xAFD32F13, 0xB53F4068, 0xB811C3CE) and si in m8_subs:
+                        rep[si] = m8_subs[si]
+                if rep:
+                    p_file.write_bytes(rebuild_mpk_generic(craw, rep))
+            elif craw[:4] == b'ARC\x01':
+                acnt = struct.unpack_from('<I', craw, 4)[0]
+                first_a = min(struct.unpack_from('<I', craw, 16 + ai * 16 + 8)[0] for ai in range(acnt))
+                new_arc = bytearray(craw[:first_a])
+                cur_a = first_a
+                for ai in range(acnt):
+                    k_a, tag_a, off_a, sz_a = struct.unpack_from('<I4sII', craw, 16 + ai * 16)
+                    ch = craw[off_a:off_a+sz_a]
+                    if ch[:4] == b'mlng':
+                        ch = patch_mlng_to_clean_fr(ch, pe_map)
+                    struct.pack_into('<I4sII', new_arc, 16 + ai * 16, k_a, tag_a, cur_a, len(ch))
+                    new_arc += ch
+                    while len(new_arc) % 16 != 0:
+                        new_arc += b'\x00'
+                    cur_a = len(new_arc)
+                p_file.write_bytes(bytes(new_arc))
+            else:
+                try:
+                    t_items = ct.read_table(craw)
+                    new_t = [encode_u16_tagged(pe_map[decode_u16_tagged(x)]) if (isinstance(x, bytes) and decode_u16_tagged(x) in pe_map) else x for x in t_items]
+                    tbl_out = write_table_sequential(new_t)
+                    while len(tbl_out) % 16 != 0:
+                        tbl_out += b'\x00'
+                    p_file.write_bytes(tbl_out)
+                except Exception:
+                    pass
+        print('  - pause_menus: menus de pause et confirmations FR injectes')
     print("Build complet termine !")
     print("  - mess_pak:", built_mess)
     print("  - official:", built_official)
