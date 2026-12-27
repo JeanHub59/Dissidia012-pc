@@ -47,3 +47,8 @@ __pycache__/
 
 # Planning notes kept local
 /docs/port/installer-design.md
+
+preview_gfx/
+*.bak
+* - Copie.py
+PROMPT_A_COPIER.txt
