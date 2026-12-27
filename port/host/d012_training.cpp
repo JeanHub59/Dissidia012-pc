@@ -5048,6 +5048,16 @@ float draw_damage(const Canvas &c, const Shown &s, float right_edge, float first
     return top;
 }
 
+// What was drawn since the vertex `from`, at `alpha`.
+void fade_from(ImDrawList *draw, int from, float alpha) {
+    for (int i = from; i < draw->VtxBuffer.Size; ++i) {
+        ImU32 &col = draw->VtxBuffer[i].col;
+        const std::uint32_t a = (col >> IM_COL32_A_SHIFT) & 0xFFu;
+        col = (col & ~IM_COL32_A_MASK) |
+              (static_cast<ImU32>(std::lround(static_cast<float>(a) * std::clamp(alpha, 0.0f, 1.0f))) << IM_COL32_A_SHIFT);
+    }
+}
+
 // A notice over the fight, at the top in the middle ("State saved"), fading
 // out over its last reads.
 constexpr float kNoticeTop = 44.0f, kNoticeSize = 12.0f;
@@ -5059,12 +5069,7 @@ void draw_notice(const Canvas &c, const std::string &text, float alpha) {
     c.draw->AddRectFilled(ImVec2(x - pad, top - 1.5f * c.sy), ImVec2(x + w + pad, top + size + 1.5f * c.sy),
                           IM_COL32(10, 12, 24, 170), size * 0.25f);
     edged_text(c, x, top, size, kWhite, text);
-    for (int i = from; i < c.draw->VtxBuffer.Size; ++i) {
-        ImU32 &col = c.draw->VtxBuffer[i].col;
-        const std::uint32_t a = (col >> IM_COL32_A_SHIFT) & 0xFFu;
-        col = (col & ~IM_COL32_A_MASK) |
-              (static_cast<ImU32>(std::lround(static_cast<float>(a) * std::clamp(alpha, 0.0f, 1.0f))) << IM_COL32_A_SHIFT);
-    }
+    fade_from(c.draw, from, alpha);
 }
 
 // Left and right, as a prompt: two arrows in a button's box.
@@ -5091,6 +5096,14 @@ void button_text(const Canvas &c, float x, float middle, float size, ImU32 colou
     float left = x - w * 0.5f;
     if (button != 0u) draw_button(c, left, middle - h * 0.5f, h, f);
     edged_text(c, left + bw, middle - size * 0.5f, size, colour, text);
+}
+
+// How far the tabs reach either side of the middle, with L and R (draw_tabs).
+float tabs_half(const Canvas &c) {
+    const float size = kTabSize * c.sy, gap = 8.0f * c.sx;
+    float total = gap * static_cast<float>(kTabCount - 1);
+    for (int i = 0; i < kTabCount; ++i) total += text_width(c, size, kTabNames[i]);
+    return total * 0.5f + 2.0f * gap + std::max(button_width(c, size * 1.05f, face_of(kL)), button_width(c, size * 1.05f, face_of(kR)));
 }
 
 // The tabs, L and R either side; or the picker's heading in their place.
@@ -5450,27 +5463,11 @@ void draw_pause(const Canvas &whole, const PauseView &v) {
     if (v.info) draw_info(whole, v, l);
     draw_prompts(pause_canvas(whole, v.scale, kBandAnchorY, kBandAnchorY), v.prompts);
     // Faded as the pause opens and closes.
-    if (v.alpha < 0.999f)
-        for (int i = from; i < draw->VtxBuffer.Size; ++i) {
-            ImU32 &col = draw->VtxBuffer[i].col;
-            const std::uint32_t a = (col >> IM_COL32_A_SHIFT) & 0xFFu;
-            col = (col & ~IM_COL32_A_MASK) |
-                  (static_cast<ImU32>(std::lround(static_cast<float>(a) * std::max(0.0f, v.alpha))) << IM_COL32_A_SHIFT);
-        }
+    if (v.alpha < 0.999f) fade_from(draw, from, v.alpha);
 }
 
-bool display_visible() { return copy_shown().visible; }
-
-void display_draw() {
-    const Shown s = copy_shown();
-    if (!s.visible) return;
-    Canvas c;
-    c.draw = ImGui::GetForegroundDrawList();
-    c.font = portablekit::ui::game_text_font();
-    c.picture = portablekit::ui::game_picture();
-    c.sx = c.picture.width / 480.0f;
-    c.sy = c.picture.height / 272.0f;
-    if (s.pause.open) draw_pause(c, s.pause);
+// The damage info and the input lists.
+void draw_readouts(const Canvas &c, const Shown &s) {
     float right_top = kInputsTop;
     // In the split screen the damage info, yours, stays in your half, under
     // the game's notices there, and the opponent's inputs have the right edge
@@ -5485,6 +5482,45 @@ void display_draw() {
     const float bottom = s.split ? kSplitInputsBottom : kInputsBottom;
     if (s.inputs == Inputs::You || s.inputs == Inputs::Both) draw_inputs(c, s.lines[0], false, kInputsTop, bottom);
     if (s.inputs == Inputs::Opponent || s.inputs == Inputs::Both) draw_inputs(c, s.lines[1], true, right_top, bottom);
+}
+
+// The same behind the open pause. Its rows are partly clear and have gaps, so
+// text left under them would show through: in the column the tabs and rows
+// take, the readouts go as the pause fades in.
+void draw_readouts_behind(const Canvas &c, const Shown &s) {
+    const PanelLayout l = panel_layout(s.pause.scale, false);
+    const float half = std::max(l.width * 0.5f * c.sx, tabs_half(pause_canvas(c, s.pause.scale, kTabsMiddle, l.tabs)));
+    const float left = c.x(240.0f) - half, right = c.x(240.0f) + half;
+    const ImVec2 least = c.draw->GetClipRectMin(), most = c.draw->GetClipRectMax();
+    const auto part = [&](float from_x, float to_x, float alpha) {
+        const int from = c.draw->VtxBuffer.Size;
+        c.draw->PushClipRect(ImVec2(from_x, least.y), ImVec2(to_x, most.y), true);
+        draw_readouts(c, s);
+        c.draw->PopClipRect();
+        fade_from(c.draw, from, alpha);
+    };
+    part(least.x, left, 1.0f);
+    part(right, most.x, 1.0f);
+    if (s.pause.alpha < 0.999f) part(left, right, 1.0f - s.pause.alpha);
+}
+
+bool display_visible() { return copy_shown().visible; }
+
+void display_draw() {
+    const Shown s = copy_shown();
+    if (!s.visible) return;
+    Canvas c;
+    c.draw = ImGui::GetForegroundDrawList();
+    c.font = portablekit::ui::game_text_font();
+    c.picture = portablekit::ui::game_picture();
+    c.sx = c.picture.width / 480.0f;
+    c.sy = c.picture.height / 272.0f;
+    if (s.pause.open) {
+        draw_readouts_behind(c, s);
+        draw_pause(c, s.pause);
+    } else {
+        draw_readouts(c, s);
+    }
     if (!s.notice.empty()) draw_notice(c, s.notice, s.notice_alpha);
 }
 #endif

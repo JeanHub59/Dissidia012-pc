@@ -1121,8 +1121,8 @@ rather than writes every frame.
       attack missed" was against other attacks.
     - **Not reached:** a chase (Cloud did not knock Lightning into one in the scripted runs, with either save), so
       Chase's Dodge is checked only as a setting.
-    - **Seen, not changed:** the damage info lines (top right) are drawn over the pause's value column when they
-      are long (Opponent, Moves, Display tabs). This is Training's layout, not Emendatus's.
+    - **Seen:** the damage info lines (top right) were drawn over the pause's value column when they are long
+      (Opponent, Moves, Display tabs). This was Training's layout, not Emendatus's; fixed in step 24.
     - **Left as the mod's.** A CPU Aerith stands still and Opponent Info shows no name for her, as in Quick Battle
       (aerith addon notes). L and R pressed together raise her field; since 22 December one key or button can
       too ([Paradigm Shift](keyboard-controls.md#paradigm-shift-l-and-r)). With
@@ -1169,6 +1169,9 @@ rather than writes every frame.
     - **Layout.** Damage info goes to the right of player 1's half, under the game's notices, and shrinks when a long
       combo would reach the input display; the input lists end above the 1P and 2P tags. With the pause open it is
       back at the right edge.
+    - **Behind the pause.** The damage info and the input lists are drawn before the pause, not after it, and left
+      out of the column its tabs and rows take (`draw_readouts_behind`): the rows are partly clear with gaps
+      between them, so text only drawn first would show through. In that column they fade out as the pause fades in.
     - **Reset best combo**: a row of the Display tab, dim while there is none, and a tenth `ComboControl`
       (`training_reset_combo`) with a bit of its own (`kResetComboBit`, 0x100000). Training takes the bit out of the
       pad before the game reads it; everywhere else `d012_input.cpp` and `d012_comm_battle.cpp` do, so no battle,

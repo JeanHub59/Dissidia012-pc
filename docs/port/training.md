@@ -94,6 +94,8 @@ for the Dummy and Controller 2 (not for the CPU).
   opponent. Below it, the EX and Assist it gained.
 - **Best combo**: the combo with the most damage since you started, or since you reset it.
 
+While the game is paused, both are behind the pause menu: the menu hides what it covers.
+
 **Resetting the best combo.** Choose **Reset best combo** on the Display tab. To do it in the fight, give it a button
 or a key: choose **Reset combo button** or **Reset combo key**, then press the one you want. Esc cancels, and Square
 takes it off again. The same button and key are on the port menu's **Controls** page, as **Reset best combo
