@@ -138,7 +138,7 @@ leaves Summon. The D-pad's row never loses its only button.
 - **In a fight** the button is the move and nothing else. The D-pad turns the camera there (left and right) and
   brings it closer or further (up and down), so without this the summon would also swing the camera. The other
   directions still move it, and so does the right stick.
-- **Everywhere else** it is the D-pad: the menus, the pause, the loading screen, the world map, the results and a
+- **Everywhere else** it is the D-pad: the menus, the pause and its Forfeit question, the loading screen, the world map, the results and a
   replay's viewer.
 - An **EX Burst**, whose aim and prompts may take a direction, gets both: the direction, and the move as the buttons
   it stands for (Summon's is R + ○, which a burst takes as ○), as from any other button the move is on.
@@ -152,9 +152,15 @@ How: L2 and R2 need nothing more, as the game never sees them. The D-pad it read
 the pad and the keyboard also reports the directions held only by a button or key that a move has too, and the port
 takes those out of the button word where it reads the pad, for both players (`combo_moves::fight_buttons`). That is
 before the game, the input record and an online battle's other copy get it, so a replay and both copies hold what the
-fight saw, and neither the replay's nor the link's format changes. A fight is what the shared menu keys take for one
-(phases 2 to 4, flow 0, the pause list closed) with no EX Burst running (`*0x08A405E0`, `+0x278`) and no replay
+fight saw, and neither the replay's nor the link's format changes. A fight (`d012_fight_state.hpp`) is what the shared
+menu keys take for one (phases 2 to 4, flow 0, the player's pause closed) with no EX Burst running (`*0x08A405E0`, `+0x278`) and no replay
 playing (mode 9). `D012_TRACE_COMBO_MOVES=1` logs each change ("player 1: D-pad 0x20 left to the moves").
+
+The pause is told by its own step, `+4` of the object at `*0x08B1FE60` (0 nothing open, 1 the list, 3 Forfeit's
+question), or of this side's part of the pair at `*0x08B212E8` (from `+0xC`, 0x2C bytes each) in a fight against
+another copy. Until 28 December it was the pause list's state (FIELD `+0x240`), which is 0 again under "Forfeit this
+battle?": the directions on a move did nothing in that box, and a key on Confirm (menus only) and ○ backed out of it.
+Online that list was also only one side's.
 
 **Checked** (27 December, Windows, a scripted pad): PortableKit's input tests put every move on every direction, on the
 pad and on the keyboard, and the port's tests cover what a fight and a pause get. In Training: D-pad right held on
@@ -163,7 +169,9 @@ were made from the D-pad; held into the pause it did not move the cursor, and pr
 rows; the menus from the title to the fight took the shared directions; an EX Burst got the direction. The page added,
 moved and saved the buttons, and refused START with the new words. Summon and HP assist reached the game as R + ○ and
 L + □, but neither was seen to come out: no summon was equipped, and L + □ on its own buttons did nothing there
-either. Not run: a saved replay, an online battle, player 2's pad, the world map, a disc mod, Linux, Android, macOS.
+either. 28 December, a Quick Battle with a move on every direction: left and right in "Forfeit this battle?", up and
+down in the pause, on Opponent Info and in the menu after the battle, left and right on Battle Setup's rows, and back
+in the fight each direction the move's again; the port's tests go through every step of both pauses. Not run: a saved replay, an online battle, player 2's pad, the world map, a disc mod, Linux, Android, macOS.
 
 ## Confirm button and Swap shoulders and triggers
 

@@ -22,6 +22,7 @@
 #include "d012_dlc_packs_plan.hpp"
 #include "d012_frame_balance.hpp"
 #include "d012_exchange_limit_rules.hpp"
+#include "d012_fight_state.hpp"
 #include "d012_jecht_timing_rules.hpp"
 #include "d012_json.hpp"
 #include "d012_labyrinth_rules.hpp"
@@ -54,6 +55,7 @@
 #include "saving.hpp"
 #include "suggest.hpp"
 #include "undo.hpp"
+
 
 #if defined(_WIN32)
 #if !defined(NOMINMAX)
@@ -3869,6 +3871,53 @@ void test_combo_moves() {
            "D-pad beside a move: a direction another button holds too is the D-pad's");
     expect(without_moves_dpad(right | kCross, right | kCross, true, taken) == kCross,
            "D-pad beside a move: only the D-pad is ever taken out");
+
+    // The same from the game's memory: a fight, and every step of its pause.
+    using psprecomp::GuestMemory;
+    GuestMemory memory(32u * 1024u * 1024u);
+    const std::uint32_t field = 0x09000000u, flow = 0x09001000u, pause = 0x09002000u, pair = 0x09003000u;
+    memory.store32(0x08B2F2E4u, 0x27BDFFF0u);  // the battle overlay is in
+    memory.store32(0x08B2F2E8u, 0x2CA60006u);
+    memory.store32(G_BATTLE, field);
+    memory.store32(field + FIELD_PHASE, 3u);
+    memory.store32(0x08B0CF20u, flow);
+    memory.store32(0x08B1FE60u, pause);
+    memory.store32(0x08B212E8u, pair);
+    Guest g{};
+    g.ram_size = memory.size();
+    g.ram = memory.raw_pointer(GUEST_RAM_BASE, g.ram_size);
+    // Pressed afresh each time, so nothing held before counts.
+    const auto gets_dpad = [&](int player) {
+        std::uint32_t fresh = 0u;
+        return (without_moves_dpad(right | summon, right, d012::fight_state::moves_act(&g, player), fresh) & right) != 0u;
+    };
+    memory.store8(pause, 1u);
+    expect(!gets_dpad(0) && !gets_dpad(1), "D-pad beside a move: a fight leaves it to the move");
+    for (std::uint32_t step = 1u; step <= 6u; ++step) {
+        memory.store32(pause + 4u, step);
+        expect(gets_dpad(0) && gets_dpad(1),
+               "D-pad beside a move: the pause's step " + std::to_string(step) + " (3: Forfeit's question) gets the D-pad");
+    }
+    memory.store32(pause + 4u, 0u);
+    expect(!gets_dpad(0), "D-pad beside a move: back in the fight it is the move's again");
+    // A fight against another copy: a pause of its own for each side.
+    memory.store8(pause, 0u);
+    memory.store32(field + FIELD_MODE, 5u);
+    memory.store8(pair, 1u);
+    memory.store8(pair + 0xCu, 1u);
+    memory.store8(pair + 0x38u, 1u);
+    for (std::uint32_t side = 0u; side < 2u; ++side) {
+        memory.store32(field + 0x54u, side);
+        const std::uint32_t mine = pair + 0xCu + side * 0x2Cu + 4u, theirs = pair + 0xCu + (1u - side) * 0x2Cu + 4u;
+        for (std::uint32_t step = 1u; step <= 3u; ++step) {
+            memory.store32(mine, step);
+            expect(gets_dpad(0), "D-pad beside a move: this side's pause online gets the D-pad");
+            memory.store32(mine, 0u);
+            memory.store32(theirs, step);
+            expect(!gets_dpad(0), "D-pad beside a move: the other side's pause online leaves the fight on");
+            memory.store32(theirs, 0u);
+        }
+    }
 }
 
 void test_replay_track() {

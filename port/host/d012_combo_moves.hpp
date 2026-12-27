@@ -224,7 +224,7 @@ inline constexpr std::uint32_t kTableABits = 0x000FFFFFu;
 // read as a menu key's own bit, as a shared key lets go of both. 0 on any
 // other pad (player 2's, the opponent's, a replay's), and 0 during a fight:
 // a battle in its phases 2 to 4 (FIELD +0x48) whose flow is at 0 (battle
-// 0x08B0CF20) and whose pause list is closed.
+// 0x08B0CF20) and whose pause is closed, its questions too.
 [[nodiscard]] std::uint32_t hidden(Guest *g, gaddr pad, std::uint32_t field);
 
 // The game's query on a LogicalPad (main 0x08872740 held, 0x0887279C
