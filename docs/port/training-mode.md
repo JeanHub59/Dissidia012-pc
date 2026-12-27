@@ -1153,6 +1153,41 @@ rather than writes every frame.
       save's Bartz sets lack the owner's chase combo). The HP timing rests on the moveset data and the owner's
       description; the owner checks it.
 
+24. **Split screen and Reset best combo.** Built 27 December; the split screen after a player's request.
+    - **Split screen** (`training.split_screen`, off by default): a row of the Opponent tab, under Opponent while
+      that is Controller 2, and only where local versus is on (`game.local_versus`, `D012_LOCAL_VERSUS`), as the
+      view is Player vs Player's own (`d012_split_view.cpp`, [local-versus.md](local-versus.md)). The gates there ask
+      `split_on()`: a versus battle, or `training::split_screen()`. What only a versus battle has (its ending when
+      player 2 wins, the winner's line) still asks `versus::active()`.
+    - **Opening and closing in a fight.** The split task compares `split_on()` with what it last left
+      (`State::open`, in the snapshots) and calls `open_split` or `close_split`. Closing hides player 2's cursor,
+      stops their freerun arrows and wall pointer the way the game does, frees their EX Burst banner and puts the
+      chase prompt back in the middle. So a Load state or Retry taken with the other setting is put right on the
+      next frame.
+    - **Controller 2** gets the right-stick camera, R3 and Select (their recentre) while split; without the split
+      their Select is still dropped. With the pad unplugged the view stays split and the fighter stands still.
+    - **Layout.** Damage info goes to the right of player 1's half, under the game's notices, and shrinks when a long
+      combo would reach the input display; the input lists end above the 1P and 2P tags. With the pause open it is
+      back at the right edge.
+    - **Reset best combo**: a row of the Display tab, dim while there is none, and a tenth `ComboControl`
+      (`training_reset_combo`) with a bit of its own (`kResetComboBit`, 0x100000). Training takes the bit out of the
+      pad before the game reads it; everywhere else `d012_input.cpp` and `d012_comm_battle.cpp` do, so no battle,
+      exchange or replay sees it. Either player's button resets it.
+    - **Set from the pause**: the two rows wait for a press through PortableKit's own capture, in a panel over the
+      game (`open_panel_over_game`), and change the settings its Controls pages change
+      (`d012_control_binding.*`; the rules are in `d012_tests`). Esc or ten seconds without a press cancels. The
+      only button or key of a PSP control is refused, not traded as on Gamepad buttons. The capture starts once
+      everything is let go: the game reads a press before the window has handled its event, and the press that chose
+      the row was taken for the new button (seen with keys posted to the window, never with the input script). After a
+      press the pause takes nothing until everything is let go, or W would also move the cursor.
+    - **Checked** in scripted runs (USA disc, Windows), each capture looked at: off by default and the row only with
+      Controller 2; on and off in the fight; Retry, Save state and Load state across the setting; Change fighters,
+      Apply and Reload, Swapped; EX Mode and an EX Burst by each player; a knockout; the pad unplugged and back;
+      Exit, then a Quick Battle (one view) and a Player vs Player fight to its end; the settings after a restart;
+      the reset by row, button and key; taken, refused, cancelled and timed-out presses; the binding in both menus.
+    - Not checked: a chase in the split screen (no script has made one), real controllers, the Deck, Linux, Android,
+      macOS, and disc mods.
+
 ### 7.4 Risks
 
 - **Defence timing** (step 3) may need the CPU-guard fallback.

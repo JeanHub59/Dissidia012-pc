@@ -29,6 +29,7 @@ One row per control, in this order:
 | Dodge, Dash, EX Mode, Summon, Brave assist, HP assist | None | `input.pad.dodge` and so on |
 | Paradigm Shift (L + R) | None | `input.pad.paradigm_shift` |
 | Confirm (menus only), Back (menus only) | None | `input.pad.menu_confirm`, `input.pad.menu_back` |
+| Reset best combo (Training), also in Training's pause ([training.md](training.md)) | None | `input.pad.training_reset_combo` |
 
 A key can be on Confirm (menus only) or Back (menus only) and on another control at once (see
 [keyboard-controls.md](keyboard-controls.md#confirm-and-back-in-the-menus-alone)), but a pad button cannot: choosing

@@ -15,6 +15,9 @@
 > **Status, 11 November 2026:** Player vs Player (Party) (0.2) is built on branch `claude/pvp-party-scope-a3bae5` and
 > checked in scripted runs (7.18); not yet played by the owner, uncommitted. Left out of it: player 2's Customize on
 > their party pick, and "GUEST" on the party setup's right plate (7.18).
+>
+> **27 December 2026:** Training can use the split view too, against Controller 2, turned on and off in its pause
+> ([training-mode.md](training-mode.md), step 24). Its gates ask `split_on()`, not `versus::active()`.
 
 The request: a **Quick Battle (Player vs Player)** entry under Battle Mode on the main menu. It works like 1-on-1,
 except that a second controller picks the opponent in place of the CPU. In battle the screen is split vertically,

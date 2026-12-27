@@ -37,6 +37,8 @@
 #include "snapshot.hpp"
 #include "d012_net.hpp"
 #include "d012_sync.hpp"
+#include "d012_combo_moves.hpp"
+#include "d012_training.hpp"
 
 #include "hle/hle_common.hpp"
 #include "hle/utility_dialog.hpp"
@@ -216,7 +218,7 @@ Pad live_player2() {
     const ext::SecondPad pad = ext::second_pad();
     Pad p;
     p.connected = pad.connected;
-    p.buttons = pad.buttons;
+    p.buttons = training::active() ? pad.buttons : pad.buttons & ~combo_moves::kResetComboBit;
     p.extra = pad.extra;
     p.lx = pad.analog_x;
     p.ly = pad.analog_y;
@@ -490,6 +492,13 @@ void install(portablekit::HleRegistrar &hle) {
         previous(rt, ctx);
         State &s = state();
         psprecomp::GuestMemory &memory = rt.memory();
+        // Training's Reset best combo is nothing anywhere else.
+        if (!training::active())
+            for (std::uint32_t i = 0; buffer != 0u && i < count; ++i) {
+                const std::uint32_t at = buffer + i * 16u + 4u;
+                if (const std::uint32_t held = memory.load32(at); (held & combo_moves::kResetComboBit) != 0u)
+                    memory.store32(at, held & ~combo_moves::kResetComboBit);
+            }
         Frame f;
         f.read = s.reads++;
         if (net::active()) {

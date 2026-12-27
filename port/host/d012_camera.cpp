@@ -33,6 +33,7 @@
 #include "d012_net.hpp"
 #include "d012_replay.hpp"
 #include "d012_stick_rest.hpp"
+#include "d012_training.hpp"
 #include "d012_versus.hpp"
 
 #include "../decomp/battle_camera.h"
@@ -408,7 +409,8 @@ int local_camera(Guest *g, gaddr camera) {
         return -1;
     }
     if (listens == pads + PAD_LOGICAL0) return g_ld32s(g, pads + PAD_RAW0_MODE) != 1 ? 0 : -1;
-    if (versus::active() && listens == pads + PAD_LOGICAL0 + PAD_LOGICAL_SIZE) return 1;
+    // Player 2's, in a versus battle and in Training's split screen.
+    if ((versus::active() || training::split_screen()) && listens == pads + PAD_LOGICAL0 + PAD_LOGICAL_SIZE) return 1;
     return -1;
 }
 
