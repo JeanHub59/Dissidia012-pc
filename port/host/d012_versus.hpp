@@ -54,8 +54,14 @@ void note_camera_live();
 // (d012_split_view.cpp): the 1P / 2P tags show only then, not on the
 // pre-battle VS screen or a full-screen moment.
 void note_split_frame(bool split);
-// A versus battle drawn split within the last few pad reads.
+// A battle, versus or Training's, drawn split within the last few pad reads.
 [[nodiscard]] bool split_recently();
+// Draws the 1P / 2P tags where they belong now: for a panel over the game,
+// which the game's overlays are not drawn under.
+void draw_tags();
+// Whether player 2's R3 is held while the port moves player 2's camera: the
+// camera's recentre, which the game has on Select.
+[[nodiscard]] bool player2_recentres();
 
 // The EX Burst banners (d012_split_view.cpp, issue 33), each with a 1P or 2P
 // tag at its left end (issue 37): where each player's banner text is, in the

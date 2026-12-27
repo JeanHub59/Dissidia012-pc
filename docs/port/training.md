@@ -35,9 +35,9 @@ bottom of the screen. The cancel button closes the pause. Training keeps your se
 | --- | --- |
 | **Pause** | **Return to Game**, **Retry** (starts the fight again; Select does the same), **Save state** (keeps the fight as it is now; "State saved" shows), **Load state** (goes back to the saved state; dim until you save one), **Change fighters** (back to the character select) and **Exit Training** (back to Battle Mode) |
 | **Battle Setup** | Your fighter and assist, the opponent and its assist, the stage, the rules and the Judgment, then **Apply and Reload** and **Reset to Current** (see below) |
-| **Opponent** | **Opponent**: Dummy, CPU or Controller 2. **Stance**: Stand or Jump. **Defence**: None, Block, Dodge, Block after a hit, Dodge after a hit or Random. **Aerial recovery**: Off, Right away or Random (the dummy recovers in the air when a Bravery attack knocks it away; an HP attack's knock-away cannot be recovered from). **Chase**: None, Perfect or Random (when you chase the dummy, it never dodges, dodges each chase attack at the right time, or dodges with random timing so some attacks land). **CPU strength** and **CPU type**. **Start**: Normal, or Swapped (the fighters start in each other's places) |
+| **Opponent** | **Opponent**: Dummy, CPU or Controller 2. **Split screen** (On, Off; Off at first), there while the opponent is Controller 2. **Stance**: Stand or Jump. **Defence**: None, Block, Dodge, Block after a hit, Dodge after a hit or Random. **Aerial recovery**: Off, Right away or Random (the dummy recovers in the air when a Bravery attack knocks it away; an HP attack's knock-away cannot be recovered from). **Chase**: None, Perfect or Random (when you chase the dummy, it never dodges, dodges each chase attack at the right time, or dodges with random timing so some attacks land). **CPU strength** and **CPU type**. **Start**: Normal, or Swapped (the fighters start in each other's places) |
 | **Gauges** | Two columns, you and the opponent: **HP** (Normal, Refill, Infinite), **Max HP**, **Bravery**, **EX**, **Assist**, and **Refill**, when they are set again (right away, when the combo ends, or only when the fight starts again) |
-| **Display** | **Input display** (Off, You, Opponent, Both), **Damage info** (On, Off) and **Pause size**: how big the pause menu is drawn (Small, Medium, Large or Original, the game's own size; Medium at first) |
+| **Display** | **Input display** (Off, You, Opponent, Both), **Damage info** (On, Off) and **Pause size**: how big the pause menu is drawn (Small, Medium, Large or Original, the game's own size; Medium at first). **Reset best combo**, and the button and the key that do it in the fight: **Reset combo button** and **Reset combo key** (none at first) |
 | **Moves** | Your Bravery and HP attacks for each command: on the ground and in the air, with the stick neutral, up and down. Square shows the opponent's |
 
 On the Opponent and Display tabs, left and right change the value. On the Gauges tab, the D-pad moves between the
@@ -75,6 +75,11 @@ now. After a reload, a saved state is dropped; the attacks you changed are kept 
 The Dummy does only what the Opponent tab says. With **Controller 2**, a second controller plays the opponent; the
 port menu's **Controls** page (Esc, or L3 + R3 together) picks which controller that is.
 
+**Split screen.** With the opponent on Controller 2, turn **Split screen** on to give each player half the screen:
+you on the left, player 2 on the right. Player 2 then has a camera of their own on the right stick, and R3 or Select
+centres it. It opens and closes at once, in the middle of a fight too, and Training remembers it for next time. An EX
+Burst fills the whole screen, as in Player vs Player.
+
 ## On screen
 
 **The input display** lists your button presses, the newest at the top: the stick's direction as an arrow, the
@@ -82,12 +87,22 @@ buttons, and how long they were held in milliseconds. The same press again withi
 ("x4") instead of making a new one. Moving the stick alone makes no line. The opponent's inputs show on the right,
 for the Dummy and Controller 2 (not for the CPU).
 
-**Damage info**, at the top right:
+**Damage info**, at the top right (in the split screen, at the right of your half):
 
 - **Last hit**: your last hit's Bravery or HP damage.
 - **Combo**: the hits of your current or last combo, its Bravery and HP damage, and Brave Break when it broke the
   opponent. Below it, the EX and Assist it gained.
-- **Best combo**: the combo with the most damage since you started.
+- **Best combo**: the combo with the most damage since you started, or since you reset it.
+
+While the game is paused, both are behind the pause menu: the menu hides what it covers.
+
+**Resetting the best combo.** Choose **Reset best combo** on the Display tab. To do it in the fight, give it a button
+or a key: choose **Reset combo button** or **Reset combo key**, then press the one you want. Esc cancels, and Square
+takes it off again. The same button and key are on the port menu's **Controls** page, as **Reset best combo
+(Training)** under Gamepad buttons and under Keys and mouse buttons. Outside Training they do nothing.
+
+A button or key that another control had moves to the reset, and the pause says so. One that is the only button of ×,
+○, a direction or the like stays where it is.
 
 ## Good to know
 

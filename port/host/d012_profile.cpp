@@ -263,7 +263,12 @@ constexpr ComboControl kCombos[] = {
     combo(6, "Paradigm Shift (L + R)", input::kNone, false),
     menu_key(0, "Confirm (menus only)", ComboScreen::Confirm),
     menu_key(1, "Back (menus only)", ComboScreen::Back),
+    // Training's alone, on nothing until the player picks: Training's pause
+    // has it too (Display).
+    {d012::combo_moves::kResetComboKey, "Reset best combo (Training)", 0u, input::kNone, input::kNone,
+     d012::combo_moves::kResetComboBit, false},
 };
+static_assert(std::size(kCombos) <= input::kCombos);
 
 // R2's row on Controls while a disc mod plays: what it does is the mod's, and
 // known for Emendatus (from its 12.25.26 on).

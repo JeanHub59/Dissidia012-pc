@@ -43,6 +43,7 @@
 #include "d012_training.hpp"
 
 #include "d012_combo_moves.hpp"
+#include "d012_control_binding.hpp"
 #include "d012_decomp_harness.hpp"
 #include "d012_discord_rules.hpp"
 #include "d012_hud_scale.hpp"
@@ -52,6 +53,7 @@
 #include "d012_package_index.hpp"
 #include "d012_versus.hpp"
 #include "patched_edition.hpp"
+#include "profile.hpp"
 #include "fonts/game_font.hpp"
 #include "hle/hle_common.hpp"
 #include "portablekit/hle_extension.hpp"
@@ -192,6 +194,7 @@ struct PanelRow {
     int value_count = 0;
     bool across = false;  // its one value across the value columns, above the titles (the Moves tab's form)
     bool now = false;     // marked "now": the attack in the slot, the form in use
+    bool bound = false;   // a button or key row that has one
     bool closed[2] = {false, false};  // a branch cell with nothing to choose (Moves: the attack has none of that type)
     std::shared_ptr<const Info> info[2];  // its attacks' descriptions (Moves: by column; the picker: [0])
 };
@@ -242,6 +245,8 @@ struct FighterChoice {
     std::uint16_t looks = 2u;
 };
 
+constexpr unsigned kBindClear = 3u;  // reads (State::bind_clear)
+
 struct State {
     bool chosen = false;
     // The Training menu and the way out of a fight.
@@ -279,6 +284,25 @@ struct State {
     std::string pick_form;  // the picker's form, in its heading ("" for a fighter without forms)
     // The attacks' descriptions made so far, by ability id.
     std::map<std::uint32_t, std::shared_ptr<const Info>> infos;
+    // The Display tab's row waiting for a press (kRowResetButton,
+    // kRowResetKey; 0 none) and since when; what the last press did, shown on
+    // its row until the cursor moves on; the help's number; and the page to
+    // fill again, as a press is taken between two of the game's frames.
+    std::int32_t binding = 0;
+    std::chrono::steady_clock::time_point binding_since;
+    // Whether the capture runs yet, and whether the press that chose the row
+    // had been let go by the last frame (bind_frame).
+    bool bind_armed = false, bind_let_go = false;
+    std::string bind_said;
+    std::int32_t bind_said_row = 0;
+    int bind_help = 0;
+    bool refill_page = false;
+    // Reads in a row with nothing held since that press: until kBindClear of
+    // them the pause gets no input, so that a key that also moves the cursor
+    // or closes the pause does neither as it is given to the row.
+    unsigned bind_clear = kBindClear;
+    // Reset best combo's button or key held at the last read.
+    bool reset_combo_held = false;
     // The page's texts by message id (the helps, and the one row's label the
     // game's list holds), made as the page is filled.
     std::vector<std::pair<std::int32_t, Units>> texts;
@@ -661,6 +685,7 @@ constexpr std::uint32_t kLeaveEvent = 13u;
 // ---- Training's settings (docs/port/training-mode.md 3.3, 3.4), kept in settings.ini ----
 
 enum class Control { Dummy, Cpu, Controller2 };
+enum class Split { Off, On };
 enum class Stance { Stand, Jump };
 enum class Defence { None, Block, Dodge, BlockAfterHit, DodgeAfterHit, Random };
 enum class Recovery { Off, RightAway, Random };
@@ -690,6 +715,7 @@ constexpr int kAssistLevel1 = 1, kAssistFull = 2, kAssistEmpty = 3, kAssistNoDra
 
 struct Settings {
     Control control = Control::Dummy;
+    Split split = Split::Off;  // with Controller 2 alone
     Stance stance = Stance::Stand;
     Defence defence = Defence::None;
     Recovery recovery = Recovery::Off;
@@ -707,6 +733,10 @@ constexpr const char *kControlNames[] = {"Dummy", "CPU", "Controller 2"};
 constexpr const char *kControlKeys[] = {"dummy", "cpu", "controller2"};
 constexpr const char *kControlHelps[] = {"A dummy that does only what this tab says.", "The game's CPU fights you.",
                                          "A second controller plays the opponent."};
+constexpr const char *kSplitNames[] = {"Off", "On"};
+constexpr const char *kSplitKeys[] = {"off", "on"};
+constexpr const char *kSplitHelps[] = {"One view of the fight, from behind your fighter.",
+                                       "You on the left, controller 2 on the right, each with a camera."};
 constexpr const char *kStanceNames[] = {"Stand", "Jump"};
 constexpr const char *kStanceKeys[] = {"stand", "jump"};
 constexpr const char *kStanceHelps[] = {"The dummy stays where it is.", "The dummy jumps again each time it lands."};
@@ -830,6 +860,16 @@ constexpr std::int32_t kRowChase = 0x94;  // step 19
 constexpr std::int32_t kRowHp = 0x8D, kRowMaxHp = 0x8E, kRowBravery = 0x8F, kRowEx = 0x90, kRowAssist = 0x91;
 constexpr std::int32_t kRowRefill = 0x92, kRowStart = 0x93;
 constexpr std::int32_t kRowInputs = 0x96, kRowDamage = 0x97, kRowPauseSize = 0x98;
+// The Opponent tab's Split screen, there while the opponent is Controller 2.
+constexpr std::int32_t kRowSplit = 0x95;
+// The Display tab's Reset best combo, with its help while there is no best
+// combo; the pad button and the key that do the same in the fight
+// (d012_control_binding.hpp); and the helps of those two rows while they wait
+// for a press and after it, a new number each time so that the help line is
+// shown again.
+constexpr std::int32_t kRowResetBest = 0x82, kHelpNoBest = 0x750;
+constexpr std::int32_t kRowResetButton = 0x9A, kRowResetKey = 0x9B;
+constexpr std::int32_t kFirstBindHelp = 0x760, kBindHelps = 0x10;
 // The Moves tab's rows (one for each command: on the ground and in the air,
 // the stick neutral, up and down) and their helps (one for each attack slot:
 // the Bravery attacks', then the HP attacks'); the picker's rows (one for
@@ -881,6 +921,8 @@ struct Option {
     }
 constexpr Option kOptions[] = {
     D012_OPTION(kRowControl, "Opponent", "training.opponent", Control, 0xC0, false),
+    // Its helps 0x173 and 0x174, after Chase's.
+    D012_OPTION(kRowSplit, "Split screen", "training.split_screen", Split, 0x173, false),
     D012_OPTION(kRowStance, "Stance", "training.stance", Stance, 0xC3, false),
     D012_OPTION(kRowDefence, "Defence", "training.defence", Defence, 0xC5, false),
     // Its helps 0x164 to 0x166, after Pause size's (step 15).
@@ -922,6 +964,7 @@ int value_of(const Settings &s, std::int32_t row, int side) {
     const Gauges &g = s.gauges[side & 1];
     switch (row) {
     case kRowControl: return static_cast<int>(s.control);
+    case kRowSplit: return static_cast<int>(s.split);
     case kRowStance: return static_cast<int>(s.stance);
     case kRowDefence: return static_cast<int>(s.defence);
     case kRowRecovery: return static_cast<int>(s.recovery);
@@ -946,6 +989,7 @@ void set_value(Settings &s, std::int32_t row, int side, int v) {
     Gauges &g = s.gauges[side & 1];
     switch (row) {
     case kRowControl: s.control = static_cast<Control>(v); break;
+    case kRowSplit: s.split = static_cast<Split>(v); break;
     case kRowStance: s.stance = static_cast<Stance>(v); break;
     case kRowDefence: s.defence = static_cast<Defence>(v); break;
     case kRowRecovery: s.recovery = static_cast<Recovery>(v); break;
@@ -1013,8 +1057,12 @@ void save_settings() {
 constexpr std::int32_t kPauseRows[] = {kRowSaveState, kRowLoadState, kRowChange, kRowExit};
 constexpr std::int32_t kOpponentRows[] = {kRowControl, kRowStance, kRowDefence, kRowRecovery, kRowChase,
                                           kRowStrength, kRowType, kRowStart, kRowDefaults};
+// With the opponent on Controller 2: Split screen under it.
+constexpr std::int32_t kOpponentRowsSplit[] = {kRowControl, kRowSplit,    kRowStance, kRowDefence, kRowRecovery,
+                                               kRowChase,   kRowStrength, kRowType,   kRowStart,   kRowDefaults};
 constexpr std::int32_t kGaugesRows[] = {kRowHp, kRowMaxHp, kRowBravery, kRowEx, kRowAssist, kRowRefill};
-constexpr std::int32_t kDisplayRows[] = {kRowInputs, kRowDamage, kRowPauseSize, kRowDefaults};
+constexpr std::int32_t kDisplayRows[] = {kRowInputs,     kRowDamage,   kRowPauseSize, kRowResetBest,
+                                         kRowResetButton, kRowResetKey, kRowDefaults};
 constexpr std::int32_t kMovesRows[] = {kFirstMove,     kFirstMove + 1, kFirstMove + 2,
                                        kFirstMove + 3, kFirstMove + 4, kLastMove};
 constexpr std::int32_t kSetupRows[] = {kRowSetupFighter, kRowSetupAssist, kRowSetupOpponent, kRowSetupTheirAssist,
@@ -1034,7 +1082,9 @@ int tab_of(Page page) {
 // are made in fill_page).
 std::span<const std::int32_t> page_rows(Page page) {
     switch (page) {
-    case Page::Opponent: return kOpponentRows;
+    case Page::Opponent:
+        if (settings().control == Control::Controller2 && versus::enabled()) return kOpponentRowsSplit;
+        return kOpponentRows;
     case Page::Gauges: return kGaugesRows;
     case Page::Display: return kDisplayRows;
     case Page::Moves: return kMovesRows;
@@ -1055,6 +1105,8 @@ std::optional<std::string> pause_text(std::int32_t id) {
     case kRowChange: return "Change fighters";
     case kRowExit: return "Exit Training";
     case kRowDefaults: return "Restore defaults";
+    case kRowResetBest: return "Reset best combo";
+    case kHelpNoBest: return "No best combo yet.";
     case kRowSaveState: return "Save state";
     case kRowLoadState: return "Load state";
     case kRowSaveState + kHelpOf: return "Keep the fight as it is now. Saving again replaces it.";
@@ -1168,6 +1220,7 @@ void run_list_finish(Guest *g, const decomp::CallState &in, GuestRegs &out) {
             t.page = Page::Pause;
             t.cursor = t.first = 0;
             t.move_form = -1;
+            t.bind_said.clear();
             if (g_ld32(g, counter) >= 1u && g_ld32s(g, list_row(list, 0u) + kListRowId) == kRowReturn)
                 t.return_help = g_ld32s(g, list_row(list, 0u) + kListRowHelp);
         }
@@ -2452,6 +2505,41 @@ Units setup_notice() {
     return text;
 }
 
+// Reset best combo's control on Controls: the last combo row
+// (d012_profile.cpp).
+portablekit::input::Action reset_combo_action() {
+    const auto combos = portablekit::game().combos;
+    for (std::size_t i = 0; i < combos.size(); ++i)
+        if (combos[i].own_bit == combo_moves::kResetComboBit) return portablekit::input::combo_action(i);
+    return portablekit::input::Action::Count;
+}
+
+std::string best_combo_text();  // empty without one
+bool reset_best_combo();        // whether there was one
+
+// A row of the Display tab for the pad button or the key that resets the best
+// combo in the fight: what it is, or that it waits for a press.
+struct BindRow {
+    std::string value, help;
+    bool bound = false;
+};
+BindRow bind_row(const State &t, std::int32_t id) {
+    const bool pad = id == kRowResetButton;
+    BindRow r;
+    const std::string names = pad ? control_binding::pad_names(reset_combo_action())
+                                  : control_binding::key_names(reset_combo_action());
+    r.bound = !names.empty();
+    if (t.binding == id) {
+        r.value = pad ? "Press a button" : "Press a key";
+        r.help = pad ? "Press a button on a controller. Esc cancels." : "Press a key or a mouse button. Esc cancels.";
+        return r;
+    }
+    r.value = r.bound ? names : "None";
+    if (t.bind_said_row == id && !t.bind_said.empty()) r.help = t.bind_said;
+    else r.help = pad ? "The button that resets the best combo in the fight." : "The key that resets the best combo in the fight.";
+    return r;
+}
+
 // The page's rows and its texts (the helps, and the label the game's list's
 // one row needs, never shown).
 void fill_page(Guest *g, State &t) {
@@ -2526,6 +2614,23 @@ void fill_page(Guest *g, State &t) {
                 r.values[0] = plain(o->names[v]);
                 r.value_count = 1;
                 set_text(t, o->help + v, o->helps[v]);
+            } else if (id == kRowResetBest) {
+                // Dim, without Cross, while there is none.
+                const std::string best = best_combo_text();
+                const std::int32_t help = best.empty() ? kHelpNoBest : id + kHelpOf;
+                PanelRow &r = row(id, help, plain(*pause_text(id), best.empty()));
+                r.closed[0] = best.empty();
+                set_text(t, help, best.empty() ? *pause_text(help) : "Clear the best combo: " + best + ".");
+            } else if (id == kRowResetButton || id == kRowResetKey) {
+                const BindRow b = bind_row(t, id);
+                const bool said = t.binding == id || (t.bind_said_row == id && !t.bind_said.empty());
+                const std::int32_t help = said ? kFirstBindHelp + t.bind_help % kBindHelps : id + kHelpOf;
+                PanelRow &r = row(id, help, plain(id == kRowResetButton ? "Reset combo button" : "Reset combo key"));
+                r.values[0] = plain(b.value, !b.bound && t.binding != id);
+                r.values[0].front().yellow = t.binding == id;
+                r.value_count = 1;
+                r.bound = b.bound;
+                set_text(t, help, b.help);
             } else {
                 row(id, id + kHelpOf, plain(*pause_text(id)));
                 set_text(t, id + kHelpOf, *pause_text(id + kHelpOf));
@@ -2840,9 +2945,12 @@ void restore_defaults(Page page) {
         s.inputs = defaults.inputs;
         s.damage = defaults.damage;
         s.pause_size = defaults.pause_size;
+        control_binding::clear_pad(reset_combo_action());
+        control_binding::clear_key(reset_combo_action());
         break;
     default:
         s.control = defaults.control;
+        s.split = defaults.split;
         s.stance = defaults.stance;
         s.defence = defaults.defence;
         s.recovery = defaults.recovery;
@@ -2941,7 +3049,15 @@ void panel_input(Guest *g, gaddr list, State &t) {
     const int steps = t.panel_steps;
     t.panel_pressed = 0u;
     t.panel_steps = 0;
-    if (t.rows.empty() || (pressed == 0u && steps == 0)) return;
+    if (t.rows.empty()) return;
+    // A button or key was pressed for its row (bind_frame).
+    if (t.refill_page) {
+        t.refill_page = false;
+        fill_page(g, t);
+        set_carrier(g, list, t.rows[static_cast<std::size_t>(t.cursor)]);
+        g_call1(g, kMenuSound, 1u);
+    }
+    if ((pressed == 0u && steps == 0) || t.binding != 0) return;
     Settings &s = settings();
     const std::int32_t id = t.rows[static_cast<std::size_t>(t.cursor)].id;
     const bool picker = t.page == Page::Picker || t.page == Page::Assists || t.page == Page::Fighters;
@@ -2966,11 +3082,18 @@ void panel_input(Guest *g, gaddr list, State &t) {
         if (t.page == Page::Moves) {
             restore_attacks(g, t);
         } else {
+            t.want_row = id;  // Split screen's row may go
             restore_defaults(t.page);
             changed = true;
         }
         refill = true;
         sound = 1;
+    } else if ((pressed & kSquare) != 0u && (id == kRowResetButton || id == kRowResetKey)) {
+        // The row's button or key taken off.
+        refill = id == kRowResetButton ? control_binding::clear_pad(reset_combo_action())
+                                       : control_binding::clear_key(reset_combo_action());
+        t.bind_said.clear();
+        sound = refill ? 1 : -1;
     } else if ((pressed & kSquare) != 0u && grid && (t.page == Page::Moves || option_of_row(id) != nullptr)) {
         if (t.page == Page::Moves) {
             t.move_side ^= 1;
@@ -3014,6 +3137,10 @@ void panel_input(Guest *g, gaddr list, State &t) {
         t.cursor = tp::step_cursor(t.cursor, steps, static_cast<int>(t.rows.size()));
         sound = 0;
     }
+    if (!t.bind_said.empty() && (steps != 0 || (pressed & (kL | kR | kTriangle)) != 0u)) {
+        t.bind_said.clear();
+        refill = true;
+    }
     if (changed) {
         save_settings();
         print_settings(s);
@@ -3027,6 +3154,113 @@ void panel_input(Guest *g, gaddr list, State &t) {
     if (tracing())
         std::printf("[training] pause: page %d row %d of %zu (first %d)\n", static_cast<int>(t.page), t.cursor,
                     t.rows.size(), t.first);
+}
+
+// The Display tab's two rows for the reset's button and key wait for a press
+// through PortableKit's capture, the one Controls' own pages use, in a panel
+// over the game that draws nothing but the pause itself (bind_frame): while it
+// is open no press reaches the game, and what is held as it closes stays
+// hidden from it until let go. Without a press it gives up after a while, for
+// a player who has none of the device asked for.
+constexpr std::chrono::seconds kBindWait{10};
+constexpr std::chrono::seconds kBindLetGo{2};  // a button that never comes up does not block it
+
+#if defined(PORTABLEKIT_HAS_RENDERER)
+void display_draw();
+
+// The four face signs as words: the game's help line has no such letters.
+std::string signs_as_words(std::string text) {
+    static constexpr const char *kSigns[][2] = {
+        {"○", "Circle"}, {"×", "Cross"}, {"□", "Square"}, {"△", "Triangle"}};
+    for (const auto &sign : kSigns)
+        for (std::size_t at; (at = text.find(sign[0])) != std::string::npos;)
+            text.replace(at, std::strlen(sign[0]), sign[1]);
+    return text;
+}
+
+std::string bind_result(const control_binding::Change &change, bool pad) {
+    using control_binding::Outcome;
+    using portablekit::input::Action;
+    const std::string what = pad ? "button" : "key";
+    if (change.outcome == Outcome::Refused)
+        return signs_as_words(control_binding::control_name(change.other) + " has no other " + what +
+                              ", so it keeps that one.");
+    if (change.outcome != Outcome::Set || change.other == Action::Count) return {};
+    const std::string left = pad ? control_binding::pad_names(change.other) : control_binding::key_names(change.other);
+    const std::string other = control_binding::control_name(change.other);
+    return signs_as_words(left.empty() ? other + " had that " + what + " and has none now."
+                                       : other + " had that " + what + " and is on " + left + " now.");
+}
+
+bool bind_frame() {
+    State &t = state();
+    portablekit::ui::Layer &layer = portablekit::ui::Layer::get();
+    const bool pad = t.binding == kRowResetButton;
+    control_binding::Change change;
+    bool done = false;
+    if (!t.bind_armed) {
+        // The game reads the pad before the window's events are handled, so
+        // the press that chose the row may still be on its way here as an
+        // event, and would be taken for the new button. The capture starts a
+        // frame after everything is let go: its events have been handled then.
+        if (t.bind_let_go) {
+            if (pad) layer.begin_pad_capture();
+            else layer.begin_binding_capture();
+            t.bind_armed = true;
+        } else {
+            t.bind_let_go = !control_binding::anything_held() ||
+                            std::chrono::steady_clock::now() - t.binding_since > kBindLetGo;
+        }
+    } else if (pad) {
+        if (const auto pressed = layer.take_captured_pad()) {
+            change = control_binding::set_pad(reset_combo_action(), static_cast<portablekit::input::PadButton>(*pressed));
+            done = true;
+        }
+        done = done || !layer.capturing_pad();
+    } else {
+        if (const auto pressed = layer.take_captured_binding()) {
+            change = control_binding::set_key(reset_combo_action(), static_cast<portablekit::input::Binding>(*pressed));
+            done = true;
+        }
+        done = done || !layer.capturing_binding();
+    }
+    done = done || std::chrono::steady_clock::now() - t.binding_since > kBindWait;
+    if (!done) {
+        versus::draw_tags();
+        display_draw();
+        return true;
+    }
+    t.bind_said = bind_result(change, pad);
+    t.bind_said_row = t.binding;
+    t.binding = 0;
+    ++t.bind_help;
+    t.refill_page = true;
+    t.bind_clear = 0u;
+    std::printf("[training] Reset best combo: %s now \"%s\"%s%s\n", pad ? "button" : "key",
+                (pad ? control_binding::pad_names(reset_combo_action()) : control_binding::key_names(reset_combo_action()))
+                    .c_str(),
+                t.bind_said.empty() ? "" : "; ", t.bind_said.c_str());
+    std::fflush(stdout);
+    versus::draw_tags();
+    display_draw();
+    return false;
+}
+#endif
+
+void start_binding(State &t, std::int32_t row) {
+#if defined(PORTABLEKIT_HAS_RENDERER)
+    if (portablekit::ui::panel_over_game()) return;
+    portablekit::ui::open_panel_over_game(&bind_frame);
+    if (!portablekit::ui::panel_over_game()) return;
+    t.bind_armed = t.bind_let_go = false;
+    t.binding = row;
+    t.binding_since = std::chrono::steady_clock::now();
+    t.bind_said.clear();
+    ++t.bind_help;
+#else
+    (void)t;
+    (void)row;
+#endif
 }
 
 // main 0x088D75D4 (list): the list's status, for the pause's answer (battle
@@ -3117,6 +3351,13 @@ void run_status(Guest *g, const decomp::CallState &in, GuestRegs &out) {
     } else if (id == kRowDefaults) {
         restore_defaults(t.page);
         changed = true;
+    } else if (id == kRowResetBest) {
+        if (!reset_best_combo()) {
+            if (rebuild(g, list, id)) out.v0 = 0u;  // none yet: Cross does nothing
+            return;
+        }
+    } else if (id == kRowResetButton || id == kRowResetKey) {
+        start_binding(t, id);
     } else if (id == kRowLoadState && !t.state_shot) {
         if (rebuild(g, list, id)) out.v0 = 0u;  // nothing saved: Cross does nothing
         return;
@@ -3812,7 +4053,11 @@ void feed_opponent(psprecomp::GuestMemory &m, State &t, std::uint32_t one, std::
     if (s.control == Control::Controller2) {
         const input::Pad &p2 = input::current().player2;
         if (p2.connected) {
-            buttons = p2.buttons & ~(kStart | kSelect);
+            // With the screen split, Select and R3 recentre controller 2's
+            // own camera, as in a versus battle; otherwise it has none.
+            const bool split = split_screen();
+            buttons = p2.buttons & ~(kStart | combo_moves::kResetComboBit | (split ? 0u : kSelect));
+            if (split && (versus::player2_recentres() || t.recentre_reads != 0u)) buttons |= kSelect;
             t.held_through[1] &= buttons;
             buttons &= ~t.held_through[1];
             lx = p2.lx;
@@ -4021,6 +4266,8 @@ void run_hit_event(Guest *g, const decomp::CallState &in, GuestRegs &out) {
 // so Training then presses the game's recentre (Select) as R3 does.
 constexpr unsigned kRecentreReads = 4u;
 
+constexpr unsigned kNoticeReads = 90u;  // how long a notice over the fight stays
+
 bool pause_shut(const psprecomp::GuestMemory &m, std::uint32_t field) {
     return m.load32(field + kPauseList + kListState) == 0u;
 }
@@ -4194,6 +4441,7 @@ struct Shown {
     std::vector<InputLine> lines[2];
     bool has_hit = false, hit_hp = false;
     std::int32_t hit = 0;
+    bool split = false;  // drawn split: a half for each player
     bool has_combo = false, combo_live = false, has_best = false;
     Combo combo, best;
     std::string notice;  // "State saved", for a moment
@@ -4262,6 +4510,19 @@ void end_combo(Track &d) {
         d.best = d.combo;
         d.has_best = true;
     }
+}
+
+std::string combo_text(const Combo &k);
+
+std::string best_combo_text() { return track().has_best ? combo_text(track().best) : std::string(); }
+
+bool reset_best_combo() {
+    Track &d = track();
+    const bool had = d.has_best;
+    d.has_best = false;
+    d.best = Combo{};
+    std::printf("[training] the best combo reset%s\n", had ? "" : " (none yet)");
+    return had;
 }
 
 void start_hit(Track &d) {
@@ -4371,9 +4632,20 @@ PauseView pause_view(const psprecomp::GuestMemory &m, const State &t) {
     }
     case Page::Opponent:
     case Page::Display:
-        v.prompts = {{0u, "Change"}, {kTriangle, "Restore defaults"}, {kCircle, "Close"}};
+    {
+        const PanelRow &chosen = t.rows[static_cast<std::size_t>(t.cursor)];
+        const bool value = option_of_row(chosen.id) != nullptr;
+        const bool binds = chosen.id == kRowResetButton || chosen.id == kRowResetKey;
+        v.prompts = {{value ? 0u : kCross, value ? "Change" : binds ? "Set" : "Choose"},
+                     {kTriangle, "Restore defaults"},
+                     {kCircle, "Close"}};
+        if (chosen.closed[0]) v.prompts.erase(v.prompts.begin());
+        if (binds && chosen.bound) v.prompts.insert(v.prompts.begin() + 1, {kSquare, "Remove"});
+        if (t.binding != 0) v.prompts.clear();
         v.arrows = true;
+        v.no_arrows = !value;
         break;
+    }
     case Page::Gauges:
         v.prompts = {{kCross, "Next value"}, {kSquare, "Value before"}, {kTriangle, "Restore defaults"}, {kCircle, "Close"}};
         v.titles = {{1, "You"}, {2, "Opponent"}};
@@ -4473,6 +4745,7 @@ void read_display(const psprecomp::GuestMemory &m, const State &t, std::uint32_t
     next.assist = ram(one) && m.load8(one + kHasAssist) != 0u;
     next.lines[0] = d.lines[0];
     next.lines[1] = d.lines[1];
+    next.split = split_screen() && versus::split_recently();
     next.has_hit = d.has_hit;
     next.hit_hp = d.hit_hp;
     next.hit = d.hit;
@@ -4491,13 +4764,20 @@ Shown copy_shown() {
 }
 
 
-#if defined(PORTABLEKIT_HAS_RENDERER)
 std::string with_commas(std::int64_t n) {
     std::string digits = std::to_string(n < 0 ? -n : n);
     for (int i = static_cast<int>(digits.size()) - 3; i > 0; i -= 3) digits.insert(static_cast<std::size_t>(i), ",");
     return n < 0 ? "-" + digits : digits;
 }
 
+std::string combo_text(const Combo &k) {
+    std::string s = std::to_string(k.hits) + (k.hits == 1 ? " hit" : " hits");
+    if (k.brave > 0) s += ", " + with_commas(k.brave) + " Bravery";
+    if (k.hp > 0) s += ", " + with_commas(k.hp) + " HP";
+    return s;
+}
+
+#if defined(PORTABLEKIT_HAS_RENDERER)
 constexpr ImU32 kWhite = IM_COL32(255, 255, 255, 255);
 constexpr ImU32 kGrey = IM_COL32(200, 204, 215, 255);
 constexpr ImU32 kYellow = IM_COL32(255, 230, 50, 255);
@@ -4512,9 +4792,13 @@ constexpr ImU32 kSquareColour = IM_COL32(255, 140, 215, 255);
 // The lines' places, in the PSP's pixels.
 constexpr float kInputsTop = 70.0f;
 constexpr float kInputsBottom = 212.0f;
+constexpr float kSplitInputsBottom = 188.0f;  // over the 1P and 2P tags
 constexpr float kLineStep = 10.0f;
 constexpr float kTextSize = 9.0f;
 constexpr float kLeftEdge = 4.0f, kRightEdge = 476.0f;
+// In the split screen: the end of player 1's half, and what the
+// input display takes of it on the left.
+constexpr float kSplitRightEdge = 236.0f, kInputsWide = 72.0f;
 constexpr float kDamageTop = 30.0f;
 // The pause's parts the port draws (step 12, panel_layout): the tabs' and
 // titles' text sizes at the game's size; the prompts under the help line, in
@@ -4688,12 +4972,12 @@ void draw_dir(const Canvas &c, float x, float top, float h, int dir) {
 }
 
 // One column of the input display, at the left edge or right-aligned at the
-// right one, from `top` down to kInputsBottom.
-void draw_inputs(const Canvas &c, const std::vector<InputLine> &lines, bool right, float top) {
+// right one, from `top` down to `bottom`.
+void draw_inputs(const Canvas &c, const std::vector<InputLine> &lines, bool right, float top, float bottom) {
     const float h = kTextSize * 0.95f * c.sy;
     const float size = kTextSize * c.sy;
     const float gap = 1.5f * c.sx;
-    const std::size_t room = static_cast<std::size_t>(std::max(0.0f, (kInputsBottom - top) / kLineStep));
+    const std::size_t room = static_cast<std::size_t>(std::max(0.0f, (bottom - top) / kLineStep));
     for (std::size_t i = 0; i < lines.size() && i < room; ++i) {
         const InputLine &l = lines[i];
         std::vector<Face> faces;
@@ -4724,18 +5008,11 @@ void draw_inputs(const Canvas &c, const std::vector<InputLine> &lines, bool righ
     }
 }
 
-std::string combo_text(const Combo &k) {
-    std::string s = std::to_string(k.hits) + (k.hits == 1 ? " hit" : " hits");
-    if (k.brave > 0) s += ", " + with_commas(k.brave) + " Bravery";
-    if (k.hp > 0) s += ", " + with_commas(k.hp) + " HP";
-    return s;
-}
-
 std::string percent(float gauge) { return std::to_string(static_cast<int>(std::lround(gauge / 100.0f))) + "%"; }
 
 // Damage info's lines, right-aligned under the level at the top right; where
 // they end.
-float draw_damage(const Canvas &c, const Shown &s) {
+float draw_damage(const Canvas &c, const Shown &s, float right_edge, float first_top, float left_edge) {
     struct Line {
         std::string text;
         std::string extra;  // in yellow after it
@@ -4753,19 +5030,32 @@ float draw_damage(const Canvas &c, const Shown &s) {
         }
     }
     if (s.has_best) lines.push_back({"Best combo: " + combo_text(s.best), ""});
-    const float size = kTextSize * c.sy;
-    float top = kDamageTop;
+    // Smaller where the longest line would pass the left edge given.
+    float size = kTextSize * c.sy, widest = 0.0f;
+    for (const Line &l : lines) widest = std::max(widest, text_width(c, size, l.text + l.extra));
+    if (const float room = c.x(right_edge) - c.x(left_edge); widest > room) size *= std::max(room / widest, 0.7f);
+    float top = first_top;
     for (const Line &l : lines) {
         const float w = text_width(c, size, l.text), we = l.extra.empty() ? 0.0f : text_width(c, size, l.extra);
-        const float x = c.x(kRightEdge) - w - we;
+        const float x = c.x(right_edge) - w - we;
         const float pad = 1.5f * c.sx;
-        c.draw->AddRectFilled(ImVec2(x - pad, c.y(top) - 0.5f * c.sy), ImVec2(c.x(kRightEdge) + pad, c.y(top) + size),
+        c.draw->AddRectFilled(ImVec2(x - pad, c.y(top) - 0.5f * c.sy), ImVec2(c.x(right_edge) + pad, c.y(top) + size),
                               kBand, size * 0.2f);
         edged_text(c, x, c.y(top), size, kWhite, l.text);
         if (!l.extra.empty()) edged_text(c, x + w, c.y(top), size, kYellow, l.extra);
         top += kLineStep;
     }
     return top;
+}
+
+// What was drawn since the vertex `from`, at `alpha`.
+void fade_from(ImDrawList *draw, int from, float alpha) {
+    for (int i = from; i < draw->VtxBuffer.Size; ++i) {
+        ImU32 &col = draw->VtxBuffer[i].col;
+        const std::uint32_t a = (col >> IM_COL32_A_SHIFT) & 0xFFu;
+        col = (col & ~IM_COL32_A_MASK) |
+              (static_cast<ImU32>(std::lround(static_cast<float>(a) * std::clamp(alpha, 0.0f, 1.0f))) << IM_COL32_A_SHIFT);
+    }
 }
 
 // A notice over the fight, at the top in the middle ("State saved"), fading
@@ -4779,12 +5069,7 @@ void draw_notice(const Canvas &c, const std::string &text, float alpha) {
     c.draw->AddRectFilled(ImVec2(x - pad, top - 1.5f * c.sy), ImVec2(x + w + pad, top + size + 1.5f * c.sy),
                           IM_COL32(10, 12, 24, 170), size * 0.25f);
     edged_text(c, x, top, size, kWhite, text);
-    for (int i = from; i < c.draw->VtxBuffer.Size; ++i) {
-        ImU32 &col = c.draw->VtxBuffer[i].col;
-        const std::uint32_t a = (col >> IM_COL32_A_SHIFT) & 0xFFu;
-        col = (col & ~IM_COL32_A_MASK) |
-              (static_cast<ImU32>(std::lround(static_cast<float>(a) * std::clamp(alpha, 0.0f, 1.0f))) << IM_COL32_A_SHIFT);
-    }
+    fade_from(c.draw, from, alpha);
 }
 
 // Left and right, as a prompt: two arrows in a button's box.
@@ -4811,6 +5096,14 @@ void button_text(const Canvas &c, float x, float middle, float size, ImU32 colou
     float left = x - w * 0.5f;
     if (button != 0u) draw_button(c, left, middle - h * 0.5f, h, f);
     edged_text(c, left + bw, middle - size * 0.5f, size, colour, text);
+}
+
+// How far the tabs reach either side of the middle, with L and R (draw_tabs).
+float tabs_half(const Canvas &c) {
+    const float size = kTabSize * c.sy, gap = 8.0f * c.sx;
+    float total = gap * static_cast<float>(kTabCount - 1);
+    for (int i = 0; i < kTabCount; ++i) total += text_width(c, size, kTabNames[i]);
+    return total * 0.5f + 2.0f * gap + std::max(button_width(c, size * 1.05f, face_of(kL)), button_width(c, size * 1.05f, face_of(kR)));
 }
 
 // The tabs, L and R either side; or the picker's heading in their place.
@@ -5170,13 +5463,45 @@ void draw_pause(const Canvas &whole, const PauseView &v) {
     if (v.info) draw_info(whole, v, l);
     draw_prompts(pause_canvas(whole, v.scale, kBandAnchorY, kBandAnchorY), v.prompts);
     // Faded as the pause opens and closes.
-    if (v.alpha < 0.999f)
-        for (int i = from; i < draw->VtxBuffer.Size; ++i) {
-            ImU32 &col = draw->VtxBuffer[i].col;
-            const std::uint32_t a = (col >> IM_COL32_A_SHIFT) & 0xFFu;
-            col = (col & ~IM_COL32_A_MASK) |
-                  (static_cast<ImU32>(std::lround(static_cast<float>(a) * std::max(0.0f, v.alpha))) << IM_COL32_A_SHIFT);
-        }
+    if (v.alpha < 0.999f) fade_from(draw, from, v.alpha);
+}
+
+// The damage info and the input lists.
+void draw_readouts(const Canvas &c, const Shown &s) {
+    float right_top = kInputsTop;
+    // In the split screen the damage info, yours, stays in your half, under
+    // the game's notices there, and the opponent's inputs have the right edge
+    // to themselves. The pause's rows are there, so not while it is open.
+    if (s.damage) {
+        const bool own_half = s.split && !s.pause.open;
+        const float bottom =
+            draw_damage(c, s, own_half ? kSplitRightEdge : kRightEdge, own_half ? kInputsTop : kDamageTop,
+                        own_half && s.inputs != Inputs::Off && s.inputs != Inputs::Opponent ? kInputsWide : 0.0f);
+        if (!own_half) right_top = std::max(right_top, bottom + 4.0f);
+    }
+    const float bottom = s.split ? kSplitInputsBottom : kInputsBottom;
+    if (s.inputs == Inputs::You || s.inputs == Inputs::Both) draw_inputs(c, s.lines[0], false, kInputsTop, bottom);
+    if (s.inputs == Inputs::Opponent || s.inputs == Inputs::Both) draw_inputs(c, s.lines[1], true, right_top, bottom);
+}
+
+// The same behind the open pause. Its rows are partly clear and have gaps, so
+// text left under them would show through: in the column the tabs and rows
+// take, the readouts go as the pause fades in.
+void draw_readouts_behind(const Canvas &c, const Shown &s) {
+    const PanelLayout l = panel_layout(s.pause.scale, false);
+    const float half = std::max(l.width * 0.5f * c.sx, tabs_half(pause_canvas(c, s.pause.scale, kTabsMiddle, l.tabs)));
+    const float left = c.x(240.0f) - half, right = c.x(240.0f) + half;
+    const ImVec2 least = c.draw->GetClipRectMin(), most = c.draw->GetClipRectMax();
+    const auto part = [&](float from_x, float to_x, float alpha) {
+        const int from = c.draw->VtxBuffer.Size;
+        c.draw->PushClipRect(ImVec2(from_x, least.y), ImVec2(to_x, most.y), true);
+        draw_readouts(c, s);
+        c.draw->PopClipRect();
+        fade_from(c.draw, from, alpha);
+    };
+    part(least.x, left, 1.0f);
+    part(right, most.x, 1.0f);
+    if (s.pause.alpha < 0.999f) part(left, right, 1.0f - s.pause.alpha);
 }
 
 bool display_visible() { return copy_shown().visible; }
@@ -5190,11 +5515,12 @@ void display_draw() {
     c.picture = portablekit::ui::game_picture();
     c.sx = c.picture.width / 480.0f;
     c.sy = c.picture.height / 272.0f;
-    if (s.pause.open) draw_pause(c, s.pause);
-    float right_top = kInputsTop;
-    if (s.damage) right_top = std::max(right_top, draw_damage(c, s) + 4.0f);
-    if (s.inputs == Inputs::You || s.inputs == Inputs::Both) draw_inputs(c, s.lines[0], false, kInputsTop);
-    if (s.inputs == Inputs::Opponent || s.inputs == Inputs::Both) draw_inputs(c, s.lines[1], true, right_top);
+    if (s.pause.open) {
+        draw_readouts_behind(c, s);
+        draw_pause(c, s.pause);
+    } else {
+        draw_readouts(c, s);
+    }
     if (!s.notice.empty()) draw_notice(c, s.notice, s.notice_alpha);
 }
 #endif
@@ -5223,13 +5549,18 @@ void pause_buttons(psprecomp::GuestMemory &m, State &t, std::uint32_t buffer, st
         if (ly < 0x40u) held |= kDpadUp;
         if (ly > 0xC0u) held |= kDpadDown;
         if (list_state != 0u) {
-            m.store32(at + 4u, b & ~kTaken);
+            m.store32(at + 4u, t.bind_clear < kBindClear ? 0u : b & ~kTaken);
             m.store8(at + 8u, 0x80u);
             m.store8(at + 9u, 0x80u);
         }
     }
     const std::uint32_t pressed = held & ~t.pad_held;
     t.pad_held = held;
+    if (t.bind_clear < kBindClear) {
+        t.bind_clear = held == 0u && buttons == 0u ? t.bind_clear + 1u : 0u;
+        t.hold_reads = 0u;
+        return;
+    }
     const std::uint32_t vertical = held & (kDpadUp | kDpadDown);
     t.hold_reads = vertical == kDpadUp || vertical == kDpadDown ? t.hold_reads + 1u : 0u;
     if (list_state != kListOpen || (buttons & (kCross | kCircle | combo_moves::kMenuBits)) != 0u) return;
@@ -5248,6 +5579,16 @@ void update(psprecomp::GuestMemory &m, std::uint32_t buffer, std::uint32_t count
     const int phase = ram(flow) ? static_cast<int>(m.load32(flow + 8u)) : -1;
     const bool fighting = ram(one) && ram(two) && phase == 0;
     t.fight_reads = fighting ? t.fight_reads + 1u : 0u;
+    // Reset best combo's button or key, either player's, never the game's.
+    bool reset_combo = (input::current().player2.buttons & combo_moves::kResetComboBit) != 0u;
+    for (std::uint32_t i = 0; ram(buffer) && i < count; ++i) {
+        const std::uint32_t at = buffer + i * kSample + 4u, held = m.load32(at);
+        if ((held & combo_moves::kResetComboBit) == 0u) continue;
+        reset_combo = true;
+        m.store32(at, held & ~combo_moves::kResetComboBit);
+    }
+    const bool reset_pressed = reset_combo && !t.reset_combo_held;
+    t.reset_combo_held = reset_combo;
     const std::uint32_t buttons = ram(buffer) ? m.load32(buffer + 4u) : 0u;
 
     if (const unsigned n = reset_test_reads(); n != 0u && ram(one) && ram(two)) {
@@ -5323,6 +5664,10 @@ void update(psprecomp::GuestMemory &m, std::uint32_t buffer, std::uint32_t count
             t.want_state_save = true;
         }
         if (shut && t.notice_reads != 0u) --t.notice_reads;
+        if (shut && reset_pressed) {
+            t.notice = reset_best_combo() ? "Best combo reset" : "No best combo yet";
+            t.notice_reads = kNoticeReads;
+        }
         if (live) read_hits(m, one, two);
         feed_opponent(m, t, one, two, live);
         if (live) apply_gauges(m, t, one, two);
@@ -5465,6 +5810,13 @@ bool active() { return enabled() && state().chosen; }
 
 bool wants_second_pad() { return active() && settings().control == Control::Controller2; }
 
+bool split_screen() { return wants_second_pad() && settings().split == Split::On && versus::enabled(); }
+
+bool fight_runs() {
+    const State &t = state();
+    return active() && t.start != nullptr && t.fight_reads != 0u && t.leave == Leave::None;
+}
+
 void set_chosen(bool chosen) {
     State &s = state();
     if (s.chosen != chosen) std::printf("[training] %s\n", chosen ? "Training chosen" : "Training off");
@@ -5473,8 +5825,6 @@ void set_chosen(bool chosen) {
 }
 
 namespace {
-
-constexpr unsigned kNoticeReads = 90u;  // 1.5 s
 
 // Save state: the fight as it is (once no read of the music is on, as for the
 // fight's start). Load state: Retry's load with the saved state, without what

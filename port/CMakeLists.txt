@@ -173,6 +173,8 @@ portablekit_add_game(D012Native ${d012_corpus}
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_skill_pages.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_jecht_timing.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_training.cpp"
+            "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_control_binding.cpp"
+            "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_control_binding_rules.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_title_quit.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_title_name.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_labyrinth.cpp"
@@ -582,7 +584,11 @@ target_sources(d012_tests PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_battle_
                                   # Reading a disc mod for the code it changes.
                                   "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_mod_scan.cpp"
                                   # The cheat engine, to run the battle cheats' codes.
-                                  "${D012_PORTABLEKIT_DIR}/host/cheats/cwcheat.cpp")
+                                  "${D012_PORTABLEKIT_DIR}/host/cheats/cwcheat.cpp"
+                                  # A control's button and key set from the game's screens.
+                                  "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_control_binding_rules.cpp"
+                                  "${D012_PORTABLEKIT_DIR}/host/input/bindings.cpp"
+                                  "${D012_PORTABLEKIT_DIR}/host/input/pad_bindings.cpp")
 # The builder of Bartz's original moves: its tests need no game files.
 set(d012_original_moves_sources "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_original_moves.cpp"
                                 "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_gmo_motion.cpp"

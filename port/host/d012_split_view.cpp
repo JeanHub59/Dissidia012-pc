@@ -131,10 +131,17 @@ constexpr std::uint32_t kGraphicsCamera = 0x720u;
 constexpr std::uint32_t kGraphicsCameraSize = 0x8B0u - 0x720u;
 
 // The overrides go in when the mode is built in; they act only while versus
-// is active.
+// is active, or while a Training battle against Controller 2 has its split
+// screen on (split_on).
 bool on() {
     return versus::enabled();
 }
+
+// Whether this battle is drawn split now. A versus battle is from its start to
+// its end; Training's split screen can be turned on and off in its pause, in
+// the middle of a fight (open_split, close_split). What only a versus battle
+// has, its ending when player 2 wins, asks versus::active() itself.
+bool split_on() { return versus::active() || training::split_screen(); }
 
 struct State {
     std::uint32_t owner = 0;  // the battle task owner the split task was added to
@@ -146,6 +153,8 @@ struct State {
     // places the HUD, until a frame that is not split.
     bool split_active = false;
     bool cursor2 = false;  // player 2's cursor part is set up, with a sprite
+    // The split screen as the split task last left it (open_split, close_split).
+    bool open = false;
     // Inside the camera update of a frame that will be split
     // (split_frame_expected): the cameras frame for a half.
     bool split_camera = false;
@@ -1147,7 +1156,7 @@ const char *arrows_stale(Guest *g, std::uint32_t slot, gaddr effect) {
 
 // Each fighter's arrows' effect dropped when it is no longer its own.
 void drop_stale_arrows(Guest *g) {
-    if (!versus::active() || arrows_unguarded()) return;
+    if (!split_on() || arrows_unguarded()) return;
     const gaddr field = g_ld32(g, kBattleManager);
     if (field == 0u) return;
     static const bool trace = [] {
@@ -1187,7 +1196,7 @@ void run_freerun_arrows(Guest *g, const decomp::CallState &in, GuestRegs &) {
     for (int i = 0; i < 8; ++i) regs.a[i] = in.gpr[4 + i];
     for (int i = 0; i < 4; ++i) regs.f[i] = in.fpr[12 + i];
     decomp::call_original(g, kFreerunArrows, regs);
-    if (!versus::active() || !guest_ram(fighter)) return;
+    if (!split_on() || !guest_ram(fighter)) return;
     const gaddr field = g_ld32(g, kBattleManager);
     for (std::uint32_t slot = 0; slot < 2u && field != 0u; ++slot) {
         if (g_ld32(g, field + 0x38u + 4u * slot) != fighter) continue;
@@ -1209,7 +1218,7 @@ void run_local_update(Guest *g, const decomp::CallState &in, GuestRegs &) {
     const gaddr field = g_ld32(g, kBattleManager);
     const gaddr p2 = field != 0u ? g_ld32(g, field + 0x3Cu) : 0u;
     const std::uint8_t local = guest_ram(fighter) ? g_ld8(g, fighter + 0x5B0u) : 0u;
-    const bool lend = versus::active() && !markers_off() && guest_ram(fighter) && fighter == p2 && (local & 4u) == 0u;
+    const bool lend = split_on() && !markers_off() && guest_ram(fighter) && fighter == p2 && (local & 4u) == 0u;
     if (lend) g_st8(g, fighter + 0x5B0u, static_cast<std::uint8_t>(local | 4u));
     GuestRegs regs{};
     for (int i = 0; i < 8; ++i) regs.a[i] = in.gpr[4 + i];
@@ -1222,7 +1231,7 @@ void run_local_update(Guest *g, const decomp::CallState &in, GuestRegs &) {
         return text != nullptr && *text != '\0' && std::strcmp(text, "0") != 0;
     }();
     static gaddr seen[4] = {};
-    if (trace && versus::active()) {
+    if (trace && split_on()) {
         bool known = false;
         for (gaddr s : seen) known = known || s == fighter;
         for (gaddr &s : seen)
@@ -1249,7 +1258,7 @@ void run_chase_local(Guest *g, const decomp::CallState &in, GuestRegs &out) {
     decomp::call_original(g, kLocalFighter, regs);
     out.v0 = regs.v0;
     const std::uint32_t caller = in.gpr[31];
-    if ((caller != kChaseCanStartAsks && caller != kChaseStartingAsks) || !versus::active()) return;
+    if ((caller != kChaseCanStartAsks && caller != kChaseStartingAsks) || !split_on()) return;
     static const bool off = [] {
         const char *text = std::getenv("D012_NO_CHASE_PLAYER2");
         return text != nullptr && *text != '\0' && std::strcmp(text, "0") != 0;
@@ -1326,7 +1335,7 @@ void run_guide_mode(Guest *g, const decomp::CallState &in, GuestRegs &out) {
     decomp::call_original(g, kGuideMode, regs);
     out.v0 = regs.v0;
     const std::uint32_t caller = in.gpr[31];
-    if (regs.v0 == 0u && caller >= kGuideKeepHalves && caller < kGuideKeepHalvesEnd && versus::active()) out.v0 = 1u;
+    if (regs.v0 == 0u && caller >= kGuideKeepHalves && caller < kGuideKeepHalvesEnd && split_on()) out.v0 = 1u;
 }
 
 // battle 0x08B158C8: the guide's driver, once a frame in the battle's update
@@ -1340,7 +1349,7 @@ void run_guide_driver(Guest *g, const decomp::CallState &in, GuestRegs &) {
     GuestRegs regs{};
     for (int i = 0; i < 8; ++i) regs.a[i] = in.gpr[4 + i];
     decomp::call_original(g, kGuideDriver, regs);
-    if (!versus::active()) return;
+    if (!split_on()) return;
     const std::uint32_t phase = battle_phase(g);
     if (phase <= 2u && !state().player2_won) guide_for_player2(g);
 }
@@ -1505,7 +1514,7 @@ void run_ex_burst_start(Guest *g, const decomp::CallState &in, GuestRegs &) {
     for (int i = 0; i < 8; ++i) regs.a[i] = in.gpr[4 + i];
     for (int i = 0; i < 4; ++i) regs.f[i] = in.fpr[12 + i];
     decomp::call_original(g, kExBurstStart, regs);
-    if (!versus::active()) return;
+    if (!split_on()) return;
     State &s = state();
     if (s.ex_burst == 0u) {
         static std::uint32_t told = 0;
@@ -1672,7 +1681,7 @@ void run_local_test(Guest *g, const decomp::CallState &in, GuestRegs &out) {
     const gaddr fighter = in.gpr[4];
     out.v0 = (g_ld8(g, fighter + 0x5B0u) & 4u) != 0u ? 1u : 0u;
     const std::uint32_t ra = in.gpr[31];
-    if (!versus::active() || !banner_gate(ra)) return;
+    if (!split_on() || !banner_gate(ra)) return;
     const gaddr field = g_ld32(g, kBattleManager);
     const std::uint32_t player = field == 0u                               ? 0u
                                  : fighter == g_ld32(g, field + 0x38u) ? 1u
@@ -1698,7 +1707,7 @@ void run_local_test(Guest *g, const decomp::CallState &in, GuestRegs &out) {
 // player whose gate passed.
 void run_banner_show(Guest *g, const decomp::CallState &in, GuestRegs &) {
     State &s = state();
-    const bool player2 = versus::active() && s.banner_asker == 2u;
+    const bool player2 = split_on() && s.banner_asker == 2u;
     s.banner_asker = 0u;
     banner_show(g, in.gpr[4], in.gpr[5], player2);
 }
@@ -1706,7 +1715,7 @@ void run_banner_show(Guest *g, const decomp::CallState &in, GuestRegs &) {
 // battle 0x08A3DCA8 (object), from the stages: the same.
 void run_banner_close(Guest *g, const decomp::CallState &in, GuestRegs &) {
     State &s = state();
-    const bool player2 = versus::active() && s.banner_asker == 2u;
+    const bool player2 = split_on() && s.banner_asker == 2u;
     s.banner_asker = 0u;
     banner_close(g, in.gpr[4], player2);
 }
@@ -1847,7 +1856,7 @@ std::uint32_t hue_turned(std::uint32_t abgr, float degrees) {
 
 bool banner2_red_now(Guest *g) {
     const State &s = state();
-    return banner_red_on() && versus::active() && s.banner2_bar != 0u && s.banner2_burst == g_ld32(g, kBurstObject);
+    return banner_red_on() && split_on() && s.banner2_bar != 0u && s.banner2_burst == g_ld32(g, kBurstObject);
 }
 
 void run_layout_walk(Guest *g, const decomp::CallState &in, GuestRegs &out) {
@@ -1906,7 +1915,7 @@ void run_burst_update(Guest *g, const decomp::CallState &in, GuestRegs &) {
     const gaddr burst = in.gpr[4];
     State &s = state();
     bool place = false;
-    if (versus::active() && s.banner2_bar != 0u && s.banner2_burst == burst &&
+    if (split_on() && s.banner2_bar != 0u && s.banner2_burst == burst &&
         g_ld32(g, burst + kBurstRunning) != 0u) {
         const gaddr attacker = g_ld32(g, burst + kBurstAttacker);
         place = attacker != 0u && ((g_ld32(g, attacker + 0x388u) & g_ld32(g, kBannerUpdateMask)) |
@@ -1934,7 +1943,7 @@ constexpr std::uint32_t kExBurstPromptsEnd = 0x08A46000u;
 void run_sprite_colour(Guest *g, const decomp::CallState &in, GuestRegs &) {
     const gaddr sprite = in.gpr[4];
     const std::uint32_t caller = in.gpr[31];
-    if (versus::active() && caller >= kExBurstPromptsFirst && caller < kExBurstPromptsEnd && sprite != 0u &&
+    if (split_on() && caller >= kExBurstPromptsFirst && caller < kExBurstPromptsEnd && sprite != 0u &&
         in.gpr[5] != 0u) {
         const std::uint32_t wanted = g_ld32(g, in.gpr[5]);
         const std::uint32_t now = g_ld32(g, sprite + 0x28u);
@@ -1957,13 +1966,15 @@ void run_sprite_colour(Guest *g, const decomp::CallState &in, GuestRegs &) {
 
 void run_camera_draw_thunk(Guest *g, const decomp::CallState &, GuestRegs &) {
     g_call1(g, kCameraDraw, g_ld32(g, kCameraManager));
-    if (!state().running && versus::active()) {
+    if (state().running) return;
+    if (split_on()) {
         chase_lines_view1(g);
         // Player 2's freerun markers left out of player 1's half, when the
         // last frame was split.
         if (state().split_active) markers_view1(g);
-        add_task(g);
     }
+    // Also while the split screen has yet to close: the task closes it.
+    if (split_on() || state().open) add_task(g);
 }
 
 // The opponent's camera slot in the manager, or -1.
@@ -2448,7 +2459,7 @@ float fov_scale() { return static_cast<float>(versus::split_fov_percent()) / 100
 // was split, and no EX Burst or ending has made the next one full screen.
 bool split_frame_expected(Guest *g) {
     const State &s = state();
-    if (!versus::active() || !s.split_active || s.ex_burst != 0u) return false;
+    if (!split_on() || !s.split_active || s.ex_burst != 0u) return false;
     const std::uint32_t phase = battle_phase(g);
     return phase == 0xFFFFFFFFu || phase < 8u;
 }
@@ -2496,16 +2507,20 @@ struct SplitSaved {
     State state;
     MapFade map;
     FighterFade fighters;
+    std::array<ArrowsHeld, 2> arrows;
+    std::uint64_t arrows_made;
 };
 
 void add_state_to_snapshots() {
     portablekit::snapshot::add(
-        "split view", [] { return std::any(SplitSaved{state(), map_fade(), fighter_fade()}); },
+        "split view", [] { return std::any(SplitSaved{state(), map_fade(), fighter_fade(), arrows_held, arrows_made}); },
         [](const std::any &any) {
             const SplitSaved &saved = std::any_cast<const SplitSaved &>(any);
             state() = saved.state;
             map_fade() = saved.map;
             fighter_fade() = saved.fighters;
+            arrows_held = saved.arrows;
+            arrows_made = saved.arrows_made;
         });
 }
 const bool added_to_snapshots = (add_state_to_snapshots(), true);
@@ -2562,7 +2577,7 @@ void run_camera_update_thunk(Guest *g, const decomp::CallState &, GuestRegs &) {
     state().split_camera = split_frame_expected(g);
     g_call1(g, kCameraUpdate, manager);
     state().split_camera = false;
-    if (manager != 0u && versus::active()) step_fighter_fade_view2(g, manager);
+    if (manager != 0u && split_on()) step_fighter_fade_view2(g, manager);
 }
 
 // Player 2's values on the fighters, as the update sets player 1's.
@@ -2782,6 +2797,8 @@ void run_cursor_release(Guest *g, const decomp::CallState &in, GuestRegs &) {
         g_st32(g, part + 8u, 0u);
     }
     s.cursor2 = false;
+    // The battle is over, and its split screen with it: nothing to close.
+    s.open = false;
 }
 
 // battle 0x08B41B40, the cursor shown or hidden (battle intros, EX Bursts):
@@ -2790,14 +2807,84 @@ void run_cursor_release(Guest *g, const decomp::CallState &in, GuestRegs &) {
 void run_cursor_enable(Guest *g, const decomp::CallState &in, GuestRegs &) {
     const gaddr part = in.gpr[4];
     const std::uint32_t shown = in.gpr[5] & 0xFFu;
-    if (in.gpr[31] == kBurstFinishCursor && versus::active() && state().banner2_bar != 0u)
+    if (in.gpr[31] == kBurstFinishCursor && split_on() && state().banner2_bar != 0u)
         banner_close(g, g_ld32(g, kBurstObject), true);
     const gaddr parts[2] = {part, state().cursor2 ? kPlayer2Cursor : 0u};
     for (gaddr p : parts) {
         if (p == 0u || g_ld8(g, p) != 1u) continue;
         g_st8(g, p + 1u, static_cast<std::uint8_t>(shown));
-        g_call2(g, kCursorShow, p + 8u, shown);
+        // Player 2's stays hidden while the split screen is off (open_split).
+        g_call2(g, kCursorShow, p + 8u, p == kPlayer2Cursor && !split_on() ? 0u : shown);
     }
+}
+
+// Training's split screen (d012_training.cpp) turned on or off in the middle
+// of a battle, from the split task's next run. What the split view keeps from
+// frame to frame in the game is only this; the rest is set up and put back
+// within each frame:
+// - player 2's lock-on cursor, a sprite kept until the battle's end: hidden,
+//   and shown again as player 1's is;
+// - player 2's arrows and pointer at a rail or a wall (fighter +0x6E0 and
+//   +0x760), which only the local fighter's update steps (run_local_update):
+//   stopped the way the game stops them (battle 0x08ACBEC4 and 0x08ACF964,
+//   which also clear the channel's enable byte, put back here), and the
+//   arrows' last state cleared so that they are made again;
+// - player 2's EX Burst banner: freed;
+// - the chase prompt, moved to a half (place_chase_prompt): back at the middle.
+// Player 2's half of the command guide goes and comes with the game's own rule
+// (run_guide_mode).
+// An EX Burst that runs as the split screen opens keeps its one full view.
+constexpr std::uint32_t kArrowsSwitch = 0x08ACBEC4u;   // (fighter + 0x6E0, on, channel)
+constexpr std::uint32_t kPointerSwitch = 0x08ACF964u;  // (fighter + 0x760, on, channel)
+constexpr std::uint32_t kArrowsCue = 0x6E0u, kArrowsEnabled = 0x6E0u + 0x5Cu, kArrowsLastState = 0x740u;
+constexpr std::uint32_t kPointerCue = 0x760u, kPointerEnabled = 0x760u + 0x8u;
+
+void open_split(Guest *g) {
+    State &s = state();
+    s.open = true;
+    s.split_active = false;
+    s.chase_slot = 1u;
+    if (s.cursor2) {
+        const gaddr manager = g_ld32(g, kCameraManager);
+        const std::uint8_t shown = manager != 0u ? g_ld8(g, manager + kCursorPart + 1u) : 0u;
+        g_st8(g, kPlayer2Cursor + 1u, shown);
+        g_call2(g, kCursorShow, kPlayer2Cursor + 8u, shown);
+    }
+    const gaddr burst = g_ld32(g, kBurstObject);
+    s.ex_burst = guest_ram64(burst) && g_ld32(g, burst + kBurstRunning) != 0u ? 1u : 0u;
+    s.ex_burst_since = 0u;
+    std::cout << "[versus] the split screen opens" << (s.ex_burst != 0u ? " once the EX Burst ends" : "") << std::endl;
+}
+
+void close_split(Guest *g) {
+    State &s = state();
+    s.open = false;
+    s.ex_burst = 0u;
+    if (s.cursor2) g_call2(g, kCursorShow, kPlayer2Cursor + 8u, 0u);
+    const gaddr burst = g_ld32(g, kBurstObject);
+    if (s.banner2_burst != 0u && burst == s.banner2_burst && (s.banner2_bar != 0u || s.banner2_text != 0u))
+        free_banner2(g);
+    s.banner2_bar = s.banner2_text = s.banner2_burst = 0u;
+    s.banner_asker = 0u;
+    if (const gaddr chase = g_ld32(g, kChaseManager); chase != 0u)
+        if (const gaddr sprite = g_ld32(g, chase + 0x10u); sprite != 0u) g_stf(g, sprite + 0x10u, 0.0f);
+    s.chase_slot = 1u;
+    const gaddr field = g_ld32(g, kBattleManager);
+    const gaddr p2 = field != 0u ? g_ld32(g, field + 0x3Cu) : 0u;
+    if (guest_ram(p2) && !markers_off()) {
+        // An effect that is no longer the arrows' own is not theirs to stop.
+        if (const gaddr effect = g_ld32(g, p2 + 0x738u);
+            effect != 0u && (arrows_held[1].fighter != p2 || arrows_stale(g, 1u, effect) != nullptr))
+            g_st32(g, p2 + 0x738u, 0u);
+        const std::uint8_t arrows = g_ld8(g, p2 + kArrowsEnabled), pointer = g_ld8(g, p2 + kPointerEnabled);
+        g_call3(g, kArrowsSwitch, p2 + kArrowsCue, 0u, 0u);
+        g_call3(g, kPointerSwitch, p2 + kPointerCue, 0u, 0u);
+        g_st8(g, p2 + kArrowsEnabled, arrows);
+        g_st8(g, p2 + kPointerEnabled, pointer);
+        g_st32(g, p2 + kArrowsLastState, 0xFFFFFFFFu);
+        arrows_held[1] = ArrowsHeld{};
+    }
+    std::cout << "[versus] the split screen closes" << std::endl;
 }
 
 // D012_TRACE_WATCH=1, a tripwire for a crash in a versus battle: the music's
@@ -2907,18 +2994,22 @@ void run_split_task(Guest *g, const decomp::CallState &in, GuestRegs &) {
     s.split_active = false;
     versus::note_split_frame(false);
     if (manager != 0u) watch(g, manager, "the frame's start (since the last split task)");
-    if (versus::active()) trace_hud_layouts(g);
-    if (versus::active()) trace_guide(g);
-    if (versus::active()) place_chase_prompt(g);
+    if (split_on()) trace_hud_layouts(g);
+    if (split_on()) trace_guide(g);
+    if (split_on()) place_chase_prompt(g);
     chase_lines_back(g);
     camera_effects_back(g);
     markers_back(g);
-    if (versus::active()) trace_freerun_markers(g);
+    if (split_on()) trace_freerun_markers(g);
     trace_effect_pools(g);
+    if (split_on() != s.open && manager != 0u) {
+        if (split_on()) open_split(g);
+        else close_split(g);
+    }
     if (versus::active()) ending_local(g);
-    if (versus::active()) banner2_check_end(g);
-    if (versus::active()) note_banner_places(g);
-    if (!versus::active() || manager == 0u || graphics == 0u) return;
+    if (split_on()) banner2_check_end(g);
+    if (split_on()) note_banner_places(g);
+    if (!split_on() || manager == 0u || graphics == 0u) return;
     // When the frame stays one full view, with player 2's cursor hidden:
     // - an EX Burst, from its start (run_ex_burst_start) until the
     //   battle-event bit it brings (either fighter's +0x5B1 bit 0x80, set at

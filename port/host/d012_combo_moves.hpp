@@ -143,6 +143,14 @@ inline constexpr std::array<MenuKey, 2> kMenuKeys{{
 inline constexpr std::uint32_t kMenuBits = 0x00C00000u;
 inline constexpr std::uint32_t kMenuConfirm = kMenuKeys[0].own_bit, kMenuBack = kMenuKeys[1].own_bit;
 
+// Training's Reset best combo (docs/port/training.md), one more row of the
+// kind: its button or key presses this bit (the volume button's, which a game
+// is never given), for Training alone. Outside Training it is taken out as the
+// pad is read (d012_input.cpp, d012_comm_battle.cpp), and in Training
+// d012_training.cpp takes it before the game sees the pad.
+inline constexpr const char *kResetComboKey = "training_reset_combo";
+inline constexpr std::uint32_t kResetComboBit = 1u << 20;
+
 // A button word with the menu keys' bits replaced by cross and circle: for
 // what reads the buttons itself to confirm or back out of a menu (the
 // title's Close the game?, the Options row the port opens, the game's own

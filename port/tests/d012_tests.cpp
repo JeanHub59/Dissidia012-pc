@@ -17,6 +17,7 @@
 #include "d012_battle_relay.hpp"
 #include "d012_battle_report.hpp"
 #include "d012_combo_moves.hpp"
+#include "d012_control_binding.hpp"
 #include "d012_data_install_rules.hpp"
 #include "d012_discord_rules.hpp"
 #include "d012_dlc_packs_plan.hpp"
@@ -4757,6 +4758,71 @@ void test_mod_scan() {
            "mod scan: only a word no code reaches is the mod's data");
 }
 
+// Training's Reset best combo (d012_combo_moves.hpp, d012_control_binding.hpp):
+// its bit is no other key's, and the rules by which the Training pause gives it
+// a pad button or a key.
+void test_control_binding() {
+    namespace input = portablekit::input;
+    using d012::control_binding::Change;
+    using d012::control_binding::Outcome;
+    using input::Action;
+    using input::PadButton;
+    using namespace d012::combo_moves;
+    static_assert((kResetComboBit & (kOwnBits | kMenuBits | kDevkitR2 | 0xFFFFu)) == 0u);
+    expect(as_buttons(kResetComboBit | kCross) == (kResetComboBit | kCross) &&
+               menu_as_buttons(kResetComboBit) == kResetComboBit,
+           "reset best combo: its bit becomes no button");
+
+    const auto at = [](Action a) { return static_cast<std::size_t>(a); };
+    const Action reset = input::combo_action(9u);
+    const std::uint32_t extras = input::kExtraL2 | input::kExtraR2 | input::kExtraR3;
+    const std::uint32_t sharing = input::sharing_extras(input::kExtraL2 | input::kExtraR2);
+
+    input::PadBindings pad = input::default_pad_bindings(extras);
+    Change c = d012::control_binding::press_pad(pad, reset, PadButton::LeftStick, extras, sharing);
+    expect(c.outcome == Outcome::Set && c.other == Action::Count && pad[at(reset)][0] == PadButton::LeftStick,
+           "control binding: a free pad button is the control's");
+    const input::PadBindings before = pad;
+    c = d012::control_binding::press_pad(pad, reset, PadButton::North, extras, sharing);
+    expect(c.outcome == Outcome::Refused && c.other == Action::Triangle && pad == before,
+           "control binding: the only button of the game's stays, not traded for the control's own");
+    pad = input::default_pad_bindings(extras);
+    c = d012::control_binding::press_pad(pad, reset, PadButton::North, extras, sharing);
+    expect(c.outcome == Outcome::Refused && c.other == Action::Triangle && pad == input::default_pad_bindings(extras),
+           "control binding: the only button of the game's stays, with nothing to trade");
+    c = d012::control_binding::press_pad(pad, reset, PadButton::RightStick, extras, sharing);
+    expect(c.outcome == Outcome::Set && c.other == Action::R3 && pad[at(Action::R3)] == input::PadSlots{},
+           "control binding: an extra button gives its pad button up");
+    pad = input::default_pad_bindings(extras);
+    c = d012::control_binding::press_pad(pad, reset, PadButton::LeftTrigger, extras, sharing);
+    expect(c.outcome == Outcome::Set && c.other == Action::Count && pad[at(Action::L2)][0] == PadButton::LeftTrigger,
+           "control binding: L2's button is shared, as a move's");
+
+    constexpr input::Binding kF7 = input::key(64), kW = input::key(26), kC = input::key(6);
+    input::Bindings keys = input::default_bindings();
+    keys[at(Action::StickUp)] = {kW, input::kNone};
+    keys[at(Action::Circle)] = {input::key(9), kF7};
+    const Action dodge = input::combo_action(0u);
+    keys[at(dodge)] = {kC, input::kNone};
+    keys[at(reset)] = {};
+    const input::Bindings start = keys;
+    c = d012::control_binding::press_key(keys, reset, kW, sharing);
+    expect(c.outcome == Outcome::Refused && c.other == Action::StickUp && keys == start,
+           "control binding: the only key that moves forward stays");
+    c = d012::control_binding::press_key(keys, reset, input::kNone, sharing);
+    expect(c.outcome == Outcome::None && keys == start, "control binding: no key, no change");
+    c = d012::control_binding::press_key(keys, reset, kF7, sharing);
+    expect(c.outcome == Outcome::Set && c.other == Action::Circle && keys[at(reset)][0] == kF7 &&
+               keys[at(Action::Circle)][0] == input::key(9) && keys[at(Action::Circle)][1] == input::kNone,
+           "control binding: a second key of the game's is given up");
+    c = d012::control_binding::press_key(keys, reset, kC, sharing);
+    expect(c.outcome == Outcome::Set && c.other == dodge && keys[at(dodge)] == input::Slots{},
+           "control binding: a move may lose its only key");
+    c = d012::control_binding::press_key(keys, reset, kC, sharing);
+    expect(c.outcome == Outcome::Removed && std::find(keys[at(reset)].begin(), keys[at(reset)].end(), kC) == keys[at(reset)].end(),
+           "control binding: its own key again comes off");
+}
+
 int main(int argc, char **argv) {
     if (argc == 2 && std::string(argv[1]) == "--print-cases") {
         test_shared_cases(true);
@@ -4809,6 +4875,7 @@ int main(int argc, char **argv) {
     test_original_moves_looks();
     test_manikin_look();
     test_combo_moves();
+    test_control_binding();
     test_replay_track();
     test_labyrinth_rules();
     test_labyrinth_view_rules();
