@@ -105,8 +105,10 @@ each step of the portable version on Windows, with pictures.
   The pause has tabs: change either fighter's attacks in the middle of the fight; save the fight as it is and go
   back to it; change the fighters, their assists, the stage and the rules; and set whether the opponent recovers in
   the air or dodges in a chase ([guide](docs/port/training.md)).
-- **Random (No Ω)** on the battle set-up's Stage row: a random stage, but never an Ω one
+- **Random (No Ω)** on the battle set-up's Stage row: a random stage, but never an Ω one, offline and online
   ([notes](docs/port/random-stage.md)).
+- **Banned items marked**: with rules chosen on the battle set-up, open Customize from there and the Equipment,
+  Accessories and Summons lists mark what the rules ban, before you equip it ([notes](docs/port/ruleset-marks.md)).
 - **Cheats** on the menu's Cheats page: gil, KP, PP, AP, items, 10 Skills, battle cheats, the opponent's level,
   Jecht timing, and PPSSPP cheat files ([below](#cheats)).
 - **Save a Labyrinth run**: when you leave the Labyrinth, choose **Save run and exit**. The next time you choose

@@ -71,6 +71,11 @@ The rows are the profile's (`GameProfile::combos`): PortableKit reads the key an
 (its buttons, for a row with no own bit or with the switch set). The touch controls' move buttons on Android do the
 same.
 
+### Reset best combo (Training)
+
+The last row, on no key until one is picked (`input.bind.training_reset_combo`): it clears Training's best combo in
+the fight and does nothing anywhere else. Training's pause can set it too ([training.md](training.md)).
+
 ### Paradigm Shift (L and R)
 
 > 22 December 2026, PortableKit patch 0164.

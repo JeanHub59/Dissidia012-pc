@@ -445,8 +445,7 @@ constexpr std::uint32_t kSavedataBufferSize = 0x78u;
 
 void feed_raw_pad1(psprecomp::GuestMemory &memory, State &s) {
     std::uint32_t buttons = s.pad.connected ? s.pad.buttons : 0u;
-    if (s.pad.connected && (s.pad.extra & ext::kExtraR3) != 0u && s.reads - s.camera_live_read <= kLiveReads)
-        buttons |= kSelect;
+    if (player2_recentres()) buttons |= kSelect;
     if (s.pause_reads != 0u) {
         --s.pause_reads;
         buttons |= kStart;
@@ -1367,9 +1366,12 @@ void notice_draw() {
 // paradigm). Once a fighter has fallen, the winner instead. In an EX Burst
 // (one view), a 1P or 2P tag at the left end of each player's banner, as
 // both players can have one up at once (issue 37).
+//
+// Training's split screen has the tags and the banners' too, while the fight
+// runs (read_pads); it has no winner.
 bool hud_visible() {
     const State &s = state();
-    return active() &&
+    return (active() || training::split_screen()) &&
            ((s.fighting && split_now(s)) || s.fallen != 0u || s.party_winner != 0u || banners_now(s));
 }
 
@@ -1640,7 +1642,18 @@ void note_split_frame(bool split) {
 
 bool split_recently() {
     const State &s = state();
-    return active() && split_now(s);
+    return (active() || training::split_screen()) && split_now(s);
+}
+
+void draw_tags() {
+#if defined(PORTABLEKIT_HAS_RENDERER)
+    if (hud_visible()) hud_draw();
+#endif
+}
+
+bool player2_recentres() {
+    const State &s = state();
+    return s.pad.connected && (s.pad.extra & ext::kExtraR3) != 0u && s.reads - s.camera_live_read <= kLiveReads;
 }
 
 void note_burst_banners(const BurstBanner &player1, const BurstBanner &player2) {
@@ -1716,8 +1729,9 @@ void read_pads(const portablekit::HleFunction &previous, psprecomp::Runtime &rt,
             save_before().clear();
         s.connected = s.pad.connected;
         s.picking = false;
-        s.fighting = false;
-        s.split = false;
+        // Training's split screen: its tags while the fight runs.
+        s.fighting = training::split_screen() && training::fight_runs();
+        if (!training::split_screen()) s.split = false;
         s.fallen = 0u;
         s.trip = {};
         s.player2_menu = false;

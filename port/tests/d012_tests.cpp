@@ -17,6 +17,7 @@
 #include "d012_battle_relay.hpp"
 #include "d012_battle_report.hpp"
 #include "d012_combo_moves.hpp"
+#include "d012_control_binding.hpp"
 #include "d012_data_install_rules.hpp"
 #include "d012_discord_rules.hpp"
 #include "d012_dlc_packs_plan.hpp"
@@ -40,6 +41,7 @@
 #include "d012_stick_round.hpp"
 #include "d012_survey_rules.hpp"
 #include "d012_opponent_level_rules.hpp"
+#include "d012_ruleset_marks_rules.hpp"
 #include "d012_skill_pages_rules.hpp"
 #include "d012_stick_rest.hpp"
 #include "d012_summon_slot_rules.hpp"
@@ -3872,6 +3874,12 @@ void test_combo_moves() {
     expect(without_moves_dpad(right | kCross, right | kCross, true, taken) == kCross,
            "D-pad beside a move: only the D-pad is ever taken out");
 
+    bool every_move = true;
+    for (const Move &m : kMoves) every_move = every_move && gives_way(right | m.own_bit);
+    expect(every_move && gives_way(right | kResetComboBit) && !gives_way(right | kR | kCircle) &&
+               !gives_way(right | kMenuConfirm),
+           "D-pad beside a move: gives way to every move and to Training's reset, and to nothing else");
+
     // The same from the game's memory: a fight, and every step of its pause.
     using psprecomp::GuestMemory;
     GuestMemory memory(32u * 1024u * 1024u);
@@ -4434,7 +4442,18 @@ void test_random_stage() {
     expect(rs::with_no_omega(full) == full, "a full list has no room");
     // What each chooses from; neither chooses a Random.
     expect(rs::pool(with, rs::kNoOmega) == List({1, 2, 19}), "it leaves the Ω stages out");
+    expect(rs::random_at(with, 1) == rs::kNoOmega && rs::random_at(with, 0) == rs::kRandom, "a roll follows the Random chosen");
+    expect(rs::random_at(with, 2) == rs::kRandom && rs::random_at(with, with.size()) == rs::kRandom && rs::random_at(some, 1) == rs::kRandom,
+           "any other entry rolls as the game does");
     expect(rs::pool(with, rs::kRandom) == List({1, 2, 19, 20, 34}), "Random has them all, as before");
+    // Back in a room: every place comes back as itself, and is remembered as its entry.
+    for (std::uint8_t place = 0; place < with.size(); ++place) {
+        const std::uint8_t kept = rs::mark_place(place);
+        expect(rs::marked(kept) && rs::mark_place(kept) == kept && rs::marked_place(with, kept) == place, "a place comes back as itself");
+    }
+    expect(rs::to_remember(with, 0) == 0xFF && rs::to_remember(with, 1) == 64 && rs::to_remember(with, 2) == 1, "and is remembered as its entry");
+    expect(rs::marked_place(with, rs::mark_place(40)) == 0, "a place the list does not have is Random");
+    expect(!rs::marked(0xFF) && rs::mark_place(0xFF) == 0xFF && !rs::marked(rs::kNoOmega) && !rs::marked(34), "an entry is not a place");
     expect(!rs::omega(19) && rs::omega(20) && rs::omega(34) && !rs::omega(35), "the Ω entries");
 }
 
@@ -4624,6 +4643,75 @@ void test_labyrinth_rules() {
            "labyrinth: no assists reads None");
 }
 
+// The ruleset's banned marks on Customize's lists (d012_ruleset_marks_rules.hpp).
+void test_ruleset_marks() {
+    namespace rm = d012::ruleset_marks;
+    const rm::List &equipment = rm::kLists[0], &accessories = rm::kLists[1], &summons = rm::kLists[2];
+    // The rows' icons, by part; the parts between them are other things.
+    expect(rm::row_of(equipment, 0x4D) == 0 && rm::row_of(equipment, 0x50) == 1 && rm::row_of(equipment, 0x65) == 8,
+           "ruleset marks: the equipment rows' icons");
+    expect(rm::row_of(equipment, 0x4C) == -1 && rm::row_of(equipment, 0x4E) == -1 && rm::row_of(equipment, 0x68) == -1,
+           "ruleset marks: other parts are no row's icon");
+    expect(rm::row_of(accessories, 0x61) == 0 && rm::row_of(accessories, 0x81) == 8 && rm::row_of(accessories, 0x82) == -1,
+           "ruleset marks: the accessory rows' icons");
+    expect(rm::row_of(summons, 0x47) == 0 && rm::row_of(summons, 0x6F) == 8 && rm::row_of(summons, 0x74) == -1,
+           "ruleset marks: the summon rows' gauges");
+
+    std::vector<std::uint8_t> work(0xA000, std::uint8_t{0});
+    const auto put16 = [&](std::size_t at, std::uint16_t v) { std::memcpy(work.data() + at, &v, 2u); };
+    const auto put32 = [&](std::size_t at, std::uint32_t v) { std::memcpy(work.data() + at, &v, 4u); };
+    const auto get16 = [&](std::uint32_t at) {
+        std::uint16_t v = 0;
+        std::memcpy(&v, &work.at(at), 2u);
+        return static_cast<std::uint32_t>(v);
+    };
+    const auto get32 = [&](std::uint32_t at) {
+        std::uint32_t v = 0;
+        std::memcpy(&v, &work.at(at), 4u);
+        return v;
+    };
+    const auto item = [&](rm::Kind kind, int row) {
+        return rm::row_at(kind, row, [&](std::uint32_t at) { return static_cast<std::uint32_t>(work.at(at)); }, get16, get32).item;
+    };
+    // Equipment: the second slot's tab, scrolled one down, three things in it.
+    put32(0x2698, 1u);
+    put32(0x25CC, 1u);
+    put32(0x26A4, 3u);
+    put16(0x7EC0 + 0x57E + 2, 5u);
+    put16(0x7EC0 + 0x57E + 4, 9u);
+    put16(0x26B8 + 0x15F8 + 8 * 5, 0x123u);
+    put16(0x26B8 + 0x15F8 + 8 * 9, 0x456u);
+    expect(item(rm::Kind::Equipment, 0) == 0x123 && item(rm::Kind::Equipment, 1) == 0x456,
+           "ruleset marks: equipment by tab, scroll and order");
+    put16(0x26B8 + 0x15F8 + 8 * 9 + 2, 0x2002u);
+    const auto artifact = [&](int row) {
+        return rm::row_at(rm::Kind::Equipment, row, [&](std::uint32_t at) { return static_cast<std::uint32_t>(work.at(at)); },
+                          get16, get32).artifact;
+    };
+    expect(!artifact(0) && artifact(1), "ruleset marks: an artifact, by its status");
+    expect(item(rm::Kind::Equipment, 2) == rm::kNoItem, "ruleset marks: no item past the end of the list");
+    put32(0x2698, 4u);
+    expect(item(rm::Kind::Equipment, 0) == rm::kNoItem, "ruleset marks: no fifth tab");
+
+    std::fill(work.begin(), work.end(), std::uint8_t{0});
+    put32(0x1BFC, 2u);
+    put32(0x1CB0, 3u);
+    put16(0x30C8 + 4, 7u);
+    put16(0x1CB4 + 8 * 7, 0x2ABu);
+    expect(item(rm::Kind::Accessories, 0) == 0x2AB, "ruleset marks: accessories by scroll and order");
+    expect(item(rm::Kind::Accessories, 1) == rm::kNoItem, "ruleset marks: an empty accessory row");
+
+    std::fill(work.begin(), work.end(), std::uint8_t{0});
+    work[0x1D12] = 3u;
+    work[0x1D13] = 4u;
+    put16(0x19E0 + 0xC * 3, 0x21u);
+    put16(0x19E0 + 0xC * 4, 0x7FFFu);
+    expect(item(rm::Kind::Summons, 0) == 0x21, "ruleset marks: Summonstones by order");
+    expect(item(rm::Kind::Summons, 1) == rm::kNoItem, "ruleset marks: an empty summon row");
+    expect(item(rm::Kind::Summons, 9) == rm::kNoItem && item(rm::Kind::Summons, -1) == rm::kNoItem,
+           "ruleset marks: nine rows");
+}
+
 // The Labyrinth's map cursor and held Job Cards (d012_labyrinth_view_rules.hpp).
 void test_labyrinth_view_rules() {
     namespace vr = d012::labyrinth_view_rules;
@@ -4742,6 +4830,71 @@ void test_mod_scan() {
            "mod scan: only a word no code reaches is the mod's data");
 }
 
+// Training's Reset best combo (d012_combo_moves.hpp, d012_control_binding.hpp):
+// its bit is no other key's, and the rules by which the Training pause gives it
+// a pad button or a key.
+void test_control_binding() {
+    namespace input = portablekit::input;
+    using d012::control_binding::Change;
+    using d012::control_binding::Outcome;
+    using input::Action;
+    using input::PadButton;
+    using namespace d012::combo_moves;
+    static_assert((kResetComboBit & (kOwnBits | kMenuBits | kDevkitR2 | 0xFFFFu)) == 0u);
+    expect(as_buttons(kResetComboBit | kCross) == (kResetComboBit | kCross) &&
+               menu_as_buttons(kResetComboBit) == kResetComboBit,
+           "reset best combo: its bit becomes no button");
+
+    const auto at = [](Action a) { return static_cast<std::size_t>(a); };
+    const Action reset = input::combo_action(9u);
+    const std::uint32_t extras = input::kExtraL2 | input::kExtraR2 | input::kExtraR3;
+    const std::uint32_t sharing = input::sharing_extras(input::kExtraL2 | input::kExtraR2);
+
+    input::PadBindings pad = input::default_pad_bindings(extras);
+    Change c = d012::control_binding::press_pad(pad, reset, PadButton::LeftStick, extras, sharing);
+    expect(c.outcome == Outcome::Set && c.other == Action::Count && pad[at(reset)][0] == PadButton::LeftStick,
+           "control binding: a free pad button is the control's");
+    const input::PadBindings before = pad;
+    c = d012::control_binding::press_pad(pad, reset, PadButton::North, extras, sharing);
+    expect(c.outcome == Outcome::Refused && c.other == Action::Triangle && pad == before,
+           "control binding: the only button of the game's stays, not traded for the control's own");
+    pad = input::default_pad_bindings(extras);
+    c = d012::control_binding::press_pad(pad, reset, PadButton::North, extras, sharing);
+    expect(c.outcome == Outcome::Refused && c.other == Action::Triangle && pad == input::default_pad_bindings(extras),
+           "control binding: the only button of the game's stays, with nothing to trade");
+    c = d012::control_binding::press_pad(pad, reset, PadButton::RightStick, extras, sharing);
+    expect(c.outcome == Outcome::Set && c.other == Action::R3 && pad[at(Action::R3)] == input::PadSlots{},
+           "control binding: an extra button gives its pad button up");
+    pad = input::default_pad_bindings(extras);
+    c = d012::control_binding::press_pad(pad, reset, PadButton::LeftTrigger, extras, sharing);
+    expect(c.outcome == Outcome::Set && c.other == Action::Count && pad[at(Action::L2)][0] == PadButton::LeftTrigger,
+           "control binding: L2's button is shared, as a move's");
+
+    constexpr input::Binding kF7 = input::key(64), kW = input::key(26), kC = input::key(6);
+    input::Bindings keys = input::default_bindings();
+    keys[at(Action::StickUp)] = {kW, input::kNone};
+    keys[at(Action::Circle)] = {input::key(9), kF7};
+    const Action dodge = input::combo_action(0u);
+    keys[at(dodge)] = {kC, input::kNone};
+    keys[at(reset)] = {};
+    const input::Bindings start = keys;
+    c = d012::control_binding::press_key(keys, reset, kW, sharing);
+    expect(c.outcome == Outcome::Refused && c.other == Action::StickUp && keys == start,
+           "control binding: the only key that moves forward stays");
+    c = d012::control_binding::press_key(keys, reset, input::kNone, sharing);
+    expect(c.outcome == Outcome::None && keys == start, "control binding: no key, no change");
+    c = d012::control_binding::press_key(keys, reset, kF7, sharing);
+    expect(c.outcome == Outcome::Set && c.other == Action::Circle && keys[at(reset)][0] == kF7 &&
+               keys[at(Action::Circle)][0] == input::key(9) && keys[at(Action::Circle)][1] == input::kNone,
+           "control binding: a second key of the game's is given up");
+    c = d012::control_binding::press_key(keys, reset, kC, sharing);
+    expect(c.outcome == Outcome::Set && c.other == dodge && keys[at(dodge)] == input::Slots{},
+           "control binding: a move may lose its only key");
+    c = d012::control_binding::press_key(keys, reset, kC, sharing);
+    expect(c.outcome == Outcome::Removed && std::find(keys[at(reset)].begin(), keys[at(reset)].end(), kC) == keys[at(reset)].end(),
+           "control binding: its own key again comes off");
+}
+
 int main(int argc, char **argv) {
     if (argc == 2 && std::string(argv[1]) == "--print-cases") {
         test_shared_cases(true);
@@ -4794,6 +4947,7 @@ int main(int argc, char **argv) {
     test_original_moves_looks();
     test_manikin_look();
     test_combo_moves();
+    test_control_binding();
     test_replay_track();
     test_labyrinth_rules();
     test_labyrinth_view_rules();
@@ -4801,6 +4955,7 @@ int main(int argc, char **argv) {
     test_training_panel();
     test_training_assists();
     test_random_stage();
+    test_ruleset_marks();
     test_training_setup();
     test_mod_scan();
     if (g_failures == 0) std::cout << "all passed\n";

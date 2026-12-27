@@ -38,6 +38,7 @@
 #include "snapshot.hpp"
 #include "d012_net.hpp"
 #include "d012_sync.hpp"
+#include "d012_training.hpp"
 
 #include "hle/hle_common.hpp"
 #include "hle/utility_dialog.hpp"
@@ -217,7 +218,8 @@ Pad live_player2(psprecomp::GuestMemory &memory) {
     const ext::SecondPad pad = ext::second_pad();
     Pad p;
     p.connected = pad.connected;
-    p.buttons = combo_moves::fight_buttons(memory, 1, pad.buttons, pad.beside_combos);
+    p.buttons = training::active() ? pad.buttons : pad.buttons & ~combo_moves::kResetComboBit;
+    p.buttons = combo_moves::fight_buttons(memory, 1, p.buttons, pad.beside_combos);
     p.extra = pad.extra;
     p.lx = pad.analog_x;
     p.ly = pad.analog_y;
@@ -491,6 +493,13 @@ void install(portablekit::HleRegistrar &hle) {
         previous(rt, ctx);
         State &s = state();
         psprecomp::GuestMemory &memory = rt.memory();
+        // Training's Reset best combo is nothing anywhere else.
+        if (!training::active())
+            for (std::uint32_t i = 0; buffer != 0u && i < count; ++i) {
+                const std::uint32_t at = buffer + i * 16u + 4u;
+                if (const std::uint32_t held = memory.load32(at); (held & combo_moves::kResetComboBit) != 0u)
+                    memory.store32(at, held & ~combo_moves::kResetComboBit);
+            }
         // In a fight, a D-pad direction on a move's key or button is only the move.
         if (buffer != 0u) {
             const std::uint32_t last = memory.load32(buffer + (count - 1u) * 16u + 4u);

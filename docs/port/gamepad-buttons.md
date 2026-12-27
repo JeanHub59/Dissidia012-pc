@@ -30,6 +30,7 @@ One row per control, in this order:
 | Dodge, Dash, EX Mode, Summon, Brave assist, HP assist | None | `input.pad.dodge` and so on |
 | Paradigm Shift (L + R) | None | `input.pad.paradigm_shift` |
 | Confirm (menus only), Back (menus only) | None | `input.pad.menu_confirm`, `input.pad.menu_back` |
+| Reset best combo (Training), also in Training's pause ([training.md](training.md)) | None | `input.pad.training_reset_combo` |
 
 A key can be on Confirm (menus only) or Back (menus only) and on another control at once (see
 [keyboard-controls.md](keyboard-controls.md#confirm-and-back-in-the-menus-alone)), but a pad button cannot: choosing
@@ -171,7 +172,10 @@ moved and saved the buttons, and refused START with the new words. Summon and HP
 L + □, but neither was seen to come out: no summon was equipped, and L + □ on its own buttons did nothing there
 either. 28 December, a Quick Battle with a move on every direction: left and right in "Forfeit this battle?", up and
 down in the pause, on Opponent Info and in the menu after the battle, left and right on Battle Setup's rows, and back
-in the fight each direction the move's again; the port's tests go through every step of both pauses. Not run: a saved replay, an online battle, player 2's pad, the world map, a disc mod, Linux, Android, macOS.
+in the fight each direction the move's again; the port's tests go through every step of both pauses. With main's
+Training pause (28 December): rows, values, both Gauges columns and Exit Training from shared directions; Reset best
+combo on D-pad left reset in the fight and changed values in the pause (in any other fight that direction stays the
+D-pad's, by the tests only). Not run: a saved replay, an online battle, player 2's pad, the world map, a disc mod, Linux, Android, macOS.
 
 ## Confirm button and Swap shoulders and triggers
 

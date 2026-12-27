@@ -58,8 +58,9 @@ std::uint32_t fight_buttons(Guest *g, int player, std::uint32_t buttons, std::ui
     static std::uint32_t taken[2]{};
     std::uint32_t &mine = taken[player == 0 ? 0 : 1];
     const std::uint32_t before = mine;
-    const std::uint32_t out =
-        without_moves_dpad(buttons, beside, (buttons & beside & kDpad) != 0u && moves_act(g, player), mine);
+    // With D012_COMBOS_AS_BUTTONS a move has no bit of its own to tell it by.
+    const bool acts = (buttons & beside & kDpad) != 0u && (gives_way(buttons) || !on()) && moves_act(g, player);
+    const std::uint32_t out = without_moves_dpad(buttons, beside, acts, mine);
     // D012_TRACE_COMBO_MOVES=1: each change of what is taken out.
     static const bool trace = std::getenv("D012_TRACE_COMBO_MOVES") != nullptr;
     if (trace && mine != before)

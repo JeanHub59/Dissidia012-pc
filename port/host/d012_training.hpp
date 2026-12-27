@@ -25,6 +25,13 @@ void set_chosen(bool chosen);
 // A Training battle whose opponent is played on a second controller: the
 // port keeps a second gamepad for player 2 then (d012_versus.cpp).
 [[nodiscard]] bool wants_second_pad();
+// Whether the battle is drawn split, a half for each player: a Training battle
+// against Controller 2 with Split screen on (the pause's Opponent tab), while
+// local versus is built in, whose split view it is (d012_split_view.cpp). It
+// can change in the pause, in the middle of a fight.
+[[nodiscard]] bool split_screen();
+// The fight itself: its intro is over and no way out of it is chosen.
+[[nodiscard]] bool fight_runs();
 
 // The winner decision (battle 0x08B09D88) of a knockout, not a forfeit: in a
 // Training battle the fight starts again instead, from its snapshot; true
