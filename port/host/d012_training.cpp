@@ -1,4 +1,4 @@
-// Training mode (docs/port/training-mode.md).
+﻿// Training mode (docs/port/training-mode.md).
 //
 // The mode (section 7.3 steps 1 and 2): Training is a Quick Battle (1-on-1)
 // chosen from its Battle Mode row (d012_versus_menu.cpp). Here: its switch
@@ -383,7 +383,7 @@ struct State {
     // fight as the pause shut after Save state, and its music then; Save
     // state chosen, waiting for the pause to shut; the save asked, and reads
     // it waited for the music's read; Load state chosen. The notice over the
-    // fight ("State saved") and reads it has left.
+    // fight ("État sauvegardé") and reads it has left.
     std::shared_ptr<const portablekit::snapshot::State> state_shot;
     Music state_music;
     bool state_pending = false, want_state_save = false, want_state_load = false;
@@ -729,110 +729,110 @@ struct Settings {
     PauseSize pause_size = PauseSize::Medium;
 };
 
-constexpr const char *kControlNames[] = {"Dummy", "CPU", "Controller 2"};
+constexpr const char *kControlNames[] = {"Mannequin", "IA", "Manette 2"};
 constexpr const char *kControlKeys[] = {"dummy", "cpu", "controller2"};
-constexpr const char *kControlHelps[] = {"A dummy that does only what this tab says.", "The game's CPU fights you.",
-                                         "A second controller plays the opponent."};
+constexpr const char *kControlHelps[] = {"Un mannequin qui suit uniquement les réglages de cet onglet.", "L'IA du jeu vous affronte.",
+                                         "Une 2e manette contrôle l'adversaire."};
 constexpr const char *kSplitNames[] = {"Désactivé", "Activé"};
 constexpr const char *kSplitKeys[] = {"off", "on"};
 constexpr const char *kSplitHelps[] = {"Vue simple du combat, derrière votre combattant.",
                                        "Vous à gauche, manette 2 à droite, chacun sa caméra."};
-constexpr const char *kStanceNames[] = {"Stand", "Jump"};
+constexpr const char *kStanceNames[] = {"Immobile", "Saut"};
 constexpr const char *kStanceKeys[] = {"stand", "jump"};
-constexpr const char *kStanceHelps[] = {"The dummy stays where it is.", "The dummy jumps again each time it lands."};
-constexpr const char *kDefenceNames[] = {"None", "Block", "Dodge", "Block after a hit", "Dodge after a hit", "Random"};
+constexpr const char *kStanceHelps[] = {"Le mannequin reste sur place.", "Le mannequin saute à chaque atterrissage."};
+constexpr const char *kDefenceNames[] = {"Aucune", "Garde", "Esquive", "Garde après coup", "Esquive après coup", "Aléatoire"};
 constexpr const char *kDefenceKeys[] = {"none", "block", "dodge", "block_after_hit", "dodge_after_hit", "random"};
-constexpr const char *kDefenceHelps[] = {"The dummy lets your attacks land.",
-                                         "The dummy blocks your attacks.",
-                                         "The dummy dodges your attacks.",
-                                         "The dummy blocks once one of your hits lands.",
-                                         "The dummy dodges once one of your hits lands.",
-                                         "The dummy blocks, dodges or does nothing."};
-constexpr const char *kRecoveryNames[] = {"Off", "Right away", "Random"};
+constexpr const char *kDefenceHelps[] = {"Le mannequin encaisse vos attaques.",
+                                         "Le mannequin pare vos attaques.",
+                                         "Le mannequin esquive vos attaques.",
+                                         "Le mannequin pare dès qu'un coup touche.",
+                                         "Le mannequin esquive dès qu'un coup touche.",
+                                         "Le mannequin pare, esquive ou ne fait rien."};
+constexpr const char *kRecoveryNames[] = {"Désactivé", "Immédiate", "Aléatoire"};
 constexpr const char *kRecoveryKeys[] = {"off", "right_away", "random"};
-constexpr const char *kRecoveryHelps[] = {"The dummy does not recover when knocked away.",
-                                          "The dummy recovers in the air as soon as it can.",
-                                          "The dummy recovers at a random time, or not at all."};
-constexpr const char *kChaseNames[] = {"None", "Perfect", "Random"};
+constexpr const char *kRecoveryHelps[] = {"Le mannequin ne se rétablit pas en l'air.",
+                                          "Le mannequin se rétablit dès que possible.",
+                                          "Le mannequin se rétablit aléatoirement, ou pas du tout."};
+constexpr const char *kChaseNames[] = {"Aucune", "Parfaite", "Aléatoire"};
 constexpr const char *kChaseKeys[] = {"none", "perfect", "random"};
-constexpr const char *kChaseHelps[] = {"In a chase, the dummy never dodges.",
-                                       "In a chase, the dummy dodges each attack at the right time.",
-                                       "In a chase, the dummy dodges with random timing, so some attacks land."};
-constexpr const char *kStrengthNames[] = {"Minimal", "Very Low", "Low", "Average", "High", "Very High", "Maximum"};
+constexpr const char *kChaseHelps[] = {"En poursuite, le mannequin n'esquive jamais.",
+                                       "En poursuite, le mannequin esquive chaque attaque au bon moment.",
+                                       "En poursuite, le mannequin esquive avec un timing aléatoire."};
+constexpr const char *kStrengthNames[] = {"Minimal", "Très faible", "Faible", "Moyen", "Élevé", "Très élevé", "Maximum"};
 constexpr const char *kStrengthKeys[] = {"minimal", "very_low", "low", "average", "high", "very_high", "maximum"};
-constexpr const char *kStrengthHelps[] = {"The CPU plays at its weakest.", "The CPU plays very weakly.",
-                                          "The CPU plays weakly.",         "The CPU plays as it usually does.",
-                                          "The CPU plays well.",           "The CPU plays very well.",
-                                          "The CPU plays at its best."};
+constexpr const char *kStrengthHelps[] = {"L'IA joue à son niveau le plus faible.", "L'IA joue très faiblement.",
+                                          "L'IA joue faiblement.",         "L'IA joue normalement.",
+                                          "L'IA joue bien.",           "L'IA joue très bien.",
+                                          "L'IA joue à son meilleur niveau."};
 // The set-up's TYPE (CPU) names, in its order.
-constexpr const char *kTypeNames[] = {"Random", "Tactician", "Valiant",      "Survivor", "Cautious",
-                                      "Calm",   "Extreme",   "Conservative", "Vicious"};
+constexpr const char *kTypeNames[] = {"Aléatoire", "Tacticien", "Vaillant",      "Survivant", "Prudent",
+                                      "Calme",   "Extrême",   "Conservateur", "Féroce"};
 constexpr const char *kTypeKeys[] = {"random", "tactician", "valiant",      "survivor", "cautious",
                                      "calm",   "extreme",   "conservative", "vicious"};
-constexpr const char *kTypeHelps[] = {"The CPU's type is the one the game picked.",
-                                      "The CPU fights as the Tactician type.",
-                                      "The CPU fights as the Valiant type.",
-                                      "The CPU fights as the Survivor type.",
-                                      "The CPU fights as the Cautious type.",
-                                      "The CPU fights as the Calm type.",
-                                      "The CPU fights as the Extreme type.",
-                                      "The CPU fights as the Conservative type.",
-                                      "The CPU fights as the Vicious type."};
-constexpr const char *kHpNames[] = {"Normal", "Refill", "Infinite"};
+constexpr const char *kTypeHelps[] = {"Utilise le style d'IA choisi par défaut par le jeu.",
+                                      "L'IA adopte le style Tacticien.",
+                                      "L'IA adopte le style Vaillant.",
+                                      "L'IA adopte le style Survivant.",
+                                      "L'IA adopte le style Prudent.",
+                                      "L'IA adopte le style Calme.",
+                                      "L'IA adopte le style Extrême.",
+                                      "L'IA adopte le style Conservateur.",
+                                      "L'IA adopte le style Féroce."};
+constexpr const char *kHpNames[] = {"Normale", "Recharge", "Infinie"};
 constexpr const char *kHpKeys[] = {"normal", "refill", "infinite"};
-constexpr const char *kHpHelps[] = {"HP as in a battle. A knockout fills it again.",
-                                    "HP fills again at the refill time and never reaches 0.", "HP stays full."};
-constexpr const char *kMaxHpNames[] = {"Normal", "1,000", "3,000", "5,000", "9,999"};
+constexpr const char *kHpHelps[] = {"PV normaux (remplis après un K.O.).",
+                                    "Les PV se rechargent automatiquement et ne tombent jamais à 0.", "Les PV restent au maximum."};
+constexpr const char *kMaxHpNames[] = {"Normale", "1,000", "3,000", "5,000", "9,999"};
 constexpr const char *kMaxHpKeys[] = {"normal", "1000", "3000", "5000", "9999"};
-constexpr const char *kMaxHpHelps[] = {"The maximum HP of the fighter's build.", "The maximum HP is 1,000.",
-                                       "The maximum HP is 3,000.", "The maximum HP is 5,000.",
-                                       "The maximum HP is 9,999."};
+constexpr const char *kMaxHpHelps[] = {"PV max de l'équipement du combattant.", "PV max fixés à 1 000.",
+                                       "PV max fixés à 3 000.", "PV max fixés à 5 000.",
+                                       "PV max fixés à 9 999."};
 constexpr std::int32_t kMaxHpValues[] = {0, 1000, 3000, 5000, 9999};
-constexpr const char *kBraveryNames[] = {"Normal", "0", "100", "500", "1,000", "2,000", "5,000", "9,999"};
+constexpr const char *kBraveryNames[] = {"Normale", "0", "100", "500", "1,000", "2,000", "5,000", "9,999"};
 constexpr const char *kBraveryKeys[] = {"normal", "0", "100", "500", "1000", "2000", "5000", "9999"};
-constexpr const char *kBraveryHelps[] = {"Bravery as in a battle.",
-                                         "Bravery is set to 0 at the refill time.",
-                                         "Bravery is set to 100 at the refill time.",
-                                         "Bravery is set to 500 at the refill time.",
-                                         "Bravery is set to 1,000 at the refill time.",
-                                         "Bravery is set to 2,000 at the refill time.",
-                                         "Bravery is set to 5,000 at the refill time.",
-                                         "Bravery is set to 9,999 at the refill time."};
+constexpr const char *kBraveryHelps[] = {"Bravoure comme en combat normal.",
+                                         "Bravoure remise à 0 au rechargement.",
+                                         "Bravoure remise à 100 au rechargement.",
+                                         "Bravoure remise à 500 au rechargement.",
+                                         "Bravoure remise à 1 000 au rechargement.",
+                                         "Bravoure remise à 2 000 au rechargement.",
+                                         "Bravoure remise à 5 000 au rechargement.",
+                                         "Bravoure remise à 9 999 au rechargement."};
 constexpr std::int32_t kBraveryValues[] = {-1, 0, 100, 500, 1000, 2000, 5000, 9999};
-constexpr const char *kExNames[] = {"Normal", "Full", "Empty"};
+constexpr const char *kExNames[] = {"Normale", "Pleine", "Vide"};
 constexpr const char *kExKeys[] = {"normal", "full", "empty"};
-constexpr const char *kExHelps[] = {"The EX gauge as in a battle.", "The EX gauge fills at the refill time.",
-                                    "The EX gauge empties at the refill time."};
-constexpr const char *kAssistNames[] = {"Normal", "Level 1", "Full", "Empty", "Does not drain"};
+constexpr const char *kExHelps[] = {"Jauge EX comme en combat normal.", "La jauge EX se remplit au rechargement.",
+                                    "La jauge EX se vide au rechargement."};
+constexpr const char *kAssistNames[] = {"Normale", "Niveau 1", "Pleine", "Vide", "Sans baisse"};
 constexpr const char *kAssistKeys[] = {"normal", "level1", "full", "empty", "no_drain"};
-constexpr const char *kAssistHelps[] = {"The Assist gauge as in a battle.",
-                                        "The Assist gauge is set to one level at the refill time.",
-                                        "The Assist gauge fills at the refill time.",
-                                        "The Assist gauge empties at the refill time.",
-                                        "The Assist gauge does not drain over time."};
-constexpr const char *kRefillNames[] = {"Right away", "When the combo ends", "Only on reset"};
+constexpr const char *kAssistHelps[] = {"Jauge Soutien comme en combat normal.",
+                                        "Jauge Soutien fixée au niveau 1 au rechargement.",
+                                        "La jauge Soutien se remplit au rechargement.",
+                                        "La jauge Soutien se vide au rechargement.",
+                                        "La jauge Soutien ne diminue pas avec le temps."};
+constexpr const char *kRefillNames[] = {"Immédiate", "Fin du combo", "Réinit. seule"};
 constexpr const char *kRefillKeys[] = {"right_away", "combo_ends", "on_reset"};
-constexpr const char *kRefillHelps[] = {"The gauges are set again at once.",
-                                        "The gauges are set again once a combo ends.",
-                                        "The gauges are set only when the fight starts again."};
-constexpr const char *kStartNames[] = {"Normal", "Swapped"};
+constexpr const char *kRefillHelps[] = {"Les jauges se réinitialisent immédiatement.",
+                                        "Les jauges se réinitialisent à la fin du combo.",
+                                        "Les jauges se réinitialisent uniquement au redémarrage."};
+constexpr const char *kStartNames[] = {"Normale", "Inversées"};
 constexpr const char *kStartKeys[] = {"normal", "swapped"};
-constexpr const char *kStartHelps[] = {"The fighters start where the stage puts them.",
-                                       "The fighters start in each other's places."};
-constexpr const char *kInputsNames[] = {"Off", "You", "Opponent", "Both"};
+constexpr const char *kStartHelps[] = {"Les combattants démarrent à leur position normale.",
+                                       "Les combattants échangent leurs positions de départ."};
+constexpr const char *kInputsNames[] = {"Désactivé", "Vous", "Adversaire", "Les deux"};
 constexpr const char *kInputsKeys[] = {"off", "you", "opponent", "both"};
-constexpr const char *kInputsHelps[] = {"No input display.", "Your inputs, on the left.",
-                                        "The opponent's inputs, on the right (not the CPU's).",
-                                        "Your inputs on the left, the opponent's on the right."};
-constexpr const char *kDamageNames[] = {"On", "Off"};
+constexpr const char *kInputsHelps[] = {"Affichage des commandes masqué.", "Vos commandes affichées à gauche.",
+                                        "Commandes de l'adversaire à droite (hors IA).",
+                                        "Vos commandes à gauche, celles de l'adversaire à droite."};
+constexpr const char *kDamageNames[] = {"Activé", "Désactivé"};
 constexpr const char *kDamageKeys[] = {"on", "off"};
-constexpr const char *kDamageHelps[] = {"Your hits' Bravery and HP damage, at the top right.", "No damage info."};
-constexpr const char *kPauseSizeNames[] = {"Small", "Medium", "Large", "Original"};
+constexpr const char *kDamageHelps[] = {"Dégâts de Bravoure et de PV affichés en haut à droite.", "Infos de dégâts masquées."};
+constexpr const char *kPauseSizeNames[] = {"Petite", "Moyenne", "Grande", "Originale"};
 constexpr const char *kPauseSizeKeys[] = {"small", "medium", "large", "original"};
 constexpr const char *kPauseSizeHelps[] = {"The pause menu at 60% of the game's size.",
                                            "The pause menu at 70% of the game's size.",
                                            "The pause menu at 85% of the game's size.",
-                                           "The pause menu at the game's own size."};
+                                           "Menu pause à la taille d'origine du jeu."};
 // The pause's size, by PauseSize (step 11).
 constexpr float kPauseScales[] = {0.6f, 0.7f, 0.85f, 1.0f};
 
@@ -920,26 +920,26 @@ struct Option {
             static_cast<int>(sizeof k##list##Names / sizeof k##list##Names[0]), help, gauge                         \
     }
 constexpr Option kOptions[] = {
-    D012_OPTION(kRowControl, "Opponent", "training.opponent", Control, 0xC0, false),
+    D012_OPTION(kRowControl, "Adversaire", "training.opponent", Control, 0xC0, false),
     // Its helps 0x173 and 0x174, after Chase's.
     D012_OPTION(kRowSplit, "Écran scindé", "training.split_screen", Split, 0x173, false),
-    D012_OPTION(kRowStance, "Stance", "training.stance", Stance, 0xC3, false),
-    D012_OPTION(kRowDefence, "Defence", "training.defence", Defence, 0xC5, false),
+    D012_OPTION(kRowStance, "Posture", "training.stance", Stance, 0xC3, false),
+    D012_OPTION(kRowDefence, "Défense", "training.defence", Defence, 0xC5, false),
     // Its helps 0x164 to 0x166, after Pause size's (step 15).
-    D012_OPTION(kRowRecovery, "Aerial recovery", "training.recovery", Recovery, 0x164, false),
+    D012_OPTION(kRowRecovery, "Rétablissement", "training.recovery", Recovery, 0x164, false),
     // Its helps 0x170 to 0x172, after the forms' (step 19).
-    D012_OPTION(kRowChase, "Chase", "training.chase", Chase, 0x170, false),
-    D012_OPTION(kRowStrength, "CPU strength", "training.cpu_strength", Strength, 0xCB, false),
-    D012_OPTION(kRowType, "CPU type", "training.cpu_type", Type, 0xD2, false),
-    D012_OPTION(kRowHp, "HP", "hp", Hp, 0xDB, true),
-    D012_OPTION(kRowMaxHp, "Max HP", "max_hp", MaxHp, 0xDE, true),
-    D012_OPTION(kRowBravery, "Bravery", "bravery", Bravery, 0xE3, true),
-    D012_OPTION(kRowEx, "EX gauge", "ex", Ex, 0xEB, true),
-    D012_OPTION(kRowAssist, "Assist gauge", "assist", Assist, 0xEE, true),
-    D012_OPTION(kRowRefill, "Refill", "refill", Refill, 0xF3, true),
-    D012_OPTION(kRowStart, "Start", "training.start", Start, 0xF6, false),
-    D012_OPTION(kRowInputs, "Input display", "training.input_display", Inputs, 0xF8, false),
-    D012_OPTION(kRowDamage, "Damage info", "training.damage_info", Damage, 0xFC, false),
+    D012_OPTION(kRowChase, "Poursuite", "training.chase", Chase, 0x170, false),
+    D012_OPTION(kRowStrength, "Niveau IA", "training.cpu_strength", Strength, 0xCB, false),
+    D012_OPTION(kRowType, "Style IA", "training.cpu_type", Type, 0xD2, false),
+    D012_OPTION(kRowHp, "PV", "hp", Hp, 0xDB, true),
+    D012_OPTION(kRowMaxHp, "PV max", "max_hp", MaxHp, 0xDE, true),
+    D012_OPTION(kRowBravery, "Bravoure", "bravery", Bravery, 0xE3, true),
+    D012_OPTION(kRowEx, "Jauge EX", "ex", Ex, 0xEB, true),
+    D012_OPTION(kRowAssist, "Jauge Soutien", "assist", Assist, 0xEE, true),
+    D012_OPTION(kRowRefill, "Recharge", "refill", Refill, 0xF3, true),
+    D012_OPTION(kRowStart, "Départ", "training.start", Start, 0xF6, false),
+    D012_OPTION(kRowInputs, "Affichage touches", "training.input_display", Inputs, 0xF8, false),
+    D012_OPTION(kRowDamage, "Infos dégâts", "training.damage_info", Damage, 0xFC, false),
     // Its helps 0x160 to 0x163, past the Defence ones' (from 0xC5) and before
     // the Moves tab's form's (0x168).
     D012_OPTION(kRowPauseSize, "Pause size", "training.pause_size", PauseSize, 0x160, false),
@@ -1068,7 +1068,7 @@ constexpr std::int32_t kMovesRows[] = {kFirstMove,     kFirstMove + 1, kFirstMov
 constexpr std::int32_t kSetupRows[] = {kRowSetupFighter, kRowSetupAssist, kRowSetupOpponent, kRowSetupTheirAssist,
                                        kRowSetupStage,   kRowSetupRules,  kRowSetupJudgment, kRowApply,
                                        kRowSetupReset};
-constexpr const char *kTabNames[kTabCount] = {"Pause", "Battle Setup", "Opponent", "Gauges", "Display", "Moves"};
+constexpr const char *kTabNames[kTabCount] = {"Pause", "Configuration", "Adversaire", "Jauges", "Affichage", "Attaques"};
 
 // The tab a page is on (the picker is Moves', the assist and fighter pages
 // Battle Setup's).
@@ -1102,30 +1102,30 @@ int value_side(Page page) { return page == Page::Gauges ? state().column : 0; }
 std::optional<std::string> pause_text(std::int32_t id) {
     if (const Option *o = option_of_help(id)) return std::string(o->helps[id - o->help]);
     switch (id) {
-    case kRowChange: return "Change fighters";
-    case kRowExit: return "Exit Training";
-    case kRowDefaults: return "Restore defaults";
+    case kRowChange: return "Changer de combattants";
+    case kRowExit: return "Quitter l'entraînement";
+    case kRowDefaults: return "Par défaut";
     case kRowResetBest: return "Réinitialiser le meilleur combo";
     case kHelpNoBest: return "Aucun meilleur combo pour l'instant.";
-    case kRowSaveState: return "Save state";
-    case kRowLoadState: return "Load state";
-    case kRowSaveState + kHelpOf: return "Keep the fight as it is now. Saving again replaces it.";
-    case kRowLoadState + kHelpOf: return "Go back to the state you saved.";
-    case kHelpNoState: return "No state saved yet. Choose Save state first.";
-    case kHelpRetry: return "Start the fight again. Select does the same.";
-    case kRowChange + kHelpOf: return "Leave this fight for the character select.";
-    case kRowExit + kHelpOf: return "Leave Training for the Battle Mode menu.";
-    case kRowSetupFighter: return "Your fighter";
-    case kRowSetupAssist: return "Your assist";
-    case kRowSetupOpponent: return "Opponent";
-    case kRowSetupTheirAssist: return "Opponent's assist";
-    case kRowSetupStage: return "Stage";
-    case kRowSetupRules: return "Rules";
-    case kRowSetupJudgment: return "Judgment";
-    case kRowApply: return "Apply and Reload";
-    case kRowSetupReset: return "Reset to Current";
-    case kHelpSetupFixed: return "This battle cannot be set up again.";
-    case kRowDefaults + kHelpOf: return "Set this tab back as it first was.";
+    case kRowSaveState: return "Sauvegarder l'état";
+    case kRowLoadState: return "Charger l'état";
+    case kRowSaveState + kHelpOf: return "Sauvegarde l'état actuel du combat (écrase le précédent).";
+    case kRowLoadState + kHelpOf: return "Revient à l'état sauvegardé.";
+    case kHelpNoState: return "Aucun état sauvegardé. Utilisez d'abord Sauvegarder l'état.";
+    case kHelpRetry: return "Recommence le combat (Select fait la même chose).";
+    case kRowChange + kHelpOf: return "Quitte ce combat vers la sélection des personnages.";
+    case kRowExit + kHelpOf: return "Quitte l'entraînement et revient au menu Combat.";
+    case kRowSetupFighter: return "Votre combattant";
+    case kRowSetupAssist: return "Votre soutien";
+    case kRowSetupOpponent: return "Adversaire";
+    case kRowSetupTheirAssist: return "Soutien adverse";
+    case kRowSetupStage: return "Arène";
+    case kRowSetupRules: return "Règles";
+    case kRowSetupJudgment: return "Arbitrage";
+    case kRowApply: return "Appliquer et recharger";
+    case kRowSetupReset: return "État actuel";
+    case kHelpSetupFixed: return "Ce combat ne peut pas être reconfiguré.";
+    case kRowDefaults + kHelpOf: return "Réinitialise cet onglet à ses valeurs de départ.";
     default: break;
     }
     return std::nullopt;
@@ -1388,7 +1388,25 @@ std::vector<ta::Ability> abilities_of(Guest *g, std::uint32_t character) {
 }
 
 void add_ascii(Units &u, std::string_view text) {
-    for (const char c : text) u.push_back(static_cast<std::uint8_t>(c));
+    for (std::size_t i = 0; i < text.size();) {
+        const auto b0 = static_cast<std::uint8_t>(text[i]);
+        if (b0 < 0x80u) {
+            u.push_back(b0);
+            ++i;
+        } else if ((b0 & 0xE0u) == 0xC0u && i + 1 < text.size()) {
+            const auto b1 = static_cast<std::uint8_t>(text[i + 1]);
+            u.push_back(static_cast<std::uint16_t>(((b0 & 0x1Fu) << 6) | (b1 & 0x3Fu)));
+            i += 2;
+        } else if ((b0 & 0xF0u) == 0xE0u && i + 2 < text.size()) {
+            const auto b1 = static_cast<std::uint8_t>(text[i + 1]);
+            const auto b2 = static_cast<std::uint8_t>(text[i + 2]);
+            u.push_back(static_cast<std::uint16_t>(((b0 & 0x0Fu) << 12) | ((b1 & 0x3Fu) << 6) | (b2 & 0x3Fu)));
+            i += 3;
+        } else {
+            u.push_back(b0);
+            ++i;
+        }
+    }
 }
 
 // A text with a code at its end that is missing its arguments cut back to
@@ -1462,16 +1480,16 @@ Moves moves_of(Guest *g, int side, int form) {
     return m;
 }
 
-// The name of the character's attack `key`: the game's own, or "Empty".
+// The name of the character's attack `key`: the game's own, or "Vide".
 Units attack_name(Guest *g, std::uint32_t character, std::uint8_t key) {
     Units name;
     if (key == ta::kEmpty) {
-        add_ascii(name, "Empty");
+        add_ascii(name, "Vide");
         return name;
     }
     const gaddr record = g_call1(g, kAbilityRecord, character << 8 | key);
     if (ram(record)) return ability_name(g, record);
-    add_ascii(name, "Unknown attack");
+    add_ascii(name, "Attaque inconnue");
     return name;
 }
 
@@ -1544,7 +1562,7 @@ std::int32_t open_picker(Guest *g, State &t, int slot, int type) {
     for (std::size_t i = 0; i < t.picks.size(); ++i)
         if (t.picks[i] == now) at = static_cast<int>(i);
     std::printf("[training] attacks: picker for side %d form %u slot %d%s, %zu choices, %02X now\n", t.move_side,
-                m.form, slot, type < 0 ? "" : type == ta::kHp ? " HP branch" : " Bravery branch", t.picks.size(), now);
+                m.form, slot, type < 0 ? "" : type == ta::kHp ? " (suite PV)" : " (suite Bravoure)", t.picks.size(), now);
     return at;
 }
 
@@ -1566,7 +1584,7 @@ void equip_pick(Guest *g, State &t, std::size_t index) {
         write_branches(g, m.row, t.pick_slot, ta::branch_slots(two[0], two[1]));
         keep_attacks(g, t, t.move_side, set_of(g, m.fighter));
         std::printf("[training] attacks: side %d form %u slot %d %s branch %02X -> %02X\n", t.move_side, m.form,
-                    t.pick_slot, t.pick_type == ta::kHp ? "HP" : "Bravery", was, next);
+                    t.pick_slot, t.pick_type == ta::kHp ? "PV" : "Bravoure", was, next);
         return;
     }
     if (next == now) return;
@@ -1784,7 +1802,7 @@ int assist_row_at(const State &t) {
 
 std::string assist_name(std::uint8_t character) {
     const char *name = character == tas::kNone ? nullptr : d012::discord_rules::character_name(character);
-    return name != nullptr ? name : "None";
+    return name != nullptr ? name : "Aucune";
 }
 
 std::string fighter_name(int character) {
@@ -1862,11 +1880,11 @@ std::optional<std::array<std::uint8_t, tsu::kRulesRecord>> rules_record(const St
 
 // Rules entry `entry`'s name (-1: the fight's own, none of the list's).
 std::string rules_label(const State &t, int entry) {
-    if (entry < 0) return t.fight.own_rules.empty() ? "This battle's" : t.fight.own_rules;
-    if (entry == 0) return "None";
+    if (entry < 0) return t.fight.own_rules.empty() ? "De ce combat" : t.fight.own_rules;
+    if (entry == 0) return "Aucune";
     const auto record = rules_record(t, entry);
     const std::string name = record ? tsu::rules_name(*record) : "";
-    return name.empty() ? "No Name" : name;
+    return name.empty() ? "Sans nom" : name;
 }
 
 // The fight's choices: its fighters and assists from their set-ups, the rest
@@ -2291,9 +2309,9 @@ struct FormNames {
     const char *english[ta::kMostForms];
 };
 constexpr FormNames kFormNames[] = {
-    {0x07u, "Job", {79u, 80u, 0u}, {"Dark Knight", "Paladin", nullptr}},
-    {0x16u, "Mode", {81u, 82u, 0u}, {"Normal", "EX Mode", nullptr}},
-    {0x1Fu, "Paradigm", {168u, 169u, 170u}, {"Commando", "Ravager", "Medic"}},
+    {0x07u, "Classe", {79u, 80u, 0u}, {"Chevalier noir", "Paladin", nullptr}},
+    {0x16u, "Mode", {81u, 82u, 0u}, {"Normale", "Mode EX", nullptr}},
+    {0x1Fu, "Rôle", {168u, 169u, 170u}, {"Attaquant", "Ravageur", "Soigneur"}},
 };
 
 const FormNames *form_names(std::uint32_t character) {
@@ -2304,7 +2322,7 @@ const FormNames *form_names(std::uint32_t character) {
 
 const char *form_label(std::uint32_t character) {
     const FormNames *f = form_names(character);
-    return f != nullptr ? f->label : "Form";
+    return f != nullptr ? f->label : "Forme";
 }
 
 Units form_name(Guest *g, std::uint32_t character, std::uint32_t form) {
@@ -2452,8 +2470,8 @@ std::shared_ptr<const Info> assist_info(Guest *g, State &t, std::uint8_t charact
     if (character == tas::kNone) return nullptr;
     const std::uint32_t id = 0x01000000u | character;  // apart from the attacks' (character << 8 | key)
     if (const auto found = t.infos.find(id); found != t.infos.end()) return found->second;
-    static constexpr const char *kWhere[4] = {"Bravery on the ground: ", "Bravery in the air: ", "HP on the ground: ",
-                                              "HP in the air: "};
+    static constexpr const char *kWhere[4] = {"Bravoure au sol : ", "Bravoure en l'air : ", "PV au sol : ",
+                                              "PV en l'air : "};
     auto info = std::make_shared<Info>();
     const std::array<AssistAttack, 4> attacks = assist_attacks(g, character);
     for (std::size_t k = 0; k < attacks.size(); ++k) {
@@ -2475,21 +2493,21 @@ std::shared_ptr<const Info> assist_info(Guest *g, State &t, std::uint8_t charact
 const char *gauge_label(const Option &o) {
     switch (o.row) {
     case kRowEx: return "EX";
-    case kRowAssist: return "Assist";
+    case kRowAssist: return "Soutien";
     default: return o.label;
     }
 }
 
 const char *column_value(const Option &o, int v) {
-    static constexpr const char *kRefills[] = {"Right away", "Combo end", "On reset"};
+    static constexpr const char *kRefills[] = {"Immédiate", "Fin combo", "Réinit."};
     if (o.row == kRowRefill && v >= 0 && v < 3) return kRefills[v];
-    if (o.row == kRowAssist && v == 4) return "No drain";
+    if (o.row == kRowAssist && v == 4) return "Fixe";
     return o.names[v];
 }
 
 // The command of a Moves row: the stick's up and down under their neutral.
 Runs command_label(int line) {
-    static constexpr const char *kLabels[] = {"Ground", "  \u2191", "  \u2193", "Air", "  \u2191", "  \u2193"};
+    static constexpr const char *kLabels[] = {"Sol", "  \u2191", "  \u2193", "Air", "  \u2191", "  \u2193"};
     return plain(kLabels[line % 6]);
 }
 
@@ -2501,7 +2519,7 @@ void set_text(State &t, std::int32_t id, std::string_view text) { set_text(t, id
 // its argument's bytes red, green and blue (and one it does not read).
 Units setup_notice() {
     Units text = {kCodeColour, 0xE6FFu, 0x0032u};
-    add_ascii(text, "Changes are not applied until you choose Apply and Reload.");
+    add_ascii(text, "Les changements s'appliquent après Appliquer et recharger.");
     return text;
 }
 
@@ -2531,14 +2549,14 @@ BindRow bind_row(const State &t, std::int32_t id) {
     r.bound = !names.empty();
     if (t.binding == id) {
         r.value = pad ? "Appuyez sur la manette" : "Appuyez sur le clavier";
-        r.help = pad ? "Press a button on the gamepad. Esc cancels."
-                     : "Press a key on the keyboard, or a mouse button. Esc cancels.";
+        r.help = pad ? "Appuyez sur un bouton de la manette (Échap pour annuler)."
+                     : "Appuyez sur une touche ou un bouton souris (Échap pour annuler).";
         return r;
     }
-    r.value = r.bound ? names : "Aucun";
+    r.value = r.bound ? names : "Aucune";
     if (t.bind_said_row == id && !t.bind_said.empty()) r.help = t.bind_said;
-    else r.help = pad ? "The gamepad button that resets the best combo in the fight."
-                      : "The keyboard key that resets the best combo in the fight.";
+    else r.help = pad ? "Bouton de manette réinitialisant le meilleur combo."
+                      : "Touche clavier réinitialisant le meilleur combo.";
     return r;
 }
 
@@ -2559,8 +2577,8 @@ void fill_page(Guest *g, State &t) {
     };
     switch (t.page) {
     case Page::Pause:
-        row(kRowReturn, t.return_help, plain("Return to Game"));
-        row(kRowRetry, kHelpRetry, plain("Retry"));
+        row(kRowReturn, t.return_help, plain("Reprendre la partie"));
+        row(kRowRetry, kHelpRetry, plain("Recommencer"));
         set_text(t, kHelpRetry, *pause_text(kHelpRetry));
         for (const std::int32_t id : kPauseRows) {
             // Load state dim, without Cross, while nothing is saved.
@@ -2641,7 +2659,7 @@ void fill_page(Guest *g, State &t) {
         break;
     case Page::Gauges:
         // Each row a gauge's name, then its value for you and for the
-        // opponent, under the titles "You" and "Opponent".
+        // opponent, under the titles "Vous" and "Adversaire".
         for (const std::int32_t id : kGaugesRows) {
             const Option &o = *option_of_row(id);
             const int v = value_of(s, id, t.column);
@@ -2666,10 +2684,10 @@ void fill_page(Guest *g, State &t) {
             r.value_count = 1;
             r.across = true;
             r.now = m.form == m.now;
-            Units text = units_of("The attacks used in ");
+            Units text = units_of("Attaques utilisées en ");
             const Units bare = without_sizes(name);
             text.insert(text.end(), bare.begin(), bare.end());
-            add_ascii(text, r.now ? ", the one in use now." : ".");
+            add_ascii(text, r.now ? ", actuellement actif." : ".");
             set_text(t, help, std::move(text));
         }
         std::uint8_t keys[12];
@@ -2695,7 +2713,7 @@ void fill_page(Guest *g, State &t) {
             if (!ta::has_branches(opener, abilities, form)) continue;
             const std::array<std::uint8_t, 2> two = ta::branches_of(read_branches(g, m.row, line), opener, abilities);
             const Units from = without_sizes(attack_name(g, m.character, opener));
-            PanelRow &b = row(kFirstBranch + line, help_of(kFirstBranch + line, Page::Moves), plain("    Branch", true));
+            PanelRow &b = row(kFirstBranch + line, help_of(kFirstBranch + line, Page::Moves), plain("    Suite", true));
             b.value_count = 2;
             for (int type = 0; type < 2; ++type) {
                 const std::uint8_t key = two[static_cast<std::size_t>(type)];
@@ -2704,14 +2722,14 @@ void fill_page(Guest *g, State &t) {
                     b.values[type] = text_runs(attack_name(g, m.character, key), key == ta::kEmpty);
                     b.info[type] = attack_info(g, t, m.character, key);
                     help = without_sizes(attack_name(g, m.character, key));
-                    add_ascii(help, type == ta::kHp ? ": HP branch of " : ": Bravery branch of ");
+                    add_ascii(help, type == ta::kHp ? " : suite PV de " : " : suite Bravoure de ");
                     help.insert(help.end(), from.begin(), from.end());
                     add_ascii(help, ".");
                 } else {
                     b.values[type] = plain("-", true);
                     b.closed[type] = true;
                     help = from;
-                    add_ascii(help, type == ta::kHp ? " has no HP branch." : " has no Bravery branch.");
+                    add_ascii(help, type == ta::kHp ? " n'a pas de suite PV." : " n'a pas de suite Bravoure.");
                 }
                 set_text(t, branch_help(t, type, line), std::move(help));
             }
@@ -2739,15 +2757,15 @@ void fill_page(Guest *g, State &t) {
             r.info[0] = attack_info(g, t, m.character, t.picks[i]);
             Units help;
             if (t.pick_type >= 0) {
-                help = units_of(t.pick_type == ta::kHp ? "HP branch of " : "Bravery branch of ");
+                help = units_of(t.pick_type == ta::kHp ? "Suite PV de " : "Suite Bravoure de ");
                 help.insert(help.end(), from.begin(), from.end());
                 add_ascii(help, ".");
             } else {
-                help = units_of(t.pick_slot >= 6 ? "HP attack " : "Bravery attack ");
+                help = units_of(t.pick_slot >= 6 ? "Attaque PV " : "Attaque Bravoure ");
                 const Units command = command_help(t.pick_slot);
                 help.insert(help.end(), command.begin(), command.end());
             }
-            if (t.picks[i] == now) add_ascii(help, " Equipped now.");
+            if (t.picks[i] == now) add_ascii(help, " Équipée.");
             set_text(t, kFirstPickHelp + at, std::move(help));
         }
         break;
@@ -3173,7 +3191,7 @@ void display_draw();
 // The four face signs as words: the game's help line has no such letters.
 std::string signs_as_words(std::string text) {
     static constexpr const char *kSigns[][2] = {
-        {"○", "Circle"}, {"×", "Cross"}, {"□", "Square"}, {"△", "Triangle"}};
+        {"○", "Rond"}, {"×", "Croix"}, {"□", "Carré"}, {"△", "Triangle"}};
     for (const auto &sign : kSigns)
         for (std::size_t at; (at = text.find(sign[0])) != std::string::npos;)
             text.replace(at, std::strlen(sign[0]), sign[1]);
@@ -3234,7 +3252,7 @@ bool bind_frame() {
         display_draw();
         return true;
     }
-    t.bind_said = wrong_device ? "That was a gamepad button. Use Reset combo (gamepad) for it." : bind_result(change, pad);
+    t.bind_said = wrong_device ? "C'était un bouton manette. Utilisez Réinit. combo (manette)." : bind_result(change, pad);
     t.bind_said_row = t.binding;
     t.binding = 0;
     ++t.bind_help;
@@ -3441,7 +3459,7 @@ void run_selected(Guest *g, const decomp::CallState &in, GuestRegs &out) {
         t.want_load_start = false;
         t.keep_attacks = false;
         out.v0 = kLeaveEvent;
-        std::printf("[training] pause: %s\n", id == kRowExit ? "Exit Training" : "Change fighters");
+        std::printf("[training] pause: %s\n", id == kRowExit ? "Quitter l'entraînement" : "Changer de combattants");
     } else if (id == kRowApply) {
         if (apply_setup(g, t)) {
             t.leave = Leave::Reload;
@@ -3480,7 +3498,7 @@ constexpr std::uint32_t kExitSlots = 0x744u, kExitLoadsMenu = 0x750u;
 constexpr unsigned kLeaveTimeout = 300u;  // 10 s
 
 const char *leave_name(Leave leave) {
-    return leave == Leave::Exit ? "Exit Training" : leave == Leave::Reload ? "Apply and Reload" : "Change fighters";
+    return leave == Leave::Exit ? "Quitter l'entraînement" : leave == Leave::Reload ? "Appliquer et recharger" : "Changer de combattants";
 }
 
 // The pause drawn for large screens (steps 11 and 12). The game draws its
@@ -3929,10 +3947,10 @@ std::uint32_t dummy_buttons(const psprecomp::GuestMemory &m, State &t, const Set
             t.chase_pending = s.chase != Chase::None;
             if (t.chase_pending) {
                 t.chase_wait = chase_press_read(t, s, hp);
-                std::printf("[training] chase: your %s attack %d, the dummy dodges %u reads in\n", hp ? "HP" : "Bravery",
+                std::printf("[training] chase: your %s attack %d, the dummy dodges %u reads in\n", hp ? "PV" : "Bravoure",
                             player, t.chase_wait);
             } else {
-                std::printf("[training] chase: your %s attack %d, the dummy does not dodge\n", hp ? "HP" : "Bravery",
+                std::printf("[training] chase: your %s attack %d, the dummy does not dodge\n", hp ? "PV" : "Bravoure",
                             player);
             }
         }
@@ -4087,7 +4105,7 @@ void feed_opponent(psprecomp::GuestMemory &m, State &t, std::uint32_t one, std::
 // +0x08 the HP damage, +0x0C the maximum HP, the short at +0x14 the Bravery,
 // the floats at +0x18 the EX gauge (0 to 10,000) and +0x1C the Assist gauge
 // (two levels of 5,000: battle 0x08B3418C and 0x08B341E8; only with an
-// assist, fighter +0x12AC). Max HP, HP Infinite and Assist "Does not drain"
+// assist, fighter +0x12AC). Max HP, HP Infinite and Assist "Sans baisse"
 // hold at every read; the rest are set at the refill time: at once, when a
 // combo ends (neither fighter in a hit's reaction, motions 500 to 999, for
 // kQuietReads), or on a reset (the fight's snapshot saved or loaded). A
@@ -4448,7 +4466,7 @@ struct Shown {
     bool split = false;  // drawn split: a half for each player
     bool has_combo = false, combo_live = false, has_best = false;
     Combo combo, best;
-    std::string notice;  // "State saved", for a moment
+    std::string notice;  // "État sauvegardé", for a moment
     float notice_alpha = 0.0f;
 };
 
@@ -4620,7 +4638,7 @@ PauseView pause_view(const psprecomp::GuestMemory &m, const State &t) {
     v.places = page_places(t.page);
     switch (t.page) {
     case Page::Pause:
-        v.prompts = {{kCross, "Choose"}, {kCircle, "Close"}};
+        v.prompts = {{kCross, "Choisir"}, {kCircle, "Fermer"}};
         if (t.rows[static_cast<std::size_t>(t.cursor)].closed[0]) v.prompts.erase(v.prompts.begin());
         break;
     case Page::Setup: {
@@ -4628,7 +4646,7 @@ PauseView pause_view(const psprecomp::GuestMemory &m, const State &t) {
         // open a page or do what they say with Cross.
         const PanelRow &chosen = t.rows[static_cast<std::size_t>(t.cursor)];
         const bool value = chosen.id == kRowSetupStage || chosen.id == kRowSetupRules || chosen.id == kRowSetupJudgment;
-        v.prompts = {{value ? 0u : kCross, value ? "Change" : "Choose"}, {kCircle, "Close"}};
+        v.prompts = {{value ? 0u : kCross, value ? "Changer" : "Choisir"}, {kCircle, "Fermer"}};
         if (chosen.closed[0]) v.prompts.erase(v.prompts.begin());
         v.arrows = true;
         v.no_arrows = !value || chosen.closed[0];
@@ -4640,35 +4658,35 @@ PauseView pause_view(const psprecomp::GuestMemory &m, const State &t) {
         const PanelRow &chosen = t.rows[static_cast<std::size_t>(t.cursor)];
         const bool value = option_of_row(chosen.id) != nullptr;
         const bool binds = chosen.id == kRowResetButton || chosen.id == kRowResetKey;
-        v.prompts = {{value ? 0u : kCross, value ? "Change" : binds ? "Set" : "Choose"},
-                     {kTriangle, "Restore defaults"},
-                     {kCircle, "Close"}};
+        v.prompts = {{value ? 0u : kCross, value ? "Changer" : binds ? "Définir" : "Choisir"},
+                     {kTriangle, "Par défaut"},
+                     {kCircle, "Fermer"}};
         if (chosen.closed[0]) v.prompts.erase(v.prompts.begin());
-        if (binds && chosen.bound) v.prompts.insert(v.prompts.begin() + 1, {kSquare, "Remove"});
+        if (binds && chosen.bound) v.prompts.insert(v.prompts.begin() + 1, {kSquare, "Retirer"});
         if (t.binding != 0) v.prompts.clear();
         v.arrows = true;
         v.no_arrows = !value;
         break;
     }
     case Page::Gauges:
-        v.prompts = {{kCross, "Next value"}, {kSquare, "Value before"}, {kTriangle, "Restore defaults"}, {kCircle, "Close"}};
-        v.titles = {{1, "You"}, {2, "Opponent"}};
+        v.prompts = {{kCross, "Valeur suivante"}, {kSquare, "Valeur précédente"}, {kTriangle, "Par défaut"}, {kCircle, "Fermer"}};
+        v.titles = {{1, "Vous"}, {2, "Adversaire"}};
         v.column = t.column & 1;
         break;
     case Page::Moves: {
         const PanelRow &chosen = t.rows[static_cast<std::size_t>(t.cursor)];
-        std::string change = "Choose an attack";
+        std::string change = "Choisir une attaque";
         if (chosen.id == kRowForm && !chosen.name.empty()) {
-            change = "Change " + chosen.name.front().text;
+            change = "Changer " + chosen.name.front().text;
             for (std::size_t i = 7u; i < change.size(); ++i)
                 if (change[i] >= 'A' && change[i] <= 'Z') change[i] = static_cast<char>(change[i] - 'A' + 'a');
         }
         v.prompts = {{chosen.id == kRowForm ? 0u : kCross, change},
-                     {kSquare, t.move_side == 0 ? "Opponent's attacks" : "Your attacks"},
-                     {kTriangle, "Default moveset"},
-                     {kCircle, "Close"}};
+                     {kSquare, t.move_side == 0 ? "Attaques adverses" : "Vos attaques"},
+                     {kTriangle, "Attaques par défaut"},
+                     {kCircle, "Fermer"}};
         if (chosen.closed[t.column & 1]) v.prompts.erase(v.prompts.begin());  // a branch cell with nothing to choose
-        v.titles = {{0, t.move_side == 0 ? "You" : "Opponent"}, {1, "Bravery", kCircle}, {2, "HP", kSquare}};
+        v.titles = {{0, t.move_side == 0 ? "Vous" : "Adversaire"}, {1, "Bravoure", kCircle}, {2, "PV", kSquare}};
         v.column = t.column & 1;
         v.head = headed(t, t.page);
         v.about = chosen.info[t.column & 1];
@@ -4677,25 +4695,25 @@ PauseView pause_view(const psprecomp::GuestMemory &m, const State &t) {
     case Page::Picker: {
         static constexpr const char *kSticks[] = {"", " ↑", " ↓"};
         v.heading = std::string(t.move_side == 0 ? "Your attacks > " : "Opponent's attacks > ") +
-                    (t.pick_form.empty() ? "" : t.pick_form + " > ") + (t.pick_slot % 6 < 3 ? "Ground" : "Air") +
+                    (t.pick_form.empty() ? "" : t.pick_form + " > ") + (t.pick_slot % 6 < 3 ? "Sol" : "Air") +
                     kSticks[t.pick_slot % 3];
         v.heading_button = t.pick_slot >= 6 ? kSquare : kCircle;
         if (t.pick_type >= 0) {
-            v.heading += " > " + t.pick_from + " > " + (t.pick_type == ta::kHp ? "HP branch" : "Bravery branch");
+            v.heading += " > " + t.pick_from + " > " + (t.pick_type == ta::kHp ? "Suite PV" : "Suite Bravoure");
             v.heading_button = t.pick_type == ta::kHp ? kSquare : kCircle;
         }
-        v.prompts = {{kCross, "Equip"}, {kCircle, "Back"}};
+        v.prompts = {{kCross, "Équiper"}, {kCircle, "Retour"}};
         v.about = t.rows[static_cast<std::size_t>(t.cursor)].info[0];
         break;
     }
     case Page::Fighters:
-        v.heading = t.setup_side == 0 ? "Your fighter" : "Opponent";
-        v.prompts = {{kCross, "Choose"}, {0u, "Look"}, {kCircle, "Back"}};
+        v.heading = t.setup_side == 0 ? "Votre combattant" : "Adversaire";
+        v.prompts = {{kCross, "Choisir"}, {0u, "Tenue"}, {kCircle, "Retour"}};
         v.arrows = true;
         break;
     case Page::Assists:
-        v.heading = t.setup_side == 0 ? "Your assist" : "Opponent's assist";
-        v.prompts = {{kCross, "Choose"}, {0u, "Look"}, {kCircle, "Back"}};
+        v.heading = t.setup_side == 0 ? "Votre soutien" : "Soutien adverse";
+        v.prompts = {{kCross, "Choisir"}, {0u, "Tenue"}, {kCircle, "Retour"}};
         if (tas::character_of(assist_row_at(t)) == tas::kNone) v.prompts.erase(v.prompts.begin() + 1);
         v.arrows = true;
         v.about = t.rows[static_cast<std::size_t>(t.cursor)].info[0];
@@ -4775,9 +4793,9 @@ std::string with_commas(std::int64_t n) {
 }
 
 std::string combo_text(const Combo &k) {
-    std::string s = std::to_string(k.hits) + (k.hits == 1 ? " hit" : " hits");
-    if (k.brave > 0) s += ", " + with_commas(k.brave) + " Bravery";
-    if (k.hp > 0) s += ", " + with_commas(k.hp) + " HP";
+    std::string s = std::to_string(k.hits) + (k.hits == 1 ? " coup" : " coups");
+    if (k.brave > 0) s += ", " + with_commas(k.brave) + " Bravoure";
+    if (k.hp > 0) s += ", " + with_commas(k.hp) + " PV";
     return s;
 }
 
@@ -5022,18 +5040,18 @@ float draw_damage(const Canvas &c, const Shown &s, float right_edge, float first
         std::string extra;  // in yellow after it
     };
     std::vector<Line> lines;
-    if (s.has_hit) lines.push_back({"Last hit: " + with_commas(s.hit) + (s.hit_hp ? " HP" : " Bravery"), ""});
+    if (s.has_hit) lines.push_back({"Dernier : " + with_commas(s.hit) + (s.hit_hp ? " PV" : " Bravoure"), ""});
     if (s.has_combo) {
-        lines.push_back({"Combo: " + combo_text(s.combo), s.combo.brave_break ? "  Brave Break" : ""});
+        lines.push_back({"Combo : " + combo_text(s.combo), s.combo.brave_break ? "  Bris de Bravoure" : ""});
         // EX and Assist gained, when the combo gained any.
         const bool ex = s.combo.ex >= 50.0f, assist = s.assist && s.combo.assist >= 50.0f;
         if (ex || assist) {
             std::string gained = ex ? "EX +" + percent(s.combo.ex) : "";
-            if (assist) gained += (ex ? ", Assist +" : "Assist +") + percent(s.combo.assist);
+            if (assist) gained += (ex ? ", Soutien +" : "Soutien +") + percent(s.combo.assist);
             lines.push_back({gained, ""});
         }
     }
-    if (s.has_best) lines.push_back({"Best combo: " + combo_text(s.best), ""});
+    if (s.has_best) lines.push_back({"Meilleur : " + combo_text(s.best), ""});
     // Smaller where the longest line would pass the left edge given.
     float size = kTextSize * c.sy, widest = 0.0f;
     for (const Line &l : lines) widest = std::max(widest, text_width(c, size, l.text + l.extra));
@@ -5062,7 +5080,7 @@ void fade_from(ImDrawList *draw, int from, float alpha) {
     }
 }
 
-// A notice over the fight, at the top in the middle ("State saved"), fading
+// A notice over the fight, at the top in the middle ("État sauvegardé"), fading
 // out over its last reads.
 constexpr float kNoticeTop = 44.0f, kNoticeSize = 12.0f;
 
@@ -5847,7 +5865,7 @@ void save_or_load_state(psprecomp::Runtime &rt, State &t) {
         t.state_waits = 0u;
         t.state_music = music;
         t.state_shot = portablekit::snapshot::save(rt);
-        t.notice = "State saved";
+        t.notice = "État sauvegardé";
         t.notice_reads = kNoticeReads;
     } else if (load) {
         const bool kept = keep_music(m, t.state_music);
