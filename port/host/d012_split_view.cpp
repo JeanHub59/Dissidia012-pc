@@ -18,8 +18,8 @@
 //
 // The two lights that follow the camera are set again for each view
 // (camera_lights). Nothing else of section 2.3 is handled yet.
-// While a scripted or event camera is in charge (intros, EX Bursts) there is
-// no second view.
+// An EX Burst and the fight's ending have no second view (run_split_task). In
+// the intro view 2 shows player 1 while view 1 shows player 2 (view2_slot).
 //
 // The task is added from an override of the camera manager's draw-task thunk
 // (battle 0x08B3C43C), which runs every battle frame inside the battle's task
@@ -91,6 +91,7 @@ constexpr std::uint32_t kCursorEnable = 0x08B41B40u;     // (part, shown)
 constexpr std::uint32_t kPlayer2Cursor = 0x08800400u;
 // View 2's eye (a vec4), made there for the view's eye setter.
 constexpr std::uint32_t kView2Eye = 0x08800600u;
+constexpr std::uint32_t kView2At = 0x08800610u;
 constexpr std::uint32_t kVec4Copy = 0x089A3868u;         // (out, in)
 constexpr std::uint32_t kMatrixApplyProjected = 0x089A4AF8u;  // (out, matrix, vec4)
 constexpr std::uint32_t kViewProjection = 0x830u;        // gfx: view x projection
@@ -1977,8 +1978,55 @@ void run_camera_draw_thunk(Guest *g, const decomp::CallState &, GuestRegs &) {
     if (split_on() || state().open) add_task(g);
 }
 
-// The opponent's camera slot in the manager, or -1.
-int opponent_slot(Guest *g, std::uint32_t manager) {
+// The battle's intro: its director (battle *0x08B11E28) has +0x94 at 1 from the
+// stage's start (battle 0x08B0DB90) until the last shot is over or skipped
+// (0x08B0DEA0). The game runs camera scripts for it, a shot at a time; each
+// shot follows the player or the opponent, puts both fighters' cameras in the
+// same place about their own fighter and switches the followed one's on
+// (0x08B11B50, 0x08B10210).
+constexpr std::uint32_t kIntroDirector = 0x08B11E28u;
+
+bool intro_running(Guest *g) {
+    const gaddr director = g_ld32(g, kIntroDirector);
+    return director != 0u && g_ld32(g, director + 0x94u) == 1u;
+}
+
+// Whether the intro is on a shot of player 2's fighter, by the cameras'
+// switches (camera +0x125): view 1 shows player 2 then, as player 1's
+// opponent, so view 2 has player 1.
+bool intro_shows_player2(Guest *g, gaddr field) {
+    if (!intro_running(g)) return false;
+    const auto switched_on = [&](std::uint32_t slot_offset) {
+        const gaddr fighter = g_ld32(g, field + slot_offset);
+        const gaddr camera = fighter != 0u ? g_ld32(g, fighter + 0x5ACu) : 0u;
+        return camera != 0u && g_ld8(g, camera + 0x125u) == 1u;
+    };
+    return switched_on(0x3Cu) && !switched_on(0x38u);
+}
+
+// Each character has a camera of their own for the intro's shots, made for the
+// whole screen: Jecht's has him 14 degrees to the right of the middle, most of
+// him past the edge of a half. While view 2 shows player 1's fighter there, it
+// turns towards the fighter by what is over kIntroAside, about the vertical.
+constexpr float kIntroAside = 5.0f * 3.14159265f / 180.0f;
+
+void intro_turn_view2(Guest *g, gaddr field, const float eye[4], float at[4]) {
+    const gaddr fighter = g_ld32(g, field + 0x38u);
+    if (fighter == 0u) return;
+    float place[3];
+    std::memcpy(place, g_ptr(g, fighter + 0x30u, 12u), 12u);
+    const float ax = at[0] - eye[0], az = at[2] - eye[2], fx = place[0] - eye[0], fz = place[2] - eye[2];
+    const float aside = std::atan2(ax * fz - az * fx, ax * fx + az * fz);
+    if (!std::isfinite(aside) || std::fabs(aside) <= kIntroAside) return;
+    const float turn = aside - std::copysign(kIntroAside, aside);
+    const float c = std::cos(turn), n = std::sin(turn);
+    at[0] = eye[0] + ax * c - az * n;
+    at[2] = eye[2] + ax * n + az * c;
+}
+
+// View 2's camera slot in the manager, or -1: the opponent's, or player 1's
+// while the intro shows player 2 in view 1.
+int view2_slot(Guest *g, std::uint32_t manager) {
     const std::uint32_t field = g_ld32(g, kBattleManager);
     if (field == 0u) return -1;
     // D012_SPLIT_SAME_VIEW=1, a test switch: the second view from player 1's
@@ -1987,7 +2035,7 @@ int opponent_slot(Guest *g, std::uint32_t manager) {
         const char *text = std::getenv("D012_SPLIT_SAME_VIEW");
         return text != nullptr && *text != '\0' && std::strcmp(text, "0") != 0;
     }();
-    const std::uint32_t fighter = g_ld32(g, field + (same ? 0x38u : 0x3Cu));
+    const std::uint32_t fighter = g_ld32(g, field + (same || intro_shows_player2(g, field) ? 0x38u : 0x3Cu));
     if (fighter == 0u) return -1;
     const std::uint32_t camera = g_ld32(g, fighter + 0x5ACu);
     if (camera == 0u) return -1;
@@ -2382,7 +2430,7 @@ struct FighterFadeSaved {
 void step_fighter_fade_view2(Guest *g, gaddr manager) {
     State &s = state();
     if (s.owner == 0u || g_ld8(g, manager + 0x8BCu) != 1u) return;
-    const int slot = opponent_slot(g, manager);
+    const int slot = view2_slot(g, manager);
     if (slot < 0) return;
     const gaddr camera = g_ld32(g, manager + 0x6D0u + 4u * static_cast<std::uint32_t>(slot));
     if (camera == 0u) return;
@@ -3082,7 +3130,7 @@ void run_split_task(Guest *g, const decomp::CallState &in, GuestRegs &) {
         if (s.cursor2) g_call2(g, kCursorShow, kPlayer2Cursor + 8u, 0u);
         return;
     }
-    const int slot = opponent_slot(g, manager);
+    const int slot = view2_slot(g, manager);
     if (slot < 0) return;
     // View 2 goes into a display list of its own (view2_list). Without one,
     // the frame's list must hold a second view about as long as the first:
@@ -3140,7 +3188,10 @@ void run_split_task(Guest *g, const decomp::CallState &in, GuestRegs &) {
             if (length > 0.0f && std::isfinite(back))
                 for (int k = 0; k < 3; ++k) eye[k] -= d[k] / length * back;
         }
+        const gaddr battle = g_ld32(g, kBattleManager);
+        if (intro_shows_player2(g, battle)) intro_turn_view2(g, battle, eye, at);
         std::memcpy(g_ptr(g, kView2Eye, 16u), eye, 16u);
+        std::memcpy(g_ptr(g, kView2At, 16u), at, 16u);
     }
     // D012_TRACE_VIEWS=1: every 15 frames, both views' eye and look-at and
     // both fighters' positions (fighter +0x30).
@@ -3168,14 +3219,14 @@ void run_split_task(Guest *g, const decomp::CallState &in, GuestRegs &) {
         std::printf("[views] split %llu view1 eye %s at %s | view2 eye %s at %s | p1 %s p2 %s | modes %s %s "
                     "mgr 804=%d 80c=%X 8b8=%d\n",
                     static_cast<unsigned long long>(s.frames), vec(manager + 0x40u).c_str(), vec(manager + 0x50u).c_str(),
-                    vec(kView2Eye).c_str(), vec(blended + 0x120u).c_str(),
+                    vec(kView2Eye).c_str(), vec(kView2At).c_str(),
                     f1 != 0u ? vec(f1 + 0x30u).c_str() : "-", f2 != 0u ? vec(f2 + 0x30u).c_str() : "-",
                     modes(f1).c_str(), modes(f2).c_str(), g_ld32s(g, manager + 0x804u), g_ld32(g, manager + 0x80Cu),
                     g_ld32s(g, manager + 0x8B8u));
         std::fflush(stdout);
     }
     g_call2(g, kViewSetEye, manager, kView2Eye);
-    g_call2(g, kViewSetAt, manager, blended + 0x120u);
+    g_call2(g, kViewSetAt, manager, kView2At);
     g_call2(g, kViewSetUp, manager, blended + 0x130u);
     g_call1(g, kViewBuild, manager);
     g_call_f4(g, kProjectionSetFov, fov * fov_scale(), manager + 0xC0u, 0u, 0u, 0u);

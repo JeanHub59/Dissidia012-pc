@@ -37,7 +37,7 @@ bottom of the screen. The cancel button closes the pause. Training keeps your se
 | **Battle Setup** | Your fighter and assist, the opponent and its assist, the stage, the rules and the Judgment, then **Apply and Reload** and **Reset to Current** (see below) |
 | **Opponent** | **Opponent**: Dummy, CPU or Controller 2. **Split screen** (On, Off; Off at first), there while the opponent is Controller 2. **Stance**: Stand or Jump. **Defence**: None, Block, Dodge, Block after a hit, Dodge after a hit or Random. **Aerial recovery**: Off, Right away or Random (the dummy recovers in the air when a Bravery attack knocks it away; an HP attack's knock-away cannot be recovered from). **Chase**: None, Perfect or Random (when you chase the dummy, it never dodges, dodges each chase attack at the right time, or dodges with random timing so some attacks land). **CPU strength** and **CPU type**. **Start**: Normal, or Swapped (the fighters start in each other's places) |
 | **Gauges** | Two columns, you and the opponent: **HP** (Normal, Refill, Infinite), **Max HP**, **Bravery**, **EX**, **Assist**, and **Refill**, when they are set again (right away, when the combo ends, or only when the fight starts again) |
-| **Display** | **Input display** (Off, You, Opponent, Both), **Damage info** (On, Off) and **Pause size**: how big the pause menu is drawn (Small, Medium, Large or Original, the game's own size; Medium at first). **Reset best combo**, and the button and the key that do it in the fight: **Reset combo button** and **Reset combo key** (none at first) |
+| **Display** | **Input display** (Off, You, Opponent, Both), **Damage info** (On, Off) and **Pause size**: how big the pause menu is drawn (Small, Medium, Large or Original, the game's own size; Medium at first). **Reset best combo**, and what does it in the fight: **Reset combo (gamepad)** and **Reset combo (keyboard)** (none at first) |
 | **Moves** | Your Bravery and HP attacks for each command: on the ground and in the air, with the stick neutral, up and down. Square shows the opponent's |
 
 On the Opponent and Display tabs, left and right change the value. On the Gauges tab, the D-pad moves between the
@@ -96,14 +96,16 @@ for the Dummy and Controller 2 (not for the CPU).
 
 While the game is paused, both are behind the pause menu: the menu hides what it covers.
 
-**Resetting the best combo.** Choose **Reset best combo** on the Display tab. To do it in the fight, give it a button
-or a key: choose **Reset combo button** or **Reset combo key**, then press the one you want. Esc cancels, and Square
-takes it off again. The same button and key are on the port menu's **Controls** page, as **Reset best combo
+**Resetting the best combo.** Choose **Reset best combo** on the Display tab. To do it in the fight, give it a
+button of its own: **Reset combo (gamepad)** takes a button on your gamepad, and **Reset combo (keyboard)** a key on
+your keyboard or a mouse button. Choose the row, then press the one you want. Esc cancels, and Square takes it off
+again. You can set both. They are also on the port menu's **Controls** page, as **Reset best combo
 (Training)** under Gamepad buttons and under Keys and mouse buttons. Outside Training they do nothing.
 
 A button or key that another control had moves to the reset, and the pause says so. One that is the only button of ×,
-○ or the like stays where it is. A D-pad direction is shared instead: in Training's fight it resets the combo, and in
-the pause, the menus and every other fight it is the D-pad.
+○ or the like stays where it is. L2 and R2 can be shared with the reset, and so can a D-pad direction: in Training's
+fight it resets the combo, and in the pause, the menus and every other fight it is the D-pad. The full list is in
+[Which buttons can be shared](gamepad-buttons.md#which-buttons-can-be-shared).
 
 ## Good to know
 
