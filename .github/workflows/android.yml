@@ -21,7 +21,8 @@ jobs:
           commit="$(sed -n 's/^kit_commit=//p' tools/port/macos_build.sh)"
           mkdir -p tools/local/port
           git init -q tools/local/port/PortableKit
-          git -C tools/local/port/PortableKit fetch -q --depth 1 https://github.comTeamGDB/PortableKit.git "$commit"
+          kit_repo="https://github.com"
+          git -C tools/local/port/PortableKit fetch -q --depth 1 "$kit_repo" "$commit"
           git -C tools/local/port/PortableKit checkout -q FETCH_HEAD
           git -C tools/local/port/PortableKit -c user.name=build -c user.email=build@localhost \
             am -q --keep-cr --whitespace=nowarn "$PWD"/port/portablekit-patches/0*.patch
@@ -36,7 +37,8 @@ jobs:
           for t in cmake ninja glslangValidator; do ln -sfn "$(command -v $t)" "$HOME/d012-linux/hosttools/bin/$t"; done
           source tools/local/port/PortableKit/packaging/sources.sh
           curl -fSL -o "$HOME/d012-linux/sources/SDL3-$SDL3_VERSION.tar.gz" "$SDL3_URL"
-          curl -fSL -o "$HOME/d012-linux/sources/ffmpeg-$FFMPEG_VERSION.tar.xz" "$FFMPEG_URL" || true
+          curl -fSL -o "$HOME/d012-linux/sources/NotoSansCJKjp-Regular.otf" "$NOTO_CJK_URL"
+          curl -fSL -o "$HOME/d012-linux/sources/NotoSansCJK-LICENSE.txt" "$NOTO_CJK_LICENSE_URL"
 
       - name: Build Android runtime and on-device compiler
         run: |
