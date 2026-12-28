@@ -21,7 +21,7 @@ jobs:
           commit="$(sed -n 's/^kit_commit=//p' tools/port/macos_build.sh)"
           mkdir -p tools/local/port
           git init -q tools/local/port/PortableKit
-          git -C tools/local/port/PortableKit fetch -q --depth 1 https://github.com "$commit"
+          git -C tools/local/port/PortableKit fetch -q --depth 1 https://github.comTeamGDB/PortableKit.git "$commit"
           git -C tools/local/port/PortableKit checkout -q FETCH_HEAD
           git -C tools/local/port/PortableKit -c user.name=build -c user.email=build@localhost \
             am -q --keep-cr --whitespace=nowarn "$PWD"/port/portablekit-patches/0*.patch
