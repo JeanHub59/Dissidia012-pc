@@ -179,9 +179,14 @@ std::vector<std::uint8_t> encode(const Track &track) {
     const std::uint16_t format = format_of(track);
     const bool moves = format >= 2u;
     w.u16(format);
-    // Only a track that says more than rules 1 can is of rules 2.
-    w.u16((track.rules.switches & kOwnWalks) != 0u ? std::uint16_t{2u} : track.rules_version);
-    w.u32(track.rules.switches);
+    // Only a track that says more than rules 1 can is of rules 2, and only
+    // one with a dash by its own key, held as rules 3 holds it, of rules 3.
+    std::uint32_t switches = track.rules.switches;
+    if ((moves_made(track) & kDashMove) == 0u) switches &= ~kDashHeld;
+    w.u16((switches & kDashHeld) != 0u   ? std::uint16_t{3u}
+          : (switches & kOwnWalks) != 0u ? std::uint16_t{2u}
+                                         : track.rules_version);
+    w.u32(switches);
     w.f32(track.rules.dead_zone);
     w.f32(track.rules.follow_degrees);
     w.f32(track.rules.game_dead_zone);
@@ -239,6 +244,7 @@ DecodeResult decode(std::span<const std::uint8_t> bytes) {
     Track &t = result.track;
     t.rules.switches = r.u32();
     if (t.rules_version < 2u) t.rules.switches &= ~(kOwnWalks | kAnalogWalk1);
+    if (t.rules_version < 3u) t.rules.switches &= ~kDashHeld;
     t.rules.dead_zone = r.f32();
     t.rules.follow_degrees = r.f32();
     t.rules.game_dead_zone = r.f32();

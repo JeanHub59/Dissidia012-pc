@@ -3812,6 +3812,13 @@ void test_combo_moves() {
                shift_button(0x08B36C84u, PAD_HELD) == 0u,
            "combo moves: no other query is, the block's (battle 0x08B36C84) among them");
     expect(std::string(kMoves[kParadigmShift].key) == "paradigm_shift", "combo moves: Paradigm Shift's place");
+    // The dash's key keeps its dash going: the hold check's two queries and no other.
+    expect(std::string(kMoves[kDash].key) == "dash" && asks_dash_hold(kDashAsksPressed, PAD_PRESSED) &&
+               asks_dash_hold(kDashAsksHeld, PAD_HELD),
+           "combo moves: the check that keeps a dash going is answered");
+    expect(!asks_dash_hold(kDashAsksPressed, PAD_HELD) && !asks_dash_hold(kDashAsksHeld, PAD_PRESSED) &&
+               !asks_dash_hold(0x08B30D48u, PAD_PRESSED) && !asks_dash_hold(0x08B30DF0u, PAD_HELD),
+           "combo moves: no other query for triangle is");
     for (std::size_t i = 0; i < kMoves.size(); ++i)
         expect(together_only(rows, kMoves[i].buttons) == want[i] << 32,
                std::string("combo moves: ") + kMoves[i].key + "'s key gives its move alone");
@@ -4093,6 +4100,22 @@ void test_replay_track() {
     replay_test::same_track(shifted_back.track, shifted, "replay track: Paradigm Shift round trips");
     static_assert((1u << d012::combo_moves::kMoves.size()) - 1u == 0x7Fu && kFormat2Moves == 0x3Fu && kR2Held == 0x80u,
                   "a new move needs a new format, and R2 has the last bit");
+    // A dash by its own key, which holding the key keeps going: rules 3. Without the switch, a track of before.
+    Track dashed = moved;
+    dashed.moves[1][18].moves = kDashMove;
+    expect(encode(dashed)[6] == 1u, "replay track: a dash from before the key held one stays rules 1");
+    dashed.rules.switches |= kDashHeld;
+    const std::vector<std::uint8_t> dashed_bytes = encode(dashed);
+    const DecodeResult dashed_back = decode(dashed_bytes);
+    expect(dashed_bytes[6] == 3u && dashed_back.status == Decoded::Ok &&
+               (dashed_back.track.rules.switches & kDashHeld) != 0u,
+           "replay track: a dash by its held key is rules 3 (" + dashed_back.reason + ")");
+    Track undashed = moved;
+    undashed.rules.switches |= kDashHeld;
+    const DecodeResult undashed_back = decode(encode(undashed));
+    expect(encode(undashed)[6] == 1u && (undashed_back.track.rules.switches & kDashHeld) == 0u,
+           "replay track: with no dash by its key a track is still rules 1, for older copies");
+    static_assert(kDashMove == 1u << d012::combo_moves::kDash);
     // A disc mod's R2 held: format 4.
     Track held_r2 = t;
     held_r2.moves[0].assign(12u, MoveSlot{});

@@ -155,6 +155,7 @@ void note_rules(Guest *g, Rules &rules) {
     if (decomp::analog_in_battle()) rules.switches |= kAnalogWalk;
     if (camera::enabled()) rules.switches |= kStickCamera;
     if (camera::mouse_enabled()) rules.switches |= kMouseCamera;
+    rules.switches |= kDashHeld;
     rules.dead_zone = decomp::stick_dead_zone();
     rules.follow_degrees = camera::follow_degrees();
     // A Communication Mode battle: no fighter on the game's own exchange

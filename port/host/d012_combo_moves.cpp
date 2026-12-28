@@ -3,6 +3,7 @@
 // MIT licence; see port/README.md.
 #include "d012_combo_moves.hpp"
 #include "d012_fight_state.hpp"
+#include "d012_replay.hpp"
 
 #include "../decomp/pad_types.h"
 
@@ -137,6 +138,11 @@ bool answers(Guest *g, gaddr pad, std::uint32_t field, std::uint32_t lo, std::ui
         for (std::size_t i = 0; i < kMoves.size(); ++i) {
             if (i != kParadigmShift && (own & kMoves[i].own_bit) != 0u)
                 actions |= together_only(used, kMoves[i].buttons);
+        }
+        // A dash kept going: triangle, to the check that asks for it alone.
+        if ((own & kMoves[kDash].own_bit) != 0u && asks_dash_hold(from, field)) {
+            const replay::Rules *played = replay::playback_rules(g);
+            if (played == nullptr || (played->switches & replay::kDashHeld) != 0u) actions |= translate(used, kTriangle);
         }
     }
     return ((static_cast<std::uint32_t>(actions) & lo) | (static_cast<std::uint32_t>(actions >> 32) & hi)) != 0u;

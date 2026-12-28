@@ -50,6 +50,11 @@ the bits the pad's own action table gives R and × together and neither alone (t
 or ×'s jump), read from the table each time, so a change the game makes to the table is followed. The answer is made from
 the pad's own state each frame, so rollback and save states need nothing more.
 
+**A held dash.** Holding R + △ makes the dash longer, and since 28 December holding the dash's key or button does
+too. The game starts the dash by the two buttons' bit but keeps it going by △ alone (battle `0x08B31A0C`, which both
+dash movements ask), so the key's dash always ended at its shortest time. Now the key also answers that check's two
+queries, told by where they return to, and no other for △ (`asks_dash_hold`).
+
 - **Online**, the port's link sends the whole 32-bit button word, so both copies see the own bits. A battle on the
   game's own ad hoc exchange (a watched battle with no relay) packs 16 bits; there the keys press their two buttons
   again (`d012_combo_moves.cpp` at the exchange's pad read, main `0x0890D6EC`).
@@ -345,6 +350,12 @@ the virtual pad, scripted, on copies of the Training and replay test saves:
   in a Training fight, shown as `Left Shift` + `Space` and `Left Shift` + `Mouse Left`. C held through Select's
   start again made no dodge; R pressed while C was still held dashed, and C dodged again once let go. Whether the
   held C would have dodged without the change was not run.
+- The held dash (28 December, Training, Jecht, the virtual pad, Dash on L3 against R + △): in the air a dash of 4, 24
+  and 90 reads' hold lasted 21, 31 and 45 reads and went 12.0, 18.4 and 25.6 units, the same for both. On the ground a
+  tap was the same too (27 reads, 9.8 units); a hold ran off the ledge there with either.
+- Its replays: December's format 2 replay (its dashes all taps) played as it did, both fighters at the same place in
+  all 191 logged frames. A new Quick Battle with eight dashes, held 50 or 60 frames, was saved and played back in a
+  fresh run: the same places in all 96 logged frames of the fight, and the hold answered 132 times in both.
 - The port's tests: the move table (which bits each key gives, from table B's rows) and the track's format 2 (round
   trip, format 1 when there is no move, a move past the end, refusal as newer, format 1 not reading format 2's
   streams).

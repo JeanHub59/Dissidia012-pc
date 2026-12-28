@@ -502,6 +502,11 @@ Format 3 has format 2's layout and is written only when one of those moves is Pa
 every other track and refuses that one (`format_of` in `d012_replay_track.cpp`). Format 4 is the same with R2 held
 (section 3.1), so only a fight fought with a disc mod on can need it.
 
+Rules 3 (28 December 2026) says that holding the dash's own key keeps the dash going
+([keyboard-controls.md](keyboard-controls.md)): switch 32. It is written only when a fighter dashed by that key, so
+1.0.1 still plays every other track and refuses that one, which it would play with shorter dashes. A track without the
+switch plays with the short dashes it was fought with.
+
 ### 4.4 Steps
 
 Each is tested before the next. The test data is a copy of `build/port/data-analog-replay`, never the owner's saves.

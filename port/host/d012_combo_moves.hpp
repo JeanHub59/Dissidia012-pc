@@ -24,6 +24,12 @@
 // fight goes through that check, and so does Aerith's field in the Emendatus
 // disc mod.
 //
+// The dash is held as well as made. R and triangle start it, but past its
+// shortest time the game keeps it going by triangle alone (battle 0x08B31A0C:
+// not pressed this frame, and held), which table B gives a bit of its own. So
+// the dash's key answers that check's two queries too, and no other for
+// triangle: not the quick move's.
+//
 // D012_COMBOS_AS_BUTTONS=1: the keys press their two buttons as before
 // (PortableKit's switch), and the queries are the game's own.
 //
@@ -110,6 +116,16 @@ inline constexpr std::uint32_t kShiftAsksL = 0x08B33304u, kShiftAsksR = 0x08B333
     if (from == kShiftAsksL && field == PAD_HELD) return kL;
     if (from == kShiftAsksR && field == PAD_PRESSED) return kR;
     return 0u;
+}
+
+// Where the check that keeps a dash going (battle 0x08B31A0C, asked by the
+// dash's movement 0x08A5386C and the held dash's 0x08A50CD0) has its two
+// queries return to: "was triangle pressed", then "is triangle held".
+inline constexpr std::size_t kDash = 1u;  // its place in kMoves
+inline constexpr std::uint32_t kDashAsksPressed = 0x08B31ADCu, kDashAsksHeld = 0x08B31B14u;
+// Whether the query returning to `from` is one of them, `field` as answers() takes it.
+[[nodiscard]] constexpr bool asks_dash_hold(std::uint32_t from, std::uint32_t field) {
+    return (from == kDashAsksPressed && field == PAD_PRESSED) || (from == kDashAsksHeld && field == PAD_HELD);
 }
 
 // A development PSP's R2, which the game's pad gets only while a disc mod
@@ -242,7 +258,8 @@ inline constexpr std::uint32_t kTableABits = 0x000FFFFFu;
 // `lo:hi`, or a menu key's own bit and the bits table A gives its confirm or
 // cancel meet them. No for a disabled or muted pad; no move for a pad with
 // no table B. `from`: where the query returns to, for Paradigm Shift
-// (shift_button).
+// (shift_button) and a held dash (asks_dash_hold; not while a replay from
+// before the key held one plays, replay::kDashHeld).
 [[nodiscard]] bool answers(Guest *g, gaddr pad, std::uint32_t field, std::uint32_t lo, std::uint32_t hi,
                            std::uint32_t from);
 
