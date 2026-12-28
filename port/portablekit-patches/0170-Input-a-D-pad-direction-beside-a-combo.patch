@@ -1,0 +1,692 @@
+From b00faf216099b27926aa0ce00424f51baab43f35 Mon Sep 17 00:00:00 2001
+From: VCKing101 <59761021+VCKing101@users.noreply.github.com>
+Date: Sun, 27 Dec 2026 07:41:37 +1030
+Subject: [PATCH 170/170] Input: a D-pad direction beside a combo
+
+GameProfile::dpad_beside_combos lets each of the D-pad's four directions
+share a key or pad button with a combo whose keys are its own, as
+extras_beside_combos does for L2 and R2 (extra_beside_combo is now
+beside_combo). The game reads the D-pad itself, so the reads of the keyboard
+and the pads also report the directions held only that way
+(PadInput::beside_combos), and the port hides those where its game makes the
+combos: hle_extension::beside_combo_buttons() and SecondPad::beside_combos,
+interface version 11.
+
+A button refused because it is a control's only one says what to do: "Give
+D-pad right another button first".
+
+Nothing else changes without the flag. The framework's tests pass without the
+ad hoc ones.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+---
+ host/gpu/vulkan_renderer.cpp          |  35 ++++++---
+ host/gpu/vulkan_renderer.hpp          |   4 +
+ host/hle/hle_common.hpp               |   4 +
+ host/hle/hle_extension_host.cpp       |   6 +-
+ host/hle/hle_media.cpp                |  10 +++
+ host/input/bindings.cpp               |  22 ++++--
+ host/input/bindings.hpp               |  27 ++++++-
+ host/input/pad_bindings.cpp           |  21 +++--
+ host/input/pad_bindings.hpp           |   9 ++-
+ host/profile.cpp                      |   3 +-
+ host/profile.hpp                      |  11 ++-
+ host/ui/menu.cpp                      |   7 +-
+ include/portablekit/hle_extension.hpp |  11 ++-
+ tests/input_tests.cpp                 | 109 +++++++++++++++++++++++++-
+ 14 files changed, 238 insertions(+), 41 deletions(-)
+
+diff --git a/host/gpu/vulkan_renderer.cpp b/host/gpu/vulkan_renderer.cpp
+index 0b6b509..0662256 100644
+--- a/host/gpu/vulkan_renderer.cpp
++++ b/host/gpu/vulkan_renderer.cpp
+@@ -873,7 +873,8 @@ void read_gamepad(SDL_Gamepad *device, PadState &pad, int &analog_x, int &analog
+     }
+     // The PSP's buttons, the extra buttons a port reads and the game's
+     // combos, as the rows put them on the pad.
+-    const input::PadInput mapped = input::read_pad(tuning.buttons, held);
++    const input::PadInput mapped = input::read_pad(tuning.buttons, held, portablekit::binding_sharing());
++    pad.beside_combos = input::both_beside(buttons, pad.beside_combos, mapped.buttons, mapped.beside_combos);
+     buttons |= mapped.buttons | portablekit::combo_buttons(mapped.combos);
+     pad.extra |= mapped.extra;
+ 
+@@ -884,10 +885,13 @@ void read_gamepad(SDL_Gamepad *device, PadState &pad, int &analog_x, int &analog
+     // the either/or: the claw emulation is only for builds where that path is
+     // not wanted.
+     if (tuning.right_stick_mode == settings::RightStick::DPad) {
+-        if (right_x < -tuning.right_stick) buttons |= 0x0080u;
+-        if (right_x > tuning.right_stick) buttons |= 0x0020u;
+-        if (right_y < -tuning.right_stick) buttons |= 0x0010u;
+-        if (right_y > tuning.right_stick) buttons |= 0x0040u;
++        std::uint32_t pushed = 0u;
++        if (right_x < -tuning.right_stick) pushed |= 0x0080u;
++        if (right_x > tuning.right_stick) pushed |= 0x0020u;
++        if (right_y < -tuning.right_stick) pushed |= 0x0010u;
++        if (right_y > tuning.right_stick) pushed |= 0x0040u;
++        buttons |= pushed;
++        pad.beside_combos &= ~pushed;
+     }
+ 
+     // Rescale the live range, otherwise leaving the dead zone snaps the stick
+@@ -8418,7 +8422,7 @@ void VulkanRenderer::Impl::sample_pad(bool focused) {
+             const int position = input::key_position(binding);
+             return position >= 0 && input::key_held(bindings, position, num_lock, down);
+         },
+-        portablekit::sharing_combos());
++        portablekit::binding_sharing());
+     // The keys and mouse buttons into a player's pad: player 1's, or player
+     // 2's when Controls > Player 2 is the keyboard.
+     const auto add_typed = [&](PadState &target, int &offset_x, int &offset_y) {
+@@ -8426,6 +8430,7 @@ void VulkanRenderer::Impl::sample_pad(bool focused) {
+         target.buttons |= typed.buttons | portablekit::combo_buttons(typed.combos);
+         target.extra |= typed.extra;
+         target.shared = typed.shared;
++        target.beside_combos = typed.beside_combos;
+         // Keys push the stick to the end of the nub's range each way: 0 or 255.
+         offset_x += input::stick::nub_offset(static_cast<float>(typed.stick_x) / 127.0f);
+         offset_y += input::stick::nub_offset(static_cast<float>(typed.stick_y) / 127.0f);
+@@ -8435,10 +8440,13 @@ void VulkanRenderer::Impl::sample_pad(bool focused) {
+             target.right_x = static_cast<std::uint8_t>(0x80 + typed.camera_x);
+             target.right_y = static_cast<std::uint8_t>(0x80 + typed.camera_y);
+         } else if (player.right_stick == settings::RightStick::DPad) {
+-            if (typed.camera_x < 0) target.buttons |= 0x0080u;
+-            if (typed.camera_x > 0) target.buttons |= 0x0020u;
+-            if (typed.camera_y < 0) target.buttons |= 0x0010u;
+-            if (typed.camera_y > 0) target.buttons |= 0x0040u;
++            std::uint32_t pushed = 0u;
++            if (typed.camera_x < 0) pushed |= 0x0080u;
++            if (typed.camera_x > 0) pushed |= 0x0020u;
++            if (typed.camera_y < 0) pushed |= 0x0010u;
++            if (typed.camera_y > 0) pushed |= 0x0040u;
++            target.buttons |= pushed;
++            target.beside_combos &= ~pushed;
+         }
+     };
+     PadState pad{};
+@@ -8457,6 +8465,7 @@ void VulkanRenderer::Impl::sample_pad(bool focused) {
+     // The gamepad adds to the same bits and offsets, so both sources are live.
+     // What it and the touch controls hold is no key's alone (PadState::shared).
+     const std::uint32_t keyed = std::exchange(pad.buttons, 0u);
++    const std::uint32_t keyed_beside = std::exchange(pad.beside_combos, 0u);
+     if (impl_->gamepad != nullptr) read_gamepad(impl_->gamepad, pad, analog_x, analog_y);
+     // Player 2's gamepad, or the keyboard, is a pad of its own.
+     PadState second{};
+@@ -8466,8 +8475,11 @@ void VulkanRenderer::Impl::sample_pad(bool focused) {
+         if (impl_->keyboard_player2) add_typed(second, second_x, second_y);
+         if (impl_->gamepad2 != nullptr) {
+             const std::uint32_t keyed2 = std::exchange(second.buttons, 0u);
++            const std::uint32_t keyed2_beside = std::exchange(second.beside_combos, 0u);
+             read_gamepad(impl_->gamepad2, second, second_x, second_y);
+             second.shared &= ~second.buttons;
++            second.beside_combos =
++                input::both_beside(second.buttons, second.beside_combos, keyed2, keyed2_beside);
+             second.buttons |= keyed2;
+         }
+         second.analog_x = static_cast<std::uint8_t>(std::clamp(0x80 + second_x, 0, 255));
+@@ -8477,6 +8489,7 @@ void VulkanRenderer::Impl::sample_pad(bool focused) {
+     // So do the on-screen controls.
+     if (impl_->touch_visible) {
+         pad.buttons |= impl_->touch.buttons();
++        pad.beside_combos &= ~static_cast<std::uint32_t>(impl_->touch.buttons());
+         // The combo buttons held, with their own bits (the layout's 16 cannot hold them).
+         std::uint32_t touched_combos = 0u;
+         for (std::size_t i = 0; i < input::touch::kMaxCombos; ++i)
+@@ -8492,6 +8505,7 @@ void VulkanRenderer::Impl::sample_pad(bool focused) {
+         analog_y += input::stick::nub_offset(stick.y);
+     }
+     pad.shared &= ~pad.buttons;
++    pad.beside_combos = input::both_beside(pad.buttons, pad.beside_combos, keyed, keyed_beside);
+     pad.buttons |= keyed;
+ 
+     pad.analog_x = static_cast<std::uint8_t>(std::clamp(0x80 + analog_x, 0, 255));
+@@ -8534,6 +8548,7 @@ void VulkanRenderer::Impl::sample_pad(bool focused) {
+     impl_->suppressed_extra &= pad.extra;
+     pad.extra &= ~impl_->suppressed_extra;
+     pad.shared &= pad.buttons;
++    pad.beside_combos &= pad.buttons;
+     if (pad_tuning().trace && (pad.buttons != impl_->pad.buttons || pad.extra != impl_->pad.extra ||
+                                pad.analog_x != impl_->pad.analog_x ||
+                                pad.analog_y != impl_->pad.analog_y || pad.right_x != impl_->pad.right_x ||
+diff --git a/host/gpu/vulkan_renderer.hpp b/host/gpu/vulkan_renderer.hpp
+index b0814ca..f50df96 100644
+--- a/host/gpu/vulkan_renderer.hpp
++++ b/host/gpu/vulkan_renderer.hpp
+@@ -40,6 +40,10 @@ struct PadState {
+     // and by nothing else, gamepad and touch controls included: read by the
+     // port through hle_extension::shared_buttons().
+     std::uint32_t shared{};
++    // The D-pad's `buttons` held only by keys or pad buttons a combo has too
++    // (input::PadInput::beside_combos), whatever the device: read by the port
++    // through hle_extension::beside_combo_buttons().
++    std::uint32_t beside_combos{};
+ };
+ 
+ // The mouse the input script's events come from. With scripted input on,
+diff --git a/host/hle/hle_common.hpp b/host/hle/hle_common.hpp
+index 2b501ae..1226a6f 100644
+--- a/host/hle/hle_common.hpp
++++ b/host/hle/hle_common.hpp
+@@ -82,6 +82,9 @@ std::int64_t read_guest_file(const std::string &path, std::uint64_t offset, std:
+ // The buttons of that read held only by keys a sharing combo has too (see
+ // hle_extension::shared_buttons).
+ [[nodiscard]] std::uint32_t pad_shared_buttons();
++// The D-pad's directions of that read held only by a combo's keys or pad
++// buttons (see hle_extension::beside_combo_buttons).
++[[nodiscard]] std::uint32_t pad_beside_combo_buttons();
+ // Player 2's gamepad (gpu::VulkanRenderer::set_second_pad_wanted), for the
+ // extension interface's second_pad().
+ void want_second_pad(bool wanted);
+@@ -98,6 +101,7 @@ struct SecondPadSample {
+     // Player 2 plays on the keyboard and mouse (second_pad_sample only).
+     bool keyboard{};
+     std::uint32_t shared{};  // as pad_shared_buttons() for player 1
++    std::uint32_t beside_combos{};  // as pad_beside_combo_buttons() for player 1
+ };
+ [[nodiscard]] SecondPadSample second_pad_sample();
+ // Player 1's pad sampled now, as the game's own read would get it, without
+diff --git a/host/hle/hle_extension_host.cpp b/host/hle/hle_extension_host.cpp
+index 5e237ea..931164f 100644
+--- a/host/hle/hle_extension_host.cpp
++++ b/host/hle/hle_extension_host.cpp
+@@ -117,6 +117,8 @@ std::uint32_t extra_buttons() { return ::portablekit::pad_extra_buttons(); }
+ 
+ std::uint32_t shared_buttons() { return ::portablekit::pad_shared_buttons(); }
+ 
++std::uint32_t beside_combo_buttons() { return ::portablekit::pad_beside_combo_buttons(); }
++
+ void want_second_pad(bool wanted) { ::portablekit::want_second_pad(wanted); }
+ 
+ void second_player_playing(bool playing) { ::portablekit::second_player_playing(playing); }
+@@ -124,7 +126,7 @@ void second_player_playing(bool playing) { ::portablekit::second_player_playing(
+ SecondPad second_pad() {
+     const SecondPadSample sample = ::portablekit::second_pad_sample();
+     return SecondPad{sample.connected, sample.buttons,  sample.extra,   sample.analog_x, sample.analog_y,
+-                     sample.right_x,   sample.right_y, sample.keyboard, sample.shared};
++                     sample.right_x,   sample.right_y, sample.keyboard, sample.shared,   sample.beside_combos};
+ }
+ 
+ bool first_pad_connected() { return ::portablekit::first_pad_connected(); }
+@@ -132,7 +134,7 @@ bool first_pad_connected() { return ::portablekit::first_pad_connected(); }
+ SecondPad first_pad_now() {
+     const SecondPadSample sample = ::portablekit::first_pad_sample_now();
+     return SecondPad{sample.connected, sample.buttons, sample.extra,  sample.analog_x, sample.analog_y,
+-                     sample.right_x,   sample.right_y, false,         sample.shared};
++                     sample.right_x,   sample.right_y, false,         sample.shared,   sample.beside_combos};
+ }
+ 
+ void hold_back(std::chrono::microseconds by) { kernel().hold_back_real_time(by); }
+diff --git a/host/hle/hle_media.cpp b/host/hle/hle_media.cpp
+index 9a4e9c8..74f0fc1 100644
+--- a/host/hle/hle_media.cpp
++++ b/host/hle/hle_media.cpp
+@@ -437,6 +437,11 @@ std::uint32_t &sampled_shared() {
+     static std::uint32_t shared = 0u;
+     return shared;
+ }
++// And its D-pad directions held only by a combo's keys or buttons (gpu::PadState::beside_combos).
++std::uint32_t &sampled_beside_combos() {
++    static std::uint32_t beside = 0u;
++    return beside;
++}
+ 
+ CtrlSample sample_ctrl() {
+     CtrlSample sample;
+@@ -453,6 +458,7 @@ CtrlSample sample_ctrl() {
+         sample.buttons = pad.buttons | extra_game_buttons(pad.extra);
+         sampled_extra() = pad.extra;
+         sampled_shared() = pad.shared;
++        sampled_beside_combos() = pad.beside_combos;
+         stall_watchdog::note_pad(sample.buttons);
+         fast_loading::note_buttons(sample.buttons != 0u);
+         sample.analog_x = pad.analog_x;
+@@ -1190,6 +1196,8 @@ std::uint32_t pad_extra_buttons() { return sampled_extra(); }
+ 
+ std::uint32_t pad_shared_buttons() { return sampled_shared(); }
+ 
++std::uint32_t pad_beside_combo_buttons() { return sampled_beside_combos(); }
++
+ void want_second_pad(bool wanted) {
+ #if defined(PORTABLEKIT_HAS_RENDERER)
+     if (media().renderer && media().renderer->available()) media().renderer->set_second_pad_wanted(wanted);
+@@ -1216,6 +1224,7 @@ SecondPadSample second_pad_sample() {
+         sample.buttons = pad.buttons | extra_game_buttons(pad.extra);
+         sample.extra = pad.extra;
+         sample.shared = pad.shared;
++        sample.beside_combos = pad.beside_combos;
+         sample.analog_x = pad.analog_x;
+         sample.analog_y = pad.analog_y;
+         sample.right_x = pad.right_x;
+@@ -1232,6 +1241,7 @@ SecondPadSample first_pad_sample_now() {
+     sample.buttons = now.buttons;
+     sample.extra = sampled_extra();
+     sample.shared = sampled_shared();
++    sample.beside_combos = sampled_beside_combos();
+     sample.analog_x = now.analog_x;
+     sample.analog_y = now.analog_y;
+     sample.right_x = now.right_x;
+diff --git a/host/input/bindings.cpp b/host/input/bindings.cpp
+index d120ced..86a49e0 100644
+--- a/host/input/bindings.cpp
++++ b/host/input/bindings.cpp
+@@ -154,16 +154,17 @@ std::string_view trim(std::string_view text) {
+ 
+ } // namespace
+ 
+-bool extra_beside_combo(Action a, Action b, std::uint32_t sharing) {
++bool beside_combo(Action a, Action b, std::uint32_t sharing) {
+     const std::uint32_t extras = sharing >> kSharingExtrasShift;
+-    const auto beside = [&](Action extra, Action combo) {
+-        return (extra_bit(extra) & extras) != 0u && combo_index(combo) >= 0 && !shares_keys(combo, sharing);
++    const auto beside = [&](Action control, Action combo) {
++        return ((extra_bit(control) & extras) != 0u || (dpad_action(control) && (sharing & kSharingDpad) != 0u)) &&
++               combo_index(combo) >= 0 && !shares_keys(combo, sharing);
+     };
+     return beside(a, b) || beside(b, a);
+ }
+ 
+ bool may_share(Action a, Action b, std::uint32_t sharing) {
+-    return shares_keys(a, sharing) != shares_keys(b, sharing) || extra_beside_combo(a, b, sharing);
++    return shares_keys(a, sharing) != shares_keys(b, sharing) || beside_combo(a, b, sharing);
+ }
+ 
+ void leave_to_combos(Bindings &bindings, std::uint32_t extras, std::uint32_t sharing) {
+@@ -328,15 +329,26 @@ PadInput read(const Bindings &bindings, const std::function<bool(Binding)> &held
+                     if (other == binding) return true;
+         return false;
+     };
++    // A key that a combo beside the action has too.
++    const auto beside_key = [&](std::size_t action, Binding binding) {
++        for (std::size_t i = 0; i < kActions; ++i)
++            if (beside_combo(static_cast<Action>(action), static_cast<Action>(i), sharing))
++                for (const Binding other : bindings[i])
++                    if (other == binding) return true;
++        return false;
++    };
+     std::uint32_t only_shared = 0u, unshared = 0u;
+     for (std::size_t i = 0; i < kActions; ++i) {
+-        bool alone = false;  // held by a key no sharing combo has
++        bool alone = false;   // held by a key no sharing combo has
++        bool beside = true;   // and only by keys a combo beside it has
+         for (const Binding binding : bindings[i]) {
+             if (binding == kNone || !held(binding)) continue;
+             on[i] = true;
+             alone = alone || !shared_key(binding);
++            beside = beside && beside_key(i, binding);
+         }
+         if (on[i]) {
++            if (beside && dpad_action(static_cast<Action>(i))) pad.beside_combos |= kButtonBits[i];
+             if (!shares_keys(static_cast<Action>(i), sharing)) (alone ? unshared : only_shared) |= kButtonBits[i];
+             pad.buttons |= kButtonBits[i];
+             pad.extra |= extra_bit(static_cast<Action>(i));
+diff --git a/host/input/bindings.hpp b/host/input/bindings.hpp
+index eb14e79..abf2608 100644
+--- a/host/input/bindings.hpp
++++ b/host/input/bindings.hpp
+@@ -182,11 +182,20 @@ static_assert(kCombos <= kSharingExtrasShift);
+ [[nodiscard]] constexpr std::uint32_t sharing_extras(std::uint32_t extras) {
+     return (extras & (kExtraL2 | kExtraR2 | kExtraL3 | kExtraR3)) << kSharingExtrasShift;
+ }
+-// Whether one of `a` and `b` is such an extra button and the other a combo
+-// that does not share its keys.
+-[[nodiscard]] bool extra_beside_combo(Action a, Action b, std::uint32_t sharing);
++// The bit of `sharing` that lets the D-pad's four directions do the same
++// (GameProfile::dpad_beside_combos). The game reads those itself, so read()
++// and read_pad() report the ones a combo's key holds (PadInput::beside_combos).
++inline constexpr std::uint32_t kSharingDpad = 1u << 20u;
++static_assert((sharing_extras(~0u) & kSharingDpad) == 0u);
++[[nodiscard]] constexpr bool dpad_action(Action action) {
++    return action == Action::Up || action == Action::Down || action == Action::Left || action == Action::Right;
++}
++// Whether one of `a` and `b` is such an extra button or direction and the
++// other a combo that does not share its keys.
++[[nodiscard]] bool beside_combo(Action a, Action b, std::uint32_t sharing);
+ // Whether `a` and `b` may have the same key: a combo that shares its keys and
+-// a control that does not, or an extra button beside a combo.
++// a control that does not, or an extra button or a D-pad direction beside a
++// combo.
+ [[nodiscard]] bool may_share(Action a, Action b, std::uint32_t sharing);
+ 
+ // Takes from each extra button in `extras` (kExtra* bits) the keys that a
+@@ -222,7 +231,17 @@ struct PadInput {
+     // The `buttons` held only by keys that a sharing combo has too (none of
+     // the others' keys holds them): what the port hides where that combo acts.
+     std::uint32_t shared{};
++    // The D-pad's `buttons` held only by keys or pad buttons that a combo
++    // beside them has too (beside_combo): what the port hides where that
++    // combo acts.
++    std::uint32_t beside_combos{};
+ };
++// PadInput::beside_combos of two devices held together: `buttons` and `beside`
++// of each. A direction that either holds on its own is not in it.
++[[nodiscard]] constexpr std::uint32_t both_beside(std::uint32_t buttons_a, std::uint32_t beside_a,
++                                                  std::uint32_t buttons_b, std::uint32_t beside_b) {
++    return (beside_a | beside_b) & ~((buttons_a & ~beside_a) | (buttons_b & ~beside_b));
++}
+ [[nodiscard]] PadInput read(const Bindings &bindings, const std::function<bool(Binding)> &held,
+                             std::uint32_t sharing = 0u);
+ 
+diff --git a/host/input/pad_bindings.cpp b/host/input/pad_bindings.cpp
+index c90c06a..89b944b 100644
+--- a/host/input/pad_bindings.cpp
++++ b/host/input/pad_bindings.cpp
+@@ -226,7 +226,7 @@ void keep_saved_pad(PadBindings &bindings, const std::array<bool, kActions> &sav
+             if (button == PadButton::None) continue;
+             std::uint64_t &h = holders[static_cast<std::size_t>(button)];
+             for (std::size_t j = 0; j < kActions && button != PadButton::None; ++j)
+-                if (((h >> j) & 1u) != 0u && !extra_beside_combo(static_cast<Action>(i), static_cast<Action>(j), sharing))
++                if (((h >> j) & 1u) != 0u && !beside_combo(static_cast<Action>(i), static_cast<Action>(j), sharing))
+                     button = PadButton::None;
+             if (button != PadButton::None) h |= std::uint64_t{1} << i;
+         }
+@@ -277,7 +277,7 @@ PadBindResult assign_pad(PadBindings &bindings, Action action, PadButton button,
+         if (j == a || !has(bindings[j], button)) continue;
+         const auto other = static_cast<Action>(j);
+         const bool shown = listed(other, extra_buttons);
+-        if (shown && extra_beside_combo(action, other, sharing)) continue;
++        if (shown && beside_combo(action, other, sharing)) continue;
+         if (owner == kActions && shown) owner = j;
+         else remove(bindings[j], button);
+     }
+@@ -323,15 +323,26 @@ bool triggers_traded(const PadBindings &bindings) {
+            !has(r, PadButton::RightShoulder);
+ }
+ 
+-PadInput read_pad(const PadBindings &bindings, std::uint32_t held) {
++PadInput read_pad(const PadBindings &bindings, std::uint32_t held, std::uint32_t sharing) {
+     PadInput pad;
+     if (held == 0u) return pad;
++    // Whether a combo beside the action has the button too.
++    const auto beside = [&](Action action, PadButton button) {
++        for (std::size_t j = 0; j < kActions; ++j)
++            if (beside_combo(action, static_cast<Action>(j), sharing) && has(bindings[j], button)) return true;
++        return false;
++    };
+     for (std::size_t i = 0; i < kActions; ++i) {
+         const auto action = static_cast<Action>(i);
+         if (!pad_bindable(action)) continue;
+-        bool on = false;
+-        for (const PadButton button : bindings[i]) on = on || (held & pad_bit(button)) != 0u;
++        bool on = false, only_beside = true;
++        for (const PadButton button : bindings[i]) {
++            if ((held & pad_bit(button)) == 0u) continue;
++            on = true;
++            only_beside = only_beside && beside(action, button);
++        }
+         if (!on) continue;
++        if (only_beside && dpad_action(action)) pad.beside_combos |= button_bit(action);
+         pad.buttons |= button_bit(action);
+         pad.extra |= extra_bit(action);
+         if (const int combo = combo_index(action); combo >= 0) pad.combos |= 1u << combo;
+diff --git a/host/input/pad_bindings.hpp b/host/input/pad_bindings.hpp
+index 710dd05..d170306 100644
+--- a/host/input/pad_bindings.hpp
++++ b/host/input/pad_bindings.hpp
+@@ -90,8 +90,8 @@ using PadBindings = std::array<PadSlots, kActions>;
+ bool parse_pad(std::string_view text, PadSlots &slots);
+ 
+ // `sharing` below is input::assign's (portablekit::binding_sharing()), of
+-// which the pad takes only the extra buttons beside combos
+-// (extra_beside_combo): those two may have one button, which then presses
++// which the pad takes only the extra buttons and the D-pad beside combos
++// (beside_combo): those two may have one button, which then presses
+ // both. A combo that shares its keys still never shares a pad button.
+ 
+ // input::leave_to_combos for the pad's buttons.
+@@ -141,8 +141,9 @@ PadBindResult assign_pad(PadBindings &bindings, Action action, PadButton button,
+ [[nodiscard]] bool triggers_traded(const PadBindings &bindings);
+ 
+ // What the held pad buttons (a pad_bit set, the switches already applied)
+-// press: buttons, extra buttons and combos.
+-[[nodiscard]] PadInput read_pad(const PadBindings &bindings, std::uint32_t held);
++// press: buttons, extra buttons and combos, and with `sharing` the D-pad's
++// directions that only a combo's buttons hold (PadInput::beside_combos).
++[[nodiscard]] PadInput read_pad(const PadBindings &bindings, std::uint32_t held, std::uint32_t sharing = 0u);
+ 
+ // The first pad button bound to an action, or None.
+ [[nodiscard]] PadButton first_pad_button(const PadBindings &bindings, Action action);
+diff --git a/host/profile.cpp b/host/profile.cpp
+index 8042ca9..917906d 100644
+--- a/host/profile.cpp
++++ b/host/profile.cpp
+@@ -106,7 +106,8 @@ std::uint32_t sharing_combos(std::span<const ComboControl> combos) {
+ std::uint32_t sharing_combos() { return sharing_combos(game().combos); }
+ 
+ std::uint32_t saved_sharing() {
+-    return sharing_combos() | input::sharing_extras(game().extras_beside_combos & active_extra_buttons());
++    return sharing_combos() | input::sharing_extras(game().extras_beside_combos & active_extra_buttons()) |
++           (game().dpad_beside_combos ? input::kSharingDpad : 0u);
+ }
+ 
+ std::uint32_t binding_sharing() { return saved_sharing() & ~input::sharing_extras(game_extras()); }
+diff --git a/host/profile.hpp b/host/profile.hpp
+index 325c4bf..b7d79ed 100644
+--- a/host/profile.hpp
++++ b/host/profile.hpp
+@@ -478,6 +478,12 @@ struct GameProfile {
+     // the combo where the game makes it. Controls then takes the button from
+     // neither for the other. 0: none.
+     std::uint32_t extras_beside_combos = 0u;
++    // The same for the D-pad's four directions, which the game does read
++    // itself where it makes the combos (they turn a camera in a fight, say):
++    // the port must then hide from it the directions that only a combo's key
++    // or button holds, hle_extension::beside_combo_buttons(), where the combos
++    // act.
++    bool dpad_beside_combos = false;
+     // A sentence for those rows' help on Controls, saying where each acts.
+     // Null: none.
+     const char *extras_beside_combos_note = nullptr;
+@@ -723,8 +729,9 @@ void set_playing_patched(bool patched);
+ [[nodiscard]] std::uint32_t sharing_combos();
+ // What settings.ini takes as `sharing` (input::keep_saved,
+ // input::keep_saved_pad), and Controls for a row that leaves the rows as they
+-// are saved: sharing_combos(), and GameProfile::extras_beside_combos of the
+-// extra buttons read (active_extra_buttons()) as input::sharing_extras. The
++// are saved: sharing_combos(), GameProfile::extras_beside_combos of the extra
++// buttons read (active_extra_buttons()) as input::sharing_extras, and
++// input::kSharingDpad with GameProfile::dpad_beside_combos. The
+ // same with a patched edition or without, so that a start of one keeps what
+ // the player shares in the release.
+ [[nodiscard]] std::uint32_t saved_sharing();
+diff --git a/host/ui/menu.cpp b/host/ui/menu.cpp
+index 12d0a0b..14297aa 100644
+--- a/host/ui/menu.cpp
++++ b/host/ui/menu.cpp
+@@ -870,13 +870,14 @@ bool key_row_listed(input::Action action) {
+ }
+ 
+ // Whether `action` may have the button or key of another row the page lists:
+-// an extra button beside a combo (GameProfile::extras_beside_combos).
++// an extra button or a D-pad direction beside a combo
++// (GameProfile::extras_beside_combos and dpad_beside_combos).
+ bool beside_combos(input::Action action, bool pad) {
+     const std::uint32_t sharing = portablekit::binding_sharing();
+     for (std::size_t i = 0; i < input::kActions; ++i) {
+         const auto other = static_cast<input::Action>(i);
+         if (other != action && (pad ? pad_row_listed(other) : key_row_listed(other)) &&
+-            input::extra_beside_combo(action, other, sharing))
++            input::beside_combo(action, other, sharing))
+             return true;
+     }
+     return false;
+@@ -1044,7 +1045,7 @@ bool Menu::gamepad_buttons() {
+         if (value.empty()) value = empty_row(action, "Needs a button");
+         if (pad_binding_ == action) value = "Press a button on the gamepad";
+         else if (pad_refusal_.row == action && ImGui::GetTime() - pad_refusal_.when < 3.0)
+-            value = "The only button of " + control_label(pad_refusal_.other);
++            value = "Give " + short_label(pad_refusal_.other) + " another button first";
+         const std::string label = control_label(action);
+         if (value_row(label.c_str(), value, beside_combos(action, true) ? shares : o) && !pad_binding_ && !off) {
+             pad_binding_ = action;
+diff --git a/include/portablekit/hle_extension.hpp b/include/portablekit/hle_extension.hpp
+index f4fdea9..f5f4a28 100644
+--- a/include/portablekit/hle_extension.hpp
++++ b/include/portablekit/hle_extension.hpp
+@@ -46,7 +46,8 @@
+ // 8: second_player_playing, SecondPad::keyboard.
+ // 9: keep_atrac_through_restore.
+ // 10: shared_buttons, SecondPad::shared.
+-#define PORTABLEKIT_HLE_EXTENSION_INTERFACE 10
++// 11: beside_combo_buttons, SecondPad::beside_combos.
++#define PORTABLEKIT_HLE_EXTENSION_INTERFACE 11
+ 
+ namespace portablekit::hle_extension {
+ 
+@@ -303,6 +304,13 @@ inline constexpr std::uint32_t kExtraR3 = 1u << 3u;
+ // where that confirm acts, so the key does only one of the two there.
+ [[nodiscard]] std::uint32_t shared_buttons();
+ 
++// The D-pad's directions of that read (SceCtrlButtons bits, all in its
++// Buttons word too) held only by keys or gamepad buttons that a combo has as
++// well (GameProfile::dpad_beside_combos), and by nothing else. The port hides
++// these where the game makes its combos, so the press is the combo there and
++// the D-pad everywhere else.
++[[nodiscard]] std::uint32_t beside_combo_buttons();
++
+ // A second player's pad, for a port with a local multiplayer mode
+ // (GameProfile::second_player). While wanted, player 2's device is read: the
+ // one Controls > Player 2 names, a gamepad or the keyboard and mouse, or on
+@@ -328,6 +336,7 @@ struct SecondPad {
+     std::uint8_t right_y{0x80u};
+     bool keyboard{};
+     std::uint32_t shared{};  // as shared_buttons() for player 1
++    std::uint32_t beside_combos{};  // as beside_combo_buttons() for player 1
+ };
+ void want_second_pad(bool wanted);
+ void second_player_playing(bool playing);
+diff --git a/tests/input_tests.cpp b/tests/input_tests.cpp
+index 3b96f5b..cb500ed 100644
+--- a/tests/input_tests.cpp
++++ b/tests/input_tests.cpp
+@@ -809,10 +809,10 @@ void test_extras_beside_combos() {
+     const Action dodge = combo_action(0), dash = combo_action(1), confirm = combo_action(7);
+     check(sharing_extras(kExtraR3) == (kExtraR3 << kSharingExtrasShift) && sharing_extras(0xF0u) == 0u,
+           "the extra buttons are kept above the combos' bits");
+-    check(extra_beside_combo(Action::R2, dash, sharing) && extra_beside_combo(dash, Action::L2, sharing) &&
+-              !extra_beside_combo(Action::R3, dash, sharing) && !extra_beside_combo(Action::R2, confirm, sharing) &&
+-              !extra_beside_combo(Action::R2, Action::Cross, sharing) &&
+-              !extra_beside_combo(Action::L2, Action::R2, sharing) && !extra_beside_combo(dodge, dash, sharing),
++    check(beside_combo(Action::R2, dash, sharing) && beside_combo(dash, Action::L2, sharing) &&
++              !beside_combo(Action::R3, dash, sharing) && !beside_combo(Action::R2, confirm, sharing) &&
++              !beside_combo(Action::R2, Action::Cross, sharing) &&
++              !beside_combo(Action::L2, Action::R2, sharing) && !beside_combo(dodge, dash, sharing),
+           "an extra button named may be beside a combo whose keys are its own, and nothing else");
+     check(may_share(Action::R2, dash, sharing) && !may_share(Action::R3, dash, sharing) &&
+               !may_share(Action::R2, Action::Cross, sharing) && !may_share(dodge, dash, sharing) &&
+@@ -930,6 +930,106 @@ void test_extras_beside_combos() {
+     check(pad_of(b, Action::R2)[0] == PadButton::None, "without sharing, R2 loses it");
+ }
+ 
++// The D-pad beside combos (GameProfile::dpad_beside_combos): a direction may
++// share a key or pad button with a combo whose keys are its own, and the read
++// says which directions only such keys hold.
++void test_dpad_beside_combos() {
++    constexpr std::uint32_t sharing = kSharingDpad | sharing_extras(kExtraL2 | kExtraR2) | (1u << 7u);
++    constexpr std::uint32_t up = 0x0010u, right = 0x0020u;
++    const Action dodge = combo_action(0), summon = combo_action(3), confirm = combo_action(7);
++    check(beside_combo(Action::Right, summon, sharing) && beside_combo(summon, Action::Up, sharing) &&
++              !beside_combo(Action::Right, confirm, sharing) && !beside_combo(Action::Right, Action::Cross, sharing) &&
++              !beside_combo(Action::Right, Action::R2, sharing) && !beside_combo(Action::Start, summon, sharing) &&
++              !beside_combo(Action::Right, summon, sharing & ~kSharingDpad),
++          "a direction may be beside a combo whose keys are its own, and nothing else");
++
++    // The pad: Summon on the D-pad's right, which the D-pad keeps.
++    const std::uint32_t reads = kReadsL2R2R3;
++    PadBindings b = default_pad_bindings(reads);
++    PadBindResult done = assign_pad(b, summon, PadButton::DPadRight, reads);
++    check(done.change == PadChange::Refused && done.other == Action::Right, "without sharing the D-pad's only button stays");
++    done = assign_pad(b, summon, PadButton::DPadRight, reads, sharing);
++    check(done.change == PadChange::Added && pad_of(b, summon)[0] == PadButton::DPadRight &&
++              pad_of(b, Action::Right)[0] == PadButton::DPadRight,
++          "Summon takes D-pad right and the D-pad keeps it");
++    PadInput in = read_pad(b, pad_bit(PadButton::DPadRight) | pad_bit(PadButton::DPadUp), sharing);
++    check(in.buttons == (right | up) && in.combos == 8u && in.beside_combos == right,
++          "it presses both, and only the shared direction is told apart");
++    check(read_pad(b, pad_bit(PadButton::DPadRight)).beside_combos == 0u, "not without sharing");
++    done = assign_pad(b, Action::Right, PadButton::RightPaddle1, reads, sharing);
++    in = read_pad(b, pad_bit(PadButton::DPadRight) | pad_bit(PadButton::RightPaddle1), sharing);
++    check(done.change == PadChange::Added && in.buttons == right && in.beside_combos == 0u,
++          "a direction its own button holds as well is the D-pad's");
++    done = assign_pad(b, dodge, PadButton::DPadRight, reads, sharing);
++    check(done.change == PadChange::Taken && done.other == summon && pad_of(b, summon)[0] == PadButton::None &&
++              pad_button_on(b, Action::Right, PadButton::DPadRight),
++          "another move takes it from Summon, not from the D-pad");
++    done = assign_pad(b, dodge, PadButton::DPadRight, reads, sharing);
++    check(done.change == PadChange::Removed && pad_of(b, dodge)[0] == PadButton::None, "pressed again it leaves the move");
++    b = default_pad_bindings(reads);
++    (void)assign_pad(b, summon, PadButton::DPadRight, reads, sharing);
++    done = assign_pad(b, Action::Right, PadButton::DPadRight, reads, sharing);
++    check(done.change == PadChange::None && pad_of(b, Action::Right)[0] == PadButton::DPadRight,
++          "the D-pad never gives up its only button");
++
++    // settings.ini.
++    const PadBindings defaults = default_pad_bindings(reads);
++    b = defaults;
++    std::array<bool, kActions> saved{};
++    b[static_cast<std::size_t>(summon)] = {PadButton::DPadRight, PadButton::None};
++    saved[static_cast<std::size_t>(summon)] = saved[static_cast<std::size_t>(Action::Right)] = true;
++    keep_saved_pad(b, saved, defaults, sharing);
++    check(pad_of(b, summon)[0] == PadButton::DPadRight && pad_of(b, Action::Right)[0] == PadButton::DPadRight,
++          "a file with both keeps both");
++
++    // The keyboard.
++    const Binding arrow = from_name("Right"), other = from_name("P");
++    Bindings k{};
++    k[static_cast<std::size_t>(Action::Right)] = {arrow, other};
++    assign(k, summon, arrow, sharing);
++    check(slots_of(k, summon)[0] == arrow && slots_of(k, Action::Right)[0] == arrow, "a key is shared the same way");
++    const auto holding = [&](std::initializer_list<Binding> keys) {
++        return read(k, [&](Binding key) { return std::find(keys.begin(), keys.end(), key) != keys.end(); }, sharing);
++    };
++    check(holding({arrow}).beside_combos == right && holding({arrow}).buttons == right && holding({arrow}).combos == 8u,
++          "the shared key presses both and says so");
++    check(holding({other}).beside_combos == 0u && holding({arrow, other}).beside_combos == 0u &&
++              holding({other}).buttons == right,
++          "the D-pad's own key is the D-pad's");
++
++    // Every move on every direction, on the pad and on the keyboard.
++    bool all_pad = true, all_keys = true;
++    constexpr Action directions[] = {Action::Up, Action::Down, Action::Left, Action::Right};
++    constexpr PadButton pad_directions[] = {PadButton::DPadUp, PadButton::DPadDown, PadButton::DPadLeft,
++                                            PadButton::DPadRight};
++    constexpr std::uint32_t bits[] = {0x0010u, 0x0040u, 0x0080u, 0x0020u};
++    for (int move = 0; move < 7; ++move) {
++        for (std::size_t d = 0; d < 4u; ++d) {
++            PadBindings pads = default_pad_bindings(reads);
++            const PadBindResult given = assign_pad(pads, combo_action(move), pad_directions[d], reads, sharing);
++            const PadInput pressed = read_pad(pads, pad_bit(pad_directions[d]), sharing);
++            all_pad = all_pad && given.change == PadChange::Added && pressed.buttons == bits[d] &&
++                      pressed.beside_combos == bits[d] && pressed.combos == (1u << move);
++            Bindings keys{};
++            keys[static_cast<std::size_t>(directions[d])] = {arrow, kNone};
++            assign(keys, combo_action(move), arrow, sharing);
++            const PadInput typed = read(keys, [&](Binding key) { return key == arrow; }, sharing);
++            all_keys = all_keys && typed.buttons == bits[d] && typed.beside_combos == bits[d] &&
++                       typed.combos == (1u << move);
++        }
++    }
++    check(all_pad, "each of the seven moves can be on each direction of the pad");
++    check(all_keys, "and on each direction's key");
++
++    // Two devices together.
++    check(both_beside(right, right, 0u, 0u) == right && both_beside(0u, 0u, right, right) == right &&
++              both_beside(right, right, right, right) == right,
++          "a direction only shared keys and buttons hold");
++    check(both_beside(right, right, right, 0u) == 0u && both_beside(right, 0u, right, right) == 0u &&
++              both_beside(right | up, right, up, up) == right,
++          "one that either device holds on its own is the D-pad's");
++}
++
+ void test_pad_prompts() {
+     PadBindings b = default_pad_bindings(kReadsL2R2R3);
+     ButtonPrompts p = button_prompts(PromptSetting::Xbox, PadKind::Xbox, true, true, false, b);
+@@ -981,6 +1081,7 @@ int main() {
+     test_pad_saved();
+     test_pad_assign();
+     test_extras_beside_combos();
++    test_dpad_beside_combos();
+     test_leave_to_combos();
+     test_pad_prompts();
+     test_button_prompts();
+-- 
+2.53.0.windows.1
+

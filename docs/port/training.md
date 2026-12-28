@@ -103,7 +103,8 @@ again. You can set both. They are also on the port menu's **Controls** page, as 
 (Training)** under Gamepad buttons and under Keys and mouse buttons. Outside Training they do nothing.
 
 A button or key that another control had moves to the reset, and the pause says so. One that is the only button of ×,
-○, a direction or the like stays where it is. L2 and R2 can be shared with the reset. The full list is in
+○ or the like stays where it is. L2 and R2 can be shared with the reset, and so can a D-pad direction: in Training's
+fight it resets the combo, and in the pause, the menus and every other fight it is the D-pad. The full list is in
 [Which buttons can be shared](gamepad-buttons.md#which-buttons-can-be-shared).
 
 ## Good to know

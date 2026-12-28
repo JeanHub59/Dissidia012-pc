@@ -23,6 +23,7 @@
 #include "d012_dlc_packs_plan.hpp"
 #include "d012_frame_balance.hpp"
 #include "d012_exchange_limit_rules.hpp"
+#include "d012_fight_state.hpp"
 #include "d012_jecht_timing_rules.hpp"
 #include "d012_json.hpp"
 #include "d012_labyrinth_rules.hpp"
@@ -56,6 +57,7 @@
 #include "saving.hpp"
 #include "suggest.hpp"
 #include "undo.hpp"
+
 
 #if defined(_WIN32)
 #if !defined(NOMINMAX)
@@ -3810,6 +3812,13 @@ void test_combo_moves() {
                shift_button(0x08B36C84u, PAD_HELD) == 0u,
            "combo moves: no other query is, the block's (battle 0x08B36C84) among them");
     expect(std::string(kMoves[kParadigmShift].key) == "paradigm_shift", "combo moves: Paradigm Shift's place");
+    // The dash's key keeps its dash going: the hold check's two queries and no other.
+    expect(std::string(kMoves[kDash].key) == "dash" && asks_dash_hold(kDashAsksPressed, PAD_PRESSED) &&
+               asks_dash_hold(kDashAsksHeld, PAD_HELD),
+           "combo moves: the check that keeps a dash going is answered");
+    expect(!asks_dash_hold(kDashAsksPressed, PAD_HELD) && !asks_dash_hold(kDashAsksHeld, PAD_PRESSED) &&
+               !asks_dash_hold(0x08B30D48u, PAD_PRESSED) && !asks_dash_hold(0x08B30DF0u, PAD_HELD),
+           "combo moves: no other query for triangle is");
     for (std::size_t i = 0; i < kMoves.size(); ++i)
         expect(together_only(rows, kMoves[i].buttons) == want[i] << 32,
                std::string("combo moves: ") + kMoves[i].key + "'s key gives its move alone");
@@ -3854,6 +3863,76 @@ void test_combo_moves() {
            "shared key: table B's bits (a fight's) are never hidden");
     expect(hidden_bits(table_a, 0x309u, 0x1u, true) == 0x1u,
            "shared key: a row of several buttons goes with any of them");
+
+    // The summon on D-pad right (dpad_beside_combos): a fight sees the summon alone, a menu the D-pad too.
+    const std::uint32_t right = 0x20u, up = 0x10u, summon = kMoves[3].own_bit;
+    std::uint32_t taken = 0u;
+    expect(without_moves_dpad(right | summon, right, false, taken) == (right | summon) && taken == 0u,
+           "D-pad beside a move: a menu gets the direction");
+    expect(without_moves_dpad(right | up | summon, right, true, taken) == (up | summon) && taken == right,
+           "D-pad beside a move: a fight gets the move and the other directions");
+    expect(without_moves_dpad(right | summon, right, false, taken) == summon && taken == right,
+           "D-pad beside a move: held into the pause, it stays out");
+    expect(without_moves_dpad(0u, 0u, false, taken) == 0u && taken == 0u &&
+               without_moves_dpad(right | summon, right, false, taken) == (right | summon),
+           "D-pad beside a move: let go and pressed again, the pause gets it");
+    expect(without_moves_dpad(right | summon, 0u, true, taken) == (right | summon) && taken == 0u,
+           "D-pad beside a move: a direction another button holds too is the D-pad's");
+    expect(without_moves_dpad(right | kCross, right | kCross, true, taken) == kCross,
+           "D-pad beside a move: only the D-pad is ever taken out");
+
+    bool every_move = true;
+    for (const Move &m : kMoves) every_move = every_move && gives_way(right | m.own_bit);
+    expect(every_move && gives_way(right | kResetComboBit) && !gives_way(right | kR | kCircle) &&
+               !gives_way(right | kMenuConfirm),
+           "D-pad beside a move: gives way to every move and to Training's reset, and to nothing else");
+
+    // The same from the game's memory: a fight, and every step of its pause.
+    using psprecomp::GuestMemory;
+    GuestMemory memory(32u * 1024u * 1024u);
+    const std::uint32_t field = 0x09000000u, flow = 0x09001000u, pause = 0x09002000u, pair = 0x09003000u;
+    memory.store32(0x08B2F2E4u, 0x27BDFFF0u);  // the battle overlay is in
+    memory.store32(0x08B2F2E8u, 0x2CA60006u);
+    memory.store32(G_BATTLE, field);
+    memory.store32(field + FIELD_PHASE, 3u);
+    memory.store32(0x08B0CF20u, flow);
+    memory.store32(0x08B1FE60u, pause);
+    memory.store32(0x08B212E8u, pair);
+    Guest g{};
+    g.ram_size = memory.size();
+    g.ram = memory.raw_pointer(GUEST_RAM_BASE, g.ram_size);
+    // Pressed afresh each time, so nothing held before counts.
+    const auto gets_dpad = [&](int player) {
+        std::uint32_t fresh = 0u;
+        return (without_moves_dpad(right | summon, right, d012::fight_state::moves_act(&g, player), fresh) & right) != 0u;
+    };
+    memory.store8(pause, 1u);
+    expect(!gets_dpad(0) && !gets_dpad(1), "D-pad beside a move: a fight leaves it to the move");
+    for (std::uint32_t step = 1u; step <= 6u; ++step) {
+        memory.store32(pause + 4u, step);
+        expect(gets_dpad(0) && gets_dpad(1),
+               "D-pad beside a move: the pause's step " + std::to_string(step) + " (3: Forfeit's question) gets the D-pad");
+    }
+    memory.store32(pause + 4u, 0u);
+    expect(!gets_dpad(0), "D-pad beside a move: back in the fight it is the move's again");
+    // A fight against another copy: a pause of its own for each side.
+    memory.store8(pause, 0u);
+    memory.store32(field + FIELD_MODE, 5u);
+    memory.store8(pair, 1u);
+    memory.store8(pair + 0xCu, 1u);
+    memory.store8(pair + 0x38u, 1u);
+    for (std::uint32_t side = 0u; side < 2u; ++side) {
+        memory.store32(field + 0x54u, side);
+        const std::uint32_t mine = pair + 0xCu + side * 0x2Cu + 4u, theirs = pair + 0xCu + (1u - side) * 0x2Cu + 4u;
+        for (std::uint32_t step = 1u; step <= 3u; ++step) {
+            memory.store32(mine, step);
+            expect(gets_dpad(0), "D-pad beside a move: this side's pause online gets the D-pad");
+            memory.store32(mine, 0u);
+            memory.store32(theirs, step);
+            expect(!gets_dpad(0), "D-pad beside a move: the other side's pause online leaves the fight on");
+            memory.store32(theirs, 0u);
+        }
+    }
 }
 
 void test_replay_track() {
@@ -4021,6 +4100,22 @@ void test_replay_track() {
     replay_test::same_track(shifted_back.track, shifted, "replay track: Paradigm Shift round trips");
     static_assert((1u << d012::combo_moves::kMoves.size()) - 1u == 0x7Fu && kFormat2Moves == 0x3Fu && kR2Held == 0x80u,
                   "a new move needs a new format, and R2 has the last bit");
+    // A dash by its own key, which holding the key keeps going: rules 3. Without the switch, a track of before.
+    Track dashed = moved;
+    dashed.moves[1][18].moves = kDashMove;
+    expect(encode(dashed)[6] == 1u, "replay track: a dash from before the key held one stays rules 1");
+    dashed.rules.switches |= kDashHeld;
+    const std::vector<std::uint8_t> dashed_bytes = encode(dashed);
+    const DecodeResult dashed_back = decode(dashed_bytes);
+    expect(dashed_bytes[6] == 3u && dashed_back.status == Decoded::Ok &&
+               (dashed_back.track.rules.switches & kDashHeld) != 0u,
+           "replay track: a dash by its held key is rules 3 (" + dashed_back.reason + ")");
+    Track undashed = moved;
+    undashed.rules.switches |= kDashHeld;
+    const DecodeResult undashed_back = decode(encode(undashed));
+    expect(encode(undashed)[6] == 1u && (undashed_back.track.rules.switches & kDashHeld) == 0u,
+           "replay track: with no dash by its key a track is still rules 1, for older copies");
+    static_assert(kDashMove == 1u << d012::combo_moves::kDash);
     // A disc mod's R2 held: format 4.
     Track held_r2 = t;
     held_r2.moves[0].assign(12u, MoveSlot{});
@@ -4799,21 +4894,21 @@ void test_control_binding() {
            "control binding: L2's button is shared, as a move's");
 
     // docs/port/gamepad-buttons.md, "Which buttons can be shared": the seven
-    // moves and the reset beside L2 and R2, and with keys the two menu
+    // moves and the reset beside L2, R2 and the D-pad, and with keys the two menu
     // controls (combos 7 and 8, d012_profile.cpp) beside any but each other.
-    const std::uint32_t played = sharing | 1u << 7u | 1u << 8u;
+    const std::uint32_t played = sharing | input::kSharingDpad | 1u << 7u | 1u << 8u;
     const auto menu_only = [](Action a) { return input::combo_index(a) == 7 || input::combo_index(a) == 8; };
     const auto fight_combo = [&](Action a) {
         const int i = input::combo_index(a);
         return (i >= 0 && i < 7) || i == 9;
     };
-    const auto l2_r2 = [](Action a) { return a == Action::L2 || a == Action::R2; };
+    const auto shares = [](Action a) { return a == Action::L2 || a == Action::R2 || input::dpad_action(a); };
     int wrong = 0;
     for (std::size_t i = 0; i < input::kActions; ++i)
         for (std::size_t j = 0; j < input::kActions; ++j) {
             const auto a = static_cast<Action>(i), b = static_cast<Action>(j);
             if (i == j) continue;
-            const bool beside = (l2_r2(a) && fight_combo(b)) || (l2_r2(b) && fight_combo(a));
+            const bool beside = (shares(a) && fight_combo(b)) || (shares(b) && fight_combo(a));
             if (input::may_share(a, b, played) != (beside || menu_only(a) != menu_only(b))) ++wrong;
             if (!input::pad_bindable(a) || !input::pad_bindable(b)) continue;
             input::PadBindings table{};

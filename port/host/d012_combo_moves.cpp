@@ -2,9 +2,10 @@
 // (d012_combo_moves.hpp).
 // MIT licence; see port/README.md.
 #include "d012_combo_moves.hpp"
+#include "d012_fight_state.hpp"
+#include "d012_replay.hpp"
 
 #include "../decomp/pad_types.h"
-#include "../decomp/replay_types.h"
 
 #include "hle/hle_common.hpp"
 
@@ -16,9 +17,14 @@
 #include <algorithm>
 #include <cstdlib>
 #include <iostream>
+#include <stdexcept>
 
 namespace d012::combo_moves {
 namespace {
+
+using fight_state::fighting;
+using fight_state::in_ram;
+using fight_state::moves_act;
 
 constexpr std::uint32_t kSceCtrlReadBufferPositive = 0x1F803938u;
 // The game's own ad hoc exchange reads the pad at main 0x0890D6EC and packs
@@ -33,17 +39,6 @@ constexpr std::size_t kMaxRows = 64u;              // table B has 29
 constexpr gaddr kTableA = 0x089C9738u;             // const, applied to every logical pad (main 0x088726B0)
 constexpr gaddr kRawPad0 = 0x08C15B90u;            // the pad manager's raw[0]: player 1's, the one sceCtrl feeds
 constexpr gaddr kConfirmIsCross = 0x089D5F1Du;     // 1: cross confirms (main 0x08871E24)
-// The battle overlay is in: two words of battle 0x08B2F2E4 (as d012_battle_video.cpp checks).
-constexpr gaddr kBattleCode = 0x08B2F2E4u;
-// *(battle 0x08B0CF20) + 8: the battle's flow, 0 while they fight (1 to 3 the final blow, ...).
-constexpr gaddr kFlow = 0x08B0CF20u;
-// FIELD +0x230 + 0x10: the pause list's state, 0 while it is closed (d012_training.cpp).
-constexpr std::uint32_t kPauseListState = 0x240u;
-
-bool in_ram(Guest *g, gaddr address, std::uint32_t length) {
-    const std::uint32_t offset = (address & 0x1FFFFFFFu) - GUEST_RAM_BASE;
-    return address != 0u && offset < g->ram_size && g->ram_size - offset >= length;
-}
 
 // A mapping table's rows, up to the one that ends it (phys {0, 0}).
 std::size_t read_rows(Guest *g, gaddr table, std::array<Row, kMaxRows> &rows) {
@@ -58,23 +53,32 @@ std::size_t read_rows(Guest *g, gaddr table, std::array<Row, kMaxRows> &rows) {
     return count;
 }
 
-// A fight under way, where a fighter's own code reads the pad, table A's
-// bits included (battle 0x08B36C04 asks for its circle): a battle in its
-// phases 2 to 4, its flow at 0 and its pause list closed. Anything else (the
-// screens before and after, the final blow, the pause) is a menu.
-bool fighting(Guest *g) {
-    if (!in_ram(g, kBattleCode, 8u) || g_ld32(g, kBattleCode) != 0x27BDFFF0u ||
-        g_ld32(g, kBattleCode + 4u) != 0x2CA60006u)
-        return false;
-    const gaddr field = g_ld32(g, G_BATTLE);
-    if (!in_ram(g, field, kPauseListState + 4u)) return false;
-    const std::int32_t phase = static_cast<std::int32_t>(g_ld32(g, field + FIELD_PHASE));
-    if (phase < 2 || phase > 4) return false;
-    const gaddr flow = g_ld32(g, kFlow);
-    return in_ram(g, flow, 12u) && g_ld32(g, flow + 8u) == 0u && g_ld32(g, field + kPauseListState) == 0u;
+} // namespace
+
+std::uint32_t fight_buttons(Guest *g, int player, std::uint32_t buttons, std::uint32_t beside) {
+    static std::uint32_t taken[2]{};
+    std::uint32_t &mine = taken[player == 0 ? 0 : 1];
+    const std::uint32_t before = mine;
+    // With D012_COMBOS_AS_BUTTONS a move has no bit of its own to tell it by.
+    const bool acts = (buttons & beside & kDpad) != 0u && (gives_way(buttons) || !on()) && moves_act(g, player);
+    const std::uint32_t out = without_moves_dpad(buttons, beside, acts, mine);
+    // D012_TRACE_COMBO_MOVES=1: each change of what is taken out.
+    static const bool trace = std::getenv("D012_TRACE_COMBO_MOVES") != nullptr;
+    if (trace && mine != before)
+        std::cout << "[move] player " << player + 1 << ": D-pad 0x" << std::hex << mine << std::dec
+                  << " left to the moves" << std::endl;
+    return out;
 }
 
-} // namespace
+std::uint32_t fight_buttons(psprecomp::GuestMemory &memory, int player, std::uint32_t buttons, std::uint32_t beside) {
+    Guest g{};
+    g.ram_size = memory.size();
+    g.ram = memory.raw_pointer(GUEST_RAM_BASE, g.ram_size);
+    g.fault = [](Guest *, const char *what, gaddr address) {
+        throw std::runtime_error(std::string("combo moves: ") + what + " " + psprecomp::hex32(address));
+    };
+    return fight_buttons(&g, player, buttons, beside);
+}
 
 bool on() {
     // PortableKit's switch: with it the keys press their two buttons.
@@ -85,7 +89,7 @@ bool on() {
 std::uint32_t hidden(Guest *g, gaddr pad, std::uint32_t field) {
     if (field >= kRawPadMasks || !in_ram(g, pad, kLogicalPadSize)) return 0u;
     const gaddr src = g_ld32(g, pad + LOGICALPAD_SRC);
-    if (src != kRawPad0 || !in_ram(g, src, kRawPadMasks) || fighting(g)) return 0u;
+    if (src != kRawPad0 || !in_ram(g, src, kRawPadMasks) || fighting(g, 0)) return 0u;
     const auto mask = [&](std::uint32_t at) {
         return g_ld32(g, src + at) | static_cast<std::uint64_t>(g_ld32(g, src + at + 4u)) << 32;
     };
@@ -134,6 +138,11 @@ bool answers(Guest *g, gaddr pad, std::uint32_t field, std::uint32_t lo, std::ui
         for (std::size_t i = 0; i < kMoves.size(); ++i) {
             if (i != kParadigmShift && (own & kMoves[i].own_bit) != 0u)
                 actions |= together_only(used, kMoves[i].buttons);
+        }
+        // A dash kept going: triangle, to the check that asks for it alone.
+        if ((own & kMoves[kDash].own_bit) != 0u && asks_dash_hold(from, field)) {
+            const replay::Rules *played = replay::playback_rules(g);
+            if (played == nullptr || (played->switches & replay::kDashHeld) != 0u) actions |= translate(used, kTriangle);
         }
     }
     return ((static_cast<std::uint32_t>(actions) & lo) | (static_cast<std::uint32_t>(actions >> 32) & hi)) != 0u;

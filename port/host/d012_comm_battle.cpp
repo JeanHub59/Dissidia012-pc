@@ -374,7 +374,7 @@ input::Pad sample_mine(Guest *g, int player) {
     const ext::SecondPad now = ext::first_pad_now();
     input::Pad mine;
     mine.connected = now.connected;
-    mine.buttons = now.buttons & ~combo_moves::kResetComboBit;
+    mine.buttons = combo_moves::fight_buttons(g, 0, now.buttons & ~combo_moves::kResetComboBit, now.beside_combos);
     mine.extra = now.extra;
     mine.lx = now.analog_x;
     mine.ly = now.analog_y;
@@ -626,7 +626,7 @@ void run_handler(Guest *g, const decomp::CallState &in, GuestRegs &out) {
     const ext::SecondPad now = ext::first_pad_now();
     input::Pad mine;
     mine.connected = now.connected;
-    mine.buttons = now.buttons & ~combo_moves::kResetComboBit;
+    mine.buttons = combo_moves::fight_buttons(g, 0, now.buttons & ~combo_moves::kResetComboBit, now.beside_combos);
     mine.extra = now.extra;
     mine.lx = now.analog_x;
     mine.ly = now.analog_y;

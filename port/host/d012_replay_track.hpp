@@ -29,7 +29,7 @@ inline constexpr std::uint32_t kMaxFrames = 5400u * 255u;
 // format 4 the same with R2 held (kR2Held).
 inline constexpr std::uint16_t kFormatVersion = 4u;
 inline constexpr std::uint8_t kFormat2Moves = 0x3Fu;  // the dodge to the HP assist
-inline constexpr std::uint16_t kRulesVersion = 2u;
+inline constexpr std::uint16_t kRulesVersion = 3u;
 
 // Rules::switches.
 inline constexpr std::uint32_t kAnalogWalk = 1u;   // battle fighters walked by the port's stick
@@ -40,6 +40,13 @@ inline constexpr std::uint32_t kMouseCamera = 4u;  // the mouse camera
 // both) is still written for every other battle, so that older copies play it.
 inline constexpr std::uint32_t kOwnWalks = 8u;
 inline constexpr std::uint32_t kAnalogWalk1 = 16u;
+// Rules 3, a battle with a dash by its own key: holding the key keeps the dash
+// going, as holding triangle does (d012_combo_moves.hpp). Copies before it
+// ended such a dash at its shortest time, so they refuse the track, and this
+// one plays their tracks, which lack the switch, their way. A track with no
+// dash by its key is written without it, as rules 1 or 2.
+inline constexpr std::uint32_t kDashHeld = 32u;
+inline constexpr std::uint8_t kDashMove = 0x02u;  // its bit in MoveSlot::moves
 
 // The rules the battle ran with. A playback uses these, whatever the
 // player's settings are then.

@@ -24,6 +24,12 @@
 // fight goes through that check, and so does Aerith's field in the Emendatus
 // disc mod.
 //
+// The dash is held as well as made. R and triangle start it, but past its
+// shortest time the game keeps it going by triangle alone (battle 0x08B31A0C:
+// not pressed this frame, and held), which table B gives a bit of its own. So
+// the dash's key answers that check's two queries too, and no other for
+// triangle: not the quick move's.
+//
 // D012_COMBOS_AS_BUTTONS=1: the keys press their two buttons as before
 // (PortableKit's switch), and the queries are the game's own.
 //
@@ -47,6 +53,15 @@
 // else. Not table A against table B: a fighter's own code asks for table A's
 // circle too (battle 0x08B36C04), so while they fight nothing is hidden.
 //
+// A D-pad direction may be on a move's key or pad button too
+// (GameProfile::dpad_beside_combos): the summon on D-pad right. The menus see
+// only the D-pad, as a move presses nothing there; a fight would see both, the
+// summon and the camera turned by the D-pad. So while they fight, the
+// directions held only that way (hle_extension::beside_combo_buttons()) are
+// taken out of the button word where the port reads it, before the game, the
+// input record or an online battle's other copy gets it (fight_buttons()):
+// replays and both copies then hold what the fight saw.
+//
 // MIT licence; see port/README.md.
 #pragma once
 
@@ -60,6 +75,9 @@
 
 namespace portablekit {
 class HleRegistrar;
+}
+namespace psprecomp {
+class GuestMemory;
 }
 
 namespace d012::combo_moves {
@@ -98,6 +116,16 @@ inline constexpr std::uint32_t kShiftAsksL = 0x08B33304u, kShiftAsksR = 0x08B333
     if (from == kShiftAsksL && field == PAD_HELD) return kL;
     if (from == kShiftAsksR && field == PAD_PRESSED) return kR;
     return 0u;
+}
+
+// Where the check that keeps a dash going (battle 0x08B31A0C, asked by the
+// dash's movement 0x08A5386C and the held dash's 0x08A50CD0) has its two
+// queries return to: "was triangle pressed", then "is triangle held".
+inline constexpr std::size_t kDash = 1u;  // its place in kMoves
+inline constexpr std::uint32_t kDashAsksPressed = 0x08B31ADCu, kDashAsksHeld = 0x08B31B14u;
+// Whether the query returning to `from` is one of them, `field` as answers() takes it.
+[[nodiscard]] constexpr bool asks_dash_hold(std::uint32_t from, std::uint32_t field) {
+    return (from == kDashAsksPressed && field == PAD_PRESSED) || (from == kDashAsksHeld && field == PAD_HELD);
 }
 
 // A development PSP's R2, which the game's pad gets only while a disc mod
@@ -220,7 +248,7 @@ inline constexpr std::uint32_t kTableABits = 0x000FFFFFu;
 // read as a menu key's own bit, as a shared key lets go of both. 0 on any
 // other pad (player 2's, the opponent's, a replay's), and 0 during a fight:
 // a battle in its phases 2 to 4 (FIELD +0x48) whose flow is at 0 (battle
-// 0x08B0CF20) and whose pause list is closed.
+// 0x08B0CF20) and whose pause is closed, its questions too.
 [[nodiscard]] std::uint32_t hidden(Guest *g, gaddr pad, std::uint32_t field);
 
 // The game's query on a LogicalPad (main 0x08872740 held, 0x0887279C
@@ -230,9 +258,39 @@ inline constexpr std::uint32_t kTableABits = 0x000FFFFFu;
 // `lo:hi`, or a menu key's own bit and the bits table A gives its confirm or
 // cancel meet them. No for a disabled or muted pad; no move for a pad with
 // no table B. `from`: where the query returns to, for Paradigm Shift
-// (shift_button).
+// (shift_button) and a held dash (asks_dash_hold; not while a replay from
+// before the key held one plays, replay::kDashHeld).
 [[nodiscard]] bool answers(Guest *g, gaddr pad, std::uint32_t field, std::uint32_t lo, std::uint32_t hi,
                            std::uint32_t from);
+
+inline constexpr std::uint32_t kDpad = 0x00F0u;
+
+// The button word less the D-pad directions a move's key or button holds:
+// `beside`, those held only that way (hle_extension::beside_combo_buttons()),
+// `fighting` whether the moves act now. A direction taken out stays out until
+// it is let go (`taken`, kept between reads), so a fight paused with the
+// summon's button still down does not move the pause's cursor.
+[[nodiscard]] constexpr std::uint32_t without_moves_dpad(std::uint32_t buttons, std::uint32_t beside, bool fighting,
+                                                         std::uint32_t &taken) {
+    const std::uint32_t shared = buttons & beside & kDpad;
+    taken = fighting ? shared : taken & shared;
+    return buttons & ~taken;
+}
+
+// Whether the word holds anything a direction gives way to in a fight: a move,
+// or Training's reset, whose bit is taken out before this everywhere else. A
+// direction with the reset alone stays the D-pad's in any other fight.
+[[nodiscard]] constexpr bool gives_way(std::uint32_t buttons) {
+    return (buttons & (kOwnBits | kResetComboBit)) != 0u;
+}
+
+// The same for a player's pad as it is read (0 player 1's, 1 player 2's),
+// told from the game's memory: a fight as hidden() knows one, and neither an
+// EX Burst, whose aim and prompts may take the D-pad, nor a replay, whose
+// viewer does.
+[[nodiscard]] std::uint32_t fight_buttons(Guest *g, int player, std::uint32_t buttons, std::uint32_t beside);
+[[nodiscard]] std::uint32_t fight_buttons(psprecomp::GuestMemory &memory, int player, std::uint32_t buttons,
+                                          std::uint32_t beside);
 
 // Whether the keys press their own bits (no D012_COMBOS_AS_BUTTONS).
 [[nodiscard]] bool on();
