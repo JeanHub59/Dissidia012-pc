@@ -65,7 +65,8 @@ In:
 - **Views:** each half shows the middle of a full 16:9 render, at full height. A thin dark line between them.
 - **Cutscenes:** while a scripted or event camera is in charge (intro, EX Burst, finishing blow, victory), one full
   16:9 view fills the window; the split returns with control. Changed by the owner on 26 October (7.11): only an EX
-  Burst and the ending (the victory on) go full screen; chases, the finishing blow and Bravery breaks stay split.
+  Burst and the ending (the victory on) go full screen; intros, chases, the finishing blow and Bravery breaks stay
+  split.
 - **Frame rate:** both halves at 60 fps.
 - **Controllers:** player 1 keeps the keyboard and the first gamepad; the second gamepad is player 2. With no
   second gamepad, the row says "Connect a second controller" and goes nowhere. Since 10 November the Controls page's
@@ -1773,6 +1774,40 @@ game's blue). V unless marked.
       the bars apart.
   - `d012_tests` passed.
 - **Not checked:** the other 18 burst types; the Deck.
+
+## 7.25 The intro: player 2's opponent is player 1 (28 December 2026)
+
+The owner, with Training's split screen on as the fight loaded: in the long intro, player 2's half showed player 2
+twice, the second time where the scene shows "the opponent". V unless marked. The names are the decompile branch's.
+
+- **How an intro runs.** The director (`*0x08B11E28`) picks a scene as the battle loads (battle `0x08B11988`) from a
+  pack in memory (magic `ENCO`: 13 scenes, 87 blocks of 0x24 bytes). `+0x94` is 1 from the stage's start (battle
+  `0x08B0DB90`) until the last shot is over or skipped (`0x08B0DEA0`).
+  - **Short or Long** is the byte `0x09AFDE51` (battle request `+9`): 0 short, 1 long, 2 either. Scenes 6 to 11 are
+    the short ones, scenes 0 to 5 the long, and one of the six is picked with the request's first word as the seed. It
+    is read before the battle loads: a value written at pad read 3790 of the Training route came too late, one from
+    3310 on was in time.
+  - **A shot** (a block with a camera, kinds 5 to 8) follows the player (5), the opponent (6) or a fighter by number
+    (7, 8). Battle `0x08B10210` puts **both** fighters' cameras in the shot, each about its own fighter, and switches
+    the followed one's on (camera `+0x125`). The short intro has one shot, of the player; the long one has the
+    player, the opponent, then the player again.
+- **The fault.** View 2 was always drawn from player 2's own camera. On a shot of the opponent view 1 has that camera
+  too, so both halves were the same picture. Player vs Player used the same code.
+- **The fix** (`view2_slot` in `d012_split_view.cpp`): while the intro runs and player 2's camera is the one switched
+  on, view 2 is drawn from player 1's, which the game has already put in the same shot.
+- **Turned towards the fighter.** Each character's camera for a shot is their own, made for the whole screen. In the
+  opponent's shot Jecht's has him 14 degrees to the right of the middle (Lightning's 0 to 2), so he stood on the edge
+  of the half with most of him cut off. In that shot view 2 turns about the vertical until player 1's fighter is
+  within 5 degrees of the middle (`intro_turn_view2`). Player 1's half and the other shots are as they were.
+- **Checked** (Windows, USA disc, each capture looked at; `build/port/training/`), Jecht against Lightning in Training
+  with the split on as the fight loads:
+  - Long, before (`inL1`, `inL2`): Lightning in both halves in the opponent's shot. After (`inF1`, `inF2`, and `inG1`
+    with the turn): Jecht in player 2's half, the other shots as before; the cuts in and out of the shot, every
+    second pad read (`inF1`), are clean.
+  - Short (`in1` before, `inF0` after): one shot, each half its own player, the same before and after.
+  - Player vs Player (Party), long (`inV1`, without the turn): the halves swap for the opponent's shot.
+  - `d012_tests` passed.
+- **Not checked:** other characters' cameras (each has its own), every long scene (three seeds were run), the Deck.
 
 ## 8. For later: two copies over the game's ad hoc versus
 

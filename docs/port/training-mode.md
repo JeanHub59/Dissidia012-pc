@@ -1178,7 +1178,9 @@ rather than writes every frame.
       exchange or replay sees it. Either player's button resets it.
     - **Set from the pause**: the two rows wait for a press through PortableKit's own capture, in a panel over the
       game (`open_panel_over_game`), and change the settings its Controls pages change
-      (`d012_control_binding.*`; the rules are in `d012_tests`). Esc or ten seconds without a press cancels. The
+      (`d012_control_binding.*`; the rules are in `d012_tests`). Esc or ten seconds without a press cancels. The rows
+      are named for the device, "(gamepad)" and "(keyboard)", as "button" and "key" were not clear enough (owner, 28
+      December), and a gamepad button pressed for the keyboard's row is told to use the other. The
       only button or key of a PSP control is refused, not traded as on Gamepad buttons. The capture starts once
       everything is let go: the game reads a press before the window has handled its event, and the press that chose
       the row was taken for the new button (seen with keys posted to the window, never with the input script). After a
@@ -1188,8 +1190,10 @@ rather than writes every frame.
       Apply and Reload, Swapped; EX Mode and an EX Burst by each player; a knockout; the pad unplugged and back;
       Exit, then a Quick Battle (one view) and a Player vs Player fight to its end; the settings after a restart;
       the reset by row, button and key; taken, refused, cancelled and timed-out presses; the binding in both menus.
-    - Not checked: a chase in the split screen (no script has made one), real controllers, the Deck, Linux, Android,
-      macOS, and disc mods.
+    - The owner played a chase in the split screen (28 December): it works.
+    - In the long intro player 2's half showed player 2 where the scene shows the opponent; it shows player 1 now
+      ([local-versus.md](local-versus.md), 7.25).
+    - Not checked: the Deck, Linux, Android, macOS, and disc mods.
 
 ### 7.4 Risks
 

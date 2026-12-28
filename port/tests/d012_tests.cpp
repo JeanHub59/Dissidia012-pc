@@ -4798,6 +4798,33 @@ void test_control_binding() {
     expect(c.outcome == Outcome::Set && c.other == Action::Count && pad[at(Action::L2)][0] == PadButton::LeftTrigger,
            "control binding: L2's button is shared, as a move's");
 
+    // docs/port/gamepad-buttons.md, "Which buttons can be shared": the seven
+    // moves and the reset beside L2 and R2, and with keys the two menu
+    // controls (combos 7 and 8, d012_profile.cpp) beside any but each other.
+    const std::uint32_t played = sharing | 1u << 7u | 1u << 8u;
+    const auto menu_only = [](Action a) { return input::combo_index(a) == 7 || input::combo_index(a) == 8; };
+    const auto fight_combo = [&](Action a) {
+        const int i = input::combo_index(a);
+        return (i >= 0 && i < 7) || i == 9;
+    };
+    const auto l2_r2 = [](Action a) { return a == Action::L2 || a == Action::R2; };
+    int wrong = 0;
+    for (std::size_t i = 0; i < input::kActions; ++i)
+        for (std::size_t j = 0; j < input::kActions; ++j) {
+            const auto a = static_cast<Action>(i), b = static_cast<Action>(j);
+            if (i == j) continue;
+            const bool beside = (l2_r2(a) && fight_combo(b)) || (l2_r2(b) && fight_combo(a));
+            if (input::may_share(a, b, played) != (beside || menu_only(a) != menu_only(b))) ++wrong;
+            if (!input::pad_bindable(a) || !input::pad_bindable(b)) continue;
+            input::PadBindings table{};
+            table[at(b)] = {PadButton::Misc, PadButton::Touchpad};
+            input::assign_pad(table, a, PadButton::Misc, extras | input::kExtraL3, played);
+            const bool both = table[at(a)][0] == PadButton::Misc &&
+                              (table[at(b)][0] == PadButton::Misc || table[at(b)][1] == PadButton::Misc);
+            if (both != beside) ++wrong;
+        }
+    expect(wrong == 0, "control binding: the controls that share a button or key are the documented ones");
+
     constexpr input::Binding kF7 = input::key(64), kW = input::key(26), kC = input::key(6);
     input::Bindings keys = input::default_bindings();
     keys[at(Action::StickUp)] = {kW, input::kNone};

@@ -55,7 +55,9 @@ Change set_key(portablekit::input::Action action, portablekit::input::Binding ke
 bool clear_pad(portablekit::input::Action action);
 bool clear_key(portablekit::input::Action action);
 
-// Whether any key, mouse button, pad button or trigger is down on any device.
+// Whether any button or trigger is down on any gamepad.
+[[nodiscard]] bool pad_held();
+// The same, or any key or mouse button.
 [[nodiscard]] bool anything_held();
 
 } // namespace d012::control_binding

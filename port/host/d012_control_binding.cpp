@@ -112,13 +112,9 @@ bool clear_key(input::Action action) {
     return true;
 }
 
-bool anything_held() {
+bool pad_held() {
 #if defined(PORTABLEKIT_HAS_RENDERER)
     int count = 0;
-    const bool *const keys = SDL_GetKeyboardState(&count);
-    for (int i = 0; keys != nullptr && i < count; ++i)
-        if (keys[i]) return true;
-    if (SDL_GetMouseState(nullptr, nullptr) != 0u) return true;
     const float point = settings::current().trigger;
     SDL_JoystickID *const pads = SDL_GetGamepads(&count);
     bool held = false;
@@ -135,6 +131,17 @@ bool anything_held() {
 #else
     return false;
 #endif
+}
+
+bool anything_held() {
+#if defined(PORTABLEKIT_HAS_RENDERER)
+    int count = 0;
+    const bool *const keys = SDL_GetKeyboardState(&count);
+    for (int i = 0; keys != nullptr && i < count; ++i)
+        if (keys[i]) return true;
+    if (SDL_GetMouseState(nullptr, nullptr) != 0u) return true;
+#endif
+    return pad_held();
 }
 
 } // namespace d012::control_binding
