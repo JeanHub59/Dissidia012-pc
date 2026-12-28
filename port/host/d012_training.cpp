@@ -733,10 +733,10 @@ constexpr const char *kControlNames[] = {"Dummy", "CPU", "Controller 2"};
 constexpr const char *kControlKeys[] = {"dummy", "cpu", "controller2"};
 constexpr const char *kControlHelps[] = {"A dummy that does only what this tab says.", "The game's CPU fights you.",
                                          "A second controller plays the opponent."};
-constexpr const char *kSplitNames[] = {"Off", "On"};
+constexpr const char *kSplitNames[] = {"Désactivé", "Activé"};
 constexpr const char *kSplitKeys[] = {"off", "on"};
-constexpr const char *kSplitHelps[] = {"One view of the fight, from behind your fighter.",
-                                       "You on the left, controller 2 on the right, each with a camera."};
+constexpr const char *kSplitHelps[] = {"Vue simple du combat, derrière votre combattant.",
+                                       "Vous à gauche, manette 2 à droite, chacun sa caméra."};
 constexpr const char *kStanceNames[] = {"Stand", "Jump"};
 constexpr const char *kStanceKeys[] = {"stand", "jump"};
 constexpr const char *kStanceHelps[] = {"The dummy stays where it is.", "The dummy jumps again each time it lands."};
@@ -922,7 +922,7 @@ struct Option {
 constexpr Option kOptions[] = {
     D012_OPTION(kRowControl, "Opponent", "training.opponent", Control, 0xC0, false),
     // Its helps 0x173 and 0x174, after Chase's.
-    D012_OPTION(kRowSplit, "Split screen", "training.split_screen", Split, 0x173, false),
+    D012_OPTION(kRowSplit, "Écran scindé", "training.split_screen", Split, 0x173, false),
     D012_OPTION(kRowStance, "Stance", "training.stance", Stance, 0xC3, false),
     D012_OPTION(kRowDefence, "Defence", "training.defence", Defence, 0xC5, false),
     // Its helps 0x164 to 0x166, after Pause size's (step 15).
@@ -1105,8 +1105,8 @@ std::optional<std::string> pause_text(std::int32_t id) {
     case kRowChange: return "Change fighters";
     case kRowExit: return "Exit Training";
     case kRowDefaults: return "Restore defaults";
-    case kRowResetBest: return "Reset best combo";
-    case kHelpNoBest: return "No best combo yet.";
+    case kRowResetBest: return "Réinitialiser le meilleur combo";
+    case kHelpNoBest: return "Aucun meilleur combo pour l'instant.";
     case kRowSaveState: return "Save state";
     case kRowLoadState: return "Load state";
     case kRowSaveState + kHelpOf: return "Keep the fight as it is now. Saving again replaces it.";
@@ -2530,12 +2530,12 @@ BindRow bind_row(const State &t, std::int32_t id) {
                                   : control_binding::key_names(reset_combo_action());
     r.bound = !names.empty();
     if (t.binding == id) {
-        r.value = pad ? "Press on gamepad" : "Press on keyboard";
+        r.value = pad ? "Appuyez sur la manette" : "Appuyez sur le clavier";
         r.help = pad ? "Press a button on the gamepad. Esc cancels."
                      : "Press a key on the keyboard, or a mouse button. Esc cancels.";
         return r;
     }
-    r.value = r.bound ? names : "None";
+    r.value = r.bound ? names : "Aucun";
     if (t.bind_said_row == id && !t.bind_said.empty()) r.help = t.bind_said;
     else r.help = pad ? "The gamepad button that resets the best combo in the fight."
                       : "The keyboard key that resets the best combo in the fight.";
@@ -2622,12 +2622,12 @@ void fill_page(Guest *g, State &t) {
                 const std::int32_t help = best.empty() ? kHelpNoBest : id + kHelpOf;
                 PanelRow &r = row(id, help, plain(*pause_text(id), best.empty()));
                 r.closed[0] = best.empty();
-                set_text(t, help, best.empty() ? *pause_text(help) : "Clear the best combo: " + best + ".");
+                set_text(t, help, best.empty() ? *pause_text(help) : "Effacer le meilleur combo : " + best + ".");
             } else if (id == kRowResetButton || id == kRowResetKey) {
                 const BindRow b = bind_row(t, id);
                 const bool said = t.binding == id || (t.bind_said_row == id && !t.bind_said.empty());
                 const std::int32_t help = said ? kFirstBindHelp + t.bind_help % kBindHelps : id + kHelpOf;
-                PanelRow &r = row(id, help, plain(id == kRowResetButton ? "Reset combo (gamepad)" : "Reset combo (keyboard)"));
+                PanelRow &r = row(id, help, plain(id == kRowResetButton ? "Réinit. combo (manette)" : "Réinit. combo (clavier)"));
                 r.values[0] = plain(b.value, !b.bound && t.binding != id);
                 r.values[0].front().yellow = t.binding == id;
                 r.value_count = 1;
@@ -5669,7 +5669,7 @@ void update(psprecomp::GuestMemory &m, std::uint32_t buffer, std::uint32_t count
         }
         if (shut && t.notice_reads != 0u) --t.notice_reads;
         if (shut && reset_pressed) {
-            t.notice = reset_best_combo() ? "Best combo reset" : "No best combo yet";
+            t.notice = reset_best_combo() ? "Meilleur combo réinitialisé" : "Aucun meilleur combo";
             t.notice_reads = kNoticeReads;
         }
         if (live) read_hits(m, one, two);
