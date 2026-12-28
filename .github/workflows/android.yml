@@ -21,7 +21,7 @@ jobs:
           commit="$(sed -n 's/^kit_commit=//p' tools/port/macos_build.sh)"
           mkdir -p tools/local/port
           git init -q tools/local/port/PortableKit
-          kit_repo="https://github.comTeamGDB/PortableKit.git"
+          kit_repo="https://https://github.com/PortableKit.git"
           git -C tools/local/port/PortableKit fetch -q --depth 1 "$kit_repo" "$commit"
           git -C tools/local/port/PortableKit checkout -q FETCH_HEAD
           git -C tools/local/port/PortableKit -c user.name=build -c user.email=build@localhost \
@@ -54,4 +54,5 @@ jobs:
           name: Dissidia012-1.0.2-Android-FR-arm64
           path: ~/d012-android/dist/*.apk
           retention-days: 30
+
 
