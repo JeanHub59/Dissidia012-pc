@@ -171,7 +171,7 @@ struct State {
     bool ended = false;
     bool chosen = false;      // the Battle Mode row was chosen
     bool start_menu = false;  // the start menu is up (player 2's pad looked for)
-    // Pad reads left for the notice "Connect a second controller".
+    // Pad reads left for the notice "Connectez une deuxième manette".
     std::uint32_t ask_reads = 0;
     // Player 2's way to Customize and back, and whether the game's pad had
     // player 2's at the last read.
@@ -1325,7 +1325,7 @@ void check_player2_pick(Guest *g, const decomp::CallState &in, GuestRegs &) {
 // The notice over a paused battle whose controller went away: a band in the
 // middle of the game's picture, in the PSP's pixels scaled to where the
 // picture is.
-// Also "Connect a second controller", when the row is chosen without one.
+// Also "Connectez une deuxième manette", when the row is chosen without one.
 bool notice_visible() { return state().lost != 0u || state().ask_reads != 0u; }
 
 void notice_draw() {
@@ -1336,7 +1336,7 @@ void notice_draw() {
     const auto at = [&](float x, float y) { return ImVec2(picture.left + x * sx, picture.top + y * sy); };
     ImDrawList *draw = ImGui::GetForegroundDrawList();
     ImFont *font = portablekit::ui::game_text_font();
-    const char *title = lost == 0u                              ? "Connect a second controller"
+    const char *title = lost == 0u                              ? "Connectez une deuxième manette"
                         : lost == (kLostPlayer1 | kLostPlayer2) ? "Controllers 1 and 2 disconnected"
                         : (lost & kLostPlayer1) != 0u           ? "Controller 1 disconnected"
                                                                 : "Controller 2 disconnected";
@@ -1548,7 +1548,7 @@ void menu_rows() {
     ui::section("Local versus");
     int percent = split_fov().load();
     ui::RowOptions options;
-    options.description = "How much each half of a two-player split screen shows: 100% is the game's own view. "
+    options.description = "Champ de vision de chaque moitié d'écran scindé (100 % par défaut). "
                           "Higher sees more around both fighters, and draws them smaller.";
     if (const char *text = std::getenv("D012_VERSUS_FOV"); text != nullptr && *text != '\0') {
         options.disabled = true;

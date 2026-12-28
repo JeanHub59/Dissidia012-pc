@@ -173,11 +173,11 @@ struct PortRow {
 };
 constexpr PortRow kPortRows[] = {
     {Kind::Versus, 71u, 72u, 4u, 5u, 9u, 0u, 0x08800960u, 0x088009C0u, "Joueur contre Joueur (1 contre 1)",
-     "Fight a friend on a second controller, on a split screen."},
+     "Affrontez un ami en local sur écran scindé."},
     {Kind::VersusParty, 73u, 74u, 1u, 2u, 10u, 3u, 0x08801000u, 0x08801080u, "Joueur contre Joueur (\u00C9quipe)",
-     "Party battles against a friend on a second controller, on a split screen."},
+     "Combats en équipe contre un ami en local sur écran scindé."},
     {Kind::Training, 75u, 76u, 6u, 7u, 11u, 8u, 0x08801400u, 0x08801440u, "Entra\u00EEnement",
-     "Practise your moves against an opponent, in a battle that never ends."},
+     "Entraînez-vous contre un adversaire dans un combat sans fin."},
 };
 constexpr std::uint32_t kPortRowCount = sizeof kPortRows / sizeof kPortRows[0];
 

@@ -540,7 +540,7 @@ std::vector<std::uint8_t> option_text(const std::vector<std::uint8_t> &source) {
     const std::u16string confirm = {0x001E, 0x8001};  // the confirm button's picture, as in string 42
     const auto text = [](std::string_view ascii) { return std::u16string(ascii.begin(), ascii.end()); };
     std::vector<std::u16string> added(kTextCount);
-    added[kTextDiscTitle - kTextFirst] = text("Japanese Voice Disc");
+    added[kTextDiscTitle - kTextFirst] = text("Disque voix japonaises");
     added[kTextDiscValue - kTextFirst] = disc_label();
     added[kTextDiscHelp - kTextFirst] =
         text("The disc image of the Japanese release (NPJH50377)\nthat Japanese voices come from.\nChoose one with ") +

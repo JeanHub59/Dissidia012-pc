@@ -1,0 +1,54 @@
+name: Android APK FR
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  android:
+    name: Build Android APK (100% FR)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools and prepare PortableKit
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ninja-build glslang-tools zip unzip curl python3
+          commit="$(sed -n 's/^kit_commit=//p' tools/port/macos_build.sh)"
+          mkdir -p tools/local/port
+          git init -q tools/local/port/PortableKit
+          git -C tools/local/port/PortableKit fetch -q --depth 1 https://github.com "$commit"
+          git -C tools/local/port/PortableKit checkout -q FETCH_HEAD
+          git -C tools/local/port/PortableKit -c user.name=build -c user.email=build@localhost \
+            am -q --keep-cr --whitespace=nowarn "$PWD"/port/portablekit-patches/0*.patch
+
+      - name: Setup Android work dirs and download sources
+        run: |
+          mkdir -p "$HOME/d012-android/tools/usr/bin" "$HOME/d012-linux/hosttools/bin" "$HOME/d012-linux/sources"
+          ln -sfn "$ANDROID_NDK_LATEST_HOME" "$HOME/d012-android/ndk"
+          ln -sfn "$ANDROID_HOME" "$HOME/d012-android/sdk"
+          ln -sfn "$JAVA_HOME" "$HOME/d012-android/jdk"
+          for t in zip unzip; do ln -sfn "$(command -v $t)" "$HOME/d012-android/tools/usr/bin/$t"; done
+          for t in cmake ninja glslangValidator; do ln -sfn "$(command -v $t)" "$HOME/d012-linux/hosttools/bin/$t"; done
+          source tools/local/port/PortableKit/packaging/sources.sh
+          curl -fSL -o "$HOME/d012-linux/sources/SDL3-$SDL3_VERSION.tar.gz" "$SDL3_URL"
+          curl -fSL -o "$HOME/d012-linux/sources/ffmpeg-$FFMPEG_VERSION.tar.xz" "$FFMPEG_URL" || true
+
+      - name: Build Android runtime and on-device compiler
+        run: |
+          bash tools/port/android_runtime.sh
+          bash tools/port/android_compiler.sh --jobs 4
+
+      - name: Build Player APK (100% FR)
+        run: |
+          bash tools/port/android_build.sh --player --jobs 4
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dissidia012-1.0.2-Android-FR-arm64
+          path: ~/d012-android/dist/*.apk
+          retention-days: 30
