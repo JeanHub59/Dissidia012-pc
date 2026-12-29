@@ -1,4 +1,4 @@
-// HUD size: see d012_hud_scale.hpp and docs/port/hud-size.md.
+﻿// HUD size: see d012_hud_scale.hpp and docs/port/hud-size.md.
 //
 // How it is drawn. Port markers either side of the HUD layer (main
 // 0x088CED50) have the renderer draw the 2D draws between them at the
@@ -1350,9 +1350,13 @@ bool draw_batch(Guest *g, const GuestRegs &regs) {
         }
     }
     if (!s.scaling) return false;
-    // In the second list only the Brave counters, each between the markers.
+    // In the second list the Brave counters and the top-center attack banner.
     const bool counters = s.list == 1;
-    if (counters && g_ld8(g, s.holder + kHolderLayer) != kCounterLayer) return false;
+    const std::uint32_t fld = g_ld32(g, kBattleManager);
+    const bool is_paused = ram(fld) && g_ld32(g, fld + 0x240u) != 0u;
+    const bool top_banner = !is_paused && counters && g_ld8(g, s.holder + kHolderLayer) != kCounterLayer &&
+                            holder_anchor(s.holder) == 2u;
+    if (counters && g_ld8(g, s.holder + kHolderLayer) != kCounterLayer && !top_banner) return false;
     // Out of Training's pause zoom, which has the rest of the list, so that
     // the counters stay with the HUD's gauges behind the pause.
     if (counters && s.zoomed) emit(g, kMarkerZoomEnd);
@@ -1413,6 +1417,10 @@ void node_texts(Guest *g, std::uint32_t node, bool begin) {
             s.group = 0u;
             s.texts_flat = false;
         }
+        if (s.list == 1 && s.group != 0u) {
+            emit(g, kMarkerScaleEnd);
+            s.group = 0u;
+        }
         return;
     }
     const Element *owner = nullptr;
@@ -1441,6 +1449,15 @@ void node_texts(Guest *g, std::uint32_t node, bool begin) {
         }
     }
     if (s.scaling && !s.paused) {
+        const std::uint32_t fld_nt = g_ld32(g, kBattleManager);
+        const bool nt_paused = ram(fld_nt) && g_ld32(g, fld_nt + 0x240u) != 0u;
+        if (!nt_paused && s.list == 1 && holder != 0u && holder_anchor(holder) == 2u) {
+            emit(g, kMarkerScaleBegin);
+            const auto [group, anchor] = holder_group(holder);
+            name_group(g, group, anchor);
+            s.in_texts = true;
+            return;
+        }
         if (owner != nullptr && s.list == 0 && screen_piece(*owner)) {
             // A piece's texts are drawn as it is (the second list is drawn
             // as it is but for its counters).
@@ -1481,3 +1498,4 @@ void sprite_placed(Guest *g, std::uint32_t instance, std::uint32_t caller) {
 }
 
 } // namespace d012::hud_scale
+

@@ -773,7 +773,7 @@ def main():
                     ch = craw[s_off:s_off+s_sz]
                     if ch[:4] == b'mlng':
                         rep[si] = patch_mlng_to_clean_fr(ch, pe_map)
-                    elif si in (0, 3):
+                    elif si in (0, 3, 8):
                         s3_items = ct.read_table(ch)
                         new_s3 = [encode_u16_tagged(pe_map[decode_u16_tagged(x)]) if (isinstance(x, bytes) and decode_u16_tagged(x) in pe_map) else x for x in s3_items]
                         rep[si] = write_table_sequential(new_s3)

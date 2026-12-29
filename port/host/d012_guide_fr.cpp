@@ -1,4 +1,5 @@
 ﻿#include "d012_guide_fr.hpp"
+#include "d012_hud_scale.hpp"
 #include "hle/hle_common.hpp"
 #include "psprecomp/runtime.hpp"
 
@@ -50,7 +51,7 @@ float rdf32(const psprecomp::GuestMemory &mem, std::uint32_t a) {
     return f;
 }
 
-enum class Btn { None, Cross, Circle, Square, Triangle, L, R };
+enum class Btn { None, Cross, Circle, Square, Triangle, L, R, Exp, RankS, RankA, RankB, RankC, RankD, RankE };
 
 struct Piece {
     std::string text;
@@ -59,7 +60,7 @@ struct Piece {
 
 using LinePieces = std::vector<Piece>;
 
-bool translate_message(std::uint32_t id, LinePieces &out) {
+bool translate_message(std::uint32_t id, std::uint32_t p54, LinePieces &out) {
     out.clear();
     auto txt = [&](const char *s) { out.push_back(Piece{s, Btn::None}); };
     auto btn = [&](Btn b) { out.push_back(Piece{"", b}); };
@@ -85,6 +86,30 @@ bool translate_message(std::uint32_t id, LinePieces &out) {
     case 14:
         txt("Sph\u00e8re EX apparue !");
         return true;
+    case 15: {
+        char buf[48];
+        std::snprintf(buf, sizeof buf, " +%u !", p54);
+        btn(Btn::Exp); txt(buf);
+        return true;
+    }
+    case 143:
+        btn(Btn::RankS); txt(" Accessoire cr\u00e9\u00e9 !");
+        return true;
+    case 144:
+        btn(Btn::RankA); txt(" Accessoire cr\u00e9\u00e9 !");
+        return true;
+    case 145:
+        btn(Btn::RankB); txt(" Accessoire cr\u00e9\u00e9 !");
+        return true;
+    case 146:
+        btn(Btn::RankC); txt(" Accessoire cr\u00e9\u00e9 !");
+        return true;
+    case 147:
+        btn(Btn::RankD); txt(" Accessoire cr\u00e9\u00e9 !");
+        return true;
+    case 148:
+        btn(Btn::RankE); txt(" Accessoire cr\u00e9\u00e9 !");
+        return true;
     case 156:
         btn(Btn::L); txt(" + "); btn(Btn::Circle); txt(" : \u00c9change Soutien");
         return true;
@@ -105,6 +130,7 @@ bool translate_message(std::uint32_t id, LinePieces &out) {
 struct ActiveLine {
     std::uint32_t sprite = 0u;
     std::uint32_t msg_id = 0u;
+    std::uint32_t p4c = 0u, p50 = 0u, p54 = 0u, p58 = 0u;
     float x = 12.0f;
     float y = 39.0f;
     bool translated = false;
@@ -146,7 +172,8 @@ void update(const psprecomp::GuestMemory &mem) {
         if (y < -100.0f || y > 272.0f) continue;
         const float x = rdf32(mem, sprite + kSpriteX);
         const std::uint32_t msg_id = rd32(mem, line + kLineMessage);
-        const bool tr = translate_message(msg_id, tmp);
+        const std::uint32_t p54 = rd32(mem, line + 0x54u);
+        const bool tr = translate_message(msg_id, p54, tmp);
         std::chrono::steady_clock::time_point prev_drawn{};
         for (std::size_t k = 0; k < snap().count; ++k) {
             if (snap().lines[k].sprite == sprite) {
@@ -154,13 +181,20 @@ void update(const psprecomp::GuestMemory &mem) {
                 break;
             }
         }
-        next.lines[next.count++] = ActiveLine{sprite, msg_id, x, y, tr, prev_drawn};
+        next.lines[next.count++] = ActiveLine{sprite, msg_id, rd32(mem, line + 0x4Cu), rd32(mem, line + 0x50u), rd32(mem, line + 0x54u), rd32(mem, line + 0x58u), x, y, tr, prev_drawn};
     }
     snap() = next;
 }
 
 #if defined(PORTABLEKIT_HAS_RENDERER)
 std::string btn_label(Btn b) {
+    if (b == Btn::Exp) return "EXP";
+    if (b == Btn::RankS) return "\u2605S";
+    if (b == Btn::RankA) return "\u2605A";
+    if (b == Btn::RankB) return "\u2605B";
+    if (b == Btn::RankC) return "\u2605C";
+    if (b == Btn::RankD) return "\u2605D";
+    if (b == Btn::RankE) return "\u2605E";
     namespace pki = portablekit::input;
     const pki::ButtonPrompts prompts = current_button_prompts();
     const bool swap = portablekit::settings::current().swap_triggers;
@@ -214,8 +248,9 @@ void overlay_draw() {
     }
     if (cur.count == 0u) return;
     const portablekit::ui::GamePicture picture = portablekit::ui::game_picture();
-    const float sx = picture.width / 480.0f;
-    const float sy = picture.height / 272.0f;
+    const float hs = d012::hud_scale::drawn_scale();
+    const float sx = (picture.width / 480.0f) * hs;
+    const float sy = (picture.height / 272.0f) * hs;
     ImDrawList *draw = ImGui::GetForegroundDrawList();
     ImFont *font = portablekit::ui::game_text_font();
     const float size = 9.8f * sy;
@@ -234,14 +269,14 @@ void overlay_draw() {
                 return v != nullptr && *v != '\0' && std::strcmp(v, "0") != 0;
             }();
             if (show_ids) {
-                char tag[32];
-                std::snprintf(tag, sizeof tag, "[ID=%u]", al.msg_id);
-                const ImVec2 t(picture.left + 310.0f * sx, top);
+                char tag[96];
+                std::snprintf(tag, sizeof tag, "[ID=%u | %u]", al.msg_id, al.p54);
+                const ImVec2 t(picture.left + 260.0f * sx, top);
                 draw->AddText(font, size * 0.85f, t, IM_COL32(255, 230, 80, 255), tag);
             }
             continue;
         }
-        translate_message(al.msg_id, pieces);
+        translate_message(al.msg_id, al.p54, pieces);
         float x = picture.left + 12.0f * sx;
         for (const Piece &p : pieces) {
             if (p.btn != Btn::None) {
@@ -250,7 +285,14 @@ void overlay_draw() {
                 const float tw = lbl.empty() ? 0.0f : font->CalcTextSizeA(size * 0.8f, 1.0e9f, 0.0f, lbl.c_str()).x;
                 const float w = std::max(h, tw + size * 0.45f);
                 const ImVec2 a(x, top + (size - h) * 0.5f), b(x + w, top + (size + h) * 0.5f);
-                draw->AddRectFilled(a, b, IM_COL32(70, 72, 90, 235), h * 0.22f);
+                ImU32 bg = IM_COL32(70, 72, 90, 235);
+                if (p.btn == Btn::Exp) bg = IM_COL32(30, 110, 200, 240);
+                else if (p.btn == Btn::RankS) bg = IM_COL32(195, 145, 25, 240);
+                else if (p.btn == Btn::RankA) bg = IM_COL32(185, 50, 50, 240);
+                else if (p.btn == Btn::RankB) bg = IM_COL32(175, 135, 30, 240);
+                else if (p.btn == Btn::RankC) bg = IM_COL32(45, 145, 75, 240);
+                else if (p.btn == Btn::RankD) bg = IM_COL32(55, 105, 185, 240);
+                draw->AddRectFilled(a, b, bg, h * 0.22f);
                 draw->AddRect(a, b, IM_COL32(220, 222, 235, 255), h * 0.22f, 0, std::max(1.0f, 0.35f * sy));
                 const ImVec2 mid((a.x + b.x) * 0.5f, (a.y + b.y) * 0.5f);
                 if (lbl.empty()) {

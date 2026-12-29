@@ -8,127 +8,127 @@
         {
           "id": 0,
           "en": "Ninjutsu",
-          "fr": ""
+          "fr": "Ninjutsu"
         },
         {
           "id": 1,
           "en": "Spellbook",
-          "fr": ""
+          "fr": "Grimoire"
         },
         {
           "id": 2,
           "en": "Throw shuriken!",
-          "fr": ""
+          "fr": "Lancez les shurikens !"
         },
         {
           "id": 3,
           "en": "Cast Holy!",
-          "fr": ""
+          "fr": "Lancez Miracle !"
         },
         {
           "id": 4,
           "en": "Swordshower",
-          "fr": ""
+          "fr": "Pluie d'épées"
         },
         {
           "id": 5,
           "en": "Blade Torrent",
-          "fr": ""
+          "fr": "Torrent de lames"
         },
         {
           "id": 6,
           "en": "Flare",
-          "fr": ""
+          "fr": "Atomnium"
         },
         {
           "id": 7,
           "en": "Quake",
-          "fr": ""
+          "fr": "Séisme"
         },
         {
           "id": 8,
           "en": "Guiding Swipe",
-          "fr": ""
+          "fr": "Fauchage guidé"
         },
         {
           "id": 9,
           "en": "Wind Shear",
-          "fr": ""
+          "fr": "Cisaillement du vent"
         },
         {
           "id": 10,
           "en": "Firaga",
-          "fr": ""
+          "fr": "Brasier X"
         },
         {
           "id": 11,
           "en": "Comet",
-          "fr": ""
+          "fr": "Comète"
         },
         {
           "id": 12,
           "en": "Holy",
-          "fr": ""
+          "fr": "Miracle"
         },
         {
           "id": 13,
           "en": "Shuriken",
-          "fr": ""
+          "fr": "Shuriken"
         },
         {
           "id": 14,
           "en": "Meteor",
-          "fr": ""
+          "fr": "Météore"
         },
         {
           "id": 15,
           "en": "Back attack!",
-          "fr": ""
+          "fr": "Attaque par derrière !"
         },
         {
           "id": 16,
           "en": "Attack",
-          "fr": ""
+          "fr": "Attaquer"
         },
         {
           "id": 17,
           "en": "Magic",
-          "fr": ""
+          "fr": "Magie"
         },
         {
           "id": 18,
           "en": "Throw",
-          "fr": ""
+          "fr": "Lancer"
         },
         {
           "id": 19,
           "en": "Item",
-          "fr": ""
+          "fr": "Objet"
         },
         {
           "id": 20,
           "en": "Run Away",
-          "fr": ""
+          "fr": "Fuite"
         },
         {
           "id": 105,
           "en": "Job Change!",
-          "fr": ""
+          "fr": "Changement de job !"
         },
         {
           "id": 106,
           "en": "Powered Up!",
-          "fr": ""
+          "fr": "Puissance accrue !"
         },
         {
           "id": 107,
           "en": "Strength and stamina increased!",
-          "fr": ""
+          "fr": "Force et Endurance augmentées !"
         },
         {
           "id": 108,
           "en": "Magic and spirit increased!",
-          "fr": ""
+          "fr": "Magie et Esprit augmentés !"
         }
       ]
     }
