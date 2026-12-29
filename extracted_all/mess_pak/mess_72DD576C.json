@@ -1063,7 +1063,7 @@
         {
           "id": 83,
           "en": "<U+001E>、Look",
-          "fr": "<U+001E>、Examiner"
+          "fr": "<U+001E>、Tenue"
         },
         {
           "id": 84,
@@ -2031,7 +2031,7 @@
         {
           "id": 19,
           "en": "<U+001E>、Look",
-          "fr": "<U+001E>、Examiner"
+          "fr": "<U+001E>、Tenue"
         },
         {
           "id": 20,
@@ -2052,27 +2052,27 @@
         {
           "id": 0,
           "en": "Set A",
-          "fr": "Jeu A"
+          "fr": "Set A"
         },
         {
           "id": 1,
           "en": "Set B",
-          "fr": "Jeu B"
+          "fr": "Set B"
         },
         {
           "id": 2,
           "en": "Set C",
-          "fr": "Jeu C"
+          "fr": "Set C"
         },
         {
           "id": 3,
           "en": "Set D",
-          "fr": "Jeu D"
+          "fr": "Set D"
         },
         {
           "id": 4,
           "en": "Set E",
-          "fr": "Jeu E"
+          "fr": "Set E"
         },
         {
           "id": 5,
@@ -2761,7 +2761,7 @@
         {
           "id": 51,
           "en": "<U+001E>、Look",
-          "fr": "<U+001E>、Examiner"
+          "fr": "<U+001E>、Tenue"
         },
         {
           "id": 52,

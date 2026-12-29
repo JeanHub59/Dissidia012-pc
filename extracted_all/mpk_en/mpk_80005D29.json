@@ -7,382 +7,382 @@
         {
           "id": 0,
           "en": "Close the pause menu.",
-          "fr": ""
+          "fr": "Fermer le menu pause."
         },
         {
           "id": 2,
           "en": "Return to the stage and rule selection screen.",
-          "fr": ""
+          "fr": "Revenir à l'écran de sélection de l'arène et des règles."
         },
         {
           "id": 3,
           "en": "Battle against the same opponent on the same stage.",
-          "fr": ""
+          "fr": "Affronter le même adversaire dans la même arène."
         },
         {
           "id": 4,
           "en": "Return to the character selection screen.",
-          "fr": ""
+          "fr": "Revenir à l'écran de sélection des personnages."
         },
         {
           "id": 5,
           "en": "Exit battle and return to the Start Menu.",
-          "fr": ""
+          "fr": "Quitter le combat et revenir au menu principal."
         },
         {
           "id": 6,
           "en": "Return to the stage and rule selection screen.",
-          "fr": ""
+          "fr": "Revenir à l'écran de sélection de l'arène et des règles."
         },
         {
           "id": 7,
           "en": "Battle again in the same stage.",
-          "fr": ""
+          "fr": "Combattre à nouveau dans la même arène."
         },
         {
           "id": 8,
           "en": "Exit battle and return to the lobby.",
-          "fr": ""
+          "fr": "Quitter le combat et revenir au salon."
         },
         {
           "id": 9,
           "en": "Exit battle and return to the Start Menu.",
-          "fr": ""
+          "fr": "Quitter le combat et revenir au menu principal."
         },
         {
           "id": 10,
           "en": "Continue to the next battle.",
-          "fr": ""
+          "fr": "Passer au combat suivant."
         },
         {
           "id": 11,
           "en": "Retry this battle.",
-          "fr": ""
+          "fr": "Recommencer ce combat."
         },
         {
           "id": 14,
           "en": "Reselect characters and start battle from the beginning\n<U+0010>Ɓ<U+FF01>A debug selection! This is not in the real game<U+001B>",
-          "fr": ""
+          "fr": "Resélectionner les personnages et recommencer le combat\n<U+0010>Ɓ<U+FF01>Option de débogage ! Absente du jeu final<U+001B>"
         },
         {
           "id": 15,
           "en": "Quit battle and return to character select\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game<U+001B>",
-          "fr": ""
+          "fr": "Quitter le combat et revenir à la sélection des personnages\n<U+0010>Ɓ<U+FF01>Option de débogage ! Absente du jeu final<U+001B>"
         },
         {
           "id": 16,
           "en": "Exit battle mode and return to start menu\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game<U+001B>",
-          "fr": ""
+          "fr": "Quitter le mode combat et revenir au menu principal\n<U+0010>Ɓ<U+FF01>Option de débogage ! Absente du jeu final<U+001B>"
         },
         {
           "id": 17,
           "en": "Change characters, then battle on the same stage.",
-          "fr": ""
+          "fr": "Changer de personnages, puis combattre dans la même arène."
         },
         {
           "id": 18,
           "en": "Return to top menu.",
-          "fr": ""
+          "fr": "Revenir au menu principal."
         },
         {
           "id": 19,
           "en": "Close the pause menu.",
-          "fr": ""
+          "fr": "Fermer le menu pause."
         },
         {
           "id": 21,
           "en": "Quit battle and display results.",
-          "fr": ""
+          "fr": "Quitter le combat et afficher les résultats."
         },
         {
           "id": 22,
           "en": "Return to battle.",
-          "fr": ""
+          "fr": "Reprendre le combat."
         },
         {
           "id": 24,
           "en": "Reselect characters and start battle from the beginning\n<U+0010>Ɓ<U+FF01>A debug selection! This is not in the real game<U+001B>",
-          "fr": ""
+          "fr": "Resélectionner les personnages et recommencer le combat\n<U+0010>Ɓ<U+FF01>Option de débogage ! Absente du jeu final<U+001B>"
         },
         {
           "id": 25,
           "en": "Quit battle and return to character select\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game<U+001B>",
-          "fr": ""
+          "fr": "Quitter le combat et revenir à la sélection des personnages\n<U+0010>Ɓ<U+FF01>Option de débogage ! Absente du jeu final<U+001B>"
         },
         {
           "id": 26,
           "en": "Quit battle and return to lobby\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game<U+001B>",
-          "fr": ""
+          "fr": "Quitter le combat et revenir au salon\n<U+0010>Ɓ<U+FF01>Option de débogage ! Absente du jeu final<U+001B>"
         },
         {
           "id": 27,
           "en": "Exit battle mode and return to start menu\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game<U+001B>",
-          "fr": ""
+          "fr": "Quitter le mode combat et revenir au menu principal\n<U+0010>Ɓ<U+FF01>Option de débogage ! Absente du jeu final<U+001B>"
         },
         {
           "id": 28,
           "en": "Fight the same opponent on the same stage\n<U+0010>Ɓ<U+FF01>in the real game, you would return to the Character Select<U+001B>",
-          "fr": ""
+          "fr": "Affronter le même adversaire dans la même arène\n<U+0010>Ɓ<U+FF01>Dans le jeu final, renvoie à la sélection des personnages<U+001B>"
         },
         {
           "id": 29,
           "en": "Maintain network status and return to character select\n<U+0010>Ɓ<U+FF01>in the real game you would connect directly to Character Select<U+001B>",
-          "fr": ""
+          "fr": "Conserver la connexion et revenir à la sélection des personnages\n<U+0010>Ɓ<U+FF01>Dans le jeu final, renvoie directement à la sélection<U+001B>"
         },
         {
           "id": 30,
           "en": "Change characters and display a window for a rematch\n<U+0010>Ɓ<U+FF01>In the real game you'd return to character select<U+001B>",
-          "fr": ""
+          "fr": "Changer de personnages et proposer une revanche\n<U+0010>Ɓ<U+FF01>Dans le jeu final, renvoie à la sélection des personnages<U+001B>"
         },
         {
           "id": 31,
           "en": "Disconnect from opponent and reconnect to lobby\n<U+0010>Ɓ<U+FF01>In the real game you'd return to character select<U+001B>",
-          "fr": ""
+          "fr": "Se déconnecter de l'adversaire et revenir au salon\n<U+0010>Ɓ<U+FF01>Dans le jeu final, renvoie à la sélection des personnages<U+001B>"
         },
         {
           "id": 32,
           "en": "Disconnect from wireless battle, return to Start Menu\n<U+0010>Ɓ<U+FF01>In the real game you would return to the Character Select<U+001B>",
-          "fr": ""
+          "fr": "Quitter le combat sans fil et revenir au menu principal\n<U+0010>Ɓ<U+FF01>Dans le jeu final, renvoie à la sélection des personnages<U+001B>"
         },
         {
           "id": 37,
           "en": "Start the current level from the beginning.",
-          "fr": ""
+          "fr": "Recommencer le niveau actuel depuis le début."
         },
         {
           "id": 38,
           "en": "Exit level and return to the story selection screen.",
-          "fr": ""
+          "fr": "Quitter le niveau et revenir à la sélection de l'histoire."
         },
         {
           "id": 39,
           "en": "Exit level and return to menu.\n<U+0010>Ɓ<U+FF01>Debug selection! This is not in the real game.<U+001B>",
-          "fr": ""
+          "fr": "Quitter le niveau et revenir au menu.\n<U+0010>Ɓ<U+FF01>Option de débogage ! Absente du jeu final.<U+001B>"
         },
         {
           "id": 40,
           "en": "Close the pause menu.",
-          "fr": ""
+          "fr": "Fermer le menu pause."
         },
         {
           "id": 45,
           "en": "Select a character.",
-          "fr": ""
+          "fr": "Sélectionner un personnage."
         },
         {
           "id": 46,
           "en": "Skip event.",
-          "fr": ""
+          "fr": "Passer la scène."
         },
         {
           "id": 47,
           "en": "Play event.",
-          "fr": ""
+          "fr": "Lire la scène."
         },
         {
           "id": 48,
           "en": "Waiting for opponent...",
-          "fr": ""
+          "fr": "En attente de l'adversaire..."
         },
         {
           "id": 49,
           "en": "Opponent is selecting a character...",
-          "fr": ""
+          "fr": "L'adversaire sélectionne un personnage..."
         },
         {
           "id": 50,
           "en": "Battle will commence with these characters.",
-          "fr": ""
+          "fr": "Le combat va commencer avec ces personnages."
         },
         {
           "id": 51,
           "en": "Return to battle.",
-          "fr": ""
+          "fr": "Reprendre le combat."
         },
         {
           "id": 53,
           "en": "Quit battle and return to title screen.\n<U+0010>Ɓ<U+FF01>This selection is not used in the real game",
-          "fr": ""
+          "fr": "Quitter le combat et revenir à l'écran titre.\n<U+0010>Ɓ<U+FF01>Cette option n'est pas utilisée dans le jeu final"
         },
         {
           "id": 54,
           "en": "Try the same battle once more.",
-          "fr": ""
+          "fr": "Retenter le même combat."
         },
         {
           "id": 55,
           "en": "Return to the title screen.",
-          "fr": ""
+          "fr": "Revenir à l'écran titre."
         },
         {
           "id": 56,
           "en": "Return to Battle Replay preview.",
-          "fr": ""
+          "fr": "Revenir à l'aperçu du ralenti de combat."
         },
         {
           "id": 57,
           "en": "Return to Camera Edit mode.",
-          "fr": ""
+          "fr": "Revenir au mode Édition de caméra."
         },
         {
           "id": 58,
           "en": "Replay recorded camera data, then\nautomatically switch back to Camera Edit mode.",
-          "fr": ""
+          "fr": "Lire les données de caméra enregistrées, puis\nrevenir automatiquement au mode Édition de caméra."
         },
         {
           "id": 59,
           "en": "Switch to Camera Edit mode.\nSwitch back with <U+001E>␁<U+001E>━.",
-          "fr": ""
+          "fr": "Passer en mode Édition de caméra.\nRevenir en arrière avec <U+001E>␁<U+001E>━."
         },
         {
           "id": 60,
           "en": "You cannot edit camera data of\nEX Burst or summon sequences.",
-          "fr": ""
+          "fr": "Impossible de modifier la caméra pendant\nune Fureur EX ou une invocation."
         },
         {
           "id": 61,
           "en": "Switch to Replay Viewing mode.\nSwitch back with <U+001E>␁<U+001E>━.",
-          "fr": ""
+          "fr": "Passer en mode Visionnage du ralenti.\nRevenir en arrière avec <U+001E>␁<U+001E>━."
         },
         {
           "id": 62,
           "en": "Play replay data from the beginning.",
-          "fr": ""
+          "fr": "Lire le ralenti depuis le début."
         },
         {
           "id": 63,
           "en": "Discard all saved camera edits and start over.",
-          "fr": ""
+          "fr": "Effacer toutes les modifications de caméra et recommencer."
         },
         {
           "id": 64,
           "en": "Save current camera edits\nto the storage media.",
-          "fr": ""
+          "fr": "Sauvegarder les modifications de caméra\nsur le support de stockage."
         },
         {
           "id": 65,
           "en": "You cannot save camera data during\nEX Burst sequences.",
-          "fr": ""
+          "fr": "Impossible de sauvegarder la caméra pendant\nune Fureur EX."
         },
         {
           "id": 66,
           "en": "Quit Battle Replay and return to Creation menu.",
-          "fr": ""
+          "fr": "Quitter le ralenti de combat et revenir au menu Création."
         },
         {
           "id": 67,
           "en": "Play replay data from the beginning.",
-          "fr": ""
+          "fr": "Lire le ralenti depuis le début."
         },
         {
           "id": 68,
           "en": "Save edited camera data\nto the storage media.",
-          "fr": ""
+          "fr": "Sauvegarder les données de caméra modifiées\nsur le support de stockage."
         },
         {
           "id": 69,
           "en": "Return to Creation menu.",
-          "fr": ""
+          "fr": "Revenir au menu Création."
         },
         {
           "id": 70,
           "en": "Close the pause menu.",
-          "fr": ""
+          "fr": "Fermer le menu pause."
         },
         {
           "id": 71,
           "en": "Save current progress and return to the title screen.\nLoad save data to resume play.",
-          "fr": ""
+          "fr": "Sauvegarder la progression et revenir à l'écran titre.\nChargez la sauvegarde pour reprendre la partie."
         },
         {
           "id": 73,
           "en": "Configuring Original Rule Settings",
-          "fr": ""
+          "fr": "Configuration des règles personnalisées"
         },
         {
           "id": 74,
           "en": "Display the help manual for gateways.\nCheck here if you're confused about something.",
-          "fr": ""
+          "fr": "Affiche le manuel d'aide des portails.\nConsultez-le en cas de doute."
         },
         {
           "id": 75,
           "en": "Close the pause menu.",
-          "fr": ""
+          "fr": "Fermer le menu pause."
         },
         {
           "id": 76,
           "en": "Save current progress and return\nto the Start Menu.",
-          "fr": ""
+          "fr": "Sauvegarder la progression et revenir\nau menu principal."
         },
         {
           "id": 77,
           "en": "Configures Original Rule Settings.",
-          "fr": ""
+          "fr": "Configure les règles personnalisées."
         },
         {
           "id": 78,
           "en": "Display the help manual for the world map.\nCheck here if you're confused about something.",
-          "fr": ""
+          "fr": "Affiche le manuel d'aide de la carte du monde.\nConsultez-le en cas de doute."
         },
         {
           "id": 79,
           "en": "Close the pause menu.",
-          "fr": ""
+          "fr": "Fermer le menu pause."
         },
         {
           "id": 81,
           "en": "Leave the battle with a loss.\nYou may continue to fight if you have an available party member.",
-          "fr": ""
+          "fr": "Quitter le combat sur une défaite.\nVous pouvez continuer s'il vous reste un équipier disponible."
         },
         {
           "id": 82,
           "en": "Allow the next fighter to enter.",
-          "fr": ""
+          "fr": "Laisser entrer le combattant suivant."
         },
         {
           "id": 89,
           "en": "Player wins, proceeding to next quest.",
-          "fr": ""
+          "fr": "Victoire du joueur, passage à la quête suivante."
         },
         {
           "id": 90,
           "en": "Player loses, loading results.",
-          "fr": ""
+          "fr": "Défaite du joueur, chargement des résultats."
         },
         {
           "id": 91,
           "en": "Proceed to next event/battle.",
-          "fr": ""
+          "fr": "Passer à la scène ou au combat suivant."
         },
         {
           "id": 93,
           "en": "Stop movie and return to Theater menu.",
-          "fr": ""
+          "fr": "Arrêter la vidéo et revenir au menu Cinémathèque."
         },
         {
           "id": 95,
           "en": "Quit battle and enter Lose menu.",
-          "fr": ""
+          "fr": "Quitter le combat et ouvrir le menu Défaite."
         },
         {
           "id": 96,
           "en": "Retry this battle.",
-          "fr": ""
+          "fr": "Recommencer ce combat."
         },
         {
           "id": 98,
           "en": "Retry this battle.",
-          "fr": ""
+          "fr": "Recommencer ce combat."
         },
         {
           "id": 99,
           "en": "Quit battle and enter Lose menu.",
-          "fr": ""
+          "fr": "Quitter le combat et ouvrir le menu Défaite."
         },
         {
           "id": 100,
           "en": "Retry this battle.",
-          "fr": ""
+          "fr": "Recommencer ce combat."
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "id": 0,
           "en": "Warrior of Light",
-          "fr": ""
+          "fr": "Guerrier de la Lumière"
         },
         {
           "id": 1,
@@ -407,17 +407,17 @@
         {
           "id": 3,
           "en": "The Emperor",
-          "fr": ""
+          "fr": "L'Empereur"
         },
         {
           "id": 4,
           "en": "Onion Knight",
-          "fr": ""
+          "fr": "Chevalier Oignon"
         },
         {
           "id": 5,
           "en": "Cloud of Darkness",
-          "fr": ""
+          "fr": "Nuage des Ténèbres"
         },
         {
           "id": 6,
@@ -472,7 +472,7 @@
         {
           "id": 16,
           "en": "Zidane",
-          "fr": ""
+          "fr": "Djidane"
         },
         {
           "id": 17,
@@ -507,112 +507,112 @@
         {
           "id": 23,
           "en": "False Hero",
-          "fr": ""
+          "fr": "Faux héros"
         },
         {
           "id": 24,
           "en": "Imitation Liegeman",
-          "fr": ""
+          "fr": "Vassal factice"
         },
         {
           "id": 25,
           "en": "Counterfeit Youth",
-          "fr": ""
+          "fr": "Jeune homme contrefait"
         },
         {
           "id": 26,
           "en": "Delusory Knight",
-          "fr": ""
+          "fr": "Chevalier illusoire"
         },
         {
           "id": 27,
           "en": "Fallacious Wanderer",
-          "fr": ""
+          "fr": "Vagabond trompeur"
         },
         {
           "id": 28,
           "en": "Phantasmal Girl",
-          "fr": ""
+          "fr": "Fille fantasmagorique"
         },
         {
           "id": 29,
           "en": "Imaginary Soldier",
-          "fr": ""
+          "fr": "Soldat imaginaire"
         },
         {
           "id": 30,
           "en": "Transient Lion",
-          "fr": ""
+          "fr": "Lion éphémère"
         },
         {
           "id": 31,
           "en": "Capricious Thief",
-          "fr": ""
+          "fr": "Voleur capricieux"
         },
         {
           "id": 32,
           "en": "Ephemeral Vision",
-          "fr": ""
+          "fr": "Vision éphémère"
         },
         {
           "id": 33,
           "en": "Lady of Antiquity",
-          "fr": ""
+          "fr": "Dame de l'Antiquité"
         },
         {
           "id": 34,
           "en": "False Stalwart",
-          "fr": ""
+          "fr": "Faux fidèle"
         },
         {
           "id": 35,
           "en": "Imitation Despot",
-          "fr": ""
+          "fr": "Despote factice"
         },
         {
           "id": 36,
           "en": "Counterfeit Wraith",
-          "fr": ""
+          "fr": "Spectre contrefait"
         },
         {
           "id": 37,
           "en": "Delusory Warlock",
-          "fr": ""
+          "fr": "Sorcier illusoire"
         },
         {
           "id": 38,
           "en": "Fallacious Tree",
-          "fr": ""
+          "fr": "Arbre trompeur"
         },
         {
           "id": 39,
           "en": "Phantasmal Harlequin",
-          "fr": ""
+          "fr": "Arlequin fantasmagorique"
         },
         {
           "id": 40,
           "en": "Imaginary Champion",
-          "fr": ""
+          "fr": "Champion imaginaire"
         },
         {
           "id": 41,
           "en": "Transient Witch",
-          "fr": ""
+          "fr": "Sorcière éphémère"
         },
         {
           "id": 42,
           "en": "Capricious Reaper",
-          "fr": ""
+          "fr": "Faucheur capricieux"
         },
         {
           "id": 43,
           "en": "Ephemeral Phantom",
-          "fr": ""
+          "fr": "Fantôme éphémère"
         },
         {
           "id": 44,
           "en": "Warrior of Antiquity",
-          "fr": ""
+          "fr": "Guerrier de l'Antiquité"
         },
         {
           "id": 45,
@@ -662,47 +662,47 @@
         {
           "id": 54,
           "en": "Delusory Dragoon",
-          "fr": ""
+          "fr": "Chevalier dragon illusoire"
         },
         {
           "id": 55,
           "en": "Imaginary Brawler",
-          "fr": ""
+          "fr": "Bagarreur imaginaire"
         },
         {
           "id": 56,
           "en": "Transient Gunner",
-          "fr": ""
+          "fr": "Tireur éphémère"
         },
         {
           "id": 57,
           "en": "Ephemeral Summoner",
-          "fr": ""
+          "fr": "Invocatrice éphémère"
         },
         {
           "id": 58,
           "en": "Idle Sky Pirate",
-          "fr": ""
+          "fr": "Pirate du ciel oisif"
         },
         {
           "id": 59,
           "en": "Fleeting Flash",
-          "fr": ""
+          "fr": "Éclair fugace"
         },
         {
           "id": 60,
           "en": "Horror of Antiquity",
-          "fr": ""
+          "fr": "Horreur de l'Antiquité"
         },
         {
           "id": 61,
           "en": "Fallacious Giant",
-          "fr": ""
+          "fr": "Géant trompeur"
         },
         {
           "id": 62,
           "en": "Feral Chaos",
-          "fr": ""
+          "fr": "Chaos Féral"
         }
       ]
     },
@@ -712,47 +712,47 @@
         {
           "id": 0,
           "en": "Freelancer",
-          "fr": ""
+          "fr": "Free-lance"
         },
         {
           "id": 1,
           "en": "Warrior",
-          "fr": ""
+          "fr": "Guerrier"
         },
         {
           "id": 2,
           "en": "Monk",
-          "fr": ""
+          "fr": "Moine"
         },
         {
           "id": 3,
           "en": "Thief",
-          "fr": ""
+          "fr": "Voleur"
         },
         {
           "id": 4,
           "en": "Dark Knight",
-          "fr": ""
+          "fr": "Chevalier noir"
         },
         {
           "id": 5,
           "en": "Dragoon",
-          "fr": ""
+          "fr": "Chevalier dragon"
         },
         {
           "id": 6,
           "en": "White Mage",
-          "fr": ""
+          "fr": "Mage blanc"
         },
         {
           "id": 7,
           "en": "Black Mage",
-          "fr": ""
+          "fr": "Mage noir"
         },
         {
           "id": 8,
           "en": "Summoner",
-          "fr": ""
+          "fr": "Invocateur"
         },
         {
           "id": 9,
@@ -762,12 +762,12 @@
         {
           "id": 10,
           "en": "Knight",
-          "fr": ""
+          "fr": "Chevalier"
         },
         {
           "id": 11,
           "en": "Samurai",
-          "fr": ""
+          "fr": "Samouraï"
         },
         {
           "id": 12,
@@ -777,7 +777,7 @@
         {
           "id": 13,
           "en": "Mystic Knight",
-          "fr": ""
+          "fr": "Chevalier mystique"
         },
         {
           "id": 14,
@@ -877,17 +877,17 @@
         {
           "id": 1,
           "en": "Basic stats up!",
-          "fr": ""
+          "fr": "Stats de base augmentées !"
         },
         {
           "id": 13,
           "en": "Charging <U+001D>...",
-          "fr": ""
+          "fr": "Chargement de <U+001D>..."
         },
         {
           "id": 14,
           "en": "<U+001D> automatically set.",
-          "fr": ""
+          "fr": "<U+001D> équipé automatiquement."
         },
         {
           "id": 15,
@@ -897,27 +897,27 @@
         {
           "id": 26,
           "en": "Equipped <U+001A>.",
-          "fr": ""
+          "fr": "<U+001A> équipé."
         },
         {
           "id": 27,
           "en": "Changed to <U+001A>.",
-          "fr": ""
+          "fr": "Remplacé par <U+001A>."
         },
         {
           "id": 29,
           "en": "Bonus:",
-          "fr": ""
+          "fr": "Bonus :"
         },
         {
           "id": 30,
           "en": "<U+0013> obtained <U+0013> EXP.",
-          "fr": ""
+          "fr": "<U+0013> obtient <U+0013> EXP."
         },
         {
           "id": 31,
           "en": "<U+0013> has leveled up.",
-          "fr": ""
+          "fr": "<U+0013> monte de niveau."
         },
         {
           "id": 35,
@@ -927,12 +927,12 @@
         {
           "id": 36,
           "en": "Opponent has produced <U+0013>.",
-          "fr": ""
+          "fr": "L'adversaire a obtenu <U+0013>."
         },
         {
           "id": 37,
           "en": "Opponent's <U+0013> has disappeared.",
-          "fr": ""
+          "fr": "Le <U+0013> adverse a disparu."
         }
       ]
     },
@@ -942,17 +942,17 @@
         {
           "id": 0,
           "en": "Invitation to Destruction",
-          "fr": ""
+          "fr": "Invitation à la destruction"
         },
         {
           "id": 2,
           "en": "Merciful Touch",
-          "fr": ""
+          "fr": "Touche miséricordieuse"
         },
         {
           "id": 4,
           "en": "Divine Protection",
-          "fr": ""
+          "fr": "Protection divine"
         }
       ]
     },
@@ -962,137 +962,137 @@
         {
           "id": 0,
           "en": "Near death!",
-          "fr": ""
+          "fr": "En danger !"
         },
         {
           "id": 2,
           "en": "A Finisher can win it!",
-          "fr": ""
+          "fr": "Un coup de grâce peut finir le combat !"
         },
         {
           "id": 5,
           "en": "Beware of a Break!",
-          "fr": ""
+          "fr": "Attention au Bris !"
         },
         {
           "id": 6,
           "en": "Go for a Break!",
-          "fr": ""
+          "fr": "Tentez un Bris !"
         },
         {
           "id": 14,
           "en": "EX Core in play",
-          "fr": ""
+          "fr": "Sphère EX apparue"
         },
         {
           "id": 74,
           "en": "KP awarded!",
-          "fr": ""
+          "fr": "KP obtenus !"
         },
         {
           "id": 75,
           "en": "Discord increases damage!",
-          "fr": ""
+          "fr": "La Discorde augmente les dégâts !"
         },
         {
           "id": 76,
           "en": "Discord halts the cowardly!",
-          "fr": ""
+          "fr": "La Discorde paralyse les lâches !"
         },
         {
           "id": 77,
           "en": "Harmony fills the EX Gauge!",
-          "fr": ""
+          "fr": "L'Harmonie remplit la jauge EX !"
         },
         {
           "id": 78,
           "en": "Harmony restores the summons!",
-          "fr": ""
+          "fr": "L'Harmonie restaure les invocations !"
         },
         {
           "id": 79,
           "en": "EX Core evolution",
-          "fr": ""
+          "fr": "Évolution de la sphère EX"
         },
         {
           "id": 80,
           "en": "Bravery continues to rise!",
-          "fr": ""
+          "fr": "La Bravoure continue d'augmenter !"
         },
         {
           "id": 81,
           "en": "Prevent Break!",
-          "fr": ""
+          "fr": "Bris évité !"
         },
         {
           "id": 82,
           "en": "Recovering initial bravery value!",
-          "fr": ""
+          "fr": "Retour à la Bravoure initiale !"
         },
         {
           "id": 83,
           "en": "Bravery frozen!",
-          "fr": ""
+          "fr": "Bravoure gelée !"
         },
         {
           "id": 84,
           "en": "Bravery copied!",
-          "fr": ""
+          "fr": "Bravoure copiée !"
         },
         {
           "id": 85,
           "en": "Summon effects canceled!",
-          "fr": ""
+          "fr": "Effets d'invocation annulés !"
         },
         {
           "id": 86,
           "en": "Bravery continues to rise!",
-          "fr": ""
+          "fr": "La Bravoure continue d'augmenter !"
         },
         {
           "id": 87,
           "en": "Break prevented!",
-          "fr": ""
+          "fr": "Bris empêché !"
         },
         {
           "id": 88,
           "en": "Recovering initial bravery value!",
-          "fr": ""
+          "fr": "Retour à la Bravoure initiale !"
         },
         {
           "id": 89,
           "en": "Bravery frozen!",
-          "fr": ""
+          "fr": "Bravoure gelée !"
         },
         {
           "id": 90,
           "en": "Bravery copied!",
-          "fr": ""
+          "fr": "Bravoure copiée !"
         },
         {
           "id": 91,
           "en": "Summon effects canceled!",
-          "fr": ""
+          "fr": "Effets d'invocation annulés !"
         },
         {
           "id": 159,
           "en": "Assist Gauge full!",
-          "fr": ""
+          "fr": "Jauge Soutien pleine !"
         },
         {
           "id": 160,
           "en": "Assist Gauge filled!",
-          "fr": ""
+          "fr": "Jauge Soutien remplie !"
         },
         {
           "id": 165,
           "en": "Harmony guards the Assist Gauge!",
-          "fr": ""
+          "fr": "L'Harmonie protège la jauge Soutien !"
         },
         {
           "id": 202,
           "en": "Door unlocked!",
-          "fr": ""
+          "fr": "Porte déverrouillée !"
         }
       ]
     },
@@ -1402,77 +1402,77 @@
         {
           "id": 5,
           "en": "Cosmos Judgment",
-          "fr": ""
+          "fr": "Arbitrage de Cosmos"
         },
         {
           "id": 6,
           "en": "Chaos Judgment",
-          "fr": ""
+          "fr": "Arbitrage de Chaos"
         },
         {
           "id": 7,
           "en": "Double Judgment",
-          "fr": ""
+          "fr": "Double arbitrage"
         },
         {
           "id": 12,
           "en": "Win within 3 minutes",
-          "fr": ""
+          "fr": "Gagner en moins de 3 minutes"
         },
         {
           "id": 13,
           "en": "Win with EX Burst",
-          "fr": ""
+          "fr": "Gagner avec un Burst EX"
         },
         {
           "id": 14,
           "en": "Win with assist",
-          "fr": ""
+          "fr": "Gagner avec un soutien"
         },
         {
           "id": 15,
           "en": "Win with one blow",
-          "fr": ""
+          "fr": "Gagner en un seul coup"
         },
         {
           "id": 16,
           "en": "Lose when warped",
-          "fr": ""
+          "fr": "Défaite en cas de téléportation"
         },
         {
           "id": 17,
           "en": "Lose when rushed into a wall",
-          "fr": ""
+          "fr": "Défaite en cas de projection murale"
         },
         {
           "id": 18,
           "en": "Lose when foe enters EX Mode",
-          "fr": ""
+          "fr": "Défaite si l'ennemi passe en mode EX"
         },
         {
           "id": 19,
           "en": "Lose when damaged by assist",
-          "fr": ""
+          "fr": "Défaite si touché par un soutien"
         },
         {
           "id": 20,
           "en": "Lose via bravery break",
-          "fr": ""
+          "fr": "Défaite en cas de Bris de Bravoure"
         },
         {
           "id": 21,
           "en": "Lose via EX Break",
-          "fr": ""
+          "fr": "Défaite en cas de Bris EX"
         },
         {
           "id": 22,
           "en": "Lose via Assist Break",
-          "fr": ""
+          "fr": "Défaite en cas de Bris Soutien"
         },
         {
           "id": 23,
           "en": "Lose via Break",
-          "fr": ""
+          "fr": "Défaite en cas de Bris"
         }
       ]
     },
@@ -1482,177 +1482,177 @@
         {
           "id": 1,
           "en": "Win without taking HP damage",
-          "fr": ""
+          "fr": "Gagner sans subir de dégâts PV"
         },
         {
           "id": 2,
           "en": "Avoid HP attacks for 20 seconds",
-          "fr": ""
+          "fr": "Éviter les attaques PV pendant 20 s"
         },
         {
           "id": 3,
           "en": "Avoid HP attacks for 60 seconds",
-          "fr": ""
+          "fr": "Éviter les attaques PV pendant 60 s"
         },
         {
           "id": 4,
           "en": "Win without taking damage",
-          "fr": ""
+          "fr": "Gagner sans subir aucun dégât"
         },
         {
           "id": 5,
           "en": "Win without taking damage (KP+2)",
-          "fr": ""
+          "fr": "Gagner sans subir aucun dégât (KP+2)"
         },
         {
           "id": 6,
           "en": "Avoid all damage for 30 seconds",
-          "fr": ""
+          "fr": "Éviter tout dégât pendant 30 s"
         },
         {
           "id": 7,
           "en": "Avoid all damage for 60 seconds",
-          "fr": ""
+          "fr": "Éviter tout dégât pendant 60 s"
         },
         {
           "id": 8,
           "en": "BRV Break within 10 sec",
-          "fr": ""
+          "fr": "Bris BRV en moins de 10 s"
         },
         {
           "id": 9,
           "en": "Wall Rush within 10 seconds",
-          "fr": ""
+          "fr": "Projection murale en moins de 10 s"
         },
         {
           "id": 10,
           "en": "HP attack within 10 seconds",
-          "fr": ""
+          "fr": "Attaque PV en moins de 10 s"
         },
         {
           "id": 11,
           "en": "EX Burst within 10 seconds",
-          "fr": ""
+          "fr": "Burst EX en moins de 10 s"
         },
         {
           "id": 12,
           "en": "Battlegen within 10 seconds",
-          "fr": ""
+          "fr": "Combatgène en moins de 10 s"
         },
         {
           "id": 13,
           "en": "Critical hit within 10 seconds",
-          "fr": ""
+          "fr": "Coup critique en moins de 10 s"
         },
         {
           "id": 14,
           "en": "Win battle",
-          "fr": ""
+          "fr": "Remporter le combat"
         },
         {
           "id": 15,
           "en": "Win battle (KP+2)",
-          "fr": ""
+          "fr": "Remporter le combat (KP+2)"
         },
         {
           "id": 16,
           "en": "Win battle (KP+3)",
-          "fr": ""
+          "fr": "Remporter le combat (KP+3)"
         },
         {
           "id": 17,
           "en": "Win within 10 seconds",
-          "fr": ""
+          "fr": "Gagner en moins de 10 s"
         },
         {
           "id": 18,
           "en": "Win within 20 seconds",
-          "fr": ""
+          "fr": "Gagner en moins de 20 s"
         },
         {
           "id": 19,
           "en": "Win within 20 seconds (KP+2)",
-          "fr": ""
+          "fr": "Gagner en moins de 20 s (KP+2)"
         },
         {
           "id": 20,
           "en": "Win within 30 seconds",
-          "fr": ""
+          "fr": "Gagner en moins de 30 s"
         },
         {
           "id": 21,
           "en": "Booster acc. multiplier ≧ 8x (KP+1)",
-          "fr": ""
+          "fr": "Multiplicateur d'accessoires ≧ 8x (KP+1)"
         },
         {
           "id": 22,
           "en": "Keep foe from getting EX Cores",
-          "fr": ""
+          "fr": "Empêcher l'ennemi de prendre des sphères EX"
         },
         {
           "id": 23,
           "en": "Keep foe's booster acc. multiplier at 1.0 (KP+1)",
-          "fr": ""
+          "fr": "Maintenir le multiplicateur adverse à 1,0 (KP+1)"
         },
         {
           "id": 24,
           "en": "BRV Break within 30 sec",
-          "fr": ""
+          "fr": "Bris BRV en moins de 30 s"
         },
         {
           "id": 25,
           "en": "Wall Rush within 30 seconds",
-          "fr": ""
+          "fr": "Projection murale en moins de 30 s"
         },
         {
           "id": 26,
           "en": "HP attack within 30 seconds",
-          "fr": ""
+          "fr": "Attaque PV en moins de 30 s"
         },
         {
           "id": 27,
           "en": "EX Burst within 30 seconds",
-          "fr": ""
+          "fr": "Burst EX en moins de 30 s"
         },
         {
           "id": 28,
           "en": "Battlegen within 30 seconds",
-          "fr": ""
+          "fr": "Combatgène en moins de 30 s"
         },
         {
           "id": 29,
           "en": "Critical hit within 30 seconds",
-          "fr": ""
+          "fr": "Coup critique en moins de 30 s"
         },
         {
           "id": 30,
           "en": "Win within 60 seconds",
-          "fr": ""
+          "fr": "Gagner en moins de 60 s"
         },
         {
           "id": 31,
           "en": "Win within 90 seconds",
-          "fr": ""
+          "fr": "Gagner en moins de 90 s"
         },
         {
           "id": 32,
           "en": "BRV Break within 60 sec",
-          "fr": ""
+          "fr": "Bris BRV en moins de 60 s"
         },
         {
           "id": 33,
           "en": "BRV Break within 90 sec",
-          "fr": ""
+          "fr": "Bris BRV en moins de 90 s"
         },
         {
           "id": 34,
           "en": "Win within 5 seconds",
-          "fr": ""
+          "fr": "Gagner en moins de 5 s"
         },
         {
           "id": 35,
           "en": "None",
-          "fr": ""
+          "fr": "Aucune"
         }
       ]
     },
@@ -1662,47 +1662,47 @@
         {
           "id": 0,
           "en": "Bravery Break!",
-          "fr": ""
+          "fr": "Bris de Bravoure !"
         },
         {
           "id": 1,
           "en": "EX Break!",
-          "fr": ""
+          "fr": "Bris EX !"
         },
         {
           "id": 2,
           "en": "Assist Break!",
-          "fr": ""
+          "fr": "Bris Soutien !"
         },
         {
           "id": 3,
           "en": "EX Revenge!",
-          "fr": ""
+          "fr": "Revanche EX !"
         },
         {
           "id": 4,
           "en": "Assist Lock!",
-          "fr": ""
+          "fr": "Verrouillage Soutien !"
         },
         {
           "id": 5,
           "en": "Assist Fully Charged!",
-          "fr": ""
+          "fr": "Soutien au maximum !"
         },
         {
           "id": 6,
           "en": "Assist Appears!",
-          "fr": ""
+          "fr": "Soutien disponible !"
         },
         {
           "id": 7,
           "en": "Assist Charged!",
-          "fr": ""
+          "fr": "Soutien chargé !"
         },
         {
           "id": 8,
           "en": "Assist Change!",
-          "fr": ""
+          "fr": "Échange Soutien !"
         }
       ]
     },

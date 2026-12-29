@@ -1,0 +1,657 @@
+{
+  "hash": "0x9337CE4E",
+  "num_langs": 6,
+  "count": 130,
+  "entries": [
+    {
+      "id": 0,
+      "en": "Sir Jecht?",
+      "fr": "Jecht ?"
+    },
+    {
+      "id": 1,
+      "en": "Sir Jecht, where are you?",
+      "fr": "Jecht, où es-tu ?"
+    },
+    {
+      "id": 2,
+      "en": "He's gone. Guess I'm alone.",
+      "fr": "Il est parti. Me voilà seule."
+    },
+    {
+      "id": 3,
+      "en": "Better try and find him. Right?",
+      "fr": "Je ferais mieux... d'aller le chercher, non ?"
+    },
+    {
+      "id": 4,
+      "en": "Wonder if a whistle would work here. \nMaybe in this world, he might really come running.",
+      "fr": "Je me demande si ça marcherait de siffler ici.\nPeut-être que dans ce monde, il répondra à l'appel."
+    },
+    {
+      "id": 5,
+      "en": "Oh well. Wishful thinking.",
+      "fr": "Tant pis... au moins, j'aurais essayé..."
+    },
+    {
+      "id": 6,
+      "en": "Sorry! You alright?",
+      "fr": "Pardon ! \nÇa va ?"
+    },
+    {
+      "id": 7,
+      "en": "You, uh, shouldn't hang around here.",
+      "fr": "Tu, euh, ne devrais pas traîner par ici."
+    },
+    {
+      "id": 8,
+      "en": "This place is kinda dangerous.",
+      "fr": "Cet endroit est assez dangereux."
+    },
+    {
+      "id": 9,
+      "en": "Tidus!",
+      "fr": "Tidus !"
+    },
+    {
+      "id": 10,
+      "en": "Did we...meet somewhere before?",
+      "fr": "On... s'est déjà rencontrés ?"
+    },
+    {
+      "id": 11,
+      "en": "Anyway. Sorry. Really gotta get going.",
+      "fr": "Enfin, bref. Désolé. Je dois vraiment y aller."
+    },
+    {
+      "id": 12,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 13,
+      "en": "That's him. No mistaking it. That's really him.",
+      "fr": "C'est lui. Pas d'erreur. C'est vraiment lui."
+    },
+    {
+      "id": 14,
+      "en": "Tidus, wait!",
+      "fr": "Tidus, attends !"
+    },
+    {
+      "id": 15,
+      "en": "You... What're you doin' in a place like this?",
+      "fr": "Tu... Que fais-tu dans un endroit pareil ?"
+    },
+    {
+      "id": 16,
+      "en": "Taking you down, old man. \nWhat else would I be doin' here?",
+      "fr": "Je suis là pour t'affronter,\nmon vieux. Quoi d'autre ?"
+    },
+    {
+      "id": 17,
+      "en": "Heh. Is that it? \nThey call you here to try and beat me, did they?",
+      "fr": "Eh. C'est donc ça ? Ils ont fait appel à toi\npour que tu m'élimines, hein ?"
+    },
+    {
+      "id": 18,
+      "en": "You just can't get enough of followin' \nin my footsteps, can ya, boy!?",
+      "fr": "Tu ne te lasses pas de marcher sur\nmes pas, hein, fiston ?!"
+    },
+    {
+      "id": 19,
+      "en": "Can the talk, already. Bring it on. \nOr are you too scared?",
+      "fr": "La ferme ! Vas-y, dégaine !\nÀ moins que tu n'aies trop peur ?"
+    },
+    {
+      "id": 20,
+      "en": "Stupid kid... Gone and gotten yourself brainwashed.",
+      "fr": "Crétin... On t'a fait un lavage de cerveau."
+    },
+    {
+      "id": 21,
+      "en": "Well, you asked for it, ya good-fer-nothin' punk!",
+      "fr": "Eh bien, tu l'auras voulu,\nespèce de bon à rien !"
+    },
+    {
+      "id": 22,
+      "en": "Sir Jecht!",
+      "fr": "Jecht !"
+    },
+    {
+      "id": 23,
+      "en": "Yuna!?",
+      "fr": "Yuna ?!"
+    },
+    {
+      "id": 24,
+      "en": "Wait!",
+      "fr": "Attends !"
+    },
+    {
+      "id": 25,
+      "en": "Please, just wait!",
+      "fr": "S'il te plaît, attends !"
+    },
+    {
+      "id": 26,
+      "en": "Don't worry, I can handle this brat on my own.",
+      "fr": "T'inquiète, je peux me charger de ce morveux tout seul."
+    },
+    {
+      "id": 27,
+      "en": "You hang back and keep safe.",
+      "fr": "Reste en retrait et fais attention à toi !"
+    },
+    {
+      "id": 28,
+      "en": "Yuna?",
+      "fr": "Yuna ?"
+    },
+    {
+      "id": 29,
+      "en": "No! I won't let you.",
+      "fr": "Non ! Je ne vais pas vous laisser faire !"
+    },
+    {
+      "id": 30,
+      "en": "He'll understand if I explain. \nHe'll remember, I know he will!",
+      "fr": "Il comprendra si je lui explique.\nIl se souviendra, j'en suis sûre !"
+    },
+    {
+      "id": 31,
+      "en": "Please...just give me a little time!",
+      "fr": "S'il te plaît... Donne-moi un peu de temps !"
+    },
+    {
+      "id": 32,
+      "en": "You sure?",
+      "fr": "Tu es sûre ?"
+    },
+    {
+      "id": 33,
+      "en": "Hey... It's me, Yuna.",
+      "fr": "Eh... C'est moi, Yuna."
+    },
+    {
+      "id": 34,
+      "en": "The summoner, remember?",
+      "fr": "L'invocatrice, tu te souviens ?"
+    },
+    {
+      "id": 35,
+      "en": "I don't know any Yunas.",
+      "fr": "Je ne connais pas de Yuna."
+    },
+    {
+      "id": 36,
+      "en": "Now get outta my way! This's my fight. \nIt's got nothin' to do with you!",
+      "fr": "Hors de mon chemin ! C'est mon combat.\nÇa ne te regarde pas !"
+    },
+    {
+      "id": 37,
+      "en": "Yes it does!",
+      "fr": "Mais si, ça me regarde !"
+    },
+    {
+      "id": 38,
+      "en": "It has a lot to do with me.",
+      "fr": "Je suis plus que concernée."
+    },
+    {
+      "id": 39,
+      "en": "You...remember our journey together,\ndon't you?",
+      "fr": "Tu... Tu te souviens du voyage que l'on a\nfait ensemble, n'est-ce pas ?"
+    },
+    {
+      "id": 40,
+      "en": "Even I don't remember everything. But...",
+      "fr": "Moi-même, je ne me souviens pas de tout. Mais..."
+    },
+    {
+      "id": 41,
+      "en": "I do remember you. I'd never forget you.",
+      "fr": "Je me souviens de toi. Je ne t'oublierai jamais."
+    },
+    {
+      "id": 42,
+      "en": "I don't―",
+      "fr": "Je ne..."
+    },
+    {
+      "id": 43,
+      "en": "You fought, to keep me safe. \nYou told me all kinds of stories.",
+      "fr": "Tu t'es battu pour me protéger.\nTu m'as raconté des tas d'histoires."
+    },
+    {
+      "id": 44,
+      "en": "I don't know what you're talking about, okay?",
+      "fr": "Je ne vois pas de quoi tu parles, O.K. ?"
+    },
+    {
+      "id": 45,
+      "en": "I told you―get outta my way! \nDon't make me go through you!",
+      "fr": "Je t'ai dit de te tenir hors de mon chemin !\nNe m'oblige pas à user de la force !"
+    },
+    {
+      "id": 46,
+      "en": "I'm not moving. \nI know you won't hurt me.",
+      "fr": "Je ne bouge pas.\nJe sais que tu ne me feras pas de mal."
+    },
+    {
+      "id": 47,
+      "en": "What are you talking about?",
+      "fr": "Qu'est-ce que tu racontes ?"
+    },
+    {
+      "id": 48,
+      "en": "Tidus...",
+      "fr": "Tidus..."
+    },
+    {
+      "id": 49,
+      "en": "I...I've wanted to see you for so long.",
+      "fr": "Je... Je rêvais de te voir depuis si longtemps."
+    },
+    {
+      "id": 50,
+      "en": "If you just remember, there won't \nhave to be any more fighting.",
+      "fr": "Si tu parviens à te souvenir, tu\nne seras pas obligé de continuer à te battre."
+    },
+    {
+      "id": 51,
+      "en": "So please...come with us.",
+      "fr": "Alors, s'il te plaît...\nViens avec nous !"
+    },
+    {
+      "id": 52,
+      "en": "Look, I―",
+      "fr": "Regarde, je..."
+    },
+    {
+      "id": 53,
+      "en": "Look out!",
+      "fr": "Attention !"
+    },
+    {
+      "id": 54,
+      "en": "Huh?",
+      "fr": "Hein ?"
+    },
+    {
+      "id": 55,
+      "en": "Tidus!",
+      "fr": "Tidus !"
+    },
+    {
+      "id": 56,
+      "en": "Hey!",
+      "fr": "Eh !"
+    },
+    {
+      "id": 57,
+      "en": "Hey, stay with us!",
+      "fr": "Eh, reste avec nous !"
+    },
+    {
+      "id": 58,
+      "en": "You seasoned ones are a troublesome lot.",
+      "fr": "Vous autres, guerriers chevronnés,\nme donnez bien du fil à retordre..."
+    },
+    {
+      "id": 59,
+      "en": "Awakening memories in others better left forgotten.",
+      "fr": "Certains souvenirs ravivés auraient mieux fait\nd'être oubliés."
+    },
+    {
+      "id": 60,
+      "en": "You... You're for Chaos.",
+      "fr": "Toi... Tu es avec Chaos."
+    },
+    {
+      "id": 61,
+      "en": "Amusing, is it not, that the boy summoned here to slay \nJecht would fall defending another of his own enemies.",
+      "fr": "C'est amusant que le garçon invoqué pour pourfendre\nJecht tombe en défendant un autre de ses ennemis."
+    },
+    {
+      "id": 62,
+      "en": "If not for your meddling, we may have \nborne witness to a more ironic tragedy here.",
+      "fr": "Sans ton intervention, nous aurions peut-être été\ntémoins d'une tragédie plus qu'ironique."
+    },
+    {
+      "id": 63,
+      "en": "Sir Jecht... Take Tidus someplace safe.",
+      "fr": "Jecht... Emmène Tidus en lieu sûr !"
+    },
+    {
+      "id": 64,
+      "en": "You'll pay for this. \nI will take you down myself!",
+      "fr": "Tu me le paieras !\nJe vais t'éliminer moi-même !"
+    },
+    {
+      "id": 65,
+      "en": "Oh! It seems that events have taken \na rather interesting turn.",
+      "fr": "Mmm ! On dirait que les évènements ont\npris une tournure des plus intéressantes."
+    },
+    {
+      "id": 66,
+      "en": "Sir Jecht!?",
+      "fr": "Jecht ?"
+    },
+    {
+      "id": 67,
+      "en": "He has given his own strength to his son. \nThe man's body is now but an empty vessel.",
+      "fr": "Il a donné sa propre force à son fils.\nL'homme n'est plus qu'un contenant vide."
+    },
+    {
+      "id": 68,
+      "en": "I've acquired quite the unexpected boon. \nIt is time that we part ways, my lady.",
+      "fr": "Quelle aubaine ! Il est temps que nos\nchemins se séparent, demoiselle."
+    },
+    {
+      "id": 69,
+      "en": "But, our battle isn't over!",
+      "fr": "Mais notre combat n'est pas terminé !"
+    },
+    {
+      "id": 70,
+      "en": "No, but the war may as well be.",
+      "fr": "Non, mais la guerre pourrait bien l'être..."
+    },
+    {
+      "id": 71,
+      "en": "What are you?",
+      "fr": "Mais qu'est-ce que... ?"
+    },
+    {
+      "id": 72,
+      "en": "Your hands will be full enough fighting manikins.",
+      "fr": "Tu seras bien assez occupée\nà combattre les Manikins."
+    },
+    {
+      "id": 73,
+      "en": "Sir Jecht!",
+      "fr": "Jecht !"
+    },
+    {
+      "id": 74,
+      "en": "Tidus!",
+      "fr": "Tidus !"
+    },
+    {
+      "id": 75,
+      "en": "Tidus...open your eyes!",
+      "fr": "Tidus... Ouvre les yeux !"
+    },
+    {
+      "id": 76,
+      "en": "Sir Jecht...",
+      "fr": "Jecht..."
+    },
+    {
+      "id": 77,
+      "en": "What now? \nThink. What do I do?",
+      "fr": "Et à présent ?\nRéfléchis ! Que faire ?"
+    },
+    {
+      "id": 78,
+      "en": "Yuna!",
+      "fr": "Yuna !"
+    },
+    {
+      "id": 79,
+      "en": "Vaan... Laguna...",
+      "fr": "Vaan... Laguna..."
+    },
+    {
+      "id": 80,
+      "en": "Hey, are you okay? \nWhat happened?",
+      "fr": "Eh, ça va ?\nQu'est-ce qui s'est passé ?"
+    },
+    {
+      "id": 81,
+      "en": "Yuna?",
+      "fr": "Yuna ?"
+    },
+    {
+      "id": 82,
+      "en": "Where do I even start?",
+      "fr": "Par où commencer ?"
+    },
+    {
+      "id": 83,
+      "en": "How 'bout with a deep breath?",
+      "fr": "Et si tu reprenais ton souffle ?"
+    },
+    {
+      "id": 84,
+      "en": "Take your time and fill us in.",
+      "fr": "Prends ton temps et raconte-nous !"
+    },
+    {
+      "id": 85,
+      "en": "Alright, I get the gist.",
+      "fr": "Très bien, je saisis l'essentiel."
+    },
+    {
+      "id": 86,
+      "en": "Nothing to go gettin' upset over, though.",
+      "fr": "Rien qui ne vaille la peine que l'on se\ncontrarie pour autant."
+    },
+    {
+      "id": 87,
+      "en": "Hear me out, will ya?",
+      "fr": "Tu vas m'écouter, oui ?"
+    },
+    {
+      "id": 88,
+      "en": "If he got taken away, \nthat means he's still alive, right?",
+      "fr": "Si on l'a enlevé, cela veut dire\nqu'il est toujours vivant, non ?"
+    },
+    {
+      "id": 89,
+      "en": "And Tidus is over there \nsleepin' like a log.",
+      "fr": "Et Tidus est là qui dort\ncomme un loir."
+    },
+    {
+      "id": 90,
+      "en": "I bet a good punch'd wake him right up.",
+      "fr": "Je parie qu'un bon coup de poing\nle réveillerait."
+    },
+    {
+      "id": 91,
+      "en": "Tactful as a freight train, aren'tcha, kid?",
+      "fr": "Tu as autant de tact qu'un camionneur."
+    },
+    {
+      "id": 92,
+      "en": "So, Yuna. Kicking and punching \naside for the moment...",
+      "fr": "Bon, Yuna... Si on oublie ces histoires de coups\nde pieds et de poings, pour le moment..."
+    },
+    {
+      "id": 93,
+      "en": "I didn't say we should kick him.",
+      "fr": "Je n'ai pas dit qu'il fallait lui\ndonner un coup de pied."
+    },
+    {
+      "id": 94,
+      "en": "Well whatever we do with him, the three of us still have\nsome fighting to do with all of Chaos's other warriors.",
+      "fr": "Quoi qu'on fasse de lui, on a encore\ntous les autres guerriers de Chaos à affronter..."
+    },
+    {
+      "id": 95,
+      "en": "So what we probably shouldn't be \ndoing right now is sitting around here,",
+      "fr": "Alors, on ne devrait peut-être\npas être assis ici..."
+    },
+    {
+      "id": 96,
+      "en": "getting all glassy-eyed \nand glum about things.",
+      "fr": "à jeter un regard humide\net sombre sur les choses."
+    },
+    {
+      "id": 97,
+      "en": "Yes... I suppose you're right.",
+      "fr": "Oui... J'imagine que tu as raison."
+    },
+    {
+      "id": 98,
+      "en": "Well then! We're agreed!",
+      "fr": "Très bien ! Nous sommes d'accord !"
+    },
+    {
+      "id": 99,
+      "en": "The only thing we can do \nis keep moving forward. Right?",
+      "fr": "La seule chose que nous pouvons faire,\nc'est avancer. Pas vrai ?"
+    },
+    {
+      "id": 100,
+      "en": "Right.",
+      "fr": "Oui."
+    },
+    {
+      "id": 101,
+      "en": "Hey!",
+      "fr": "Eh !"
+    },
+    {
+      "id": 102,
+      "en": "Come on!",
+      "fr": "Allez !"
+    },
+    {
+      "id": 103,
+      "en": "This is the real deal! \nDon't go dying on me here, boy!",
+      "fr": "C'est sérieux !\nNe me claque pas dans les bras, mon garçon !"
+    },
+    {
+      "id": 104,
+      "en": "Dad...",
+      "fr": "Papa..."
+    },
+    {
+      "id": 105,
+      "en": "Take care of...Yuna...",
+      "fr": "Prends soin de... Yuna..."
+    },
+    {
+      "id": 106,
+      "en": "None'a that now! ...Damn kid!",
+      "fr": "Pas de ça, maintenant... Satané gamin !"
+    },
+    {
+      "id": 107,
+      "en": "Why don'tcha take this!?",
+      "fr": "Prends donc ça !"
+    },
+    {
+      "id": 108,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 109,
+      "en": "Tellin' me...to do stuff for ya...when you're gone...",
+      "fr": "Me dire... de faire des trucs pour toi...\nquand tu seras parti..."
+    },
+    {
+      "id": 110,
+      "en": "Like I'm gonna let you die...\nand take care of people for ya... Pfah.",
+      "fr": "Comme si j'allais te laisser mourir...\nEt prendre soin de gens pour toi... Pff."
+    },
+    {
+      "id": 111,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 112,
+      "en": "And no more savin' your skin...",
+      "fr": "Et plus question de sauver ta peau..."
+    },
+    {
+      "id": 113,
+      "en": "Pull some punk stunt again, don't look at me...",
+      "fr": "Essaie seulement de me refaire un coup pareil...\nFaudra pas compter sur moi..."
+    },
+    {
+      "id": 114,
+      "en": "A powerless pawn, drained of its former strength...\nThis is your offering?",
+      "fr": "Un pion impuissant, vidé de toute sa force...\nC'est ce que tu m'offres ?"
+    },
+    {
+      "id": 115,
+      "en": "It is. This pawn once sat on Harmony's board.",
+      "fr": "Oui. Ce pion siégeait autrefois au conseil de l'harmonie."
+    },
+    {
+      "id": 116,
+      "en": "But now...now, he is but an empty vessel.",
+      "fr": "Mais à présent... Ce n'est plus qu'une coquille vide."
+    },
+    {
+      "id": 117,
+      "en": "Chaos, my lord and master!",
+      "fr": "Chaos, mon seigneur et mon maître !"
+    },
+    {
+      "id": 118,
+      "en": "Will you not grant unto this man \na pittance of your own divine power?",
+      "fr": "Ne vas-tu pas accorder à cet homme\nun epsilon de ta puissance divine ?"
+    },
+    {
+      "id": 119,
+      "en": "What?",
+      "fr": "Quoi ?"
+    },
+    {
+      "id": 120,
+      "en": "You need but fill this vessel, and we gain for ourselves \na mighty new ally to serve your will in this campaign.",
+      "fr": "Il te suffit de lui insuffler ta force pour que nous\ngagnions un nouvel allié puissant qui te servira."
+    },
+    {
+      "id": 121,
+      "en": "Insolence! At what do you plot?",
+      "fr": "Insolent ! Que trames-tu ?"
+    },
+    {
+      "id": 122,
+      "en": "Is that jealousy or contempt I hear in your voice?",
+      "fr": "Est-ce de la jalousie ou du mépris qu'il y a\ndans le ton de ta voix ?"
+    },
+    {
+      "id": 123,
+      "en": "I thought we both wished for one thing, Garland: \nvictory for the god of discord.",
+      "fr": "Je pensais que nous voulions la même chose, Garland :\nla victoire du dieu de la discorde."
+    },
+    {
+      "id": 124,
+      "en": "What else could I desire?",
+      "fr": "Que pourrais-je désirer d'autre ?"
+    },
+    {
+      "id": 125,
+      "en": "Very well. \nI shall give this pawn a taste of the power of discord.",
+      "fr": "Très bien. Je vais donner à ce pion un\navant-goût du pouvoir de la discorde."
+    },
+    {
+      "id": 126,
+      "en": "Let us see him returned to the board.",
+      "fr": "Nous allons le replacer sur l'échiquier..."
+    },
+    {
+      "id": 127,
+      "en": "Let that one fall before them just the same, \nif that is what he wishes.",
+      "fr": "Puisque c'est ce qu'il souhaite,\nque lui aussi tombe face à eux !"
+    },
+    {
+      "id": 128,
+      "en": "Next time...it's on you.",
+      "fr": "La prochaine fois, tu te\ndébrouilleras tout seul !"
+    },
+    {
+      "id": 129,
+      "en": "I'll stay with you, and keep \nyou safe until you do.",
+      "fr": "Je vais rester avec toi pour te protéger\njusqu'à ce que tu te souviennes."
+    }
+  ]
+}

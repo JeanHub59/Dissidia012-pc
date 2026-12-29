@@ -1,0 +1,667 @@
+{
+  "hash": "0xE1E62738",
+  "num_langs": 6,
+  "count": 132,
+  "entries": [
+    {
+      "id": 0,
+      "en": "I must say, this is quite a disgrace.",
+      "fr": "Je dois dire que c'est une véritable\nhonte."
+    },
+    {
+      "id": 1,
+      "en": "The nerve of those Chaos losers, \njust strolling on in like they owned the place.",
+      "fr": "Le culot de ces losers de Chaos !\nIls se croient en terrain conquis, ma parole !"
+    },
+    {
+      "id": 2,
+      "en": "And where is that troublesome waif?",
+      "fr": "Et où est passée cette enquiquineuse ?"
+    },
+    {
+      "id": 3,
+      "en": "There's no need to patrol to the ends of \nthe earth to keep the perimeter safe.",
+      "fr": "Pas besoin de patrouiller jusqu'aux extrémités\nde la terre pour maintenir le périmètre de sécurité."
+    },
+    {
+      "id": 4,
+      "en": "He-y! I'm back!",
+      "fr": "Eh ! Me revoilà !"
+    },
+    {
+      "id": 5,
+      "en": "You miss me, Doc? \nEr, I mean, Doctor Shantotto?",
+      "fr": "Je t'ai manqué, Doc ?\nEuh, je veux dire Doctoresse Shantotto."
+    },
+    {
+      "id": 6,
+      "en": "Hmph, a little politeness can go a long way.",
+      "fr": "Mmm, un peu de politesse, ça ouvre bien des portes."
+    },
+    {
+      "id": 7,
+      "en": "But honestly, Prishe,",
+      "fr": "Mais franchement, Prishe..."
+    },
+    {
+      "id": 8,
+      "en": "Well, naturally, I was...er...\nmakin' the rounds, around and about...",
+      "fr": "Eh bien, naturellement, je faisais... euh...\ndes rondes... ici et là..."
+    },
+    {
+      "id": 9,
+      "en": "The rounds?\nHow simple that sounds.",
+      "fr": "Des rondes ?\nComme ça a l'air facile !"
+    },
+    {
+      "id": 10,
+      "en": "While you were out \"around and about,\" \nI enjoyed a visit from some armored lout.",
+      "fr": "Pendant que tu faisais des rondes « ici et là »,\nj'ai reçu la visite d'un rustre cuirassé."
+    },
+    {
+      "id": 11,
+      "en": "I don't know how, in an area so small, \nyou failed to notice that walking steel wall.",
+      "fr": "Je ne sais pas comment dans un lieu aussi petit,\ntu n'as pas remarqué ce mur d'acier ambulant."
+    },
+    {
+      "id": 12,
+      "en": "Let me ask you once more.",
+      "fr": "Je te le demande encore une fois."
+    },
+    {
+      "id": 13,
+      "en": "I don't make threats.",
+      "fr": "Je ne suis pas du genre à proférer des menaces."
+    },
+    {
+      "id": 14,
+      "en": "If there's no results by the time I'm done researching \nthe ultimate spell, it's too late for regrets.",
+      "fr": "Ne viens pas pleurer si tu n'as pas de résultats\nquand j'aurai fini mes recherches sur le sort suprême..."
+    },
+    {
+      "id": 15,
+      "en": "Are you listening, Prishe?",
+      "fr": "Tu m'écoutes, Prishe ?"
+    },
+    {
+      "id": 16,
+      "en": "I'll be more than happy to fry you along\nwith the rest of the Chaos fish.",
+      "fr": "Je serai plus qu'heureuse de te fouetter\navec les autres chats de Chaos !"
+    },
+    {
+      "id": 17,
+      "en": "I'm not done with you!",
+      "fr": "Je n'en ai pas fini avec toi !"
+    },
+    {
+      "id": 18,
+      "en": "Wow, keep your tunic on, will ya!",
+      "fr": "Ouah, pas la peine de s'exciter comme ça !"
+    },
+    {
+      "id": 19,
+      "en": "Mark my words, you insolent pup!",
+      "fr": "Écoute-moi bien, petite effrontée !"
+    },
+    {
+      "id": 20,
+      "en": "I'm gettin' pretty bored of this world.",
+      "fr": "Ce monde commence vraiment à m'ennuyer."
+    },
+    {
+      "id": 21,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 22,
+      "en": "Somethin' weird around here.",
+      "fr": "Il y a quelque chose de bizarre par ici."
+    },
+    {
+      "id": 23,
+      "en": null,
+      "fr": "Ah !"
+    },
+    {
+      "id": 24,
+      "en": "Whoa, what the hell?",
+      "fr": "Ouah ! Mais, qu'est-ce que c'est ?!"
+    },
+    {
+      "id": 25,
+      "en": "Hey! Hey, you awake? You got a name? \nWhere'd you come from?",
+      "fr": "Eh ! Tu es réveillé ? Tu as un nom ?\nD'où viens-tu ?"
+    },
+    {
+      "id": 26,
+      "en": "I...",
+      "fr": "Je..."
+    },
+    {
+      "id": 27,
+      "en": "You're not one of Chaos's goons, are you?",
+      "fr": "Tu n'es pas un des voyous de Chaos, au moins ?"
+    },
+    {
+      "id": 28,
+      "en": "Chaos?",
+      "fr": "Chaos ?"
+    },
+    {
+      "id": 29,
+      "en": "But you're not one of Cosmos's chosen either.",
+      "fr": "Mais tu n'es pas non plus un des élus de Cosmos."
+    },
+    {
+      "id": 30,
+      "en": "Never laid eyes on you before.",
+      "fr": "Je ne t'avais jamais vu avant."
+    },
+    {
+      "id": 31,
+      "en": "Cosmos...",
+      "fr": "Cosmos..."
+    },
+    {
+      "id": 32,
+      "en": "The only folks I've seen who don't belong to either \nside are the moogles. And you don't look like a moogle.",
+      "fr": "Les seuls que j'ai vus qui n'appartiennent ni à un clan ni\nà l'autre sont des Moogles. Et tu n'as rien d'un Moogle."
+    },
+    {
+      "id": 33,
+      "en": "This...this can't be! That man...!",
+      "fr": "Ce... Ce n'est pas possible ! Cet homme... !"
+    },
+    {
+      "id": 34,
+      "en": "Garland? \nDamn, and I was hopin' for someone interestin'.",
+      "fr": "Garland ?\nMince, moi qui espérais quelqu'un d'intéressant."
+    },
+    {
+      "id": 35,
+      "en": "An agent of Cosmos. \nYou cannot know what you have stumbled across.",
+      "fr": "Un agent de Cosmos.\nTu n'as pas idée d'où tu mets les pieds."
+    },
+    {
+      "id": 36,
+      "en": "If you value your miserable hide, \nnow is the time to tuck tail and run.",
+      "fr": "Si tu tiens à ta misérable peau, il est temps\nde plier bagages et de partir."
+    },
+    {
+      "id": 37,
+      "en": "Never gonna happen.",
+      "fr": "Pas question."
+    },
+    {
+      "id": 38,
+      "en": "I hate to say it, but my life is on the line.",
+      "fr": "Je répugne à l'admettre, mais il en va de ma vie !"
+    },
+    {
+      "id": 39,
+      "en": "I tire of your meaningless babble.",
+      "fr": "Ton babillage sans queue ni tête me fatigue."
+    },
+    {
+      "id": 40,
+      "en": "If you insist, I will have no choice \nbut to remove you by force!",
+      "fr": "Si tu persistes, je n'aurai d'autre choix\nque de t'éliminer !"
+    },
+    {
+      "id": 41,
+      "en": "Heeey! I'm back! Hey, Cosmos!",
+      "fr": "Hééé ! Je suis de retour !\nSalut, Cosmos !"
+    },
+    {
+      "id": 42,
+      "en": "Oho, returned to us so soon?",
+      "fr": "Oh, te revoilà déjà parmi nous ?"
+    },
+    {
+      "id": 43,
+      "en": "And who's the young man \nlooking ready to swoon?",
+      "fr": "Et qui est le jeune homme qui a l'air\nd'être prêt à se pâmer ?"
+    },
+    {
+      "id": 44,
+      "en": "So, Cosmos! You can use your powers \nto bring this guy over to our side, right?",
+      "fr": "Alors, Cosmos ?! Tu peux utiliser tes pouvoirs\npour que ce gars nous rejoigne, non ?"
+    },
+    {
+      "id": 45,
+      "en": "This man? For our side? \nWhere did you find this warrior?",
+      "fr": "Cet homme ? Dans notre camp ?\nOù as-tu trouvé ce guerrier ?"
+    },
+    {
+      "id": 46,
+      "en": "Picked him up on the way is about \nthe best way to explain it.",
+      "fr": "Eh bien, je l'ai tout simplement trouvé en chemin."
+    },
+    {
+      "id": 47,
+      "en": "After all, it's not like we'd do anything to hurt him,",
+      "fr": "Après tout, ce n'est pas comme si on était\nprêts à faire n'importe quoi pour lui nuire..."
+    },
+    {
+      "id": 48,
+      "en": "But, Prishe...",
+      "fr": "Mais... Prishe..."
+    },
+    {
+      "id": 49,
+      "en": "He seems a touch soft in the head, \nbut we can always use another strong arm.",
+      "fr": "Il a l'air un peu faible d'esprit, mais\non aurait bien besoin d'un combattant comme lui."
+    },
+    {
+      "id": 50,
+      "en": "Go ahead, Cosmos, where's the harm?",
+      "fr": "Vas-y, Cosmos. Où est le mal ?"
+    },
+    {
+      "id": 51,
+      "en": "And one who appears here without being called? \nThe perfect test subject to keep me enthralled!",
+      "fr": "Et il apparaît ici sans avoir été invité ?\nC'est le cobaye idéal !"
+    },
+    {
+      "id": 52,
+      "en": "C'mon, Cosmos. \nWe could always use a new recruit.",
+      "fr": "Allez, Cosmos.\nOn a toujours besoin de nouvelles recrues."
+    },
+    {
+      "id": 53,
+      "en": "That wouldn't exactly be fair now, would it?",
+      "fr": "Ce ne serait pas très juste quand même."
+    },
+    {
+      "id": 54,
+      "en": "And what are your feelings on the matter?",
+      "fr": "Et quel est ton sentiment à ce sujet ?"
+    },
+    {
+      "id": 55,
+      "en": "Very well. I shall do as you wish.",
+      "fr": "Très bien. Je ferai comme il te plaira."
+    },
+    {
+      "id": 56,
+      "en": "Heed me, warrior.\nEmploy your strength in the name of harmony,",
+      "fr": "Écoute-moi, guerrier !\nEmploie ta force au nom de l'harmonie..."
+    },
+    {
+      "id": 57,
+      "en": "I am at your command. \nI will do all within my power.",
+      "fr": "Je suis à tes ordres.\nJe ferai tout ce qui est en mon pouvoir."
+    },
+    {
+      "id": 58,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 59,
+      "en": "So, hey, you don't remember \nanything at all, huh?",
+      "fr": "Eh !\nAlors, tu ne te souviens de rien du tout ?"
+    },
+    {
+      "id": 60,
+      "en": "Nothing. However, it does not concern me.",
+      "fr": "De rien. Cela dit, ça ne m'inquiète pas."
+    },
+    {
+      "id": 61,
+      "en": "What the hell are you talkin' about?",
+      "fr": "Mais qu'est-ce que tu racontes ?"
+    },
+    {
+      "id": 62,
+      "en": "Then what? I lack anything \nto show for my life until this point.",
+      "fr": "Alors quoi ? \nSans cela, ma vie n'a aucun sens."
+    },
+    {
+      "id": 63,
+      "en": "Course you are.",
+      "fr": "Bien sûr que oui."
+    },
+    {
+      "id": 64,
+      "en": "We all forget stuff we've learned sometimes. \nThe memories you have?",
+      "fr": "Nous oublions tous des choses que nous avons\napprises. Les souvenirs que tu as ?"
+    },
+    {
+      "id": 65,
+      "en": "Okay. So your past is gone and that's a fact.",
+      "fr": "O.K. Ton passé est derrière toi, c'est un fait."
+    },
+    {
+      "id": 66,
+      "en": "That feeling? \nThere's the proof that you're alive.",
+      "fr": "Cette sensation ?\nC'est la preuve que tu es en vie."
+    },
+    {
+      "id": 67,
+      "en": "We feel fear, but it's when we overcome \nthat fear that we get stronger.",
+      "fr": "Nous ressentons la peur et c'est une fois que nous\nl'avons dépassée que nous devenons plus forts."
+    },
+    {
+      "id": 68,
+      "en": "And that getting stronger day by day,",
+      "fr": "Et le fait de devenir plus forts de jour en jour..."
+    },
+    {
+      "id": 69,
+      "en": "The struggles we go through―\nit's our experiences that teach us strength.",
+      "fr": "Les difficultés que nous devons traverser sont\ndes expériences qui nous enseignent la force."
+    },
+    {
+      "id": 70,
+      "en": "If you have that, you don't need memories. You just \nneed to rely on that inner strength and live your life.",
+      "fr": "Si tu as ça, tu n'as pas besoin de souvenirs. Tu n'as\nqu'à compter sur cette force intérieure et vivre ta vie."
+    },
+    {
+      "id": 71,
+      "en": "Oh, one other thing. I should warn you...",
+      "fr": "Oh, encore une chose. Je dois t'avertir :"
+    },
+    {
+      "id": 72,
+      "en": "In this place? \nI wouldn't go relyin' on memories to guide you.",
+      "fr": "Par ici...\nJe ne me fierais pas aux souvenirs pour me guider."
+    },
+    {
+      "id": 73,
+      "en": "But still, having no memories can be tough!",
+      "fr": "Mais bien sûr, ne pas avoir de souvenirs peut être dur !"
+    },
+    {
+      "id": 74,
+      "en": "You don't know who you are or...oh.",
+      "fr": "Tu ne sais pas qui tu es ni... Oh."
+    },
+    {
+      "id": 75,
+      "en": "That's right! We don't have a name for you yet!",
+      "fr": "Mais bien sûr !\nOn ne t'a pas encore trouvé de nom !"
+    },
+    {
+      "id": 76,
+      "en": "If I give you a name now I'll pro'ly just forget...",
+      "fr": "Si je te donne un nom maintenant,\nje l'oublierai probablement..."
+    },
+    {
+      "id": 77,
+      "en": "I know! I'll mention it to Cosmos!",
+      "fr": "Je sais ! J'en parlerai à Cosmos !"
+    },
+    {
+      "id": 78,
+      "en": "Hmmm... Let's see now.",
+      "fr": "Mmm... Voyons."
+    },
+    {
+      "id": 79,
+      "en": "Oh, oh, I've got it!",
+      "fr": "Oh, oh ! Je sais !"
+    },
+    {
+      "id": 80,
+      "en": "Well, well, what do we have here?",
+      "fr": "Eh bien, eh bien, qu'avons-nous là ?"
+    },
+    {
+      "id": 81,
+      "en": "Has one of our dastardly opponents \nfinally deigned to appear?",
+      "fr": "L'un de nos perfides adversaires aurait\nenfin daigné faire une apparition ?"
+    },
+    {
+      "id": 82,
+      "en": "Since, a fight you cannot win, \nis a fight you should avoid.",
+      "fr": "Un combat que tu ne peux remporter\nest un combat que tu dois éviter."
+    },
+    {
+      "id": 83,
+      "en": "I would've feigned ignorance had you stayed \ntrembling in the shadows,",
+      "fr": "J'aurais fait semblant de ne rien savoir\nsi tu étais resté à trembler dans l'ombre."
+    },
+    {
+      "id": 84,
+      "en": "Stay out of my way.",
+      "fr": "Reste en dehors de mon chemin !"
+    },
+    {
+      "id": 85,
+      "en": "Putting an end to pointless conflict \nis the only reason I'm here.",
+      "fr": "Je suis uniquement là pour mettre\nfin à ce conflit futile."
+    },
+    {
+      "id": 86,
+      "en": "There is no future for the bystander.",
+      "fr": "On ne peut pas se permettre de rester spectateurs."
+    },
+    {
+      "id": 87,
+      "en": "Of course! \nThe future is for one to take by brute force!",
+      "fr": "Bien sûr ! L'avenir appartient à celui\nqui l'empoignera par la force !"
+    },
+    {
+      "id": 88,
+      "en": "So you are the last line of defense?",
+      "fr": "Alors, es-tu la dernière ligne de défense ?"
+    },
+    {
+      "id": 89,
+      "en": "The last and best!",
+      "fr": "La dernière et la meilleure !"
+    },
+    {
+      "id": 90,
+      "en": "You put on a brave face.",
+      "fr": "Tu t'es armée de courage."
+    },
+    {
+      "id": 91,
+      "en": "Ohohoho! You underestimate a lady―\ncare to put me to the test?",
+      "fr": "Oh oh oh ! Tu sous-estimes une dame...\nTu veux me mettre à l'épreuve ?"
+    },
+    {
+      "id": 92,
+      "en": "You mean to stand and fight?",
+      "fr": "Tu entends t'opposer à moi ?"
+    },
+    {
+      "id": 93,
+      "en": "I do. And I might put the same question to you.",
+      "fr": "Oui. Et je peux te poser la même question."
+    },
+    {
+      "id": 94,
+      "en": "Ah, now I see. You are a wielder of magicks.",
+      "fr": "Ah, je vois. Tu sais manier la magie."
+    },
+    {
+      "id": 95,
+      "en": "Prepare yourself. \nYour journey to the afterlife will be swift.",
+      "fr": "Prépare-toi.\nTu ne tarderas guère à rejoindre l'au-delà !"
+    },
+    {
+      "id": 96,
+      "en": "Yes, yes. Do your worst, and all that.",
+      "fr": "Oui, oui... Inflige-moi le pire et tout et tout."
+    },
+    {
+      "id": 97,
+      "en": "Hmm, so striking and tall―\nI think I'll incinerate you, pretty armor and all!",
+      "fr": "Mmm, si grand, si fort... Je pense que je vais\nte cramer, chevalier en armure à la noix !"
+    },
+    {
+      "id": 98,
+      "en": "You're one of...",
+      "fr": "Tu es l'un des..."
+    },
+    {
+      "id": 99,
+      "en": "Did it just strike your fancy \nto wander off and explore!?",
+      "fr": "Tu as décidé d'aller explorer les environs\ncomme ça, sur un coup de tête ?"
+    },
+    {
+      "id": 100,
+      "en": "Next time I'll bring you back somethin' nice. \nYou like souvenirs, right?",
+      "fr": "La prochaine fois, je te rapporterai quelque\nchose de joli. Tu aimes les souvenirs, non ?"
+    },
+    {
+      "id": 101,
+      "en": "Shirk your duty again and your number is up!",
+      "fr": "Fuis à nouveau tes responsabilités et tu le regretteras !"
+    },
+    {
+      "id": 102,
+      "en": "The only place I haven't seen \nis that Chaos guy's lair.",
+      "fr": "Le seul endroit que je n'ai pas encore\nvu, c'est le repaire de ce Chaos."
+    },
+    {
+      "id": 103,
+      "en": "Not an enemy. \nBut not exactly a friend either.",
+      "fr": "Pas un ennemi.\nMais pas une présence amie pour autant."
+    },
+    {
+      "id": 104,
+      "en": "Is that...is that a person?",
+      "fr": "Est-ce... ? Est-ce une personne ?"
+    },
+    {
+      "id": 105,
+      "en": "What are you mumblin' about?",
+      "fr": "Qu'est-ce que tu marmonnes ?"
+    },
+    {
+      "id": 106,
+      "en": "You think you can just show up \nand steal my prize away from me?",
+      "fr": "Tu crois que tu peux débarquer comme ça\net me voler mon prix ?"
+    },
+    {
+      "id": 107,
+      "en": "If I don't take this guy back, \nboth you and me are in for a world of hurt.",
+      "fr": "Si je ne ramène pas ce gars, toi et moi,\non va morfler pour de bon."
+    },
+    {
+      "id": 108,
+      "en": "The thing is though, \nit looks like Chaos is after him as well.",
+      "fr": "Le seul problème, c'est que Chaos\nest également après lui, on dirait."
+    },
+    {
+      "id": 109,
+      "en": "but those Chaos creeps are a different story.",
+      "fr": "Mais ces laquais de Chaos sont\nune tout autre histoire."
+    },
+    {
+      "id": 110,
+      "en": "This warrior will make a fine addition to our ranks.",
+      "fr": "Ce guerrier sera un atout de poids\ndans nos rangs."
+    },
+    {
+      "id": 111,
+      "en": "and defend this world from those \nwho would destroy it. Join us.",
+      "fr": "et protège ce monde de ceux qui\ncherchent à le détruire. Rejoins-nous !"
+    },
+    {
+      "id": 112,
+      "en": "If I but fight, \nthen my existence is given meaning.",
+      "fr": "Si je me bats, alors ma vie a un sens."
+    },
+    {
+      "id": 113,
+      "en": "Fighting isn't what defines you as a person.",
+      "fr": "Combattre n'est pas ce qui te définit\nen tant que personne."
+    },
+    {
+      "id": 114,
+      "en": "Without a past, am I still a person?",
+      "fr": "Sans passé, suis-je toujours une personne ?"
+    },
+    {
+      "id": 115,
+      "en": "You wake up everyday, don't ya? You think \nsomeone without memories is no person at all?",
+      "fr": "Tu te réveilles tous les matins, non ? Tu penses\nque sans souvenirs, on n'est pas une personne ?"
+    },
+    {
+      "id": 116,
+      "en": "They're not proof of anything.",
+      "fr": "Ils ne prouvent rien du tout."
+    },
+    {
+      "id": 117,
+      "en": "But now, you're startin' to feel\nthe first pangs of fear.",
+      "fr": "Mais à présent, tu commences à sentir\nl'emprise de la peur."
+    },
+    {
+      "id": 118,
+      "en": "You. Me. The Doc. \nIt's the same for everyone.",
+      "fr": "Toi. Moi. La Doc.\nC'est pareil pour tout le monde."
+    },
+    {
+      "id": 119,
+      "en": "that's what proves we're still alive and kickin'.",
+      "fr": "démontre qu'on est toujours en vie et en forme !"
+    },
+    {
+      "id": 120,
+      "en": "Such reckless behavior to charge in here alone―",
+      "fr": "Quelle imprudence de venir ici tout seul !"
+    },
+    {
+      "id": 121,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 122,
+      "en": "But it is time to quit the field, little one.",
+      "fr": "Mais il est temps de quitter le champ de bataille,\nma petite."
+    },
+    {
+      "id": 123,
+      "en": "Very well. You shall have no mercy from me.",
+      "fr": "Très bien. Je ne te ferai pas de cadeaux."
+    },
+    {
+      "id": 124,
+      "en": "Strong words will count for naught \nonce I've crushed you flatter than flat.",
+      "fr": "Les grands mots ne vaudront rien une fois\nque je t'aurai battu comme plâtre."
+    },
+    {
+      "id": 125,
+      "en": "I mean, it's not like I can just dump the guy \nback where I found him.",
+      "fr": "Enfin, ce n'est pas comme si je pouvais larguer\nle gars là où je l'ai trouvé."
+    },
+    {
+      "id": 126,
+      "en": "I know exactly what we'll call you...",
+      "fr": "Je sais exactement comment nous allons t'appeler..."
+    },
+    {
+      "id": 127,
+      "en": "Thanks for holdin' down the fort.",
+      "fr": "Merci d'avoir monté la garde."
+    },
+    {
+      "id": 128,
+      "en": "where exactly did your patrol take you today?",
+      "fr": "Où exactement ta patrouille t'a-t-elle\nmenée aujourd'hui ?"
+    },
+    {
+      "id": 129,
+      "en": "I completely forgot about that!",
+      "fr": "J'avais complètement oublié !"
+    },
+    {
+      "id": 130,
+      "en": "I admire your heart, but your head \nmust be of solid bone.",
+      "fr": "J'admire ton courage, mais tu dois\nvraiment manquer de jugeote."
+    },
+    {
+      "id": 131,
+      "en": "but you're just begging to be destroyed.",
+      "fr": "Mais tu sembles me supplier de t'achever !"
+    }
+  ]
+}

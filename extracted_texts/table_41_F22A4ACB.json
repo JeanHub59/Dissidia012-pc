@@ -1,0 +1,1312 @@
+{
+  "hash": "0xF22A4ACB",
+  "num_langs": 6,
+  "count": 261,
+  "entries": [
+    {
+      "id": 0,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 1,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 2,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 3,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 4,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 5,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 6,
+      "en": "Hmmm... Guess we go this way?",
+      "fr": "Mmm... Alors, on va par là ?"
+    },
+    {
+      "id": 7,
+      "en": "No, I don't think so.",
+      "fr": "Non, je ne crois pas."
+    },
+    {
+      "id": 8,
+      "en": "Ahh, right!",
+      "fr": "Aaah, O.K. !"
+    },
+    {
+      "id": 9,
+      "en": "You really are hopeless, aren't you?",
+      "fr": "Tu es vraiment nul, toi alors."
+    },
+    {
+      "id": 10,
+      "en": "I've been called worse.",
+      "fr": "On m'a traité de pire."
+    },
+    {
+      "id": 11,
+      "en": "Well then, shall we?",
+      "fr": "Alors, on y va ?"
+    },
+    {
+      "id": 12,
+      "en": "C'mon. That's not the right way.",
+      "fr": "Eh ! Ce n'est pas le bon chemin."
+    },
+    {
+      "id": 13,
+      "en": "We've got company.",
+      "fr": "On a de la compagnie."
+    },
+    {
+      "id": 14,
+      "en": "They're here!",
+      "fr": "Ils sont là !"
+    },
+    {
+      "id": 15,
+      "en": "Tifa? Kain?",
+      "fr": "Tifa ? Kain ?"
+    },
+    {
+      "id": 16,
+      "en": "You two came all this way \nto catch up with us?",
+      "fr": "Vous êtes tous les deux venus jusqu'ici\npour nous retrouver ?"
+    },
+    {
+      "id": 17,
+      "en": "Would I be right in guessing you're \nhere to send us off to dreamland?",
+      "fr": "Ai-je raison de croire que vous êtes\nlà pour nous envoyer au pays des rêves ?"
+    },
+    {
+      "id": 18,
+      "en": "Ahh. So you've caught wind of my plan.",
+      "fr": "Je vois que tu as eu vent de mon plan..."
+    },
+    {
+      "id": 19,
+      "en": "So you're going to stop the manikins?",
+      "fr": "Alors, vous allez arrêter les Manikins."
+    },
+    {
+      "id": 20,
+      "en": "Yes. \nWe have to do something.",
+      "fr": "Oui.\nOn doit faire quelque chose."
+    },
+    {
+      "id": 21,
+      "en": "If we don't stop them now, \nthere'll be even more to fight later.",
+      "fr": "Si on ne les arrête pas maintenant, il y en\naura encore plus à combattre plus tard."
+    },
+    {
+      "id": 22,
+      "en": "I trust you know that you may \nwell meet your ends?",
+      "fr": "J'imagine que vous êtes conscients\nque vous risquez d'y finir."
+    },
+    {
+      "id": 23,
+      "en": "Just as well as you do.",
+      "fr": "Tout comme toi."
+    },
+    {
+      "id": 24,
+      "en": "We all want to win this thing. \nWe're just going about it different ways.",
+      "fr": "On veut tous gagner cette guerre. \nOn s'y prend différemment, c'est tout."
+    },
+    {
+      "id": 25,
+      "en": "Guess so. Well, ya know what...I'll help too. \nWe're trying to do the same thing after all.",
+      "fr": "J'imagine. Eh bien, tu sais... Je vais aider,\nmoi aussi. On a le même but, après tout."
+    },
+    {
+      "id": 26,
+      "en": "Then let us go.",
+      "fr": "Alors, allons-y !"
+    },
+    {
+      "id": 27,
+      "en": "\"Us\"? Meaning, you too?",
+      "fr": "« Nous » ? Donc, toi aussi ?"
+    },
+    {
+      "id": 28,
+      "en": "If you fail your lives are wasted.",
+      "fr": "Si vous échouez, vous vous serez\nsacrifiés pour rien."
+    },
+    {
+      "id": 29,
+      "en": "Well, not gonna argue with that.",
+      "fr": "Eh bien, ce n'est pas de refus."
+    },
+    {
+      "id": 30,
+      "en": "Do what you want.",
+      "fr": "Fais ce que tu veux !"
+    },
+    {
+      "id": 31,
+      "en": "Lightning.",
+      "fr": "Lightning."
+    },
+    {
+      "id": 32,
+      "en": "What?",
+      "fr": "Quoi ?"
+    },
+    {
+      "id": 33,
+      "en": "I will not ask your forgiveness,",
+      "fr": "Je ne vais pas te demander de me pardonner..."
+    },
+    {
+      "id": 34,
+      "en": "When you turn your weapon on someone, \napologies don't cut it.",
+      "fr": "Quand on a pointé son arme sur quelqu'un,\nles excuses ne suffisent pas."
+    },
+    {
+      "id": 35,
+      "en": "You're right.",
+      "fr": "Tu as raison."
+    },
+    {
+      "id": 36,
+      "en": "The others, they're really all right?",
+      "fr": "Les autres, ils vont vraiment bien ?"
+    },
+    {
+      "id": 37,
+      "en": "Yes. Of that you can be sure.",
+      "fr": "Oui. Ça, tu peux en être sûre."
+    },
+    {
+      "id": 38,
+      "en": "If you hadn't started tracking down the truth,",
+      "fr": "Si tu n'avais pas cherché à connaître la vérité..."
+    },
+    {
+      "id": 39,
+      "en": "You've got my thanks for that much.",
+      "fr": "Je te remercie pour ça."
+    },
+    {
+      "id": 40,
+      "en": "That's it. Don't expect me to forgive you for \ndragging other people down with you.",
+      "fr": "Mais ça s'arrête là. Ne t'attends pas à ce que je\nte pardonne d'avoir entraîné d'autres gens avec toi !"
+    },
+    {
+      "id": 41,
+      "en": "Understood.",
+      "fr": "Compris."
+    },
+    {
+      "id": 42,
+      "en": "We've got a long, hard fight up ahead of us.",
+      "fr": "Un combat très difficile nous attend."
+    },
+    {
+      "id": 43,
+      "en": "Then you've nothing to fear.",
+      "fr": "Alors, tu n'as rien à craindre."
+    },
+    {
+      "id": 44,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 45,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 46,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 47,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 48,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 49,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 50,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 51,
+      "en": "We must be getting close.",
+      "fr": "Nous ne devons plus être loin."
+    },
+    {
+      "id": 52,
+      "en": "You can almost feel the evil here.",
+      "fr": "L'influence du mal est presque palpable ici."
+    },
+    {
+      "id": 53,
+      "en": "Manikin headquarters, huh?",
+      "fr": "Le quartier général des Manikins ?"
+    },
+    {
+      "id": 54,
+      "en": "Someone's sure relaxed.",
+      "fr": "Tu as l'air détendu, dis-moi..."
+    },
+    {
+      "id": 55,
+      "en": "Well it's not like I'm not worried. Just...",
+      "fr": "Ce n'est pas comme si je n'étais pas inquiet."
+    },
+    {
+      "id": 56,
+      "en": "Well, I guess that's something.",
+      "fr": "Oui, ce n'est pas rien."
+    },
+    {
+      "id": 57,
+      "en": "I suppose...",
+      "fr": "J'imagine..."
+    },
+    {
+      "id": 58,
+      "en": "There ya go!",
+      "fr": "Voilà !"
+    },
+    {
+      "id": 59,
+      "en": "It doesn't seem as scary if there's \nsomething to look forward to.",
+      "fr": "Ça ne fait pas si peur que ça, s'il\ny a quelque chose à espérer."
+    },
+    {
+      "id": 60,
+      "en": "Well...I guess so.",
+      "fr": "Eh bien... Sans doute."
+    },
+    {
+      "id": 61,
+      "en": "There's not a lot to really be \nlooking forward to now, is there?",
+      "fr": "Eh bien, ce n'est pas comme si on avait \nbeaucoup de raisons de se réjouir, si ?"
+    },
+    {
+      "id": 62,
+      "en": "This from Sir High Spirits?",
+      "fr": "Dixit M. Bel-Esprit."
+    },
+    {
+      "id": 63,
+      "en": "Ah, touché!\nBut see,",
+      "fr": "Ah... Tu marques un point."
+    },
+    {
+      "id": 64,
+      "en": "Come on, it was just a joke! \nNo need to glare at me.",
+      "fr": "Allez, ce n'était qu'une blague !\nPas la peine de me fusiller du regard."
+    },
+    {
+      "id": 65,
+      "en": "Nobody's glaring.",
+      "fr": "Personne ne te fusille du regard."
+    },
+    {
+      "id": 66,
+      "en": "She's just concerned.",
+      "fr": "Elle est inquiète. C'est tout."
+    },
+    {
+      "id": 67,
+      "en": "Concerned?",
+      "fr": "Inquiète ?"
+    },
+    {
+      "id": 68,
+      "en": "Searching for something?",
+      "fr": "Tu cherches quelque chose ?"
+    },
+    {
+      "id": 69,
+      "en": "Great, thanks for the tip. \nWe'll be sure to keep that in mind.",
+      "fr": "Super, merci pour le tuyau.\nNous allons garder ça en tête."
+    },
+    {
+      "id": 70,
+      "en": "Assuming you should survive.",
+      "fr": "Dans l'hypothèse où vous survivrez."
+    },
+    {
+      "id": 71,
+      "en": "For the time being, \nyou may indulge us in battle here.",
+      "fr": "Mais si vous le voulez, vous pouvez\nnous affronter ici et maintenant..."
+    },
+    {
+      "id": 72,
+      "en": "By the time we're done, \nall will be over.",
+      "fr": "Tout sera fini avant que nous\nayons terminé."
+    },
+    {
+      "id": 73,
+      "en": "What?",
+      "fr": "Quoi ?"
+    },
+    {
+      "id": 74,
+      "en": "Surely you sensed something amiss?",
+      "fr": "Tu as certainement senti que quelque chose\nne tournait pas rond."
+    },
+    {
+      "id": 75,
+      "en": "What's going on?",
+      "fr": "Que se passe-t-il ?"
+    },
+    {
+      "id": 76,
+      "en": "The manikin horde should be arriving \nat its destination as we speak.",
+      "fr": "La horde de Manikins devrait être arrivée\nà destination alors que je vous parle."
+    },
+    {
+      "id": 77,
+      "en": "Its destination?",
+      "fr": "À destination ?"
+    },
+    {
+      "id": 78,
+      "en": "Where's that?",
+      "fr": "Et où est-ce donc ?"
+    },
+    {
+      "id": 79,
+      "en": "So this is your game.",
+      "fr": "Alors, c'est à ça que tu joues."
+    },
+    {
+      "id": 80,
+      "en": "What do you mean?",
+      "fr": "Comment ça ?"
+    },
+    {
+      "id": 81,
+      "en": "Even a goddess could not hope \nto defeat such overwhelming odds.",
+      "fr": "Même une déesse ne peut espérer l'emporter\nface à une armée aussi écrasante."
+    },
+    {
+      "id": 82,
+      "en": "But she will have to do her best. \nThe manikins march on Cosmos's throne.",
+      "fr": "Mais elle va devoir faire de son mieux.\nLes Manikins marchent sur le trône de Cosmos."
+    },
+    {
+      "id": 83,
+      "en": "They what!?",
+      "fr": "Quoi ?!"
+    },
+    {
+      "id": 84,
+      "en": "Have you forgotten? Warriors robbed of \ntheir master disappear into the darkness.",
+      "fr": "Tu as oublié ? Les guerriers privés de leur\nmaître disparaissent dans les ténèbres."
+    },
+    {
+      "id": 85,
+      "en": "A true demise, from which there can be \nno hope of rescue or return.",
+      "fr": "Une mort réelle à laquelle on n'échappe\npas et dont on ne revient pas."
+    },
+    {
+      "id": 86,
+      "en": "The rest of you go on ahead!",
+      "fr": "Vous autres, continuez !"
+    },
+    {
+      "id": 87,
+      "en": "Kain?",
+      "fr": "Kain ?"
+    },
+    {
+      "id": 88,
+      "en": "What about Cosmos?",
+      "fr": "Et pour Cosmos ?"
+    },
+    {
+      "id": 89,
+      "en": "It's too late.",
+      "fr": "Il est trop tard."
+    },
+    {
+      "id": 90,
+      "en": "Too late!?",
+      "fr": "Trop tard ?!"
+    },
+    {
+      "id": 91,
+      "en": "Even if we went back now \nwe'd never make it in time.",
+      "fr": "Même si on y retournait maintenant,\non n'arriverait pas à temps."
+    },
+    {
+      "id": 92,
+      "en": "There's a limit to what one man can do.",
+      "fr": "Il y a des limites à ce qu'un seul homme\npeut accomplir."
+    },
+    {
+      "id": 93,
+      "en": "I'll hold them here\nwhile you destroy the portal!",
+      "fr": "Je vais les retenir ici pendant que vous\ndétruisez le portail !"
+    },
+    {
+      "id": 94,
+      "en": "But...are you sure?",
+      "fr": "Mais... tu es sûr ?"
+    },
+    {
+      "id": 95,
+      "en": "I can hold my own.",
+      "fr": "Je peux me défendre."
+    },
+    {
+      "id": 96,
+      "en": "See ya on the other side.",
+      "fr": "On se retrouve de l'autre côté !"
+    },
+    {
+      "id": 97,
+      "en": "Quite the kind-hearted soul, \naren't we, Golbez?",
+      "fr": "Nous avons plutôt bon cœur, n'est-ce pas, Golbez ?"
+    },
+    {
+      "id": 98,
+      "en": "It matters little what they know now. \nThey have no means of stopping that which is to come.",
+      "fr": "Peu importe ce qu'ils savent...\nIls n'ont aucun moyen d'arrêter ce qui est à venir."
+    },
+    {
+      "id": 99,
+      "en": "Truly?",
+      "fr": "Vraiment ?"
+    },
+    {
+      "id": 100,
+      "en": "That's it. The door to the Rift.",
+      "fr": "Voilà. Le portail du Rift."
+    },
+    {
+      "id": 101,
+      "en": "We made it.",
+      "fr": "On y est arrivés."
+    },
+    {
+      "id": 102,
+      "en": "Now all that's left is destroying it.",
+      "fr": "Il ne nous reste plus qu'à le détruire."
+    },
+    {
+      "id": 103,
+      "en": "I wonder if Kain and Cosmos are still alright.",
+      "fr": "Je me demande si Kain et Cosmos\nsont toujours sains et saufs."
+    },
+    {
+      "id": 104,
+      "en": "Don't worry, they're fine!",
+      "fr": "Ne t'inquiète pas, ils vont bien !"
+    },
+    {
+      "id": 105,
+      "en": "Well, let's do this.",
+      "fr": "Eh bien, allons-y, alors !"
+    },
+    {
+      "id": 106,
+      "en": "Wait.",
+      "fr": "Attendez !"
+    },
+    {
+      "id": 107,
+      "en": "At last you've reached the end of the line.",
+      "fr": "Vous voici enfin arrivés au bout du voyage..."
+    },
+    {
+      "id": 108,
+      "en": "Step aside.",
+      "fr": "Reculez."
+    },
+    {
+      "id": 109,
+      "en": "\"Step aside,\" she says.",
+      "fr": "Elle a dit « Reculez »."
+    },
+    {
+      "id": 110,
+      "en": "Do we look like sidesteppers?",
+      "fr": "On a l'air d'être du genre à reculer ?"
+    },
+    {
+      "id": 111,
+      "en": "What are you, crazy?",
+      "fr": "Tu es dingue ou quoi ?"
+    },
+    {
+      "id": 112,
+      "en": "Through us, and through the new manikins \npreparing to emerge at this very moment?",
+      "fr": "Sur nos corps et sur ceux des Manikins qui\nsont prêts à faire une entrée imminente ?"
+    },
+    {
+      "id": 113,
+      "en": "You believe you can defeat us all?",
+      "fr": "Vous croyez pouvoir tous nous vaincre ?"
+    },
+    {
+      "id": 114,
+      "en": "We'll do fine.",
+      "fr": "On va s'en tirer."
+    },
+    {
+      "id": 115,
+      "en": "Just stay out of my business.",
+      "fr": "Mais ne vous mêlez pas de nos affaires !"
+    },
+    {
+      "id": 116,
+      "en": "Ahh... The vitality of youth!",
+      "fr": "Aah... L'intrépidité de la jeunesse !"
+    },
+    {
+      "id": 117,
+      "en": "This time, there's no getting away.",
+      "fr": "Ce coup-ci, il n'y a pas d'issue."
+    },
+    {
+      "id": 118,
+      "en": "You came.",
+      "fr": "Tu es venu."
+    },
+    {
+      "id": 119,
+      "en": "Yeah. Can't stay, though...\nGot plans up ahead.",
+      "fr": "Oui. Mais je ne peux pas rester...\nJ'ai des affaires qui m'attendent."
+    },
+    {
+      "id": 120,
+      "en": "There is nothing ahead that \nwill change your situation.",
+      "fr": "Rien de ce qui vous attend ne\nchangera votre situation."
+    },
+    {
+      "id": 121,
+      "en": "The only thing that awaits you \nis your inevitable doom.",
+      "fr": "Vous courez à votre perte,\nc'est certain."
+    },
+    {
+      "id": 122,
+      "en": "So, what's your point?",
+      "fr": "Et où veux-tu en venir ?"
+    },
+    {
+      "id": 123,
+      "en": "You can spout threats all day, \nwe're not turning back now!",
+      "fr": "Tu peux proférer des menaces tant que\ntu veux, on ne reculera pas maintenant !"
+    },
+    {
+      "id": 124,
+      "en": "Are you still trying to win?",
+      "fr": "Essaies-tu encore de l'emporter ?"
+    },
+    {
+      "id": 125,
+      "en": "You want me to finish you off,\n just say the word.",
+      "fr": "Si tu veux que je t'achève,\nil suffit de demander."
+    },
+    {
+      "id": 126,
+      "en": "I think you should be having this \nconversation with the manikins.",
+      "fr": "Je pense que tu devrais avoir cette\nconversation avec les Manikins."
+    },
+    {
+      "id": 127,
+      "en": "We're leaving. \nForget the puppets, they're expendable.",
+      "fr": "Nous partons.\nOubliez les pantins, on peut s'en passer."
+    },
+    {
+      "id": 128,
+      "en": "This is farewell, warriors of Cosmos.",
+      "fr": "Adieu, guerriers de Cosmos !"
+    },
+    {
+      "id": 129,
+      "en": "Things still look pretty rough for us, huh?",
+      "fr": "Les choses s'annoncent encore\nassez mal pour nous, hein ?"
+    },
+    {
+      "id": 130,
+      "en": "I'm sure you all understand our...situation.",
+      "fr": "Je suis sûre que vous comprenez tous dans quelle...\nsituation nous sommes."
+    },
+    {
+      "id": 131,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 132,
+      "en": "We came here to destroy the portal \nthat connects this world to the Rift.",
+      "fr": "Nous sommes venus ici pour détruire le portail\nqui connecte le monde au Rift."
+    },
+    {
+      "id": 133,
+      "en": "It's the last thing left for us to do.",
+      "fr": "C'est la dernière chose qu'il nous reste\nà faire."
+    },
+    {
+      "id": 134,
+      "en": "But once we charge into the middle of \nthose manikins, there's no coming back.",
+      "fr": "Mais une fois que nous aurons chargé en plein dans\nces Manikins, ce sera le point de non-retour."
+    },
+    {
+      "id": 135,
+      "en": "But there's no other way. \nI've come to accept that.",
+      "fr": "Il n'y a pas d'autre moyen.\nJ'ai fini par l'accepter."
+    },
+    {
+      "id": 136,
+      "en": "Yeah. I think I'm just gonna have to accept it as well. \nIf that's what it takes to win.",
+      "fr": "Je pense que je vais devoir l'accepter, moi aussi.\nSi c'est ce qu'il faut faire pour gagner."
+    },
+    {
+      "id": 137,
+      "en": "It'll give us a chance the next time around.",
+      "fr": "Cela nous donnera une chance pour la prochaine fois."
+    },
+    {
+      "id": 138,
+      "en": "I was the one who wanted to fight until the end.",
+      "fr": "C'était moi qui voulais combattre jusqu'au bout."
+    },
+    {
+      "id": 139,
+      "en": "Light...",
+      "fr": "Lightning..."
+    },
+    {
+      "id": 140,
+      "en": "Wait, wait, wait, wait, wait, wait? Did I just sneak \nanother glimpse of Lightning's softer side?",
+      "fr": "Minute, minute ! Aurais-je eu un aperçu de\nla face cachée de Lightning la tendre ?"
+    },
+    {
+      "id": 141,
+      "en": "Laguna...",
+      "fr": "Laguna..."
+    },
+    {
+      "id": 142,
+      "en": "We all knew how this would end from the start.",
+      "fr": "Nous savions tous depuis le début comment\ncette histoire allait se terminer."
+    },
+    {
+      "id": 143,
+      "en": "Actually, this is all news to me.",
+      "fr": "Euh, moi, je n'étais pas au courant..."
+    },
+    {
+      "id": 144,
+      "en": "Okay, maybe one of us...",
+      "fr": "O.K., nous tous sauf un."
+    },
+    {
+      "id": 145,
+      "en": "Hey, I thought it might come to this. \nBut even then, I still stuck with you.",
+      "fr": "Je savais que c'était un scénario possible.\nMais malgré ça, je suis resté avec vous."
+    },
+    {
+      "id": 146,
+      "en": "Nothing we do here will be in vain.",
+      "fr": "Rien de ce que nous faisons ici ne sera en vain."
+    },
+    {
+      "id": 147,
+      "en": "Too late for doubts. And nobody blames you.",
+      "fr": "Il est trop tard pour douter.\nEt personne ne te fait de reproches."
+    },
+    {
+      "id": 148,
+      "en": "Guys...",
+      "fr": "Les gars..."
+    },
+    {
+      "id": 149,
+      "en": "Alrighty then. Let's do it!",
+      "fr": "Très bien. Allons-y !"
+    },
+    {
+      "id": 150,
+      "en": "Okay!",
+      "fr": "O.K. !"
+    },
+    {
+      "id": 151,
+      "en": "Ready!",
+      "fr": "Prête !"
+    },
+    {
+      "id": 152,
+      "en": "Count me in!",
+      "fr": "Comptez sur moi !"
+    },
+    {
+      "id": 153,
+      "en": "Kain!",
+      "fr": "Kain !"
+    },
+    {
+      "id": 154,
+      "en": "Are you hurt!?",
+      "fr": "Tu es blessé ?"
+    },
+    {
+      "id": 155,
+      "en": "It's nothing. I can still stand.",
+      "fr": "Ce n'est rien. Je peux encore tenir debout."
+    },
+    {
+      "id": 156,
+      "en": "Come, let us see this thing done.",
+      "fr": "Allez, finissons-en !"
+    },
+    {
+      "id": 157,
+      "en": "Heh, I told you I'm fine.",
+      "fr": "Eh, je t'ai dit que j'allais bien."
+    },
+    {
+      "id": 158,
+      "en": "It's not over yet...not by a long shot.",
+      "fr": "Ce n'est pas encore fini... Loin de là."
+    },
+    {
+      "id": 159,
+      "en": "Right.",
+      "fr": "Oui."
+    },
+    {
+      "id": 160,
+      "en": "When the next battle begins, we will \nsurely be on the road to victory.",
+      "fr": "Lorsque le prochain combat commencera, nous\nnous approcherons un peu plus de la victoire."
+    },
+    {
+      "id": 161,
+      "en": "Now is the time, Lightning.",
+      "fr": "C'est le moment, Lightning."
+    },
+    {
+      "id": 162,
+      "en": "Face forward. We can't go back.",
+      "fr": "Faire face. Nous ne pouvons reculer."
+    },
+    {
+      "id": 163,
+      "en": "They have come.",
+      "fr": "Les voilà !"
+    },
+    {
+      "id": 164,
+      "en": "Cosmos. At this moment, \nI can but lead you towards certain defeat.",
+      "fr": "Cosmos. À présent, je ne peux te conduire\nque vers une défaite certaine."
+    },
+    {
+      "id": 165,
+      "en": "You wished for victory. \nYou wished for an end to this conflict.",
+      "fr": "Tu souhaitais la victoire.\nTu souhaitais la fin de ce conflit."
+    },
+    {
+      "id": 166,
+      "en": "It is I who should have done more. \nI wanted...",
+      "fr": "C'est moi qui aurais dû faire plus.\nJe voulais..."
+    },
+    {
+      "id": 167,
+      "en": "I wanted to save you all from this nightmare.",
+      "fr": "Je voulais tous vous épargner ce cauchemar."
+    },
+    {
+      "id": 168,
+      "en": "Your divine power exists to protect this world.",
+      "fr": "Ton pouvoir divin existe pour protéger le monde."
+    },
+    {
+      "id": 169,
+      "en": "If you wasted it on your servants, and allowed the world\nto fall, what purpose would that serve?",
+      "fr": "Si tu le gâchais pour sauver tes serviteurs et laissais\nainsi le monde sombrer, à quoi cela servirait-il ?"
+    },
+    {
+      "id": 170,
+      "en": "We are warriors―the chosen few",
+      "fr": "Nous sommes des guerriers, les quelques élus..."
+    },
+    {
+      "id": 171,
+      "en": "Cosmos.",
+      "fr": "Cosmos."
+    },
+    {
+      "id": 172,
+      "en": "And so I ask you: believe in that future.",
+      "fr": "Alors, je te demande de croire en l'avenir."
+    },
+    {
+      "id": 173,
+      "en": "Though I once fought in the name of light, \nthat honor may now be lost to me. However...",
+      "fr": "Bien que j'aie jadis combattu au nom de la lumière,\nje n'en suis plus digne aujourd'hui. Cependant..."
+    },
+    {
+      "id": 174,
+      "en": "The light I hold within my breast, \nnever once has it flickered or faded.",
+      "fr": "La flamme qui brûle en moi\nn'a jamais vacillé ni faibli."
+    },
+    {
+      "id": 175,
+      "en": "This I swear: \nI shall do my utmost to protect you until the very end.",
+      "fr": "Je jure que je ferai tout mon possible\npour te protéger jusqu'au bout."
+    },
+    {
+      "id": 176,
+      "en": "I cannot―",
+      "fr": "Je ne peux..."
+    },
+    {
+      "id": 177,
+      "en": "Cosmos!",
+      "fr": "Cosmos !"
+    },
+    {
+      "id": 178,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 179,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 180,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 181,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 182,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 183,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 184,
+      "en": "What do you aim to\naccomplish now, alone?",
+      "fr": "Que comptes-tu accomplir à présent ?\nTu es seul !"
+    },
+    {
+      "id": 185,
+      "en": "Your petty attempts at\nstruggling are far too late.",
+      "fr": "Il est bien trop tard pour\nlutter..."
+    },
+    {
+      "id": 186,
+      "en": "I'm well aware of that.",
+      "fr": "J'en suis bien conscient."
+    },
+    {
+      "id": 187,
+      "en": "Then prepare yourself.",
+      "fr": "Alors, prépare-toi !"
+    },
+    {
+      "id": 188,
+      "en": "Golbez...",
+      "fr": "Golbez..."
+    },
+    {
+      "id": 189,
+      "en": "Do not tell me you're here to aid this fool.",
+      "fr": "Ne me dis pas que tu es là pour aider\ncet imbécile !"
+    },
+    {
+      "id": 190,
+      "en": "Hmph...",
+      "fr": "Mmm..."
+    },
+    {
+      "id": 191,
+      "en": "Your time is running out.",
+      "fr": "Il te reste peu de temps."
+    },
+    {
+      "id": 192,
+      "en": "Then I will end this quickly.",
+      "fr": "Alors, je vais vite en finir."
+    },
+    {
+      "id": 193,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 194,
+      "en": "Fight until you are bloodied and battered. \nThe manikins will not be stopped.",
+      "fr": "Bats-toi jusqu'à ton dernier souffle !\nRien n'arrêtera les Manikins."
+    },
+    {
+      "id": 195,
+      "en": "If you go onward, know you shall not return alive.",
+      "fr": "Si tu continues, sache que tu n'en reviendras\npas vivant !"
+    },
+    {
+      "id": 196,
+      "en": "You shall die knowing how powerless you are.",
+      "fr": "Tu mourras en sachant à quel point tu es impuissant."
+    },
+    {
+      "id": 197,
+      "en": "Kain...",
+      "fr": "Kain..."
+    },
+    {
+      "id": 198,
+      "en": "Heh. Surely you do not mean to stop me...\nnot now, with the end so near.",
+      "fr": "Eh ! Tu ne comptes quand même pas m'arrêter...\nPas maintenant, si près de la fin."
+    },
+    {
+      "id": 199,
+      "en": "I believe...I owe you my thanks.",
+      "fr": "Je crois... que je dois te remercier."
+    },
+    {
+      "id": 200,
+      "en": "I had begun to abandon hope.",
+      "fr": "J'avais commencé à perdre espoir."
+    },
+    {
+      "id": 201,
+      "en": "I had thought the cycle endless, \nand Cecil, beyond saving.",
+      "fr": "Je pensais que personne ne pouvait\nrompre le cycle ni sauver Cecil."
+    },
+    {
+      "id": 202,
+      "en": "Our work is not yet finished. \nIf we fail, it was all for nothing.",
+      "fr": "Notre tâche n'est pas encore finie.\nSi nous échouons, tout ceci aura été vain."
+    },
+    {
+      "id": 203,
+      "en": "Should you go on, your undoing is assured.",
+      "fr": "Tu cours à ta perte si tu continues..."
+    },
+    {
+      "id": 204,
+      "en": "You are certain you do not wish \nto see the next battle?",
+      "fr": "Tu es certain de ne pas vouloir\nvoir le prochain combat ?"
+    },
+    {
+      "id": 205,
+      "en": "Not all roads have a future waiting at their end.",
+      "fr": "Tous les chemins ne mènent pas à un nouvel avenir."
+    },
+    {
+      "id": 206,
+      "en": "But this is mine.",
+      "fr": "Mais c'est le chemin que j'ai choisi."
+    },
+    {
+      "id": 207,
+      "en": "Then far be it from me to stop you \nfrom walking it to the end.",
+      "fr": "Loin de moi l'idée de t'empêcher\nde le parcourir jusqu'au bout."
+    },
+    {
+      "id": 208,
+      "en": "There will be an end to this.",
+      "fr": "Toute cette histoire prendra fin."
+    },
+    {
+      "id": 209,
+      "en": "A true end. I promise you that.",
+      "fr": "Une véritable fin. Je te le promets."
+    },
+    {
+      "id": 210,
+      "en": "The longer we talk, \nthe greater their numbers grow.",
+      "fr": "Plus nous attendons et plus leur\nnombre augmente."
+    },
+    {
+      "id": 211,
+      "en": "I'm trying to keep everyone positive.",
+      "fr": "Je fais en sorte que tout le monde reste\npositif."
+    },
+    {
+      "id": 212,
+      "en": "Only thing we can do is trust our \nlast line of defense to hold.",
+      "fr": "La seule chose qu'on peut faire, c'est\ncroire en notre dernière ligne de défense."
+    },
+    {
+      "id": 213,
+      "en": "Come on, let's go!",
+      "fr": "Allez, c'est parti !"
+    },
+    {
+      "id": 214,
+      "en": "Cosmos.",
+      "fr": "Cosmos."
+    },
+    {
+      "id": 215,
+      "en": "Though I cannot join you in future battles, \nI pray you forgive me.",
+      "fr": "Je ne pourrai te rejoindre dans les combats\nà venir et te prie de me pardonner."
+    },
+    {
+      "id": 216,
+      "en": "Light―hm? What's wrong?",
+      "fr": "Lightn... Mmm ? Qu'est-ce qui ne va pas ?"
+    },
+    {
+      "id": 217,
+      "en": "We'll end up going in circles \nlistening to Laguna.",
+      "fr": "On va tourner en rond si on\nécoute Laguna."
+    },
+    {
+      "id": 218,
+      "en": "Better to have more help than less. But still...",
+      "fr": "Mieux vaut trop d'aide que pas assez.\nMais quand même..."
+    },
+    {
+      "id": 219,
+      "en": "but I apologize.",
+      "fr": "mais je t'adresse mes excuses."
+    },
+    {
+      "id": 220,
+      "en": "I don't think any of us would have \never made it out of here.",
+      "fr": "je crois qu'aucun d'entre nous\nne s'en serait sorti."
+    },
+    {
+      "id": 221,
+      "en": "If you're coming, \nI wanna see you fight harder than you ever have.",
+      "fr": "Si tu viens avec nous, je veux te voir combattre\navec encore plus de hargne."
+    },
+    {
+      "id": 222,
+      "en": "That's what I meant to say.",
+      "fr": "C'est ce que je voulais dire."
+    },
+    {
+      "id": 223,
+      "en": "It's best I add to your numbers.",
+      "fr": "Il vaut mieux que je vous rejoigne."
+    },
+    {
+      "id": 224,
+      "en": "We came from over there, \nso we should be headed this way.",
+      "fr": "On vient de là-bas. Alors,\non doit aller par là."
+    },
+    {
+      "id": 225,
+      "en": "I wonder what it's like inside.",
+      "fr": "Je me demande comment c'est à l'intérieur."
+    },
+    {
+      "id": 226,
+      "en": "You know...we've never been there.",
+      "fr": "C'est juste... On n'est jamais allés\nà l'intérieur."
+    },
+    {
+      "id": 227,
+      "en": "Right, Yuna?",
+      "fr": "N'est-ce pas, Yuna ?"
+    },
+    {
+      "id": 228,
+      "en": "I'll just pretend I'm looking forward \nto this too then.",
+      "fr": "Je vais faire semblant d'être enthousiaste,\nalors."
+    },
+    {
+      "id": 229,
+      "en": "It's calculated.",
+      "fr": "C'est calculé."
+    },
+    {
+      "id": 230,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 231,
+      "en": "Oh, about all the manikins, right!",
+      "fr": "Oh, à propos de tous ces Manikins ? Effectivement."
+    },
+    {
+      "id": 232,
+      "en": "Continue down this path, \nand there will be no return for you.",
+      "fr": "Continue dans cette voie et il n'y aura\npas de retour possible."
+    },
+    {
+      "id": 233,
+      "en": "The manikins are all but gone from this place.",
+      "fr": "Les Manikins ont pratiquement quitté les lieux."
+    },
+    {
+      "id": 234,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 235,
+      "en": "Every moment we waste is a blow against him.",
+      "fr": "Chaque moment que nous gaspillons est un coup\nque nous lui infligeons."
+    },
+    {
+      "id": 236,
+      "en": "If you don't hurry,\nwe'll fail at even that!",
+      "fr": "Si vous ne vous dépêchez pas,\nnous allons échouer."
+    },
+    {
+      "id": 237,
+      "en": "When I've finished with them, \nI'll follow behind.",
+      "fr": "Une fois que j'en aurai fini avec\neux, je vous suivrai."
+    },
+    {
+      "id": 238,
+      "en": "We've gotta believe in them.",
+      "fr": "Nous devons croire en eux."
+    },
+    {
+      "id": 239,
+      "en": "They're counting on us, ya know.",
+      "fr": "Ils comptent sur nous, tu sais."
+    },
+    {
+      "id": 240,
+      "en": "Your little game ends here, kids.",
+      "fr": "Votre petit jeu s'arrête ici, les enfants."
+    },
+    {
+      "id": 241,
+      "en": "All we have to do is go through you.",
+      "fr": "Tout ce que nous avons à faire, c'est\nvous passer sur le corps."
+    },
+    {
+      "id": 242,
+      "en": "Let us see how long it takes \nto bring that to heel.",
+      "fr": "Voyons combien de temps cela\nprend à mettre ces jeunes au pas."
+    },
+    {
+      "id": 243,
+      "en": "The manikins will keep you company \nuntil the sky falls upon your heads.",
+      "fr": "Les Manikins vont vous tenir compagnie\njusqu'à ce que le ciel vous tombe sur la tête."
+    },
+    {
+      "id": 244,
+      "en": "I dragged you all into this. I'm sorry.",
+      "fr": "Je vous ai tous entraînés là-dedans. Je suis désolée."
+    },
+    {
+      "id": 245,
+      "en": "No one here was stupid enough to expect otherwise.",
+      "fr": "Personne ici n'était assez stupide pour s'attendre\nà autre chose."
+    },
+    {
+      "id": 246,
+      "en": "Our efforts will save someone in the next battle.",
+      "fr": "Nos efforts sauveront quelqu'un lors\ndu prochain combat."
+    },
+    {
+      "id": 247,
+      "en": "We're already involved in this.",
+      "fr": "On est déjà impliqués là-dedans."
+    },
+    {
+      "id": 248,
+      "en": "Forget the past. \nDo not torment yourself with looking back.",
+      "fr": "Oublie le passé !\nNe te tourmente pas en regardant en arrière !"
+    },
+    {
+      "id": 249,
+      "en": "I am at your side. We must face forward.",
+      "fr": "Je suis à tes côtés. Nous devons faire face."
+    },
+    {
+      "id": 250,
+      "en": "As things stand, \nI regret there is nothing more I can do.",
+      "fr": "En l'état actuel des choses, je regrette\nde ne pouvoir faire plus."
+    },
+    {
+      "id": 251,
+      "en": "There will come a future in which \nthat victory shall be won.",
+      "fr": "Un jour prochain, la victoire\nsera tienne."
+    },
+    {
+      "id": 252,
+      "en": "Stand by your heroes as they look to the next battle.",
+      "fr": "Tiens-toi aux côtés de tes héros tandis\nqu'ils attendent le prochain combat !"
+    },
+    {
+      "id": 253,
+      "en": "The stability of this world is ensured by the goddess \nof harmony. Her divine power flows outwards in an \nendless stream―a soothing current to suppress the \nviolent and destructive energy of the god of discord.",
+      "fr": "La stabilité de ce monde est assurée par la déesse de\nl'harmonie. Son pouvoir divin se répand en un flot\ncontinu, un courant apaisant qui étouffe l'énergie\nviolente et destructrice du dieu de la discorde."
+    },
+    {
+      "id": 254,
+      "en": "But in this battle, the long-standing rules were\nshattered. In defiance of fate, the goddess of\nharmony chose to divert her power from its eternal\ntask. She sought to protect the lives of her\nchosen heroes, and invited her own demise.",
+      "fr": "Mais lors de ce combat, les règles ancestrales\nfurent brisées. Au mépris du destin, la déesse\nde l'harmonie choisit de détourner son pouvoir\nde sa mission éternelle. Elle choisit de protéger\nles vies de ses héros et de provoquer sa propre mort."
+    },
+    {
+      "id": 255,
+      "en": "As a result of this act, the energies of chaos \nwere set free to rage, unrestrained. \nThe very fabric of the world was irrevocably unspun.",
+      "fr": "En conséquence, les énergies de la discorde furent\nlibérées et se déchaînèrent sans retenue. Le tissu\nmême du monde en fut irrévocablement altéré."
+    },
+    {
+      "id": 256,
+      "en": "Barely a fragment of this reality emerged from \nthe destruction. But still the dragon performed \nits purifying ritual, setting the stage for \nthe conflict to begin anew.",
+      "fr": "Un seul minuscule fragment de cette réalité émergea\nde la destruction. Malgré tout, le dragon exécuta\nson rituel de purification, préparant le terrain\npour la reprise du conflit."
+    },
+    {
+      "id": 257,
+      "en": "With even the memories of their fallen companions \nscoured away, the warriors are restored to life \nalongside the goddess of harmony.",
+      "fr": "Privés du souvenir de leurs compagnons tombés\nau combat, les guerriers sont ramenés à la vie\naux côtés de la déesse de l'harmonie."
+    },
+    {
+      "id": 258,
+      "en": "Once again, the heroes of Cosmos step forth, \nand fight to seize victory.",
+      "fr": "Une fois encore, les héros de Cosmos font leur\nentrée et combattent pour s'emparer de la victoire."
+    },
+    {
+      "id": 259,
+      "en": "who were summoned to this land to secure \nvictory for the goddess of harmony.",
+      "fr": "qui ont été invoqués pour assurer la victoire,\nen ce lieu, à la déesse de l'harmonie."
+    },
+    {
+      "id": 260,
+      "en": "Right.",
+      "fr": "Très bien."
+    }
+  ]
+}

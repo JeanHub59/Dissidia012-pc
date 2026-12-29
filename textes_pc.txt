@@ -1,0 +1,3068 @@
+=== port/host\d012_android_import.cpp ===
+   + std::to_string(locked) + (locked == 1 ? 
+   Restart the game to use it.
+   and 
+   are
+   failed. Check the free space.
+   failed. Choose it again.
+   file.
+   files, 
+   files.
+   from a PSP or PPSSPP. They are copied into the game.
+   into the mods folder
+   is free.
+   needs 
+   of 
+   still encrypted as a PSP keeps them; the game may not read 
+  ) << 
+  . Choose it again.
+  . Restart the game to load 
+  Add content
+  Android only
+  Android would not let the game read 
+  Cannot finish 
+  Choose a mod's folder (the one with mod.json in it) or a folder of mods in Android's file 
+  Choose the folder that holds the DLC's .edat files, such as PSP/GAME/
+  Closes the game and starts it again, to read what was added. Progress since your last 
+  DLC: 
+  DLC: copied 
+  DLC: no .edat files in that folder. Choose the folder that holds them, such as PSP/GAME/
+  DLC: the folder cannot be read. Choose it again.
+  DLC: the game has no memory stick folder
+  Import DLC…
+  Import mods…
+  Looking through the folder…
+  Mods: 
+  Mods: cannot move 
+  Mods: imported 
+  Mods: no mod found. Choose a mod's folder (the one with mod.json in it) or a folder of mods. 
+  Mods: the folder cannot be read. Choose it again.
+  Mods: the game has no mods folder
+  Not enough free space: 
+  Reading 
+  Restart the game
+  Stops the copy. Files already copied stay.
+  Unzip a downloaded mod in the Files app first.
+  Writing 
+  [import] 
+  cannot make 
+  picker. They are copied into the game. Unzip a downloaded mod in the Files app first.
+  save is lost.
+=== port/host\d012_ap_cheat.cpp ===
+   abilities mastered)
+   from the battle, 
+   with the cheat (
+  [cheats] AP: 
+=== port/host\d012_battle_relay.cpp ===
+   << minutes(end - battle.began) << 
+   << minutes(upto - battle.began) << 
+   << name << 
+   << name_of(battle, i) << 
+   << options.name << 
+   << port << 
+   << port << (loopback_only ? 
+   << std::fixed << std::setprecision(1) << frames / seconds << 
+   << tag << 
+   frames
+   from 
+   ms (
+   ms (least 
+   ms at most
+   until 
+  ) << name_of(battle, i) << 
+  , quiet 
+  , round trip 
+  , slack 
+  Player 2
+  a fighter left
+  direct, the relay carried none of its input
+  fighter 2
+  nothing came for 20 s
+  nothing through the relay
+  the fighters may try a direct path
+  the relay closed
+  through the relay
+  through the relay only (a fighter's choice, or this computer's)
+=== port/host\d012_battle_video.cpp ===
+   (D012_RECORD_BATTLES)
+   (Video > Record battles)
+   (over Save Replay, shown unavailable)
+   + stamp + 
+   << e.what() << 
+   vs 
+  %Y-%m-%d %H-%M-%S
+  ) == 0 || std::strcmp(text, 
+  , replay state 
+  : keeping the battle as 
+  As drawn
+  Battle videos
+  Lightning vs Vaan
+  Not available on this system yet
+  Open videos folder
+  Record battles
+  Records each battle as you play it. Save Video or Save Replay at the battle's end keeps 
+  Replay Saved
+  Save Video
+  Set by D012_RECORD_BATTLES
+  The folder your battle videos are kept in.
+  Video Saved
+  [battle video] 
+  [battle video] a Training battle: not recorded
+  [battle video] phase 
+  [battle video] recording battles
+  [battle video] settings.ini not read for 
+  [battle video] settings.ini not written for 
+  [battle video] square on Save Video, 
+  [battle video] square on Save Video: no recording to keep
+  [battle video] square, no prompt (phase 
+  [battle video] stopped at 
+  [battle video] stopped at the replay's save screen
+  [battle video] the battle was left: the recording is not kept
+  [battle video] the fight starts: recording 
+  [battle video] the results: Save Replay keeps the video too
+  [battle video] the results: Save Video offered
+  it as a video. Other battles are deleted.
+  not armed yet
+  square on Save Video
+  the battle was left
+  the end menu's choice
+  the replay was saved in 
+  the time after the final blow
+=== port/host\d012_bgm_playlist.cpp ===
+    BGM
+    BGM by series
+   (DLC)
+   + e->file + 
+   + std::to_string(left_out) + 
+   + std::to_string(static_cast<std::size_t>(s->index) - series.first + 1) + 
+   << i + 1 << 
+   << int(volume) << 
+   << m[12] << 
+   << m[5] << 
+   << row - 1 << 
+   << series.choices.size() << 
+   << series.label << 
+   << track.id << 
+   << track.title << 
+   Done
+   \xE2\x96\xB6
+   choices leave no room for the series text; the box shows the track\n
+   colour 
+   id 
+   mod track(s) added to the BGM table as rows 
+   rows offered, locked or not
+   rows) for 
+   series:
+   tracks in 
+   volume 
+  %u blocks\n
+  : id 
+  : not offered; the game's default stays
+  ; it is left out\n
+  ; the flat list (left/right in menu focus) is 
+  BGM (left/right series, up/down track)
+  FFI - Chaos Shrine
+  FFXIII - Saber's Edge
+  FINAL FANTASY
+  FINAL FANTASY 
+  FINAL FANTASY X . 3/8
+  NO MUSIC
+  No BGM
+  Saber's Edge
+  [playlist] 
+  [playlist]   
+  [playlist] anchor 0: scale 
+  [playlist] error: no room in the BGM table (
+  [playlist] focus: 
+  [playlist] focus: menu (the screen stopped taking input)
+  [playlist] name %s: update %llu, change %llu, sprite %08X (block %08X), text system: %u sprites, 
+  [playlist] row 
+  [playlist] sceCtrlReadBufferPositive is not bound; up/down also scroll the page in BGM focus\n
+  [playlist] starts on 
+  [playlist] test switch D012_TEST_BGM_START: starts on 
+  [playlist] test switch D012_TEST_BGM_START=
+  [playlist] test switch D012_TEST_BGM_UNLOCK_ALL: 
+  [playlist] the BGM table no longer holds the mod rows; adding them again
+  [playlist] the game offers 
+  [playlist] the text system could not make the name now; it follows the game's way\n
+  [playlist] took over a selector at 
+  \xE2\x96\xB2\xE2\x96\xBC Track   
+  \xE2\x97\x80 
+  \xE2\x97\x80\xE2\x96\xB6 Series  \xE2\x96\xB2\xE2\x96\xBC Track  
+  in the game's own order
+  regrouped by series
+=== port/host\d012_bloom.cpp ===
+   (D012_BLOOM=0)
+   << e.what() << 
+   || text == 
+  Set by D012_BLOOM
+  The soft glow over battles and the world map.
+  [bloom] off
+  [bloom] settings.ini not read for 
+  [bloom] settings.ini not written for 
+=== port/host\d012_brave_pool_guard.cpp ===
+  [brave-pool] the Brave display at %08X: %s at %08X held %08X, now %08X\n
+  a slot
+  a slot's next
+  the give cursor
+  the take cursor
+=== port/host\d012_button_prompts.cpp ===
+  , 0}, {
+  , 1}, {
+  , 2}, {
+  Key 
+  Keypad 
+  Keypad Enter
+  Keypad Plus
+  Left Alt
+  Left Ctrl
+  Left Shift
+  Right Ctrl
+  Right GUI
+  Right Shift
+  },            {
+  },           {
+  },       {
+  },      {
+  },    {
+  },  {
+  }, {
+=== port/host\d012_camera.cpp ===
+   + (percent % 100 < 10 ? 
+   << e.what() << 
+   camera
+   from D012_CAMERA_SENSITIVITY
+  (full push %.2f)\n
+  (limit %.2f)\n
+  ) << 
+  ) << (o.invert_y ? 
+  , X inverted
+  , stick speed 
+  How fast the right stick turns the camera. 100% is the game's own camera speed option; 
+  Locked on, the fastest the mouse turns the camera. A small movement turns it a little 
+  Mouse is off
+  Mouse turn limit
+  Right stick is not the camera
+  Set by D012_CAMERA_SENSITIVITY
+  Set by D012_NO_MOUSE_CAMERA
+  Stick camera speed
+  [camera] R3: recentre (SELECT)
+  [camera] follow dead zone %.1f degrees each side of straight ahead 
+  [camera] read %u %s mouse direct %+.2f degrees, closer %+.2f\n
+  [camera] read %u %s turn %+.3f closer %+.3f -> yaw %+.4f distance %.3f\n
+  [camera] read %u lock-on view yaw %+.2f degrees before this update's eye\n
+  [camera] read %u mouse %+.2f %+.2f degrees, stick %02X %02X -> %02X %02X, carried %+.2f %+.2f 
+  [camera] read %u mouse lock-on %+.2f %+.2f degrees, turns %+.2f %+.2f, carried %+.2f %+.2f 
+  [camera] right-stick battle camera on (dead zone 
+  [camera] sceCtrlReadBufferPositive is not bound; the right stick cannot reach the camera\n
+  [camera] settings.ini not read for 
+  [camera] settings.ini not written for 
+  [camera] the right stick turned the 
+  [follow] %u cam %08X step %u yaw %+9.4f deg (no follow) stick %s %+7.2f %.2f pos (%.3f, %.3f)\n
+  [follow] %u cam %08X step %u yaw %+9.4f deg in %+9.4f target %+9.4f diff %+9.4f fed %+9.4f 
+  [spring] read %u view %+8.2f wants %+8.2f lag %+7.2f coeff %.3f %.3f %.3f %.3f %.3f %.3f\n
+  and a quick flick turns it fast, up to this. 100% is the game's own speed.
+  camera_free_input (following)
+  locked on, the camera turns no faster than that. Online, changes count from the next battle.
+  turn %+8.4f %s stick %s %+7.2f %.2f pos (%.3f, %.3f)\n
+=== port/host\d012_cheats.cpp ===
+  , kMoney, 
+  , nullptr}, {
+  0x003BF0DE 0x00000063
+  0x003BF112 0x00000063\n0x003BF196 0x00000063\n
+  0x003BF11A 0x00000063\n0x003BF116 0x00000063\n
+  0x003BF122 0x00000063\n0x003BF7D6 0x00000063\n
+  0x003BF762 0x00000063\n0x003BF7AA 0x00000063\n
+  0x003EE31C 0x000000FA
+  0x203BFA00 0x000F4240
+  0x203BFA00 0x05F5E0FF
+  0x203CCB38 0x00004E20
+  0x203CCB38 0x0098967F
+  0x203EE31C 0x000F4240
+  0x203EE31C 0x05F5E0FF
+  0x803BE41A 0x02A50004\n0x00000063 0x00000000
+  0x803BEEC6 0x024D0004\n0x00000063 0x00000000
+  10 Skills
+  All accessories ×99
+  All equipment ×99
+  All summons
+  Battles that give AP give this much.
+  Bravery 0
+  Bravery 9,999
+  Defeat with Select
+  Gives you every summonstone, with 10 uses left.
+  Infinite Assist
+  Infinite EX
+  Infinite HP
+  Jecht timing
+  Keeps 99 of each Mala Bestia accessory.
+  Keeps 99 of every accessory.
+  Keeps 99 of every piece of equipment.
+  Keeps your KP at this amount. Leave the KP shop and enter it again to see it.
+  Keeps your PP at this amount. The PP Catalog shows it the next time you open it.
+  Keeps your gil at this amount.
+  Level 100
+  Mala Bestia accessories ×99
+  Max HP 100
+  Max HP 999,999
+  Money and points
+  No Assist
+  No EX
+  Opponent level
+  Press Select to defeat the opponent.
+  Raises the fighter you battle with to level 100. It stays at level 100 when the cheat is off.
+  Sets the opponent's level before each fight. Replaces Quick Battle's own Level setting.
+  Shows when to press for Jecht Rush's strong hits and for an HP attack after two of them. The timer turns green when a press would be on time.
+  Story Mode lets you hold 10 Skills, on two pages. L2 or R2 turns the page.
+  The opponent's Assist gauge stays empty.
+  The opponent's Bravery stays at 0.
+  The opponent's EX gauge stays empty.
+  The opponent's maximum HP is 100.
+  Your Assist gauge stays full.
+  Your Bravery stays at 9,999.
+  Your EX gauge stays full.
+  Your HP stays full.
+  Your maximum HP is 999,999.
+=== port/host\d012_combo_moves.cpp ===
+  [move] the game's own exchange: the move keys press their two buttons, the menu keys 
+  cross and circle
+=== port/host\d012_comm_battle.cpp ===
+   (battle frame 
+   (the other's input was in), a save after the first 
+   + (value.empty() ? 
+   + std::to_string(r.unshown) + 
+   : always) + 
+   << frame << 
+   << p.missed << 
+   << p.verified << 
+   RAM pieces copied (
+   back=
+   began 
+   copies watch
+   copy watches
+   frame
+   frames
+   frames began over 
+   frames ran on a guess; saved 
+   frames run again, the most at once 
+   frames); this device now counts 
+   frames, skipped 
+   guessed wrong): restoring 
+   in these 900 frames not shown
+   instead
+   is too far back to run again; the battles may part
+   late=
+   longest_gap_ms=
+   most_at_once=
+   ms (the rest: the game, drawing and the screen's pace)
+   ms a frame; a restore 
+   ms after the one before, the longest gap 
+   ms after the one before: going back and redoing 
+   ms each
+   ms each; 
+   ms in all, the longest 
+   ms in this battle (
+   ms), so later saves copy only the memory that changed
+   ms, 
+   ms, VRAM 
+   ms, from 
+   ms, kernel 
+   ms, redoing 
+   ms, saving 
+   ms, the link 
+   ms, the rest 
+   ms; 
+   of 
+   on average, the most 
+   ran_on_guess=
+   read by the game at 
+   redo_ms=
+   rerun=
+   restore_ms=
+   restores: RAM 
+   run again; the other's 
+   s in: 
+   save_ms=
+   saved first, 
+   saves: RAM 
+   this battle
+   times
+   times, 
+   to frame 
+   vblanks taken of 
+   was not saved; going back to frame 
+   || text == 
+  ) << p.parts[i].first << 
+  ): a save 
+  , a restore 
+  , always through the server 
+  , input delay 
+  , rollback 
+  , step 
+  , the most 
+  : it runs on the game's own exchange (no relay to stream through)
+  : pacing mode 
+  : they get the fighters' stream
+  : went back 
+  ; RAM pieces of up to 64 KiB copied (of 
+  ; redoing frames took 
+  ; the rest, in all: 
+  ; went back to an earlier save 
+  ; writes known by 
+  After each Play online battle, your game sends the server one line of numbers about how the connection 
+  Always through the server
+  How many frames pass between a button and the fighter acting, in online battles. Auto 
+  Input delay
+  MSVC 
+  Online battles
+  Online battles go through the server even when the two games could reach each 
+  Play online battles go on at once with a guess of the other player's input, and 
+  Send diagnostic network battle logs to the server
+  Set by D012_NET_ALWAYS_RELAY
+  Set by D012_NET_BATTLE_REPORTS
+  Set by D012_NET_DELAY
+  Set by D012_NET_ROLLBACK
+  [comm battle] battles only with copies playing this mod's disc
+  [comm-battle] 
+  [comm-battle] Communication Mode battles run on the game's own exchange
+  [comm-battle] Communication Mode battles run on the port's link
+  [comm-battle] a frame run again took 
+  [comm-battle] cannot watch this battle; it ends
+  [comm-battle] frame 
+  [comm-battle] frames 
+  [comm-battle] in these 900 frames, 
+  [comm-battle] no link to the other fighter's copy; the battle ends
+  [comm-battle] rollback to frame 
+  [comm-battle] settings.ini not written for 
+  [comm-battle] the other fighter's copy is gone at frame 
+  [comm-battle] the two battles differ; it ends at frame 
+  [comm-battle] the watched battle ends at frame 
+  [comm-battle] this copy leaves the battle at frame 
+  [comm-battle] this copy leaves the watched battle at frame 
+  [comm-battle] this copy watches the battle on the fighters' stream
+  [comm-battle] this copy watches the battle on the game's own exchange
+  [comm-battle] this copy's battle differs from the fighters'; it ends at frame 
+  [comm-battle] this copy's player left the battle at frame 
+  [comm-battle] this copy's player stopped watching at frame 
+  analog movement in battle (this player's): 
+  battle: UDP 
+  both players' devices correct a guess. More smooths a poor connection; fewer responds 
+  clang or GCC, with the port's own maths
+  comm battle
+  correct it when the input arrives, so they need less input delay. Off waits for 
+  disc 
+  every input instead. When either player turns it off, the battle waits, with the 
+  frame 
+  input delay the connection needs.
+  last battle that could not start: 
+  last battle: 
+  left stick
+  mods that change the game
+  must match: 
+  not written
+  nothing noted
+  other directly. The other player's game then never learns your internet address, but 
+  play. Off unless you turn it on.
+  right stick
+  sets it as the battle starts, from the connection and, with rollback, from how quickly 
+  sooner. When the two players' settings differ, the higher counts.
+  stick camera speed (this player's): 
+  the battle may need a frame more of input delay.
+  the camera follow (D012_CAMERA_FOLLOW_DEADZONE)
+  the compiler the port was built with
+  the port's version
+  the right-stick camera (D012_NO_RIGHT_STICK_CAMERA)
+  the smooth stick (D012_NO_SMOOTH_STICK)
+  the stick's dead zone for analog walking (D012_STICK_DEAD_ZONE)
+  went back from frame 
+  went: the round trip, input delay, how often your game corrected a guess and how long that took, waits, 
+  your platform and the game's version. No address, nickname or button presses. It helps improve online 
+=== port/host\d012_compile_game.cpp ===
+      *count = sizeof kVariants / sizeof kVariants[0];\n    return kVariants;\n}\n
+      std::uint64_t key;\n    void (*register_unit)(psprecomp::CorpusRuntime &);\n};\n
+      {\
+   (is the game running?): 
+   + psprecomp::sha256_file(path) + 
+   + std::to_string(done_) + 
+   + std::to_string(options.opt), 
+   + std::to_string(total_) + 
+   + what + 
+   --prepare --game <your ULUS10566 or ULES01505 .iso>\n
+   / kAndroidBuiltinsDir / 
+   << hex32(unit.patch->first) << 
+   << name << 
+   << psprecomp::sha256_file(path) << 
+   << unit.patch->region << 
+   D012_EXPORT const CodeVariant *portablekit_variants(std::size_t *count) {\n
+   D012_EXPORT const char *portablekit_variants_edition() { return \
+   D012_EXPORT std::uint32_t portablekit_corpus_abi_version() { return 
+   D012_EXPORT std::uint32_t portablekit_variants_abi_version() { return 
+   at a time)
+   failed (exit code 
+   failed with 
+   for 
+   from the disc
+   has more than one loadable segment
+   in 
+   is missing; reinstall the port
+   is not an overlay this port knows
+   is not the v1.00 executable this port is made for
+   is outside 
+   min 
+   names no edition
+   needs a value\n
+   of 
+   of its parts from the cache: compiling those again
+   on the disc is not the v1.00 file
+   on the disc is not the v1.00 file (SHA-256 
+   overlay
+   parts
+   parts again
+   parts changed)
+   parts compiled
+   parts in 
+   parts in the cache were files of zeros: compiling them again
+   parts unchanged since the last compile (in 
+   parts, 
+   s).
+  # edition 
+  # edition <identity>
+  #endif\nnamespace psprecomp {\n
+  #include <cstddef>\n#include <cstdint>\n#if defined(_WIN32)\n#define D012_EXPORT 
+  ' << name << 
+  (CorpusRuntime &);\n
+  ): run --install <your ISO> first
+  ); reinstall the port
+  ); see 
+  , text(output), 
+  , text(part.source), 
+  --compile-game: 
+  --compile-game: unknown option 
+  --prepare needs --game <your ULUS10566 or ULES01505 .iso>\n
+  --prepare: settings.ini not written for updates.check_at_start: 
+  // Made by D012Native's mod compile from learned.txt.\n#include \
+  : not code this port compiles
+  ; }\n
+  Compiling 
+  Compiling the game's code (
+  Compiling the mod's code (
+  Linking the game's code
+  Linking the mod's code
+  Network sync failed
+  Reading the game's code from your disc
+  Reading the overlays from your disc
+  Recompiling the game's code to C++
+  Recompiling the mod's code to C++
+  The game's code is already compiled and up to date.
+  The game's code is compiled (
+  The mod's code is already compiled.
+  The mod's code is compiled (
+  [--launcher-progress] [--compile-mod <mod code folder>]\n
+  [compile-game] 
+  [compile-game] <percent>% <message>
+  \n[compile-game] 
+  \nusage: D012Native --compile-game [--iso PATH] [--opt N] [--jobs N] [--force] [--keep-work] 
+  __declspec(dllexport)\n#else\n#define D012_EXPORT __attribute__((visibility(\
+  a learned word at 
+  already raised
+  android-sysroot 
+  cannot move the result to 
+  cannot read 
+  cannot replace 
+  cannot start 
+  cannot write 
+  compiling 
+  const CodeVariant kVariants[] = {\n
+  extern \
+  header 
+  library 
+  linking 
+  linking the mod's code
+  no source key in game-code/key.txt: compiling
+  overlay %016llX
+  overlay <the release overlay corpus's hash>
+  progress 
+  progress 0.000 Reading your disc and decrypting the game's program
+  progress <0 to 1> <text>
+  psp_recomp for 
+  psp_recomp for the 
+  psp_recomp for the main executable
+  psp_recomp made no unit at 
+  psprecomp::kCorpusAbiVersion; }\n
+  sdk 
+  skipped a patch of 
+  so the libraries stand
+  the Android parts of the compiler are missing (
+  the decrypted executable is missing (
+  the disc has no 
+  the disc image is not known; pass --iso <your ULUS10566 or ULES01505 .iso>
+  the input key changed but the source key matches game-code/key.txt: the C++ is unchanged, 
+  the input key matches game-code/key.txt: nothing to do
+  the mod has learned no code yet (
+  the source key differs from game-code/key.txt: compiling
+  u; }\n
+  ull, &psprecomp::
+  undefined symbol
+  unit 
+  usage: 
+  void 
+  void register_
+  };\n} // namespace\n
+  }\nnamespace {\nstruct CodeVariant {\n    const char *region;\n    std::uint32_t first;\n
+=== port/host\d012_compile_screens.cpp ===
+  Cancelling keeps the parts made so far: the next start goes on from them.
+  [game-code] compiling cancelled; the next start goes on from the parts already made
+=== port/host\d012_crash_report.cpp ===
+    #%02d %s!%s+0x%llx (%s+0x%llx)\n
+    #%02d %s+0x%llx\n
+    #%02d %s\n
+    module %s at %p\n
+   (%s 0x%llx)
+  %s+0x%lx (%.160s+0x%lx)
+  SIGABRT, abort()
+  SIGBUS, a bad memory access
+  SIGFPE, an arithmetic fault
+  SIGILL, an illegal instruction
+  SIGSEGV, an invalid memory access
+  [crash] abort() in thread %ld\n
+  [crash] abort() in thread %lu\n
+  [crash] cannot write the minidump %s\n
+  [crash] minidump %s %s\n
+  [crash] signal %d (%s) at %s in thread %ld (address %p, code %d)\n
+  [crash] signal %d (%s) at %s in thread %ld\n
+  [crash] the system may keep a core dump of it (SteamOS: coredumpctl list D012Native)\n
+  [crash] unhandled exception 0x%08lx at %p (%s+0x%llx) in thread %lu
+  [crash] unhandled exceptions write a minidump to %s\n
+=== port/host\d012_curl.cpp ===
+  [updates] no libcurl on this system: 
+=== port/host\d012_data_install.cpp ===
+   (an install made before is there, unused)
+  ; D012_DATA_INSTALL=1 for the game's own
+  Data Install is not needed:\nthe game reads the whole disc into memory.
+  [install] D012_DATA_INSTALL: the game's own Data Install, as on a PSP
+  [install] Data Install chosen: not needed here; back to Extras
+  [install] Data Install is off: the game does not see 
+  not found
+=== port/host\d012_decomp_harness.cpp ===
+   && path.extension() != 
+   (game)
+   (reference)
+   + call.text + 
+   + hex(a.gpr[2]) + 
+   + hex(a.gpr[3]) + 
+   + hex(a.gpr[r]) + 
+   + std::to_string(f) + 
+   + std::to_string(r) + 
+   << (call.text.empty() ? hex(call.a[0]) : 
+   << (i < log_a.size() ? describe(log_a[i]) : 
+   << hex(address) << 
+   << hex(call.a[1]) << 
+   << hex(call.a[2]) << 
+   << hex(call.a[3]) << 
+   << hex(call.nid) << 
+   << hex(static_cast<std::uint32_t>(GUEST_RAM_BASE + i)) << 
+   << int(ram_a[i]) << 
+   << p << 
+   a1=
+   at 
+   bytes differ:
+   bytes written, 
+   decompiled functions, 
+   dispatches, at 
+   functions, 
+   imports recorded
+   in place of the 
+   of them port replacements)
+   system calls
+   vs 
+  ) << 
+  , v0:v1=
+  , v0=
+  ; differential test on
+  SAME (
+  [decomp] 
+  [decomp] FATAL: 
+  [decomp] overrides in the battle overlay registered
+  [decomp] overrides in the menu overlay registered
+  [decomp] reference runtime: 
+  [decomp] reference: no imports recorded (
+  [decomp] verify 
+  a guest call from decompiled code switched threads at 
+  decompiled: 
+  f0 differs
+  guest call 
+  no code at 
+  no function at 
+  no override at 
+  no recompiled function kept at 
+  no reference stub at 
+  no return after 
+  original 
+  original: 
+  originals (
+  runtime stopped: 
+  system calls differ (
+=== port/host\d012_decomp_pad.cpp ===
+   << e.what() << 
+   || text == 
+  (docs/port/analog-movement.md). Walking stays eight-way.\n
+  Analog movement in battle
+  Online, each player's own choice moves their own fighter. Changes count from the next 
+  Set by D012_NO_SMOOTH_STICK
+  Set by D012_SMOOTH_STICK_BATTLE
+  Your fighter walks where the left stick points, not only in eight directions. 
+  [fighter] t=%.3f attack=%u %s held=%08X:%08X pos=(%.2f,%.2f,%.2f) flags=%08X\n
+  [hit] t=%.3f %s %s ra=%08X pad=%08X mask=%08X:%08X\n
+  [move] t=%.3f %s ra=%08X pad=%08X mask=%08X:%08X hid %08X\n
+  [move] t=%.3f %s ra=%08X pad=%08X mask=%08X:%08X\n
+  [pad] settings.ini not read for 
+  [pad] settings.ini not written for 
+  [pad] smooth stick on: radial dead zone %.2f (D012_NO_SMOOTH_STICK=1 for the game's)\n
+  [pad] smooth stick: the dead-zone routine (main 0x08872138) never reached its 
+  [pad] t=%.3f %s %s ra=%08X pad=%08X mask=%08X:%08X -> %u\n
+  [pad] t=%.3f %s stick ra=%08X pad=%08X dir=(%.3f,%.3f) len=%.3f\n
+  [pad] this battle: analog movement %s (Controls > Analog movement in battle)\n
+  [walk]   row phys %08X:%08X -> logical %08X:%08X\n
+  [walk] pad %08X vtable %08X map %08X; stick bits up %08X:%08X down %08X:%08X left %08X:%08X 
+  [walk] t=%.3f %llu stick=%.1f deg %.2f game=(%.3f,%.3f|%.3f) input=%s %.1f deg -> world=(%.4f,%.4f) 
+  analog stick
+  battle=%08X(%08X,%08X state %u mode %u) clock=%u/%u %s\n
+  heading=%.1f pos=(%.3f,%.3f,%.3f) foe=(%.3f,%.3f,%.3f) walker=%08X 
+  no stick
+  override; regenerate the main corpus with psp_recomp --dispatch-call 0x08872138 
+  pad_apply_dead_zone (stick pushed)
+  right %08X:%08X; walk masks up %08X:%08X down %08X:%08X left %08X:%08X right %08X:%08X\n
+  stale stick
+  walk not on the stick
+  wm_walk_input (stick pushed)
+=== port/host\d012_device_compile.cpp ===
+  Making the game from your disc
+  Making the game's code from your disc did not succeed:\n\n
+  The game could not be made
+  Unpacking the compiler
+  [device-compile] cannot link 
+  [device-compile] the game's code must be made (
+  \n\nStart the app again to try again. The log is game-code-build.log in the app's data.
+  could not put the app's compiler in place: 
+  the app's compiler could not be read
+  the app's compiler is damaged (
+  the app's compiler is missing from it
+  the app's compiler is missing from it (
+  unpacking the app's compiler failed: check that the phone has free space
+=== port/host\d012_dialogs.cpp ===
+   -> 
+   are not the expected picture
+   is not on the disc
+  ); the dialogs keep PortableKit's look\n
+  ); the dialogs stay silent\n
+  Backspace: Delete
+  Confirm button
+  Enter Text
+  Enter text.
+  Enter: 
+  Enter: Choose
+  Enter: OK
+  Esc: Back
+  Esc: Cancel
+  New Data
+  Save the game here.
+  Select the data to delete.
+  Select the data to load.
+  Select where to save.
+  [dialogs] D012_NO_DIALOG_SOUNDS: the dialogs are silent\n
+  [dialogs] D012_NO_NATIVE_DIALOGS: the dialogs keep PortableKit's look\n
+  [dialogs] D012_TITLE_FONT could not be loaded\n
+  [dialogs] a dialog poll is not bound; the dialogs are silent\n
+  [dialogs] sound 
+  [dialogs] the game's menu pictures could not be read (
+  [dialogs] the game's menu sound failed (
+  [dialogs] the game's message, save and keyboard dialogs drawn in its menu look\n
+  menu pak
+  no disc image
+  the button symbols
+  the cursor, plates and arrows
+  the disc cannot be read (
+  the disc has no PACKAGE.BIN
+  the entry with 
+  the feather
+  the key cells
+=== port/host\d012_disc_mod.cpp ===
+   + why + 
+   The disc image itself is no longer needed.
+   checksums differ, 
+   emptied)
+   in 
+   is ready: 
+   of 
+   of changes, kept beside your disc.
+   or 
+   s; 
+   sectors changed (
+   to your copy of the game's disc. Only what it changes is kept; 
+   windows, 
+   with your copy of the game's disc. Only what differs is kept; 
+  ); yours is 
+  .xdelta and .iso
+  : it is made from another release of the game (
+  : only copies playing the same mod meet this one
+  A mod that patches the game's disc, such as Emendatus: its patch (.xdelta) or a disc 
+  Applying 
+  Cancelled. Nothing was kept.
+  Choose the mod
+  Choose the mod first
+  Choose the mod…
+  Closes the game and starts it again with the mod as chosen above. Progress since your 
+  Comparing 
+  Disc mod
+  Disc mods
+  No folders, patches or disc images here.
+  Not on Android yet
+  Not set
+  Play the modded disc
+  Plays the mod from the next start. Online, you meet only players of the same mod. Its saves 
+  Preparing the mod
+  Reading the patch…
+  Restart the game now
+  Set by D012_PATCHED_DISC
+  The game's own disc
+  The game's own disc image is not known.
+  The mod as its makers hand it out: its patch to the disc (.xdelta), or a disc image 
+  The patched disc cannot be played: 
+  Turn on Play the modded disc on the Disc mods page, then restart the game.
+  Up a folder
+  [disc mod] 
+  [disc mod] identity 
+  [disc mod] mod 
+  [disc mod] online with the tag 
+  [disc mod] test preparation: 
+  already patched (.iso). A patch is applied to your copy of the game's disc.
+  and downloadable content are kept apart from the game's own, in the folder ms0-patched.
+  compiles it.
+  image already patched (.iso). The code the mod changes runs slower until the next start 
+  last save is lost.
+  not prepared
+  patches (.xdelta) and disc images (.iso)
+  this takes a minute or less.
+=== port/host\d012_discord.cpp ===
+   << e.what() << 
+   and 
+   seconds
+   || text == 
+  , characters 
+  Discord closed the connection
+  Discord closed the connection: 
+  Discord is not open
+  Discord refused it
+  Discord refused it: 
+  Discord sent what is not its format
+  Not in this build
+  Set by D012_DISCORD
+  Show on Discord
+  Shows what you are playing on your Discord profile while Discord is open on this PC.
+  [discord] 
+  [discord] Discord answered: 
+  [discord] Discord is not open; trying again every 
+  [discord] Discord refused the connection: 
+  [discord] Discord took the status
+  [discord] FIELD mode 
+  [discord] FIELD mode N
+  [discord] connected (
+  [discord] no answer at 
+  [discord] sceCtrlReadBufferPositive is not bound; no Discord status\n
+  [discord] settings.ini not read for 
+  [discord] settings.ini not written for 
+  [discord] status off
+  [discord] status: 
+  [discord] the status could not start: 
+  the connection broke
+=== port/host\d012_discord_rules.cpp ===
+   vs 
+  , json::string_value(
+  Cloud of Darkness
+  Feral Chaos
+  In a battle
+  In the menus
+  Onion Knight
+  Online battle
+  Quick Battle
+  Story Mode
+  The Emperor
+  Warrior of Light
+  Watching a replay
+=== port/host\d012_dlc.cpp ===
+   (rename the folder to use them)\n
+   DLC files in 
+   are never read: the game reads DLC only from a folder named 
+   files in 
+   of them are
+   of them is
+   still encrypted, as a PSP keeps them; the port has 
+  [dlc] 
+  [dlc] Aerith's key is not on this memory stick; she is unlocked anyway, since a disc mod 
+  [dlc] none in 
+  [dlc] warning: 
+  been tried with decrypted DLC only and may not read these\n
+  is playing (D012_NO_MOD_AERITH=1 to leave her locked)
+=== port/host\d012_dlc_packs.cpp ===
+   << counts[pack.name] << 
+   << name << 
+   << pack.name << 
+   has .gmo or .gim files and no .edat files: make them into DLC with DissDlcToolkit first\n
+   is left out: a DLC file's name is 8 hexadecimal digits and .edat\n
+  [dlc] pack 
+  [dlc] pack \
+  [dlc] warning: \
+  [dlc] warning: pack 
+=== port/host\d012_dlc_packs_plan.cpp ===
+   + pack_->name + 
+   cannot be read (DLC still encrypted as a PSP keeps it?)
+   is left out: all music slots are taken
+   is left out: another pack changes the same costume
+   is left out: another pack has the file
+   is left out: its table cannot be read
+   is left out: no object slot is free
+   is left out: the character's nine DLC costumes are taken
+   is now 
+  DLC 
+  a file with the name of one already in use is left out, 
+  a track is left out: no track number is free
+  attachment 
+  costume 
+  left out: its object table for slot 
+  music slot 
+  object slot 
+=== port/host\d012_effect_package.cpp ===
+   at 
+   is outside the package
+   is past the end of its data
+  : its body is not in the source package
+  : no such effect in the source package
+  : the source package names it but has no such effect
+  a field at 
+  a number does not fit its 16-bit field
+  a number does not fit its 32-bit field
+  a parameter field is outside its table
+  a parameter names a resource that was not copied
+  a parameter names a resource the package lacks
+  a parameter names a resource the source package lacks
+  a parameter names a track its node lacks
+  a pointer leaves the blocks being copied
+  a pointer names a block the package does not hold
+  a resource index does not fit its parameter field
+  a track names a channel type the package lacks
+  an effect's name does not end
+  no resource id is free
+  not an effect package (FEP)
+  pointer 
+  the package already holds 128 effects
+  the package lacks a pointer its layout needs
+=== port/host\d012_exchange_limit.cpp ===
+  [group-battle] a player was lost %.1f s into the exchange of the fighters' data\n
+  [group-battle] exchanging the fighters' data, as %s\n
+  [group-battle] the fighters' data is exchanged, in %.1f s\n
+  [group-battle] the fighters' data stood still for %.1f s (a guest's step %u, request %u): 
+  [group-battle] the fighters' data stood still for %.1f s (the host's step %u, member %u, slot %u): 
+  a guest
+  leaving the session\n
+  the host
+=== port/host\d012_game_code.cpp ===
+   cannot be used: 
+   is missing
+   is missing).\nRun the setup again to compile it from your disc.
+   is missing: compiling the game's code from the disc
+  Making the game's code for this version
+  Making the game's code from your disc
+  Making the game's code from your disc did not succeed:\n\n
+  Recomp Project
+  The compiled game code in 
+  The game could not be made
+  The game's code is not compiled yet (
+  [game-code] 
+  [game-code] cannot check the game's code (see game-code-build.log); using it as it is
+  [game-code] the game's code was made for another version: compiling it again
+  \nRun the setup again to compile it from your disc.
+  \n\nStart the game again to try again. The log is game-code-build.log in the game's folder.
+=== port/host\d012_gmo_motion.cpp ===
+   has no frame loop
+  )) return 
+  GMO chunks too deep
+  a GMO chunk is too short
+  a GMO model has one File chunk
+  a bone has no name
+  a bone's parent is not in the model
+  a chunk's name is too long
+  a curve has no keys
+  a curve has too few values
+  a curve is cut short
+  a curve's header is not 16 bytes
+  a curve's interpolation is unknown
+  a part's bone list is cut short
+  a pose has fewer bones than the model
+  a value is too large for a float
+  a value is too large for a half float
+  an Animate command is not 16 bytes
+  an Animate command names a curve the motion lacks
+  an Animate command names nothing
+  an animation cannot end before frame 0
+  bad GMO chunk at 
+  d012_gmo_motion.cpp needs exact IEEE double arithmetic: no fast maths, no wider intermediates
+  division by zero
+  not a GMO model
+  square root of a negative number
+  the GMO model has no motions
+  the bones' parents go in a circle
+  the model has no bone 
+  the model has no motion 
+  the motion 
+  trailing GMO bytes at 
+=== port/host\d012_hle.cpp ===
+   -> 
+  Recomp Project
+  [d012] overlay window at vblank wait 
+=== port/host\d012_hud_scale.cpp ===
+   (drawn at %u)
+   (in the layer)
+   << (forced() != nullptr ? 
+   << e.what() << 
+   drawn %.0f..%.0f x %.0f..%.0f
+   texts %d
+   | FIELD %08X fighters %08X %08X hud %08X words 40..5C %08X %08X %08X %08X %08X %08X %08X %08X
+  , scaled
+  , spread
+  , whole
+  HUD size
+  Set by D012_HUD_SIZE
+  Suggested: 100% on small screens such as handhelds, 75% on monitors, 50% on very 
+  The size of the HUD in battle, on the world map and on the gateway boards.\n
+  [hud-scale]   element %08X anim %d at %.1f,%.1f scale %.2f,%.2f flags %04X colour %08X | %u 
+  [hud-scale]  holder %08X flags %02X layer %u first word %08X%s\n
+  [hud-scale]  other draws from %08X%s: %d calls, vtype %08X, drawn %.0f..%.0f x %.0f..%.0f\n
+  [hud-scale]  point of %08X: %u (walked %d, rows %u, columns %u, extent %.0f..%.0f x %.0f..%.0f)\n
+  [hud-scale]  point of %08X: %u by places (walked %d)\n
+  [hud-scale]  texts of node %08X (no element walked at that address), holder %08X\n
+  [hud-scale] layer %llu list %d, FIELD mode %d, %zu elements%s
+  [hud-size] 
+  [hud-size] settings.ini not read for 
+  [hud-size] settings.ini not written for 
+  large screens.
+  vertices, anchor %u
+=== port/host\d012_input.cpp ===
+   (from 
+   answered 
+   at read 
+   frames of input from 
+   is not an input record of version 
+   opens at read 
+  ) opens at read 
+  ; it waits for an answer\n
+  An error has occurred.\n(
+  [input] 
+  [input] cannot read 
+  [input] cannot write 
+  [input] message dialog #
+  [input] no window for message dialog #
+  [input] recording every frame's input to 
+  [input] replaying 
+  [input] save-data dialog (mode 
+  [input] save-data dialog released at read 
+  [input] save-data dialogs answered 
+  [input] sceCtrlReadBufferPositive is not bound; no input record\n
+  [input] sceUtilityMsgDialogInitStart is not bound; dialogs answer outside the record\n
+  [input] sceUtilitySavedata* is not bound; save-data dialogs answer outside the record\n
+  input record
+=== port/host\d012_jecht_timing.cpp ===
+      
+   %08X
+   + whole_ms(jr::ms(s.square_frames.end)) + 
+   + whole_ms(s.window_ms.end) + 
+   [msg %u state %u x %.1f y %.1f flags %04X]
+   at 
+   dist %.1f dy %.1f hit %d
+   dt %.3f ts %.3f %.3f
+   frame part x %.1f y %.1f
+   ms early
+   ms late
+   ms: 
+   window %.0f-%.0f
+  : no follow-up
+  EX Core in play
+  Jecht timing
+  Press 
+  Press RB while holding LB to Change Paradigms!
+  [jecht] check: current %d asked %u frame %.2f -> %s (read %u) ra %08X\n
+  [jecht] guide (read %u):%s\n
+  [jecht] motion %u: track %08X, %zu ranged events, square %s\n
+  [jecht] press at frame %.2f: %s %.0f ms\n
+  [jecht] read %u attack %d frame %.2f flags60 %02X ex %d buttons %08X stick %04X motion %d charge
+  [jecht] sceCtrlReadBufferPositive is not bound; no Jecht timing\n
+  [jecht] square at frame %.2f: %s\n
+  [jecht] tracing Jecht's attacks\n
+  on time
+=== port/host\d012_json.cpp ===
+   + name + 
+   appears twice
+  ') return fail(
+  ': out += 
+  ': out.push_back('
+  ) return fail(
+  , column 
+  a \\u escape needs four hex digits
+  a control character in a string
+  a list
+  a lone surrogate in a \\u escape
+  a number
+  a number needs digits
+  a number needs digits after '.'
+  a number needs digits in its exponent
+  a string
+  a string is not closed
+  a string runs past the end of its line
+  an object
+  expected ',' or ']' in an array
+  expected ',' or '}' in an object
+  expected ':' after a member name
+  line 
+  member \
+  nested too deeply
+  text after the end of the document
+  true or false
+  unexpected character
+  unexpected character '
+  unexpected end of the document
+  unknown escape \\
+=== port/host\d012_labyrinth.cpp ===
+   + memory_stick().string() + 
+   + text(g, root(g) + kGameName, 13u) + 
+   +%03zX %02X>%02X
+   -> 
+   << hex(v) << 
+   << rules::location(run->summary) << 
+   << width << 
+   PP; taken back
+   board state 
+   flags 
+   from 
+   param 
+   row
+   row made
+   section 
+   work 
+  , EX 
+  , dumps in 
+  , memory stick \
+  , pieces worn in the five sets 
+  : HP lost 
+  ; count sounds playing: 
+  Continue saved run
+  Deletes the saved run and starts a new one.
+  Discard run and start new
+  Exit without pitching a tent
+  Returns to Battle Mode.
+  Save run and exit
+  Save run and exit.
+  You have a saved run.
+  Your saved run cannot be continued: 
+  [labyrinth] 
+  [labyrinth]   member 
+  [labyrinth] D012_NO_LABYRINTH_SAVE: runs are not saved
+  [labyrinth] D012_TEST_LABYRINTH_SAVE_ON_EXIT: this exit saves the run
+  [labyrinth] \
+  [labyrinth] a run saved by v0.10: the party's HP and gear were not kept
+  [labyrinth] back in Battle Mode
+  [labyrinth] back to Battle Mode
+  [labyrinth] board state 
+  [labyrinth] board:
+  [labyrinth] continuing the saved run: 
+  [labyrinth] dump 
+  [labyrinth] end of a run from 
+  [labyrinth] entry mode 
+  [labyrinth] left the board
+  [labyrinth] no memory for the board
+  [labyrinth] parts 316 and 317 are taken; no \
+  [labyrinth] poke 
+  [labyrinth] poke board +
+  [labyrinth] run saved to 
+  [labyrinth] saved run discarded
+  [labyrinth] saving the run on the way out
+  [labyrinth] the exit gave 
+  [labyrinth] the results confirmed for the run being saved; count sounds playing: 
+  [labyrinth] the run could not be saved: 
+  [labyrinth] the run could not be written to 
+  [labyrinth] the run was saved: back to the start menu
+  [labyrinth] the save is in the middle of a run; the saved run is not put back
+  [labyrinth] the start menu could not start again: 
+  [labyrinth] tracing
+  \nboard buffer 
+  \nobject 
+  \nsave root 
+  it belongs to another save.
+  it could not be read.
+  mode block:
+  no board (object 
+  no save folder (\
+=== port/host\d012_labyrinth_rules.cpp ===
+   + std::to_string(summary.floor_number) + 
+  , not 
+  Assists: 
+  Cloister of Adventure
+  Cloister of Affection
+  Cloister of Agony
+  Cloister of Beginnings
+  Cloister of Demise
+  Cloister of Duels \
+  Cloister of Encounters
+  Cloister of Greed
+  Cloister of Heroes
+  Cloister of Hidden Keys
+  Cloister of Inquiry
+  Cloister of Jobs
+  Cloister of Mirages
+  Cloister of Rivals \
+  Galleria of Repose \
+  Galleria of Speed \
+  Medals: 
+  Party: 
+  Pinhole Galleria
+  not a saved Labyrinth run
+  the board or the inventory is not the game's size
+  the file has more than five members
+  the file is cut short or too long
+  the file is damaged
+  version 
+  },     {198, 
+  },     {204, 
+  },    {194, 
+  },    {196, 
+  },    {199, 
+  },    {201, 
+  },   {173, 
+  },   {202, 
+=== port/host\d012_labyrinth_view.cpp ===
+   + std::to_string(r.y) + 
+   at 
+   in slot 
+  , width 
+  : flags 
+  <name> <n>F
+  Card Luck will not decrease!
+  Check rooms
+  Check rooms  
+  Cloister of Beginnings 2F
+  Job Card 
+  Job Cards
+  Job Cards  
+  [labyrinth-view] 
+  [labyrinth-view] D012_NO_LABYRINTH_VIEW: no map cursor or Job Card look
+  [labyrinth-view] name of floor 
+  back to the hand
+  cursor put away
+  prompt: 
+  room 
+=== port/host\d012_linux_setup.cpp ===
+   + utf8(path) + 
+   did not start: 
+   did not succeed:\n\n
+   from your own copy of the game: the .iso of your original PSP disc, USA (ULUS10566) or 
+   holds the Windows version of the port (for Proton). Choose another folder for the Linux 
+   is a file, not a folder.
+   next to it holds 
+  ,           
+  , but it did not start: 
+  .\n\nStart it from the application menu, under Games.
+  ; the game starts
+  A copy is installed here. Updating it keeps your saves, settings and mods.
+  All files
+  Cancelling stops the copy. Run the setup again to finish it; your saves, settings and mods stay.
+  Cannot read
+  Cannot write
+  Cannot write to 
+  Choose a folder of its own for the game, such as 
+  Choose a folder without a line break in its name.
+  Choose another folder
+  Choose the install folder
+  Choose the install folder in the file browser.
+  Comment=Dissidia 012 Duodecim Final Fantasy, from your own disc\n
+  Copies the program into this folder, then starts it to set the game up from your disc.
+  Copies this version's program over the one there, then starts the game.
+  Copying the program
+  Dissidia 012 (PC port)
+  Europe (ULES01505).
+  Install 
+  Install folder
+  Install here
+  Install in this folder
+  Installing in 
+  Installing the program
+  No folders here.
+  Once the program is copied, the game asks for the disc image, decrypts the game's program 
+  Open a folder and choose Install in this folder. The game goes in it when it is 
+  Recomp Project
+  The game could not be installed
+  The game could not be started
+  The game is added to the application menu under Games. To play it in Steam, right-click 
+  The game is installed in 
+  The setup runs from this folder. 
+  This sets up 
+  Up a folder
+  Update here
+  [Desktop Entry]\n
+  [linux-setup] 
+  [linux-setup] cancelled
+  [linux-setup] installed in 
+  [linux-setup] no window to show the setup in
+  [linux-setup] the menu entry was not refreshed: 
+  \n\nRun the setup again to try again.
+  and compiles the game's code on this computer, which takes several minutes. Nothing is 
+  another copy of the game.
+  downloaded, and nothing made from your disc leaves this computer.
+  empty or holds the game already, else in a folder of its own inside it.
+  it there and choose Add to Steam.
+  other files.
+  the Windows version of the port (for Proton).
+  version: the two cannot share one.
+=== port/host\d012_loading_layout.cpp ===
+    data %08X: pictures %d parts %d anims %d part base %d
+   %08X
+   (sub-animation)
+   + std::to_string(already) + 
+   ...(
+   << std::hex << entries << std::dec << 
+   << text << 
+   [k%d %d..%d t%d f%04X pos %d,%d sc %.2f,%.2f | %d,%d->%d,%d sc %.2f,%.2f->%.2f,%.2f]
+   a%d=(%.0f,%.0f s%.2f,%.2f al%d)
+   animations and 
+   element
+   layout values changed
+   of 
+   parts, not 28 and 17
+   type 
+   {b%d pic%d %d,%d,%d,%d}
+  %*s node %d (anchor %d): part %d%s keys %d
+  %*sanim %d: %d nodes, s16 %d %d %d
+  %s @%08X: anim %d next %d frame %.1f at %.1f,%.1f scale %.2f,%.2f flags %04X colour %08X holder 
+  ); its pages stay where they are\n
+  , current 
+  , pages 
+  : none
+  [layout] 
+  [layout]   anchors:
+  [layout]   part 
+  [layout]   picture 
+  [layout] loading screen 
+  [playlist] error: the loading screen has no layout yet; its pages stay where they are\n
+  [playlist] error: the loading screen's layout is not the one expected (
+  [playlist] the loading screen's pages are where the track list needs them (the layout kept 
+  [playlist] the loading screen's pages moved down for the track list: 
+  bgm box
+  element 
+  from the last screen)
+  it has 
+  moved in part
+  page 
+  page %d @%08X: visible %d count %d cursor %d top %d
+  the value at 0x%08X is %d, not %d
+=== port/host\d012_lobby_status.cpp ===
+   + std::to_string(group) + 
+   + std::to_string(where.communications) + 
+   + std::to_string(where.duels) + 
+   online
+   player
+   players
+  ) + std::to_string(id + 1u) + 
+  ; rooms 
+  [lobby-status] 
+  nothing known
+=== port/host\d012_manikin_look.cpp ===
+   menu texts name it
+   text (
+   text cannot be read from the disc
+  ) is not as the game's release has it
+  ), which names the looks
+  [manikin] off (
+  [manikin] the Manikin look is left out: 
+  [manikin] the Manikin look is on: 
+  [manikin] the battle portrait of a manikin is its Normal look's (%s)\n
+  [manikin] the menu's look labels name costume 0 Manikin (%d of 3 tables)\n
+  a disc mod is on
+  a mod replaces the 
+  character select
+  creation room
+  party setting
+  story mode
+  the 
+  the Manikin look
+  the disc has none of the menus' look names
+  the disc's PACKAGE_INFO.BIN cannot be read (
+  unnamed customization
+=== port/host\d012_math_check.cpp ===
+   (every input)
+  %s%s %016llx
+  [math] (%lld ms)\n
+  [math] the C runtime's%s: %s\n
+  [math] the port's: %s\n
+=== port/host\d012_mod_abilities.cpp ===
+   (off: D012_NO_MOD_ABILITIES)
+   (the save changed since, so the equipped ones are not)
+   + std::to_string(slots) + 
+  D012 mod abilities 1\nhash %016llX\n
+  [abilities] %s: ability %04X is not in the game's table; it is not given\n
+  [abilities] %zu ability(ies) of %s taken back\n
+  [abilities] %zu added ability(ies), given by level%s\n
+  [abilities] character %d's learned list is full (%u); %04X is not given\n
+  [abilities] loaded with %s: %zu learned back%s\n
+  [abilities] record %08X (character %d, Lv %d): gave %04X (%s)\n
+  [abilities] the save is written without the mods' abilities; %zu learned and %zu equipped kept in %s\n
+  [abilities] the save is written; no added abilities this start, the side file is kept\n
+  [abilities] the save utility is not bound; the mods' abilities would reach the save, so they are off\n
+  hash %llX
+  learned %u %04X %u %u\n
+  learned %u %X %u %u
+  slot %u %u %02X\n
+  slot %u %u %X
+=== port/host\d012_mod_code.cpp ===
+   learned code that is not compiled yet: compiling it
+  # edition 
+  's code
+  ): the mod's code runs interpreted this time
+  ); it runs as it is
+  Compiling 
+  Compiling the mod's code
+  [mod code] 
+  [mod code] cancelled: the mod's code runs interpreted this time
+  [mod code] cannot check the mod's compiled code (see 
+  [mod code] compiled
+  [mod code] the compile failed (
+=== port/host\d012_mod_manifest.cpp ===
+   (a level, 0 to 100); it is left out
+   (four hex digits) and \
+   + file.text + 
+   + key.value_or(
+   + name + 
+   + std::string(name) + 
+   + std::to_string(format->number) + 
+   + track_key.value_or(
+   + value.text + 
+   appears twice in the mod; the second is left out
+   appears twice; the second is left out
+   at 
+   bytes long
+   bytes; it is ignored
+   file, which is not supported (FFmpeg cannot decode it); use the BRSTM version of the track
+   has an unknown member \
+   has no track that can be played; it is left out
+   header's loop starts at sample 
+   header's loop, samples 
+   is left out
+   must be 
+   must be 1 to 
+   must be a number of seconds from 0 to 3600
+   must be lower-case letters, digits, '.', '_' or '-', starting with a letter or digit
+   needs \
+   samples; the whole file loops
+   to 
+  ) + 
+  ), s_path + 
+  ), t_path + 
+  ); it is left out
+  , at or past the end of its 
+  , not 
+  , true, report, 
+  , true, report, path, 
+  , true, report, s_path, 
+  , true, report, t_path, context + 
+  , which is ignored
+  , which is not a folder of the mod; it is left out
+  : each track must be an object
+  : the 
+  abilities come with the mod's package, and it has none; left out
+  an ability must be an object; it is left out
+  an ability needs \
+  each series must be an object
+  larger than 1 MiB
+  not valid JSON: 
+  series \
+  the ability
+  the manifest must be an object
+  the mod
+  the mod adds nothing this build knows (no \
+  there is no mod.json; the folder is not a mod
+  track \
+=== port/host\d012_model_memory.cpp ===
+   (the game's 
+   + std::to_string(block->size) + 
+   << block->size << 
+   << hex(from) << 
+   << size << 
+   KiB of guest RAM
+   bytes (id 
+   bytes (the game's 
+   bytes at 
+   bytes free below the reserved memory, at most 
+   bytes\n
+   could not be reserved; bigger models cannot be given room\n
+   given back
+   heap 
+   heap: the kernel has 
+   in one block
+   to hook; models keep the game's sizes\n
+   was written though no save state keeps it; rollback would not undo it
+   while the first is in use; it gets the game's own size\n
+  ) is taken from a heap other than 
+  ): models keep the game's sizes
+  ): the sound and effect heaps keep the game's sizes
+  ); file heap 
+  , battle model pool 
+  [heaps] 
+  [heaps] NO ROOM: 
+  [heaps] an allocation did not finish in its call; not traced
+  [heaps] making the 
+  [mods] error: no recompiled function at 
+  [mods] model memory off (
+  [mods] model memory: 
+  [mods] model memory: a model slot of 
+  [mods] model memory: a save state keeps 
+  [mods] model memory: guest memory at 
+  [mods] model memory: model files up to 
+  [mods] warning: a model slot (id 
+  [mods] warning: guest memory above 
+  [mods] warning: the battle heaps are set after the models' blocks; they keep the game's sizes\n
+  [mods] warning: the game asked for a second 
+  battle model pool
+  d012 port memory
+  d012 unkept memory check
+  effect heap
+  effect heap 
+  file heap
+  sound heap
+  the file heap; it keeps the game's size, 
+=== port/host\d012_mods.cpp ===
+   (it cannot be decoded)
+   + id + 
+   + name + 
+   << id << 
+   << mod.version << 
+   << pcm->codec << 
+   << pcm->source_rate << 
+   << peak << 
+   << problem.message << 
+   << seconds << 
+   << track->title << 
+   << utf8(mod.folder.filename()) << 
+   bytes
+   has the same number as 
+   instead
+   is set: mod music is left out\n
+   mod folder(s) on: 
+   must be 
+   must be true or false; the mod stays on
+   of 
+   plays 
+   series, 
+   track(s) of music added
+  ) cannot be played: 
+  ) || text.starts_with(
+  ); no mods\n
+  , about 
+  , line 
+  , not 
+  , off in enabled.json
+  , which is ignored
+  , which no mod has\n
+  , which no mod track has
+  . It is left out\n
+  /mod.json: another folder already has the id \
+  : failed
+  : no such mod track; the game's own music plays\n
+  : the next BGM the game opens plays 
+  ; it cannot be decoded, so the game's own plays
+  ; rename one of their keys. It is left out\n
+  ; this one is left out\n
+  <mod id>
+  [mods] 
+  [mods] <where>, what
+  [mods] decode check 
+  [mods] error: 
+  [mods] error: <where>, line N: what
+  [mods] error: track 
+  [mods] no data directory (
+  [mods] no mods folder (
+  [mods] off (
+  [mods] test switch 
+  [mods] test switch: 
+  [mods] the game asked for 
+  [mods] this build cannot play host audio files, or 
+  [mods] warning: enabled.json names \
+  a stand-in of 
+  enabled.json \
+  enabled.json has an unknown member \
+  every mod is on, as with no enabled.json
+  fmt 
+  must be an object
+  not valid JSON: 
+  nothing served
+=== port/host\d012_net.cpp ===
+   (Always through the server)
+   (D012_NET_SIM)
+   (D012_WATCH_PAUSE)
+   (a guess)
+   (learned from 
+   (more came as it skipped)
+   (see Playing online in the README).
+   (the leading copy's choice)
+   (the other player chose Always through the server, or it is on the relay's computer)
+   (this copy's setting 
+   + std::to_string(steps) + 
+   + std::to_string(t.trip_least) + 
+   + std::to_string(t.wrong_parts[1]) + 
+   : i + 1u == names.size() ? 
+   : std::string()) << (listen ? 
+   << (l.direct_trips.empty() ? 
+   << cut << 
+   << frame << 
+   << in_hand << 
+   << l.delay << 
+   << l.name << 
+   << l.report_from << 
+   << l.stream.size() << 
+   << l.unit << 
+   << l.watchers.size() << 
+   << text << 
+   << trips << 
+   << w.stalls << 
+   << what << 
+   << why << 
+   To see whether a newer version is out, choose Check for updates on the menu's 
+   build=
+   delay=
+   end=
+   for battle 
+   frames (was 
+   frames ahead
+   frames in 
+   frames in hand at frame 
+   frames in hand since frame 
+   frames of input delay
+   frames)
+   frames, 
+   frames: a frame run again takes 
+   guessed=
+   here, 
+   longest_wait_ms=
+   ms (
+   ms (D012_NET_REDO_MS)
+   ms a frame
+   ms at frame 
+   ms each way, give or take 
+   ms every 
+   ms for the other copy at 
+   ms here, 
+   ms in all, the longest 
+   ms in all; held back 
+   ms later (D012_NET_SLOW)
+   ms on average, 
+   ms, losing 
+   ms: waited on 
+   ms; skipped 
+   ms; through the relay 
+   of 
+   of the stream
+   often enough
+   on the other copy
+   os=
+   path=
+   redo_each=
+   rt=
+   side=
+   stick=
+   there; held back 
+   through 
+   timed, 
+   to 
+   unseen to the buffer of 
+   ver=
+   waited_ms=
+   waits=
+   watcher
+   watchers
+   window=
+   wrong (buttons 
+   wrong=
+   wrong_parts=
+   || always == 
+   || text == 
+   || value == 
+  % of packets
+  ): the battle goes through the relay
+  , UDP port 
+  , and all for 
+  , following the other copy's pace by 
+  , for a round trip of 
+  , left stick 
+  , mouse 
+  , only the watchers' stream
+  , right stick 
+  , saves 
+  , the other's 
+  . Both players need the same version of the port, the same mods that change the game, and 
+  : a buffer of 
+  : runs 
+  : the battle goes through the relay
+  ; buffer 
+  ; guessed 
+  ; no round trip timed
+  ; rollback covers 
+  ; round trip 
+  ; slack 
+  ; the other copy has rollback off, so the delay covers the whole trip
+  ; this battle does not start
+  I am here
+  System page.
+  The other player's game did not answer. If this happens every time, the host's router may 
+  The other player's game did not connect for this battle.
+  This battle cannot be watched: this game differs from the fighters' games. Everyone needs the 
+  This battle cannot start: the other player's game differs in 
+  Waiting for the fighters\xE2\x80\xA6 
+  Waiting for the other player\xE2\x80\xA6 
+  [battle-net] D012_NET_BATTLE is PORT or ADDRESS:PORT, not \
+  [battle-net] a frame run again counts as 
+  [battle-net] a moving left stick goes out 
+  [battle-net] each battle frame comes 
+  [battle-net] linked as player 
+  [battle-net] no session address to link the battle through
+  [battle-net] rollback: up to 
+  [battle-net] sent the server this battle's report: 
+  [battle-net] told the player: 
+  [battle-watch] 
+  [battle-watch] at least 
+  [battle-watch] frames 
+  [battle-watch] in step with the fighters at frame 
+  [battle-watch] no session address to watch the battle through
+  [battle-watch] stopped watching at frame 
+  [battle-watch] stops for 
+  [battle-watch] the fighters' battle ended at frame 
+  [battle-watch] the fighters' battle was left at frame 
+  [battle-watch] the fighters' games differ from this one (the port's version, mods or settings)
+  [battle-watch] the fighters' stream came
+  [battle-watch] the fighters' stream stopped at frame 
+  [battle-watch] this copy's battle differs from the fighters' at frame 
+  [battle-watch] this copy's player left while waiting at frame 
+  [battle-watch] waited 
+  [battle-watch] watching battle 
+  [net] D012_NET is host:PORT, host:ADDRESS:PORT or join:ADDRESS:PORT, not \
+  [net] linked as player 
+  [net] playing alone
+  [net] settings.ini not read for 
+  [net] simulating a path of 
+  a round trip of 
+  as it is
+  not be passing the battle's UDP port 
+  nothing came on the direct path for a second
+  same version of the port, the same mods that change the game, and the same settings.
+  the battle link's address
+  the other copy's input came through the relay
+  the port's version
+  the relay at 
+  the same settings.
+  this copy's relay
+  through the relay
+  v=1 battle=
+=== port/host\d012_nintendo_stream.cpp ===
+   audio, which FFmpeg (and so the port) 
+   file
+   file: its INFO block has no stream info
+   file: no INFO block where its header says
+   file: no byte order mark
+   holds 
+  : a sample rate of 
+  : its header is cut short
+  : no channels
+  : no samples
+  ; only DSP-ADPCM streams are supported: use a DSP-ADPCM BRSTM of the track, or a WAV or FLAC with 
+  an unknown codec's
+  cannot decode
+  does not decode correctly
+  not a BRSTM, BCSTM or BFSTM file
+  not a BRSTM, BCSTM or BFSTM file: shorter than a header
+  not a valid 
+  not a valid BRSTM file: no HEAD chunk where its header says
+  the loop set in the mod
+  this 
+=== port/host\d012_no_window.cpp ===
+  Recomp Project
+  [window] none; a developer's build runs on without one
+  [window] none; running on without one (D012_HEADLESS_FALLBACK)
+  [window] none; saying so and quitting (D012_HEADLESS_FALLBACK=1 runs on without one)
+  [window] the message could not be shown either: 
+=== port/host\d012_no_window_rules.cpp ===
+  Recomp Project can't start its graphics, so it can't open its window.\n\nReason: 
+  The game draws with Vulkan, which comes with your graphics driver. Install the current driver for 
+  The game draws with Vulkan. Install your graphics driver's Vulkan support (Mesa's Vulkan drivers, 
+  The game draws with Vulkan. Update your graphics driver, then start the game again.
+  \n\nFor a bug report, the log is:\n
+  or NVIDIA's own driver), then start the game again.
+  your graphics card from AMD, NVIDIA or Intel (again, if you have it already), then start the game 
+=== port/host\d012_object_name_guard.cpp ===
+  , row != 0u ? describe(g, row).c_str() : 
+  Guest memory access outside PSP RAM/EDRAM at 0x00000024
+  [objects] %s has no costume row of its own; its .%s is asked for as obj/.%s, as on PPSSPP\n
+  [objects] an object file name at %08X (called from %08X) is read as empty, as on PPSSPP: 
+  [objects] trace: obj/%s.%s from %08X%s%s\n
+  object %d (%s, character %d, costume %d, flags %02X)
+=== port/host\d012_online.cpp ===
+   (kept)
+  D012_ONLINE_URL's file cannot be read
+  Finding the server…
+  The server's address could not be fetched (GitHub answered 
+  The server's address could not be fetched: 
+  [online] server 
+=== port/host\d012_online_menu.cpp ===
+  [online] backed out of destination %u: the menu stays (mode %u)\n
+=== port/host\d012_online_rules.cpp ===
+  The server's address could not be read.
+=== port/host\d012_opponent_level.cpp ===
+   << level << 
+   << your_level << 
+  [cheats] opponent level (
+=== port/host\d012_original_moves.cpp ===
+   (OG)
+   + from->second.first + 
+   + std::string(model) + 
+   + std::string(name) + 
+   ability records; the game's loader holds 808
+   attacks, 
+   came to other bytes than the recipe says
+   could not come
+   files, not 
+   hits copied
+   is in use; it is needed for the original's groups
+   is not in the recipe
+   is taken
+   motions on 
+   new animations, 
+   pool values, the most is 128
+   projectiles, 
+   was left out: its effect or sound did not come
+   was not made
+  ) || name.ends_with(
+  , not 
+  012 Bartz has no animation 
+  : it has no sound record
+  : the recipe names no fighter that has it
+  MPK 
+  a help pack has no entry
+  a model chunk has no size
+  a sound slot is out of range
+  a table ends before its records do
+  a track's events do not end where the track does
+  a track's ranged events do not end where its instant events start
+  ability 
+  an ability follows more than two others
+  an effect record names no effect
+  an effect's sound could not come
+  an equip bonus set is not in 012's table, left out
+  an event of animation 
+  animations: 
+  brat: the pool is too long for its offsets
+  comb: not version 6
+  effect 
+  effect record 
+  effects: 
+  hitbox id 
+  it has the moves' animations, but not as this build makes them
+  it is not a model as the moves know them (
+  its animations are not his
+  its bones are not his
+  magi: 
+  magi: a pool value is not a number
+  magi: no MAGI magic
+  mess pak
+  more than 192 hitbox groups of the original's
+  motion 
+  no FEPA magic
+  no FXSE magic
+  no chunk 
+  no free effect group bit
+  no free key bit for effect record 
+  no member *
+  not a GMO model
+  not a mess pak
+  not an ARC archive
+  not an MPK archive
+  not an SSCF sound bank
+  projectile 
+  sound slot 
+  text: not an mlng container
+  the abilities are not the recipe's
+  the banner texts have no table
+  the build made 
+  the built model has no animations of the moves
+  the disc has no 
+  the disc has no ability names
+  the effect package and its sound records disagree
+  the model has no motions
+  the models have different motion counts
+  the recipe has a held place that is not three numbers
+  the recipe has a held turn that is not four numbers
+  the recipe has a key that is not a number
+  the recipe has a projectile of another size
+  the recipe has a record that is not hex
+  the recipe has a scale key that is not a frame and three numbers
+  the recipe has an ability record of another size
+  the recipe has an effect record of another size
+  the recipe has an event that is not a head and arguments
+  the recipe has no \
+  the recipe has no ability for command 
+  the recipe has no animation 
+  the recipe has no command 
+  the recipe has something else where a number goes
+  the recipe names a sound's source wrongly
+  the recipe names an effect's source wrongly
+  the recipe's abilities are not ids and levels
+  the recipe's check block is not sizes and CRCs
+  the sound bank has no empty slot left
+  too many banners
+  with the moves it would be bigger than the game's block for a model
+=== port/host\d012_original_moves_feature.cpp ===
+   + hex8(*crc) + 
+   + hex8(index_crc) + 
+   bytes)
+   drawn in this battle as his first look
+   files 
+   in 
+   is not the file the moves are built from (a disc mod changes it, or this 
+   would be bigger than the game's model block
+  ); in a battle he wears his first look
+  ); please report this
+  , which the moves change too
+  : has the moves' animations
+  : the moves cannot go in (
+  : the moves' animations added (
+  Bartz's original moves
+  [original-moves] 
+  [original-moves] Bartz's original moves: 
+  [original-moves] DLC look 
+  [original-moves] DLC looks left as they are (
+  [original-moves] left out: 
+  [original-moves] off (
+  a disc mod is on
+  a mod replaces 
+  built by the port from the game's disc; safe to delete\n
+  built from the disc
+  from the cache
+  is another release of the game)
+  on, recipe 
+  the build is not as it must be (
+  the disc's 
+  the disc's PACKAGE_INFO.BIN cannot be read (
+  the port
+  the port's original moves
+  the recipe cannot be read (
+=== port/host\d012_package_index.cpp ===
+   entries but holds 
+   header)
+  not a package index (no \
+  the index is not sorted by CRC (entry 
+  the index names 
+=== port/host\d012_package_mods.cpp ===
+   << error << 
+   << length << 
+   << total << 
+   bytes as the game sees it
+   bytes); PACKAGE.BIN is 
+   bytes); it will not load\n
+   bytes, more than the model block (
+   bytes\n
+   entr
+   file(s) from 
+   from byte 
+   in place and 
+   is 
+   is 256 MiB or more, too big for a package entry; it is left out\n
+   mod(s), 
+   moved past the end (
+   replaces the same package entry as 
+  ) << 
+  ); no package mod is used\n
+  : its package folder cannot be read whole (
+  : the game's package has no such entry (a new file, which this build cannot add yet, or a 
+  ; it is left out\n
+  <mod id>/<path in its package folder>
+  [mods] error: 
+  [mods] error: the game's PACKAGE_INFO.BIN cannot be read (
+  [mods] package mods off (
+  [mods] package read at 
+  [mods] package: 
+  [mods] warning: 
+  cannot be opened
+  cannot be read
+  misspelt path); it is left out\n
+=== port/host\d012_portable.cpp ===
+   || adhoc->second == 
+  , data 
+  , interpreter 
+  , memory stick 
+  <data dir>
+  [portable] 
+  [portable] game 
+  [portable] the log is 
+=== port/host\d012_profile.cpp ===
+  ,    
+  A battle or party room
+  Back (menus only)
+  Brave assist (L + ○)
+  Confirm (menus only)
+  Cosmos (white)
+  Dash (R + △)
+  Dodge (R + ×)
+  EX Mode (R + □)
+  European releases work.
+  Final Fantasy I
+  Final Fantasy II
+  Final Fantasy III
+  Final Fantasy IV
+  Final Fantasy IX
+  Final Fantasy V
+  Final Fantasy VI
+  Final Fantasy VII
+  Final Fantasy VIII
+  Final Fantasy X
+  Final Fantasy XI
+  Final Fantasy XII
+  Final Fantasy XIII
+  Group Battle rooms
+  HP assist (L + □)
+  In this game L2 and R2 switch the loading screen's D-pad between the menu music and the 
+  It changes the game's sentence text: descriptions, lists, help lines, the names you type, and 
+  L2 (BGM menu or battle)
+  L2 or R2 can share a button or key with a move: in a fight it makes the move, 
+  LOBBY<n - 1>
+  Lobby 
+  Original game \u00A9 2008, 2011 SQUARE ENIX CO., LTD. All Rights Reserved.
+  Quick Battle  Cloud Strife  9,999 Gil  装備 アイテム
+  R2 (BGM menu or battle)
+  R3 (recentre camera)
+  Recomp Project
+  Recomp Project (white)
+  Recomp Project, a PC recompilation of Dissidia 012 Duodecim by VCKing101, not affiliated 
+  Save slot 1
+  Save slot 2
+  Summon (R + ○)
+  The free camera in battle and the world map turn by these degrees, and moving the mouse up 
+  The world map at Resolution ×4, the same moment with Bloom off and on.
+  This is the Asian release, which has not been checked; only the North American and European 
+  This is the Japanese release, a different build of the game; only the North American and 
+  battle music.
+  can turn.
+  closer or further. Stick camera speed sets how fast; R3 recentres it in battle.
+  everywhere else it is L2 or R2.
+  or down moves the camera closer or further. Locked on, Mouse turn limit sets how fast it 
+  releases work.
+  the European release
+  the North American release
+  the music selector. Titles, fighter names, YES and NO, and battle tips are pictures and stay as 
+  the original PSP game
+  the stick turns the camera in battle and on the world map, and up or down moves it 
+  they are.
+  with Square Enix.\n
+=== port/host\d012_prx.cpp ===
+   << image_size << 
+   << kLibrary << 
+   at 
+   bytes, 
+   called with no library loaded; answering 0
+   imports bound, 
+   is not a plain PRX\n
+   of 
+   relocations, 
+   that is not run\n
+  [d012] 
+  [d012] cannot read 
+  [d012] libsuppreacc.prx has a module_start at 
+  [d012] loaded 
+  [d012] no module info in 
+  [d012] no room for 
+=== port/host\d012_replay.cpp ===
+   (no window: not shown)
+   + (r.open ? 
+   bytes (
+   frames
+   frames and a track of 
+   frames held for its 
+  %s: the game's %zu bytes, CRC-32 %08X, key %016llX
+  ) + r.text + 
+  : PCREPLAY.BIN loaded, a track of 
+  : PCREPLAY.BIN refused, 
+  : PCREPLAY.BIN, 
+  : REPLAY.BIN (
+  : REPLAY.BIN (its records are out of range)
+  : REPLAY.BIN (the port's recording is not this replay's: 
+  : REPLAY.BIN refused, 
+  : playing with its track, 
+  : the track is saved damaged on purpose
+  ; the track was dropped
+  Save Replay
+  This replay can't be played. Its file is damaged.
+  This replay was made by a newer version. Update to play it.
+  [replay] %s %d: %u frames, written once %u, more %u, never %u (first %u), present %u\n
+  [replay] %s\n
+  [replay] a battle's recording starts: switches %u, dead zone %.3f, follow %.1f, game dead 
+  [replay] moves %d: %zu frames with a move\n
+  [replay] played fighter %d's %s: frames 0 to %u, a call once %u, more %u, never %u\n
+  [replay] played: %u stick slots swapped in, %u left as the game rebuilt them, %u camera inputs, %u 
+  [replay] the save utility is not bound; a refused replay is not explained\n
+  a Training battle
+  a replay plays without a track: its inputs' key %016llX is not the held track's
+  a replay plays without a track: none was loaded with it
+  a versus battle
+  fighter %d's stick at frame %u gives other bits than the replay (%u,%u against %u,%u): the 
+  frames with a move%s\n
+  its replay data is damaged
+  its track does not give the replay's bits (
+  its track is another battle's
+  its track is damaged (
+  no replay to save after 
+  nothing recorded
+  refused replay: \
+  rest plays as the game's bits give
+  zone %.1f\n
+=== port/host\d012_replay_track.cpp ===
+   + std::to_string(slots[i].y) + 
+   frames, the replay 
+   made a move by its own key from frame 
+   turned by the stick or mouse from frame 
+   walked by the stick from frame 
+  's records do not add up to the frames
+  , frame 
+  , rules 
+  , the record 
+  . Turn on that mod to play it.
+  : the stick (
+  This replay was made with a disc mod. Turn on that mod to play it.
+  This replay was made with the disc mod 
+  This replay was made without a disc mod. Turn off the disc mod to play it.
+  a run's present byte is neither 0 nor 1
+  a stream holds more runs than frames
+  a stream's runs do not add up
+  an unknown version
+  bytes after the last stream
+  camera 
+  fighter 
+  fought with the disc mod 
+  made by a newer version (format 
+  mod 
+  more frames than a replay holds
+  no mod
+  no track after the game's data
+  not a replay's data
+  the game's own bits replay it
+  the track has 
+  the track is cut short
+  the track's CRC does not match
+=== port/host\d012_rollback.cpp ===
+   (battle)
+   ms, a restore 
+   reads and again
+   reads, back 
+   to read 
+  , in every battle
+  , in versus battles
+  , player 2's input wrong the first time
+  : back from read 
+  ; a save takes 
+  [rollback] read 
+  [rollback] restore 
+  [rollback] test: in battle, every 
+=== port/host\d012_shape_ids.cpp ===
+   on id
+  ; %zu without a free id, they will not hit
+  [shape-ids] fighter data %08X: %zu hitbox group(s) of the equipped commands placed
+=== port/host\d012_skill_pages.cpp ===
+    Page 
+   + pki::name(left) + 
+   + pki::name(right) + 
+   | other page (%s on screen):
+  %d on screen:
+  L2/R2  Page 1/2
+  Skills removed
+  [skills] %s: %s\n
+  [skills] L2/R2 on bar 0x%08X in state %u (icons %d)\n
+  [skills] bar 0x%08X state %u at read %llu\n
+  [skills] extra buttons 0x%X at read %llu\n
+  [skills] hint by %s at %.1f, %.1f\n
+  [skills] other page's Skill %d in effect for this battle\n
+  a Skill added
+  a Skill goes on the other page
+  a Skill removed
+  a gateway lists them
+  page turned
+  test Skills
+  the bar
+  the other page's Skills in effect ended
+  the shop window
+  the world map lists them
+=== port/host\d012_split_view.cpp ===
+   %u: %.2f->%.2f / %.2f->%.2f
+   %u:%08X
+   (NOT IN RAM)
+   (a forfeit)
+   (player 1's cursor, left half)
+   (player 2's cursor, right half)
+   + std::to_string(object) + 
+   KiB
+   KiB, largest block 
+   for the attacker, 
+   | effect +%X %08X at (%.1f, %.1f, %.1f) node %08X type %02X flags %04X
+   | view 2:
+  %08X | slot +0xF8%s\n
+  (%.2f %.2f %.2f)
+  (%u bytes, largest %u); asked %llu, refused %llu (largest refused %u)\n
+  ) << 
+  ); guest memory free 
+  , f2 != 0u ? vec(f2 + 0x30u).c_str() : 
+  , player 2's as local
+  Proceed to next battle
+  Return to Battle Setup
+  [banner] close for player %d (player 1's bar %08X, player 2's %08X)\n
+  [banner] gate %08X fighter %08X: player %u, local %u\n
+  [banner] holder %08X batch %08X (%u quads): player 2's bar's vertices %u..%u of %u, %d 
+  [banner] places: player 1's (%.0f, %.0f) alpha %.2f, player 2's (%.0f, %.0f) alpha %.2f\n
+  [banner] player 2's banner closed and freed by the game (bar %08X)\n
+  [banner] player 2's banner freed (bar %08X, text %08X)\n
+  [banner] player 2's bar %08X from (%.1f, %.1f) to (%.1f, %.1f)\n
+  [banner] show %d for player %d (player 1's bar %08X, player 2's %08X)\n
+  [effects]   in use from %08X: %u blocks, %u bytes, oldest from frame %u\n
+  [effects] %08X made (from %08X) while player %u's %s still holds it\n
+  [effects] %llu made, %llu none, %llu handed out while a marker held them\n
+  [effects] heap %08X refused %u bytes (from %08X, frame %llu)\n
+  [effects] heap %08X: %u bytes, %d handles (first asked from %08X)\n
+  [effects] no handle left (frame %llu)\n
+  [effects] no instance left (frame %llu)\n
+  [effects] none made (from %08X)\n
+  [effects] player %u's arrows let go of %08X: %s (split %llu)\n
+  [effects] split %llu handles free %d (lowest %d), instances free %d (lowest %d); asked 
+  [effects] split %llu heap %08X: %u of %u bytes in use, handles %d of %d, %u blocks, %u free 
+  [effects] the library made no system for effect %u (code %d, from %08X, frame %llu)\n
+  [fighter-fade] split %llu step %d, view 1 / view 2:%s\n
+  [framing] %llu split frames, fov %d%%, framing fix %s: outside its half, view 1 player 1 %llu 
+  [guide]   line %08X state %u slot %u message %u sprite %08X x %.0f y %.0f flags %04X\n
+  [guide] split %llu half %u at %08X: on %u state %u suppressed %u %u %u, %u entries, 
+  [guide] split %llu request from %08X:%s\n
+  [hud] split %llu layout %08X %s (first word %08X, flags %02X, %u sprites)\n
+  [hud] split %llu sprite %08X %s (+0x24 %08X, x %.0f y %.0f)\n
+  [map-fade] split %llu %s\n
+  [markers] split %llu caller %08X world (%.2f, %.2f, %.2f) -> %s (%.1f, %.1f)\n
+  [markers] split %llu left out: view 1 %zu, view 2 %zu\n
+  [markers] split %llu place %08X caller %08X at (%d, %d)%s\n
+  [markers] split %llu player %u at (%.1f, %.1f, %.1f) action %d local %u
+  [markers] split %llu player 2's cursor part %u %u state %u camera mode %d/%d sprite flags %04X 
+  [versus] a model's buffer count (%u) left alone in the second pass\n
+  [versus] an EX Burst prompt kept at full strength (fade from %08X)\n
+  [versus] an EX Burst: one full view until it ends
+  [versus] player 1 won a party fight
+  [versus] player 2 won: the ending is player 2's
+  [versus] player 2 won: the winner's words are player 2's
+  [versus] player 2's command guide
+  [versus] player 2's lock-on cursor set up (sprite 
+  [versus] second pass: task %08X priority %d function %08X\n
+  [versus] second view drawn (opponent camera slot 
+  [versus] split %llu view state: %s\n
+  [versus] split view built in: a versus battle is drawn a second time from player 2's camera
+  [versus] split-view task added to the battle's task list
+  [versus] the display list is %u of %u bytes full: this frame is not split\n
+  [versus] the final blow is player 2's: player 2's victory pose
+  [versus] the local-only update for fighter %08X (%s, local flag %u)%s\n
+  [versus] view 2's display list is full: draw tasks from priority %d left out\n
+  [versus] view 2's display list: %u of %u bytes, the most so far\n
+  [versus] view 2's refraction effects bend view 2's screen copy (0x%08X), view 1's keep 0x%08X\n
+  [versus] view 2's screen-copy draws use the vertex buffer view 1 drew (%08X)\n
+  [views] split %llu display lists: view 1's list up to %u bytes at view 2's start, view 2's up 
+  [views] split %llu list context 0x%08X: 0x%08X 0x%08X cursor 0x%08X 0x%08X\n
+  [views] split %llu view1 eye %s at %s | view2 eye %s at %s | p1 %s p2 %s | modes %s %s 
+  [watch] split %llu %s: reader %08X +0x154 %08X -> reader %08X +0x154 %08X%s | fighters %08X 
+  before the second pass
+  draw task %d (%08X)
+  fighter fade back
+  fighter fade to view 2
+  frame part %08X x %.0f y %.0f flags %04X\n
+  given back
+  handles %llu (%llu refused), instances %llu (%llu refused), systems %llu (%llu refused)\n
+  local player
+  made again for another effect
+  made again for the other fighter's arrows
+  mgr 804=%d 80c=%X 8b8=%d\n
+  not player 2's
+  phase %d manager state %u scripted %d event %d bits %d %d fallen %d %d EX Burst %u modes %d %d
+  player 1's part %u %u\n
+  player 2 %llu, view 2 player 2 %llu player 1 %llu; columns view 1 %.0f..%.0f / %.0f..%.0f, 
+  player 2's
+  popups back
+  popups to view 2
+  split view
+  split view popups
+  stage fade back
+  stage fade to view 2
+  the frame's start (since the last split task)
+  the last fight
+  the menu after it
+  to %u\n
+  turned red\n
+  view 1:
+  view 2 %.0f..%.0f / %.0f..%.0f\n
+  × : Chase
+  ○ or □ : Attack
+=== port/host\d012_summon_slot_guard.cpp ===
+  [summons] %u empty summonstone slot(s) were marked as owned: emptied\n
+  no summon used
+=== port/host\d012_survey.cpp ===
+   + kMonths[month - 1] + 
+   << e.what() << 
+   of 
+  ) == 0 ? 
+  ,      
+  , no notice: opened, turned off or shown enough
+  31 January 2027
+  A player survey is open
+  D012_SURVEY_URL's file cannot be read
+  Esc (or L3 + R3): System, Survey
+  Menu (or Back): System, Survey
+  Open the survey
+  Open until##survey
+  Opens the player survey in your browser.
+  Shows the survey's notice over the title screen until you open the survey.
+  Survey notice
+  [survey] a survey is open (
+  [survey] cannot open the survey: 
+  [survey] could not look: 
+  [survey] could not look: error 
+  [survey] could not start looking: 
+  [survey] looking (
+  [survey] no survey file
+  [survey] no survey is open
+  [survey] notice shown (start 
+  [survey] opened
+  [survey] settings.ini not read: 
+  [survey] settings.ini not written for 
+  [survey] the survey closed on 
+  [survey] the survey file not read: 
+  at start
+=== port/host\d012_survey_rules.cpp ===
+  not a JSON object
+=== port/host\d012_sync.cpp ===
+   (UTC)
+   + std::to_string(read) + 
+   pages of guest RAM at every pad read
+  [sync] cannot write 
+  [sync] the PSP clock starts at Unix time 
+  [sync] tracing 
+  sync trace
+=== port/host\d012_test_switches.cpp ===
+  [d012] test: Battle Mode's fourth row unlocked (D012_TEST_FOUR_ROWS)\n
+  [d012] test: every fighter unlocked (D012_TEST_UNLOCK_FIGHTERS)\n
+  [d012] test: the player's EX gauge kept full (D012_TEST_EX_FULL), status block 0x
+  [d012] test: the player's HP lowered to 50 (D012_TEST_LOW_HP)\n
+=== port/host\d012_title_name.cpp ===
+  Recomp Project
+  [title] D012_NO_TITLE_NAME: the title as the game draws it\n
+  [title] the name's face could not be loaded\n
+=== port/host\d012_title_quit.cpp ===
+  Close the game?
+  [title] D012_NO_TITLE_QUIT: circle does nothing on the title screen\n
+  [title] asked whether to close the game
+  [title] closing the game from the title screen
+=== port/host\d012_training.cpp ===
+      Branch
+    Brave Break
+    \u2191
+    \u2193
+   %.2f
+   %08X
+   (nothing saved)
+   + (t.pick_type == ta::kHp ? 
+   + error + 
+   + std::to_string(c.character) + 
+   + t.pick_from + 
+   + tsu::look_name(look) + 
+   + tsu::look_name(tas::costume_of(look)) + 
+   + with_commas(k.brave) + 
+   + with_commas(k.hp) + 
+   ...
+   : (
+   : t.pick_form + 
+   : type == ta::kHp ? 
+   Bravery
+   Bravery branch
+   Equipped now.
+   and 
+   f380 %08X %08X %08X mo540 %d mo180 %d atk %08X hits %08X b5B0 %08X ai %d %d %d r12B4 %02X
+   has no Bravery branch.
+   has no HP branch.
+   hit
+   hits
+   lv %d dmg %d max %d w10 %08X brave %d/%d ex %.0f assist %.0f w20 %08X %08X %08X %08X
+   p80 %.1f %.1f %.1f p30 %.1f %.1f %.1f face %.2f %.2f %.2f yaw %.2f
+   ph %d mode %d pad %08X pl %u
+   st %d b190
+   with the stick 
+   | P1
+   | P2
+   || op == 
+   || text == 
+  ) + (o.gauge ? (side == 0 ? 
+  ) + (t.pick_slot % 6 < 3 ? 
+  ) + o.key + 
+  , Assist +
+  , the one in use now.
+  , the sides swapped
+  , then 
+  , {79u, 80u, 0u}, {
+  : Bravery branch of 
+  : HP branch of 
+  A dummy that does only what this tab says.
+  A second controller plays the opponent.
+  Aerial recovery
+  After a hit
+  An HP attack can win it!
+  Apply and Reload
+  Assist +
+  Assist gauge
+  Battle Setup
+  Best combo: 
+  Block after a hit
+  Branching from
+  Bravery as in a battle.
+  Bravery attack 
+  Bravery branch
+  Bravery branch of 
+  Bravery in the air: 
+  Bravery is set to 0 at the refill time.
+  Bravery is set to 1,000 at the refill time.
+  Bravery is set to 100 at the refill time.
+  Bravery is set to 2,000 at the refill time.
+  Bravery is set to 5,000 at the refill time.
+  Bravery is set to 500 at the refill time.
+  Bravery is set to 9,999 at the refill time.
+  Bravery on the ground: 
+  CPU strength
+  CPU type
+  Change 
+  Change fighters
+  Changes are not applied until you choose Apply and Reload.
+  Choose an attack
+  Combo end
+  Combo: 
+  Controller 2
+  Damage info
+  Default moveset
+  Dodge after a hit
+  Does not drain
+  EX +
+  EX Mode
+  EX gauge
+  Exit Training
+  Fighter 
+  Form 
+  Form 2
+  Go back to the state you saved.
+  HP as in a battle. A knockout fills it again.
+  HP attack 
+  HP branch of 
+  HP fills again at the refill time and never reaches 0.
+  HP in the air: 
+  HP on the ground: 
+  HP stays full.
+  In a chase, the dummy dodges each attack at the right time.
+  In a chase, the dummy dodges with random timing, so some attacks land.
+  In a chase, the dummy never dodges.
+  Input display
+  Keep the fight as it is now. Saving again replaces it.
+  Last hit: 
+  Leave Training for the Battle Mode menu.
+  Leave this fight for the character select.
+  Level 1
+  Load state
+  Max HP
+  Next value
+  No Name
+  No damage info.
+  No drain
+  No input display.
+  No state saved yet. Choose Save state first.
+  On reset
+  Only on reset
+  Opponent's assist
+  Opponent's attacks
+  Opponent's attacks > 
+  Pause size
+  Reset to Current
+  Restore defaults
+  Return to Game
+  Right away
+  Save state
+  Set this tab back as it first was.
+  Start the fight again. Select does the same.
+  State saved
+  The Assist gauge as in a battle.
+  The Assist gauge does not drain over time.
+  The Assist gauge empties at the refill time.
+  The Assist gauge fills at the refill time.
+  The Assist gauge is set to one level at the refill time.
+  The CPU fights as the Calm type.
+  The CPU fights as the Cautious type.
+  The CPU fights as the Conservative type.
+  The CPU fights as the Extreme type.
+  The CPU fights as the Survivor type.
+  The CPU fights as the Tactician type.
+  The CPU fights as the Valiant type.
+  The CPU fights as the Vicious type.
+  The CPU plays as it usually does.
+  The CPU plays at its best.
+  The CPU plays at its weakest.
+  The CPU plays very weakly.
+  The CPU plays very well.
+  The CPU plays weakly.
+  The CPU plays well.
+  The CPU's type is the one the game picked.
+  The EX gauge as in a battle.
+  The EX gauge empties at the refill time.
+  The EX gauge fills at the refill time.
+  The attacks used in 
+  The dummy blocks once one of your hits lands.
+  The dummy blocks your attacks.
+  The dummy blocks, dodges or does nothing.
+  The dummy dodges once one of your hits lands.
+  The dummy dodges your attacks.
+  The dummy does not recover when knocked away.
+  The dummy jumps again each time it lands.
+  The dummy lets your attacks land.
+  The dummy recovers at a random time, or not at all.
+  The dummy recovers in the air as soon as it can.
+  The dummy stays where it is.
+  The fighters start in each other's places.
+  The fighters start where the stage puts them.
+  The game's CPU fights you.
+  The gauges are set again at once.
+  The gauges are set again once a combo ends.
+  The gauges are set only when the fight starts again.
+  The maximum HP is 1,000.
+  The maximum HP is 3,000.
+  The maximum HP is 5,000.
+  The maximum HP is 9,999.
+  The maximum HP of the fighter's build.
+  The opponent's inputs, on the right (not the CPU's).
+  The pause menu at 60% of the game's size.
+  The pause menu at 70% of the game's size.
+  The pause menu at 85% of the game's size.
+  The pause menu at the game's own size.
+  This battle cannot be set up again.
+  This battle's
+  Training chosen
+  Training left
+  Training off
+  Unknown attack
+  Value before
+  Very High
+  Very Low
+  When attacked, dodge with Cross!
+  When the combo ends
+  Your assist
+  Your attacks
+  Your attacks > 
+  Your fighter
+  Your hits' Bravery and HP damage, at the top right.
+  Your inputs on the left, the opponent's on the right.
+  Your inputs, on the left.
+  [pause-trace] add row: list %08X id %d help %d a3 %08X a4 %08X flag %u -> %d (from %08X)\n
+  [pause-trace] clear: list %08X (from %08X)\n
+  [pause-trace] open: list %08X pad %08X index %d a3 %u a4 %u -> %d (from %08X)\n
+  [training] %s %s:
+  [training] %s: the battle did not end; the pad is the player's again\n
+  [training] %s: the battle is over\n
+  [training] %s\n
+  [training] '%s' needs a battle\n
+  [training] Apply and Reload: %s after %u reads\n
+  [training] Apply and Reload: %s and %s, %s and %s; %s, %s, %s\n
+  [training] Apply and Reload: side %d's assist written again at read %llu (%u after)\n
+  [training] Apply and Reload: the battle starts again from the start\n
+  [training] Apply and Reload: this battle cannot be set up again\n
+  [training] Battle Setup: %s and %s, %s and %s; %s, %s, %s\n
+  [training] Battle Setup: assist page for side %d\n
+  [training] Battle Setup: fighter page for side %d, %zu fighters\n
+  [training] Battle Setup: fighters and looks%s\n
+  [training] Battle Setup: side %d's assist %s\n
+  [training] Battle Setup: side %d's fighter %s\n
+  [training] Battle Setup: the set-up screen has %zu stages, %zu Judgments, rules %s\n
+  [training] Change fighters: the battle ends for player 1's pick\n
+  [training] Exit Training: the battle ends for Battle Mode\n
+  [training] P%d's HP went to 0 (damage %d of %u): filled again, the fight goes on\n
+  [training] Select: not now (phase %d, list state %u)\n
+  [training] Select: the fight starts again\n
+  [training] Training %s; trace %s, reset test %u\n
+  [training] Training off (settings.ini %s=%s)\n
+  [training] a new fight: its snapshot will be saved again\n
+  [training] attack texts (%s, the game's %s): %zu descriptions, %zu menu texts%s\n
+  [training] attacks: both fighters' builds put back\n
+  [training] attacks: picker for side %d form %u slot %d%s, %zu choices, %02X now\n
+  [training] attacks: side %d form %u slot %d %02X -> %02X\n
+  [training] attacks: side %d form %u slot %d %s branch %02X -> %02X\n
+  [training] attacks: side %d form %u slot %d branches %02X %02X %02X\n
+  [training] attacks: side %d not changed (no build read for this fight)\n
+  [training] attacks: side %d's kept through Change assist\n
+  [training] attacks: side %d's written again after the load\n
+  [training] chase %s (you %d, the dummy %d)\n
+  [training] chase: you %d, the dummy %d\n
+  [training] chase: your %s attack %d, the dummy dodges %u reads in\n
+  [training] chase: your %s attack %d, the dummy does not dodge\n
+  [training] ctrl read from %08X buffer %08X count %u buttons %08X\n
+  [training] did '%s' at read %llu\n
+  [training] hand probe: part %08X at %.2f, %.2f (scale %.3f, %.3f)\n
+  [training] hit event kind 0x%X on P%d: its Bravery %d->%d, HP damage %d->%d; the other's Bravery %d->%d\n
+  [training] hit kind %u: damage %d of %u, %s\n
+  [training] knocked away: Cross from %u reads in\n
+  [training] knocked away: no recovery this time\n
+  [training] knockout %u: the fight starts again\n
+  [training] pause status %d at read %llu (page %d, held %d)\n
+  [training] pause: %s\n
+  [training] pause: Load state%s\n
+  [training] pause: Retry starts the fight again\n
+  [training] pause: Save state, once the pause shuts\n
+  [training] pause: a held press (status %d) not taken\n
+  [training] pause: page %d row %d of %zu (first %d)\n
+  [training] peek %08X:
+  [training] peekf %08X:
+  [training] r %llu%s ||%s\n
+  [training] reset test: load %u at read %llu in %.2f ms\n
+  [training] reset test: saved at read %llu in %.2f ms\n
+  [training] sceCtrlReadBufferPositive is not bound; no Training\n
+  [training] settings.ini not read for %s: %s\n
+  [training] settings.ini not read: %s\n
+  [training] settings.ini not written: %s\n
+  [training] settings:
+  [training] text %X from the %s (%u bytes free)\n
+  [training] the dummy recovered in the air\n
+  [training] the fight's snapshot %s at read %llu in %.2f ms%s\n
+  [training] the fight's snapshot dropped\n
+  [training] the music plays on through the load (ATRAC id %d)\n
+  [training] the music starts again with the fight (%s)\n
+  [training] the pause's list not filled again (pause %08X, pad %08X)\n
+  [training] the saved state %s at read %llu in %.2f ms\n
+  [training] the saved state dropped\n
+  [training] unknown command '%s'\n
+  a read of it was on at the fight's start
+  another track
+  built in
+  font heap
+  font heap: none made
+  held at 0
+  in the air, 
+  kept below the maximum
+  no music plays
+  none at the fight's start
+  on the ground, 
+  the new fight is there
+  }, {2, 
+=== port/host\d012_update_install.cpp ===
+   (HTTP 
+   + program_dir.wstring() + L
+   + setup.wstring() + L
+   /DIR=\
+   /LOG=\
+   /UPDATE=1 /SILENT /SUPPRESSMSGBOXES /NORESTART /CLOSEAPPLICATIONS /NORESTARTAPPLICATIONS
+   /WAITPID=
+   aside: 
+   failed: WinHTTP error 
+   in place: 
+   is in place; the game starts again
+   is ready
+   is ready to install
+   to Android's installer
+  )) throw Problem{
+  ); see 
+  , not 
+  Android blocked the install
+  Android could not install it
+  Android refused it: this copy of the app was signed with another key. Install the update from its 
+  Android says the download is not a valid app
+  Android says this update does not suit this device
+  Android's installer could not take the update
+  GitHub answered with error 
+  Making the game's code for the new version did not succeed:\n\n
+  Making the game's code for version 
+  Open the download page
+  Range: bytes=
+  Recomp Project
+  The game could not be made
+  The last update did not finish. Finish it now?
+  The last update did not finish. If the game does not start, run the newest setup from the 
+  The update was not installed
+  [update] 
+  [update] Android asks the player to install it
+  [update] Android refused it: status 
+  [update] Android's installer did not take it: 
+  [update] cancelled
+  [update] cannot move 
+  [update] cannot put 
+  [update] continuing the download from byte 
+  [update] getting version 
+  [update] handing 
+  [update] libcurl: 
+  [update] no Java environment: 
+  [update] the AppImage did not unpack (status 
+  [update] the AppImage says it is version 
+  [update] the player did not install it
+  [update] the setup could not be started: error 
+  [update] the setup is running; closing the game
+  [update] this copy was just updated: checking the game's code
+  [update] version 
+  \n\nStart the game again to try again, or run the newest setup from the project's releases page 
+  and install into this folder. The log is game-code-build.log in the game's folder.
+  project's releases page and install into this folder. Your saves, settings and mods stay.
+  the download cannot be kept
+  the download cannot be written beside the game
+  the download cannot be written beside the game: check the free space
+  the download cannot be written to the app's storage
+  the download cannot be written to the app's storage: check the free space
+  the download could not start
+  the download is damaged, so nothing was installed. Try again
+  the download is larger than the release says
+  the download is not version 
+  the download was interrupted. Try again to continue it
+  the download's address cannot be used
+  the end
+  the folder for the download cannot be made
+  the folder for the old files cannot be made
+  the new files could not be put in place, so nothing was installed
+  the old files could not be moved aside, so nothing was installed
+  the release's signature is not valid, so nothing was installed
+  the release's signed list does not name this download
+  the request
+  the setup could not be started
+  the test folder's copy cannot be copied
+  the unpacked update is incomplete
+  the update could not be prepared
+  the update could not be unpacked
+  the update could not be unpacked: check the free space
+  there is not enough free space on this device
+  there is not enough free space on this drive
+  this release cannot be installed from here
+  this system has no libcurl, which the download needs
+=== port/host\d012_update_rules.cpp ===
+  the answer is a draft or a pre-release
+  the answer names no release
+  the release's page is not on this project's GitHub
+  the release's tag is not a version: 
+=== port/host\d012_updates.cpp ===
+   (latest 
+   (no release found)
+   << e.what() << 
+   and starts it again. Your saves, settings and mods stay. Progress since your last save 
+   failed: WinHTTP error 
+   is available
+   is available: 
+   of 
+   || text == 
+  ), this version 
+  , closes the game and starts it again. If its game code differs, the game makes it first, 
+  . Android asks before it installs it.
+  . Open the game again when it has finished. The first time, Android asks you to allow this app to 
+  . The game asks before it closes to install it.
+  . The game asks before it restarts to install it.
+  Accept: application/vnd.github+json
+  Accept: application/vnd.github+json\r\n
+  Android asks you to confirm, then closes the game and installs version 
+  Asks Android again, if its window has gone.
+  Asks GitHub whether a newer version is out.
+  Built from source
+  Cancel the download
+  Check for updates
+  Check when the game starts
+  Checking the download…
+  Close the game and install
+  Closes the game, installs version 
+  Could not check: 
+  Could not update: 
+  D012_UPDATE_URL's file cannot be read
+  Download and install
+  Downloading: 
+  Downloads version 
+  Each time the game starts, asks GitHub whether a newer version is out or a player 
+  Esc (or L3 + R3): System, Updates
+  Getting ready…
+  GitHub answered with error 
+  GitHub asks to wait before checking again
+  GitHub could not be reached
+  GitHub's answer could not be read
+  GitHub's answer was too long
+  Install and restart
+  Install it into the same folder: your saves, settings and mods stay.
+  Install the update
+  Installs version 
+  Menu (or Back): System, Updates
+  Not in a copy built from source
+  Open the download page
+  Opens the release's page in your browser, with the Android app (the .apk). Install it 
+  Opens the release's page in your browser, with the setups for Windows and Linux. 
+  Set by D012_UPDATE_CHECK
+  Stops the download. Choosing Download and install again continues it.
+  This is the newest version (
+  To update: git pull, then run setup.ps1 again
+  Try again
+  Unpacking the update…
+  Version 
+  Waiting for you to confirm in Android's window
+  [updates] 
+  [updates] GitHub's answer not read: 
+  [updates] cannot open 
+  [updates] checking (
+  [updates] could not check: 
+  [updates] libcurl: 
+  [updates] no Java environment: 
+  [updates] notice shown
+  [updates] settings.ini not read for 
+  [updates] settings.ini not written for 
+  [updates] the check could not start: 
+  [updates] this is the newest version
+  [updates] version 
+  at start
+  from the menu
+  install apps. Your saves, settings and mods stay. Progress since your last save is lost.
+  is lost.
+  over this one: your saves, settings and mods stay.
+  reading the answer
+  survey is open, and says so over the title screen.
+  the address is not one the check can use
+  the check could not start
+  the request
+  this system has no libcurl, which the check needs
+  which takes a few minutes. Your saves, settings and mods stay. Progress since your last save 
+=== port/host\d012_versus.cpp ===
+   %u:%d/L%u/c%d
+   (from the setup screen)
+   (from their pick)
+   +%05X
+   << e.what() << 
+   << g_ld16s(g, setup + kSideController + 2u) << 
+   << patch.name << 
+   << text << 
+   [%u: %08X %08X %08X]
+   against 
+   and 
+   at 0x
+   at pad read 
+   bytes of the save put back as they were before the battle (
+   from player 1's save: level 
+   in battle
+   in the shape of the game's own is drawn over its 
+   on the party setup's right plate is no message (every 
+   reworded
+   side %u
+   written as Player 1
+   || text == 
+  's record had no look: set back to Normal
+  +0x804C %d, +0x8050 %d, +0x8058 %u, +0x81B4 0x%X)\n
+  , IM_COL32(70, 130, 255, 235)}, {442.0f, 
+  , costume 
+  , named Player 1 and Player 2
+  , on in every Quick Battle (D012_LOCAL_VERSUS=1)
+  , set 
+  : a second gamepad is player 2's in versus
+  ; controller 
+  CPU Select
+  Connect a second controller
+  Connect it again to go on
+  Connect it again, or play on the keyboard
+  Controller 1 disconnected
+  Controller 2 disconnected
+  Controllers 1 and 2 disconnected
+  Create a party to fight
+  Enemy Party
+  Higher sees more around both fighters, and draws them smaller.
+  How much each half of a two-player split screen shows: 100% is the game's own view. 
+  Local versus
+  Or give Player 2 the keyboard in Controls
+  Or play on the keyboard
+  Party A
+  Player 1
+  Player 1 wins
+  Player 2
+  Player 2 Select
+  Player 2 wins
+  Player Select
+  Player vs Player (Party)
+  Please choose a member
+  Please choose a member. A party can consist of one or more members.
+  Proceed to next battle
+  Return to Battle Setup
+  Return to Battle Setup / Rematch
+  Set by D012_VERSUS_FOV
+  Split-screen field of view
+  [party] build CPU side %u character %d from 0x%08X\n
+  [party] read %u FIELD mode %u (+0x50 %u, +0x54 %u, fighters 0x%08X 0x%08X)\n
+  [party] read %u battle overlay %s\n
+  [party] read %u battle phase %u\n
+  [party] read %u destination %u\n
+  [party] read %u request 0x%08X:
+  [party] read %u room gone\n
+  [party] read %u room state %u (+0x914 %u, +0x918 %u, +0x91C 0x%X, +0x970 %u, +0x8048 %d, 
+  [party] read %u sides:
+  [party] set AI mode %u on 0x%08X from 0x%08X (FIELD mode %u, fighters 0x%08X 0x%08X)\n
+  [training] no rewards for a Training battle
+  [training] the opponent's 
+  [versus] 
+  [versus] battle phase 
+  [versus] character 
+  [versus] local versus built in
+  [versus] local versus off (settings.ini 
+  [versus] local versus off: only Training's save guard
+  [versus] no Customize for player 2's character 
+  [versus] no Customize for the character under player 2's cursor (
+  [versus] no rewards for a versus battle
+  [versus] party battle: 
+  [versus] player 1 goes on on the keyboard
+  [versus] player 1's gamepad disconnected: the battle pauses
+  [versus] player 2 customises character 
+  [versus] player 2's 
+  [versus] player 2's Customize closed
+  [versus] player 2's pad 
+  [versus] read %u p1 (%.2f, %.2f, %.2f) p2 (%.2f, %.2f, %.2f) p2 ai %d pad1 0x%04X %u,%u 
+  [versus] read %u record %u (id %d): look %d set %d byte2 %u (was %08X)%s\n
+  [versus] sceCtrlReadBufferPositive is not bound; player 2 has no pad\n
+  [versus] sceUtilitySavedataInitStart is not bound; a versus battle's save is not guarded\n
+  [versus] settings.ini not read for 
+  [versus] settings.ini not written for 
+  [versus] the battle pauses until player 2's pad is back
+  [versus] the game's menu sound failed: 
+  [versus] the message \
+  [versus] the next fight pauses until the controller is back
+  [versus] the opponent is player 2's
+  [versus] the party battle is over: 
+  [versus] the party battle: 
+  [versus] the party's name at 0x
+  a draw
+  after the battle
+  eye1 (%.2f, %.2f, %.2f) d %.2f eye2 (%.2f, %.2f, %.2f) d %.2f action %d/%d state 0x%X/0x%X 
+  local 0x%02X/0x%02X\n
+  not a party battle
+  not allowed
+  player 1 won
+  player 1's pad again
+  player 2 picks the opponent
+  player 2 won
+  player 2's pad in Customize
+  the battle's save
+  the save image
+  versus chosen
+  versus off
+=== port/host\d012_versus_menu.cpp ===
+   << (at.below != 0u ? 
+   << r.label << 
+   after 
+   battle setup without the CPU rows
+   rows):
+  Connect a second controller
+  Fight a friend on a second controller, on a split screen.
+  Party battles against a friend on a second controller, on a split screen.
+  Player vs Player (1-on-1)
+  Player vs Player (Party)
+  Practise your moves against an opponent, in a battle that never ends.
+  Save run and exit
+  [menu-trace] cursor 0x%08X row %u a2 %u last %d t0 %u t1 %u from 0x%08X\n
+  [party-ui] %s table 0x%08X from 0x%08X\n
+  [text] %s %08X from %08X\n
+  [text] made %08X from message file %08X, %08X, message %u, from %08X\n
+  [text] string %08X = %u from %08X\n
+  [versus-menu] menu sound %u from 0x%08X\n
+  [versus-menu] row %u's help %s (cursor on row %u)\n
+  [versus-menu] row label %u %s (text 0x%08X flags 0x%08X -> 0x%08X)\n
+  [versus] Battle Mode rows made (
+  [versus] a fight's settings dialog with rows of its own to pass over: its CPU rows left in reach
+  [versus] player 2's level on the setup screen: 
+  attach again
+  free parts
+  make parts
+  not allowed
+  place texts
+  slot 
+  texts on parts
+  the battle setup
+=== port/host\d012_voice_scenes.cpp ===
+  , 0x17C283AEu, 78, u
+  , 0x4D32ACBEu, 43, u
+  , 0x4D32ACBEu, 47, u
+  , 0x5BF5164Du, 34, u
+  , 0x6A039567u, 19, u
+  , 0x842CDDC2u, 30, u
+  , 0xC5F4FFAAu, 10, u
+  Hee hee hee hee\u2015
+  Let them
+  Let them get
+  Let them get away
+  Why me\u2015
+=== port/host\d012_voices.cpp ===
+   (in what the game loads from now on)
+   (test: 
+   << missing << 
+   << p.size << 
+   << unlike << 
+   Japanese sound file
+   KB), 
+   MB, in 
+   files of the Japanese disc in place of the English ones (
+   fixed for the Japanese scenes
+   is not a movie as expected; it plays as it is
+   of the Japanese disc
+   of them sound), 
+   plays as the game has it
+   plays where the game asks for 
+   plays with the Japanese disc's sound
+   sound files paired by name, 
+   story scenes as the Japanese disc has them (
+   text files fixed for them
+   voice lines set by them, 
+  ) << 
+  : not two scenes of the game's\n
+  ; voices 
+  It cannot be read (
+  Japanese Voice Disc
+  Not set
+  Set the language characters speak in.\nJapanese uses the voices of the Japanese disc image.
+  The disc image of the Japanese release (NPJH50377)\nthat Japanese voices come from.\nChoose one with 
+  The file is not there.
+  This is not the Japanese release (NPJH50377).
+  Voice Language
+  [voices] 
+  [voices] Japanese disc 
+  [voices] a movie's packs are not as expected; part of its sound may stay English\n
+  [voices] no more room after PACKAGE.BIN; the rest stay English\n
+  [voices] read %08X: the Japanese disc's file at byte %llu, %u bytes
+  [voices] test scene 
+  [voices] test: scene 
+  [voices] the Japanese disc's index is not as expected; the voices stay English\n
+  [voices] the Options text is not as expected; its rows have no text\n
+  [voices] the game has read 
+  [voices] the game has read the 
+  [voices] the game's index is not where it was; the voices change at the next start
+  [voices] the game's index of PACKAGE.BIN is not as expected; nothing is added\n
+  [voices] the story scenes stay the game's own (
+  [voices] the voices are now 
+  story scene 
+  text file 
+=== port/host\d012_voices_menu.cpp ===
+   of 
+  Cancelled. Nothing was copied.
+  Choose the Japanese disc image
+  Copying the image into the game's storage. This takes a minute or two.
+  English ones; the text stays as it is.
+  Japanese Voice Disc
+  Japanese disc image
+  Japanese voices
+  The .iso image of the Japanese release (NPJH50377). Its voices play in place of the 
+  The copy could not be put in place (
+  Up a folder
+  Voice Language
+  [voices] Options has the Japanese voice rows after Voice
+  [voices] no Japanese voice rows in Options (
+  [voices] sceCtrlReadBufferPositive is not bound; Options has no Japanese voice rows\n
+  [voices] the Japanese disc browser opened from Options
+  [voices] the Japanese disc not copied: 
+  [voices] the Japanese disc picked: 
+  [voices] the option table is not as expected; Options has no Japanese voice rows

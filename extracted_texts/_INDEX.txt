@@ -1,0 +1,46 @@
+table_00_012D0154.json | langs:6 | lignes:  88 | EN=FR:   2 | ex: (The manikins' numbers are growing, day by da
+table_01_08C457D7.json | langs:6 | lignes: 114 | EN=FR:   0 | ex: While retreating after parting ways with Ligh
+table_02_0EDF5C41.json | langs:6 | lignes:  52 | EN=FR:  52 | ex: 見て…… 道が途切れてる…… 先に進めない……<U+FF1F>
+table_03_21D982D7.json | langs:6 | lignes: 112 | EN=FR:   2 | ex: Oh, you crack me up!  "Don't want to fight...
+table_04_227D463E.json | langs:6 | lignes:  90 | EN=FR:   0 | ex: I accept your challenge. I've always yearned 
+table_05_2E2BDFC2.json | langs:6 | lignes:  60 | EN=FR:  60 | ex: ……奴は何を知っている<U+FF1F> 何が目的なのだ……
+table_06_3CF58088.json | langs:6 | lignes:  54 | EN=FR:   0 | ex: Welcome to the world of DISSIDIA 012 FINAL FA
+table_07_3DB9963E.json | langs:6 | lignes: 146 | EN=FR:   1 | ex: Cosmos, the goddess of harmony. Chaos, the go
+table_08_42B0155F.json | langs:6 | lignes:  48 | EN=FR:   0 | ex: So, you are all still alive.
+table_09_47D23BCC.json | langs:6 | lignes:  62 | EN=FR:  62 | ex: しかし 戦いを終わらせるといっても こう敵が多いと 気が遠くなるな……
+table_10_482066D9.json | langs:6 | lignes:  98 | EN=FR:   2 | ex: Oh my. It appears there are survivors.
+table_11_4B58FB3A.json | langs:6 | lignes:  59 | EN=FR:   2 | ex: How wonderful to see you all again.
+table_12_5070F642.json | langs:6 | lignes:  67 | EN=FR:   4 | ex: My dear tools of war...
+table_13_5CFA36B4.json | langs:6 | lignes:  33 | EN=FR:   0 | ex: ...Who are you?
+table_14_66FB7EBA.json | langs:6 | lignes:  45 | EN=FR:   0 | ex: You warriors of Cosmos must be confident, to 
+table_15_6726B84F.json | langs:6 | lignes:  57 | EN=FR:  57 | ex: 敵がたくさん……
+table_16_68D4E55A.json | langs:6 | lignes:  59 | EN=FR:   1 | ex: Well now...  Is this my first time through he
+table_17_6FC802D7.json | langs:6 | lignes:  54 | EN=FR:   1 | ex: This is the sensation...
+table_18_770ED010.json | langs:6 | lignes:   3 | EN=FR:   0 | ex: I'm gonna help you, kupo! Gimme a call whenev
+table_19_7826A12B.json | langs:6 | lignes:  64 | EN=FR:   0 | ex: The long conflict between the gods is finally
+table_20_7D08E1CA.json | langs:6 | lignes:  32 | EN=FR:   0 | ex: How could I lose...not once but twice?
+table_21_8593573D.json | langs:6 | lignes: 257 | EN=FR:   4 | ex: Oh, hey. Flowers are still blooming,  even in
+table_22_87ED9E23.json | langs:6 | lignes:  40 | EN=FR:   0 | ex: Why, hello! And, oh...goodbye!
+table_23_8F084BAC.json | langs:6 | lignes:  55 | EN=FR:   0 | ex: What is so funny?
+table_24_9337CE4E.json | langs:6 | lignes: 130 | EN=FR:   2 | ex: Sir Jecht?
+table_25_9CC5935B.json | langs:6 | lignes:  66 | EN=FR:  65 | ex: 我は 混沌の神…… この世界の覇者となるべき存在…… そうだな<U+FF1F>
+table_26_A2705C24.json | langs:6 | lignes:  38 | EN=FR:   2 | ex: Welcome, brave warriors.
+table_27_A33109BC.json | langs:6 | lignes:  72 | EN=FR:   2 | ex: I finally see... You were tied to Cosmos all 
+table_28_A8EB40B5.json | langs:6 | lignes: 166 | EN=FR:   1 | ex: Zidane. Cheery as always, I see.
+table_29_B3C34DCD.json | langs:6 | lignes: 157 | EN=FR:   4 | ex: Dissidia Duodecim
+table_30_B958515C.json | langs:6 | lignes:  53 | EN=FR:   0 | ex: Could this be...
+table_31_BB272D46.json | langs:6 | lignes: 173 | EN=FR:   2 | ex: Hello? Back so soon from your travels,  Cloud
+table_32_BC3110D8.json | langs:6 | lignes:  37 | EN=FR:  37 | ex: さあて そうと決まれば この罠から抜けださないと……
+table_33_BDECD62D.json | langs:6 | lignes:  58 | EN=FR:   1 | ex: An entire world turned into nothing more than
+table_34_CAC8EDB2.json | langs:6 | lignes:  22 | EN=FR:  22 | ex: <U+0010>膁<U+FF81>立ち去るがいい……<U+001B>
+table_35_CC9E30B0.json | langs:6 | lignes: 232 | EN=FR:   3 | ex: Has my power waned so greatly?  No, I can sti
+table_36_D5C8F4D6.json | langs:6 | lignes:  66 | EN=FR:  66 | ex: 「召喚石」は装備すると バトル中に 召喚獣が呼べるようになる 特別なアイテムです
+table_37_DA3AA9C3.json | langs:6 | lignes: 118 | EN=FR:   4 | ex: Lightning...
+table_38_DD2C945D.json | langs:6 | lignes:  62 | EN=FR:  62 | ex: 嘘だ…… そんなこと……<U+FF01>
+table_39_E1E62738.json | langs:6 | lignes: 132 | EN=FR:   1 | ex: I must say, this is quite a disgrace.
+table_40_EA3C6E31.json | langs:6 | lignes:  69 | EN=FR:   2 | ex: I was having a long dream―in the midst of dis
+table_41_F22A4ACB.json | langs:6 | lignes: 261 | EN=FR:   6 | ex: Hmmm... Guess we go this way?
+table_42_FACE2A40.json | langs:6 | lignes: 107 | EN=FR:   0 | ex: What...what are those things!?
+--- ERREURS ---
+0x52B3C776 (taille 204492): The message table's offsets are cut short
+0x6AAFDCFC (taille 127256): The message table's offsets are cut short

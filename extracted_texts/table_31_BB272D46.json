@@ -1,0 +1,872 @@
+{
+  "hash": "0xBB272D46",
+  "num_langs": 6,
+  "count": 173,
+  "entries": [
+    {
+      "id": 0,
+      "en": "Hello? Back so soon from your travels, \nCloud?",
+      "fr": "Tiens ? Te voilà déjà rentré de voyage, Cloud ?"
+    },
+    {
+      "id": 1,
+      "en": "No. Not yet.",
+      "fr": "Non. Pas encore."
+    },
+    {
+      "id": 2,
+      "en": "Hmm. Still tip-toeing around the idea of \ncommitting yourself to the fight?",
+      "fr": "Mmm. Tu tergiverses encore à l'idée\nde t'impliquer dans le combat ?"
+    },
+    {
+      "id": 3,
+      "en": "All of a sudden, you find yourself \ndragged to this sorry place.",
+      "fr": "Tout d'un coup, tu te retrouves\ndans cet endroit désolé."
+    },
+    {
+      "id": 4,
+      "en": "Not a friend. No, an enemy \nwhom you have no choice but to fight.",
+      "fr": "Pas celui d'un ami. Non, celui d'un ennemi\nque tu n'as d'autre choix que de combattre."
+    },
+    {
+      "id": 5,
+      "en": "A misguided prank of fickle gods.",
+      "fr": "Une farce déplacée de dieux capricieux."
+    },
+    {
+      "id": 6,
+      "en": "Even if that person is not \nthe enemy you once hated.",
+      "fr": "Même si cette personne n'est pas\nl'ennemi que tu as jadis haï."
+    },
+    {
+      "id": 7,
+      "en": "Even if that person was never \nan enemy to begin with. Right?",
+      "fr": "Même si cette personne n'a jamais\nété un ennemi. N'est-ce pas ?"
+    },
+    {
+      "id": 8,
+      "en": "But if you do nothing, your \"enemy\" \nfalls prey to one of the others.",
+      "fr": "Mais si tu ne fais rien, ton « ennemi »\ndevient la proie de l'un des autres."
+    },
+    {
+      "id": 9,
+      "en": "And what about you, Kuja?",
+      "fr": "Et qu'en est-il de toi, Kuja ?"
+    },
+    {
+      "id": 10,
+      "en": "Why fight when the outcome is so obvious?",
+      "fr": "Pourquoi combattre quand l'issue est évidente ?"
+    },
+    {
+      "id": 11,
+      "en": "Even without my voice, the hymn praising \nChaos will not skip the smallest note.",
+      "fr": "Même sans ma voix, l'hymne dédié à Chaos\nne changera pas d'une note."
+    },
+    {
+      "id": 12,
+      "en": "But, still...",
+      "fr": "Mais..."
+    },
+    {
+      "id": 13,
+      "en": "Him? Oh, it no longer matters \nwhat happens to that one.",
+      "fr": "Lui ? Oh, peu importe ce qu'il\nlui arrivera."
+    },
+    {
+      "id": 14,
+      "en": "All the encounters and memories in this world―\nnone of it counts for a thing.",
+      "fr": "Toutes les rencontres et tous les souvenirs\nde ce monde... Ce n'est que du vent."
+    },
+    {
+      "id": 15,
+      "en": "If I'm to treasure any memories at all, \nI shall content myself with those I brought with me.",
+      "fr": "Si je dois chérir certains souvenirs, je\nme contenterai de ceux que j'ai apportés."
+    },
+    {
+      "id": 16,
+      "en": "Well, Cloud, I believe it's time I was going.",
+      "fr": "Eh bien, Cloud, je crois qu'il est temps\nque j'y aille."
+    },
+    {
+      "id": 17,
+      "en": "Perhaps you should be on your way as well.",
+      "fr": "Peut-être que tu devrais y aller, toi aussi."
+    },
+    {
+      "id": 18,
+      "en": "Yeah, you're probably right.",
+      "fr": "Oui, tu dois avoir raison."
+    },
+    {
+      "id": 19,
+      "en": "Yes?",
+      "fr": "Oui ?"
+    },
+    {
+      "id": 20,
+      "en": "Those memories you have, \nI hope you manage to keep them.",
+      "fr": "Tes souvenirs... J'espère\nque tu parviendras à les garder."
+    },
+    {
+      "id": 21,
+      "en": "We are far from being friends,",
+      "fr": "Nous sommes loin d'être amis..."
+    },
+    {
+      "id": 22,
+      "en": "What's this? The brooder and \nthe narcissist having a heart-to-heart?",
+      "fr": "Qu'est-ce que c'est que ça ? Le penseur et le\nnarcissique en pleine conversation intime."
+    },
+    {
+      "id": 23,
+      "en": "This. Won't. Do.",
+      "fr": "C'est intolérable !"
+    },
+    {
+      "id": 24,
+      "en": "Memories are never meaningful.",
+      "fr": "Les souvenirs ne sont jamais significatifs."
+    },
+    {
+      "id": 25,
+      "en": "Aha! I am furnished with a thought.",
+      "fr": "Ah ! Une idée me vient."
+    },
+    {
+      "id": 26,
+      "en": "For these irretrievably, pathetically wretched excuses \nfor intelligent beings, I shall extend a personal fave. Or.",
+      "fr": "Je vais faire une faveur à ces pitoyables créatures\nà peine douées de pensées."
+    },
+    {
+      "id": 27,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 28,
+      "en": "Oh my, if it isn't Mr. Hero!\nWhat a surprise running into you here!",
+      "fr": "Mais si ce n'est pas M. Héros !\nQuelle surprise !"
+    },
+    {
+      "id": 29,
+      "en": "Lying in wait?",
+      "fr": "Tu m'attendais ?"
+    },
+    {
+      "id": 30,
+      "en": "Of course not! It's just chance. But, seeing as\nyou are here, if I could have a word with you...",
+      "fr": "Mais non ! Ce n'est que pur hasard. Mais vu que je \nt'ai sous la main, j'ai deux mots à te dire..."
+    },
+    {
+      "id": 31,
+      "en": "There seem to be some pups who\nhave forfeited the fight.",
+      "fr": "Il semblerait que quelques mollassons\naient déclaré forfait."
+    },
+    {
+      "id": 32,
+      "en": "I plan on getting them back on track, you see.",
+      "fr": "Je projette de les remettre dans le droit\nchemin, tu vois."
+    },
+    {
+      "id": 33,
+      "en": "Of course! YOU'RE HERE!\nOne born solely to fight, and strong to boot!",
+      "fr": "Eh, oui ! TU ES LÀ !\nUne machine de guerre, forte et implacable !"
+    },
+    {
+      "id": 34,
+      "en": "I have the perfect foe for you!\nYes, you must whip that runt into shape!",
+      "fr": "J'ai le parfait ennemi pour toi ! Oui, il faut que \ntu disciplines cet avorton comme il se doit !"
+    },
+    {
+      "id": 35,
+      "en": "Get to the point.",
+      "fr": "Viens-en au fait !"
+    },
+    {
+      "id": 36,
+      "en": "Keep yer shirt on.",
+      "fr": "Minute, papillon !"
+    },
+    {
+      "id": 37,
+      "en": "I only meant to...\ntell you how to fight Cloud.",
+      "fr": "Je voulais seulement te dire...\ncomment affronter Cloud."
+    },
+    {
+      "id": 38,
+      "en": "If two warriors from the same world fight each\nother, their memories become much clearer.",
+      "fr": "Si deux guerriers du même monde s'affrontent, leurs\nsouvenirs deviennent beaucoup plus clairs."
+    },
+    {
+      "id": 39,
+      "en": "But Cloud is an ally of ours...\nIt is forbidden to fell an ally...",
+      "fr": "Mais Cloud est un de nos alliés...\nEt il est interdit d'éliminer un allié..."
+    },
+    {
+      "id": 40,
+      "en": "What are we to do?",
+      "fr": "Qu'allons-nous faire ?"
+    },
+    {
+      "id": 41,
+      "en": "You make him a traitor is what!",
+      "fr": "Tu vas faire de lui un traître,\nvoilà ce que tu vas faire !"
+    },
+    {
+      "id": 42,
+      "en": "Traitors can be punished, so you\nwould be able to defeat him yourself.",
+      "fr": "Les traîtres peuvent être punis, donc\ntu auras le droit de l'affronter."
+    },
+    {
+      "id": 43,
+      "en": "...You have a way to\nmake him a traitor?",
+      "fr": "Et tu connais un moyen de\nfaire de lui un traître... ?"
+    },
+    {
+      "id": 44,
+      "en": "A girl, a new warrior of Cosmos, has\nbeen summoned for this cycle.",
+      "fr": "Une fille, une nouvelle guerrière de Cosmos,\na été appelée pour ce cycle."
+    },
+    {
+      "id": 45,
+      "en": "The reason Cloud says that\nhe can't fight her―",
+      "fr": "Cloud prétend qu'il\nne peut pas la combattre..."
+    },
+    {
+      "id": 46,
+      "en": "Is because she's someone\nhe remembers!",
+      "fr": "... parce qu'il se souvient\nd'elle !"
+    },
+    {
+      "id": 47,
+      "en": "So, she's from the same world as you.",
+      "fr": "Donc, elle vient du même monde que toi."
+    },
+    {
+      "id": 48,
+      "en": "If you go after her, you're bound\nto get the other one, too.",
+      "fr": "Si tu pars à sa poursuite, tu\ntrouveras forcément l'autre aussi."
+    },
+    {
+      "id": 49,
+      "en": "A perfect chance to regain lost memories, no?",
+      "fr": "L'occasion parfaite de recouvrer ses souvenirs,\nnon ?"
+    },
+    {
+      "id": 50,
+      "en": "Oh my... Look who it is! If it isn't Cloud...\nI thought you'd taken off with Sephiroth.",
+      "fr": "Ça par exemple... Regardez qui voilà ! C'est Cloud !\nJe croyais que tu étais parti avec Sephiroth."
+    },
+    {
+      "id": 51,
+      "en": "With Sephiroth? What are you talking about?",
+      "fr": "Avec Sephiroth ? Mais de quoi parles-tu ?"
+    },
+    {
+      "id": 52,
+      "en": "I just passed him by a second ago. He said he\nwas going out, so I assumed you'd be with him.",
+      "fr": "Je l'ai croisé il n'y a pas une seconde. Il a dit qu'il \npartait, alors j'ai pensé que tu irais avec lui."
+    },
+    {
+      "id": 53,
+      "en": "Why do I have to wander around with him?",
+      "fr": "Et pourquoi suis-je censé traîner avec lui,\nd'après toi ?"
+    },
+    {
+      "id": 54,
+      "en": "Well, he's going to see her, you know.\nThat girl from your world?",
+      "fr": "Eh bien, il est parti la voir.\nTu sais, cette fille de ton monde."
+    },
+    {
+      "id": 55,
+      "en": "What?",
+      "fr": "Quoi ?"
+    },
+    {
+      "id": 56,
+      "en": "He said he will beat her into oblivion.\nHe thinks it will return more of his memories...",
+      "fr": "Il a dit qu'il comptait la faire sombrer à jamais dans\nl'oubli et ainsi recouvrer plus de souvenirs..."
+    },
+    {
+      "id": 57,
+      "en": "Why don't you hurry and get some of the scraps?\nYou'll make it in time if you leave now.",
+      "fr": "Mais dépêche-toi ! Tu peux en recouvrer quelques\nmiettes. Vite ! Tu arriveras à temps."
+    },
+    {
+      "id": 58,
+      "en": "Gr...",
+      "fr": "Grrr..."
+    },
+    {
+      "id": 59,
+      "en": "There you are.",
+      "fr": "Te voilà."
+    },
+    {
+      "id": 60,
+      "en": "Do I...know you?",
+      "fr": "On se... connaît ?"
+    },
+    {
+      "id": 61,
+      "en": "I am your enemy. \nThat is all you need to know.",
+      "fr": "Je suis ton ennemi. C'est tout\nce que tu as besoin de savoir."
+    },
+    {
+      "id": 62,
+      "en": "A warrior of Chaos, you mean.",
+      "fr": "Un guerrier de Chaos, tu veux dire."
+    },
+    {
+      "id": 63,
+      "en": "Yes. Now, fight me.",
+      "fr": "Oui. Maintenant, affronte-moi !"
+    },
+    {
+      "id": 64,
+      "en": "Thanks to you, I seem to have regained \nmuch of what I'd forgotten.",
+      "fr": "Grâce à toi, il semble que j'ai recouvré\nune grande partie de ce que j'avais oublié."
+    },
+    {
+      "id": 65,
+      "en": "What would happen if I cut you down? Would \nyour fall serve to unlock even deeper memories?",
+      "fr": "Que se passerait-il si je t'abattais ? Ta chute\nservirait-elle à débloquer de plus profonds souvenirs ?"
+    },
+    {
+      "id": 66,
+      "en": "It's worth a try, don't you think?",
+      "fr": "Ça vaut le coup d'essayer, qu'en dis-tu ?"
+    },
+    {
+      "id": 67,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 68,
+      "en": "Sephiroth! Stop!",
+      "fr": "Sephiroth ! Arrête !"
+    },
+    {
+      "id": 69,
+      "en": "A little late to the party, \naren't you, Cloud?",
+      "fr": "Tu es un peu en retard, n'est-ce pas,\nCloud ?"
+    },
+    {
+      "id": 70,
+      "en": "No!",
+      "fr": "Non !"
+    },
+    {
+      "id": 71,
+      "en": "Raising a blade against me?",
+      "fr": "Tu brandis ta lame contre moi ?"
+    },
+    {
+      "id": 72,
+      "en": "That's enough for now. There will be time later \nto take your life in trade for this betrayal.",
+      "fr": "Ça suffit pour l'instant. Je prendrai ta vie pour\nte faire payer cette trahison le moment venu."
+    },
+    {
+      "id": 73,
+      "en": "Hey... \nThanks for helping me out back there.",
+      "fr": "Eh.\nMerci de m'avoir aidée."
+    },
+    {
+      "id": 74,
+      "en": "It's no big deal.",
+      "fr": "Ce n'est rien."
+    },
+    {
+      "id": 75,
+      "en": "No, really. I thought I was a goner.",
+      "fr": "Non, vraiment. Je pensais que c'était fini."
+    },
+    {
+      "id": 76,
+      "en": "So, hey, my name's Tifa. \nYou're one of Cosmos's warriors too, huh?",
+      "fr": "Au fait, je m'appelle Tifa.\nTu es l'un des guerriers de Cosmos, toi aussi ?"
+    },
+    {
+      "id": 77,
+      "en": "Actually, no.",
+      "fr": "En fait, non."
+    },
+    {
+      "id": 78,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 79,
+      "en": "I'm on the other side.",
+      "fr": "Je suis de l'autre camp."
+    },
+    {
+      "id": 80,
+      "en": "Wait, so you fought one of your allies? \nWhy?",
+      "fr": "Hein ? Donc tu as combattu l'un de tes alliés ?\nPourquoi ?"
+    },
+    {
+      "id": 81,
+      "en": "I felt like it.",
+      "fr": "J'en avais envie."
+    },
+    {
+      "id": 82,
+      "en": "You felt like it?",
+      "fr": "Tu en avais envie ?"
+    },
+    {
+      "id": 83,
+      "en": "Yeah.",
+      "fr": "Oui."
+    },
+    {
+      "id": 84,
+      "en": "Lemme get this straight.",
+      "fr": "Si je comprends bien..."
+    },
+    {
+      "id": 85,
+      "en": "Something like that.",
+      "fr": "En quelque sorte."
+    },
+    {
+      "id": 86,
+      "en": "Guess it would make sense for warriors of Chaos \nto be a little unpredictable.",
+      "fr": "Bon, ce n'est pas si étonnant de la part des\nguerriers de Chaos d'être imprévisibles."
+    },
+    {
+      "id": 87,
+      "en": "Speaking of which, \nyou haven't told me your name.",
+      "fr": "Au fait, tu ne m'as pas dit\ncomment tu t'appelais."
+    },
+    {
+      "id": 88,
+      "en": "I'm Cloud.",
+      "fr": "Cloud."
+    },
+    {
+      "id": 89,
+      "en": "Cloud...",
+      "fr": "Cloud..."
+    },
+    {
+      "id": 90,
+      "en": "Oh, sorry.",
+      "fr": "Oh, désolée."
+    },
+    {
+      "id": 91,
+      "en": "So, Cloud.",
+      "fr": "Alors, Cloud."
+    },
+    {
+      "id": 92,
+      "en": "I can't remember much of anything\nfrom before...all this.",
+      "fr": "Je ne me souviens pas de grand-chose\nd'avant... tout ceci."
+    },
+    {
+      "id": 93,
+      "en": "No. I've never met you before.",
+      "fr": "Non.\nJe ne t'ai jamais rencontrée auparavant."
+    },
+    {
+      "id": 94,
+      "en": "No, huh? Sorry, but a girl's gotta ask.",
+      "fr": "Non ? Ah. Pardonne-moi !\nUne fille, c'est curieux."
+    },
+    {
+      "id": 95,
+      "en": "Anyway,",
+      "fr": "Bref..."
+    },
+    {
+      "id": 96,
+      "en": "The way you showed up and fought that guy off.",
+      "fr": "La manière dont tu es arrivé et\ndont tu as vaincu ce type."
+    },
+    {
+      "id": 97,
+      "en": "You were like a hero, charging in to save the girl.",
+      "fr": "Tu étais tel un héros, chargeant pour sauver\nune demoiselle en péril."
+    },
+    {
+      "id": 98,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 99,
+      "en": "Chaos and Cosmos...",
+      "fr": "Chaos et Cosmos..."
+    },
+    {
+      "id": 100,
+      "en": "Since you're one of Chaos's chosen warriors, I guess \nthat means we'll have to fight each other eventually.",
+      "fr": "Vu que tu es l'un des guerriers élus de Chaos, nous\nallons devoir nous affronter à un moment donné."
+    },
+    {
+      "id": 101,
+      "en": "I guess so.",
+      "fr": "Probablement."
+    },
+    {
+      "id": 102,
+      "en": "I don't know if I can bring myself to think \nof you as an enemy.",
+      "fr": "Je ne sais pas si je peux me mettre dans\nla tête que tu es mon ennemi."
+    },
+    {
+      "id": 103,
+      "en": "Well you sure better try.",
+      "fr": "Eh bien, tu ferais mieux d'essayer."
+    },
+    {
+      "id": 104,
+      "en": "We're enemies, no matter how you look at it. \nWe have to fight.",
+      "fr": "Nous sommes ennemis, peu importe ta vision\ndes choses. Nous devons nous battre."
+    },
+    {
+      "id": 105,
+      "en": "But for now, you should head back \nand join your friends―",
+      "fr": "Mais pour le moment, tu devrais rentrer\net retrouver tes amis..."
+    },
+    {
+      "id": 106,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 107,
+      "en": "I'm not in a fighting mood today.",
+      "fr": "Je n'ai pas envie de combattre aujourd'hui."
+    },
+    {
+      "id": 108,
+      "en": "Before you...change your mind?",
+      "fr": "Avant que tu... ne changes d'avis ?"
+    },
+    {
+      "id": 109,
+      "en": "Yes.",
+      "fr": "Oui."
+    },
+    {
+      "id": 110,
+      "en": "Cloud? Will I see you again?",
+      "fr": "Cloud ? Vais-je te revoir un jour ?"
+    },
+    {
+      "id": 111,
+      "en": "You will.",
+      "fr": "Assurément."
+    },
+    {
+      "id": 112,
+      "en": "Thanks for the warning.",
+      "fr": "Merci pour ton avertissement."
+    },
+    {
+      "id": 113,
+      "en": "(Once your memories return, \nyou'll lose the will to fight just like I have.)",
+      "fr": "(Une fois tes souvenirs recouvrés, tu auras\nperdu la volonté de combattre, tout comme moi.)"
+    },
+    {
+      "id": 114,
+      "en": "(So...)",
+      "fr": "(Alors...)"
+    },
+    {
+      "id": 115,
+      "en": "(Before that can happen, I have to act...)",
+      "fr": "(Avant que cela n'arrive, je dois agir...)"
+    },
+    {
+      "id": 116,
+      "en": "So you've reached the end of discord,\nlost in doubt, lamenting your existence...",
+      "fr": "Alors, tu as atteint la fin de la discorde, perdu dans \nle doute, te lamentant sur ton existence..."
+    },
+    {
+      "id": 117,
+      "en": "Disappearing quietly would have served you well.\nWhy did you come?",
+      "fr": "Il aurait mieux valu que tu disparaisses en silence.\nPourquoi as-tu pris la peine de venir ?"
+    },
+    {
+      "id": 118,
+      "en": "I came to fight.",
+      "fr": "Je suis venu me battre."
+    },
+    {
+      "id": 119,
+      "en": "Fleeing from fate?\nOr do you hope to take me down with you?",
+      "fr": "On cherche à échapper au destin ? Ou espères-tu \nm'entraîner avec toi dans la mort ?"
+    },
+    {
+      "id": 120,
+      "en": "What do you desire, aiming at me the sword\nmeant to slay the goddess of harmony?",
+      "fr": "Qu'espères-tu faire en pointant vers moi l'épée\ndestinée à pourfendre Cosmos ?"
+    },
+    {
+      "id": 121,
+      "en": "I want to trigger...",
+      "fr": "Je veux déclencher..."
+    },
+    {
+      "id": 122,
+      "en": "the end of this cycle of\nyou defeating Cosmos.",
+      "fr": "... la fin de ton cycle de\nvictoires sur Cosmos."
+    },
+    {
+      "id": 123,
+      "en": "Not pleading for life, yet not\nwishing to send discord into oblivion...",
+      "fr": "Tu ne me supplies pas et pourtant, tu ne cherches \npas à envoyer la discorde dans l'oubli..."
+    },
+    {
+      "id": 124,
+      "en": "you think that pointing your sword\nat me is a path to the end?",
+      "fr": "Tu penses que pointer ton épée vers moi\npeut te mener vers l'issue de ce conflit ?"
+    },
+    {
+      "id": 125,
+      "en": "No one has defeated you...\nlet alone challenged you in battle.",
+      "fr": "Personne ne t'a vaincu...\nni même défié au combat."
+    },
+    {
+      "id": 126,
+      "en": "If that's the case, this is\nanother way to the end of the cycle.",
+      "fr": "Si tel est le cas, voici un autre moyen de\nmettre un terme à ce cycle de destruction."
+    },
+    {
+      "id": 127,
+      "en": "You aim to bring about change to the fate\nimposed on this world? Hehehe, interesting.",
+      "fr": "Tu vises à modifier le destin imposé\nà ce monde ? Hé hé hé, intéressant."
+    },
+    {
+      "id": 128,
+      "en": "Feeble warrior, led astray by the\nfaint memories of your past,",
+      "fr": "Médiocre guerrier, perdu dans les méandres\ndes vagues souvenirs de ton passé..."
+    },
+    {
+      "id": 129,
+      "en": "know how fleeting your power is,\nand mourn in the depths of sorrow!",
+      "fr": "sache que ton pouvoir est éphémère et\npleure du plus profond de ta douleur !"
+    },
+    {
+      "id": 130,
+      "en": "This is the extent of your strength?",
+      "fr": "C'est tout ce que tu sais faire ?"
+    },
+    {
+      "id": 131,
+      "en": "How...?",
+      "fr": "Comment... ?"
+    },
+    {
+      "id": 132,
+      "en": "Tremble in the presence of pure chaos!",
+      "fr": "Tremble en présence du pur chaos !"
+    },
+    {
+      "id": 133,
+      "en": "Well? Lowly pawn, has your vaunted blade \naltered fate's course?",
+      "fr": "(Alors ? Piètre pion, ta lame\na-t-elle altéré le cours du destin ?)"
+    },
+    {
+      "id": 134,
+      "en": "Your own obliteration―that is the greatest change \nyou can ever hope to accomplish in this world.",
+      "fr": "Ta propre disparition, voilà le plus grand changement\nque tu peux espérer accomplir en ce monde."
+    },
+    {
+      "id": 135,
+      "en": "Now surrender to the inexorable grasp of deepest, \ndarkest pandemonium, and lose yourself to oblivion!",
+      "fr": "À présent, abandonne-toi à la prise impitoyable du plus\nprofond et noir pandémonium ! Perds-toi dans l'oubli !"
+    },
+    {
+      "id": 136,
+      "en": "(Is this it? Is this the end?)",
+      "fr": "(Ça y est ? C'est la fin ?)"
+    },
+    {
+      "id": 137,
+      "en": "(Cosmos, goddess of harmony.)",
+      "fr": "(Cosmos, déesse de l'harmonie.)"
+    },
+    {
+      "id": 138,
+      "en": "(I beg you. Save her. Save my friend.)",
+      "fr": "(Je t'en supplie ! Sauve-la ! Sauve mon amie !)"
+    },
+    {
+      "id": 139,
+      "en": "(Tifa...)",
+      "fr": "(Tifa...)"
+    },
+    {
+      "id": 140,
+      "en": "The voice of...a warrior?",
+      "fr": "La voix... d'un guerrier ?"
+    },
+    {
+      "id": 141,
+      "en": "An end to this conflict, and a life spared? \nThis is your heart's desire?",
+      "fr": "La fin de ce conflit et une vie épargnée ?\nC'est ce que ton cœur désire ?"
+    },
+    {
+      "id": 142,
+      "en": "If your will remains unchanged, I shall bring you here \nwhen the battle draws to a close.",
+      "fr": "Si ta volonté demeure la même, je te ferai\nvenir ici, une fois le combat terminé."
+    },
+    {
+      "id": 143,
+      "en": "Cloud. My chosen.",
+      "fr": "Cloud. Mon élu."
+    },
+    {
+      "id": 144,
+      "en": "Did you go battle your nemesis, \nand claim glorious victory?",
+      "fr": "Aurais-tu affronté ton ennemi de toujours\net remporté une glorieuse victoire ?"
+    },
+    {
+      "id": 145,
+      "en": "And all of a sudden, \na familiar face appears before you.",
+      "fr": "Et soudain, un visage familier\napparaît devant toi."
+    },
+    {
+      "id": 146,
+      "en": "The person doesn't matter, only the connection.",
+      "fr": "Peu importe de qui il s'agit.\nC'est votre relation qui compte."
+    },
+    {
+      "id": 147,
+      "en": "Can you live with that?",
+      "fr": "Peux-tu vivre avec ça ?"
+    },
+    {
+      "id": 148,
+      "en": "You're decided? \nYou're not going to fight anyone?",
+      "fr": "Tu es décidé ?\nTu ne combattras personne ?"
+    },
+    {
+      "id": 149,
+      "en": "We warriors are simply singing \nthe same tune over and over.",
+      "fr": "Nous autres, guerriers, chantons\nla même chanson encore et encore."
+    },
+    {
+      "id": 150,
+      "en": "Isn't there one here you once called \nan enemy?",
+      "fr": "N'y a-t-il pas quelqu'un ici que\ntu qualifiais jadis d'ennemi ?"
+    },
+    {
+      "id": 151,
+      "en": "Who knows when some eager hero \nwill appear and start clamoring for a duel.",
+      "fr": "Qui sait quand un guerrier enthousiaste\napparaîtra et réclamera un duel à cor et à cri ?"
+    },
+    {
+      "id": 152,
+      "en": "If someone sets their sights on you, \nthen quiet time is over.",
+      "fr": "Si quelqu'un t'aperçoit, alors\ntu ne seras plus tranquille."
+    },
+    {
+      "id": 153,
+      "en": "And Kuja?",
+      "fr": "Kuja."
+    },
+    {
+      "id": 154,
+      "en": "but I suppose it does no harm for me \nto wish the same for you.",
+      "fr": "mais ça ne me coûte rien de\nte souhaiter la même chose."
+    },
+    {
+      "id": 155,
+      "en": "Oh this is rich―so rich it gives me gas!\nGives me gas, I say! And I give it back.",
+      "fr": "Ah, ça, c'est drôle... Si drôle que j'en ai\ndes crampes d'estomac ! De vraies crampes !"
+    },
+    {
+      "id": 156,
+      "en": "These pitiful little poppets.",
+      "fr": "Ces ridicules petits pantins..."
+    },
+    {
+      "id": 157,
+      "en": "Letting their precious past prevent them \nfrom properly participating.",
+      "fr": "Laissant leur précieux passé les empêcher\nde participer correctement."
+    },
+    {
+      "id": 158,
+      "en": "And to fall captive to such a thing. \nSuch a waste!",
+      "fr": "Et devenir prisonnier de sa mémoire...\nQuel gâchis !"
+    },
+    {
+      "id": 159,
+      "en": "And yet, there must be more.",
+      "fr": "Et pourtant, il doit y avoir encore\nplus de souvenirs perdus."
+    },
+    {
+      "id": 160,
+      "en": "Very well, you leave me little choice.",
+      "fr": "Très bien, tu ne me laisses pas le choix."
+    },
+    {
+      "id": 161,
+      "en": "Provide me with some challenge before you die.",
+      "fr": "Offre-moi un vrai combat avant de mourir !"
+    },
+    {
+      "id": 162,
+      "en": "Still surprises me, though.",
+      "fr": "Mais ça me surprend tout de même."
+    },
+    {
+      "id": 163,
+      "en": "Are you―I mean―\ndo we know each other?",
+      "fr": "Es-tu... ? Je veux dire...\nEst-ce que l'on se connaît ?"
+    },
+    {
+      "id": 164,
+      "en": "But when I heard your name, \nI thought we might―",
+      "fr": "Mais quand tu as dit ton prénom,\nj'ai pensé que peut-être nous..."
+    },
+    {
+      "id": 165,
+      "en": "thanks again for saving my skin.",
+      "fr": "Merci encore de m'avoir sauvé la vie."
+    },
+    {
+      "id": 166,
+      "en": "It was a pretty cool thing to watch.",
+      "fr": "C'était vraiment chouette de te regarder faire."
+    },
+    {
+      "id": 167,
+      "en": "Once you start second-guessing, \nyou're done for.",
+      "fr": "Si tu commences à tout remettre en question,\nc'est mauvais signe."
+    },
+    {
+      "id": 168,
+      "en": "before I have another change of heart.",
+      "fr": "avant que je ne change d'avis..."
+    },
+    {
+      "id": 169,
+      "en": "Go―you should leave \nwhile you have the chance.",
+      "fr": "Allez ! Tu devrais partir tant qu'il\nest encore temps."
+    },
+    {
+      "id": 170,
+      "en": "But the next time we meet, will be as enemies.\nI won't go easy on you.",
+      "fr": "Mais la prochaine fois, nous serons ennemis\net je ne te ferai pas de cadeau."
+    },
+    {
+      "id": 171,
+      "en": "You rescue your enemies \nwhen the mood strikes you?",
+      "fr": "Tu sauves tes ennemis\nquand le cœur t'en dit ?"
+    },
+    {
+      "id": 172,
+      "en": "(If you can hear me, listen to my plea.)",
+      "fr": "(Si tu peux m'entendre, écoute mon appel !)"
+    }
+  ]
+}

@@ -41,6 +41,7 @@
 //       points to gets MASK's bits; e.g. orp 089D726C 400000, the save's flag
 //       for four Battle Mode rows).
 #include "d012_training.hpp"
+#include "d012_guide_fr.hpp"
 
 #include "d012_combo_moves.hpp"
 #include "d012_control_binding.hpp"
@@ -3768,6 +3769,7 @@ void run_node_texts(Guest *g, const decomp::CallState &in, GuestRegs &) {
     const GuideAway &away = guide_away();
     for (std::size_t i = 0; i < away.count; ++i)
         if (in.gpr[4] == away.moved[i].first) return;
+    if (d012::guide_fr::hide_sprite_text(in.gpr[4])) return;
     const bool across = in_zoomed_layer();
     if (across) emit_marker(g, kMarkerZoomAcrossBegin);
     hud_scale::node_texts(g, in.gpr[4], true);

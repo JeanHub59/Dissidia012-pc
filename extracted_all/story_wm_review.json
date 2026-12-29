@@ -27,13 +27,13 @@
     "id": "W0005",
     "crc": "3460F7ED",
     "idx": 13,
-    "fr": "Les KP d'un Portail varient selon l'écart\nentre la Bonus Line et le niveau."
+    "fr": "Les PK d'un Portail varient selon l'écart\nentre la Bonus Line et le niveau."
   },
   {
     "id": "W0006",
     "crc": "3460F7ED",
     "idx": 14,
-    "fr": "Si vous voulez gagner plus de KP, tentez de\ngarder un niveau inférieur à la Bonus Line."
+    "fr": "Si vous voulez gagner plus de PK, tentez de\ngarder un niveau inférieur à la Bonus Line."
   },
   {
     "id": "W0007",
@@ -465,7 +465,7 @@
     "id": "W0078",
     "crc": "3460F7ED",
     "idx": 96,
-    "fr": "As-tu des KP, kupo ? Je ne fais pas\nde réduction aux jeunes, kupo !"
+    "fr": "As-tu des PK, kupo ? Je ne fais pas\nde réduction aux jeunes, kupo !"
   },
   {
     "id": "W0079",
@@ -753,7 +753,7 @@
     "id": "W0126",
     "crc": "3460F7ED",
     "idx": 147,
-    "fr": "Une belle plaine enneigée, n'est-ce pas ?\nJ'ai besoin de tes KP pour l'entretenir, kupo !"
+    "fr": "Une belle plaine enneigée, n'est-ce pas ?\nJ'ai besoin de tes PK pour l'entretenir, kupo !"
   },
   {
     "id": "W0127",
@@ -969,7 +969,7 @@
     "id": "W0162",
     "crc": "3460F7ED",
     "idx": 188,
-    "fr": "S'il vous manque quelques KP, vous pouvez\nen obtenir dans le Portail d'à côté."
+    "fr": "S'il vous manque quelques PK, vous pouvez\nen obtenir dans le Portail d'à côté."
   },
   {
     "id": "W0163",
@@ -1215,7 +1215,7 @@
     "id": "W0203",
     "crc": "3460F7ED",
     "idx": 229,
-    "fr": "La Mog Shop Pravoka livre à présent,\nkupo ! Dépensez vos KP en rab ici, kupo !"
+    "fr": "La Mog Shop Pravoka livre à présent,\nkupo ! Dépensez vos PK en rab ici, kupo !"
   },
   {
     "id": "W0204",
@@ -1641,7 +1641,7 @@
     "id": "W0274",
     "crc": "3460F7ED",
     "idx": 303,
-    "fr": "Je n'ai pas d'autres clients, alors. Gardez\nvos KP pour quelque chose de gros, kupo !"
+    "fr": "Je n'ai pas d'autres clients, alors. Gardez\nvos PK pour quelque chose de gros, kupo !"
   },
   {
     "id": "W0275",
@@ -2727,7 +2727,7 @@
     "id": "W0455",
     "crc": "3460F7ED",
     "idx": 491,
-    "fr": "On dirait que les KP ont beaucoup de valeur\npour eux."
+    "fr": "On dirait que les PK ont beaucoup de valeur\npour eux."
   },
   {
     "id": "W0456",
@@ -3489,7 +3489,7 @@
     "id": "W0582",
     "crc": "7D6D9060",
     "idx": 140,
-    "fr": "Les <U+0010>膁<U+FF01>KP (kupo)<U+001B> sont la source d'énergie de ce\nmonde que nous, Mogs, collectionnons."
+    "fr": "Les <U+0010>膁<U+FF01>PK (kupo)<U+001B> sont la source d'énergie de ce\nmonde que nous, Mogs, collectionnons."
   },
   {
     "id": "W0583",
@@ -3543,7 +3543,7 @@
     "id": "W0591",
     "crc": "7D6D9060",
     "idx": 161,
-    "fr": "On peut obtenir des KP de plein d'autres\nmanières qu'en remportant des combats."
+    "fr": "On peut obtenir des PK de plein d'autres\nmanières qu'en remportant des combats."
   },
   {
     "id": "W0592",
@@ -4395,7 +4395,7 @@
     "id": "W0733",
     "crc": "7D6D9060",
     "idx": 345,
-    "fr": "Vous n'avez pas froid, kupo ? Dépenser\ndes KP, ça aide à se réchauffer, kupo !"
+    "fr": "Vous n'avez pas froid, kupo ? Dépenser\ndes PK, ça aide à se réchauffer, kupo !"
   },
   {
     "id": "W0734",
@@ -4671,7 +4671,7 @@
     "id": "W0779",
     "crc": "7D6D9060",
     "idx": 391,
-    "fr": "<U+0010>Ɓ<U+FF01>20 % des KP<U+001B> sont perdus si vous fuyez.\n<U+001E>☁<U+001E>✁ : plus d'infos dans le <U+0010>膁<U+FF01>Help Manual<U+001B> !"
+    "fr": "<U+0010>Ɓ<U+FF01>20 % des PK<U+001B> sont perdus si vous fuyez.\n<U+001E>☁<U+001E>✁ : plus d'infos dans le <U+0010>膁<U+FF01>Help Manual<U+001B> !"
   },
   {
     "id": "W0780",
@@ -5085,19 +5085,19 @@
     "id": "W0848",
     "crc": "DAE4E1F0",
     "idx": 179,
-    "fr": "Il y a un Booster Accessory que je\nveux, mais je n'ai pas assez de KP."
+    "fr": "Il y a un Booster Accessory que je\nveux, mais je n'ai pas assez de PK."
   },
   {
     "id": "W0849",
     "crc": "DAE4E1F0",
     "idx": 180,
-    "fr": "J'ai besoin d'avoir une KP Chance\npour obtenir plus de KP..."
+    "fr": "J'ai besoin d'avoir une PK Chance\npour obtenir plus de PK..."
   },
   {
     "id": "W0850",
     "crc": "DAE4E1F0",
     "idx": 181,
-    "fr": "Vérifiez les conditions de KP Chances avant\nd'entrer dans un Portail ou en Scan Mode."
+    "fr": "Vérifiez les conditions de PK Chances avant\nd'entrer dans un Portail ou en Scan Mode."
   },
   {
     "id": "W0851",
@@ -5109,7 +5109,7 @@
     "id": "W0852",
     "crc": "DAE4E1F0",
     "idx": 183,
-    "fr": "Vous pouvez toujours obtenir le KP Chance\nBonus, si vous remplissez les conditions."
+    "fr": "Vous pouvez toujours obtenir le PK Chance\nBonus, si vous remplissez les conditions."
   },
   {
     "id": "W0853",
@@ -5727,7 +5727,7 @@
     "id": "W0955",
     "crc": "DAE4E1F0",
     "idx": 354,
-    "fr": "Si je les bats tous, j'obtiendrai des tonnes\nde KP ! Très bien, allons-y !"
+    "fr": "Si je les bats tous, j'obtiendrai des tonnes\nde PK ! Très bien, allons-y !"
   },
   {
     "id": "W0956",
@@ -5739,7 +5739,7 @@
     "id": "W0957",
     "crc": "DAE4E1F0",
     "idx": 356,
-    "fr": "Gagner des combats consécutifs avec <U+0010>脁<U+FF81>Chain<U+001B>\nvous octroiera un <U+0010>膁<U+FF01>KP Bonus<U+001B>."
+    "fr": "Gagner des combats consécutifs avec <U+0010>脁<U+FF81>Chain<U+001B>\nvous octroiera un <U+0010>膁<U+FF01>PK Bonus<U+001B>."
   },
   {
     "id": "W0958",
@@ -7221,7 +7221,7 @@
     "id": "W1204",
     "crc": "DAE4E1F0",
     "idx": 659,
-    "fr": "Les conditions de <U+0010>膁<U+FF01>KP Chance<U+001B>\nsont devenues plus dures, n'est-ce pas ?"
+    "fr": "Les conditions de <U+0010>膁<U+FF01>PK Chance<U+001B>\nsont devenues plus dures, n'est-ce pas ?"
   },
   {
     "id": "W1205",
@@ -7233,7 +7233,7 @@
     "id": "W1206",
     "crc": "DAE4E1F0",
     "idx": 661,
-    "fr": "Chaque Portail a des conditions de KP\nChance uniques. Vérifiez-les à l'avance."
+    "fr": "Chaque Portail a des conditions de PK\nChance uniques. Vérifiez-les à l'avance."
   },
   {
     "id": "W1207",
@@ -7293,7 +7293,7 @@
     "id": "W1216",
     "crc": "F45F5202",
     "idx": 26,
-    "fr": "Ah, oui. Que puis-je pour vous ? Je vous\néchangerai quelque chose contre vos KP."
+    "fr": "Ah, oui. Que puis-je pour vous ? Je vous\néchangerai quelque chose contre vos PK."
   },
   {
     "id": "W1217",
@@ -7755,7 +7755,7 @@
     "id": "W1293",
     "crc": "F45F5202",
     "idx": 114,
-    "fr": "Vous devez avoir beaucoup de KP après\navoir démoli les Portails. Dépensez tout !"
+    "fr": "Vous devez avoir beaucoup de PK après\navoir démoli les Portails. Dépensez tout !"
   },
   {
     "id": "W1294",
@@ -7989,7 +7989,7 @@
     "id": "W1332",
     "crc": "F45F5202",
     "idx": 163,
-    "fr": "Avoir des KP peut les retenir de\nm'attaquer ? Bon, achetez un objet, kupo !"
+    "fr": "Avoir des PK peut les retenir de\nm'attaquer ? Bon, achetez un objet, kupo !"
   },
   {
     "id": "W1333",
@@ -8043,7 +8043,7 @@
     "id": "W1341",
     "crc": "F45F5202",
     "idx": 173,
-    "fr": "J'ai eu de nouveaux clients aujourd'hui,\nmais aucun ne semble avoir de KP, kupo."
+    "fr": "J'ai eu de nouveaux clients aujourd'hui,\nmais aucun ne semble avoir de PK, kupo."
   },
   {
     "id": "W1342",
@@ -8967,7 +8967,7 @@
     "id": "W1495",
     "crc": "F45F5202",
     "idx": 360,
-    "fr": "C'est plus drôle d'acquérir du pouvoir pour\ncréer une aptitude que de dépenser ses KP."
+    "fr": "C'est plus drôle d'acquérir du pouvoir pour\ncréer une aptitude que de dépenser ses PK."
   },
   {
     "id": "W1496",
@@ -9021,7 +9021,7 @@
     "id": "W1504",
     "crc": "F45F5202",
     "idx": 369,
-    "fr": "Ils récoltent des KP qui, je crois, sont des\néléments de bases qui constituent le monde."
+    "fr": "Ils récoltent des PK qui, je crois, sont des\néléments de bases qui constituent le monde."
   },
   {
     "id": "W1505",

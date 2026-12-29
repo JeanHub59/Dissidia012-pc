@@ -1,0 +1,350 @@
+000: now
+001:  lv %d dmg %d max %d w10 %08X brave %d/%d ex %.0f assist %.0f w20 %08X %08X %08X %08X
+002:  st %d b190
+003:  f380 %08X %08X %08X mo540 %d mo180 %d atk %08X hits %08X b5B0 %08X ai %d %d %d r12B4 %02X
+004:  p80 %.1f %.1f %.1f p30 %.1f %.1f %.1f face %.2f %.2f %.2f yaw %.2f
+005: find16
+006: findf
+007: orp
+008: peek
+009: poke
+010: pokef
+011: peekf
+012: find32
+013: place
+014: swap
+015: save
+016: load
+017: brave1
+018: brave2
+019: ex1
+020: ex2
+021: assist1
+022: assist2
+023: dmg1
+024: dmg2
+025: Dummy
+026: CPU
+027: Controller 2
+028: dummy
+029: cpu
+030: controller2
+031: A dummy that does only what this tab says.
+032: The game's CPU fights you.
+033: Une deuxième manette contrôle l'adversaire.
+034: Désactivé
+035: Activé
+036: off
+037: on
+038: Vue simple du combat, derrière votre combattant.
+039: Vous à gauche, manette 2 à droite, chacun sa caméra.
+040: Stand
+041: Jump
+042: stand
+043: jump
+044: The dummy stays where it is.
+045: The dummy jumps again each time it lands.
+046: None
+047: Block
+048: Dodge
+049: Block after a hit
+050: Dodge after a hit
+051: Random
+052: none
+053: block
+054: dodge
+055: random
+056: The dummy lets your attacks land.
+057: The dummy blocks your attacks.
+058: The dummy dodges your attacks.
+059: The dummy blocks once one of your hits lands.
+060: The dummy dodges once one of your hits lands.
+061: The dummy blocks, dodges or does nothing.
+062: Off
+063: Right away
+064: The dummy does not recover when knocked away.
+065: The dummy recovers in the air as soon as it can.
+066: The dummy recovers at a random time, or not at all.
+067: Perfect
+068: perfect
+069: In a chase, the dummy never dodges.
+070: In a chase, the dummy dodges each attack at the right time.
+071: In a chase, the dummy dodges with random timing, so some attacks land.
+072: Minimal
+073: Very Low
+074: Low
+075: Average
+076: High
+077: Very High
+078: Maximum
+079: minimal
+080: low
+081: average
+082: high
+083: maximum
+084: The CPU plays at its weakest.
+085: The CPU plays very weakly.
+086: The CPU plays weakly.
+087: The CPU plays as it usually does.
+088: The CPU plays well.
+089: The CPU plays very well.
+090: The CPU plays at its best.
+091: Tactician
+092: Valiant
+093: Survivor
+094: Cautious
+095: Calm
+096: Extreme
+097: Conservative
+098: Vicious
+099: tactician
+100: valiant
+101: survivor
+102: cautious
+103: calm
+104: extreme
+105: conservative
+106: vicious
+107: The CPU's type is the one the game picked.
+108: The CPU fights as the Tactician type.
+109: The CPU fights as the Valiant type.
+110: The CPU fights as the Survivor type.
+111: The CPU fights as the Cautious type.
+112: The CPU fights as the Calm type.
+113: The CPU fights as the Extreme type.
+114: The CPU fights as the Conservative type.
+115: The CPU fights as the Vicious type.
+116: Normal
+117: Refill
+118: Infinite
+119: normal
+120: refill
+121: infinite
+122: HP as in a battle. A knockout fills it again.
+123: HP fills again at the refill time and never reaches 0.
+124: HP stays full.
+125: The maximum HP of the fighter's build.
+126: The maximum HP is 1,000.
+127: The maximum HP is 3,000.
+128: The maximum HP is 5,000.
+129: The maximum HP is 9,999.
+130: Bravery as in a battle.
+131: Bravery is set to 0 at the refill time.
+132: Bravery is set to 100 at the refill time.
+133: Bravery is set to 500 at the refill time.
+134: Bravery is set to 1,000 at the refill time.
+135: Bravery is set to 2,000 at the refill time.
+136: Bravery is set to 5,000 at the refill time.
+137: Bravery is set to 9,999 at the refill time.
+138: Full
+139: Empty
+140: full
+141: empty
+142: The EX gauge as in a battle.
+143: The EX gauge fills at the refill time.
+144: The EX gauge empties at the refill time.
+145: Level 1
+146: Does not drain
+147: level1
+148: The Assist gauge as in a battle.
+149: The Assist gauge is set to one level at the refill time.
+150: The Assist gauge fills at the refill time.
+151: The Assist gauge empties at the refill time.
+152: The Assist gauge does not drain over time.
+153: When the combo ends
+154: Only on reset
+155: The gauges are set again at once.
+156: The gauges are set again once a combo ends.
+157: The gauges are set only when the fight starts again.
+158: Swapped
+159: swapped
+160: The fighters start where the stage puts them.
+161: The fighters start in each other's places.
+162: You
+163: Opponent
+164: Both
+165: you
+166: opponent
+167: both
+168: No input display.
+169: Your inputs, on the left.
+170: The opponent's inputs, on the right (not the CPU's).
+171: Your inputs on the left, the opponent's on the right.
+172: On
+173: Your hits' Bravery and HP damage, at the top right.
+174: No damage info.
+175: Small
+176: Medium
+177: Large
+178: Original
+179: small
+180: medium
+181: large
+182: original
+183: The pause menu at 60% of the game's size.
+184: The pause menu at 70% of the game's size.
+185: The pause menu at 85% of the game's size.
+186: The pause menu at the game's own size.
+187: HP
+188: hp
+189: Max HP
+190: Bravery
+191: bravery
+192: EX gauge
+193: ex
+194: Assist gauge
+195: assist
+196: Pause
+197: Battle Setup
+198: Gauges
+199: Display
+200: Moves
+201: Change fighters
+202: Quitter l'entraînement
+203: Restore defaults
+204: Réinitialiser le meilleur combo
+205: Aucun meilleur combo pour l'instant.
+206: Save state
+207: Load state
+208: Keep the fight as it is now. Saving again replaces it.
+209: Go back to the state you saved.
+210: No state saved yet. Choose Save state first.
+211: Start the fight again. Select does the same.
+212: Leave this fight for the character select.
+213: Quitter l'entraînement et revenir au menu Combat.
+214: Your fighter
+215: Your assist
+216: Opponent's assist
+217: Stage
+218: Rules
+219: Judgment
+220: Apply and Reload
+221: Reset to Current
+222: This battle cannot be set up again.
+223: Set this tab back as it first was.
+224: OFF4
+225: UTF8
+226: Unknown attack
+227: neutral
+228: up
+229: down
+230: on the ground, 
+231: in the air, 
+232:  with the stick 
+233:  HP branch
+234:  Bravery branch
+235: Fighter 
+236: This battle's
+237: No Name
+238: EN
+239: text/
+240: Job
+241: Dark Knight
+242: Paladin
+243: Mode
+244: EX Mode
+245: Paradigm
+246: Commando
+247: Ravager
+248: Medic
+249: Form
+250: Form 
+251: Bravery on the ground: 
+252: Bravery in the air: 
+253: HP on the ground: 
+254: HP in the air: 
+255: , then 
+256: EX
+257: Assist
+258: Combo end
+259: On reset
+260: No drain
+261: Ground
+262: Air
+263: Changes are not applied until you choose Apply and Reload.
+264: Appuyez sur la manette
+265: Appuyez sur le clavier
+266: Press a button on the gamepad. Esc cancels.
+267: Press a key on the keyboard, or a mouse button. Esc cancels.
+268: Aucun
+269: The gamepad button that resets the best combo in the fight.
+270: The keyboard key that resets the best combo in the fight.
+271: Return to Game
+272: Retry
+273: Effacer le meilleur combo : 
+274: Réinit. combo (manette)
+275: Réinit. combo (clavier)
+276: The attacks used in 
+277: , the one in use now.
+278:     Branch
+279: : HP branch of 
+280: : Bravery branch of 
+281:  has no HP branch.
+282:  has no Bravery branch.
+283: HP branch of 
+284: Bravery branch of 
+285: HP attack 
+286: Bravery attack 
+287:  Equipped now.
+288: font heap
+289: font heap: none made
+290: you.
+291: opponent.
+292: Circle
+293: Cross
+294: Square
+295: Triangle
+296: gamepad button
+297: key
+298:  has no other 
+299: , so it keeps that one.
+300:  had that 
+301:  and has none now.
+302:  and is on 
+303:  now.
+304: That was a gamepad button. Use Reset combo (gamepad) for it.
+305: Appliquer et recharger
+306: Changer de combattants
+307: held at 0
+308: kept below the maximum
+309: State saved
+310: Choose
+311: Close
+312: Change
+313: Set
+314: Remove
+315: Next value
+316: Value before
+317: Choose an attack
+318: Change 
+319: Opponent's attacks
+320: Your attacks
+321: Default moveset
+322: Your attacks > 
+323: Opponent's attacks > 
+324: HP branch
+325: Bravery branch
+326: Equip
+327: Back
+328: Look
+329:  hit
+330:  hits
+331:  Bravery
+332:  HP
+333: Last hit: 
+334: Combo: 
+335:   Brave Break
+336: EX +
+337: , Assist +
+338: Assist +
+339: Best combo: 
+340: Meilleur combo réinitialisé
+341: Aucun meilleur combo
+342:  ph %d mode %d pad %08X pl %u
+343: no music plays
+344: none at the fight's start
+345: another track
+346: a read of it was on at the fight's start
+347: false
+348: , the sides swapped
+349: sceCtrl

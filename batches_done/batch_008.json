@@ -1,102 +1,402 @@
 [
-  {"id": "S00700", "fr": "F"},
-  {"id": "S00701", "fr": "G"},
-  {"id": "S00702", "fr": "H"},
-  {"id": "S00703", "fr": "Féroce"},
-  {"id": "S00704", "fr": "Tacticien"},
-  {"id": "S00705", "fr": "Vaillant"},
-  {"id": "S00706", "fr": "Prudent"},
-  {"id": "S00707", "fr": "Survivant"},
-  {"id": "S00708", "fr": "Calme"},
-  {"id": "S00709", "fr": "<U+0013> gils"},
-  {"id": "S00710", "fr": "<U+0013> PP"},
-  {"id": "S00711", "fr": "<U+0010>脁<U+FF81>Total récompenses d'ami :<U+001B>"},
-  {"id": "S00712", "fr": "<U+0010>脁<U+FF81>Gagnez des gils et des PP en<U+001B>"},
-  {"id": "S00713", "fr": "<U+0010>脁<U+FF81>livrant un<U+001B> <U+0010>膁<U+FF01>combat Fantôme<U+001B><U+0010>脁<U+FF81>.<U+001B>"},
-  {"id": "S00714", "fr": "BLA"},
-  {"id": "S00715", "fr": "CIE"},
-  {"id": "S00716", "fr": "BLE"},
-  {"id": "S00717", "fr": "VIO"},
-  {"id": "S00718", "fr": "VER"},
-  {"id": "S00719", "fr": "JAU"},
-  {"id": "S00720", "fr": "ORA"},
-  {"id": "S00721", "fr": "ROU"},
-  {"id": "S00722", "fr": "Éditer le message"},
-  {"id": "S00723", "fr": "Jeu A"},
-  {"id": "S00724", "fr": "Jeu B"},
-  {"id": "S00725", "fr": "Jeu C"},
-  {"id": "S00726", "fr": "Choisissez une icône de joueur."},
-  {"id": "S00727", "fr": "Modifiez le message affiché sur votre Carte Ami."},
-  {"id": "S00728", "fr": "Configurez un combattant fantôme seul ou en équipe."},
-  {"id": "S00729", "fr": "Éditer le message."},
-  {"id": "S00730", "fr": "Mot de passe accepté."},
-  {"id": "S00731", "fr": "Votre carte est désormais <U+0010>膁<U+FF01>spéciale<U+001B>."},
-  {"id": "S00732", "fr": "Votre carte n'est plus <U+0010>膁<U+FF01>spéciale<U+001B>."},
-  {"id": "S00733", "fr": "<U+0010>膁<U+FF01>Icône de joueur<U+001B> reçue !"},
-  {"id": "S00734", "fr": "<U+0010>膁<U+FF01><U+0018><U+001B> obtenu !"},
-  {"id": "S00735", "fr": "<U+0010>膁<U+FF01><U+001A><U+001B> obtenu !"},
-  {"id": "S00736", "fr": "Carte Ami reçue !"},
-  {"id": "S00737", "fr": "Nommez l'artefact."},
-  {"id": "S00738", "fr": "L'effet de <U+0018> a changé !"},
-  {"id": "S00739", "fr": "Cet artefact peut désormais être équipé !"},
-  {"id": "S00740", "fr": "Prix de vente : <U+0013> gils\nVendre cet objet ?"},
-  {"id": "S00741", "fr": "Prix de vente : <U+0013> gils\nCet objet est actuellement équipé.\nLe vendre quand même ?"},
-  {"id": "S00742", "fr": "<U+001E>␁<U+001E>━Regarder le match"},
-  {"id": "S00743", "fr": "Créez une salle et attendez d'autres joueurs,\nou recherchez une salle existante."},
-  {"id": "S00744", "fr": "Créer une salle (Perso)"},
-  {"id": "S00745", "fr": "Créer une salle (Prédéfini)"},
-  {"id": "S00746", "fr": "Rechercher une salle"},
-  {"id": "S00747", "fr": "Salles pour vos personnages personnalisés."},
-  {"id": "S00748", "fr": "Salles utilisant des personnages prédéfinis."},
-  {"id": "S00749", "fr": "Rechercher des salles créées par d'autres joueurs."},
-  {"id": "S00750", "fr": "Veuillez choisir un réglage de niveau."},
-  {"id": "S00751", "fr": "Niv. 100"},
-  {"id": "S00752", "fr": "Niv. 50"},
-  {"id": "S00753", "fr": "Niv. 20"},
-  {"id": "S00754", "fr": "Connexion..."},
-  {"id": "S00755", "fr": "Création de la salle..."},
-  {"id": "S00756", "fr": "Recherche d'une salle..."},
-  {"id": "S00757", "fr": "Lancer le combat d'équipe."},
-  {"id": "S00758", "fr": "Recherche de membres..."},
-  {"id": "S00759", "fr": "Équipe A"},
-  {"id": "S00760", "fr": "Équipe B"},
-  {"id": "S00761", "fr": "<U+0010>Ɓ<U+FF01>Impossible de lancer. Ajoutez des membres aux deux équipes.<U+001B>"},
-  {"id": "S00762", "fr": "Veuillez choisir un format de combat."},
-  {"id": "S00763", "fr": "Duel tournant (3 manches)"},
-  {"id": "S00764", "fr": "Duel tournant (5 manches)"},
-  {"id": "S00765", "fr": "Combats en format tournoi. L'équipe qui\nvainc le capitaine adverse l'emporte."},
-  {"id": "S00766", "fr": "3 manches de duels en 1 contre 1.\nL'équipe avec le plus de victoires gagne."},
-  {"id": "S00767", "fr": "5 manches de duels en 1 contre 1.\nL'équipe avec le plus de victoires gagne."},
-  {"id": "S00768", "fr": "Jeu D"},
-  {"id": "S00769", "fr": "Jeu E"},
-  {"id": "S00770", "fr": "Envoyer Carte Ami"},
-  {"id": "S00771", "fr": "Envoyer Quête originale"},
-  {"id": "S00772", "fr": "Importer une Carte Ami"},
-  {"id": "S00773", "fr": "Recevez des Cartes Ami ou Quêtes tout en envoyant votre Carte Ami."},
-  {"id": "S00774", "fr": "Recevez des Cartes Ami ou Quêtes tout en envoyant votre Quête originale."},
-  {"id": "S00775", "fr": "Importer et sauvegarder les données d'une Carte Ami."},
-  {"id": "S00776", "fr": "<U+0010>ā<U+FF81>Format de combat [Perso : <U+0013>]<U+001B>\nAccepter le défi et lancer le match ?"},
-  {"id": "S00777", "fr": "<U+0010>ā<U+FF81>Format de combat [Prédéfini <U+0013> : <U+0013>]<U+001B>\nAccepter le défi et lancer le match ?"},
-  {"id": "S00778", "fr": "Demande de duel [Équipe]"},
-  {"id": "S00779", "fr": "Exporter"},
-  {"id": "S00780", "fr": "Règles oui"},
-  {"id": "S00781", "fr": "Règles non"},
-  {"id": "S00782", "fr": "Fantôme"},
-  {"id": "S00783", "fr": "<U+001E>ⴁBonus de job"},
-  {"id": "S00784", "fr": "Vous consultez la Carte Ami de <U+0013>."},
-  {"id": "S00785", "fr": "Lancement du combat d'équipe avec ces membres."},
-  {"id": "S00786", "fr": "Confirmer les membres et lancer le combat d'équipe ?"},
-  {"id": "S00787", "fr": "Pas assez de joueurs pour lancer\nle combat d'équipe."},
-  {"id": "S00788", "fr": "Annuler la recherche de membres et\ncouper le sans-fil ?"},
-  {"id": "S00789", "fr": "Hôte"},
-  {"id": "S00790", "fr": "Format de combat"},
-  {"id": "S00791", "fr": "Entrer"},
-  {"id": "S00792", "fr": "Pressez <U+001E>老 pour demander l'accès à cette salle."},
-  {"id": "S00793", "fr": "<U+0010>Ɓ<U+FF01>Capacité maximale atteinte. Entrée impossible.<U+001B>"},
-  {"id": "S00794", "fr": "Vous avez rejoint la salle de <U+0013>.\nVeuillez patienter pendant la formation des équipes."},
-  {"id": "S00795", "fr": "<U+0013> choisit un format de combat.\nVeuillez patienter un instant."},
-  {"id": "S00796", "fr": "Spectateur : <U+0013>"},
-  {"id": "S00797", "fr": "Choisissez une équipe à rejoindre."},
-  {"id": "S00798", "fr": "Veuillez patienter pendant qu'un membre\ntermine sa sélection."},
-  {"id": "S00799", "fr": "Tous les réglages sont prêts.\nLe match débutera à la fin du compte à rebours."}
+  {
+    "id": "S00700",
+    "fr": "F"
+  },
+  {
+    "id": "S00701",
+    "fr": "G"
+  },
+  {
+    "id": "S00702",
+    "fr": "H"
+  },
+  {
+    "id": "S00703",
+    "fr": "Féroce"
+  },
+  {
+    "id": "S00704",
+    "fr": "Tacticien"
+  },
+  {
+    "id": "S00705",
+    "fr": "Vaillant"
+  },
+  {
+    "id": "S00706",
+    "fr": "Prudent"
+  },
+  {
+    "id": "S00707",
+    "fr": "Survivant"
+  },
+  {
+    "id": "S00708",
+    "fr": "Calme"
+  },
+  {
+    "id": "S00709",
+    "fr": "<U+0013> gils"
+  },
+  {
+    "id": "S00710",
+    "fr": "<U+0013> PP"
+  },
+  {
+    "id": "S00711",
+    "fr": "<U+0010>脁<U+FF81>Total récompenses d'ami :<U+001B>"
+  },
+  {
+    "id": "S00712",
+    "fr": "<U+0010>脁<U+FF81>Gagnez des gils et des PP en<U+001B>"
+  },
+  {
+    "id": "S00713",
+    "fr": "<U+0010>脁<U+FF81>livrant un<U+001B> <U+0010>膁<U+FF01>combat Fantôme<U+001B><U+0010>脁<U+FF81>.<U+001B>"
+  },
+  {
+    "id": "S00714",
+    "fr": "BLA"
+  },
+  {
+    "id": "S00715",
+    "fr": "CIE"
+  },
+  {
+    "id": "S00716",
+    "fr": "BLE"
+  },
+  {
+    "id": "S00717",
+    "fr": "VIO"
+  },
+  {
+    "id": "S00718",
+    "fr": "VER"
+  },
+  {
+    "id": "S00719",
+    "fr": "JAU"
+  },
+  {
+    "id": "S00720",
+    "fr": "ORA"
+  },
+  {
+    "id": "S00721",
+    "fr": "ROU"
+  },
+  {
+    "id": "S00722",
+    "fr": "Éditer le message"
+  },
+  {
+    "id": "S00723",
+    "fr": "Set A"
+  },
+  {
+    "id": "S00724",
+    "fr": "Set B"
+  },
+  {
+    "id": "S00725",
+    "fr": "Set C"
+  },
+  {
+    "id": "S00726",
+    "fr": "Choisissez une icône de joueur."
+  },
+  {
+    "id": "S00727",
+    "fr": "Modifiez le message affiché sur votre Carte Ami."
+  },
+  {
+    "id": "S00728",
+    "fr": "Configurez un combattant fantôme seul ou en équipe."
+  },
+  {
+    "id": "S00729",
+    "fr": "Éditer le message."
+  },
+  {
+    "id": "S00730",
+    "fr": "Mot de passe accepté."
+  },
+  {
+    "id": "S00731",
+    "fr": "Votre carte est désormais <U+0010>膁<U+FF01>spéciale<U+001B>."
+  },
+  {
+    "id": "S00732",
+    "fr": "Votre carte n'est plus <U+0010>膁<U+FF01>spéciale<U+001B>."
+  },
+  {
+    "id": "S00733",
+    "fr": "<U+0010>膁<U+FF01>Icône de joueur<U+001B> reçue !"
+  },
+  {
+    "id": "S00734",
+    "fr": "<U+0010>膁<U+FF01><U+0018><U+001B> obtenu !"
+  },
+  {
+    "id": "S00735",
+    "fr": "<U+0010>膁<U+FF01><U+001A><U+001B> obtenu !"
+  },
+  {
+    "id": "S00736",
+    "fr": "Carte Ami reçue !"
+  },
+  {
+    "id": "S00737",
+    "fr": "Nommez l'artefact."
+  },
+  {
+    "id": "S00738",
+    "fr": "L'effet de <U+0018> a changé !"
+  },
+  {
+    "id": "S00739",
+    "fr": "Cet artefact peut désormais être équipé !"
+  },
+  {
+    "id": "S00740",
+    "fr": "Prix de vente : <U+0013> gils\nVendre cet objet ?"
+  },
+  {
+    "id": "S00741",
+    "fr": "Prix de vente : <U+0013> gils\nCet objet est actuellement équipé.\nLe vendre quand même ?"
+  },
+  {
+    "id": "S00742",
+    "fr": "<U+001E>␁<U+001E>━Regarder le match"
+  },
+  {
+    "id": "S00743",
+    "fr": "Créez une salle et attendez d'autres joueurs,\nou recherchez une salle existante."
+  },
+  {
+    "id": "S00744",
+    "fr": "Créer une salle (Perso)"
+  },
+  {
+    "id": "S00745",
+    "fr": "Créer une salle (Prédéfini)"
+  },
+  {
+    "id": "S00746",
+    "fr": "Rechercher une salle"
+  },
+  {
+    "id": "S00747",
+    "fr": "Salles pour vos personnages personnalisés."
+  },
+  {
+    "id": "S00748",
+    "fr": "Salles utilisant des personnages prédéfinis."
+  },
+  {
+    "id": "S00749",
+    "fr": "Rechercher des salles créées par d'autres joueurs."
+  },
+  {
+    "id": "S00750",
+    "fr": "Veuillez choisir un réglage de niveau."
+  },
+  {
+    "id": "S00751",
+    "fr": "Niv. 100"
+  },
+  {
+    "id": "S00752",
+    "fr": "Niv. 50"
+  },
+  {
+    "id": "S00753",
+    "fr": "Niv. 20"
+  },
+  {
+    "id": "S00754",
+    "fr": "Connexion..."
+  },
+  {
+    "id": "S00755",
+    "fr": "Création de la salle..."
+  },
+  {
+    "id": "S00756",
+    "fr": "Recherche d'une salle..."
+  },
+  {
+    "id": "S00757",
+    "fr": "Lancer le combat d'équipe."
+  },
+  {
+    "id": "S00758",
+    "fr": "Recherche de membres..."
+  },
+  {
+    "id": "S00759",
+    "fr": "Équipe A"
+  },
+  {
+    "id": "S00760",
+    "fr": "Équipe B"
+  },
+  {
+    "id": "S00761",
+    "fr": "<U+0010>Ɓ<U+FF01>Impossible de lancer. Ajoutez des membres aux deux équipes.<U+001B>"
+  },
+  {
+    "id": "S00762",
+    "fr": "Veuillez choisir un format de combat."
+  },
+  {
+    "id": "S00763",
+    "fr": "Duel tournant (3 manches)"
+  },
+  {
+    "id": "S00764",
+    "fr": "Duel tournant (5 manches)"
+  },
+  {
+    "id": "S00765",
+    "fr": "Combats en format tournoi. L'équipe qui\nvainc le capitaine adverse l'emporte."
+  },
+  {
+    "id": "S00766",
+    "fr": "3 manches de duels en 1 contre 1.\nL'équipe avec le plus de victoires gagne."
+  },
+  {
+    "id": "S00767",
+    "fr": "5 manches de duels en 1 contre 1.\nL'équipe avec le plus de victoires gagne."
+  },
+  {
+    "id": "S00768",
+    "fr": "Set D"
+  },
+  {
+    "id": "S00769",
+    "fr": "Set E"
+  },
+  {
+    "id": "S00770",
+    "fr": "Envoyer Carte Ami"
+  },
+  {
+    "id": "S00771",
+    "fr": "Envoyer Quête originale"
+  },
+  {
+    "id": "S00772",
+    "fr": "Importer une Carte Ami"
+  },
+  {
+    "id": "S00773",
+    "fr": "Recevez des Cartes Ami ou Quêtes tout en envoyant votre Carte Ami."
+  },
+  {
+    "id": "S00774",
+    "fr": "Recevez des Cartes Ami ou Quêtes tout en envoyant votre Quête originale."
+  },
+  {
+    "id": "S00775",
+    "fr": "Importer et sauvegarder les données d'une Carte Ami."
+  },
+  {
+    "id": "S00776",
+    "fr": "<U+0010>ā<U+FF81>Format de combat [Perso : <U+0013>]<U+001B>\nAccepter le défi et lancer le match ?"
+  },
+  {
+    "id": "S00777",
+    "fr": "<U+0010>ā<U+FF81>Format de combat [Prédéfini <U+0013> : <U+0013>]<U+001B>\nAccepter le défi et lancer le match ?"
+  },
+  {
+    "id": "S00778",
+    "fr": "Demande de duel [Équipe]"
+  },
+  {
+    "id": "S00779",
+    "fr": "Exporter"
+  },
+  {
+    "id": "S00780",
+    "fr": "Règles oui"
+  },
+  {
+    "id": "S00781",
+    "fr": "Règles non"
+  },
+  {
+    "id": "S00782",
+    "fr": "Fantôme"
+  },
+  {
+    "id": "S00783",
+    "fr": "<U+001E>ⴁBonus de job"
+  },
+  {
+    "id": "S00784",
+    "fr": "Vous consultez la Carte Ami de <U+0013>."
+  },
+  {
+    "id": "S00785",
+    "fr": "Lancement du combat d'équipe avec ces membres."
+  },
+  {
+    "id": "S00786",
+    "fr": "Confirmer les membres et lancer le combat d'équipe ?"
+  },
+  {
+    "id": "S00787",
+    "fr": "Pas assez de joueurs pour lancer\nle combat d'équipe."
+  },
+  {
+    "id": "S00788",
+    "fr": "Annuler la recherche de membres et\ncouper le sans-fil ?"
+  },
+  {
+    "id": "S00789",
+    "fr": "Hôte"
+  },
+  {
+    "id": "S00790",
+    "fr": "Format de combat"
+  },
+  {
+    "id": "S00791",
+    "fr": "Entrer"
+  },
+  {
+    "id": "S00792",
+    "fr": "Pressez <U+001E>老 pour demander l'accès à cette salle."
+  },
+  {
+    "id": "S00793",
+    "fr": "<U+0010>Ɓ<U+FF01>Capacité maximale atteinte. Entrée impossible.<U+001B>"
+  },
+  {
+    "id": "S00794",
+    "fr": "Vous avez rejoint la salle de <U+0013>.\nVeuillez patienter pendant la formation des équipes."
+  },
+  {
+    "id": "S00795",
+    "fr": "<U+0013> choisit un format de combat.\nVeuillez patienter un instant."
+  },
+  {
+    "id": "S00796",
+    "fr": "Spectateur : <U+0013>"
+  },
+  {
+    "id": "S00797",
+    "fr": "Choisissez une équipe à rejoindre."
+  },
+  {
+    "id": "S00798",
+    "fr": "Veuillez patienter pendant qu'un membre\ntermine sa sélection."
+  },
+  {
+    "id": "S00799",
+    "fr": "Tous les réglages sont prêts.\nLe match débutera à la fin du compte à rebours."
+  }
 ]

@@ -20,6 +20,7 @@
 #include "d012_hud_scale.hpp"
 #include "d012_input.hpp"
 #include "d012_jecht_timing.hpp"
+#include "d012_guide_fr.hpp"
 #include "d012_labyrinth.hpp"
 #include "d012_training.hpp"
 #include "d012_math_check.hpp"
@@ -198,6 +199,7 @@ void register_extra_hle(portablekit::HleRegistrar &hle) {
     discord::install(hle);
     // Jecht timing (d012_jecht_timing.cpp): reads the pad the game read, so after the other wrappers.
     jecht_timing::install(hle);
+    guide_fr::install(hle);
     // Battle videos (d012_battle_video.cpp): the Video page's rows, and Save Video over the results.
     battle_video::install(hle);
     // Training mode (d012_training.cpp): for now its traces, after the other pad wrappers.

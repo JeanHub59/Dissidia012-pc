@@ -1,0 +1,837 @@
+{
+  "hash": "0xA8EB40B5",
+  "num_langs": 6,
+  "count": 166,
+  "entries": [
+    {
+      "id": 0,
+      "en": "Zidane.\nCheery as always, I see.",
+      "fr": "Zidane.\nToujours de bonne humeur, à ce que je vois."
+    },
+    {
+      "id": 1,
+      "en": "Kuja?\nWhy're you here?",
+      "fr": "Kuja ? Que fais-tu ici ?"
+    },
+    {
+      "id": 2,
+      "en": "Like you, I was summoned\nto this world as well.",
+      "fr": "Tout comme toi, j'ai été invoqué\nen ce monde."
+    },
+    {
+      "id": 3,
+      "en": "A poor pawn fated to battle.",
+      "fr": "Un pauvre pion destiné à combattre."
+    },
+    {
+      "id": 4,
+      "en": "You too, huh?",
+      "fr": "Toi aussi..."
+    },
+    {
+      "id": 5,
+      "en": "Seems we're bound to each other yet.\nUnfortunately...",
+      "fr": "On dirait que nos sorts sont encore liés.\nMalheureusement..."
+    },
+    {
+      "id": 6,
+      "en": "Hey, have you gone\nto see Cosmos yet?",
+      "fr": "Eh, es-tu déjà allé voir Cosmos ?"
+    },
+    {
+      "id": 7,
+      "en": "I've visited her...as I awoke\nsooner than you.",
+      "fr": "Je lui ai rendu visite... m'étant\nréveillé plus tôt que toi."
+    },
+    {
+      "id": 8,
+      "en": "I see... Guess we just need\nto do our thing then.",
+      "fr": "Je vois... J'imagine qu'il ne nous reste\nplus qu'à faire ce que nous avons à faire."
+    },
+    {
+      "id": 9,
+      "en": "But I gotta tell ya, I never thought I'd\nget dragged into a battle of the gods.",
+      "fr": "Il faut que je te dise ; jamais je n'aurais pensé\nque je serais entraîné dans un combat divin."
+    },
+    {
+      "id": 10,
+      "en": "We're in a different world and the\nothers are in the same boat as us.",
+      "fr": "On est dans un monde différent et les\nautres sont dans le même bateau que nous."
+    },
+    {
+      "id": 11,
+      "en": "There's even an idiot who pulled on\nmy tail since he's never seen one!",
+      "fr": "Il y a même un idiot qui a tiré sur ma\nqueue parce qu'il n'en avait jamais vu !"
+    },
+    {
+      "id": 12,
+      "en": "But I guess there's no helping it, huh?\nLet's end this quickly and head on home.",
+      "fr": "Mais on n'y peut rien, hein ? On doit vite mettre\nun terme à tout ça pour qu'on puisse rentrer."
+    },
+    {
+      "id": 13,
+      "en": "We don't have the time to deal with them. Our\nenemy is the god of discord, Chaos himself.",
+      "fr": "Nous n'avons pas le temps de nous occuper d'eux.\nChaos, dieu de la discorde, est notre ennemi."
+    },
+    {
+      "id": 14,
+      "en": "Chaos? You mean Chaos the god?\nBut he's got plenty of warriors, right?",
+      "fr": "Chaos ? Tu veux dire Chaos, le dieu ?\nMais il a plein de guerriers, non ?"
+    },
+    {
+      "id": 15,
+      "en": "It's pointless to face them head-on.\nChaos can quickly heal their wounds.",
+      "fr": "Ça ne sert à rien de les affronter directement.\nChaos peut facilement les soigner."
+    },
+    {
+      "id": 16,
+      "en": "You mean it's pointless to fight?",
+      "fr": "Tu veux dire que ça ne sert à rien de\ncombattre ?"
+    },
+    {
+      "id": 17,
+      "en": "Correct. That's why we must defeat Chaos himself.\nHis warriors will disappear if he falls.",
+      "fr": "Oui. Nous devons vaincre Chaos lui-même.\nSes guerriers disparaîtront s'il tombe."
+    },
+    {
+      "id": 18,
+      "en": "Disappear? That means...",
+      "fr": "Disparaîtront ? Tu veux dire..."
+    },
+    {
+      "id": 19,
+      "en": "Yes, you are the same.\nIt's over if Cosmos were to fall.",
+      "fr": "Oui, c'est pareil pour toi. Si Cosmos venait\nà être vaincue, tu disparaîtrais également."
+    },
+    {
+      "id": 20,
+      "en": "What the...\nThen we gotta get a move on!",
+      "fr": "Qu'est-ce que...\nAlors, on doit se dépêcher !"
+    },
+    {
+      "id": 21,
+      "en": "Yes, we need to start our preparations.\nI'll look for a path leading to Chaos―",
+      "fr": "Oui, nous devons commencer à nous préparer.\nJe vais chercher un moyen d'atteindre Chaos."
+    },
+    {
+      "id": 22,
+      "en": "Wait a second, Kuja.\nIsn't it dangerous to go alone?",
+      "fr": "Attends un peu, Kuja !\nN'est-ce pas dangereux d'y aller seul ?"
+    },
+    {
+      "id": 23,
+      "en": "I don't like working in a group.\nAnd others would get in the way.",
+      "fr": "Je n'aime pas travailler en groupe. Et les\nautres seraient en travers de mon chemin."
+    },
+    {
+      "id": 24,
+      "en": "I see...",
+      "fr": "Je vois..."
+    },
+    {
+      "id": 25,
+      "en": "You should gather comrades you can trust.\nI'll contact you once I find a safe route.",
+      "fr": "Rassemble des camarades de confiance. Une fois que\nj'aurais trouvé une voie sûre, je t'appellerai."
+    },
+    {
+      "id": 26,
+      "en": "Bid my regards―to the others.",
+      "fr": "Salue les autres pour moi !"
+    },
+    {
+      "id": 27,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 28,
+      "en": "Oh? If it isn't Kujie-coo!\nComing home at this hour?",
+      "fr": "Oh ? Mais c'est Kujinet !\nC'est à cette heure que tu rentres ?"
+    },
+    {
+      "id": 29,
+      "en": "You seem to go off much for someone\nwho claims to not want to fight.",
+      "fr": "Tu sembles beaucoup sortir pour quelqu'un\nqui dit ne pas vouloir combattre."
+    },
+    {
+      "id": 30,
+      "en": "You again.\nWhy do you pester me so?",
+      "fr": "Encore toi.\nPourquoi me harcèles-tu comme ça ?"
+    },
+    {
+      "id": 31,
+      "en": "Pester? I'm not pestering!\nI just have some questions...and suspicions...",
+      "fr": "Harceler ? Moi ? Mais pas du tout ! Je n'ai que\nquelques questions et quelques soupçons..."
+    },
+    {
+      "id": 32,
+      "en": "Really? But I won't talk to the likes of you.",
+      "fr": "Vraiment ? Sauf que je ne parle pas aux \ngens de ton espèce."
+    },
+    {
+      "id": 33,
+      "en": "Now where do you wander off to anyway?\nAnd why don't you fight anyone?",
+      "fr": "Vers où te diriges-tu, d'abord ?\nEt pourquoi ne combats-tu plus ?"
+    },
+    {
+      "id": 34,
+      "en": "I told you I won't oblige to your interrogation.\nAre those ears just grotesque ornaments?",
+      "fr": "Tes oreilles sont là pour la décoration ? Je t'ai\ndit que je ne répondrai pas à tes questions."
+    },
+    {
+      "id": 35,
+      "en": "Come on, let me in on your secret.\nI bet you're having tons of fun!",
+      "fr": "Allez, dis-moi ton secret !\nJe parie que tu t'amuses beaucoup !"
+    },
+    {
+      "id": 36,
+      "en": "Did you destroy something?\nOr did you destroy someone?",
+      "fr": "Tu as détruit quelque chose ?\nOu alors, tu as détruit quelqu'un ?"
+    },
+    {
+      "id": 37,
+      "en": "Plotting something fun now, aren't you? A plan to get\nrid of those Cosmos punks in one fell swoop?",
+      "fr": "Tu mijotes quelque chose, non ? Un plan pour virer\nces voyous de Cosmos d'un coup, pas vrai ?"
+    },
+    {
+      "id": 38,
+      "en": "You annoy me to no end.\nI detest your atrocious voice and words.",
+      "fr": "Tu m'agaces au plus haut point.\nJe déteste ta voix et tes paroles atroces."
+    },
+    {
+      "id": 39,
+      "en": "If you insist on continuing that sour tone\nof yours... I'll rip your throat out!",
+      "fr": "Si tu persistes à me parler sur ce ton...\nJe te tranche la gorge !"
+    },
+    {
+      "id": 40,
+      "en": "Oh, how frightening! But you'd rip my throat out\neven if I was quiet, now wouldn't you?",
+      "fr": "Oh, comme j'ai peur ! Mais tu me trancherais la\ngorge même si je me taisais, pas vrai ?"
+    },
+    {
+      "id": 41,
+      "en": "What?",
+      "fr": "Quoi ?"
+    },
+    {
+      "id": 42,
+      "en": "Nothing...\nI'll be on my way now, goodbye!",
+      "fr": "Rien...\nJ'y vais, au revoir !"
+    },
+    {
+      "id": 43,
+      "en": "Those Cosmos clowns seem to be up to something...\nSomething about receiving powers―",
+      "fr": "Ces clowns de Cosmos semblent comploter quelque\nchose... sur le fait de recevoir du pouvoir."
+    },
+    {
+      "id": 44,
+      "en": "But we have adorably eccentric puppets,\nthe manikins, on our side...",
+      "fr": "Mais nous avons d'adorables pantins excentriques,\nles Manikins, de notre côté..."
+    },
+    {
+      "id": 45,
+      "en": "Hehehe, seems I'm in for a ton of fun\nthis time around!",
+      "fr": "Hé hé hé ! On dirait que je vais beaucoup\nm'amuser ce coup-ci !"
+    },
+    {
+      "id": 46,
+      "en": "I thought it best\nto inform you...",
+      "fr": "J'ai pensé qu'il valait mieux\nt'informer..."
+    },
+    {
+      "id": 47,
+      "en": "That runt who says he doesn't want to fight seems\nto be plotting a grand plan behind our backs.",
+      "fr": "Cet avorton qui dit qu'il ne veut pas se battre semble\nmijoter quelque chose derrière notre dos."
+    },
+    {
+      "id": 48,
+      "en": "This better be important.",
+      "fr": "Il vaudrait mieux que ce soit important."
+    },
+    {
+      "id": 49,
+      "en": "Don't get your scepter in a rut!\nSeems he's befriended some Cosmos goons.",
+      "fr": "Tu me fatigues avec ton sceptre ! Il semble bien\ns'entendre avec les guerriers de Cosmos !"
+    },
+    {
+      "id": 50,
+      "en": "I'm sure that he's planning to trick those\nidiots and beat them all in one fell swoop.",
+      "fr": "Je suis sûr qu'il envisage de piéger ces idiots\net de les battre tous d'un seul coup."
+    },
+    {
+      "id": 51,
+      "en": "And if that's the case, we can't\njust sit idly by and not help out.",
+      "fr": "Et si c'est le cas, nous ne pouvons rester\nassis à ne rien faire. Nous devons l'aider."
+    },
+    {
+      "id": 52,
+      "en": "We should prepare for the\nstrike and watch over him.",
+      "fr": "Nous devrions nous préparer à l'attaque\net surveiller ses arrières."
+    },
+    {
+      "id": 53,
+      "en": "Keep close watch over him?\nHm, so another is working with Cosmos.",
+      "fr": "Rester proches et surveiller ses arrières ?\nMmm, encore un qui travaille pour Cosmos."
+    },
+    {
+      "id": 54,
+      "en": "Yes, exactly!\nIf his plan were on the verge of failure...",
+      "fr": "Oui, exactement !\nCar si son plan était sur le point d'échouer..."
+    },
+    {
+      "id": 55,
+      "en": "We should lend a hand to\nensure his success.",
+      "fr": "Nous devrions lui donner un coup\nde main pour assurer son succès."
+    },
+    {
+      "id": 56,
+      "en": "Hm? Well, if it isn't Kefka's puppet.\nWhat are you doing here alone?",
+      "fr": "Hum ? Tiens, mais voilà le pantin de Kefka.\nQue fais-tu ici seule ?"
+    },
+    {
+      "id": 57,
+      "en": "Cosmos's warriors will arrive shortly, yet you\nplan to wait here till your master's return?",
+      "fr": "Les guerriers de Cosmos vont bientôt arriver et tu\nveux rester ici jusqu'au retour de ton maître ?"
+    },
+    {
+      "id": 58,
+      "en": "You are not in possession of any emotions anyway;\njust a pawn serving her master's orders?",
+      "fr": "Tu ne ressens rien de toute façon. Tu n'es qu'un pion\nobéissant aux ordres de son maître, non ?"
+    },
+    {
+      "id": 59,
+      "en": "Hmph, amusing.\nI wonder...",
+      "fr": "Mmm, amusant.\nJe me demande..."
+    },
+    {
+      "id": 60,
+      "en": "If I place a spell on you,\nthat would make me your master, no?",
+      "fr": "Si je jette un sort sur toi, ça ferait\nde moi ton maître, non ?"
+    },
+    {
+      "id": 61,
+      "en": "I can picture his face now. The fool wishing for\ndestruction destroyed by the likes of you.",
+      "fr": "J'imagine déjà sa tête... Cet idiot avide de destruction\nse faisant détruire par ceux de ton espèce !"
+    },
+    {
+      "id": 62,
+      "en": "So, do you plan to follow that\nharlequin's orders till death?",
+      "fr": "Alors, tu comptes suivre les ordres\nde cet arlequin jusqu'à la mort ?"
+    },
+    {
+      "id": 63,
+      "en": "Hmph, I've changed my mind.",
+      "fr": "Mmm, j'ai changé d'avis."
+    },
+    {
+      "id": 64,
+      "en": "Let's show your master my\npowers in another fashion.",
+      "fr": "Montrons à ton maître mes pouvoirs\nsous un autre angle !"
+    },
+    {
+      "id": 65,
+      "en": "I shall break the bonds that tie you―\nHis spell that confines you internally.",
+      "fr": "Je briserai les liens qui t'attachent et\nce sort qui t'emprisonne de l'intérieur."
+    },
+    {
+      "id": 66,
+      "en": "...",
+      "fr": "..."
+    },
+    {
+      "id": 67,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 68,
+      "en": "That no-good brat!!!",
+      "fr": "Quelle bonne à rien !!"
+    },
+    {
+      "id": 69,
+      "en": "My spell isn't working!\nIt's definitely not as effective!!!",
+      "fr": "Mon sort ne fonctionne pas !\nIl n'est vraiment plus aussi efficace !"
+    },
+    {
+      "id": 70,
+      "en": "I don't want to fight...",
+      "fr": "Je ne veux pas combattre..."
+    },
+    {
+      "id": 71,
+      "en": "Shut it, sweetcakes!\nWhat good are you if you don't fight!?",
+      "fr": "La ferme, ma jolie !\nÀ quoi servirais-tu si tu ne combattais pas ?!"
+    },
+    {
+      "id": 72,
+      "en": "Gr... I've got to place a stronger spell on the dame.\nAs for him...",
+      "fr": "Grrr... Maintenant, je dois jeter un sort plus fort\nsur la dame. Quant à lui..."
+    },
+    {
+      "id": 73,
+      "en": "He and his black thong are going to regret this!",
+      "fr": "Lui et son futal noire vont le regretter !"
+    },
+    {
+      "id": 74,
+      "en": "Having a rough day, Kefka?",
+      "fr": "Tu passes une mauvaise journée, Kefka ?"
+    },
+    {
+      "id": 75,
+      "en": "Huh? Oh, Your Majesty,\nyou've come at a great time.",
+      "fr": "Hein ? Oh, c'est toi, Majesté.\nTu tombes à pic."
+    },
+    {
+      "id": 76,
+      "en": "Wait there till I finish with her!\nI've got some important business with you!",
+      "fr": "Attends ici que j'en aie fini avec elle !\nJ'ai de grands projets pour toi !"
+    },
+    {
+      "id": 77,
+      "en": "Hm? She's regained herself...\nI can take her if she's proving too bothersome.",
+      "fr": "Hein ? Elle a repris connaissance... Je peux me\ncharger d'elle si elle s'avère trop gênante."
+    },
+    {
+      "id": 78,
+      "en": "Her will is suppressing your spell...\nSeems your prized spell has met its match.",
+      "fr": "Sa volonté réprime ton sort... On dirait que\nton précieux sort a trouvé son maître."
+    },
+    {
+      "id": 79,
+      "en": "Would you stop with the\ncriticism already!?",
+      "fr": "Tu peux arrêter tes critiques\nà la noix !"
+    },
+    {
+      "id": 80,
+      "en": "Listen up! I've decided to\nhelp that spoony bard.",
+      "fr": "Écoute ! J'ai décidé d'aider cet\nimbécile de barde."
+    },
+    {
+      "id": 81,
+      "en": "Lend me a hand. I'll show both of you a\nsplendid display of utter betrayal...",
+      "fr": "Filez-moi un coup de main ! Je vais vous faire une\npetite démonstration de trahison absolue..."
+    },
+    {
+      "id": 82,
+      "en": "Kuja! You're just in time. \nI was just telling these guys―",
+      "fr": "Kuja ! Tu tombes bien ! J'étais\nen train de leur raconter..."
+    },
+    {
+      "id": 83,
+      "en": "Zidane. I can't stay and chat, \nso let me get straight to the point.",
+      "fr": "Zidane. Je ne peux rester discuter, alors\nje vais aller droit au but."
+    },
+    {
+      "id": 84,
+      "en": "What's going on?",
+      "fr": "Que se passe-t-il ?"
+    },
+    {
+      "id": 85,
+      "en": "I need to scout out things on my own for a while.",
+      "fr": "J'ai besoin d'examiner la situation par moi-même\npendant un moment."
+    },
+    {
+      "id": 86,
+      "en": "Are you gonna be okay by yourself?",
+      "fr": "Ça va aller tout seul ?"
+    },
+    {
+      "id": 87,
+      "en": "Once I've discovered their plans, I will return.",
+      "fr": "Je reviendrai quand j'aurai découvert\nce qu'ils trament..."
+    },
+    {
+      "id": 88,
+      "en": "So, Zidane. This is the Cosmos warrior \nwe've heard so much about but never seen?",
+      "fr": "Alors, Zidane. Voilà le guerrier de Cosmos dont\nnous avons tant entendu parler, mais jamais vu."
+    },
+    {
+      "id": 89,
+      "en": "You gentlemen should really be on the move. \nThink I'll take my own advice...",
+      "fr": "Vous feriez bien d'y aller.\nJe pense que je vais en faire de même."
+    },
+    {
+      "id": 90,
+      "en": "Hold on. Not so fast.",
+      "fr": "Attends ! Pas si vite !"
+    },
+    {
+      "id": 91,
+      "en": "Come on, Squall...",
+      "fr": "Enfin, Squall..."
+    },
+    {
+      "id": 92,
+      "en": "My, my, what a formidable gathering. \nHoping to ambush one of your enemies, perhaps?",
+      "fr": "Ouah, quel rassemblement formidable ! Vous\nespérez monter une embuscade contre vos ennemis ?"
+    },
+    {
+      "id": 93,
+      "en": "Zidane, take your companions and go―",
+      "fr": "Zidane, pars avec tes compagnons..."
+    },
+    {
+      "id": 94,
+      "en": "You're the one known as Kuja? \nHero of harmony, and chosen of Cosmos.",
+      "fr": "Tu es celui que l'on nomme Kuja ?\nHéros de l'harmonie, élu de Cosmos."
+    },
+    {
+      "id": 95,
+      "en": "What are you...?",
+      "fr": "Mais qu'est-ce que... ?"
+    },
+    {
+      "id": 96,
+      "en": "There is no escape. \nYou will not leave this place alive.",
+      "fr": "Il n'y a pas d'issue.\nTu ne quitteras pas ce lieu vivant."
+    },
+    {
+      "id": 97,
+      "en": "Er...",
+      "fr": "Hem..."
+    },
+    {
+      "id": 98,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 99,
+      "en": "Prepaaare to meet your doooooom!\nBut wait. I count one, two, three versus four.",
+      "fr": "Préparez-vous à mouriiiiiiir ! Une petite seconde...\nIl y en a un, deux, trois contre quatre."
+    },
+    {
+      "id": 100,
+      "en": "We seem to be outnumbered.\nNot fair, not fair! Call in the reinforcements!",
+      "fr": "Nous ne sommes pas assez nombreux. Ce n'est\npas juste ! Appelez les renforts !"
+    },
+    {
+      "id": 101,
+      "en": "Ladies and gentlemen, let's hear a warm round\nof applause for the awe-inspiring manikins!",
+      "fr": "Mesdames et messieurs, veuillez applaudir comme\nil se doit les formidables Manikins !"
+    },
+    {
+      "id": 102,
+      "en": "Come on in then, don't be shy! Now then, my\nbeauties! Don't forget tomorrow is payday,",
+      "fr": "En avant, mes jolis ! Ne soyez pas timides !\nN'oubliez pas que demain c'est jour de paie !"
+    },
+    {
+      "id": 103,
+      "en": "Kuja! Look out!",
+      "fr": "Kuja ! Attention !"
+    },
+    {
+      "id": 104,
+      "en": "What's this? How deliciously odd.",
+      "fr": "Qu'est-ce que c'est que ça ?\nC'est délicieusement étrange."
+    },
+    {
+      "id": 105,
+      "en": "They would never think of harming we comrades \nin chaos, but should be chomping at the bit",
+      "fr": "Ils ne feraient jamais fait de mal à leurs\ncamarades de discorde, mais devraient avoir hâte..."
+    },
+    {
+      "id": 106,
+      "en": "to take a bite out of any hero of harmony.\nWhy, pray tell, did they choose to pass you by?",
+      "fr": "de s'en prendre aux héros de l'harmonie. Alors,\nva savoir pourquoi ils ont choisi de t'ignorer."
+    },
+    {
+      "id": 107,
+      "en": "A traitor. I knew it.",
+      "fr": "Un traître. Je le savais."
+    },
+    {
+      "id": 108,
+      "en": "Quite the performance. \nHave you been rehearsing that all day?",
+      "fr": "Quelle performance !\nVous avez répété toute la journée ?"
+    },
+    {
+      "id": 109,
+      "en": "Such a shame. \nIt seems you'll perish here after all.",
+      "fr": "Quel dommage ! On dirait que\nvous allez périr ici après tout."
+    },
+    {
+      "id": 110,
+      "en": "Kuja...?",
+      "fr": "Kuja... ?"
+    },
+    {
+      "id": 111,
+      "en": "Ready your weapons if you don't want to die.",
+      "fr": "Prépare tes armes si tu ne veux pas mourir !"
+    },
+    {
+      "id": 112,
+      "en": "What're you talking about?\nYou were lying to us this whole time?",
+      "fr": "De quoi parles-tu ?\nTu nous as menti pendant tout ce temps ?"
+    },
+    {
+      "id": 113,
+      "en": "Yes, I believe that's the term.",
+      "fr": "Oui, c'est bien ça."
+    },
+    {
+      "id": 114,
+      "en": "It's going well, don't you think?",
+      "fr": "Ça se passe bien, tu ne trouves pas ?"
+    },
+    {
+      "id": 115,
+      "en": "I appreciate the thought, Kefka.",
+      "fr": "C'est gentil de ta part, Kefka."
+    },
+    {
+      "id": 116,
+      "en": "I am more than a match for these three fools.",
+      "fr": "Ces trois imbéciles ne peuvent rien contre moi."
+    },
+    {
+      "id": 117,
+      "en": "That certainly was an interesting show. \nHowever, your antics go too far.",
+      "fr": "C'était un spectacle très intéressant.\nCela dit, tes bouffonneries vont trop loin."
+    },
+    {
+      "id": 118,
+      "en": "It was not beneficial for us \nto cooperate with your plan.",
+      "fr": "Le fait de t'aider ne nous a rien\napporté..."
+    },
+    {
+      "id": 119,
+      "en": "You endangered your fellow warriors, \nand risked the destruction of our divine master―",
+      "fr": "Tu as mis tes compagnons d'armes en danger et\nrisqué la destruction de notre divin maître..."
+    },
+    {
+      "id": 120,
+      "en": "Seems like you underestimated \nthat annoying harlequin.",
+      "fr": "On dirait que tu as sous-estimé\nce pénible arlequin."
+    },
+    {
+      "id": 121,
+      "en": "This time you escape with a warning.",
+      "fr": "Ce coup-ci, tu t'en tires avec un avertissement."
+    },
+    {
+      "id": 122,
+      "en": "If you so much as think of dragging me \ninto such a foolish scheme again,",
+      "fr": "Si tu comptes encore m'entraîner\ndans un plan aussi stupide..."
+    },
+    {
+      "id": 123,
+      "en": "I will use all the power at my disposal―\nto crush you like a bug.",
+      "fr": "j'utiliserai tout le pouvoir dont je\ndispose pour t'écraser comme un insecte."
+    },
+    {
+      "id": 124,
+      "en": "Don't pay any mind to \nthose blabbering old villains.",
+      "fr": "Ne prête pas attention à ces vieux\nbandits bavards."
+    },
+    {
+      "id": 125,
+      "en": "I was most impressed with \nyour mischievous machinations.",
+      "fr": "J'ai été très impressionné par\ntes odieuses machinations..."
+    },
+    {
+      "id": 126,
+      "en": "I'm sure next time will prove the charm.",
+      "fr": "Je suis sûr que la prochaine fois,\nça fonctionnera à merveille."
+    },
+    {
+      "id": 127,
+      "en": "Oh, don't patronize me.",
+      "fr": "Oh, ne me traite pas avec\ncondescendance !"
+    },
+    {
+      "id": 128,
+      "en": "Oh relax would you, I'm not being patronizing.",
+      "fr": "Oh, relax ! Je ne te traite pas\navec condescendance."
+    },
+    {
+      "id": 129,
+      "en": "If you don't want to fight, then that's up to you. \nYour original plan is still stunning.",
+      "fr": "Si tu ne veux pas combattre, ça te regarde.\nTon plan d'origine est toujours épatant."
+    },
+    {
+      "id": 130,
+      "en": "Take a dash of nostalgic memories \nmixed with a dollop of half-dead Kuja,",
+      "fr": "Prenez un zeste de souvenirs nostalgiques\nmélangés à une cuillerée de Kuja demi-mort..."
+    },
+    {
+      "id": 131,
+      "en": "and I'm sure those emotional monkeys \ncan be fooled into believing you again.",
+      "fr": "Et je suis sûr que ces canailles émotives\nretomberont dans le panneau..."
+    },
+    {
+      "id": 132,
+      "en": "Sounds like you have it all figured out for me.",
+      "fr": "On dirait que tu as tout prévu..."
+    },
+    {
+      "id": 133,
+      "en": "Were you really so upset? You think \nI let them slip through my fingers?",
+      "fr": "Tu étais vraiment inquiet ? Tu pensais que je\nles laisserais me glisser entre les doigts ?"
+    },
+    {
+      "id": 134,
+      "en": "If that's the case, then you can simply force me \nto battle until you're satisfied.",
+      "fr": "Si c'est le cas, tu peux simplement me forcer\nà combattre jusqu'à ce que tu sois satisfait."
+    },
+    {
+      "id": 135,
+      "en": "After all, I've lost any reason to stay out \nof this conflict thanks to you.",
+      "fr": "Après tout, j'ai perdu toute raison de rester\nà distance de ce conflit grâce à toi."
+    },
+    {
+      "id": 136,
+      "en": "Oh yes, I meant to ask you, Kefka.",
+      "fr": "Ah oui, je voulais te demander, Kefka."
+    },
+    {
+      "id": 137,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 138,
+      "en": "Oh never mind, it's unlikely your enchantments will \nhave faded. How silly of me to worry for you. Ridiculous.",
+      "fr": "Oh, oublie ça ! C'est peu probable que tes sorts se\nsoient estompés. Je suis bête de m'inquiéter pour toi !"
+    },
+    {
+      "id": 139,
+      "en": "Hmph. You've perfected the bad loser act at least. \nBut don't you dare think this is over.",
+      "fr": "Tu as au moins été parfait dans le rôle du mauvais\nperdant. Mais n'ose pas croire que c'est fini."
+    },
+    {
+      "id": 140,
+      "en": "The real show? \nThat will come after you lose to a Cosmos crony.",
+      "fr": "Le vrai spectacle ? Il aura lieu après que\ntu auras perdu contre un sbire de Cosmos."
+    },
+    {
+      "id": 141,
+      "en": "So, we gotta face Chaos, was it?\nWe just gotta beat his cronies, right?",
+      "fr": "Donc, il faut qu'on affronte Chaos, hein ?\nOn doit juste vaincre ses copains, c'est ça ?"
+    },
+    {
+      "id": 142,
+      "en": "I would ask you to get out of my way...but I guess\nthere's no use in asking you to do anything.",
+      "fr": "Je te demanderais bien de dégager de mon chemin,\nmais j'imagine que ça ne sert à rien."
+    },
+    {
+      "id": 143,
+      "en": "I wouldn't be able to stand being some\nidiot's pawn―without will or emotion.",
+      "fr": "Je ne supporterais pas d'être le pion d'un\ncrétin, dénué de volonté et d'émotion."
+    },
+    {
+      "id": 144,
+      "en": "Whether you possess a will depends on you.\nGo forth to wherever your feet lead you.",
+      "fr": "Il ne tient qu'à toi de faire preuve de volonté\net d'aller là où tes pas te mèneront..."
+    },
+    {
+      "id": 145,
+      "en": "Something nefarious is afoot. \nI believe our opponents are up to something.",
+      "fr": "Tout cela ne me dit rien de bon...\nNos adversaires manigancent quelque chose."
+    },
+    {
+      "id": 146,
+      "en": "I would advise against making enemies \nwithin our ranks if you wish to survive.",
+      "fr": "Je te déconseille de te faire des ennemis\ndans nos rangs si tu veux survivre."
+    },
+    {
+      "id": 147,
+      "en": "The fact that you...let them get away...",
+      "fr": "Le fait que tu les aies\nlaissés s'échapper..."
+    },
+    {
+      "id": 148,
+      "en": "We'll make a demigod of discord of you yet.",
+      "fr": "On va faire de toi un demi-dieu de la discorde."
+    },
+    {
+      "id": 149,
+      "en": "Your little puppet― \nTerra, wasn't it?―how is she doing?",
+      "fr": "Ta petite marionnette... Terra, c'est ça ?\nComment va-t-elle ?"
+    },
+    {
+      "id": 150,
+      "en": "And I will be there the whole time, \nwatching while you fail.",
+      "fr": "Et je serai là du début à la fin,\npour te regarder échouer."
+    },
+    {
+      "id": 151,
+      "en": "How do we know for sure you're on our side?",
+      "fr": "Comment pouvons-nous être sûrs que tu es de notre\ncôté ?"
+    },
+    {
+      "id": 152,
+      "en": "let's earn those coins.\nBeat those Cosmos cronies into a bloody pulp!",
+      "fr": "Allons gagner notre dû ! Réduisez\nces sbires de Cosmos en bouillie !"
+    },
+    {
+      "id": 153,
+      "en": "These manikins were born \nto bash on Cosmos's cohorts.",
+      "fr": "Ces Manikins ont été conçus pour battre\nles cohortes de Cosmos."
+    },
+    {
+      "id": 154,
+      "en": "But, no. Could it be? Surely you're not...",
+      "fr": "Mais non. Se pourrait-il ?\nTu n'es quand même pas..."
+    },
+    {
+      "id": 155,
+      "en": "Or perhaps you'd prefer to just tuck tail \nand scamper away into the shadows?",
+      "fr": "Ou peut-être préfères-tu t'enfuir,\nla queue entre les jambes ?"
+    },
+    {
+      "id": 156,
+      "en": "But you can pack up your little puppets.",
+      "fr": "Mais tu peux ranger tes petits pantins."
+    },
+    {
+      "id": 157,
+      "en": "such fatal flaws in your design.",
+      "fr": "Ton plan avait des défauts fatals."
+    },
+    {
+      "id": 158,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 159,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 160,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 161,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 162,
+      "en": "...is most regrettable.",
+      "fr": "est plus que regrettable."
+    },
+    {
+      "id": 163,
+      "en": "I'm merely suggesting you take a more \nactive role in this conflict.",
+      "fr": "Je suggère simplement que tu tiennes\nun rôle plus actif dans ce conflit."
+    },
+    {
+      "id": 164,
+      "en": "It can still work!",
+      "fr": "Ça peut encore marcher !"
+    },
+    {
+      "id": 165,
+      "en": "The plan began with deceit, then came entrapment,\nand now finally merciless slaughter.",
+      "fr": "Je vous ai dupés, puis je vous ai piégés et à\nprésent, je vais vous massacrer sans pitié !"
+    }
+  ]
+}

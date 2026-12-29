@@ -1,0 +1,567 @@
+{
+  "hash": "0x21D982D7",
+  "num_langs": 6,
+  "count": 112,
+  "entries": [
+    {
+      "id": 0,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 1,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 2,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 3,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 4,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 5,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 6,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 7,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 8,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 9,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 10,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 11,
+      "en": "Oh, you crack me up! \n\"Don't want to fight...\" she says!",
+      "fr": "Oh, tu me fais mourir de rire !\n« Je ne veux pas me battre » qu'elle dit !"
+    },
+    {
+      "id": 12,
+      "en": "Who are you and what did you do to \nthe girl who was having such a blast",
+      "fr": "Qui es-tu et qu'as-tu fait à la\nfille qui s'amusait tellement..."
+    },
+    {
+      "id": 13,
+      "en": "beating the pulp out of people?",
+      "fr": "en battant les gens comme plâtre ?"
+    },
+    {
+      "id": 14,
+      "en": "I didn't... I don't...",
+      "fr": "Je n'ai pas... Je ne..."
+    },
+    {
+      "id": 15,
+      "en": "Huh? That's that girl.",
+      "fr": "Hein ? C'est cette fille."
+    },
+    {
+      "id": 16,
+      "en": "Listen, you're a vicious beast. With vicious\npower, meant for mayhem and destruction!",
+      "fr": "Tu n'es qu'une bête vicieuse. Avec un pouvoir\nvicieux dédié au chaos et à la destruction."
+    },
+    {
+      "id": 17,
+      "en": "Now tell me, how is a person like that \ngoing to decide she \"doesn't want to fight\"?",
+      "fr": "Alors, dis-moi... Comment se fait-il qu'une fille\ncomme toi décide qu'elle « ne veut pas combattre » ?"
+    },
+    {
+      "id": 18,
+      "en": "You better straighten up, missy, \nor I'll hafta teach you a lesson!",
+      "fr": "Tu ferais bien de te redresser, miss,\nou bien je vais te donner une leçon !"
+    },
+    {
+      "id": 19,
+      "en": "Please don't...",
+      "fr": "De grâce..."
+    },
+    {
+      "id": 20,
+      "en": "It seems like they're arguing with each other.",
+      "fr": "On dirait qu'ils se disputent."
+    },
+    {
+      "id": 21,
+      "en": "Yeah... I think I better keep out of it.",
+      "fr": "Oui... Il vaut mieux ne pas s'en mêler."
+    },
+    {
+      "id": 22,
+      "en": "Alright... So much for Mr. Nice Kefka.",
+      "fr": "Très bien... Adieu M. Kefka le gentil."
+    },
+    {
+      "id": 23,
+      "en": "Sorry, babe. \nI only hurt you because you make me!",
+      "fr": "Désolé, ma jolie.\nJe ne te fais du mal que parce que tu m'y obliges !"
+    },
+    {
+      "id": 24,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 25,
+      "en": "Hey, leave 'er alone!",
+      "fr": "Eh, laisse-la tranquille !"
+    },
+    {
+      "id": 26,
+      "en": "Who? What? When-where-why?",
+      "fr": "Qui ? Quoi ? Où, quand, comment, pourquoi ?"
+    },
+    {
+      "id": 27,
+      "en": "Can't you see when someone's busy? \nRun along and play now!",
+      "fr": "Tu ne vois pas quand quelqu'un est occupé ?\nDégage et va jouer !"
+    },
+    {
+      "id": 28,
+      "en": "I'll say it again, \njust in case you didn't hear me the first time:",
+      "fr": "Je vais le répéter, au cas où tu ne m'aurais\npas entendu la première fois."
+    },
+    {
+      "id": 29,
+      "en": "leave that girl alone.",
+      "fr": "Laisse cette fille tranquille."
+    },
+    {
+      "id": 30,
+      "en": "Right.",
+      "fr": "Très bien."
+    },
+    {
+      "id": 31,
+      "en": "In that case, play DEAD!",
+      "fr": "Dans ce cas, on va jouer\nà qui meurt le premier !"
+    },
+    {
+      "id": 32,
+      "en": "And here I thought you were just \nanother prepubescent pretty boy...",
+      "fr": "Et moi qui croyais que tu n'étais qu'un autre\ngamin sans poil au menton..."
+    },
+    {
+      "id": 33,
+      "en": "Incredible! \nThat's the most fun I've had in minutes!",
+      "fr": "Incroyable ! Je ne me suis pas autant\namusé depuis plusieurs minutes !"
+    },
+    {
+      "id": 34,
+      "en": "Hey, snap out of it! We gotta go!",
+      "fr": "Eh, réagis ! On doit y aller !"
+    },
+    {
+      "id": 35,
+      "en": "Huh?",
+      "fr": "Hein ?"
+    },
+    {
+      "id": 36,
+      "en": "Hm?",
+      "fr": "Hum ?"
+    },
+    {
+      "id": 37,
+      "en": "We'll finish this next time!",
+      "fr": "On terminera ça la prochaine fois !"
+    },
+    {
+      "id": 38,
+      "en": "For now, I'm just gonna take the girl.\nCatch ya later.",
+      "fr": "Pour le moment, je vais juste emmener la fille.\nÀ plus tard."
+    },
+    {
+      "id": 39,
+      "en": "Yeah, it's been a pleasure! \n...Wait, you're―WHAT!?",
+      "fr": "Ce fut un plaisir !\nAttends... Tu... QUOI ?!"
+    },
+    {
+      "id": 40,
+      "en": "Well fine, you just go on and \ntake her with you then!",
+      "fr": "Très bien, continue et\nemmène-la, alors !"
+    },
+    {
+      "id": 41,
+      "en": "After all, she always comes running straight \nback into my arms anyway. What do I care?",
+      "fr": "Après tout, elle finit toujours par me\nretomber dans les bras. Peu m'importe !"
+    },
+    {
+      "id": 42,
+      "en": "Go on! Scram! Cheeky brat, that one... \nThinks he can just waltz in and (mumble)...",
+      "fr": "Allez ! File ! Quel garnement insolent... !\nIl croit qu'il peut débarquer ici et..."
+    },
+    {
+      "id": 43,
+      "en": "Phew... \nThis should be far enough away they won't find us.",
+      "fr": "Ouf... Nous devons être assez loin ;\nils ne nous trouveront pas."
+    },
+    {
+      "id": 44,
+      "en": "Oh, hey! I'm Vaan. And you are...?",
+      "fr": "Oh, au fait ! Je suis Vaan. Qui es-tu... ?"
+    },
+    {
+      "id": 45,
+      "en": "Okay...",
+      "fr": "O.K."
+    },
+    {
+      "id": 46,
+      "en": "You're...one of Cosmos's warriors.",
+      "fr": "Tu es... l'un des guerriers de Cosmos."
+    },
+    {
+      "id": 47,
+      "en": "Hm? Ah, yeah, I am.",
+      "fr": "Mmm ? Oui, en effet."
+    },
+    {
+      "id": 48,
+      "en": "Then, please...kill me.",
+      "fr": "Alors, de grâce... tue-moi."
+    },
+    {
+      "id": 49,
+      "en": "Huh?",
+      "fr": "Hein ?"
+    },
+    {
+      "id": 50,
+      "en": "I don't want to fight anymore.",
+      "fr": "Je ne veux plus combattre."
+    },
+    {
+      "id": 51,
+      "en": "I don't want to hurt people, or destroy \nthings anymore. So please!",
+      "fr": "Je ne veux plus blesser des gens ni détruire\ndes choses. Je t'en prie !"
+    },
+    {
+      "id": 52,
+      "en": "Couldn't you just stop fighting, \nand not use your powers?",
+      "fr": "Mais tu ne peux pas simplement... arrêter de\nte battre et ne pas utiliser tes pouvoirs ?"
+    },
+    {
+      "id": 53,
+      "en": "I mean, that's gotta be better \nthan the alternative.",
+      "fr": "C'est quand même mieux que l'autre\nalternative."
+    },
+    {
+      "id": 54,
+      "en": "What do you mean? I'm...\nYou're my enemy. Aren't you?",
+      "fr": "Que veux-tu dire ? Je...\nTu es mon ennemi. N'est-ce pas ?"
+    },
+    {
+      "id": 55,
+      "en": "People are people aren't they? \nIt doesn't matter what \"side\" you're on.",
+      "fr": "Une personne est une personne, non ?\nPeu importe de quel clan tu es."
+    },
+    {
+      "id": 56,
+      "en": "Back there, it uh...\nit looked like you were in trouble.",
+      "fr": "Là-bas, on aurait dit, euh...\nque tu avais des problèmes."
+    },
+    {
+      "id": 57,
+      "en": "So I did what I thought was right \nand got you out.",
+      "fr": "Alors, j'ai fait ce qui me semblait\njuste et je t'ai sortie de là."
+    },
+    {
+      "id": 58,
+      "en": "I mean, I knew you were \non the other side, but...",
+      "fr": "Eh bien, je savais que tu étais\nde l'autre clan, mais..."
+    },
+    {
+      "id": 59,
+      "en": "What difference does that make, ya know?",
+      "fr": "Mais quelle différence ça fait ?"
+    },
+    {
+      "id": 60,
+      "en": "You...don't care?",
+      "fr": "Tu... t'en fiches ?"
+    },
+    {
+      "id": 61,
+      "en": "Nah, not really. \nIt doesn't change anything, does it?",
+      "fr": "Non, pas vraiment.\nÇa ne change rien, non ?"
+    },
+    {
+      "id": 62,
+      "en": "What does you being in trouble have to do \nwith Chaos or Cosmos?",
+      "fr": "En quoi tes problèmes ont-ils quelque chose\nà voir avec Chaos et Cosmos ?"
+    },
+    {
+      "id": 63,
+      "en": "Well, I mean we're both soldiers, \nand we were summoned here to fight.",
+      "fr": "Eh bien, nous sommes tous les deux soldats\net nous avons été appelés pour combattre."
+    },
+    {
+      "id": 64,
+      "en": "Okay. Sure, we were summoned here to fight.",
+      "fr": "O.K. Effectivement, nous avons été invoqués\npour combattre ici."
+    },
+    {
+      "id": 65,
+      "en": "But that doesn't mean I'm just gonna \nthrow away what I believe in.",
+      "fr": "Mais ça ne veut pas dire que je vais\nabandonner tout ce en quoi je crois."
+    },
+    {
+      "id": 66,
+      "en": "I decided to help you \nbecause that's what I wanted to do.",
+      "fr": "J'ai décidé de t'aider parce que c'était\nce que j'avais envie de faire."
+    },
+    {
+      "id": 67,
+      "en": "And I have no intention of hurting you. \nThat's not me.",
+      "fr": "Et je n'ai nulle intention de te blesser.\nÇa ne me ressemble pas."
+    },
+    {
+      "id": 68,
+      "en": "Listen...don't think about things so hard, alright?",
+      "fr": "Écoute, ne réfléchis pas trop comme ça, d'accord ?"
+    },
+    {
+      "id": 69,
+      "en": "You don't wanna end up just doing \nwhatever people tell you to, do you?",
+      "fr": "Tu ne veux pas terminer comme un pantin\nqui fait ce qu'on lui dit de faire, non ?"
+    },
+    {
+      "id": 70,
+      "en": "You're different from me. You're strong.",
+      "fr": "Tu es différent de moi. Tu es fort."
+    },
+    {
+      "id": 71,
+      "en": "You can make your own decisions.",
+      "fr": "Tu peux prendre tes propres décisions."
+    },
+    {
+      "id": 72,
+      "en": "You already have. You don't want to fight.",
+      "fr": "Mais tu l'as déjà fait.\nTu ne veux plus te battre."
+    },
+    {
+      "id": 73,
+      "en": "My own...decisions.",
+      "fr": "Mes propres... décisions."
+    },
+    {
+      "id": 74,
+      "en": "This battle's gonna be over before you know it.",
+      "fr": "Ce combat sera terminé avant même\nque tu l'aies réalisé."
+    },
+    {
+      "id": 75,
+      "en": "And I can already tell you \nCosmos is gonna be the winner.",
+      "fr": "Et je peux déjà te dire que Cosmos\nsera victorieuse."
+    },
+    {
+      "id": 76,
+      "en": "Once Chaos is outta the picture, \nthings oughta settle down a little bit.",
+      "fr": "Une fois que Chaos sera hors du paysage,\nles choses vont se stabiliser."
+    },
+    {
+      "id": 77,
+      "en": "And then we'll all be able to go home, right?",
+      "fr": "Et ensuite, on pourra tous rentrer chez nous ?"
+    },
+    {
+      "id": 78,
+      "en": "Go somewhere safe and hide out \nuntil all this is over.",
+      "fr": "Va te cacher quelque part de sûr\njusqu'à ce que tout ceci soit fini."
+    },
+    {
+      "id": 79,
+      "en": "Somewhere where you won't have to fight.",
+      "fr": "Quelque part où tu n'auras pas à combattre."
+    },
+    {
+      "id": 80,
+      "en": "What?",
+      "fr": "Quoi ?"
+    },
+    {
+      "id": 81,
+      "en": "I'll come and find you before we go to fight Chaos.",
+      "fr": "Je viendrai te chercher avant que\nnous allions combattre Chaos."
+    },
+    {
+      "id": 82,
+      "en": "Then you can come back to see \nCosmos with the rest of us.",
+      "fr": "Ensuite, tu pourras venir voir\nCosmos avec nous tous."
+    },
+    {
+      "id": 83,
+      "en": "To see...Cosmos?",
+      "fr": "Voir... Cosmos ?"
+    },
+    {
+      "id": 84,
+      "en": "Yeah. If you become one of her warriors, you should be\nable to go back to wherever you came from too.",
+      "fr": "Oui. Si tu deviens l'un de ses guerriers, tu devrais,\ntoi aussi, pouvoir retourner de là d'où tu viens."
+    },
+    {
+      "id": 85,
+      "en": "Anyway, I better get going.",
+      "fr": "Bref, il faut que j'y aille."
+    },
+    {
+      "id": 86,
+      "en": "I've still got some fighting left to do.",
+      "fr": "J'ai encore quelques combats à faire."
+    },
+    {
+      "id": 87,
+      "en": "Find somewhere to lay low. \nI'll be back for you.",
+      "fr": "Trouve un endroit où te faire oublier.\nJe reviendrai te chercher."
+    },
+    {
+      "id": 88,
+      "en": "Vaan...",
+      "fr": "Vaan..."
+    },
+    {
+      "id": 89,
+      "en": "Yeah? What is it?",
+      "fr": "Oui ? Qu'y a-t-il ?"
+    },
+    {
+      "id": 90,
+      "en": "My name's...Terra.",
+      "fr": "Je m'appelle... Terra."
+    },
+    {
+      "id": 91,
+      "en": "Nice to meet you, Terra!",
+      "fr": "Ravi de t'avoir rencontré, Terra !"
+    },
+    {
+      "id": 92,
+      "en": "Vaan said...",
+      "fr": "Vaan a dit..."
+    },
+    {
+      "id": 93,
+      "en": "\"You can make your own decisions.\nYou already have. You don't want to fight.\"",
+      "fr": "« Tu peux prendre tes propres décisions. Mais\ntu l'as déjà fait. Tu ne veux plus te battre. »"
+    },
+    {
+      "id": 94,
+      "en": "Is that truly...my will?",
+      "fr": "Est-ce réellement... ma volonté ?"
+    },
+    {
+      "id": 95,
+      "en": "Those are...",
+      "fr": "Ce sont..."
+    },
+    {
+      "id": 96,
+      "en": "Manikins? Where are they―\nThey're headed straight for Cosmos's throne!",
+      "fr": "Des Manikins ? Que sont-ils... ?\nIls se dirigent droit vers le trône de Cosmos !"
+    },
+    {
+      "id": 97,
+      "en": "Cosmos's warriors will fall\nif she does... Vaan!",
+      "fr": "Les guerriers de Cosmos tomberont\navec elle... Vaan !"
+    },
+    {
+      "id": 98,
+      "en": "Hold!",
+      "fr": "Attends !"
+    },
+    {
+      "id": 99,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 100,
+      "en": "Could it be she was sparring with manikins?",
+      "fr": "Se pourrait-il qu'elle se battait avec des Manikins ?"
+    },
+    {
+      "id": 101,
+      "en": "It may well be so.",
+      "fr": "On le dirait bien."
+    },
+    {
+      "id": 102,
+      "en": "Perhaps she was wounded \nand wandered here unknowingly.",
+      "fr": "Peut-être a-t-elle été blessée\net a-t-elle erré ici accidentellement."
+    },
+    {
+      "id": 103,
+      "en": "But...why?",
+      "fr": "Mais... Pourquoi ?"
+    },
+    {
+      "id": 104,
+      "en": "I sense a strong conviction in her.",
+      "fr": "Je sens une grande foi en elle."
+    },
+    {
+      "id": 105,
+      "en": "She no longer wishes to fight. \nShe wants peace.",
+      "fr": "Elle ne veut plus se battre.\nElle veut la paix."
+    },
+    {
+      "id": 106,
+      "en": "Cosmos... \nYou realize this girl is a warrior of Chaos?",
+      "fr": "Cosmos...\nTu réalises que cette fille est une guerrière de Chaos ?"
+    },
+    {
+      "id": 107,
+      "en": "Yes. But even so, she is also a warrior \nwho longs to bring an end to this long war.",
+      "fr": "Oui. Mais même si c'est le cas, elle est aussi une\nguerrière qui rêve de mettre un terme à ce long conflit."
+    },
+    {
+      "id": 108,
+      "en": "I do not wish that dream to be extinguished.",
+      "fr": "Je ne veux pas que ce rêve s'éteigne."
+    },
+    {
+      "id": 109,
+      "en": "Rest child, until you are well.",
+      "fr": "Repose-toi, mon enfant, jusqu'à ce que tu\nsois sur pied."
+    },
+    {
+      "id": 110,
+      "en": "When you awaken, you can choose a new path...\nof your own, free will.",
+      "fr": "Quand tu te réveilleras, tu pourras choisir une\nnouvelle voie... par ta propre volonté."
+    },
+    {
+      "id": 111,
+      "en": "Terra...",
+      "fr": "Terra..."
+    }
+  ]
+}

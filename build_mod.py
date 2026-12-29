@@ -1,4 +1,4 @@
-import json
+﻿import json
 import re
 import re
 import struct
@@ -326,22 +326,22 @@ GLOSSARY_RULES = [
     (re.compile(r"\bmoogles\b"), "mogs"),
     (re.compile(r"\bMoogle\b"), "Mog"),
     (re.compile(r"\bmoogle\b"), "mog"),
-    (re.compile(r"\bWorld of Darkness\b", re.I), "Monde des Ténèbres"),
+    (re.compile(r"\bWorld of Darkness\b", re.I), "Monde des TÃ©nÃ¨bres"),
     (re.compile(r"\bLand of Discord\b", re.I), "Terre de la Discorde"),
     (re.compile(r"\bAssists\b"), "Soutiens"),
     (re.compile(r"\bAssist\b"), "Soutien"),
     (re.compile(r"\bOld Chaos Shrine\b", re.I), "Temple du Chaos"),
     (re.compile(r"\bLunar Subterrane\b", re.I), "Souterrain lunaire"),
-    (re.compile(r"\bPlanet's Core\b", re.I), "Cœur de la Planète"),
+    (re.compile(r"\bPlanet's Core\b", re.I), "CÅ“ur de la PlanÃ¨te"),
     (re.compile(r"\bCrystal World\b", re.I), "Monde de Cristal"),
-    (re.compile(r"\bDream's End\b", re.I), "Bout du Rêve"),
+    (re.compile(r"\bDream's End\b", re.I), "Bout du RÃªve"),
     (re.compile(r"\bEdge of Madness\b", re.I), "Confins de la Folie"),
-    (re.compile(r"\bEmpyreal Paradox\b", re.I), "Paradoxe empyréen"),
+    (re.compile(r"\bEmpyreal Paradox\b", re.I), "Paradoxe empyrÃ©en"),
     (re.compile(r"\bOrphan's Cradle\b", re.I), "Berceau d'Orphan"),
-    (re.compile(r"\bPhantom Train\b", re.I), "Train Fantôme"),
+    (re.compile(r"\bPhantom Train\b", re.I), "Train FantÃ´me"),
     (re.compile(r"\bCrystal Tower\b", re.I), "Tour de Cristal"),
     (re.compile(r"\bKefka's Tower\b", re.I), "Tour de Kefka"),
-    (re.compile(r"\bUltimecia's Castle\b", re.I), "Château d'Ultimecia"),
+    (re.compile(r"\bUltimecia's Castle\b", re.I), "ChÃ¢teau d'Ultimecia"),
     # Corrections des mots manquants / coquilles de la VF Square Enix
     (re.compile(r"\bconfond\s+pas\s+(lui|elle|eux|elles|moi|toi|nous|vous)\b", re.I), r"confonds pas avec \1"),
     (re.compile(r"\bconfonds\s+pas\s+(lui|elle|eux|elles|moi|toi|nous|vous)\b", re.I), r"confonds pas avec \1"),
@@ -350,8 +350,8 @@ GLOSSARY_RULES = [
     (re.compile(r"\bTout\s+les\b"), "Tous les"),
     (re.compile(r"\btoute\s+les\b"), "toutes les"),
     (re.compile(r"\bToute\s+les\b"), "Toutes les"),
-    (re.compile(r"\bun\s+espèce\b"), "une espèce"),
-    (re.compile(r"\bUn\s+espèce\b"), "Une espèce"),
+    (re.compile(r"\bun\s+espÃ¨ce\b"), "une espÃ¨ce"),
+    (re.compile(r"\bUn\s+espÃ¨ce\b"), "Une espÃ¨ce"),
     (re.compile(r"  +"), " "),
 ]
 
@@ -519,7 +519,7 @@ def main():
         json.dumps({
             "format": 1,
             "id": "traduction-fr",
-            "name": "Traduction Française",
+            "name": "Traduction FranÃ§aise",
             "version": "1.0",
             "package": "package"
         }, indent=2, ensure_ascii=False),
@@ -751,7 +751,7 @@ def main():
         p8_bin = by_crc_dir / '80005D29.bin'
         if p8_bin.exists():
             r8 = p8_bin.read_bytes()
-            for si in (1, 2, 4, 6, 7, 8, 9, 10, 11):
+            for si in (0, 1, 2, 4, 6, 7, 8, 9, 10, 11):
                 _, o8, s8, _ = struct.unpack_from('<IIII', r8, 16 + si * 16)
                 m8_subs[si] = r8[o8:o8+s8]
         # 2) Patcher les tables mlng des menus pause (1A216977, 7C4AB0C6, 80005D29, AB48541C, AFD32F13, B53F4068, B811C3CE)
@@ -773,7 +773,7 @@ def main():
                     ch = craw[s_off:s_off+s_sz]
                     if ch[:4] == b'mlng':
                         rep[si] = patch_mlng_to_clean_fr(ch, pe_map)
-                    elif si == 3:
+                    elif si in (0, 3):
                         s3_items = ct.read_table(ch)
                         new_s3 = [encode_u16_tagged(pe_map[decode_u16_tagged(x)]) if (isinstance(x, bytes) and decode_u16_tagged(x) in pe_map) else x for x in s3_items]
                         rep[si] = write_table_sequential(new_s3)
@@ -817,3 +817,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

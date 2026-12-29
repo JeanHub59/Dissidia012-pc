@@ -337,7 +337,7 @@
   {
     "id": "P3_EXTRA_067",
     "en": "Win without taking damage (KP+2)",
-    "fr": "Gagner sans subir de dégâts (KP+2)"
+    "fr": "Gagner sans subir de dégâts (PK+2)"
   },
   {
     "id": "P3_EXTRA_068",
@@ -387,12 +387,12 @@
   {
     "id": "P3_EXTRA_077",
     "en": "Win battle (KP+2)",
-    "fr": "Remporter le combat (KP+2)"
+    "fr": "Remporter le combat (PK+2)"
   },
   {
     "id": "P3_EXTRA_078",
     "en": "Win battle (KP+3)",
-    "fr": "Remporter le combat (KP+3)"
+    "fr": "Remporter le combat (PK+3)"
   },
   {
     "id": "P3_EXTRA_079",
@@ -407,7 +407,7 @@
   {
     "id": "P3_EXTRA_081",
     "en": "Win within 20 seconds (KP+2)",
-    "fr": "Gagner en moins de 20 s (KP+2)"
+    "fr": "Gagner en moins de 20 s (PK+2)"
   },
   {
     "id": "P3_EXTRA_082",
@@ -417,7 +417,7 @@
   {
     "id": "P3_EXTRA_083",
     "en": "Booster acc. multiplier ≧ 8x (KP+1)",
-    "fr": "Multiplicateur d'acc. ≧ 8x (KP+1)"
+    "fr": "Multiplicateur d'acc. ≧ 8x (PK+1)"
   },
   {
     "id": "P3_EXTRA_084",
@@ -427,7 +427,7 @@
   {
     "id": "P3_EXTRA_085",
     "en": "Keep foe's booster acc. multiplier at 1.0 (KP+1)",
-    "fr": "Maintenir le multiplicateur ennemi à 1,0 (KP+1)"
+    "fr": "Maintenir le multiplicateur ennemi à 1,0 (PK+1)"
   },
   {
     "id": "P3_EXTRA_086",

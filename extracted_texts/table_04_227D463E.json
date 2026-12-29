@@ -1,0 +1,457 @@
+{
+  "hash": "0x227D463E",
+  "num_langs": 6,
+  "count": 90,
+  "entries": [
+    {
+      "id": 0,
+      "en": "I accept your challenge.\nI've always yearned to test your skills...",
+      "fr": "Je relève le défi. J'ai toujours eu envie\nde mettre tes aptitudes à l'épreuve..."
+    },
+    {
+      "id": 1,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 2,
+      "en": "Now, let me teach you what\na true battle is!",
+      "fr": "Maintenant, je vais t'apprendre\nles bases d'un vrai combat."
+    },
+    {
+      "id": 3,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 4,
+      "en": "Don't be so timid―\nLet's go!",
+      "fr": "Ne sois pas si timide...\nAllons-y !"
+    },
+    {
+      "id": 5,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 6,
+      "en": "You have some nerve choosing me.\nI shall not go lightly.",
+      "fr": "Tu as l'outrecuidance de me choisir ?\nSache que je n'y irai pas de main morte !"
+    },
+    {
+      "id": 7,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 8,
+      "en": "You want to spar against me?\nAlright, gimme everything you got!",
+      "fr": "Tu veux te battre contre moi ? Très bien,\nmontre-moi ce que tu as dans le ventre !"
+    },
+    {
+      "id": 9,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 10,
+      "en": "Oh? You wish to test our strength?",
+      "fr": "Oh ? Tu souhaites éprouver ma force ?"
+    },
+    {
+      "id": 11,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 12,
+      "en": "So, you are set on facing me?",
+      "fr": "Alors comme ça, tu veux m'affronter ?"
+    },
+    {
+      "id": 13,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 14,
+      "en": "Must I show you my powers for you to\nunderstand?",
+      "fr": "Dois-je te montrer mes pouvoirs pour\nque tu comprennes ?"
+    },
+    {
+      "id": 15,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 16,
+      "en": "I've been \"mimicking\" everyone's moves,\nbut I'm the only one who can \"Mimic\" others!",
+      "fr": "J'ai imité les coups de tout le monde... \nJe suis le seul à pouvoir le faire !"
+    },
+    {
+      "id": 17,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 18,
+      "en": "What do all you fools think I am?",
+      "fr": "Non, mais pour qui me prenez-vous,\nbande d'imbéciles ?"
+    },
+    {
+      "id": 19,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 20,
+      "en": "I've found something to believe in;\nthat's why I won't waver anymore.",
+      "fr": "Je crois désormais en quelque chose.\nC'est pour ça que je n'hésiterai plus !"
+    },
+    {
+      "id": 21,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 22,
+      "en": "Come out, come out, wherever you are!\nNo need to be shy now!",
+      "fr": "Montre-toi ! Sors de ta cachette !\nAllons, ne sois pas timide !"
+    },
+    {
+      "id": 23,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 24,
+      "en": "...I'd rather avoid\nsenseless battle.",
+      "fr": "Je préférerais éviter un combat\ndénué de sens."
+    },
+    {
+      "id": 25,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 26,
+      "en": "What could I possibly gain\nfrom fighting against you?",
+      "fr": "Quel intérêt pourrais-je avoir\nà me battre contre toi ?"
+    },
+    {
+      "id": 27,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 28,
+      "en": "How annoying...",
+      "fr": "Comme c'est exaspérant..."
+    },
+    {
+      "id": 29,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 30,
+      "en": "Come to be swallowed by the throes of\ntime?",
+      "fr": "Tu cherches à te faire absorber\npar les affres du temps ?"
+    },
+    {
+      "id": 31,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 32,
+      "en": "What? You don't need my help?\nThen...let's have a race!",
+      "fr": "Quoi ? Tu n'as pas besoin de mon aide ?\nAlors... Faisons la course !"
+    },
+    {
+      "id": 33,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 34,
+      "en": "I am the lead role. Be grateful that you\neven get to perform alongside me.",
+      "fr": "Je joue le rôle principal. Tu as l'honneur\nde te produire à mes côtés."
+    },
+    {
+      "id": 35,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 36,
+      "en": "I'm up for a scrimmage!",
+      "fr": "Je suis prêt pour la bagarre !"
+    },
+    {
+      "id": 37,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 38,
+      "en": "Hey, nice timing, kid.\nWould ya mind sparring with me?",
+      "fr": "Eh, tu tombes à pic, toi !\nÇa te dit de te battre contre moi ?"
+    },
+    {
+      "id": 39,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 40,
+      "en": "Steel yourself for a wicked fright!\nI shall set your pants alight!",
+      "fr": "Blinde-toi pour un combat des plus piquants !\nTu vas devoir me prouver ton talent !"
+    },
+    {
+      "id": 41,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 42,
+      "en": "You dare decline assistance?\nThen I'll face you with all my might.",
+      "fr": "Tu oses refuser mon aide ? Alors,\nje vais t'affronter de toute ma force."
+    },
+    {
+      "id": 43,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 44,
+      "en": "You're fine with me not holding back?",
+      "fr": "Ça te va que je ne me retienne pas ?"
+    },
+    {
+      "id": 45,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 46,
+      "en": "You wanna face me? Fine!\nI'll make you regret this!",
+      "fr": "Tu veux m'affronter ? Très bien !\nJe vais te faire regretter ça !"
+    },
+    {
+      "id": 47,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 48,
+      "en": "You wanna see my skills that much?\nAlright, then here I come!",
+      "fr": "Tu veux à ce point voir mes aptitudes ?\nTrès bien, admire !"
+    },
+    {
+      "id": 49,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 50,
+      "en": "You want a match and not assistance?\nUnderstood, then I will do my best.",
+      "fr": "Tu veux un combat plutôt que mon aide ?\nCompris, je vais faire de mon mieux."
+    },
+    {
+      "id": 51,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 52,
+      "en": "I'll not stop you from fighting alone.\nHowever, you must be prepared.",
+      "fr": "Je ne vais pas t'empêcher de combattre.\nCependant, tu dois te préparer."
+    },
+    {
+      "id": 53,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 54,
+      "en": "I won't hold back, so you better\ngive me your best shot!",
+      "fr": "Je ne vais pas me retenir, alors tu\nferais bien de donner ton maximum !"
+    },
+    {
+      "id": 55,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 56,
+      "en": "Awesome! I'll take you on!",
+      "fr": "Génial ! Je t'affronte quand tu veux !"
+    },
+    {
+      "id": 57,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 58,
+      "en": "Hahaha! Helping others isn't my style!\nYou ready? 'Cause here I come!",
+      "fr": "Ha ha ha ! Aider les autres, c'est pas\nmon style ! Ça y est ? Car me voilà !"
+    },
+    {
+      "id": 59,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 60,
+      "en": "This is a tumultuous path,\nbut not one that is insurmountable.",
+      "fr": "C'est un chemin mouvementé, mais\nqui n'a rien d'insurmontable."
+    },
+    {
+      "id": 61,
+      "en": "Call me if you're in a bind.\nI'll cover you.",
+      "fr": "Appelle-moi si tu es dans le pétrin !\nJe serai là pour toi."
+    },
+    {
+      "id": 62,
+      "en": "So you've made it this far, huh?\nI won't make any mistakes!",
+      "fr": "Alors, tu as réussi à arriver jusqu'ici, hein ?\nJe ne vais faire aucune erreur !"
+    },
+    {
+      "id": 63,
+      "en": "I won't waver any longer.\nI made a promise...",
+      "fr": "Je ne vais plus hésiter.\nJ'ai fait une promesse..."
+    },
+    {
+      "id": 64,
+      "en": "Gimme everything you got! There's\nno going back now!",
+      "fr": "Donne-moi tout ce que tu as dans le ventre !\nTu ne peux reculer maintenant !"
+    },
+    {
+      "id": 65,
+      "en": "I'm fine now...\nLet's fight together.",
+      "fr": "Je vais bien à présent...\nBattons-nous !"
+    },
+    {
+      "id": 66,
+      "en": "I choose this path and I'll\nsee it through to the end...",
+      "fr": "J'ai choisi cette voie et j'irai\njusqu'au bout..."
+    },
+    {
+      "id": 67,
+      "en": "If something happens... No, call\nme immediately if you're in a bind.",
+      "fr": "Si quelque chose arrive... Non, appelle-moi\nimmédiatement si tu es dans le pétrin."
+    },
+    {
+      "id": 68,
+      "en": "Things can't end this way, right?\nI won't let things end in a tragedy!",
+      "fr": "Ça ne peut se terminer ainsi. Je ne vais\npas laisser ça se terminer en tragédie !"
+    },
+    {
+      "id": 69,
+      "en": "It's been a long pilgrimage, huh?\nLet's pep up and go full-speed ahead!",
+      "fr": "Ce fut un long périple, hein ?\nContinuons et allons de l'avant !"
+    },
+    {
+      "id": 70,
+      "en": "A newly summoned warrior... I shall\nassist if you seek to unlock gateways.",
+      "fr": "Un guerrier fraîchement invoqué... Je\nt'aiderai si tu veux détruire des portails."
+    },
+    {
+      "id": 71,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 72,
+      "en": "Want me to help? Do you? Do you!?\nAlright, but I'll destroy you, too!",
+      "fr": "Tu veux que j'aide ? Vraiment ? Vraiment ?!\nTrès bien, mais je vais te détruire aussi !"
+    },
+    {
+      "id": 73,
+      "en": "Characters in gateways are chosen at random, but\nthey can be used as Assists like normal.",
+      "fr": "Les personnages des Gateways sont choisis\nau hasard. On les utilise comme Assists."
+    },
+    {
+      "id": 74,
+      "en": "<U+0010>膁<U+FF01>A battle piece disappears after being engaged in\nbattle.<U+001B> Face them before opening a gateway.",
+      "fr": "<U+0010>膁<U+FF01>Un pion disparaît après avoir été défié<U+001B>.\nDéfiez-le avant de déverrouiller un Gateway."
+    },
+    {
+      "id": 75,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 76,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 77,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 78,
+      "en": "We are incompatible, you and I... I'll\nshow no mercy if you heedlessly approach.",
+      "fr": "On est incompatibles, toi et moi... Je serai\nsans pitié si tu t'avances imprudemment."
+    },
+    {
+      "id": 79,
+      "en": "You want to know about Cosmos and Chaos?\nSorry, but I don't know much myself...",
+      "fr": "Tu veux savoir pour Cosmos et Chaos ?\nDésolé, mais je ne sais pas trop non plus..."
+    },
+    {
+      "id": 80,
+      "en": "Ask the moogles outside about that, would you?\nWe're just here to help or fight.",
+      "fr": "Demande aux Moogles à l'extérieur, O.K. ?\nNous, on est ici pour aider ou combattre."
+    },
+    {
+      "id": 81,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 82,
+      "en": "Who...are you? Imitating me's\nnot gonna help you out one bit!",
+      "fr": "Qui... es-tu ? M'imiter ne va pas\nt'aider d'un pouce !"
+    },
+    {
+      "id": 83,
+      "en": "Wait, young lady, behind me you should stay.\nThis looks not like a manikin, I dare to say.",
+      "fr": "Attends, jeune fille, reste derrière moi.\nÇa ne ressemble pas à un Manikin, ma foi."
+    },
+    {
+      "id": 84,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 85,
+      "en": "A fight against myself is what you expect?\nA worthy challenge I am inclined to accept!",
+      "fr": "Un combat contre moi, c'est ce que tu\nveux ? Un défi valable, relever je peux !"
+    },
+    {
+      "id": 86,
+      "en": null,
+      "fr": null
+    },
+    {
+      "id": 87,
+      "en": "Engaging white symbols triggers battles against\n<U+0010>脁<U+FF81>a carbon copy of a party member<U+001B>.",
+      "fr": "Défier les symboles blancs déclenchent des\ncombats contre <U+0010>脁<U+FF81>une copie d'un équipier<U+001B>."
+    },
+    {
+      "id": 88,
+      "en": "These cannot be chained with other battle pieces,\nso be careful if you plan on using chain skills.",
+      "fr": "Les combats ne peuvent s'enchaîner contre\nles pions, attention si vous utilisez Chain."
+    },
+    {
+      "id": 89,
+      "en": "<U+0010>膁<U+FF81>I am you and you are me.\nBut not at all the same are we.<U+001B>",
+      "fr": "<U+0010>膁<U+FF81>Tu es moi et je suis toi. Mais tout à\nfait les mêmes nous ne sommes pas.<U+001B>"
+    }
+  ]
+}

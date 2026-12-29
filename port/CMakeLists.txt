@@ -172,6 +172,7 @@ portablekit_add_game(D012Native ${d012_corpus}
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_ruleset_marks.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_skill_pages.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_jecht_timing.cpp"
+              "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_guide_fr.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_training.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_control_binding.cpp"
             "${CMAKE_CURRENT_SOURCE_DIR}/host/d012_control_binding_rules.cpp"
