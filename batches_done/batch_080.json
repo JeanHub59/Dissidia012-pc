@@ -2,72 +2,72 @@
   {
     "id": "U0081",
     "en": "<TAG:1e000107><TAG:1000410141ff>When opponent's HP is 100%<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent's HP is 100%<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Lorsque les PV ennemis sont à 100 %<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
   },
   {
     "id": "U0082",
     "en": "<TAG:1e000107><TAG:1000410141ff>When opponent's HP\nis above 10000<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent's HP\nis above 10000<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Lorsque les PV ennemis\ndépassent 10 000<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
   },
   {
     "id": "U0083",
     "en": "<TAG:1e000107><TAG:1000410141ff>When opponent's BRV is\nits base value or higher<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent's BRV is\nits base value or higher<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Lorsque la BRV ennemie est\nà sa valeur de base ou plus<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
   },
   {
     "id": "U0084",
     "en": "<TAG:1e000107><TAG:1000410141ff>When opponent's BRV is\nits base value or lower<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent's BRV is\nits base value or lower<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Lorsque la BRV ennemie est\nà sa valeur de base ou moins<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
   },
   {
     "id": "U0085",
     "en": "<TAG:1e000107><TAG:1000410141ff>When opponent is\nsuffering from Break<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent is\nsuffering from Break<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Lorsque l'adversaire\nsubit un Bris<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
   },
   {
     "id": "U0086",
     "en": "<TAG:1e000107><TAG:1000410141ff>When opponent's EX Gauge\nis full<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent's EX Gauge\nis full<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Lorsque la jauge EX\nennemie est pleine<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
   },
   {
     "id": "U0087",
     "en": "<TAG:1e000107><TAG:1000410141ff>When opponent's Assist\nGauge is full<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent's Assist\nGauge is full<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Lorsque la jauge Soutien\nennemie est pleine<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
   },
   {
     "id": "U0088",
     "en": "<TAG:1e000107><TAG:1000410141ff>When opponent's Assist\nGauge is locked<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent's Assist\nGauge is locked<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Lorsque la jauge Soutien\nennemie est verrouillée<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
   },
   {
     "id": "U0089",
     "en": "<TAG:1e000107><TAG:1000410141ff>Once opponent has\nused a summon<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>Once opponent has\nused a summon<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Après que l'adversaire\na utilisé une invocation<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
   },
   {
     "id": "U0090",
     "en": "<TAG:1e000107><TAG:1000410141ff>When opponent hasn't\nused a summon<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent hasn't\nused a summon<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Tant que l'adversaire n'a\npas utilisé d'invocation<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
   },
   {
     "id": "U0091",
     "en": "<TAG:1e000107><TAG:1000410141ff>While opponent is\nin EX Mode<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>While opponent is\nin EX Mode<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Lorsque l'adversaire est\nen Mode EX<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
   },
   {
     "id": "U0092",
     "en": "<TAG:1e000107><TAG:1000410141ff>While opponent is in\nEX Revenge<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>While opponent is in\nEX Revenge<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Lorsque l'adversaire est\nen Vengeance EX<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0093",
     "en": "<TAG:1e000107><TAG:1000410141ff>While opponent\nperforms an Assist Attack<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>While opponent\nperforms an Assist Attack<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Pendant une attaque Soutien\nde l'adversaire<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
   },
   {
     "id": "U0094",
     "en": "<TAG:1e000107><TAG:1000410141ff>While opponent hasn't\nconnected with an HP attack<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>While opponent hasn't\nconnected with an HP attack<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Tant que l'adversaire n'a\npas touché avec une attaque PV<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
   },
   {
     "id": "U0095",
@@ -77,82 +77,82 @@
   {
     "id": "U0096",
     "en": "<TAG:1e000106><TAG:1000410141ff>When Assist Gauge is\nfilled for more than 15 seconds<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
-    "fr": "<TAG:1e000106><TAG:1000410141ff>When Assist Gauge is\nfilled for more than 15 seconds<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+    "fr": "<TAG:1e000106><TAG:1000410141ff>Lorsque la jauge Soutien est\npleine depuis plus de 15 s<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
   },
   {
     "id": "U0097",
     "en": "<TAG:1e000109><TAG:1000410141ff>When you are on the\nground for more than 3 seconds<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e000109><TAG:1000410141ff>When you are on the\nground for more than 3 seconds<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e000109><TAG:1000410141ff>Au sol depuis plus de\n3 secondes<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0098",
     "en": "<TAG:1e000109><TAG:1000410141ff>While you are in midair for\nmore than 10 seconds<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e000109><TAG:1000410141ff>While you are in midair for\nmore than 10 seconds<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e000109><TAG:1000410141ff>En l'air depuis plus de\n10 secondes<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0099",
     "en": "<TAG:1e000107><TAG:1000410141ff>While opponent hasn't\nconnected with any attack<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>While opponent hasn't\nconnected with any attack<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Tant que l'adversaire n'a\ntouché avec aucune attaque<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0100",
     "en": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nperformed a jump<TAG:1b00>\n　　Effect: <TAG:1000010181ff>1.4 times\u001b",
-    "fr": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nperformed a jump<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+    "fr": "<TAG:1e000108><TAG:1000410141ff>Tant que vous n'avez pas\neffectué de saut<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
   },
   {
     "id": "U0101",
     "en": "<TAG:1e000108><TAG:1000410141ff>Before you use a Block<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e000108><TAG:1000410141ff>Before you use a Block<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e000108><TAG:1000410141ff>Avant d'utiliser une garde<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0102",
     "en": "<TAG:1e000108><TAG:1000410141ff>Before you use a Dodge<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e000108><TAG:1000410141ff>Before you use a Dodge<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e000108><TAG:1000410141ff>Avant d'utiliser une esquive<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0103",
     "en": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nperformed an Air Dash<TAG:1b00>\n　　Effect: <TAG:1000010181ff>1.4 times\u001b",
-    "fr": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nperformed an Air Dash<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+    "fr": "<TAG:1e000108><TAG:1000410141ff>Tant que vous n'avez pas\neffectué de ruée aérienne<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
   },
   {
     "id": "U0104",
     "en": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nentered EX Mode<TAG:1b00>\n　　Effect: <TAG:1000010181ff>1.4 times\u001b",
-    "fr": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nentered EX Mode<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+    "fr": "<TAG:1e000108><TAG:1000410141ff>Tant que vous n'avez pas\nactivé le Mode EX<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
   },
   {
     "id": "U0105",
     "en": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nused EX Revenge<TAG:1b00>\n　　Effect: <TAG:1000010181ff>1.3 times\u001b",
-    "fr": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nused EX Revenge<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+    "fr": "<TAG:1e000108><TAG:1000410141ff>Tant que vous n'avez pas\nutilisé Vengeance EX<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
   },
   {
     "id": "U0106",
     "en": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nused an Assist Attack<TAG:1b00>\n　　Effect: <TAG:1000010181ff>1.4 times\u001b",
-    "fr": "<TAG:1e000108><TAG:1000410141ff>When you haven't yet\nused an Assist Attack<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+    "fr": "<TAG:1e000108><TAG:1000410141ff>Tant que vous n'avez pas\nutilisé d'attaque Soutien<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
   },
   {
     "id": "U0107",
     "en": "<TAG:1e000107><TAG:1000410141ff>When opponent's Assist\nGauge is empty<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent's Assist\nGauge is empty<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Lorsque la jauge Soutien\nennemie est vide<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
   },
   {
     "id": "U0108",
     "en": "<TAG:1e00010b><TAG:1000410141ff>While not having a\nweapon equipped<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e00010b><TAG:1000410141ff>While not having a\nweapon equipped<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e00010b><TAG:1000410141ff>Sans arme équipée<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0109",
     "en": "<TAG:1e00010b><TAG:1000410141ff>While not having\ngloves equipped<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e00010b><TAG:1000410141ff>While not having\ngloves equipped<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e00010b><TAG:1000410141ff>Sans gants équipés<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0110",
     "en": "<TAG:1e00010b><TAG:1000410141ff>While not having hats\nor helms equipped<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e00010b><TAG:1000410141ff>While not having hats\nor helms equipped<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e00010b><TAG:1000410141ff>Sans chapeau ni heaume\néquipé<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0111",
     "en": "<TAG:1e00010b><TAG:1000410141ff>While not having body\narmor equipped<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e00010b><TAG:1000410141ff>While not having body\narmor equipped<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e00010b><TAG:1000410141ff>Sans armure équipée<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0112",
@@ -162,97 +162,97 @@
   {
     "id": "U0113",
     "en": "<TAG:1e000101><TAG:1000410141ff>When your level is 10-19<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When your level is 10-19<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau 10 à 19<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0114",
     "en": "<TAG:1e000101><TAG:1000410141ff>When your level is 20-29<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When your level is 20-29<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau 20 à 29<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
   },
   {
     "id": "U0115",
     "en": "<TAG:1e000101><TAG:1000410141ff>When your level is 30-39<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When your level is 30-39<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau 30 à 39<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
   },
   {
     "id": "U0116",
     "en": "<TAG:1e000101><TAG:1000410141ff>When your level is 40-49<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When your level is 40-49<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau 40 à 49<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
   },
   {
     "id": "U0117",
     "en": "<TAG:1e000101><TAG:1000410141ff>When your level is 50-59<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When your level is 50-59<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau 50 à 59<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
   },
   {
     "id": "U0118",
     "en": "<TAG:1e000101><TAG:1000410141ff>When your level is 60-69<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When your level is 60-69<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau 60 à 69<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
   },
   {
     "id": "U0119",
     "en": "<TAG:1e000101><TAG:1000410141ff>When your level is 70-79<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When your level is 70-79<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau 70 à 79<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
   },
   {
     "id": "U0120",
     "en": "<TAG:1e000101><TAG:1000410141ff>When your level is 80-89<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When your level is 80-89<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau 80 à 89<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
   },
   {
     "id": "U0121",
     "en": "<TAG:1e000101><TAG:1000410141ff>When your level is 90-99<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.2 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When your level is 90-99<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau 90 à 99<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.2 fois\u001b"
   },
   {
     "id": "U0122",
     "en": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 10\nor more than yours<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 10\nor more than yours<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau de l'adversaire\nsupérieur de 10 ou plus<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
   },
   {
     "id": "U0123",
     "en": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 20\nor more than yours<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 20\nor more than yours<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau de l'adversaire\nsupérieur de 20 ou plus<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
   },
   {
     "id": "U0124",
     "en": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 30\nor more than yours<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 30\nor more than yours<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau de l'adversaire\nsupérieur de 30 ou plus<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0125",
     "en": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 40\nor more than yours<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>2 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 40\nor more than yours<TAG:1b00>\n　　Effet : <TAG:1000010181ff>2 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau de l'adversaire\nsupérieur de 40 ou plus<TAG:1b00>\n　　Effet : <TAG:1000010181ff>2 fois\u001b"
   },
   {
     "id": "U0126",
     "en": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 50\nor more than yours<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>2.5 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 50\nor more than yours<TAG:1b00>\n　　Effet : <TAG:1000010181ff>2.5 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau de l'adversaire\nsupérieur de 50 ou plus<TAG:1b00>\n　　Effet : <TAG:1000010181ff>2.5 fois\u001b"
   },
   {
     "id": "U0127",
     "en": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 60\nor more than yours<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>3 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 60\nor more than yours<TAG:1b00>\n　　Effet : <TAG:1000010181ff>3 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau de l'adversaire\nsupérieur de 60 ou plus<TAG:1b00>\n　　Effet : <TAG:1000010181ff>3 fois\u001b"
   },
   {
     "id": "U0128",
     "en": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 70\nor more than yours<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>5 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 70\nor more than yours<TAG:1b00>\n　　Effet : <TAG:1000010181ff>5 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau de l'adversaire\nsupérieur de 70 ou plus<TAG:1b00>\n　　Effet : <TAG:1000010181ff>5 fois\u001b"
   },
   {
     "id": "U0129",
     "en": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 80\nor more than yours<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>8 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 80\nor more than yours<TAG:1b00>\n　　Effet : <TAG:1000010181ff>8 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau de l'adversaire\nsupérieur de 80 ou plus<TAG:1b00>\n　　Effet : <TAG:1000010181ff>8 fois\u001b"
   },
   {
     "id": "U0130",
     "en": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 90\nor more than yours<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>10 times\u001b",
-    "fr": "<TAG:1e000101><TAG:1000410141ff>When opponent's level is 90\nor more than yours<TAG:1b00>\n　　Effet : <TAG:1000010181ff>10 fois\u001b"
+    "fr": "<TAG:1e000101><TAG:1000410141ff>Niveau de l'adversaire\nsupérieur de 90 ou plus<TAG:1b00>\n　　Effet : <TAG:1000010181ff>10 fois\u001b"
   },
   {
     "id": "U0131",
     "en": "<TAG:1e000107><TAG:1000410141ff>While opponent hasn't\nconnected with a BRV attack<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.3 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>While opponent hasn't\nconnected with a BRV attack<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Tant que l'adversaire n'a\npas touché avec une attaque BRV<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.3 fois\u001b"
   },
   {
     "id": "U0132",

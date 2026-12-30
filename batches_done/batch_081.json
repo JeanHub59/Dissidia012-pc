@@ -287,7 +287,7 @@
   {
     "id": "U0218",
     "en": "<TAG:1e000103><TAG:1000410141ff>HP is 1<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>3 times<TAG:1b00>\n※When over 1% HP, <TAG:1000010181ff>0.5 times\u001b",
-    "fr": "<TAG:1e000103><TAG:1000410141ff>HP is 1<TAG:1b00>\n　　Effet : <TAG:1000010181ff>3 fois<TAG:1b00>\n※When over 1% HP, <TAG:1000010181ff>0.5 fois\u001b"
+    "fr": "<TAG:1e000103><TAG:1000410141ff>PV à 1<TAG:1b00>\n　　Effet : <TAG:1000010181ff>3 fois<TAG:1b00>\n※Au-dessus de 1 % de PV, <TAG:1000010181ff>0.5 fois\u001b"
   },
   {
     "id": "U0219",

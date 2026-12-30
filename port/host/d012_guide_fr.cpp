@@ -51,7 +51,7 @@ float rdf32(const psprecomp::GuestMemory &mem, std::uint32_t a) {
     return f;
 }
 
-enum class Btn { None, Cross, Circle, Square, Triangle, L, R, Exp, RankS, RankA, RankB, RankC, RankD, RankE };
+enum class Btn { None, Cross, Circle, Square, Triangle, L, R, Exp, Ap, RankS, RankA, RankB, RankC, RankD, RankE };
 
 struct Piece {
     std::string text;
@@ -60,7 +60,7 @@ struct Piece {
 
 using LinePieces = std::vector<Piece>;
 
-bool translate_message(std::uint32_t id, std::uint32_t p54, LinePieces &out) {
+bool translate_message(std::uint32_t id, std::uint32_t p4c, std::uint32_t p50, std::uint32_t p54, std::uint32_t p58, LinePieces &out) {
     out.clear();
     auto txt = [&](const char *s) { out.push_back(Piece{s, Btn::None}); };
     auto btn = [&](Btn b) { out.push_back(Piece{"", b}); };
@@ -122,6 +122,13 @@ bool translate_message(std::uint32_t id, std::uint32_t p54, LinePieces &out) {
     case 193:
         txt("Maintenez "); btn(Btn::L); txt(" et appuyez sur "); btn(Btn::R); txt(" pour changer de r\u00f4le !");
         return true;
+    case 194: case 195: case 196: case 197: case 198:
+    case 199: case 200: case 201: case 202: case 203: {
+        char buf[48];
+        std::snprintf(buf, sizeof buf, " +%u !", id - 193u);
+        btn(Btn::Ap); txt(buf);
+        return true;
+    }
     default:
         return false;
     }
@@ -157,13 +164,13 @@ void update(const psprecomp::GuestMemory &mem) {
     const std::uint32_t field = rd32(mem, kBattleManager);
     if (!ram(field) || rd32(mem, field + 0x240u) != 0u) { const std::lock_guard<std::mutex> hold(snap_lock()); snap().count = 0u; return; }
     const std::uint32_t hud = rd32(mem, field + kFieldHud);
-    std::uint32_t line = ram(hud) ? rd32(mem, hud + kHudGuideHalf + kGuideLines) : 0u;
 
     Snapshot next{};
     next.updated = std::chrono::steady_clock::now();
     LinePieces tmp;
     const std::lock_guard<std::mutex> hold(snap_lock());
-    for (std::size_t n = 0; ram(line) && n < 32u && next.count < kMaxLines; line = rd32(mem, line), ++n) {
+    std::uint32_t line = ram(hud) ? rd32(mem, hud + kHudGuideHalf + kGuideLines) : 0u;
+        for (std::size_t n = 0; ram(line) && n < 32u && next.count < kMaxLines; line = rd32(mem, line), ++n) {
         const std::uint32_t state = rd32(mem, line + kLineState);
         if (state == 0u) continue;
         const std::uint32_t sprite = rd32(mem, line + kLineSprite);
@@ -173,7 +180,11 @@ void update(const psprecomp::GuestMemory &mem) {
         const float x = rdf32(mem, sprite + kSpriteX);
         const std::uint32_t msg_id = rd32(mem, line + kLineMessage);
         const std::uint32_t p54 = rd32(mem, line + 0x54u);
-        const bool tr = translate_message(msg_id, p54, tmp);
+        std::uint32_t p4c = rd32(mem, line + 0x4Cu);
+        const std::uint32_t p50 = rd32(mem, line + 0x50u);
+        const std::uint32_t p58 = rd32(mem, line + 0x58u);
+
+        const bool tr = translate_message(msg_id, p4c, p50, p54, p58, tmp);
         std::chrono::steady_clock::time_point prev_drawn{};
         for (std::size_t k = 0; k < snap().count; ++k) {
             if (snap().lines[k].sprite == sprite) {
@@ -181,7 +192,7 @@ void update(const psprecomp::GuestMemory &mem) {
                 break;
             }
         }
-        next.lines[next.count++] = ActiveLine{sprite, msg_id, rd32(mem, line + 0x4Cu), rd32(mem, line + 0x50u), rd32(mem, line + 0x54u), rd32(mem, line + 0x58u), x, y, tr, prev_drawn};
+        next.lines[next.count++] = ActiveLine{sprite, msg_id, p4c, p50, p54, p58, x, y, tr, prev_drawn};
     }
     snap() = next;
 }
@@ -189,6 +200,7 @@ void update(const psprecomp::GuestMemory &mem) {
 #if defined(PORTABLEKIT_HAS_RENDERER)
 std::string btn_label(Btn b) {
     if (b == Btn::Exp) return "EXP";
+    if (b == Btn::Ap) return "PC";
     if (b == Btn::RankS) return "\u2605S";
     if (b == Btn::RankA) return "\u2605A";
     if (b == Btn::RankB) return "\u2605B";
@@ -276,7 +288,7 @@ void overlay_draw() {
             }
             continue;
         }
-        translate_message(al.msg_id, al.p54, pieces);
+        translate_message(al.msg_id, al.p4c, al.p50, al.p54, al.p58, pieces);
         float x = picture.left + 12.0f * sx;
         for (const Piece &p : pieces) {
             if (p.btn != Btn::None) {
@@ -287,6 +299,7 @@ void overlay_draw() {
                 const ImVec2 a(x, top + (size - h) * 0.5f), b(x + w, top + (size + h) * 0.5f);
                 ImU32 bg = IM_COL32(70, 72, 90, 235);
                 if (p.btn == Btn::Exp) bg = IM_COL32(30, 110, 200, 240);
+                else if (p.btn == Btn::Ap) bg = IM_COL32(35, 155, 95, 240);
                 else if (p.btn == Btn::RankS) bg = IM_COL32(195, 145, 25, 240);
                 else if (p.btn == Btn::RankA) bg = IM_COL32(185, 50, 50, 240);
                 else if (p.btn == Btn::RankB) bg = IM_COL32(175, 135, 30, 240);

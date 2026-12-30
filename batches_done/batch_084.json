@@ -167,22 +167,22 @@
   {
     "id": "U0434",
     "en": "<TAG:1e000103><TAG:1000410141ff>When you have 1 HP<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>4 times\u001b",
-    "fr": "<TAG:1e000103><TAG:1000410141ff>When you have 1 HP<TAG:1b00>\n　　Effet : <TAG:1000010181ff>4 fois\u001b"
+    "fr": "<TAG:1e000103><TAG:1000410141ff>Lorsque vous avez 1 PV<TAG:1b00>\n　　Effet : <TAG:1000010181ff>4 fois\u001b"
   },
   {
     "id": "U0435",
     "en": "<TAG:1e000104><TAG:1000410141ff>When you haven't\ntaken BRV damage<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>3 times\u001b",
-    "fr": "<TAG:1e000104><TAG:1000410141ff>When you haven't\ntaken BRV damage<TAG:1b00>\n　　Effet : <TAG:1000010181ff>3 fois\u001b"
+    "fr": "<TAG:1e000104><TAG:1000410141ff>Tant que vous n'avez subi\naucun dégât BRV<TAG:1b00>\n　　Effet : <TAG:1000010181ff>3 fois\u001b"
   },
   {
     "id": "U0436",
     "en": "<TAG:1e000109><TAG:1000410141ff>While near opponent<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>2 times\u001b",
-    "fr": "<TAG:1e000109><TAG:1000410141ff>While near opponent<TAG:1b00>\n　　Effet : <TAG:1000010181ff>2 fois\u001b"
+    "fr": "<TAG:1e000109><TAG:1000410141ff>Près de l'adversaire<TAG:1b00>\n　　Effet : <TAG:1000010181ff>2 fois\u001b"
   },
   {
     "id": "U0437",
     "en": "<TAG:1e000109><TAG:1000410141ff>While far from opponent<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>3 times\u001b",
-    "fr": "<TAG:1e000109><TAG:1000410141ff>While far from opponent<TAG:1b00>\n　　Effet : <TAG:1000010181ff>3 fois\u001b"
+    "fr": "<TAG:1e000109><TAG:1000410141ff>Loin de l'adversaire<TAG:1b00>\n　　Effet : <TAG:1000010181ff>3 fois\u001b"
   },
   {
     "id": "U0438",
@@ -212,7 +212,7 @@
   {
     "id": "U0443",
     "en": "<TAG:1000410101ff>Initial HP is 1\u001b",
-    "fr": "<TAG:1000410101ff>PV initiaux fixés à 1\u001b"
+    "fr": "<TAG:1000410101ff>Initial PV à 1\u001b"
   },
   {
     "id": "U0444",
@@ -307,22 +307,22 @@
   {
     "id": "U0462",
     "en": "<TAG:1e000103><TAG:1000410141ff>When you have\n50% or less of your HP<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
-    "fr": "<TAG:1e000103><TAG:1000410141ff>When you have\n50% or less of your HP<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+    "fr": "<TAG:1e000103><TAG:1000410141ff>Lorsque vos PV sont à\n50 % ou moins<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
   },
   {
     "id": "U0463",
     "en": "<TAG:1e000103><TAG:1000410141ff>When you have\n25% or less of your HP<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e000103><TAG:1000410141ff>When you have\n25% or less of your HP<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e000103><TAG:1000410141ff>Lorsque vos PV sont à\n25 % ou moins<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0464",
     "en": "<TAG:1e000107><TAG:1000410141ff>When opponent has\n50% or less of their HP<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.4 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent has\n50% or less of their HP<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Lorsque les PV ennemis\nsont à 50 % ou moins<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.4 fois\u001b"
   },
   {
     "id": "U0465",
     "en": "<TAG:1e000107><TAG:1000410141ff>When opponent has\n25% or less of their HP<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>1.5 times\u001b",
-    "fr": "<TAG:1e000107><TAG:1000410141ff>When opponent has\n25% or less of their HP<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
+    "fr": "<TAG:1e000107><TAG:1000410141ff>Lorsque les PV ennemis\nsont à 25 % ou moins<TAG:1b00>\n　　Effet : <TAG:1000010181ff>1.5 fois\u001b"
   },
   {
     "id": "U0466",
@@ -347,7 +347,7 @@
   {
     "id": "U0470",
     "en": "<TAG:1e000108><TAG:1000410141ff>When any damage continues\nfor more than 5 seconds<TAG:1b00>\n　　Effect:  <TAG:1000010181ff>4 times\u001b",
-    "fr": "<TAG:1e000108><TAG:1000410141ff>When any damage continues\nfor more than 5 seconds<TAG:1b00>\n　　Effet : <TAG:1000010181ff>4 fois\u001b"
+    "fr": "<TAG:1e000108><TAG:1000410141ff>Lorsque des dégâts durent\nplus de 5 secondes<TAG:1b00>\n　　Effet : <TAG:1000010181ff>4 fois\u001b"
   },
   {
     "id": "U0471",
